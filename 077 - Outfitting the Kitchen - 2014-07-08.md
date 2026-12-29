@@ -89,7 +89,7 @@ And. It's called " Don't Panic." It's the story of the BBC radio plays and the b
 I have never listened to them. I've read all the books twice, but I've never listened to the radio plays.
 
 [00:02:23] Will:  
-So it's you realize, like the gist of the whole thing is that Douglas they were writing those literally they were writing pages at the end of episodes as the beginnings of those episodes were being recorded on the soundstage. So yeah, so like they were
+So it's you realize, like the gist of the whole thing is that Douglas - they were writing those - literally, they were writing pages at the end of episodes as the beginnings of those episodes were being recorded on the soundstage. So yeah, so like they were
 
 [00:02:40] Adam:  
 That sounds about like broadcast television.
@@ -104,7 +104,7 @@ Right? That were different.
 That were different
 
 [00:02:55] Adam:  
-Than the plays. Yeah, I know. I remember reading him saying, "There's not a single form of Hitchhiker's Guide that's that's similar to any other form."
+Than the plays. Yeah, I know. I remember reading him saying, "There's not a single form of Hitchhiker's Guide that's similar to any other form."
 
 [00:03:03] Will:  
 Oh no, no, it's all wonderful. It's all really good. There's a great bit about shoes.

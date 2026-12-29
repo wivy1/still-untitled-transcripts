@@ -137,19 +137,19 @@ Oh, I was just reading the longest footnote I've ever read last night.
 How long was it?
 
 [00:06:37] Adam:  
-Well, it's almost book length. I was reading Ada Lovelace's notes on the analytical engine.
+Well, it's almost book length. I was reading Ada Lovelace's notes on the Analytical Engine.
 
 [00:06:46] Mary Roach:  
 Of course,
 
 [00:06:47] Adam:  
-Yeah. I've been researching her for a thing I'm working on, and she's more amazing the deeper you get into her mind. Because she translated this French article about the analytical engine, and she'd been working with Babbage for years already. But in this translation, she included translator's notes, which are twice as long as the actual article she translated. And they're the first notes of—and this is—it's basically all a footnote that that presages the entire computer age because she realizes because she points out the difference between affecting numbers and affecting operations upon numbers.
+Yeah. I've been researching her for a thing I'm working on, and she's more amazing the deeper you get into her mind. Because she translated this French article about the Analytical Engine, and she'd been working with Babbage for years already. But in this translation, she included translator's notes, which are twice as long as the actual article she translated. And they're the first notes of—and this is—it's basically all a footnote that that presages the entire computer age because she realizes because she points out the difference between affecting numbers and affecting operations upon numbers.
 
 [00:07:26] Mary Roach:  
 Wow!
 
 [00:07:26] Adam:  
-And in that difference, she's like, " Wow, we may be able to actually compute things that aren't mathematical at all because we can symbolize everything." And you’re like, she saw this 100 and some - 140 years ago.
+And in that difference, she's like, "Wow, we may be able to actually compute things that aren't mathematical at all because we can symbolize everything." And you’re like, she saw this 100 and some - 140 years ago.
 
 [00:07:40] Mary Roach:  
 It's amazing.

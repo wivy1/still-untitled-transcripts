@@ -287,7 +287,7 @@ We were going to talk about New York and jackets.
 Oh,
 
 [00:10:17] Adam:  
-Yeah. Just as we were starting the podcast, I was telling Norm that on my way back to the hotel last night, I stopped by the All Saints store here on the West Side, and lo, I found a jacket that I loved, and it's this. I think that I have a problem. I have a hard time finding meeting a jacket that I don't fall in love with.
+Yeah. Just as we were starting the podcast, I was telling Norm that on my way back to the hotel last night, I stopped by the All Saints store here on the West Side, and lo, I found a jacket that I loved, and it's this. I think that I have a problem. I have a hard time finding - meeting a jacket that I don't fall in love with.
 
 [00:10:37] Will:  
 It's funny because I have the exact opposite problem. I am now in probably year three of my quest for the perfect San Francisco jacket, and I have a lot of hoodies, which you know kind of are okay.

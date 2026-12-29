@@ -524,7 +524,7 @@ You know the thing is, is that the argument that the debate can't be managed is 
 Right.
 
 [00:12:36] Adam:  
-And there are plenty of places on the web that it is managed, and people aren't foaming at the mouth about having their comments deleted, or those who are get outed and you know. Taken care of.
+And there are plenty of places on the web that it is managed, and people aren't foaming at the mouth about having their comments deleted, or those who are get outed and, you know, taken care of.
 
 [00:12:48] Norm:  
 This was a -

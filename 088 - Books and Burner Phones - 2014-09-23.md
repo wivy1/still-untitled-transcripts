@@ -1322,7 +1322,7 @@ Positive or negative, we like it all. We read comments. We may not respond to al
 Tested is the only site on which I read the comments.
 
 [00:34:20] Will:  
-I well, we'll talk about comments.
+Well, we'll talk about comments.
 
 [00:34:23] Norm:  
 This is a month from now, and please check the site for some exciting announcements.

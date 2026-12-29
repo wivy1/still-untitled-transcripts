@@ -614,7 +614,7 @@ You don't like
 Not Edgar Wright, not Hot Fuzz.
 
 [00:16:35] Adam:  
-Look it up, but it's very funny. It's very sweet. Lake Bell, you might know if you ever saw How to Make It in America, which was a terrific two shortly run series.
+Look it up, but it's very funny. It's very sweet. Lake Bell, you might know if you ever saw How to Make It in America, which was a terrific too shortly run series.
 
 [00:16:48] Norm:  
 She wrote and directed In a World.

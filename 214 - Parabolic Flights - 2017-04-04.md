@@ -626,10 +626,10 @@ They remember the layouts of these places. Every single one is a rabbit warren o
 Are you bringing back any of the props from the show, the things that you built, or is that all going into storage after the tour?
 
 [00:30:10] Adam:  
-Most of that is going into storage. However. Some things are coming back, so I can upgrade them and augment them and embiggen them.
+Most of that is going into storage. However, some things are coming back, so I can upgrade them and augment them and embiggen them.
 
 [00:30:20] Norm:  
-Awesome. Well, if that's anything that we can help document and show. I think a lot of people out there would love to check that out.
+Awesome. Well, if that's anything that we can help document and show, I think a lot of people out there would love to check that out.
 
 [00:30:28] Adam:  
 Yeah, there's a bunch of stuff I'm going to make more more spectacular and a couple of brand new pieces that we want to put in. I mean, and we're keeping the show the same length. It's just we're packing more and more stuff in there.

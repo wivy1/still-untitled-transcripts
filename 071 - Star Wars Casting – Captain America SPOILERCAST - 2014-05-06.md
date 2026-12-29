@@ -1313,7 +1313,7 @@ Well, and but also very being. I mean, let's be clear. They are doing this so th
 Yes.
 
 [00:33:39] Will:  
-Is to keep the quality level very high and keep you know keep producing stuff that people are excited about and want to see rather than just shoveling out the latest dreck. So I'm really optimistic that we see a Star Wars universe that is fleshed out in the same way where we see the you know I don't think they'll do exactly the same thing where we see constant, you know, a three-year cycle between main movies with some side projects on the side. But I wouldn't be averse to seeing interesting characters in Star Wars get their own movies and have the opportunity to tell their own stories.
+Is to keep the quality level very high and keep, you know, keep producing stuff that people are excited about and want to see rather than just shoveling out the latest dreck. So I'm really optimistic that we see a Star Wars universe that is fleshed out in the same way where we see the you know I don't think they'll do exactly the same thing where we see constant, you know, a three-year cycle between main movies with some side projects on the side. But I wouldn't be averse to seeing interesting characters in Star Wars get their own movies and have the opportunity to tell their own stories.
 
 [00:34:12] Adam:  
 Totally agree.

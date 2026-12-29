@@ -1031,7 +1031,7 @@ He's been in other stuff.
 He's fantastic. He's really, really lovely, and it's a, it's terrific, terrific characterization. And you really liked how wooden he is, and how inaccessible, except when he talks. It's true. Oh, I wasn't paying attention.
 
 [00:25:35] Will:  
-Oh yeah, yeah, like well that stuff. One of the things I've loved about these movies too is that they don't because the video game tie-ins for these movies have been terrible. Like if you look at some of the stuff from the early 2000s, mid 2000s, people were putting scenes in movies. I think exclusively so that they'd have a bit in the video game that they could then say, "Oh, just like look, we're playing the movie."
+Oh yeah, yeah, like well that stuff. One of the things I've loved about these movies too is that they don't - because the video game tie-ins for these movies have been terrible. Like if you look at some of the stuff from the early 2000s, mid 2000s, people were putting scenes in movies, I think exclusively so that they'd have a bit in the video game that they could then say, "Oh, just like look, we're playing the movie."
 
 [00:25:58] Adam:  
 Yeah.

@@ -305,16 +305,16 @@ Bridesmaids is a hard R comedy.
 Bridesmaids is like seven years old.
 
 [00:08:09] Will:  
-Okay, maybe. Okay, it's a bad example. Game night is a better, closer example.
+Okay, maybe. Okay, it's a bad example. Game Night is a better, closer example.
 
 [00:08:13] Adam:  
-Game night, okay, much. So you,
+Game Night, okay, much. So you,
 
 [00:08:16] Will:  
 It’s a sweet romantic comedy.
 
 [00:08:17] Adam:  
-Game Night, but tag, would you put tag in there?
+Game Night, but Tag, would you put Tag in there?
 
 [00:08:17] Norm:  
 Yeah.

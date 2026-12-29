@@ -245,7 +245,7 @@ Okay. And
 It's based on the story that happened a couple of years ago with some much more buffoonish spies.
 
 [00:08:45] Norm:  
-Yes. Yeah. And so the two main characters, Philip Jennings, Elizabeth Jennings, played by Matthew Rhys and Keri Russell, they are they speak American the entire time, English the whole time. Like they never go back to their the Russian, but they are Russian operatives. And then there are some other characters on the show who are Just Russian ass Russians.
+Yes. Yeah. And so the two main characters, Philip Jennings, Elizabeth Jennings, played by Matthew Rhys and Keri Russell, they are they speak American the entire time, English the whole time. Like they never go back to their the Russian, but they are Russian operatives. And then there are some other characters on the show who are just Russian ass Russians.
 
 [00:09:06] Adam:  
 You spend a lot of time in the Russian embassy,

@@ -779,7 +779,7 @@ And I'm not even sure. I mean, I recognize that there's a lot of classism going 
 Doesn't have that. Right, right. It's just it's very surface level for the laughs. It's a really interesting pairing comparison because the more I think about it, it's absolutely right. It's the same, essentially, very similar plots: a woman about to get married and an ex-husband trying to get her back. But the way it all resolves and is very
 
 [00:36:03] Adam:  
-Well. And everybody, everybody I've ever told Philadelphia stories is one of my all-time favorite films, says, " Oh, you got to watch His Girl Friday. It's as good, if not better." And I mean, it is amazing, but for me, it's not nearly in the same category.
+Well. And everybody, everybody I've ever told Philadelphia stories is one of my all-time favorite films, says, "Oh, you got to watch His Girl Friday. It's as good, if not better." And I mean, it is amazing, but for me, it's not nearly in the same category.
 
 [00:36:18] Will:  
 Well, if you want that emotional catharsis in His Girl Friday, they've already like that time in their relationship is past, right?
@@ -800,7 +800,7 @@ I'm doing that a lot now too. I'm watching a lot of the old films on Criterion, 
 Yeah,
 
 [00:37:26] Norm:  
-Like I said last week, I think I was watching What's Up Doc? It's a Barbra Streisand, Ryan O'Neal film, and Ryan O'Neal is that's Ryan Reynolds, right? In a modern movie today, that would be that role.
+Like I said last week, I think I was watching What's Up, Doc? It's a Barbra Streisand, Ryan O'Neal film, and Ryan O'Neal is that's Ryan Reynolds, right? In a modern movie today, that would be that role.
 
 [00:37:43] Adam:  
 Yeah, totally, totally. Ryan O'Neal, Oh my God,

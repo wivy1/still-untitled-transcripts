@@ -557,13 +557,13 @@ But so let me say that I am not positive that that question was a genuinely hone
 She may have also seen the thread on Reddit and was like, "Hey, is this a real thing? Let's ask somebody who would know." If your daughter
 
 [00:16:26] Adam:  
-Is perusing threads on Reddit, you have bigger problems to deal with
+Is perusing threads on Reddit, you have bigger problems to deal with.
 
 [00:16:30] Will:  
-. Daughters can be all ages, Adam. Like they aren't all five. They can. She could be 30. Dad, you know about this
+Daughters can be all ages, Adam. Like they aren't all five. They can. She could be 30. Dad, you know about this.
 
 [00:16:38] Adam:  
-. You wanted to talk about grape fire, though.
+You wanted to talk about grape fire, though.
 
 [00:16:40] Kishore:  
 Oh, grapes. Yeah, so for the longest time, we thought the reason that. That arc happens is because the microwaves are essentially getting caught inside the grape, and they're sort of bouncing back and forth and like hitting the electrolytes, and that's actually causing superheating, which causes plasma to form, and then you get the arc to happen.
