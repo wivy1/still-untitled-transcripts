@@ -914,7 +914,7 @@ Has a significant cameo as one of the main characters and plot drivers, and he's
 Wow,
 
 [00:21:28] Adam:  
-He's I mean, plus apparently a lot of these scenes were workshopped and improvised, as well as being scripted. So they had ins and outs, but like for apparently for KG for some of those scenes, and again, I'm I haven't read deeply into this, so I could be wrong. This is how it was reported to me. They told them what the goal was of the scene, and they workshopped a bunch of different ways through it. Kevin Garnett is incredible, so it's super amazing film. The Safdie brothers directed it. Really worth seeing.
+He's I mean, plus apparently a lot of these scenes were workshopped and improvised, as well as being scripted. So they had ins and outs, but like for apparently for KG for some of those scenes, and again, I'm - I haven't read deeply into this, so I could be wrong. This is how it was reported to me. They told them what the goal was of the scene, and they workshopped a bunch of different ways through it. Kevin Garnett is incredible, so it's super amazing film. The Safdie brothers directed it. Really worth seeing.
 
 [00:21:58] Will:  
 I watched Jojo Rabbit.

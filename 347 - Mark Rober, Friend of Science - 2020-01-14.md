@@ -773,7 +773,7 @@ Yeah. So I've been making videos since 2011, so like nine years. And at first, t
 Right.
 
 [00:23:45] Mark Rober:  
-But what I've found is it's like you always have, or like I always have six months to a year's worth of ideas, like in the notebook that you're always staying in front of. So yeah, it's just I wish I could. If it's like off camera, I'll rattle off to people all 12 videos. On camera, there's a sense where it's like I worry about this a little bit less now than I did when the channel is smaller. Like someone's going to you know scoop this idea.
+But what I've found is it's like you always have - or like, I always have six months to a year's worth of ideas, like in the notebook that you're always staying in front of. So yeah, it's just I wish I could. If it's like off camera, I'll rattle off to people all 12 videos. On camera, there's a sense where it's like I worry about this a little bit less now than I did when the channel is smaller. Like someone's going to you know scoop this idea.
 
 [00:24:09] Adam:  
 Yep. Yep.

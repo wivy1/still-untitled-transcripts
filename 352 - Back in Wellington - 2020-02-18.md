@@ -242,7 +242,7 @@ So that could be a dress, or a poem, or a song, or a table, and when you say a f
 Right.
 
 [00:14:36] Adam:  
-And this is the reason your video resonated, specifically because you're so. I mean, I'd say insane with the highest of compliments because I share. We all share the same insanity. It's such a pure love of bringing something extant. That that resonates to anybody that sees it of like holy cow look at that and there it is and now you get to experience it
+And this is the reason your video resonated, specifically because you're so. I mean, I'd say insane with the highest of compliments because I share. We all share the same insanity. It's such a pure love of bringing something extant that resonates to anybody that sees it of like holy cow look at that and there it is and now you get to experience it
 
 [00:15:02] Richard Taylor:  
 And I might say of course that people such as Johnny and many others that has preceded Johnny and are here in the building right now are very gracious in their thanks to myself and Tania for giving them the environment, the platform, in some cases the funding to do these things. But we benefit hugely too, as you know only too well from your interactions with the people that you both of you are building a community for. The opportunity to hang out and live in this in these worlds is phenomenally rewarding. And then to see how they then spur on other people and that

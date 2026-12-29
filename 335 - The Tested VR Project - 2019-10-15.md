@@ -50,7 +50,7 @@ Something like that. It's hard to remember now.
 And then when we were working with DJI, you were there, and we were doing some stuff with you there. And now you've brought VR into the tested sphere, and that's been like it's been really exciting. The announcements that we just made, and we'll talk about it, are the tip of an iceberg that's been like 18 months in development or give or take.
 
 [00:02:32] Eric Cheng:  
-Yeah, absolutely. It's been a thanks for having me on again.
+Yeah, absolutely. It's been a - thanks for having me on again.
 
 [00:02:35] Adam:  
 Of course,
