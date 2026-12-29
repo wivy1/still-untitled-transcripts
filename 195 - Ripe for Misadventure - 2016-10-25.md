@@ -731,7 +731,7 @@ This is one of those pamphlets when you check into the hotel and there's that bi
 Hey, if you're here at our hotel and don't know what you're doing tomorrow, we have some ideas,
 
 [00:19:52] Adam:  
-And I'm sure. Hot air ballooning is at the top of that goddamn list.
+And I'm sure hot air ballooning is at the top of that goddamn list.
 
 [00:19:56] Will:  
 It's always hot air ballooning. There is a go kart track, some place you can ride horses.

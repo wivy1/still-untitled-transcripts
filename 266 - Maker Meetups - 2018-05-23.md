@@ -317,7 +317,7 @@ It was incredible. It was really really cool.
 That's exciting.
 
 [00:07:09] Norm:  
-To Adam's point about this year having things like cosplay and prop making, I mean full full. Disclosure: Will and I are on the advisory board, and we have good relationships with Make. Like one of the things that in conversations with the people putting on the convention ahead of Maker Faire is letting them know that we'd love to see more of these things
+To Adam's point about this year having things like cosplay and prop making, I mean full disclosure: Will and I are on the advisory board, and we have good relationships with Make. Like one of the things that in conversations with the people putting on the convention ahead of Maker Faire is letting them know that we'd love to see more of these things
 
 [00:07:26] Will:  
 And different. Like I went in and talked about virtual reality and mixed reality and stuff like that. We talked about, and then we ended up talking about board games. So I don't think we made it in time. We had the conversation in time to get them in for this San Mateo, although there were some board game people there. But like designing board game, a board game is a designed object just like a car or a rocket or anything else.

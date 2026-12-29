@@ -629,7 +629,7 @@ By Down by Law, right? These giant posters of that kind.
 Yes. Yes. Yes.
 
 [00:14:47] Adam:  
-So I needed a job, so I went down there. They were hiring. I went in. They hired me, and I lasted three hours. And it was just that everyone there hated everything about the job and the owners and the neighborhood and everything, and they were all really vocal about, " Oh, welcome to this sucky, shitty job." And there was nothing to do. You like, can I help you? And people would say no. And there wasn't. I mean, it was just it was dark. It was dark energy. So after three hours, I said, " Um, I am gonna go get a diet coke," and I never went back.
+So I needed a job, so I went down there. They were hiring. I went in. They hired me, and I lasted three hours. And it was just that everyone there hated everything about the job and the owners and the neighborhood and everything, and they were all really vocal about, " Oh, welcome to this sucky, shitty job." And there was nothing to do. You like, "Can I help you?" And people would say, "No." And there wasn't. I mean, it was just it was dark. It was dark energy. So after three hours, I said, " Um, I am gonna go get a diet coke," and I never went back.
 
 [00:15:29] Will:  
 Oh wow!

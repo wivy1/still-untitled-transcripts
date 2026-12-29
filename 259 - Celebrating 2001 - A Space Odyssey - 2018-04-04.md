@@ -830,7 +830,7 @@ I can’t remember.
 For the Jupiter shots and all that stuff.
 
 [00:20:39] Adam:  
-I actually don’t remember. I don’t know. This is not something. I do.
+I actually don’t remember. I don’t know. This is not something I do.
 
 [00:20:42] Will:  
 I'll look that up on my pocket internet device and just decide.

@@ -806,7 +806,7 @@ It is hard to make a thing. It is hard to make that movie with the budget they w
 Yeah.
 
 [00:26:52] Adam:  
-Because they clearly weren't given enough. I love David Harbour. I love Ian McShane. The casting is in general terrific. It just the whole the totality of it doesn't hold doesn't feel like it holds together as much as I wanted it to. And I could see how much they were leaning into the Mignola comic book, where Guillermo was doing something wholly different. I mean, obviously taking from Mignola, but he had such a specific vision that was adjacent to Mignola's vision that if you love the comic books, the first two Hellboy movies, they're a little bit different than you expect.
+Because they clearly weren't given enough. I love David Harbour. I love Ian McShane. The casting is in general terrific. It just the whole the totality of it doesn't hold - doesn't feel like it holds together as much as I wanted it to. And I could see how much they were leaning into the Mignola comic book, where Guillermo was doing something wholly different. I mean, obviously taking from Mignola, but he had such a specific vision that was adjacent to Mignola's vision that if you love the comic books, the first two Hellboy movies, they're a little bit different than you expect.
 
 [00:27:36] Norm:  
 More fantasy,

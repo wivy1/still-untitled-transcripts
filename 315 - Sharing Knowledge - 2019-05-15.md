@@ -521,7 +521,7 @@ The tools are extensions of our ability to act.
 Right, and if you know that it exists, that gives you new power.
 
 [00:22:15] Norm:  
-Well that whole category. I mean, that's what I love about cool tools and Recomendo. It's like I love you know sites like the Wire Cutter, and they do they exhaustive research, but that's about the best.
+Well that whole category. I mean, that's what I love about Cool Tools and Recomendo. It's like I love you know sites like the Wire Cutter, and they do they exhaustive research, but that's about the best.
 
 [00:22:24] Kevin:  
 Right,

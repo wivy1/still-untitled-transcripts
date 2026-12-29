@@ -506,7 +506,7 @@ So it's purely for someone just looking at me typing. So I look futuristic. It's
 So I
 
 [00:11:12] Adam:  
-I wanted to feel like an IBM Selectric. That's my favorite. Keyboard.
+I wanted to feel like an IBM Selectric. That's my favorite keyboard.
 
 [00:11:15] Will:  
 We can make that happen. Yeah. I used so when I was at ord when I was at ord camp one of the attendees does he's like a keyboard archivist. He has all of the keyboards and has done history of the typewriter and has done this he did this amazing presentation about how the keyboard evolved like to figure out why nobody knows why we use QWERTY other than that was the keyboard on early typewriters that became popular

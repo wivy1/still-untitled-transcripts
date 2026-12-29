@@ -425,7 +425,7 @@ I have such high hopes for the new Matrix film.
 I remember having high hopes for Matrix sequels.
 
 [00:10:50] Adam:  
-I here's my reason for having high hopes. They shot those two sequels together,
+Here's my reason for having high hopes. They shot those two sequels together,
 
 [00:10:57] Will:  
 Yeah.

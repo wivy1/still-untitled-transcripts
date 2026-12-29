@@ -863,7 +863,7 @@ And I may end up porting myself over. I don't know.
 So I don't know the Apple stuff, the Apple software, like I like the music stuff, and the photos, and all the infrastructure for Apple as a primarily PC user. Now is so spectacularly. It's not even. It's not just. It's not bad. It's just untended. Like clearly, nobody gives a shit about it, and I mean, I'm sure somebody gives a shit about it. That's not fair. The people who work on it clearly care, but nobody's paying attention to it at a level that they can give them more resources or whatever. And it is. It's just. It's like it's disappointing. The thing that worries me is that if they're taking away iTunes, how do you back up the phone locally? Are you going to have to only back up to the cloud?
 
 [00:21:24] Norm:  
-No, no, no. It just we will be built into their OS. So I don't know. the Windows side,
+No, no, no. It just we will be built into their OS. So I don't know, the Windows side,
 
 [00:21:28] Will:  
 Yeah. Hi, I’m a Windows user.
@@ -1025,7 +1025,7 @@ I think I got it on Amazon.
 Okay.
 
 [00:26:19] Norm:  
-Okay. Perfect. Also on Amazon, and I'll give a recommendation. Good Omens. I've started watching that halfway through that. This is based on the Neil Gaiman, Terry Pratchett. Book
+Okay. Perfect. Also on Amazon, and I'll give a recommendation. Good Omens. I've started watching that halfway through that. This is based on the Neil Gaiman, Terry Pratchett book
 
 [00:26:27] Adam:  
 From 30 years ago. Neil was actually the showrunner,

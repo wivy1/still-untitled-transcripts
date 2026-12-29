@@ -938,13 +938,13 @@ Yeah.
 I hope that like
 
 [00:26:28] Adam:  
-What do I have to buy to enjoy that
+What do I have to buy to enjoy that?
 
 [00:26:29] Will:  
 Just buy the normal game and you can do that
 
 [00:26:30] Adam:  
-On what platform
+On what platform?
 
 [00:26:31] Norm:  
 We can set it up

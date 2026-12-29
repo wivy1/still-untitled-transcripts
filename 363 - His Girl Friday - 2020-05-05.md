@@ -218,7 +218,7 @@ Yeah,
 I think he's off by a few years, but you know,
 
 [00:08:42] Adam:  
-No, I think everyone. I actually think that everyone has a different age that they lock off at. Mine was 13. I weirdly feel like I locked off around 13 in terms of. A lot of the ways in which I think.
+No, I think everyone. I actually think that everyone has a different age that they lock off at. Mine was 13. I weirdly feel like I locked off around 13 in terms of a lot of the ways in which I think.
 
 [00:08:54] Norm:  
 Okay. But 80-year-old film.

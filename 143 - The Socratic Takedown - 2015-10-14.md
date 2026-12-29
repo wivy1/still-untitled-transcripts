@@ -773,7 +773,7 @@ Okay, so speaking of animals and anthropomorphizing animals, a la BoJack Horsema
 So, does it get into the differences between instinct and the societal, like the like how is he breaking this out? Is it looking at the things that happen when you isolate, like a wolf from when wolves grow up separate from wolves or grow up with dogs, and they behave a little bit differently than they do if they grow up with wolves, right?
 
 [00:19:27] Adam:  
-Very, but what they talk about is that there is more than instinct going on, and what his main premise here seems to be is we don't deny that an animal is hungry when it's behaving in a hungry way. We understand that that's a desire when it is sleepy and exhausted. We ascribe, we understand it's sleepy and exhausted. They have brain stems developed through the same evolutionary channels that ours are that respond to the same. Relative set of stimuli that we do, although in different degrees,
+Very, but what they talk about is that there is more than instinct going on, and what his main premise here seems to be is we don't deny that an animal is hungry when it's behaving in a hungry way. We understand that that's a desire when it is sleepy and exhausted. We ascribe, we understand it's sleepy and exhausted. They have brain stems developed through the same evolutionary channels that ours are that respond to the same relative set of stimuli that we do, although in different degrees,
 
 [00:20:01] Will:  
 And like our brains, the brains as you get higher up the evolutionary ladder, the brains are kind of super sets of the brains that came below. It's the reason we call the limbic system the reptile brain; it's because it is literally the reptile brain.

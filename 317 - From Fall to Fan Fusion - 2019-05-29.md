@@ -779,7 +779,7 @@ And it just happens that because he has a great eye, every shot that he shot was
 Right.
 
 [00:22:10] Norm:  
-And that 's why the cream of the crop is that good.
+And that's why the cream of the crop is that good.
 
 [00:22:18] Will:  
 Well, and it's also possible that his process changed from the time he made Spartacus to the time he made Eyes Wide Shut, because that was what 35, 40 years.
