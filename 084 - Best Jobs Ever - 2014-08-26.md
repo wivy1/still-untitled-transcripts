@@ -272,7 +272,7 @@ No, no, no, no, no, no. That was his partner did that.
 So he was like the bearded guy on Mad Men. Okay,
 
 [00:07:15] Adam:  
-that was my dad.
+That was my dad.
 
 [00:07:15] Will:  
 Okay,
@@ -863,7 +863,7 @@ I couldn't drive
 Yeah had to get a ride from his mom to work
 
 [00:26:47] Norm:  
-that was like three years ago cute but you every job teaches you something different
+That was like three years ago cute but you every job teaches you something different
 
 [00:26:47] Will:  
 Absolutely

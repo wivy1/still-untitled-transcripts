@@ -794,7 +794,7 @@ Right. The dog - it's a cute beagle puppy named Daisy. She named it for him. The
 Right. Oh, Lily Allen's brother -
 
 [00:18:02] Adam:  
-is that who that is?
+Is that who that is?
 
 [00:18:03] Norm:  
 He's from a Game of Thrones.

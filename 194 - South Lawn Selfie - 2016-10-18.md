@@ -557,7 +557,7 @@ Right? And it's but yet it is such a deeply important part of our culture. I gre
 Yeah,
 
 [00:19:40] Adam:  
-that was one of our weekend entertainment.
+That was one of our weekend entertainment.
 
 [00:19:42] Will:  
 My mom every Tuesday after school we would well we had a branch library by my elementary school. So after school you could just walk over there and pick up books.

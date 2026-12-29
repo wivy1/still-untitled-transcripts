@@ -302,7 +302,7 @@ I mean that's
 Yeah you know I'm going to TED and I'm really looking forward to it they're very insistent when you go to ted that you stay the whole week so I am but it is sort of like a conference without a conference
 
 [00:07:39] Will:  
-that I mean that's exactly it so the structure of the foo camp and ord camp I don't know how different foo camp and ord camp are but the way ord camp works is you show up
+That I mean that's exactly it so the structure of the foo camp and ord camp I don't know how different foo camp and ord camp are but the way ord camp works is you show up
 
 [00:07:48] Adam:  
 are they going to fight someday in a rumble

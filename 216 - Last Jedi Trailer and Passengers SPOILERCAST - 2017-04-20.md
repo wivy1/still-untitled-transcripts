@@ -260,7 +260,7 @@ I think he's probably a communist,
 At least socialist,
 
 [00:05:24] Unknown speaker:  
-yeah.
+Yeah.
 
 [00:05:24] Adam:  
 And just a super important part of my culture growing up in the late '60s, early '70s, like albums like Peter, Paul, and Mary, and those kind of Kingston Trio.

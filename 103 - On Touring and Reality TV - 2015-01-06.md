@@ -263,7 +263,7 @@ Did you get loaded with your high school teachers?
 Yes, and I didn't really know this teacher well, and he told me so much stuff that I never knew I really want to know. Like
 
 [00:06:52] Will:  
-the teachers were actively mocking you?
+The teachers were actively mocking you?
 
 [00:06:54] Adam:  
 Like that track teacher tried to tape up kids' balls or something

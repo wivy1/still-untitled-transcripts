@@ -608,7 +608,7 @@ For a world that for a movie that had so much world building, as much as the fir
 That's true,
 
 [00:17:58] Will:  
-yeah. And it wasn't to save the world, although maybe it was. I don't know. We'll see.
+Yeah. And it wasn't to save the world, although maybe it was. I don't know. We'll see.
 
 [00:18:02] Adam:  
 I mean, yeah. Look, I've now seen it three times. My ultimate, my first take upon seeing it three times is, oh my god, see it in Dolby, not an IMAX, if you have a choice. Did

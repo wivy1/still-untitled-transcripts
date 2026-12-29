@@ -509,7 +509,7 @@ It was a great event.
 Is it online someplace? Do you know,
 
 [00:13:14] Adam:  
-that I'm not sure. I know it was streamed. I believe it was streamed, which means it should be online. And I guess we'll take a look.
+That I'm not sure. I know it was streamed. I believe it was streamed, which means it should be online. And I guess we'll take a look.
 
 [00:13:21] Will:  
 And I'll see if we can track it down, and we'll push on the site.

@@ -866,7 +866,7 @@ I'm not even sure. I think it was. I'm not even sure. I'm going to say. I think 
 That's
 
 [00:19:45] Adam:  
-that really is what it comes down to me. I like. I kept on watching all these action sequences and thinking, " There's nothing wrong with any of this. I love all of it. "
+That really is what it comes down to me. I like. I kept on watching all these action sequences and thinking, " There's nothing wrong with any of this. I love all of it. "
 
 [00:19:52] Will:  
 Yeah, the big fight at the airport is incredible, dude. The little fight, the the one.

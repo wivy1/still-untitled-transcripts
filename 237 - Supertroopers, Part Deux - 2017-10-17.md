@@ -623,7 +623,7 @@ Yeah,
 Yeah,
 
 [00:25:34] Norm:  
-it's very exciting.
+It's very exciting.
 
 [00:25:35] Norm:  
 But I guess that does it for this week.

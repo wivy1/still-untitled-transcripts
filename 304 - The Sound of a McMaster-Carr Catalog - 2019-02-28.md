@@ -110,7 +110,7 @@ I tend to think, having worked on MythBusters, a temperature spread from 40 belo
 Literally, I think that is what happened. That is Joey arrived. We in
 
 [00:04:49] Joey:  
-t-shirt and shorts.
+T-shirt and shorts.
 
 [00:04:50] Norm:  
 T-shirt and shorts in New York, as we went to meet up for dinner.

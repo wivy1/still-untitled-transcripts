@@ -392,7 +392,7 @@ I know. Sometimes they bring their own power too, but I think they do shore powe
 Just
 
 [00:12:10] Norm:  
-mind-boggling.
+Mind-boggling.
 
 [00:12:11] Adam:  
 The logistics involved in that, they beggar my imagination.

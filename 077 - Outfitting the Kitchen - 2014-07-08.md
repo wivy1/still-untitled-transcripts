@@ -497,7 +497,7 @@ But that's the kind of thing that if you once you start cooking, you'll quickly 
 Yes,
 
 [00:15:53] Will:  
-my wife and I like to make pizza, so we bought a fancy pizza stone, right?
+My wife and I like to make pizza, so we bought a fancy pizza stone, right?
 
 [00:15:58] Adam:  
 Right, right,

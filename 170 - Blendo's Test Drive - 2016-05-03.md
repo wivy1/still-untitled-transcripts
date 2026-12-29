@@ -146,7 +146,7 @@ But wait, there's more. So, this is this was the craziest schedule thing I've de
 Yeah,
 
 [00:03:30] Adam:  
-the problem I had was that Thursday morning at at 6 a.m. I needed to be at Oakland Airport. In order to chaperone 11 kids to a vocal a cappella conference and competition in Memphis, Tennessee.
+The problem I had was that Thursday morning at at 6 a.m. I needed to be at Oakland Airport. In order to chaperone 11 kids to a vocal a cappella conference and competition in Memphis, Tennessee.
 
 [00:03:46] Will:  
 So did you fly straight from L.A. on the morning?

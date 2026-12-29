@@ -452,7 +452,7 @@ Genius,
 Younger daughter, older daughter. Yeah,
 
 [00:09:49] Adam:  
-the cast of this movie is full stop incredible, incredible. It's the one time in years that I haven't loved Matthew McConaughey. I felt like, and I couldn't tell if that was from his dialogue, from the written dialogue, or the way he was delivering it. I love that guy. I really, he has not been able to do any wrong in the last few years. And I thought Dallas Buyers Club, which if you haven't seen, really, it is like one of the best movies I've seen in five years. No, no, and I know I'm given to hyperbole, but but
+The cast of this movie is full stop incredible, incredible. It's the one time in years that I haven't loved Matthew McConaughey. I felt like, and I couldn't tell if that was from his dialogue, from the written dialogue, or the way he was delivering it. I love that guy. I really, he has not been able to do any wrong in the last few years. And I thought Dallas Buyers Club, which if you haven't seen, really, it is like one of the best movies I've seen in five years. No, no, and I know I'm given to hyperbole, but but
 
 [00:10:19] Will:  
 And True Detective was unbelievable.

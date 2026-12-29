@@ -491,7 +491,7 @@ I don't expect.
 Right. That's
 
 [00:15:02] Adam:  
-that was awesome.
+That was awesome.
 
 [00:15:02] Norm:  
 Yeah, great for adults, not necessarily for the kids.
