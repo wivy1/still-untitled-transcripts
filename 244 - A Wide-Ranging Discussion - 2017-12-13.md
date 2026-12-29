@@ -1597,10 +1597,10 @@ Oh yeah, the first. I've heard that's terrific.
 [00:40:25] Will:  
 The first. I again, we watched the first three episodes of that, and I haven't gotten. I think there's only four or five more. The first three episodes are astounding. Like it's riveting, and like there's so much character development in such a short period of time, and they handle it really gracefully. And it's the same setup as Stranger Things. Something bad happened, and then a year later here you are.
 
-[00:40:25] Adam:  
+[00:40:45] Adam:  
 Yeah.
 
-[00:40:25] Will:  
+[00:40:46] Will:  
 But it's really fascinating.
 
 [00:40:49] Norm:  
