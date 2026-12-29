@@ -307,10 +307,10 @@ a segue
 [00:08:10] Norm:  
 for you. I was clapping in my head. Well done!
 
-[00:08:10] Adam:  
+[00:08:13] Adam:  
 Wow,
 
-[00:08:10] Norm:  
+[00:08:14] Norm:  
 saves me from all the work. Tell me about Tennessee.
 
 [00:08:16] Adam:  

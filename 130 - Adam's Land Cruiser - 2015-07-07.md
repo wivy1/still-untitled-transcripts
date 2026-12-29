@@ -454,7 +454,7 @@ Yeah,
 [00:09:32] Norm:  
 There's two. The end of the first act, the scene where they're leaving Earth, that whole action sequence, the way they shot that with helicopters, only in the minutes of dawn every day for months, three months.
 
-[00:09:32] Adam:  
+[00:09:46] Adam:  
 Wow,
 
 [00:09:46] Will:  
@@ -757,10 +757,10 @@ Oh, wow, it's really nice. Right.
 [00:19:52] Adam:  
 Well, because when I bought it in '08, I had it restored from the studs out.
 
-[00:19:52] Will:  
+[00:19:56] Will:  
 Got it.
 
-[00:19:52] Adam:  
+[00:19:56] Adam:  
 So the body is just perfect.
 
 [00:19:58] Will:  

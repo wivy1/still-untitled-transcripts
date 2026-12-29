@@ -586,7 +586,7 @@ You're playing the piano.
 [00:23:56] Adam:  
 Like I'm tapping my fingers on the table, and you do that, and eventually the island will disappear. As you mix up the plaster, you let that settle for a little bit so it doesn't separate, right? Water and plaster, you probably for about 10 minutes, and it'll start to gel a little bit more, and then you can pour it. And you could probably pour it in a vessel with a tube going into the soda can, and it would all feed into there quite nicely.
 
-[00:23:56] Norm:  
+[00:24:20] Norm:  
 Okay. Wow.
 
 [00:24:20] Adam:  

@@ -67,10 +67,10 @@ The one and only Jerome Williams.
 [00:01:17] Norm:  
 And we thought we wanted to record an episode this week because there's still a bunch to talk about.
 
-[00:01:17] Will:  
+[00:01:23] Will:  
 Yeah.
 
-[00:01:17] Norm:  
+[00:01:24] Norm:  
 Star Wars specifically. So I think we're gonna like talk for 30 minutes about
 
 [00:01:28] Will:  

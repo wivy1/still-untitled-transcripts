@@ -676,7 +676,7 @@ Norm's biography.
 [00:12:05] Norm:  
 So I will buy that, and I don't want people to buy me that for a gift because I can buy it for myself, and I want the instant gratification. But for things like a set of pint glasses, I really want. I don't need them now.
 
-[00:12:05] Adam:  
+[00:12:16] Adam:  
 Right,
 
 [00:12:17] Norm:  

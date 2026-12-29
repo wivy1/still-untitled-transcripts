@@ -997,10 +997,10 @@ John Waters, right?
 [00:24:19] Will:  
 Said in an interview a few months ago, "Look, I can get a movie made for $2 million, or I can get a movie made for $10 million. In between, basically impossible to get funding for right now."
 
-[00:24:19] Adam:  
+[00:24:30] Adam:  
 No,
 
-[00:24:19] Will:  
+[00:24:31] Will:  
 So yeah, I mean that stuff's hard. What won best animated?
 
 [00:24:34] Norm:  

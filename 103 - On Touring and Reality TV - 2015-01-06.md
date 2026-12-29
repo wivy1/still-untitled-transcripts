@@ -760,10 +760,10 @@ Of Sciences.
 [00:19:16] Adam:  
 The Steinhart Aquarium and the Academy of Sciences has, I think, the second largest collection of fish specimens on the planet after the London Museum of Natural History. They've got over 1 million specimens coming out of San Francisco Bay, hand annotated from the 19th century.
 
-[00:19:16] Frank Ippolito:  
+[00:19:34] Frank Ippolito:  
 Really?
 
-[00:19:16] Adam:  
+[00:19:35] Adam:  
 Oh yeah. It's an amazing collection.
 
 [00:19:37] Frank Ippolito:  
