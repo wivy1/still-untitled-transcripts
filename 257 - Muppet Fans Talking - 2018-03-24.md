@@ -589,7 +589,7 @@ On the website. And as part of the release, the night before, they had a red car
 [00:17:29] Norm:  
 Yeah.
 
-[00:17:29] Adam:  
+[00:17:38] Adam:  
 And I showed up, and Rian Johnson showed up. I was leaving as Alan Tudyk showed up. I don't know who came after me. But Frank Oz is a friend of mine, and Dave Goelz is a really good friend, and they're two of the nicest humans alive. And the film is amazing. Listening to these Muppeteers talk about, you guys haven't seen it yet.
 
 [00:17:59] Norm:  

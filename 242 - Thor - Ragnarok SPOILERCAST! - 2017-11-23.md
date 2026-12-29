@@ -133,7 +133,7 @@ If you look about what happens at the beginning of Ragnarok to what happens then
 [00:08:26] Unknown speaker:  
 Right.
 
-[00:08:26] Norm:  
+[00:08:34] Norm:  
 The whole plot is one detour that they get off course, and then they have to continue on the way by the end of the film.
 
 [00:08:40] Will:  
@@ -154,7 +154,7 @@ And now I'd love to dive into the spoiler cast aspect.
 [00:09:06] Unknown speaker (Adam or Norm):  
 Yes, let’s do it.
 
-[00:09:06] Adam:  
+[00:09:12] Adam:  
 And so here we go. Turn off your radio if you haven't watched Thor. I loved the Matt Damon Sam Neill cameo in Ragnarok.
 
 [00:09:20] Will:  

@@ -559,7 +559,7 @@ Well, and that, as somebody who's gone to a lot, I've been to like 10 Comic Cons
 [00:13:44] Adam:  
 Yeah,
 
-[00:13:44] Will:  
+[00:13:52] Will:  
 And like I miss seeing my friends. I miss there’s a group of people that I see only at cons, right? Yeah, yeah. And those are that's the thing that I'm that's literally like I see much more of the news that comes out. I see much more of the trailers and stuff than I ever would have because I wasn't a Hall H guy for the most part.
 
 [00:14:09] Adam:  

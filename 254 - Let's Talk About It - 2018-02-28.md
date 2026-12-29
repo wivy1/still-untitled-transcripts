@@ -445,7 +445,7 @@ Do you know that? I know Mr. Rogers' weight because it was important to him. He 
 [00:20:13] Will:  
 Wow.
 
-[00:20:13] Adam:  
+[00:20:22] Adam:  
 And it was really important to him because 143 are the numbers of the words " I love you."
 
 [00:20:29] Norm:  

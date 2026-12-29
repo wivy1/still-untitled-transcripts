@@ -445,7 +445,7 @@ People die. Six people went to see it. Six members of my family. Six completely 
 [00:13:58] Unknown speaker:  
 Really?
 
-[00:13:58] Adam:  
+[00:14:06] Adam:  
 I mean, radically, like not like I liked it. I didn't. It was like I liked this and I didn't like that. I mean, I personally, I loved it. I thought that there was just one character thing that didn't quite mesh with me, but for the most part, I really dug it. One of the smartest movies in years, and thank goodness someone like Denis Villeneuve is making smart science fiction. And boy, is he the right person to take Blade Runner on, which is what he's doing right now.
 
 [00:14:33] Norm:  

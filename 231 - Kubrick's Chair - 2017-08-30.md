@@ -415,7 +415,7 @@ Yeah. And they handled it in a much more humane way.
 [00:10:23] Adam:  
 They did.
 
-[00:10:23] Will:  
+[00:10:27] Will:  
 It was honest and real, and I mean, I guess it's a true story. So
 
 [00:10:30] Adam:  

@@ -367,7 +367,7 @@ Jeff Daniels, yes, he's in the Martian. Jeremy, the reason, or I'm not sure why 
 [00:09:46] Jeremy:  
 Yeah.
 
-[00:09:46] Norm:  
+[00:09:56] Norm:  
 That you've been on this podcast for, but that effect is very real. The Mandela effect.
 
 [00:10:01] Jeremy:  

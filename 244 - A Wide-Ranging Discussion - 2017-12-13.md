@@ -856,7 +856,7 @@ Oh, I am curious about your thoughts on exterior lighting of a house because, Wi
 [00:23:45] Will:  
 Yeah.
 
-[00:23:45] Norm:  
+[00:23:51] Norm:  
 And there is a new trend in house lighting. You can go full Griswold. Yeah. Yeah. Right. Full Griswold. Full sounds and lights, and a lot of people, a lot of neighborhoods, really encourage that.
 
 [00:24:01] Will:  

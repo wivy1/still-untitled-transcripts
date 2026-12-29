@@ -886,7 +886,7 @@ The cast, the spacesuits are incredible.
 [00:20:39] Adam:  
 They're like beautiful.
 
-[00:20:39] Will:  
+[00:20:42] Will:  
 The effects work is really good. The robot is amazing. Like they did an incredible job with the robot.
 
 [00:20:46] Adam:  

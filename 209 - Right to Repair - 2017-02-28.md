@@ -175,7 +175,7 @@ And I would recommend going really with people you know, like we.
 [00:10:02] Adam:  
 Oh yeah.
 
-[00:10:02] Norm:  
+[00:10:05] Norm:  
 Want to find a group of 10 or 12 people because I know a lot of these rooms are set up and these events are set up for team building or for. I mean, sometimes people go. Will's done a bunch where you were you and someone was just like the only people who knew each other and.
 
 [00:10:20] Will:  
@@ -187,7 +187,7 @@ There was, the first 10 minutes of just the social awkwardness.
 [00:10:21] Adam:  
 Right, right, right.
 
-[00:10:21] Norm:  
+[00:10:25] Norm:  
 I know it's designed into the puzzle solving, but you know I want to get into the puzzle solving, and I think it's you don't want to risk being in an environment where like no one's going to take leadership or it's not going to be satisfactory because you're not getting to the heart of the puzzles and you're just trying to get through the social awkwardness.
 
 [00:10:42] Will:  

@@ -157,7 +157,7 @@ Okay. Yeah. No. I will totally see the third one. I before we started talk befor
 [00:10:18] Will:  
 Ooh.
 
-[00:10:18] Adam:  
+[00:10:33] Adam:  
 I, as many of us are, I'm an avid consumer of good headphones, and I have demands and preferences, and I've tried a lot of different things. I'm pleased to tell you that the new Bluetooth wireless Bose Quiet Comfort in earbud headphones are phenomenal.
 
 [00:10:55] Will:  

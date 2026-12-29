@@ -262,7 +262,7 @@ That’s why. That’s why the bucket, the new bucket list item is the chartered
 [00:07:47] Adam:  
 Really.
 
-[00:07:47] Norm:  
+[00:07:54] Norm:  
 And it was piggybacking on the story in 2016 when I think it was an astronomer from the Hayden Planetarium had figured out that one of the flights from to Honolulu would cross in totality, totality. And convince Alaska Airlines to delay their flight by half an hour,
 
 [00:08:12] Adam:  
@@ -664,7 +664,7 @@ Yeah.
 [00:21:18] Adam:  
 That shot of Martin Sheen coming out of the water is literally - I can tell you - it's the shot that made me fall in love with film as an art form at 17. I was like, " What is happening?"
 
-[00:21:25] Jeremy Williams:  
+[00:21:28] Jeremy Williams:  
 For me, that was Dream a Little Dream, a Corey Haim, Corey Feldman flick.
 
 [00:21:33] Adam:  

@@ -637,7 +637,7 @@ It’s great and he actually Honest Trailers wasn't the one he had any problem w
 [00:19:29] Adam:  
 Right
 
-[00:19:29] Norm:  
+[00:19:45] Norm:  
 The director doesn't need Millions of people, or a big website, or a big podcast, or a big series, telling him or her what they did might have done wrong. They know all these things. Like movies, the only thing they can do is try to make a movie not bad. As no one makes a perfect, you can’t make a perfect film.
 
 [00:20:04] Adam:  
