@@ -824,7 +824,7 @@ I just want to say, like back in the days when we worked on a magazine, going in
 A list and the best X -
 
 [00:21:21] Will:  
-Making this list and like negotiating the placement is it like I get excited just thinking about it
+Making this list and, like, negotiating the placement is... it, like... I get excited just thinking about it.
 
 [00:21:28] Adam:  
 Because it's like lots of arguing, right?

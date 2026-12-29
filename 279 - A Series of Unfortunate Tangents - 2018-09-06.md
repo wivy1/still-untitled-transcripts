@@ -632,7 +632,7 @@ Ocean's Eight follows the exact same
 Yes it's wonderful the heist you didn't see
 
 [00:14:43] Adam:  
-Yeah well so to be honest I look I want to talk about Ocean's Eight for a sec
+Yeah. Well, so to be honest, I... Look, I want to talk about Ocean's Eight for a sec.
 
 [00:14:48] Will:  
 Okay he did that in Logan Lucky too which I think we talked about last year

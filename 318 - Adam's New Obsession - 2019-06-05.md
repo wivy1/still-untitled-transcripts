@@ -608,7 +608,7 @@ Rhythm game,
 Rhythm game with stuff coming down. At the point at which you are playing expert plus at the hardest possible levels, it's not like you are responding to stimuli; you it's muscle memory and deep, deep, deep amounts of practice. I like the not knowing and the being able to hit it without because I mean these guys who train they train so much that they remove the arrows from the bricks and do it from memory, Well, so, which is amazing. But it's not that's not the level that I’m interested in.
 
 [00:15:02] Norm:  
-It's like in the old arcade days when people played Dance Dance Revolution, like in the movie Scott Pilgrim, they would like you would like people basically just memorize the moves
+It's like in the old arcade days when people played Dance Dance Revolution, like in the movie Scott Pilgrim. They would like - you would like - people basically just memorize the moves
 
 [00:15:10] Adam:  
 Well

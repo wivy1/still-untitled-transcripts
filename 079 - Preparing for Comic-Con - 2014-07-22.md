@@ -245,7 +245,7 @@ Yeah, and you’re on your way.
 I’m on my way. That's right.
 
 [00:03:43] Will:  
-And at this point, you're a veteran of probably what seven or eight Comic Cons,
+And at this point, you're a veteran of probably what, seven or eight Comic Cons?
 
 [00:03:48] Adam:  
 Something like that. I can't remember the first one, but yeah, something like that.
@@ -1052,7 +1052,7 @@ I was just looking at the at this point we've already announced that Google Stre
 That's been up for two weeks yeah
 
 [00:26:34] Adam:  
-Right has my shop on it and I was just perusing it and I noticed that it was Winston was the project I had just finished when they came
+Right. Has my shop on it. And I was just perusing it, and I noticed that it was - Winston was the project I had just finished when they came.
 
 [00:26:42] Norm:  
 Wow really was that long ago?

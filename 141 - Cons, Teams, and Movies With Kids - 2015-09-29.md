@@ -131,7 +131,7 @@ Oh, that's the weirdest thing to be in a hotel, that hotel, when DragonCon's not
 Because that's yeah
 
 [00:02:37] Norm:  
-It was okay we didn't talk about DragonCon a lot but I do want to say a few things I realize now
+It was - okay, we didn't talk about DragonCon a lot, but I do want to say a few things, I realize now.
 
 [00:02:42] Adam:  
 Yeah

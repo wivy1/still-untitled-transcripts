@@ -125,7 +125,7 @@ One of the Penguin Films or something like that.
 Well, anyway, it was documentary style, but it's not the document. News and Docs is on in New York in June, I believe. So,
 
 [00:02:38] Norm:  
-So you're saying that everything that because diners and drives and dives and so every
+So you're saying that everything that - because diners and drives and dives and so every -
 
 [00:02:44] Will:  
 Triple D, Norm.

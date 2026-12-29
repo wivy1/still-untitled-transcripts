@@ -530,7 +530,7 @@ I thought his performance was really good.
 I did too.
 
 [00:12:01] Will:  
-I thought he was very like he was the one I was watching him and Samantha Samara Weaving
+I thought he was very - like, he was the one - I was watching him and Samantha Samara Weaving
 
 [00:12:07] Adam:  
 Mm-hmm.

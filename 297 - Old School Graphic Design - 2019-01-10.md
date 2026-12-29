@@ -59,7 +59,7 @@ It's an un like wow all these good people
 Sketchfest, we talked about before. For people, you know, it's an annual festival run, co-run by Janet Varney. It's a... comedy shows, special events, it's...
 
 [00:01:22] Will:  
-It's kind of variety it's kind of a variety show at this point though it's like live performances of all sorts
+It's kind of variety, it's kind of a variety show at this point, though. It's like live performances of all sorts.
 
 [00:01:27] Adam:  
 But of every possible sort yeah so you know from Jonathan Coulton to Jonathan Winters I mean when he was around you know I interviewed Spinal Tap on stage as part of Sketch Fest Paul F. Tompkins and Acker and Blacker and the Thrilling Adventure Hour people have done it many years

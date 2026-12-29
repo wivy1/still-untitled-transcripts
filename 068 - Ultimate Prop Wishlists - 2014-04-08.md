@@ -401,7 +401,7 @@ And that's why Robin Williams tells all the jokes because he's from the past tim
 Oh, wow!
 
 [00:10:11] Will:  
-It's all the magic is the technology, the remnants of the fallen technology, and yeah,
+It's all - the magic is the technology, the remnants of the fallen technology, and yeah,
 
 [00:10:20] Adam:  
 Fascinating.

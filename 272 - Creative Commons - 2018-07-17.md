@@ -569,7 +569,7 @@ And so I came like I saw
 So important for two so totally different reasons.
 
 [00:16:27] Will:  
-But kind of the same reason because they like it was a when you go back and look at them now it shows you can make a serious film in animation
+But kind of the same reason, because they, like, it was a... When you go back and look at them now, it shows you can make a serious film in animation.
 
 [00:16:35] Adam:  
 Absolutely
@@ -1190,7 +1190,7 @@ Oh, I can't. I. I would love on Halloween or something like when they're doing t
 Yeah
 
 [00:36:49] Will:  
-I like I want you to just walk down there and I want to go watch people's reaction
+I, like... I want you to just walk down there, and I want to go watch people's reaction.
 
 [00:36:53] Adam:  
 I will totally do that we can cover it on tested I would love that

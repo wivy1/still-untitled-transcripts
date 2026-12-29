@@ -950,7 +950,7 @@ On what platform?
 We can set it up
 
 [00:26:35] Will:  
-But playing open world games like that like the new Spider-Man game that's set in Manhattan in like the it seems like the MCU Manhattan maybe
+But playing open world games like that, like the new Spider-Man game that's set in Manhattan in, like, the... It seems like the MCU Manhattan, maybe?
 
 [00:26:41] Norm:  
 No.

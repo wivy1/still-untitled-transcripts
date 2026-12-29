@@ -326,7 +326,7 @@ The chevronies.
 They're called chevrons in Trek lore.
 
 [00:06:28] Will:  
-It's the little Trek logo the Enterprise logo on that reminds me when we were at South by last week we went to the Game of Thrones exhibit
+It's the little Trek logo, the Enterprise logo - on that reminds me, when we were at South by last week we went to the Game of Thrones exhibit
 
 [00:06:36] Adam:  
 Oh, yeah. How was that?

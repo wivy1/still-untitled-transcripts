@@ -908,7 +908,7 @@ Yeah, the challenge coin collection. We haven't even gone through that.
 No, the challenge coin collection. Yeah. I didn't know about challenge coins until well there was a 99pi episode but yeah yeah your challenge coin collection is impressive and exhaustive
 
 [00:29:09] Adam:  
-Yeah it's the yeah it's pretty cool we got to get Roman on this podcast
+Yeah, it's the - yeah, it's pretty cool. We got to get Roman on this podcast.
 
 [00:29:14] Will:  
 Yeah I mean we can probably make that happen

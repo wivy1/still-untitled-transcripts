@@ -182,7 +182,7 @@ It's funny to go someplace that because you guys have done, what, seven or eight
 Something like that yeah.
 
 [00:05:56] Will:  
-Theater like it's weird to go into a place that you're so so familiar with in one context and then go into a completely different context
+Theater - like, it's weird to go into a place that you're so so familiar with in one context and then go into a completely different context.
 
 [00:06:03] Norm:  
 Well it feels like home
@@ -875,7 +875,7 @@ So you're talking about the angular ability,
 Yeah?
 
 [00:27:53] Norm:  
-The if you're using the actual pencil, quote unquote, tool and you draw at a you tilt your pencil,
+The - if you're using the actual pencil, quote unquote, tool and you draw at a - you tilt your pencil -
 
 [00:27:53] Unknown speaker:  
 Yeah?

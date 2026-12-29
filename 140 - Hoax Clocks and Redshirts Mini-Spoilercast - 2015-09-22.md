@@ -1070,7 +1070,7 @@ Yeah. And being like Scalzi, you romantic you.
 Oh, he's really sweet. For a guy who writes like military near future sci-fi, is what he's known for is yeah the old man's war stuff, and then everything else is wonderful.
 
 [00:27:57] Norm:  
-And that coda is about it's from the perspective of that woman who she's not in the story a lot, and she
+And that coda is about - it's from the perspective of that woman who - she's not in the story a lot, and she -
 
 [00:27:57] Adam:  
 the actress

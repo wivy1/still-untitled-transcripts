@@ -158,7 +158,7 @@ Actual thing.
 And then earlier this week, I started the interviews for the book tour. So I went to Wired and I sat down with some folks from Wired on their podcast and talked about the book and they read it. So I haven't met anyone outside my inner circle who's read the book, and the idea of talking to someone who's read it is amazing.
 
 [00:02:20] Will:  
-So you started working this what a year and a half ago, two years ago,
+So you started working this, what, a year and a half ago, two years ago?
 
 [00:02:22] Adam:  
 Seven or eight years ago.

@@ -716,7 +716,7 @@ And the thing about going to college is the thing the classes are the least impo
 Yes.
 
 [00:24:09] Will:  
-I mean, the thing I tell people who don't know what they want to do when they go into college is to find a voca- find an avocation, not a vocation, 
+I mean, the thing I tell people who don't know what they want to do when they go into college is to find an avocation, not a vocation, 
 
 [00:24:14] Adam:  
 Right.

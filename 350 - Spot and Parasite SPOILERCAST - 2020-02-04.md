@@ -716,7 +716,7 @@ Yeah
 But there's still so many layers to pull back
 
 [00:21:28] Adam:  
-And you know there are you every time you meet a character he plays Bong Joon Ho is the director who directed Okja and
+And you know, there are - you - every time you meet a character, he plays - Bong Joon Ho is the director who directed Okja and
 
 [00:21:38] Norm:  
 Snowpiercer.

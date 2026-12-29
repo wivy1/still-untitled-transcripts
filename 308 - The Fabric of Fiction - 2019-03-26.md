@@ -260,7 +260,7 @@ If you're beefing with the rock you're always beefing with the Rock.
 Yeah, yeah yeah no I appreciate
 
 [00:08:49] Adam:  
-I will say that Max Landis turned me around on all of this to love the whole idea of it wrestling is fake right you’ve seen his video
+I will say that Max Landis turned me around on all of this to love the whole idea of it. Wrestling is fake, right? You’ve seen his video?
 
 [00:08:58] Will:  
 It's the great

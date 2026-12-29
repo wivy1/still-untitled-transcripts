@@ -707,7 +707,7 @@ Same writer. So Warren Ellis, 26 issues, and that's the one that came out. A yea
 Wow
 
 [00:19:25] Norm:  
-It to come out, come out and the idea is that it's set in this like a universe that where other superheroes live
+It to come out, come out and the idea is that it's set in this like a universe where other superheroes live
 
 [00:19:33] Will:  
 It's a meta, metaverse kind of yeah
@@ -743,7 +743,7 @@ The French comic artist whose work is, he is effectively the production designer
 Yeah
 
 [00:20:06] Adam:  
-And beautiful beautiful stuff he designed the spacesuit from Alien and his comic books are super surreal
+And beautiful, beautiful stuff. He designed the spacesuit from Alien, and his comic books are super surreal
 
 [00:20:14] Will:  
 I can only imagine yeah
