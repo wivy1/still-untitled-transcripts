@@ -311,7 +311,7 @@ Tanks and airplanes and
 Cavalry or whichever. And you are watching this, and he'll it's been two hours looking at this footage, and he'll scroll and he'll go oh oh oh oh here. He'll show this like sub menu. He'll go and this one a crow lands on one of the bodies. Watch this, and wow, like every piece has this granular like bit in his brain that he has logged, and that was astounding.
 
 [00:08:43] Will:  
-So he's watching thousands of hours of footage, and he's like making lists of lists.
+So he's watching thousands of hours of footage, and he's like making lists of lists of lists.
 
 [00:08:49] Adam:  
 I was totally reminded of those behind the scenes shots in Lord of the Rings for the second two when he's got three second units. They're shooting something like two hours plus of footage per day, and everyone's staying up until one or two in the morning watching all the dailies from the previous day shooting. There is a long pan shot of the whole crew. Richard Taylor, everyone, all of them asleep, and Peter's awake, like taking notes, looking at the screen. Yeah, we this norm. Yeah, it's a we. We were all remarking on that. It's exactly what it's like.
