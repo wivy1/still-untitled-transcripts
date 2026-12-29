@@ -277,10 +277,10 @@ The A in STEAM,
 [00:12:18] Norm:  
 Exactly, and surprisingly, it surprised me to hear from a lot of physicists and people who work there who don't understand why it's important to. They think the work is enough. The work speaks for itself when oftentimes it doesn't.
 
-[00:12:18] Adam:  
+[00:12:34] Adam:  
 Yeah,
 
-[00:12:18] Norm:  
+[00:12:35] Norm:  
 And many of them don't even realize that. I mean, there are parts that do, but that the misunderstanding there’s a whole like if you can let it get out of hand. I mean, if you search LHC and CERN in YouTube or even in Google, you know, a significant portion of the results are conspiracy theorists. Like
 
 [00:12:52] Will:  

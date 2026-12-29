@@ -29,13 +29,13 @@ Somewhere there's someone who's like, "Ah, freaking finally."
 Yeah.
 
 [00:00:18] Norm:  
-And then some people are gonna they already have skipped ahead.
+And then some people are gonna - they already have skipped ahead.
 
 [00:00:21] Adam:  
 Right.
 
 [00:00:21] Norm:  
-Like, what, they're in the middle of the conversation already.
+Like, "What? They're in the middle of the conversation already?"
 
 [00:00:23] Will:  
 Well, so now

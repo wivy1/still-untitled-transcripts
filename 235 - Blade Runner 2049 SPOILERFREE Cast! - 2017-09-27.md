@@ -493,10 +493,10 @@ Oh, lovely, great.
 [00:23:57] Adam:  
 So Blade Runner 2049. All right,
 
-[00:23:57] Mark:  
+[00:24:01] Mark:  
 Okay,
 
-[00:23:57] Adam:  
+[00:24:01] Adam:  
 It's.
 
 [00:24:02] Mark:  

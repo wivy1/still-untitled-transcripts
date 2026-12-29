@@ -881,7 +881,7 @@ Yeah.
 I'm sorry. Go on.
 
 [00:26:52] Norm:  
-No, no. Going back, I want to say also, I'd be remiss in the first five episodes not to talk about Paul Reiser and Sean Astin, who I didn't even know were in the show. Right. And when they appeared on screen,
+No, no. Going back, I just wanted to say also, I'd be remiss in the first five episodes not to talk about Paul Reiser and Sean Astin, who I didn't even know were in the show. Right. And when they appeared on screen,
 
 [00:27:04] Tom Spina:  
 Wow,
