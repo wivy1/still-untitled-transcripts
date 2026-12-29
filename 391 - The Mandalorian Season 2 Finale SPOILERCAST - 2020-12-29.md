@@ -419,10 +419,7 @@ And potentially come back in. And so, it totally paid off.
 I mean, after that, they were just making money rain on the screen with what they were showing. I think it's very expensive looking.
 
 [00:20:17] Norm:  
-Nice.
-
-[00:20:17] Norm:  
-It's nice, expensive episode.
+Nice. It's nice, expensive episode.
 
 [00:20:18] Adam:  
 I was imagining people on set going, " Get me another panel for this hallway. We've already shot 48 times today, and I need it to look like a new hallway."

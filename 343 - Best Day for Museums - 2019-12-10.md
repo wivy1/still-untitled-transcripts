@@ -470,10 +470,7 @@ So they did all those big exteriors over there.
 Okay,
 
 [00:10:42] Adam:  
-Yeah, and like 22 days of filming or something.
-
-[00:10:42] Adam:  
-It was like a five, $4.5 million movie.
+Yeah, and like 22 days of filming or something. It was like a five, $4.5 million movie.
 
 [00:10:47] Will:  
 Yeah. That's amazing!

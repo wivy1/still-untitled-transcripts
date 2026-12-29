@@ -1787,7 +1787,7 @@ Hughie.
 Hughie. Yeah.
 
 [00:41:03] Norm:  
-Yeah. Who in the comic books was drawn to look like Simon Pegg, and which is why Simon Pegg is in the. The show as his
+Yeah. Who in the comic books was drawn to look like Simon Pegg, and which is why Simon Pegg is in the show as his
 
 [00:41:08] Adam:  
 Father, Oh, I didn't realize that. Nice. Yes, and how wonderful is it to see Karl Urban getting such a meaty, fat, delightful role to sink his teeth into.

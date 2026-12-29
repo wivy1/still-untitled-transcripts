@@ -1094,7 +1094,7 @@ From people that we have covered on the past, Norm. I know you talked to Zach fr
 Oh my gosh.
 
 [00:30:14] Will:  
-You put you screw belts into the edges, and it'll track back and forth. And you can you can use it to make a huge giant router table that you can then use to break down a sheet of plywood. Wow, it is incredible. It's a little bit expensive. I think it's $3,000 or $4,000. But
+You put you screw belts into the edges, and it'll track back and forth. And you can use it to make a huge giant router table that you can then use to break down a sheet of plywood. Wow, it is incredible. It's a little bit expensive. I think it's $3,000 or $4,000. But
 
 [00:30:28] Adam:  
 We have to look into that.

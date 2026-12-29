@@ -338,7 +338,7 @@ Yeah. She
 [unclear: is nice / from PS9].
 
 [00:09:02] John Scalzi:  
-Yes, and. And we met, and it was just so great to meet her, and she knew my stuff, and I knew her stuff, and we're like, okay, for the first 20 minutes, wee at each other, and then we could like calm down and be like normal human beings. But you do, you have that you have that thing where you know someone you admire, like I had someone who was on Serenity come up and ask me to sign my book for them, and I was just like, oh, okay,
+Yes, and. And we met, and it was just so great to meet her, and she knew my stuff, and I knew her stuff, and we're like, okay, for the first 20 minutes, wee at each other, and then we could like calm down and be like normal human beings. But you do, you have that thing where you know someone you admire, like I had someone who was on Serenity come up and ask me to sign my book for them, and I was just like, oh, okay,
 
 [00:09:29] Adam:  
 Yeah,

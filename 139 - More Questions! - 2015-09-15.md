@@ -905,7 +905,7 @@ Yeah. Oh, she was wonderful.
 I think the acting that she did in Mad Men was actually some of the best acting on television that year. She not, I mean, her characterization was wonderful, but also her characterization of not only the person she was playing, but of the time. I think she was one of the most period actors on the show that season, and just in the way she moved, felt like it was 30, 40, 50 years old.
 
 [00:26:07] Will:  
-Yeah, I absolutely agree. Yeah, I like. She was. She was. My favorite sad character on that season of the show.
+Yeah, I absolutely agree. Yeah, I like. She was my favorite sad character on that season of the show.
 
 [00:26:13] Adam:  
 Yeah, that's the girl from Freaks and Geeks.

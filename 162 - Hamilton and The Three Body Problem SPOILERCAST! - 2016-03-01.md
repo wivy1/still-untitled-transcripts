@@ -245,7 +245,7 @@ Oh wow, I didn't know about that.
 And it's a great, like everything. Like he is the Superman, and everything. It's a great science fiction story told in the superhero context. This is that for contact, the Carl Sagan story. Contact instead of the first person hearing extraterrestrials and interacting with them being Jodie Foster and Little Ellie, what if it was someone, a woman who grew up in the Cultural Revolution and had a unique perspective that way, and that changes, of course, the history of man.
 
 [00:10:32] Adam:  
-Absolutely, and the book, the book does a couple of things I really, really enjoyed. Again, I won't get too spoilery here until
+Absolutely, and the book does a couple of things I really, really enjoyed. Again, I won't get too spoilery here until
 
 [00:10:39] Will:  
 We're probably close to time.

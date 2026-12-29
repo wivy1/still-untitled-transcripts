@@ -1385,7 +1385,7 @@ Yeah, you have this confluence of incredible incredible content that gets made b
 Well, people are getting money to do wild, crazy, never before tried stuff, and it just, so much of it lands.
 
 [00:33:09] Adam:  
-ILM uses one of the very first motion control cameras, and like the Wright brothers, like within. An instant, the entire industry has grabbed all this and run with it in every possible direction. It's super exciting
+ILM uses one of the very first motion control cameras, and like the Wright brothers, like within an instant, the entire industry has grabbed all this and run with it in every possible direction. It's super exciting
 
 [00:33:22] Norm:  
 Innovation in filmmaking. Oh my god! That that Titanic story. Well, who is it that tweeted out that they reversed the shot?
