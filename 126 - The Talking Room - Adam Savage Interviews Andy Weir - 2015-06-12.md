@@ -467,7 +467,7 @@ Dickens, yeah, it was all about the serials, and the Sherlock Holmes,
 Yeah,
 
 [00:18:44] Andy Weir:  
-Stories. Conan Doyle. So anyway, a few years back, I wrote a short story called "The Egg," which was really popular, like millions and millions of page views, and people post the entire content. It's 1,000 words long. It's like a page and a half, but people really liked it. It's a good digestible story for the internet era. It's something you can read in five minutes and be done with, and people liked it. So that brought a lot of readers to my site. Anyway, The Martian was just one of the things I wrote. It was just like, okay, I'm going to write a serial about a guy trapped on Mars. If you think about it, is kind of a 1950s serial.
+Stories. Conan Doyle. So anyway, a few years back, I wrote a short story called "The Egg," which was really popular, like millions and millions of page views, and people post the entire content. It's 1,000 words long. It's like a page and a half, but people really liked it. It's a good digestible story for the internet era. It's something you can read in five minutes and be done with, and people liked it. So that brought a lot of readers to my site. Anyway, The Martian was just one of the things I wrote. It was just like, okay, I'm going to write a serial about a guy trapped on Mars. If you think about it, it is kind of a 1950s serial.
 
 [00:19:21] Adam:  
 Oh no, it's and it's relentless. Like each thing, you're like, oh, oh my god, this poor guy. So, did you put up a few - a chapter at a time?
