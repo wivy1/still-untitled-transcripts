@@ -934,7 +934,7 @@ It's interesting because the universe, when it's not under control of the narrat
 [00:24:17] Unknown speaker:  
 Right.
 
-[00:24:17] Will:  
+[00:24:21] Will:  
 force of the story that the characters discover, is that it's otherwise a logically consistent universe where things behave as they should and work as you would expect.
 
 [00:24:30] Adam:  

@@ -226,10 +226,10 @@ Yes.
 [00:03:37] Norm:  
 Alamo Drafthouse, which is new, the new one, the new mission, opened in San Francisco last December, based in Austin, Texas. They have a whole chain of them.
 
-[00:03:37] Will:  
+[00:03:45] Will:  
 Yeah.
 
-[00:03:37] Norm:  
+[00:03:46] Norm:  
 And they're notable for several reasons.
 
 [00:03:47] Will:  

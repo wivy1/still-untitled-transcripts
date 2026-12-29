@@ -358,7 +358,7 @@ Of Reamde, Reamde was present day, right?
 [00:09:30] Adam:  
 Reamde is absolutely present day. So this is 25 years from there, from now, and he is positing a very interesting and what a deeply feels like a deeply realistic future. Where facts are something you choose based on your tribe.
 
-[00:09:45] Will:  
+[00:09:49] Will:  
 Oh, I don't want.
 
 [00:09:50] Norm:  
@@ -784,7 +784,7 @@ And that 's why the cream of the crop is that good.
 [00:22:18] Will:  
 Well, and it's also possible that his process changed from the time he made Spartacus to the time he made Eyes Wide Shut, because that was what 35, 40 years.
 
-[00:22:18] Adam:  
+[00:22:25] Adam:  
 By all means.
 
 [00:22:26] Norm:  

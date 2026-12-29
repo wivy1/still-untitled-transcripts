@@ -1051,10 +1051,10 @@ All of those beats, all those beats were clearly. I think sometimes we get like 
 [00:29:17] Will:  
 It's really easy to do some gotchas and pull the pull you know say oh no you know make miracles happen from nothing.
 
-[00:29:17] Adam:  
+[00:29:27] Adam:  
 Right.
 
-[00:29:17] Will:  
+[00:29:27] Will:  
 It's much much harder to make a believable miracle happen, and that's what this movie does. Now, the one thing I thought was completely okay.
 
 [00:29:34] Norm:  

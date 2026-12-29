@@ -769,7 +769,7 @@ And we're going to have to get you back on. We were going to have you on the pod
 [00:22:24] Norm:  
 Right, right, right.
 
-[00:22:24] Adam:  
+[00:22:31] Adam:  
 We'll have to do that again.
 
 [00:22:32] Norm:  
