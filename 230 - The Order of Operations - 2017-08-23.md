@@ -554,7 +554,7 @@ So for a Netflix original series where they dump it all at once, there's not rea
 Hmm, yeah.
 
 [00:19:05] Adam:  
-I watched. Ozark, the first episode of Ozark.
+I watched Ozark, the first episode of Ozark.
 
 [00:19:08] Norm:  
 Ah, I've heard good things about this.
@@ -680,7 +680,7 @@ Wow.
 Yeah, they just had artsy artsy scenes in that film. You know, when they did the Redux of Apocalypse Now, I thought, how in the world can they make an old film look this good? But the smoke that they, the color of the smoke that they made from - I don't know how they could recreate that from the negatives. But wow, does that film look good now?
 
 [00:21:55] Adam:  
-The new master is we watched not the Redux but the color of what we were watching was incredible.
+The new master is - we watched not the Redux but the color of what we were watching was incredible.
 
 [00:22:01] Norm:  
 Okay.

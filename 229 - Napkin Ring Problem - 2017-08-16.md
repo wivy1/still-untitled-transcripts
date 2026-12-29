@@ -410,7 +410,7 @@ In San Francisco, and
 Well, Space Fest was last weekend up in Napa. Okay, so Al Worden, who visited the shop here earlier this year, and our friend Ryan Nagata was up there showing off some stuff. That was really cool. But the Thursday before Space Fest,
 
 [00:11:36] Norm:  
-The Exploratorium did one of their after dark events, and it was all space themed. And you brought spacesuits among other types of suits to have on display that evening. But want to give people who even weren't who even were there what they didn't see, which is that you spent the Two days before that, rebuilding stands for your spacesuits.
+The Exploratorium did one of their after dark events, and it was all space themed. And you brought spacesuits among other types of suits to have on display that evening. But want to give people who even weren't - who even were there what they didn't see, which is that you spent the Two days before that, rebuilding stands for your spacesuits.
 
 [00:11:56] Adam:  
 I spent more than two days before that. But when you collect costumes and you want to display them, you want to display them in ways that feel right, that look good, and that is a thorny and complicated issue.

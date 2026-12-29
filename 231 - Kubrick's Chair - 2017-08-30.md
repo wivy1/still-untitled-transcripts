@@ -386,7 +386,7 @@ Oh my God, that movie's so good.
 How good is that movie? How much does that movie love you?
 
 [00:09:51] Will:  
-I. I went into that movie, so I like I listened to their Kumail and Emily's podcast for years, right?
+I. I went into that movie, so I like I listened to their - Kumail and Emily's podcast for years, right?
 
 [00:09:51] Adam:  
 Oh, okay.

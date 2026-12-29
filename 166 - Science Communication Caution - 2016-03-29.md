@@ -443,7 +443,7 @@ Think you want. Now, here is the problem I have with that: is on Netflix, it doe
 They're bad.
 
 [00:09:14] Norm:  
-The problem, Adam, Is choice? Yeah,
+The problem, Adam, is choice. Yeah,
 
 [00:09:16] Adam:  
 I want more choice.

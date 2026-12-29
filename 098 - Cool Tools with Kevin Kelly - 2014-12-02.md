@@ -419,7 +419,7 @@ And depth too.
 Yeah,
 
 [00:18:47] Kevin:  
-And so this is like if you're building anything that's small and you want to measure it. A tape measure is not going to work. You use a digital caliper.
+And so this is like if you're building anything that's small and you want to measure it, a tape measure is not going to work. You use a digital caliper.
 
 [00:18:57] Will:  
 Or even if you want to know how thick a picture frame is going to be off the wall or something like that, it's they're great for that.

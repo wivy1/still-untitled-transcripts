@@ -674,7 +674,7 @@ And if you can't, I mean, it might go to your city sometime in the future becaus
 Yeah, we did some wonderful talking to Tim Heptner, the original curator and tour manager of the show, and but so.
 
 [00:19:41] Norm:  
-Yes. Why this build is complicated, and we can compare to? Do you remember for people who've watched Still Untitled watch our videos a long time, there have been builds that you've done, Adam. When we come into the cave, like I remember, Patton Oswalt's docked octopus.
+Yes. Why this build is complicated, and we can compare to? Do you remember for people who've watched Still Untitled watch our videos a long time, there have been builds that you've done, Adam. When we come into the cave, like I remember, Patton Oswalt's Doc Octopus.
 
 [00:19:56] Adam:  
 Yes.

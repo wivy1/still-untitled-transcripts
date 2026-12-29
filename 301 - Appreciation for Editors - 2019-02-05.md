@@ -563,13 +563,13 @@ No, no, no.
 No, final.
 
 [00:20:20] Will:  
-It's the cutting edge.
+It's The Cutting Edge.
 
 [00:20:21] Norm:  
 Cutting edge. There you go. Yes. Thank you.
 
 [00:20:23] Adam:  
-I like the way you guys workshop that between the two brains..
+I like the way you guys workshop that between the two brains.
 
 [00:20:25] Norm:  
 Yes.
@@ -740,7 +740,7 @@ And your shot choices and stuff like that. It's incredible.
 It really is.
 
 [00:27:31] Norm:  
-I’ll give a recommendation. There's a great editing blog called Art of the Cut, and the guy who runs it has great access to a lot of big editors. He actually compiled all these interviews into a book that you can find on Amazon. I think also called Art of the Cut, Things like I learned that when Steven Spielberg was directing The Post, he was doing The Post and Ready Player One at the same time, editing both on the same editing team, which is great for them because totally they get to take a step back.
+I’ll give a recommendation. There's a great editing blog called Art of the Cut, and the guy who runs it has great access to a lot of big editors. He actually compiled all these interviews into a book that you can find on Amazon. I think also called Art of the Cut. Things like I learned that when Steven Spielberg was directing The Post, he was doing The Post and Ready Player One at the same time, editing both on the same editing team, which is great for them because totally they get to take a step back.
 
 [00:27:59] Adam:  
 Oh wow!
@@ -776,7 +776,7 @@ Yeah.
 When the hell is someone gonna go on the record in this story?
 
 [00:28:28] Will:  
-Okay, so the documentary, the editing documentary is cutting edge. Anything else?
+Okay, so the documentary, the editing documentary is Cutting Edge. Anything else?
 
 [00:28:35] Adam:  
 Has Tony Zhou ever done a thing on editing? He must have done a thing on editing in Every Frame a Painting. I’m just not calling [unclear: one / the one / anyone] up to my head.
