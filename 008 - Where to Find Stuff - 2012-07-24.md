@@ -332,7 +332,7 @@ Oh, okay.
 But nobody really. There are some commercial vacuum formers out there. They're usually for making things like blister pack, in which they're gargantuan and they cost thousands of dollars.
 
 [00:11:55] Will:  
-I mean, when we were at Tippett Studios. We he showed us his vacuum formers, and literally, it was a like a shipping crate with a heater in the bottom and a vacuum and like I would have never known what it was if he hadn't said, " Hey, yeah, here's where we do this."
+I mean, when we were at Tippett Studios, he showed us his vacuum formers, and literally, it was a like a shipping crate with a heater in the bottom and a vacuum and like I would have never known what it was if he hadn't said, " Hey, yeah, here's where we do this."
 
 [00:12:07] Adam:  
 Exactly, and it's a it's so important for them. They do animatronics with it.

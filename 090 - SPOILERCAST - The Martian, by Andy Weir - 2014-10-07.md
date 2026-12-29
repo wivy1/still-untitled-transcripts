@@ -971,7 +971,7 @@ To use the currently returning crew’s acceleration speed to do a gravity assis
 Because they don't have to stop and start again.
 
 [00:25:16] Adam:  
-But there's a bit of a mutiny, and the mutiny is announced by the Hermes three, Ares three, the Hermes ship or the Ares three crew, sending a missive to NASA saying, " Rich Parnell is a steely-eyed rocket man." Well, that's the point at which I got a little teary. I was like, "
+But there's a bit of a mutiny, and the mutiny is announced by the Hermes three, Ares three, the Hermes ship or the Ares three crew, sending a missive to NASA saying, " Rich Purnell is a steely-eyed rocket man." Well, that's the point at which I got a little teary. I was like, "
 
 [00:25:37] Will:  
 That's awesome." Well, and then there's a moment. There's a moment as the Hermes is coming into Earth where.

@@ -173,13 +173,13 @@ Have you seen?
 I have them through the house.
 
 [00:04:01] Adam:  
-Have you seen Eric Chang's son working with the Google?
+Have you seen Eric Cheng's son working with the Google?
 
 [00:04:05] Will:  
 Oh, I have a I have my own five year old. I've seen it.
 
 [00:04:07] Adam:  
-I it's there's this amazing video of Eric Chang's son using the Google whatever you call that thing
+I it's there's this amazing video of Eric Cheng's son using the Google whatever you call that thing
 
 [00:04:14] Will:  
 Google Home yeah

@@ -569,7 +569,7 @@ No, I'm sad that Boyhood did not win Best Director or Best Picture.
 I'm also sad that Michael Keaton didn't win for Best Actor.
 
 [00:13:35] Adam:  
-I remind me the field of Best Actors again.
+Remind me the field of Best Actors again.
 
 [00:13:38] Norm:  
 It was Michael the front runners is Benedict Cumberbatch

@@ -482,7 +482,7 @@ It’s like choosing children. Yeah, I mean, we all have a favorite child.
 I mean, Pulp Fiction list. Pulp Fiction sits at the top of you know within the top 10 20th century films as far as I'm concerned.
 
 [00:11:25] Will:  
-Absolutely, but for me, Kill Bill, it's one of those. If I'm flipping through the channels and I see Kill Bills on, that's three hours gone.
+Absolutely, but for me, Kill Bill, it's one of those. If I'm flipping through the channels and I see Kill Bill's on, that's three hours gone.
 
 [00:11:33] Adam:  
 Yeah,

@@ -632,7 +632,7 @@ You know,
 And then he did Fight Club, and everything was all right,
 
 [00:13:42] Adam:  
-Dude. I mean, look I'm a huge fan of Brad Pitts. I know a lot of people that have worked with him in LA over the years, and what I've heard from almost every one of them is, you may not love his acting in every film, but like Tom Cruise, you've rarely worked with anyone who busts their ass more to make a thing good. That he is a tremendous acting partner and super generous with his time and his energy, and I that that speaks a lot of good to a person for me,
+Dude. I mean, look I'm a huge fan of Brad Pitt's. I know a lot of people that have worked with him in LA over the years, and what I've heard from almost every one of them is, you may not love his acting in every film, but like Tom Cruise, you've rarely worked with anyone who busts their ass more to make a thing good. That he is a tremendous acting partner and super generous with his time and his energy, and I that that speaks a lot of good to a person for me,
 
 [00:14:11] Will:  
 Especially somebody who's been working for that long.
