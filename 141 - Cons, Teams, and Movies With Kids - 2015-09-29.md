@@ -884,7 +884,7 @@ Really
 Fantastic. Small they do it at the DNA Lounge in San Francisco. The L A. shows, the San Francisco shows.
 
 [00:25:53] Adam:  
-You let me know next time.
+Will you let me know next time?
 
 [00:25:54] Norm:  
 I will absolutely. There's audience interaction. They take someone from the audience to play Keanu.

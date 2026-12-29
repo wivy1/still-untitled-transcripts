@@ -1832,7 +1832,7 @@ The Jedi does wall run.
 Yeah. Yes. Yes. The other big panel was for The Mandalorian, the Star Wars TV show.
 
 [00:35:06] Will:  
-No, that's actually Boba Fett helmet. He is a Mandalorian, but he's not the Mandalorian.
+No, that's actually Boba Fett's helmet. He is a Mandalorian, but he's not the Mandalorian.
 
 [00:35:10] Norm:  
 The Mandalorian. This is produced by Jon Favreau. They showed a behind-the-scenes montage as well as a scene from the show,

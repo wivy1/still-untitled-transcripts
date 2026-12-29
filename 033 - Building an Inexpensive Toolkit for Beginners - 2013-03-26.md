@@ -395,7 +395,7 @@ Yeah, which is
 The awesome part about the whole thing.
 
 [00:10:21] Adam:  
-But again, that's not the $200 starter kit. That's something to move up to. Now you're also going to need, in addition to the pair of dikes, those won't cut really hard things.
+But again, that's not the $200 starter kit. That's something to move up to. Now you're also going to need, in addition to the pair of dikes - those won't cut really hard things.
 
 [00:10:31] Will:  
 Yeah, you should only use those for copper wire, maybe maybe aluminum,

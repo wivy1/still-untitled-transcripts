@@ -20,7 +20,7 @@ Greg Broadmore. Welcome.
 Thank you.
 
 [00:00:48] Adam:  
-Have we cheers? Have we had you on the podcast before?
+Have we—cheers—have we had you on the podcast before?
 
 [00:00:50] Greg:  
 No.

@@ -578,7 +578,7 @@ Chamber pots.
 Right.
 
 [00:21:02] Adam:  
-At the same time I was just in Utah, and I spent a lot of time driving through locations for through Utah to get to locations, and you see the same thing wherever you go in the United States, which is strip malls everywhere.
+At the same time I was just in Utah, and I spent a lot of time driving through locations for - through Utah to get to locations, and you see the same thing wherever you go in the United States, which is strip malls everywhere.
 
 [00:21:15] Will:  
 Yeah.

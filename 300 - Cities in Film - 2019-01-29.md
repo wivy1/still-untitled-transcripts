@@ -913,10 +913,10 @@ I didn't know about.
 [00:31:26] Norm:  
 I think I've seen like from like the trailers of like kind of teaser trailers of that.
 
-[00:31:26] Adam:  
+[00:31:32] Adam:  
 Yeah.
 
-[00:31:26] Norm:  
+[00:31:32] Norm:  
 In China, but it's it's not, it's not like
 
 [00:31:35] Adam:  
