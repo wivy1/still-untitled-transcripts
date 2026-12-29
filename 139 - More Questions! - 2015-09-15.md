@@ -524,7 +524,7 @@ Because he also has one of the loveliest voices in literature.
 Oh yeah.
 
 [00:17:45] Adam:  
-What I mean is, we Rothfuss is a friend of w00tstock, and he was at Comic Con this year, and I walked up to the backstage while he was on stage, and I had forgotten it was him that was up, and I was like, who has this beautiful voice?
+What I mean is, Rothfuss is a friend of w00tstock, and he was at Comic Con this year, and I walked up to the backstage while he was on stage, and I had forgotten it was him that was up, and I was like, who has this beautiful voice?
 
 [00:18:01] Will:  
 Kind of a deep, rumbly.

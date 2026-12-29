@@ -1262,7 +1262,7 @@ Shout out
 Some of them. Amazing. I'm very excited. Very excited about the new Star Wars film.
 
 [00:35:07] Will:  
-George Lucas is, seems real apathetic about it, so I think that's a good sign for everybody.
+George Lucas seems real apathetic about it, so I think that's a good sign for everybody.
 
 [00:35:11] Adam:  
 Uh, well,
