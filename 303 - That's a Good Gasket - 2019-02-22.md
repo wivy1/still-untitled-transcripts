@@ -482,7 +482,7 @@ I a few years ago for Sketchfest, I had Janet would will occasionally on Sketchf
 Oh God!
 
 [00:13:40] Adam:  
-And I got a couple of laughs, and I also told a couple of real stinkers. I came off stage, and Margaret Cho was standing there, and she was like. That was all right. She was being encouraging. She was being very sweet and encouraging to this ridiculous newbie.
+And I got a couple of laughs, and I also told a couple of real stinkers. I came off stage, and Margaret Cho was standing there, and she was like, "That was all right." She was being encouraging. She was being very sweet and encouraging to this ridiculous newbie.
 
 [00:14:01] Will:  
 I mean, like you have to imagine everybody, everybody. Like when you watch Comedians in Cars Getting Coffee, or I can't remember the name of the documentary on HBO with Jerry Seinfeld and Chris Rock, and

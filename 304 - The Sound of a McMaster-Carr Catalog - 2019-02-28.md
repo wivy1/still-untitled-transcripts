@@ -404,10 +404,10 @@ Yeah, it's yeah. That's always been a weird section.
 We almost didn't have what cinematography, editing. Yeah,
 
 [00:14:16] Adam:  
-Right. Ah, I loved watching all the filmmakers. Like Guillermo was like, " These arts are cinema itself.
+Right. Ah, I loved watching all the filmmakers. Like Guillermo was like, "These arts are cinema itself."
 
 [00:14:24] Joey:  
-This is he said. This is unique to cinema. Like this is not coming from theater, coming from anything else."
+"This is," he said, "this is unique to cinema. Like this is not coming from theater, coming from anything else."
 
 [00:14:31] Norm:  
 And he was there to present because he, the winners of the previous years present for the categories they won in the major ones. So he presented for best director, and he said he was sick, but he made it anyway because he wouldn't want to miss it. And of course, his good friend Cuarón won for best director, so he's able to give that

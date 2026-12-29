@@ -1019,7 +1019,7 @@ That were there?
 That's cool.
 
 [00:23:53] Norm:  
-Also, in the cage where the van was, it says. Lang six one six and six one six is the Marvel universe that the comic books live in.
+Also, in the cage where the van was, it says, "Lang six one six," and six one six is the Marvel universe that the comic books live in.
 
 [00:24:02] Adam:  
 Oh, nice!
@@ -2162,7 +2162,7 @@ And there's a, they're so cute. There's this wonderful moment where Cap's like, 
 For, yeah.
 
 [00:49:18] Norm:  
-Who calls him Cap? He goes. That's what we call him. And she does it, and they look at each other and like, "Oh, we're doing it now."
+Who calls him Cap? He goes, "That's what we call him." And she does it, and they look at each other and like, "Oh, we're doing it now."
 
 [00:49:24] Will:  
 Yeah,
