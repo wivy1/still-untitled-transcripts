@@ -368,13 +368,13 @@ We talked about the fact that I so we covered this, but just to reiterate, I so 
 It's a casually diverse show.
 
 [00:13:01] Adam:  
-It's that's a great way to put it.
+That's a great way to put it.
 
 [00:13:03] Rebecca:  
-Yeah, you just it's not forced; it just happens, and it's brilliant.
+Yeah, it's not forced; it just happens, and it's brilliant.
 
 [00:13:07] Norm:  
-The show's been out for a while. It's on Netflix as part of Marvel's. They're superhero shows like Daredevil, Jessica Jones. Luke Cage is the one coming up next. We can't recommend it enough.
+The show's been out for a while. It's on Netflix as part of Marvel's - their superhero shows like Daredevil, Jessica Jones. Luke Cage is the one coming up next. We can't recommend it enough.
 
 [00:13:16] Adam:  
 And Patsy Trish is also Hellcat. [unclear: We'll also add Hellcat / Will also is a great Hellcat].

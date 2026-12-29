@@ -188,7 +188,7 @@ What? No,
 I did not see it. I did not see it live.
 
 [00:04:48] Will:  
-Before we go to this, I want to shout. Shout out to Phil Plait because when some weird shit happens in the sky, the place you should go is the Bad Astronomer blog because Phil is probably already on it and has explained it. And if he hasn't yet, then it's something really cool.
+Before we go to this, I want to shout out to Phil Plait because when some weird shit happens in the sky, the place you should go is the Bad Astronomer blog because Phil is probably already on it and has explained it. And if he hasn't yet, then it's something really cool.
 
 [00:05:03] Adam:  
 Yeah, Phil. Phil is an amazing and wonderful man. He's a friend of Tested. He's a really good old friend of mine. He is a wonderful writer, blogger, internet celebrity, father, husband,

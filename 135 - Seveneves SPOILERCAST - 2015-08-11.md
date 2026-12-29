@@ -98,7 +98,7 @@ All media. So when he finally sat down to write it, this is from what I understa
 It's really evident immediately.
 
 [00:04:05] Adam:  
-Yeah, it is a very ah, it lit up the same parts of my brain that the Martian did.
+Yeah, it lit up the same parts of my brain that the Martian did.
 
 [00:04:14] Will:  
 You mean the movie that's about the square thing going into the round hole in Apollo 13, stretched out over an entire book?
