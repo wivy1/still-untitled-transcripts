@@ -266,12 +266,12 @@ Yeah. Maybe I will.
 What else is new, Adam?
 
 [00:10:49] Adam:  
-Well, speaking of autographs, we had quite a renowned guest in the shop yesterday, and I tweeted about it, and he Instagrammed about it. We had Jack White of the White Stripes fame maker extraordinaire an upholsterer, and all-around maker enthusiast and a wonderful patron of design.
+Well, speaking of autographs, we had quite a renowned guest in the shop yesterday, and I tweeted about it, and he Instagrammed about it. We had Jack White of the White Stripes fame, maker extraordinaire, an upholsterer, and all-around maker enthusiast and a wonderful patron of design.
 
 [00:11:09] Kayte Sabicer:  
 Yes,
 
-[00:11:09] Adam:  
+[00:11:10] Adam:  
 He has a beautiful Third Man Records in Nashville and in Detroit. He's working on another space in another city. We were talking about yesterday, but he came by with a couple of his crew and hung out with us for a couple hours.
 
 [00:11:22] Kayte Sabicer:  

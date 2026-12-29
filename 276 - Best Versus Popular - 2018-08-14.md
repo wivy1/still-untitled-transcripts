@@ -380,7 +380,7 @@ I've been going back and watching something which I had watched part of the pilo
 Oh, that
 
 [00:10:57] Adam:  
-I had never watched, and.
+I had never watched, and...
 
 [00:10:57] Norm:  
 It's so great. Are you in the middle of the first season?

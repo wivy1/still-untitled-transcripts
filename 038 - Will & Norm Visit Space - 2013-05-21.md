@@ -1157,7 +1157,7 @@ Yeah.
 Twinkies?
 
 [00:26:18] Will:  
-I don't think they actually had Twinkies in space. The thing that we learned was that the thing that they get most excited about is fresh food. So when resupply missions come, the, the, like the Progress or the Dragon, space-SpaceX Dragon, or, or whatever, they'll load a relatively small amount, like one basically bag worth seven or eight kilos of apples and oranges and maybe, maybe sometimes like blueberries and stuff like that.
+I don't think they actually had Twinkies in space. The thing that we learned was that the thing that they get most excited about is fresh food. So when resupply missions come, like the Progress or the Dragon, SpaceX Dragon, or whatever, they'll load a relatively small amount, like one basically bag worth seven or eight kilos of apples and oranges and maybe, maybe sometimes like blueberries and stuff like that.
 
 [00:26:45] Adam:  
 They just go nuts for it.

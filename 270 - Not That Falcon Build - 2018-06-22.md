@@ -635,12 +635,12 @@ I had never heard of this before. This is amazing.
 No, it's really feel good all the way down.
 
 [00:16:12] Will:  
-Oh, that's like I, you see little kids looking at cosplay and engaging in cosplay at Maker Faire at Comic Con wherever it is, and it's such it's like my daughter went to we went to the Incredibles. My daughter put on we made a Violet costume for her,
+Oh, that's like I, you see little kids looking at cosplay and engaging in cosplay at Maker Faire at Comic Con wherever it is, and it's such it's like my daughter went to we went to the Incredibles this week. My daughter put on, we made a Violet costume for her,
 
-[00:16:12] Adam:  
+[00:16:25] Adam:  
 Yeah,
 
-[00:16:12] Will:  
+[00:16:26] Will:  
 Because she wanted to dress up like an Incredible.
 
 [00:16:28] Adam:  

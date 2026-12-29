@@ -974,7 +974,7 @@ And like when you watch the Bake Off, and somebody gets frustrated and chucks th
 Yeah.
 
 [00:32:38] Will:  
-Because if you'd brought us like just the failed components, we could have at least judged the cake and the you know and the components, if not the full assembly and the you know and it they're there to lift people up. I mean, the anecdote that everybody always shares is the when the host when somebody was crying, the host would come by and stand and drop horrific obscenities so that the footage was unusable.
+"Because if you'd brought us like just the failed components, we could have at least judged the cake and the components, if not the full assembly." They're there to lift people up. I mean, the anecdote that everybody always shares is the when the host when somebody was crying, the host would come by and stand and drop horrific obscenities so that the footage was unusable.
 
 [00:32:58] Unknown speaker (Will then Adam then Kayte or Adam then Kayte):  
 [unclear: Yeah. Yeah. And I did that. Sweetest thing / Yeah. This is the sweetest thing].

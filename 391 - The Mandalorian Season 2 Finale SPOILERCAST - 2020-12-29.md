@@ -116,7 +116,7 @@ It looked no, it looked huge, and I kept on. Everyone always asks you both and m
 Right?
 
 [00:04:56] Adam:  
-And what I see in the filmmaking is none of that. Like their master shots feel as giant as any big screen 70 millimeter master shot. Their that framing that they're able to do and the way they're able to integrate the volume and fully CG composite shots blows my mind.
+And what I see in the filmmaking is none of that. Like their master shots feel as giant as any big screen 70 millimeter master shot. That framing that they're able to do and the way they're able to integrate the volume and fully CG composite shots blows my mind.
 
 [00:05:15] Joey:  
 I mean, I think last time we. Sorry, what did I [unclear]?

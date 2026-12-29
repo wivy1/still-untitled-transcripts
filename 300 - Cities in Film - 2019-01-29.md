@@ -863,7 +863,7 @@ But I, I speaking back to the space program, I agree that it's sad that First Ma
 I haven't seen it yet.
 
 [00:29:41] Adam:  
-Really uniquely different film than the right stuff or Apollo 13. It's a much more internal film, and it deals much more with the emotional aspects of the partnership between Neil and his wife, who's an amazing character played by Claire Foy, and also it's the one film that kind of. That really communicates how rickety, a lot of the stuff they were doing was. You know how tiny those capsules were, and how how touch and go it was.
+Really uniquely different film than The Right Stuff or Apollo 13. It's a much more internal film, and it deals much more with the emotional aspects of the partnership between Neil and his wife, who's an amazing character played by Claire Foy, and also it's the one film that kind of, that really communicates how rickety, a lot of the stuff they were doing was. You know how tiny those capsules were, and how how touch and go it was.
 
 [00:30:10] Norm:  
 I think Hollywood Reporter just did a small video story on Ryan Nagata's costume.
