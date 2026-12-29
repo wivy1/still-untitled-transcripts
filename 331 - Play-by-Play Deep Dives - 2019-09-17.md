@@ -218,7 +218,7 @@ Yeah,
 It does take. You can get to like really competent and really good, and that takes effort. But then there's like a huge ramp after that,
 
 [00:04:40] Adam:  
-Right? I mean, there are basic strategies that are available to the novice that are effect that can be effective. Yeah, that might be the case.
+Right? I mean, there are basic strategies that are available to the novice that can be effective. Yeah, that might be the case.
 
 [00:04:50] Norm:  
 Because it's not like one of those like Go.

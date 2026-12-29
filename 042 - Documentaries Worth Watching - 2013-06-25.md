@@ -293,7 +293,13 @@ It's in there. Oh, we can - it's just, it's like a Lucite box with a toothpick, 
 Of course.
 
 [00:05:06] Adam:  
-But the other one is, is that on Episode I, so many models, so many beautiful, beautiful models. Those Federation trade ships, the globes, those were like seven feet across. They were -
+But the other one is, is that on Episode I,
+
+[00:05:09] Will:  
+Cobra.
+
+[00:05:10] Adam:  
+So many models, so many beautiful, beautiful models. Those Federation trade ships, the globes, those were like seven feet across. They were -
 
 [00:05:18] Will:  
 Wait, those weren't CG too?

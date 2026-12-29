@@ -896,7 +896,7 @@ I think it would be like a movie, you know, a three movie. But even as a movie, 
 Well, they even changed the. I mean, you have to, but that third book wouldn't have worked if he hadn't earned it with the first two parts. That's the thing. So like I don't know. I would love to see more of the world of Seveneves. I
 
 [00:26:51] Adam:  
-I would love to see. I'd love to see it as a TV series. I'd love to see it as a game. I recognize that it was stylistically radically different. I was I wanted to know more about the art, like I've often said, that theater is the first art form that will survive an apocalypse. That will will come back after an apocalypse.
+I would love to see. I'd love to see it as a TV series. I'd love to see it as a game. I recognize that it was stylistically radically different. I wanted to know more about the art. Like I've often said, that theater is the first art form that will survive an apocalypse, that will come back after an apocalypse.
 
 [00:27:10] Will:  
 You've seen the Postman.

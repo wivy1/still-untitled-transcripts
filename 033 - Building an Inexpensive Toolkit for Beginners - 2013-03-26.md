@@ -869,7 +869,7 @@ So I put together a lovely toolkit for her. What's hilarious is it's become the 
 Wrenches, stuff like that. Box wrenches, maybe.
 
 [00:26:23] Adam:  
-You know, a crescent wrench is going to be, again, for your starting out, your $200 budget. A crescent wrench is going to supply you with most of what you need. Investing in box-end wrenches later, that's an investment. You are going to want to, you know, even a small set of reasonable English and metric is going to run you $30 or $40. That's a real investment. But a two sizes of crescent wrench is going to supply you most of what you need. A small one like a little six inch and a large one like a nine inch.
+You know, a crescent wrench is going to be, again, for your starting out, your $200 budget. A crescent wrench is going to supply you with most of what you need. Investing in box-end wrenches later, that's an investment. You are going to want to, you know, even a small set of reasonable English and metric is going to run you $30 or $40. That's a real investment. But two sizes of crescent wrench is going to supply you most of what you need. A small one like a little six inch and a large one like a nine inch.
 
 [00:26:51] Will:  
 Yeah,

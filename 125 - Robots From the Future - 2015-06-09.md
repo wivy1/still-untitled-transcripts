@@ -29,13 +29,13 @@ I did.
 I don't think you knew it was out there.
 
 [00:00:53] Adam:  
-I didn't. Somehow, did it just show up on the internet this morning?
+I didn't somehow. Did it just show up on the internets this morning?
 
 [00:00:56] Norm:  
 Just three hours ago.
 
 [00:00:57] Adam:  
-All right. So I haven't been on the internet yet today.
+All right. So I haven't been on the internets yet today.
 
 [00:00:59] Will:  
 I woke up to a bunch of Twitter messages saying, "Hey, Will, Norm, Adam, have you guys seen this? It's really good." And it turns out

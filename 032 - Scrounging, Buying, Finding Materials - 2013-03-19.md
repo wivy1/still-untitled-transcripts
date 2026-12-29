@@ -317,7 +317,7 @@ But so now we're talking. We've been talking about stationary materials, like no
 Yes.
 
 [00:08:17] Adam:  
-Here, let's talk about moving materials because if what you want is wiring relays, and motors and stuff like that, the pick-and-pull auto yard.
+Here, let's talk about moving materials because if what you want is wiring, relays, and motors and stuff like that, the pick-and-pull auto yard.
 
 [00:08:28] Will:  
 Oh, like go to the junkyard.

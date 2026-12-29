@@ -458,7 +458,7 @@ Everyone is amazing, and I learned like every single day was like learning. It w
 Like a fire hose.
 
 [00:23:37] Jen Schachter:  
-Yeah, yeah. But it was a blast. So this is kind of always what I've. Wanted to do so.
+Yeah, yeah. But it was a blast. So this is kind of always what I've wanted to do. So—
 
 [00:23:42] Norm:  
 I mean, it looked like so much different types of problem solving, but also different every week. Like you go from putting the arc reactor light in Iron Man and lights behind the panels of of that right there, right to pieces on the the Mad Max inspired cars, right, the targets and stuff like that. It's just the gamut of things to fabricate.

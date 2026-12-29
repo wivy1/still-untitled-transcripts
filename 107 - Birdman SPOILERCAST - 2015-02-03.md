@@ -725,7 +725,7 @@ I did. Yeah. Yeah. But I felt that that was emblematic of Iñárritu’s scripts
 I agree that the end, the last half hour, his character makes a leap in a way that does not that I didn't feel comfortable with.
 
 [00:18:45] Adam:  
-Well, so and how do I say this? The Aristotelian rules of drama require some sort of transformation, and what I love about great screenwriters like William Goldman and Bo Goldman and Shane Black is that they take their characters and paint them into a corner to a degree that you're like, "How the hell are they going to redeem themselves at the end of all this?" And then you get to watch as that happens, and that you know, the darker it gets, the more thrilling it's going to be. And this movie lacks that. His character is being painted into a corner the whole time, but the way he " quote unquote" gets out doesn't feel like like a any kind of rapprochement with life to me.
+Well, so and how do I say this? The Aristotelian rules of drama require some sort of transformation, and what I love about great screenwriters like William Goldman and Bo Goldman and Shane Black is that they take their characters and paint them into a corner to a degree that you're like, "How the hell are they going to redeem themselves at the end of all this?" And then you get to watch as that happens, and that you know, the darker it gets, the more thrilling it's going to be. And this movie lacks that. His character is being painted into a corner the whole time, but the way he " quote unquote" gets out doesn't feel like any kind of rapprochement with life to me.
 
 [00:19:29] Norm:  
 So there is climax, but no catharsis.
