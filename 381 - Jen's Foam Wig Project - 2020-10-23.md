@@ -197,7 +197,10 @@ Yeah, I feel like the vibe is just over layered decadent. I mean, that's what sh
 Well, I feel like you should walk the street with tons of tiny little pieces of cake, giving them out to people.
 
 [00:15:57] Jen:  
-Yeah, this was my baking.
+Yeah, this was my -
+
+[00:15:59] Unknown speaker:  
+Oh, there it is.
 
 [00:16:01] Norm:  
 A foam cake. Yes.

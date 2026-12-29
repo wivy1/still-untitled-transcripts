@@ -1219,7 +1219,7 @@ Well, yeah,
 [00:32:11] Norm:  
 That’s the reason to do it.
 
-[00:32:11] Adam:  
+[00:32:14] Adam:  
 Totally.
 
 [00:32:15] Will:  
