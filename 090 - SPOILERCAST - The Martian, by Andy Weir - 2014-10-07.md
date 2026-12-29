@@ -805,10 +805,10 @@ So the two pieces of technology, the water reclaimer and O2 generator, are those
 [00:20:56] Will:  
 Those are real things. The water reclaimer is on the ISS right now.
 
-[00:20:56] Adam:  
+[00:20:59] Adam:  
 Yeah.
 
-[00:20:56] Will:  
+[00:20:59] Will:  
 They drink their own pee every day.
 
 [00:21:01] Norm:  

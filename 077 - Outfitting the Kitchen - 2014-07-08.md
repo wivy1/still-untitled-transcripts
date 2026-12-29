@@ -533,7 +533,7 @@ That thing is amazing. Like your vegetable peeler should be as sharp as every kn
 Yeah.
 
 [00:16:54] Will:  
-It's just it's all they are.
+It's just, that's all they are.
 
 [00:16:55] Adam:  
 Yeah.

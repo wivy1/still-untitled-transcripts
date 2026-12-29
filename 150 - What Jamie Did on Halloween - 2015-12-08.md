@@ -1106,7 +1106,7 @@ I'll introduce you guys
 Totally
 
 [00:30:33] Norm:  
-Cool well we answered. Two to three questions. Wow, I think it's a good rate. I like. I mean, the quality of questions and
+Cool, well, we answered two to three questions. Wow, I think it's a good rate. I like. I mean, the quality of questions and
 
 [00:30:40] Adam:  
 The quality of questions is terrific. And yeah, these are involved answers. We yeah
