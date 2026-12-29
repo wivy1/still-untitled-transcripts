@@ -1214,7 +1214,7 @@ Every Single frame.
 On that note, anything else? Any other superlatives we want to throw out?
 
 [00:35:10] Norm:  
-No, we'd love to hear what you guys what your favorite piece of media were.
+No, we'd love to hear what you guys what your favorite pieces of media were.
 
 [00:35:14] Adam:  
 Absolutely, yeah. You guys know the stuff that we've been reading. If you have recommendations that you think that we would enjoy, I'd love to hear about them. I am always looking for new books. I am currently reading all the light you cannot see. I can't remember the name of the author. It's actually quite beautiful. I've got another couple of books in the hopper that I am hoping to dive into, and I am actually feeling the Jones to both reread some Murakami, and it might be time again to reread some Raymond Chandler, which I do about once a year.

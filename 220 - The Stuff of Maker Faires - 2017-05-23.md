@@ -689,7 +689,7 @@ Yeah, where can people find out more information if they're listening from the F
 Yeah, so you can catch us at makerfaireorlando dot com. If you want to look up the Maker Effect Foundation, we're at themakereffect dot org, and then we have a brand new space that we just started there, which is makerfx dot org.
 
 [00:27:12] Will:  
-I was going to say I tweeted last night some pictures of like my adventure at Maker Faire this weekend, and a lot of people responded with, " Oh my, I've got to come to San Francisco next year for this." And I said, " Well, actually, you should go to the Maker Faire website and look because there are dozens or hundreds of these around the world now.
+I was going to say I tweeted last night some pictures of like my adventure at Maker Faire this weekend, and a lot of people responded with, " Oh my, I've got to come to San Francisco next year for this." And I said, " Well, actually, you should go to the Maker Faire website and look because there are dozens or hundreds of these around the world now."
 
 [00:27:12] Ian:  
 Hundreds, yeah,
@@ -710,7 +710,7 @@ That's the sort of humorous part is there's this definition of mini Maker Faire,
 And it's not small, and it's not small in scope either. You're still also going to see mind blowing constructions that people made one of
 
 [00:27:53] Will:  
-Or that won't travel to the To New York or San Francisco, right?
+Or that won't travel to New York or San Francisco, right?
 
 [00:27:53] Adam:  
 Exactly.

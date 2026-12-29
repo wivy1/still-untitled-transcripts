@@ -1052,7 +1052,7 @@ Oh my! You jump right in the…
 Yes,
 
 [00:27:02] Adam:  
-Unbelievable, and we have this other one. Julia's been telling me I've got to watch the this dinner party one.
+Unbelievable, and we have this other one. Julia's been telling me I've got to watch this dinner party one.
 
 [00:27:10] Norm:  
 You got to watch the whole season.

@@ -554,7 +554,7 @@ Think about that because you're lane changing. You have to speed up to eventuall
 Right?
 
 [00:14:05] Norm:  
-And so situational awareness, like the glance, like you don't. Glance and linger.
+And so situational awareness, like the glance, like you don't glance and linger.
 
 [00:14:11] Adam:  
 Yeah,
@@ -872,7 +872,7 @@ And they're always because you you're on, you're the ones with the hands on the 
 That's true.
 
 [00:22:26] Norm:  
-And If you're driving with their comfort in mind, you're a much better and safer driver.
+And if you're driving with their comfort in mind, you're a much better and safer driver.
 
 [00:22:29] Adam:  
 You're absolutely right, and you know somebody once told me whenever you see a Penske truck or a big U-Haul truck, you have to think that's the first time they've driven something that big.

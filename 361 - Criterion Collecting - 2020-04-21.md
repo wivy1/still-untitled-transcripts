@@ -395,7 +395,7 @@ I don't know that
 Peter Bogdanovich's third film after *Paper Moon* and *The Last Picture Show*. It's an amazing Ryan O'Neal and Barbra Streisand. Some of the best physical comedy in any movie. The pane of glass on the street. One of the great visual sight gags ever put to film.
 
 [00:23:01] Norm:  
-Yeah, it's a screwball comedy of and maybe one of the first kind of manic pixie dream girl type characters that Barbra Streisand plays. And it goes all there's a chase through San Francisco, and you go through Russian Hill, yeah, Marina, the Richmond - it's all connected.
+Yeah, it's a screwball comedy of - and maybe one of the first kind of manic pixie dream girl type characters that Barbra Streisand plays. And it goes all there's a chase through San Francisco, and you go through Russian Hill, yeah, Marina, the Richmond - it's all connected.
 
 [00:23:21] Adam:  
 Franklin Street, yeah,

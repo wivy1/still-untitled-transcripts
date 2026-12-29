@@ -431,7 +431,7 @@ So how do you know that you need that tool? The trick is I bought a really cheap
 Or like the lathe. I mean, you know that you are proficient with the lathe, and you use it a lot. And anything that you can put on a spindle and turn, you’re - that’s going to be one of your preferred ways to carve material off of it, right?
 
 [00:17:06] Adam:  
-So, so on that front you know flea markets and places like Harbor Freight are great. Warehouses for getting your first tool of the your first of a tool.
+So, so on that front you know flea markets and places like Harbor Freight are great warehouses for getting your first tool of the your first of a tool.
 
 [00:17:16] Will:  
 Right.
@@ -503,7 +503,7 @@ Right.
 Yeah.
 
 [00:19:00] Adam:  
-And so I bought books and I looked at techniques in books and I learned which ones worked and which ones didn't. I learned also by asking people. Who knew how to do it, and I’ve never been afraid to ask how to do something and that is a really great key skill to get when you're working at a new place. Like if and I'm always promoting that theater is where you get to learn how to build everything. And if you're in theater and you're working and you're on an entry level, but you want to try something, tell somebody. I’d really like to try to build something like that, and then if they need help on the weekend, they may call you in, and if you're pretty good, they're going to call you in again, and if you're pretty good at that, the next time you tell them you'd like to try something, you get to try that. I mean, that's I spent six years doing that in every effects shop I worked in.
+And so I bought books and I looked at techniques in books and I learned which ones worked and which ones didn't. I learned also by asking people who knew how to do it, and I’ve never been afraid to ask how to do something and that is a really great key skill to get when you're working at a new place. Like if and I'm always promoting that theater is where you get to learn how to build everything. And if you're in theater and you're working and you're on an entry level, but you want to try something, tell somebody. I’d really like to try to build something like that, and then if they need help on the weekend, they may call you in, and if you're pretty good, they're going to call you in again, and if you're pretty good at that, the next time you tell them you'd like to try something, you get to try that. I mean, that's I spent six years doing that in every effects shop I worked in.
 
 [00:19:45] Will:  
 A good set of extra hands is always good to have. Estate sales too. Check estate sales.

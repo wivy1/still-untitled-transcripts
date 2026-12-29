@@ -587,7 +587,7 @@ It's very different. Yeah, I think you're right. The type of humor, there's some
 It could be.
 
 [00:20:40] Norm:  
-Yeah. One last anecdote about the Cirque du Soleil stuff because now I've having done it's fresh in my mind, and there's a fantasy camp that I it's going to be on our radar somewhere in the future, but in their home offices in Quebec, in Montreal, what they have is a library of every single piece of costuming that they've made for every show since they've been performing since the '80s.
+Yeah. One last anecdote about the Cirque du Soleil stuff because now, having done this, it's fresh in my mind, and there's a fantasy camp that I it's going to be on our radar somewhere in the future, but in their home offices in Quebec, in Montreal, what they have is a library of every single piece of costuming that they've made for every show since they've been performing since the '80s.
 
 [00:21:08] Adam:  
 Wow!

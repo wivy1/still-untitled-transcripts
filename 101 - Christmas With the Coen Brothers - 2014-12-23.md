@@ -1091,7 +1091,7 @@ And a good gift guide is tough.
 Oh no, I know it's yeah, yeah, yeah.
 
 [00:22:37] Will:  
-Well, because the thing about a gift guide is what it promises is is universal appeal for all people you might know, but good gifts are about like knowing what is going to tweak one person's particular fancy.
+Well, because the thing about a gift guide is what it promises is universal appeal for all people you might know, but good gifts are about like knowing what is going to tweak one person's particular fancy.
 
 [00:22:51] Adam:  
 Yeah, and that's actually why I will start to look. Being on tour is great for Christmas because I am in different cities every day, and I will start to look for things and just see what sort of captures my idea, rather than you know scrambling around San Francisco. Although San Francisco,
