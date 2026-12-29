@@ -1466,7 +1466,7 @@ That's absolutely right.
 Demands multiple viewings.
 
 [00:45:51] Adam:  
-It does. So listen, I know that Tony Joe, you're not doing every frame of painting anymore. Long live every frame of painting. But I know you're also doing some other stuff. And I, boy, would I love to see Tony's breakdown of the film history extant in this movie.
+It does. So listen, I know that Tony Zhou, you're not doing every frame of painting anymore. Long live every frame of painting. But I know you're also doing some other stuff. And I, boy, would I love to see Tony's breakdown of the film history extant in this movie.
 
 [00:46:06] Norm:  
 Or pick the thing that's most interesting to him.

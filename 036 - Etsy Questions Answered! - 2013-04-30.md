@@ -659,7 +659,7 @@ To make you want more and eat as much as humanly possible. Yes,
 That's we got to talk about that too. I mean,
 
 [00:25:27] Adam:  
-We totally do. But it's not to say I'm anti mass production. I have been. I have worked in merchandising. I understand the process, and I think it has great benefits for humanity and society. But I think a proper balance of that with communities that you can walk through and things that you can buy from people that you know also is a huge and important and vital. Public good.
+We totally do. But it's not to say I'm anti mass production. I have been. I have worked in merchandising. I understand the process, and I think it has great benefits for humanity and society. But I think a proper balance of that with communities that you can walk through and things that you can buy from people that you know also is a huge and important and vital public good.
 
 [00:25:53] Will:  
 So, like butter and fat, mass production is good in moderation.

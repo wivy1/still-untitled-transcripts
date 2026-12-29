@@ -632,7 +632,7 @@ It could be, but I really don't know. Budapest, by the way, absolutely beautiful
 Really, like art directors and CG supervisors' relationship with the technologies now, both in sounds like in this film and also you know most recently films like Rogue One have now found this really happy balance of recreating how you remember and how you what you the things you loved about a film made 20 30 years ago, but using technologies today. Yes, a lot of it's tangible, a lot of it's physical, but sounds like even You know the cityscape shots, right? The stuff that were miniatures in the original film, the actual miniatures themselves. You know, it doesn't stand out as that's an effect. That's a CG effect,
 
 [00:32:25] Adam:  
-Right? And the other thing, I guess, the last thing I would say, non spoilery at all, is that in the same way that the film does wonderful tips of the hat to the to its predecessor, they don't tip the hat in any of the obvious ways that you would like. If you made a list of the five dumb ways you could reference Blade Runner if you were making its sequel, they don't do any of those.
+Right? And the other thing, I guess, the last thing I would say, non spoilery at all, is that in the same way that the film does wonderful tips of the hat to its predecessor, they don't tip the hat in any of the obvious ways that you would like. If you made a list of the five dumb ways you could reference Blade Runner if you were making its sequel, they don't do any of those.
 
 [00:32:50] Unknown speaker (Mark or Norm):  
 Oh, okay,
@@ -644,7 +644,7 @@ No, don't do a single one.
 No owl shot.
 
 [00:32:53] Adam:  
-No owl shot, man. And it's that's. I really respect that. I really like. I love the subtlety of it. It's clear that the guiding hand of a master artist and a vision that is trans. That transports you somewhere else, which is what was so amazing about Blade Runner. Its vision of the future was so immersive and so complete. This film feels of the same kind and the same piece. I don't know whether this is a classic. I don't know how it's going to weather, but I cannot wait to see it again. I really like. I'm itching to sit down.
+No owl shot, man. And it's that's. I really respect that. I really like. I love the subtlety of it. It's clear that the guiding hand of a master artist and a vision that transports you somewhere else, which is what was so amazing about Blade Runner. Its vision of the future was so immersive and so complete. This film feels of the same kind and the same piece. I don't know whether this is a classic. I don't know how it's going to weather, but I cannot wait to see it again. I really like. I'm itching to sit down.
 
 [00:33:32] Norm:  
 What is your relationship with a movie like this? We're in the pre watching it. You’re in post now. So are you in the future?

@@ -1166,7 +1166,7 @@ They just go nuts for it.
 And yeah, even so, for the Russian flights, the Russians are in charge of that, so it's a completely different set of fresh foods. For the U.S. flights, basically, what they said is for the two weeks leading up to that, it's all the astronauts ask about is, "What have you put - what have you put in the fresh food basket?" And while the Russians are bringing in like whole onions and raw garlic and stuff like that and just chomping into the raw onion, by the time it gets there, usually even the Americans are like, "Yeah, give me one of those onions. I'll totally take - nom, nom, nom." So, so yeah, we - ton of great stuff coming out of that. I can't wait to see it. We haven't seen it yet. By the time -
 
 [00:27:21] Adam:  
-Very exciting. It's I love talking to anyone who works at NASA. We've always had just the best relationship with them. Going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
+Very exciting. It's I love talking to anyone who works at NASA. We've always had just the best relationship with them going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
 
 [00:27:32] Norm:  
 If you, I mean, even if you can't make it, they do tours. If you don't live in Houston or Ames, like people - we saw tour groups walking around and a lot of public areas, but if you know someone who works at NASA, what we found is that everyone we talked to, they could just talk, and they're so into what they do.

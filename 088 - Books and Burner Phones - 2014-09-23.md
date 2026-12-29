@@ -908,7 +908,7 @@ Right. And it's a beautiful book. What had what happened was she kind of healed 
 That sounds wonderful.
 
 [00:21:51] Adam:  
-And it took her over 100 days, and it was absolutely backbreaking and grueling and transformative and. Transcendent, and the book is all of those things as well. It's just
+And it took her over 100 days, and it was absolutely backbreaking and grueling and transformative and transcendent, and the book is all of those things as well. It's just
 
 [00:22:03] Will:  
 It's the story of the walk.
