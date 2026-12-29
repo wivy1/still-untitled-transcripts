@@ -860,7 +860,7 @@ Yeah,
 And I may end up porting myself over. I don't know.
 
 [00:20:50] Will:  
-So I don't know the Apple stuff, the Apple software, like I like the music stuff, and the photos, and all the infrastructure for Apple as a primarily PC user. Now is so spectacularly. It's not even. It's not just. It's not bad. It's just untended. Like clearly, nobody gives a shit about it, and I mean, I'm sure somebody gives a shit about it. That's not fair. The people who work on it clearly care, but nobody's paying attention to it at a level that they can give them more resources or whatever. And it is. It's just. It's like it's disappointing. The thing that worries me is that if they're taking away iTunes, how do you back up the phone locally? Are you going to have to only back up to the cloud?
+So I don't know the Apple stuff, the Apple software, like I like the music stuff, and the photos, and all the infrastructure for Apple as a primarily PC user. Now is so spectacularly. It's not even. It's not just. It's not bad. It's just untended. Like clearly, nobody gives a shit about it, and I mean, I'm sure somebody gives a shit about it. That's not fair. The people who work on it clearly care, but nobody's paying attention to it at a level that they can give them more resources or whatever. And it is—it's just—it's like it's disappointing. The thing that worries me is that if they're taking away iTunes, how do you back up the phone locally? Are you going to have to only back up to the cloud?
 
 [00:21:24] Norm:  
 No, no, no. It just we will be built into their OS. So I don't know, the Windows side,

@@ -868,7 +868,7 @@ Oh my gosh,
 [00:24:00] Will:  
 The one villain Tom Cruise couldn't defeat was family.
 
-[00:24:04] Norm:  
+[00:25:22] Norm:  
 Someone asked us this question on Twitter, and I'll propose. I don't know if we've prepared for it, but what film that's not universally well received? I don't want to say bad films, but what film would you want to remake?
 
 [00:25:35] Adam:  

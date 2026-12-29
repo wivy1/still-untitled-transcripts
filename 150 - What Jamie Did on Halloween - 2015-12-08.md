@@ -413,10 +413,10 @@ Noodles and the band is awesome.
 They're gone now. They're not in the movie anymore. Sy Snootles and Max Rebo got ixnayed from the special editions.
 
 [00:09:14] Adam:  
-What
+What?
 
 [00:09:14] Will:  
-You got to go to the internet and get the Harmy’s to get Noodles back?
+You got to go to the internet and get the Harmy’s to get Sy Snootles back?
 
 [00:09:17] Adam:  
 What was

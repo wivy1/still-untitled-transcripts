@@ -479,7 +479,7 @@ He was right until Chancellor Trump.
 Well, no, I was going to say until Tricky Dick.
 
 [00:11:54] Adam:  
-Oh God, actually, yeah, he is to the left. I he's to the left of our centrist Democratic Party now. I'd vote for Nixon.
+Oh God, actually, yeah, he is to the left. He's to the left of our centrist Democratic Party now. I'd vote for Nixon.
 
 [00:12:03] Will:  
 Oh Dick,

@@ -781,11 +781,11 @@ Gore effects, creature design, etc.
 [00:33:03] Kevin:  
 Right. It is having been there, it is a remarkable assemblage of the variety of making that's possible,
 
-[00:33:03] Adam:  
+[00:33:11] Adam:  
 Yeah.
 
-[00:33:03] Kevin:  
-And you would not have expected that. At least I did not expect that. Just the depth of the talent and the history of all the stuff that they've made over time, and all the what's the word I want? All the new things. I mean, I was shown things that I did not have not seen anywhere else. I'm like, they look like materials that maybe came from outer space or something in terms of what they're made of. Like I couldn't identify it, and so I was like, I couldn't identify how it was made. What is that process? And so there was this sort of wondrous variety of ways of making things that were present in that workshop.
+[00:33:12] Kevin:  
+And you would not have expected that. At least I did not expect that. Just the depth of the talent and the history of all the stuff that they've made over time, and all the—what's the word I want? All the new things. I mean, I was shown things that I did not—have not seen anywhere else. I'm like, they look like materials that maybe came from outer space or something in terms of what they're made of. Like I couldn't identify it, and so I was like, I couldn't identify how it was made. What is that process? And so there was this sort of wondrous variety of ways of making things that were present in that workshop.
 
 [00:33:52] Adam:  
 Well, and that mix between the old and the new,

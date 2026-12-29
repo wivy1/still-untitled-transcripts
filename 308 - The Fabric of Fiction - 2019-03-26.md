@@ -1403,7 +1403,7 @@ But not not publish or republish or whatever.
 Yeah,
 
 [00:45:19] Will:  
-which I was okay with because now I can search for you know my daughter's name in a yellow dress, and I get all the pictures of her in a yellow dress. But like your stuff is maybe specialized to the point that I don't think that. That contextual search will work.
+which I was okay with because now I can search for you know my daughter's name in a yellow dress, and I get all the pictures of her in a yellow dress. But like your stuff is maybe specialized to the point that I don't think that that contextual search will work.
 
 [00:45:31] Adam:  
 Here's the other thing I love about Bridge because I've over the past few years I have brought in many, many, many more collaborators than I ever had before, and that has enriched and extended what I can do. And I can move things in and out of Dropbox right from Bridge's interface, which to me is a huge time saver.

@@ -386,10 +386,10 @@ That is all they do.
 Right.
 
 [00:20:41] Norm:  
-Right. How The interaction between the object and the viewer, but then how also preserves the integrity of the object and how it lives alongside the objects next to it,
+Right. How the interaction between the object and the viewer, but then how also preserves the integrity of the object and how it lives alongside the objects next to it,
 
 [00:20:50] Adam:  
-how it helps the object tell its own story. I every time I see a little custom holder for a bit of ceramic or some war club or badge, and that you can tell that someone has lovingly made this brass holder that grips it in just so, I'm thrilled by that. I think about that interaction. Anil Dash from Glitch talks. He the phrase they use in at Glitch is imagine the meeting. Imagine the group of people getting together to solve this problem.
+How it helps the object tell its own story. Every time I see a little custom holder for a bit of ceramic or some war club or badge, and that you can tell that someone has lovingly made this brass holder that grips it in just so, I'm thrilled by that. I think about that interaction. Anil Dash from Glitch talks. He the phrase they use in at Glitch is imagine the meeting. Imagine the group of people getting together to solve this problem.
 
 [00:21:17] Jen Schachter:  
 Yeah,

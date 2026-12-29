@@ -488,7 +488,7 @@ Yeah.
 This is J O Y N T.
 
 [00:10:08] Adam:  
-J O Y N T. This is where actually Metallica, some kind of monster, a bunch of their band meetings take place in Tommy's Joynt.
+J O Y N T. This is where actually Metallica, Some Kind of Monster, a bunch of their band meetings take place in Tommy's Joynt.
 
 [00:10:15] Will:  
 Really?

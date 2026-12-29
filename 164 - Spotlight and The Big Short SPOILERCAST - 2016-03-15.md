@@ -91,10 +91,10 @@ No, it's not one of those. I forget the name, but regardless,
 [00:01:30] Adam:  
 Even though I saw a movie there yesterday,
 
-[00:01:30] Norm:  
+[00:01:32] Norm:  
 It's a lovely theater.
 
-[00:01:30] Adam:  
+[00:01:33] Adam:  
 It was lovely. It was lovely, and I saw Spotlight.
 
 [00:01:35] Will:  

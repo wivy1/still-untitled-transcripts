@@ -256,10 +256,10 @@ You seem like a candidate.
 [00:05:01] Adam:  
 Yeah, I am, and Fiat’s got one.
 
-[00:05:01] Norm:  
+[00:05:03] Norm:  
 Okay.
 
-[00:05:01] Adam:  
+[00:05:04] Adam:  
 The 500 style.
 
 [00:05:05] Will:  
