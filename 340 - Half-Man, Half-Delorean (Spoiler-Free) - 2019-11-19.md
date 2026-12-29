@@ -533,7 +533,7 @@ But the first thing you need to know is that it's really clear that this series 
 Hidden Fortress.
 
 [00:15:18] Adam:  
-Including yeah, Hidden Fortress is spectacular and clearly one of the main influences. There are also ancillary characters in Kurosawa's films that C-3PO and R2D2 are absolutely mirroring. And Favreau, who created Mandalorian, has seems to have taken the same direction. So Lone Wolf and Cub is this, I think, 14 movie series in Japan.
+Including yeah, Hidden Fortress is spectacular and clearly one of the main influences. There are also ancillary characters in Kurosawa's films that C-3PO and R2D2 are absolutely mirroring. And Favreau, who created Mandalorian, seems to have taken the same direction. So Lone Wolf and Cub is this, I think, 14 movie series in Japan.
 
 [00:15:39] Will:  
 Good God!

@@ -119,7 +119,7 @@ Wow, that's amazing.
 I love that it's from the biggest picture, literally the biggest picture view you could have from a satellite. Then you go, you may go on site, then to the closest, most intimate look, and then there's a temporal aspect because then you're also going back in time, like you're seeing spots on Earth unlike people have ever seen it.
 
 [00:07:55] Sarah:  
-And what's amazing too is it's beginning to be used by other fields aside from archaeology. You look at the search for dinosaur bones, and of course that's primarily geology. And if you can find specific chemical signatures in the satellite imagery of strata where there could be dinosaur bones, then that could help paleontologists. Pinpoint where to go and search because oftentimes, as we know, those those things are found randomly as well.
+And what's amazing too is it's beginning to be used by other fields aside from archaeology. You look at the search for dinosaur bones, and of course that's primarily geology. And if you can find specific chemical signatures in the satellite imagery of strata where there could be dinosaur bones, then that could help paleontologists pinpoint where to go and search because oftentimes, as we know, those those things are found randomly as well.
 
 [00:08:23] Will:  
 Are there like satellite based spectrographs, or are you just looking?

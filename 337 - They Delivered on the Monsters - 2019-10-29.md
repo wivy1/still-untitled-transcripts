@@ -1163,7 +1163,7 @@ Netflix.
 Abstract is a fantastic show. My friend Scott Dadich, former editor in chief of Wired magazine of Jeffrey Dadich is one of the executive producers. Is a beautiful deep dive into the creative process. That is my doorbell. It is a beautiful deep dive into the creative process of each of the creators, and each episode is different depending on who it's covering. So it is very cinematic, and
 
 [00:37:57] Norm:  
-The directors of each episode put their own.
+The directors of each episode put their own -
 
 [00:38:00] Adam:  
 Yeah.

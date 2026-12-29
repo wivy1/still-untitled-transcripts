@@ -563,7 +563,7 @@ Oh.
 So yeah, that's all happening this weekend. I still have because I've been in production. I have not seen Solo yet.
 
 [00:17:12] Will:  
-Are you doing anything exciting? Are you doing? Do you doing like a talk or anything at NomCon?
+Are you doing anything exciting? Are you doing like a talk or anything at NomCon?
 
 [00:17:17] Adam:  
 I am. I am doing a build with the amazing Jen Schachter.
