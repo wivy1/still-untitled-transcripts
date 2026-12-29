@@ -1262,7 +1262,7 @@ Yeah.
 How do you do that?
 
 [00:40:02] Adam:  
-So if I'm interested in something, let's see one of the most recent ones is
+So if I'm interested in something, let's see, one of the most recent ones is -
 
 [00:40:11] Will:  
 We'll do the Mecha Hand.

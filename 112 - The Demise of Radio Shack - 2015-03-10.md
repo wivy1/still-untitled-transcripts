@@ -92,7 +92,7 @@ Like I learned how to build PCs in those places and then I found Boot Magazine, 
 That's so fun.
 
 [00:04:28] Will:  
-So like I am sad that Radio Shack is gone, but Radio Shack of the last decade and a half has not has been a
+So like I am sad that Radio Shack is gone, but Radio Shack of the last decade and a half has not - has been a -
 
 [00:04:36] Adam:  
 So much longer than that.

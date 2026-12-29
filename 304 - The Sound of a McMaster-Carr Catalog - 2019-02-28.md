@@ -683,7 +683,7 @@ You checked it, but it just it wasn't in your
 It wasn't in it. Either I forgot it somewhere or I think I might have like
 
 [00:25:47] Norm:  
-Like literally no no we were in New York for a whole week and there was a bottle of you know of water that traveled with us that was the
+Like literally, no, no, we were in New York for a whole week and there was a bottle of, you know, of water that traveled with us. That was the -
 
 [00:25:56] Joey:  
 Said Brooklyn
