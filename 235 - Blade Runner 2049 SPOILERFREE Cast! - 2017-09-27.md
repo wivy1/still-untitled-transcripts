@@ -659,7 +659,7 @@ But how do you process your relationship with the film now? Post film, are you g
 I have been. I have been. I’ve watched. I've actually been watching the trailers every night to like enjoy that to enjoy the little piece of that experience that I can. I can't wait to see it again and really start to unpack some of the metaphorical, allegorical imagery and plot stuff that that goes on in the film because it's this it's quite sophisticated and I really I'm excited about what they've left there because it also feels like I don't know I have no idea what their plans are but it feels like we could continue in this world.
 
 [00:34:30] Mark:  
-Well, it's been like 40 years too. I mean, it's just it's kind of overwhelming a little bit to see like when like that first teaser trailer that came out where he's walking along in the snow and slush, and those of us who have paid attention knew that they originally wanted to do snow and slush, and they couldn't do it with the big the big street cleaners. It's like you, I don't know what it just felt like everything was like kind of coming rushing back.
+Well, it's been like 40 years too. I mean, it's just it's kind of overwhelming a little bit to see like when like that first teaser trailer that came out where he's walking along in the snow and slush, and those of us who have paid attention knew that they originally wanted to do snow and slush, and they couldn't do it with the big the big street cleaners. It's like you, I don't know why, it just felt like everything was like kind of coming rushing back.
 
 [00:34:55] Adam:  
 Well, specifically, the reason that would resonate to you is because Villeneuve is from your hometown, and Villeneuve said in my Blade Runner, it's gonna snow.

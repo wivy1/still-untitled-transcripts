@@ -401,13 +401,13 @@ And I turned on a dime.
 You just wanted to win
 
 [00:11:37] Adam:  
-I love it when movies give you that kind of turn of like, " Oh, I'm seeing this is how I see things," and then someone says one thing, and you're like, "oh.
+I love it when movies give you that kind of turn of like, " Oh, I'm seeing this is how I see things," and then someone says one thing, and you're like, "Oh."
 
 [00:11:44] Norm:  
-There's no way you could have related to that at all, Adam."
+There's no way you could have related to that at all, Adam.
 
 [00:11:48] Will:  
-Well, but like it was one of those things in the trailer. I saw. Okay, they have Yondu is going to be part of the. They're bringing everybody from the first movie into the team. I was like, oh, this isn't. This is I don't want the bad guys to be the good guys now that's a bad trope and then they totally earned it like that that whole I had the same reaction I saw that I was like oh this was a fucked up childhood for both of them in a really specific like relatable way
+Well, but like it was one of those things in the trailer I saw, okay, they have Yondu is going to be part of the. They're bringing everybody from the first movie into the team. I was like, oh, this isn't. This is I don't want the bad guys to be the good guys now that's a bad trope and then they totally earned it like that that whole I had the same reaction I saw that I was like oh this was a fucked up childhood for both of them in a really specific like relatable way
 
 [00:11:48] Adam:  
 Right

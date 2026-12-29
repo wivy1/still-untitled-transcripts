@@ -214,7 +214,7 @@ So I think with Jack, the way he explained it, he did it was he did in his very 
 [00:05:18] Adam:  
 Yeah,
 
-[00:05:18] Norm:  
+[00:05:31] Norm:  
 There is still going to be that gap.
 
 [00:05:33] Will:  

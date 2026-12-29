@@ -721,7 +721,7 @@ What's that?
 [00:22:14] Norm:  
 I forget the name of the YouTube channel. It's one of those, another one of those like it's not honest trailers, but it's like them. It's like Cinema Sins.
 
-[00:22:14] Adam:  
+[00:22:21] Adam:  
 Cinema Sins. There you go. And he felt like they were filling space with criticisms where they didn't have genuine criticisms, and I actually think that's a nice subtle note to give because look, we are as aware as anybody else of the tyranny of producing content, of needing to produce X minutes of content for a thing, and making sure that you are fully buttoned down, even though it seems like you know. were a bit of a shoestring operation, and by some metrics, we are. You still have to get all your camera angles. Your sound has to be good. Your editor needs all this stuff. There's a lot of support. There's titles. There's graphics. All of that has to be done. And a small place like Cinema Sins probably has the same. They've got all sorts of demands. They've got advertisers. They've got clients.
 
 [00:23:10] Norm:  
