@@ -629,7 +629,7 @@ Oh, you did JFK, huh?
 Oh no, Newark.
 
 [00:21:09] Adam:  
-And the traffic. Did you end up going on that that ill fated trip to Hoboken? Oh yeah. They got in. They got in a car. We all got in this car to leave New York Comic Con, and it was taking so long. I actually got out of the car.
+And the traffic. Did you end up going on that ill fated trip to Hoboken? Oh yeah. They got in. They got in a car. We all got in this car to leave New York Comic Con, and it was taking so long. I actually got out of the car.
 
 [00:21:22] Norm:  
 You literally, like bailed.

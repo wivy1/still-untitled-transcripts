@@ -1169,7 +1169,7 @@ And yeah, even so, for the Russian flights, the Russians are in charge of that, 
 Very exciting. It's I love talking to anyone who works at NASA. We've always had just the best relationship with them. Going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
 
 [00:27:32] Norm:  
-If, if you, I mean, even if you can't make it, they do tours. If you don't live in Houston or Ames, like people - we saw tour groups walking around and a lot of public areas, but if you know someone who works at NASA, what we found is that everyone we talked to, they could just talk, and they're so into what they do.
+If you, I mean, even if you can't make it, they do tours. If you don't live in Houston or Ames, like people - we saw tour groups walking around and a lot of public areas, but if you know someone who works at NASA, what we found is that everyone we talked to, they could just talk, and they're so into what they do.
 
 [00:27:48] Adam:  
 That's the best part.

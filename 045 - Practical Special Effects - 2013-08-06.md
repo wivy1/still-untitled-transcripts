@@ -392,7 +392,7 @@ Unbelievable.
 But we still would love to see werewolves and other creatures.
 
 [00:12:40] Will:  
-Well, and the other benefit. Oh, sorry. I was just saying the other benefit of having a practical a person in a practical costume is that then the other actors can can act directly to that person,
+Well, and the other benefit. Oh, sorry. I was just saying the other benefit of having a practical a person in a practical costume is that then the other actors can act directly to that person,
 
 [00:12:51] Adam:  
 Yes,

@@ -548,7 +548,7 @@ on Princess Leia's spaceship. Basically, he sets up the entire world. You know w
 Than the Tantive IV, but I think it was. I mean, it echoed the Tantive IV, introducing the force, introducing a powerful villain. I think Adam's mention of Indiana Jones is extremely apt. The Star Wars here succeeds in the way the fourth Indiana Jones movie, which doesn't exist, didn't. In that that was a sequel, but didn't do anything to itself. It didn't. It was pure fan service and did it poorly. Here, its fan service served the fans of the original as a sequel, but then it holds in itself. The fact that you like the new characters so much and you're happy to watch their journey. I think speaks to its success.
 
 [00:14:51] Will:  
-Well, but the conceit of the fourth Indiana Jones movie should have is the thing that we're asking for here. So maybe Adam's right. Maybe asking for this is right wrong. They took the pulpy adventure serials that that were the inspiration for the original Indiana Jones, moved it forward 20 years, and it was a world of science fiction and Russians, and it completely fucked up the whole thing.
+Well, but the conceit of the fourth Indiana Jones movie should have is the thing that we're asking for here. So maybe Adam's right. Maybe asking for this is right wrong. They took the pulpy adventure serials that were the inspiration for the original Indiana Jones, moved it forward 20 years, and it was a world of science fiction and Russians, and it completely fucked up the whole thing.
 
 [00:15:10] Adam:  
 Right. Plus, I think that Spielberg and Lucas changed our whole world, and in many ways, in great ways, and in some, in many ways, in some really not terrible ways, but ways that didn't necessarily make for great films.

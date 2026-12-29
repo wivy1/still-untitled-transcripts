@@ -161,7 +161,7 @@ So you mentioned Chabon and other writers. You said are influenced by Chandler a
 Well, I feel like when I watch any Tarantino film, that he's a big admirer of Chandler. I know that one of my all time favorite writers, Haruki Murakami, is a big Chandler fan. I think the great Sheep Chase is an homage in its entirety to Chandler. And I like I did a talk a few years ago at DragonCon called "One Hundred Wishes," and one of them was I would love someday to sit down over some drinks and talk to Murakami about Chandler. In fact, if I could, I'd go in a time machine and drive through 1950s Los Angeles with him,
 
 [00:07:57] Will:  
-With Murakami. So, so let's give a reading list,
+With Murakami. So let's give a reading list,
 
 [00:08:02] Adam:  
 Okay.
@@ -188,7 +188,7 @@ Starting with the first one, Big Sleep, and moving to the Long Goodbye. I would 
 Half finished books should not be published.
 
 [00:08:51] Adam:  
-Well I, I look if I was Robert Parker, I probably would have jumped at the chance to be able to finish my one of my favorite writers' books, but it's not Chandler, and so I was very I was sad and disappointed.
+Well I look if I was Robert Parker, I probably would have jumped at the chance to be able to finish my one of my favorite writers' books, but it's not Chandler, and so I was very I was sad and disappointed.
 
 [00:09:03] Will:  
 So then, from there.
@@ -275,7 +275,7 @@ It's about the bicycle.
 Yes. Yes. Yeah. It's wonderful. I'm a huge Eggers fan. I've read them. I've read everything. I'm sort of annoyed at how prolific he is.
 
 [00:11:20] Will:  
-So so Eggers is some when Heartbreaking Work of Staggering Genius was going around. I picked that up and I read the first third, maybe half.
+So Eggers is some when Heartbreaking Work of Staggering Genius was going around. I picked that up and I read the first third, maybe half.
 
 [00:11:27] Adam:  
 Yeah.

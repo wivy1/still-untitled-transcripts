@@ -374,7 +374,7 @@ Yeah.
 And how that would mold someone, I guess, to make them kind of a movie snob.
 
 [00:06:50] Adam:  
-So, so John told me a funny story. John Landis. We are the Landis week because we interviewed him on the Talking Room, and he was here last week. So he told me that.
+So John told me a funny story. John Landis. We are the Landis week because we interviewed him on the Talking Room, and he was here last week. So he told me that.
 
 [00:06:59] Will:  
 Actually, the Talking Room will be up. I think next.
@@ -614,7 +614,7 @@ It was a good segue, though.
 It was a good segue. You gave like four intros.
 
 [00:13:37] Norm:  
-There were there there were many opportunities.
+There were many opportunities.
 
 [00:13:38] Will:  
 It's been a great show, guys. We'll see you all next Thursday. I guess we're going to talk about Stanley Kubrick. Then
@@ -1433,7 +1433,7 @@ Fascinated by technology.
 Yeah, yeah, and famously hiring Garrett Brown to use the Steadicam for all those amazing shots in The Shining.
 
 [00:36:41] Will:  
-So, so where what was his like? Where was his youth? Did he grow? He grew up in New York, right?
+So where what was his like? Where was his youth? Did he grow? He grew up in New York, right?
 
 [00:36:46] Adam:  
 He started out as a photographer for Look magazine

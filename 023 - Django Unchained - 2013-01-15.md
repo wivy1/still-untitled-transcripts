@@ -545,7 +545,7 @@ But it is. It's in my head. Well -
 The, fair enough.
 
 [00:18:29] Adam:  
-And, and it's there. It's there in the sophistication of the, his realization that all she has to say is, "An Elvis dude like yourself," and bang, she, you know that whole conversation has happened.
+And it's there. It's there in the sophistication of the, his realization that all she has to say is, "An Elvis dude like yourself," and bang, she, you know that whole conversation has happened.
 
 [00:18:38] Will:  
 Oh, that's absolutely. But the thing about his movies for me is that they stand up to repeated viewing more than anybody else of this era.

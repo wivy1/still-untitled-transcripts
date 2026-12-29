@@ -92,7 +92,7 @@ It's one of the algorithms he runs that makes him such a great engineer.
 Right. Right. Also, he's contrarian.
 
 [00:02:51] Kishore:  
-I wonder how you. I wonder how you grow up with that mindset.
+I wonder how you grow up with that mindset.
 
 [00:02:57] Adam:  
 Like what Indiana farm orchard?

@@ -176,7 +176,7 @@ And I would recommend going really with people you know, like we.
 Oh yeah.
 
 [00:10:02] Norm:  
-Want to find a group of 10 or 12 people because I know a lot of a lot of these rooms are set up and these events are set up for team building or for. I mean, sometimes people go. Will's done a bunch where you were you and someone was just like the only people who knew each other and.
+Want to find a group of 10 or 12 people because I know a lot of these rooms are set up and these events are set up for team building or for. I mean, sometimes people go. Will's done a bunch where you were you and someone was just like the only people who knew each other and.
 
 [00:10:20] Will:  
 Yeah.

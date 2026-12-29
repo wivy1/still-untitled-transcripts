@@ -305,7 +305,7 @@ It is a tricky piece of clothing. But let me ask you some questions as the owner
 I like something that's good for any occasion, but something that I'd wear sport coats. I'm okay pulling out the kind of nice end of the spectrum, going to dinner where I'd wear jeans and a shirt, all the way down to wearing to work for t shirt with t shirts and sweatshirts and stuff like that. I like a lot of pockets. Like I like your traditional kind of army style jacket with the exterior pouch pockets. I like a waxed canvas. I'm okay with leather. Not a huge fan. You know, something that I can wear in the rain, but also in the dry. Yeah. What else? This is really specific.
 
 [00:11:57] Norm:  
-That's a really specific and yet diverse selection of options. I don't know if maybe someone out there can can help pick a jacket. I'll tell you this: San Francisco's weather is so varied, also with our microclimates, that I don't think you are going to find one jacket that's going to fit all of our weather.
+That's a really specific and yet diverse selection of options. I don't know if maybe someone out there can help pick a jacket. I'll tell you this: San Francisco's weather is so varied, also with our microclimates, that I don't think you are going to find one jacket that's going to fit all of our weather.
 
 [00:12:15] Will:  
 I had one waxed cotton one for years that had a zip out liner that was perfect.

@@ -1121,7 +1121,7 @@ For example, classic Star Wars Raiders. There's a famous the first Raiders poste
 Like the one that looks like a watercolor almost or chalk or whatever.
 
 [00:23:43] Adam:  
-Harrison Ford's turning, and he's - look, I mean, it's just his his pictures are almost weirdly.
+Harrison Ford's turning, and he's - look, I mean, it's just his pictures are almost weirdly.
 
 [00:23:48] Will:  
 It's like the montage, right? The ones like they take four or five key moments from the film and put them all in

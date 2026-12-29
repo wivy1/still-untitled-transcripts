@@ -887,7 +887,7 @@ So she spends like 12 hours, 12 separate episodes, talking about the Blacklist. 
 And it's very loving. It's very accessible. Before she did this. She was a writer, like she was a film reviewer, film critic, and writer.
 
 [00:23:10] Adam:  
-And her and her background is in film history.
+And her background is in film history.
 
 [00:23:12] Will:  
 Yeah, but she's a film historian, and has always come at her work from a real point of love like love of the medium.

@@ -449,7 +449,7 @@ Absolutely,
 Probably in a negative way.
 
 [00:09:25] Adam:  
-There's there's in one of his books he actually has, and I always love this when an author does this. And I'm going to go off on a tiny tangent and say, from everything I've heard from people who knew him, being around Hunter was worse than he describes in his books.
+There's in one of his books he actually has, and I always love this when an author does this. And I'm going to go off on a tiny tangent and say, from everything I've heard from people who knew him, being around Hunter was worse than he describes in his books.
 
 [00:09:38] Will:  
 You mean from a him being a miserable bastard to be around?

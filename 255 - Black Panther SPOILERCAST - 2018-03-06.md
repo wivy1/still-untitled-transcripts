@@ -890,7 +890,7 @@ In the context of this film.
 Okay,
 
 [00:24:15] Will:  
-And I thought I thought it was lovely.
+And I thought it was lovely.
 
 [00:24:18] Adam:  
 Um.

@@ -671,7 +671,7 @@ A lot of beautiful footage.
 I was so blown away by its sensitivity, by its beauty. When, first of all, hearing Joey's voice was fabulous because Joey has a wonderful voice. And then to see him, one of my pet peeves is YouTubers who cut to themselves for too long when they're just doing expository stuff. But when Joey cut to himself, I actually smacked my leg because I was like, " Yes, that's exactly where this belongs. Perfectly done. So beautiful. " I really like. I called him right away and I was like, " Joey, this is just it's a masterpiece. I'm so proud to work with him. "
 
 [00:32:09] Norm:  
-Awesome. Yeah, you guys should all watch that. It's On our YouTube channel, and we'll have stuff from WonderCon going out this week. This coming weekend is Monsterpalooza, so it's a special effects conference, and we'll be picking up some model kits. I hope from that as well that we can hopefully paint up. That will be fun. But next time, we're going to take you out of the Phantom Zone, Adam, back to the cave, and it's going to be fun.
+Awesome. Yeah, you guys should all watch that. It's on our YouTube channel, and we'll have stuff from WonderCon going out this week. This coming weekend is Monsterpalooza, so it's a special effects conference, and we'll be picking up some model kits. I hope from that as well that we can hopefully paint up. That will be fun. But next time, we're going to take you out of the Phantom Zone, Adam, back to the cave, and it's going to be fun.
 
 [00:32:33] Simone:  
 What? Oh my god, I’m so excited!

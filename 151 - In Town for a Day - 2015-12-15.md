@@ -638,7 +638,7 @@ Okay. Yeah. All right. I'm actually going to see Neal in Seattle.
 Oh, cool.
 
 [00:21:29] Adam:  
-Yeah. I, it's been. Sorry. Just briefly to dip back into the tour on this tour more than any single other tour, I have been doing stuff like a bunch of stuff almost every single day. So we did some tested pieces both in Atlanta and Baltimore about some steam programs that that I went and talked to people about. We did a one day build in Newark with a master craftsman and his team.
+Yeah. I, it's been. Sorry. Just briefly to dip back into the tour on this tour more than any single other tour, I have been doing stuff like a bunch of stuff almost every single day. So we did some tested pieces both in Atlanta and Baltimore about some steam programs that I went and talked to people about. We did a one day build in Newark with a master craftsman and his team.
 
 [00:21:58] Will:  
 Ooh.

@@ -1076,7 +1076,7 @@ The other shared experience of the time,
 All of that, completely. I thought that was exactly the right way to go.
 
 [00:30:21] Norm:  
-I felt like the stuff in the school. It's not one event, but The feeling of being an outsider,
+I felt like the stuff in the school. It's not one event, but the feeling of being an outsider,
 
 [00:30:21] Tom Spina:  
 Yeah,

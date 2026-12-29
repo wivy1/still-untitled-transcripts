@@ -194,7 +194,7 @@ Laser radar.
 So. Right now, well, first off, you should explain what you're doing for the people on -
 
 [00:04:59] Adam:  
-Oh, I, I, sorry, I've gotten some new lovely little pieces of camera gear from Zacuto and they're for my camera, my FS700. And I'm knolling. I'm just knolling. That's -
+Oh, I, sorry, I've gotten some new lovely little pieces of camera gear from Zacuto and they're for my camera, my FS700. And I'm knolling. I'm just knolling. That's -
 
 [00:05:12] Norm:  
 What is it about the brain that we like like regular angles and straight lines and things that fit uniformly with other things?

@@ -989,7 +989,7 @@ It assumes the material is always right zero thick.
 Yeah, exactly. And yeah, there should be. You could, with finite element analysis, take any form and be able to cough out foam templates for it. You say I'm going to use this amount of foam, and it would make suggestions.
 
 [00:31:41] Bill:  
-The thickness. The thickness is so crucial.
+The thickness is so crucial.
 
 [00:31:44] Adam:  
 Yeah, yeah. I mean, I would assume you'd probably do everything out of a uniform thing, but there would be specialty where you go, oh, I have access to inch and a half, inch and a quarter. I have these thicknesses available.

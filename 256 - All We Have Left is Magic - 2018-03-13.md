@@ -860,7 +860,7 @@ Yeah.
 And they, and find all the theories and that if you choose to engage with the show, you will maybe have a likely chance of getting spoiled. So being cognizant of that, they say that they're going to do something different with season two where they're going to embrace that.
 
 [00:23:53] Adam:  
-Oh, so that the, excuse me, the trajectory of the show might Be altered by the fan engagement?
+Oh, so that the, excuse me, the trajectory of the show might be altered by the fan engagement?
 
 [00:23:59] Norm:  
 They are not being specific about it.

@@ -71,7 +71,7 @@ so there's been first of all, I'm sorry for my movie trailer voice because every
 Gift that keeps on giving.
 
 [00:03:47] Adam:  
-But it was again, it's super inspiring to be working with a group that is. That is having genuine results in the world. Like it's hard to find. It's hard to find solace in this current time, and it felt like being somewhere where I was part of the solution. So that was awesome. Yesterday, I spent the day at JPL.
+But it was again, it's super inspiring to be working with a group that is having genuine results in the world. Like it's hard to find. It's hard to find solace in this current time, and it felt like being somewhere where I was part of the solution. So that was awesome. Yesterday, I spent the day at JPL.
 
 [00:04:08] Zach:  
 Ah, so much fun!

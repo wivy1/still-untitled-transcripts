@@ -1016,7 +1016,7 @@ Fleabag.
 Yeah.
 
 [00:26:14] Will:  
-I. I. Is it? Is it available?
+Is it? Is it available?
 
 [00:26:17] Adam:  
 I think I got it on Amazon.

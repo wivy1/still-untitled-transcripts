@@ -635,7 +635,7 @@ I have a T-shirt that I made specific, which says, " I am here to usurp your nar
 Right.
 
 [00:17:07] John Scalzi:  
-I just need someone for exposition. Right. And I write them, and they say something interesting, and I'm like, " All right, well, you’ve earned another line." And then the next thing I know, they've become a major character that that move the plot. You read The Ghost Brigades, right?
+I just need someone for exposition. Right. And I write them, and they say something interesting, and I'm like, " All right, well, you’ve earned another line." And then the next thing I know, they've become a major character that move the plot. You read The Ghost Brigades, right?
 
 [00:17:07] Adam:  
 Yeah.
@@ -746,7 +746,7 @@ Sure. Well, I mean, it is. It is easy, especially if you do a lot of conventions
 Yeah.
 
 [00:22:03] John Scalzi:  
-That that moment is a good moment for them. And when you make it a good moment for them, it becomes a good moment for you.
+That moment is a good moment for them. And when you make it a good moment for them, it becomes a good moment for you.
 
 [00:22:08] Norm:  
 Yeah, immortality. That's how it happens.

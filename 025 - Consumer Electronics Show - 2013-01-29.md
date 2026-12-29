@@ -674,7 +674,7 @@ Yeah.
 It sounds like a bad idea.
 
 [00:12:46] Will:  
-Oh no, it was a bad idea. Just, okay, absolutely a bad idea. Okay, so, so TVs, they're trying to peddle more TVs until the 4K stuff is out. Just buy the TV that you can afford, and don't worry about getting a 4K TV.
+Oh no, it was a bad idea. Just, okay, absolutely a bad idea. Okay, so TVs, they're trying to peddle more TVs until the 4K stuff is out. Just buy the TV that you can afford, and don't worry about getting a 4K TV.
 
 [00:12:56] Adam:  
 How long until my phone records in 4K? At least five years, right?
@@ -968,7 +968,7 @@ Crazy.
 Affordable. And they're hoping to have them into retail next year.
 
 [00:18:51] Will:  
-So, so there's a couple of things to note. The dev kit is a much lower resolution than the retail version will be. The dev kit's like a 800 pixel vertical height panel, 720 pixel, 720p panel. So don't, don't go out and buy this. Don't go out and buy the dev kit. There's nothing really to use it for.
+So there's a couple of things to note. The dev kit is a much lower resolution than the retail version will be. The dev kit's like a 800 pixel vertical height panel, 720 pixel, 720p panel. So don't, don't go out and buy this. Don't go out and buy the dev kit. There's nothing really to use it for.
 
 [00:19:05] Adam:  
 Okay.
@@ -1433,7 +1433,7 @@ It was. It was. It looked like -
 Very, very flat when I couldn't see any of the seams.
 
 [00:28:37] Will:  
-When it went back down, it took a second to kind of recess fully, but it seemed like it was. It seemed it was. It was definitely interesting. I, I don't like. I think that solves the problem that I don't have at this point, but it looked cool.
+When it went back down, it took a second to kind of recess fully, but it seemed like it was. It seemed it was. It was definitely interesting. I don't like. I think that solves the problem that I don't have at this point, but it looked cool.
 
 [00:28:50] Adam:  
 Solving problems you don't have, yeah, since, yeah.

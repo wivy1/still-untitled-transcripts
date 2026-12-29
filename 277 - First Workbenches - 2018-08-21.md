@@ -302,7 +302,7 @@ Wait, explain
 The microphone.
 
 [00:11:53] Adam:  
-Oh yes, no. So we're doing we did an episode on MythBusters Junior about a sound, and I wanted the audience. I wanted the audience to have as physical a connection to the chain of recording sound that we had on the show, and I didn't. I was able to use a microphone that I learned about in Third Man, which was a ribbon microphone, which is this absolutely infinitesimally thin ribbon of metal used to transmit the signal of sound into the recording device and we used that on the Third Man recording, and I used it on MythBusters Junior.
+Oh yes, no. So we're doing we did an episode on MythBusters Junior about a sound, and I wanted the audience to have as physical a connection to the chain of recording sound that we had on the show, and I didn't. I was able to use a microphone that I learned about in Third Man, which was a ribbon microphone, which is this absolutely infinitesimally thin ribbon of metal used to transmit the signal of sound into the recording device and we used that on the Third Man recording, and I used it on MythBusters Junior.
 
 [00:12:33] Norm:  
 That was awesome. I could tell he was pleased that that bit came to fruition.

@@ -116,7 +116,7 @@ So I can see 40 people right here.
 Wow.
 
 [00:08:01] Mike Birbiglia:  
-And if I'm monologuing to two, I can see 40 people right here and 40 different people right there. So when I go back to to three, it's like it actually is the effect of It's a type of being in the same room. It's not being in the same room, but it's a type of it.
+And if I'm monologuing to two, I can see 40 people right here and 40 different people right there. So when I go back to three, it's like it actually is the effect of It's a type of being in the same room. It's not being in the same room, but it's a type of it.
 
 [00:08:23] Norm:  
 Well, it also looks like even -

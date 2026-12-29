@@ -26,7 +26,7 @@ Yes, this is the first time we've ever done this. I think, Adam, you're still to
 I know I'm in Minneapolis, Minnesota.
 
 [00:00:41] Will:  
-So, so Neil Gaiman country.
+So Neil Gaiman country.
 
 [00:00:43] Adam:  
 I'm in Neil Gaiman country. Actually, I had dinner last night with the lovely and talented Bill Corbett from Mystery Science Theater 3000 and RiffTrax.

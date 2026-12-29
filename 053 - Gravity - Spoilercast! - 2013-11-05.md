@@ -1175,7 +1175,7 @@ She'd go 180, right,
 And count 45, 90, 180, and then launch.
 
 [00:32:34] Will:  
-Yeah. So, so, and that stuff also falls in the if you think about it too much, you are not going to have fun.
+Yeah. So, and that stuff also falls in the if you think about it too much, you are not going to have fun.
 
 [00:32:40] Adam:  
 And you don't need to think about it too much. The physics of using a jet to control yourself - if you had something that had that much power - you would have the same problems that they showed her having.

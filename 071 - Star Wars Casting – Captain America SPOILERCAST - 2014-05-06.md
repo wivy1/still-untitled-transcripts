@@ -1232,7 +1232,7 @@ And he uses slow motion as a way to try to explain the action.
 Whereas with a director like Jon Favreau, you always know where you are in physical space with Jon Favreau. He's a very hands-on director who wants to put you in physical space. And Winter Soldier, all those fight sequences, I think, are great because you understand where everyone is as stuff is happening.
 
 [00:31:23] Norm:  
-And those are complex environments. they’re talking about in terms of the highway and cars. Well, the chase scene going on at the same time.
+And those are complex environments they’re talking about in terms of the highway and cars. Well, the chase scene going on at the same time.
 
 [00:31:29] Adam:  
 Absolutely, Whedon does that beautifully in Avengers again. Just fighting across all of New York, and you never feel like you don't know where everyone is.

@@ -1079,7 +1079,7 @@ That was one thing that I kept on being disappointed and like, come on, Hulk! I 
 Save it for second part.
 
 [00:30:00] Will:  
-I mean that's the thing is I loved I loved the idea of Ruffalo and the Hulk having like having a real problem with each other.
+I mean that's the thing is I loved the idea of Ruffalo and the Hulk having like having a real problem with each other.
 
 [00:30:07] Adam:  
 Ruffalo tries to bring the Hulk out. I love the Hulk comes out and goes no and comes back to Ruffalo girl and Ruffalo goes no

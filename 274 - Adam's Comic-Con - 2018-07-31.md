@@ -971,7 +971,7 @@ It's pretty good.
 I'm for the most part not watching trailers. Although I did want to see how they improved Alita: Battle Angel, and I thought the new trailer for that looks terrific.
 
 [00:25:25] Will:  
-I. I almost watched the Godzilla trailer yesterday.
+I almost watched the Godzilla trailer yesterday.
 
 [00:25:27] Norm:  
 It's so good. That one, I would say, if you can avoid watching it on your laptop or phone and save to watch it in a theater, that trailer is an experience in a theater.

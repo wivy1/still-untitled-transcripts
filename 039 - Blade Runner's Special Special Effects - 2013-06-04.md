@@ -296,7 +296,7 @@ It was months, yeah, and there's a building down right at the Powell Street exit
 Literally, just unbelievable stuff. And then I was also watching this building being built, commuting every day, and we thought, I swear, we all thought we were working on another Blade Runner.
 
 [00:06:45] Will:  
-So, so I saw that movie, and I remember being unimpressed with it at the time. Has it - have you watched it recently? Has it aged well?
+So I saw that movie, and I remember being unimpressed with it at the time. Has it - have you watched it recently? Has it aged well?
 
 [00:06:50] Adam:  
 I have heard, and I haven't gone and tested this. I have actually heard that A.I. weathers incredibly well.
@@ -752,7 +752,7 @@ There is time for them to do some romantic compendium, looking back at A.I., and
 Right, and the door at the end of Matrix Revolutions.
 
 [00:22:41] Adam:  
-But, but the issue about Blade Runner goes into incredible detail about the process of the in-camera effects, and when you look at it, the proof is in the pudding. There's just nothing that quite looks that fantastic.
+But the issue about Blade Runner goes into incredible detail about the process of the in-camera effects, and when you look at it, the proof is in the pudding. There's just nothing that quite looks that fantastic.
 
 [00:22:55] Will:  
 Was this something that they - clearly people had been doing in-camera effects with multiple exposures for a long time?

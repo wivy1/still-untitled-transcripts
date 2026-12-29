@@ -68,7 +68,7 @@ And then they were angry, it turns out. So...
 So I received three boxes today. It is a project which we will totally cover the unwrapping of, and the construction of, because it is totally one of my always wants. This is an item that I received for a really good deal, and it's going to require a lot of work to get it up and running.
 
 [00:01:08] Will:  
-So, so some of the work has already been done.
+So some of the work has already been done.
 
 [00:01:10] Adam:  
 Some of the work has already been done. There's a lot of assembly. There's over 120 parts or something like this to this thing. I have to have it chromed, and then I have to put it together. But it's going to be a totally killer, killer addition to the man cave.

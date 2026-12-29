@@ -395,7 +395,7 @@ Yeah,
 It's Ian Holm was one of those actors that he's been everything. He's like you can't pinpoint one iconic role, and maybe it's. For it's a cross generational.
 
 [00:11:58] Will:  
-Yep. I look for me the first time I realized who Ian Holm was probably was watching the the Lord of the Rings, right?
+Yep. I look for me the first time I realized who Ian Holm was probably was watching the Lord of the Rings, right?
 
 [00:12:07] Adam:  
 Oh wow.

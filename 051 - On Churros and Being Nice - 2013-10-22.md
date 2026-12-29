@@ -551,7 +551,7 @@ Yeah, yeah, Will McAvoy was very in season one. He was incensed by the comments 
 Well, this is if you want to crawl back. I love Aaron Sorkin. If I am graced with enough like wonderfulness for you to actually listen to this podcast, I will say I love everything you've ever done. But Aaron Sorkin has a very complicated relationship to the World Wide Web, going all the way back to Sports Night, exemplified deeply in The West Wing.
 
 [00:13:23] Will:  
-So, so I mean, so what's the underlying problem with comments? Because the PopSci thing is just an example. It seems to me that there is a overall lack of civility that has arisen on the internet.
+So I mean, so what's the underlying problem with comments? Because the PopSci thing is just an example. It seems to me that there is a overall lack of civility that has arisen on the internet.
 
 [00:13:38] Adam:  
 Yeah, it's I equate it to people to the if someone cut in front of you in line, you wouldn't go, dude. You wouldn't do that. Maybe

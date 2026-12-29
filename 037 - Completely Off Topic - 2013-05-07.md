@@ -122,7 +122,7 @@ What's that?
 Who wouldn't want to be a golden god?
 
 [00:01:11] Will:  
-It's, it's a wonderful - if you have not watched it, and that's one of the few movies I've seen that the director's cut version, the super long, like everything, nothing was cut out. All the stuff that Cameron Crowe shot that he liked, it's all in there, and it's great.
+It's a wonderful - if you have not watched it, and that's one of the few movies I've seen that the director's cut version, the super long, like everything, nothing was cut out. All the stuff that Cameron Crowe shot that he liked, it's all in there, and it's great.
 
 [00:01:21] Adam:  
 Well, we talked about this, right? Did we talk about the Stairway to Heaven scene?
@@ -806,7 +806,7 @@ Really, from Airwolf?
 Could - yeah, but I like to think of him as from Hooper.
 
 [00:16:26] Will:  
-Well, I, I grew up - I'm going to go ahead and tell you, Airwolf, featuring the comic stylings of Ernest Borgnine, was a regular viewing in my household when I was 10 years old or however old I was.
+Well, I grew up - I'm going to go ahead and tell you, Airwolf, featuring the comic stylings of Ernest Borgnine, was a regular viewing in my household when I was 10 years old or however old I was.
 
 [00:16:37] Adam:  
 So The Stunt Man is a really dark movie starring Peter O'Toole as a crazy director, and I think, I could be wrong on this, it's Jan-Michael Vincent, and someone will no doubt correct me if I am wrong.
@@ -839,7 +839,7 @@ The Kevin Smith movies have great commentaries as a general rule.
 I would have no doubt about that.
 
 [00:17:29] Will:  
-Yeah, he's, he's just a - it's like an episode of SModcast, but, you know, about that movie, and -
+Yeah, he's just a - it's like an episode of SModcast, but, you know, about that movie, and -
 
 [00:17:34] Adam:  
 Right.
@@ -1004,7 +1004,7 @@ I do believe that.
 Yeah, somebody's done that. I'm sure.
 
 [00:22:44] Adam:  
-And then, uh, yeah, I was, I, I, I really - that's an example where whatever, however many director's cuts there were, three or four, I saw all of them.
+And then, uh, yeah, I was, I really - that's an example where whatever, however many director's cuts there were, three or four, I saw all of them.
 
 [00:22:52] Norm:  
 There were seven on the final, I think, right?
