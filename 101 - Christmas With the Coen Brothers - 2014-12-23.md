@@ -1385,7 +1385,7 @@ He's like Bruce Willis. He's like old Bruce Willis. No, but he has no. He's like
 Yeah, not no significant. No, much
 
 [00:28:55] Adam:  
-More character actor. Much more disappears into his roles, and you don't even notice him. He plays the villain in the Second Bourne film.
+More character actor. Much more disappears into his roles, and you don't even notice him. He plays the villain in the second Bourne film.
 
 [00:29:01] Norm:  
 Yes,
@@ -1421,7 +1421,7 @@ It's just just movies that feature Karl Urban.
 I totally. I love that.
 
 [00:29:21] Will:  
-Run out the Castro for a day. Run eight films back to back. See the evolution of urban.
+Run out the Castro for a day. Run eight films back to back. See the evolution of Urban.
 
 [00:29:27] Adam:  
 I think that there is something in a film festival that we should talk about. That okay, like seriously?

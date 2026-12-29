@@ -290,7 +290,7 @@ Right
 There's none of that no they're really nice
 
 [00:08:18] Adam:  
-So I we're late with the podcast this week
+So we're late with the podcast this week
 
 [00:08:22] Will:  
 I know Norm's slacking as always

@@ -101,7 +101,7 @@ And when the wind blows, not only do they kind of move like the Alhambra water t
 Yes.
 
 [00:04:10] Adam:  
-It when you look at one, the tree looks like it's applauding you. It looks like an adulation from a plant, and it's like yay as you walk by, and it makes this beautiful shhh sound.
+When you look at one, the tree looks like it's applauding you. It looks like an adulation from a plant, and it's like yay as you walk by, and it makes this beautiful shhh sound.
 
 [00:04:20] Norm:  
 That's I know exactly the sound you're talking about when you talk about those sequins.

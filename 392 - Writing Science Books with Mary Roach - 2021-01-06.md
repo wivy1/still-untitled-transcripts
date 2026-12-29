@@ -680,7 +680,7 @@ Back in the, um, well, not so much these days. I think it was back in my 20s and
 Oh no, I remember you saying that one of your favorite things to do is to look out the window of a plane and go, " What is that? Oh my god, I want to go there!"
 
 [00:41:51] Mary Roach:  
-Yes, yes, just fly. Yeah, exactly. The more desolate and weird, the better. Like flying, I remember flying over. The Arctic, just like there's just nothing there, just like weird lakes and shit. And I would, I that that's the kind of place. It - didn't they someone ended up doing the show you and I talked about.
+Yes, yes, just fly. Yeah, exactly. The more desolate and weird, the better. Like flying, I remember flying over the Arctic, just like there's just nothing there, just like weird lakes and shit. And I would, I that that's the kind of place. It - didn't they someone ended up doing the show you and I talked about.
 
 [00:42:08] Adam:  
 Did they really?
@@ -710,7 +710,7 @@ Oh well, they went ahead and did it. Some version of
 Television,
 
 [00:42:37] Mary Roach:  
-Television. Yeah, but um, uh, yeah, I just I want to keep I want to go to those weird, obscure corners. I mean, there are a lot left out there to go to.
+Television. Yeah, but um, uh, yeah, I just - I want to keep - I want to go to those weird, obscure corners. I mean, there are a lot left out there to go to.
 
 [00:42:48] Adam:  
 And you've been to Antarctica like more than a few times, right?

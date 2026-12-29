@@ -551,7 +551,7 @@ Look, and if you think you should be suspicious of my review because of how much
 Another thing is that you don't. You said you don't need to see the original.
 
 [00:28:14] Adam:  
-You really don't. They really crafted it so that you don't. But if you know the film, if you know the original well. And the better that you know the original, the more small tips of the hat there are. I'm not even going to say they're Easter eggs because they're not nearly so obvious.
+You really don't. They really crafted it so that you don't. But if you know the film, if you know the original well, and the better that you know the original, the more small tips of the hat there are. I'm not even going to say they're Easter eggs because they're not nearly so obvious.
 
 [00:28:32] Norm:  
 Woven into the tapestry.

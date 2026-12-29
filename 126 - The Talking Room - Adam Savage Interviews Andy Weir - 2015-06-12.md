@@ -986,7 +986,7 @@ Wow!
 That was call my dad at seven in the morning. Like as soon as I saw that email, I'm like, yeah, that was exciting.
 
 [00:39:52] Adam:  
-I can imagine. Is anything that you're now that you are conversing with the very engineers who you've been representing in the book? Do you have other ideas for another space-themed book?
+I can imagine. Is anything that you're... now that you are conversing with the very engineers who you've been representing in the book. Do you have other ideas for another space-themed book?
 
 [00:40:06] Andy Weir:  
 I have. So I have. I have ideas for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publishers like, "What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
@@ -1199,7 +1199,7 @@ As for other NASA missions, there were a lot of them. There were not not just NA
 Do you have an example of someone that stands out?
 
 [00:46:18] Andy Weir:  
-Yeah, Gemini. I want to say eight. I might be wrong, but there is a Gemini where it was Neil Armstrong. Was the pilot,
+Yeah, Gemini. I want to say eight. I might be wrong, but there is a Gemini where it was Neil Armstrong was the pilot,
 
 [00:46:28] Adam:  
 Mm-hmm.
@@ -1322,7 +1322,7 @@ Right.
 To where Mars and Earth are, so I had to know what date.
 
 [00:51:39] Adam:  
-Oh, the transmission delay changes depending on where Mars Mars and Earth are in relation.
+Oh, the transmission delay changes depending on where Mars and Earth are in relation.
 
 [00:51:43] Andy Weir:  
 Because we could be very close together, or we can be like very far apart.

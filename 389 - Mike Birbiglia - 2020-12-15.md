@@ -347,7 +347,7 @@ Yeah.
 Yeah. I don't know how they unpacked a better show in the film, but he, Derek and Frank, spent a year in the edit room for that.
 
 [00:29:41] Mike Birbiglia:  
-Yeah. It's uncanny. I mean, if people are watching this and they're looking for something that makes you laugh and think and feel emotions, In and of Itself, I think is on Hulu or it's going to be on Hulu any day now. It like put it on your queue, whatever it is. Like, holy cow! Like, I honestly I get choked up thinking about it now.
+Yeah. It's uncanny. I mean, if people are watching this and they're looking for something that makes you laugh and think and feel emotions, In and of Itself, I think is on Hulu or it's going to be on Hulu any day now. It - like, put it on your queue, whatever it is. Like, holy cow! Like, I honestly I get choked up thinking about it now.
 
 [00:30:03] Adam:  
 Oh no! 100%. I. Also, actually, I think it intersects. The three of us have public personas, and a public person. I think the show speaks deeply to the side that we decide to show people and the side that we don't. And when you're in the business of being front public facing, all the psychological machinations that happen in there are I think augmented in some ways. And he speaks deeply to that.
@@ -371,7 +371,7 @@ It's very intense.
 Well, I guess the final magic trick in the show is a transformation that I don't think a magician has ever tried before - a kind of transformation - and the film perfectly illustrates that transformation.
 
 [00:31:55] Mike Birbiglia:  
-It really does, and like I think I said this to Derek, and I said it to Frank also, but I said that there are things that they're doing on film that they're capturing that we as filmmakers of narrative film, and of course Frank is a narrative filmmaker also. But we're always trying to capture with performance, always.
+It really does, and like I think I said this to Derek, and I said it to Frank also, but I said that there are things that they're doing on film that they're capturing that we as filmmakers of narrative film - and of course Frank is a narrative filmmaker also - but we're always trying to capture with performance, always.
 
 [00:32:20] Adam:  
 Yeah.

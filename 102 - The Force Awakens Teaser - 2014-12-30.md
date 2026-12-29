@@ -692,7 +692,7 @@ And from at least from his work on Girls, it seems like he's completely fearless
 I totally would agree,
 
 [00:15:42] Will:  
-Which I think is super important because like this is the kind of like those kinds of roles are the ones that if you do badly, could come off really silly and goofy or leaden and boring. Yeah. And if he really leans into it hard and you know lets himself go. Who knows what will happen? It could be amazing.
+Which I think is super important because like this is the kind of like those kinds of roles are the ones that if you do badly, could come off really silly and goofy or leaden and boring. Yeah. And if he really leans into it hard and you know lets himself go, who knows what will happen? It could be amazing.
 
 [00:15:56] Adam:  
 The other thing that we've been following is the construction of the full-size Millennium Falcon out there. Is it at Elstree or Pinewood?
@@ -782,7 +782,7 @@ I'll tell you about that paint job with all the burnt metal look.
 Yeah. Like it's been rolling, and it's been heating, and.
 
 [00:18:34] Adam:  
-Yeah. So that paint job was designed by my friend Brian Gernand, and Brian ran the model shop for Episode Two. And Brian is the whole package. Hi, Brian. Brian is not only like a phenomenal job supervisor who does not like ever trickle his stress down. Or up, but maintains it where he is and keeps things running smoothly. But he's also as good or better model maker than anybody he's working with. So when it came time to figure out that paint job, Brian is the one that went into a booth for two days and figured out the like nine step process of the clear coats over metallics to get that burnt look. And I agree with you.
+Yeah. So that paint job was designed by my friend Brian Gernand, and Brian ran the model shop for Episode Two. And Brian is the whole package. Hi, Brian. Brian is not only like a phenomenal job supervisor who does not like ever trickle his stress down or up, but maintains it where he is and keeps things running smoothly. But he's also as good or better model maker than anybody he's working with. So when it came time to figure out that paint job, Brian is the one that went into a booth for two days and figured out the like nine step process of the clear coats over metallics to get that burnt look. And I agree with you.
 
 [00:19:19] Frank:  
 It’s beautiful.
@@ -803,7 +803,7 @@ I just assumed those were CG.
 No. Well, sorry. Most of the time they were, but in order to give the CG the CG guys the painting reference, they very frequently would even paint something full scale for lighting reference on set, so that you had something and you knew what it was supposed to look like in situ.
 
 [00:19:55] Will:  
-So the interesting thing to me about The fact that J. J. Abrams is doing this, he's saying he's committed to doing practical effects is where possible and where it makes sense.
+So the interesting thing to me about the fact that J. J. Abrams is doing this, he's saying he's committed to doing practical effects is where possible and where it makes sense.
 
 [00:20:03] Adam:  
 Sorry about this. A B-12 bomber is starting up right outside the shop.

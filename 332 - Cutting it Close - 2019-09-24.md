@@ -242,7 +242,7 @@ You keep giving you nothing.
 You're just like, really? That that okay? Well, wait and they're not bringing any of the energy you're bringing, and it's just horrifying.
 
 [00:07:38] Will:  
-It's so hard to be so so I did I used to do those for the Fox Radio Network when Windows when new Windowses would come out because I was the Windows guy at a computer magazine, and you'd get up at three o'clock in the morning and start talking to people in the East Coast and go all the way across the country, but there was one. There's one
+It's so hard to be so so I did - I used to do those for the Fox Radio Network when Windows when new Windowses would come out because I was the Windows guy at a computer magazine, and you'd get up at three o'clock in the morning and start talking to people in the East Coast and go all the way across the country, but there was one. There's one
 
 [00:07:55] Adam:  
 One guy.

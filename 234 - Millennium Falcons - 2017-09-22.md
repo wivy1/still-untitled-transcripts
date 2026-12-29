@@ -740,7 +740,7 @@ It's funny. My kids are big fans of Wes Anderson, so I showed them Rushmore, and
 That’s my favorite Wes Anderson film.
 
 [00:31:47] Adam:  
-My favorite. Wes Anderson movie, too.
+My favorite Wes Anderson movie, too.
 
 [00:31:48] Jeremy Williams:  
 Oh, wow,
