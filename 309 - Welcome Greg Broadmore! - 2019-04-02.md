@@ -470,7 +470,7 @@ but that's the problem. The parody isn't harsh enough to work. Like if you look 
 Yeah.
 
 [00:20:12] Will:  
-And makes it much, much, much worse. Even that's not enough of a parody joke to work in the real world.
+And makes it much, much, much worse. Even that's not enough of a parody to work in the real world.
 
 [00:20:34] Greg:  
 No, when you're in the thick of it, like the reality is darker than fiction.
