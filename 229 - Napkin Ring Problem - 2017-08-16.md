@@ -92,10 +92,10 @@ Is it that long ago already?
 It was either 2014 or 2015.
 
 [00:02:21] Norm:  
-We have strong, well-faced SEO.
+We have strong Will-face SEO.
 
 [00:02:24] Will:  
-Yeah. Like, look, if you want pictures of white guys in Oculus Rifts tested, has you covered.
+Yeah. Like, look, if you want pictures of white guys in Oculus Rifts, Tested has you covered.
 
 [00:02:29] Adam:  
 I was look, I didn't even log in my head what the search term was, but I was searching for something like Apollo suit connector.

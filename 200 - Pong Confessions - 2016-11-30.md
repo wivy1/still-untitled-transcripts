@@ -557,7 +557,7 @@ I can't even tell you how much I love hearing, "I love Tested." I you know that 
 Sounds like a good long holiday.
 
 [00:19:24] Adam:  
-Frankly, look, there's a most people in the rest of the country don't realize, but there's this rivalry between San Francisco and Los Angeles that Los Angeles doesn't really know about.
+Frankly, look, most people in the rest of the country don't realize, but there's this rivalry between San Francisco and Los Angeles that Los Angeles doesn't really know about.
 
 [00:19:35] Norm:  
 Am I right? You’re saying We have a chip on our shoulder.

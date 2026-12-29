@@ -281,7 +281,7 @@ Yes,
 It has been a very thorny, complicated thing. It's one of the reasons there was never licensed products out of Blade Runner. I mean, me and my fellow Blade Runner blaster collecting fanatics, no one's ever been able to get a license. And a few years ago, Alcon Entertainment bought, somehow navigated through whatever that thicket of legal difficulties were to obtain the rights and reboot this.
 
 [00:09:51] Norm:  
-Yeah. And the fear with a sequel, reboot, prequel, some type of follow up for something that's so treasured is: Does it feel like it's a money grab? How involved were the original creative force behind the original film? What is is this film a logical continuation? Is it a? I mean, it's been many years, so like so many questions.
+Yeah. And the fear with a sequel, reboot, prequel, some type of follow up for something that's so treasured is: Does it feel like it's a money grab? How involved were the original creative force behind the original film? Is this film a logical continuation? Is it a? I mean, it's been many years, so like so many questions.
 
 [00:10:10] Adam:  
 And we've been privy to so many different categories of reboots. The Total Recall reboot is a lower budget, adjusted dollars version of its original, with clearly the hope that like oh the love of this franchise will get us to make our money back. We don't have to worry too much about plot or character or script. And so we've seen so many of those.
