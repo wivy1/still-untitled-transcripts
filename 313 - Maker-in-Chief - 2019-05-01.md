@@ -296,7 +296,7 @@ No, it wasn't too bad. Your voice just starts to become unusable after six hours
 Oh wow!
 
 [00:07:24] Adam:  
-Obviously, he's a singer. He's wonderful with his voice. It’s - You feel like you're just having a conversation with Jeff. And the other one is Elizabeth Gilbert's book, Big Magic. Elizabeth Gilbert famously wrote Eat, Pray, Love, but she also wrote one of my favorite books of the last five years, which is called a piece of fiction called The Signature of All Things, which is a jaw-droppingly beautiful book. And in Big Magic, she reads, and in a very Her audio book and Jeff's are almost an ASMR type. Like I'm really close to the mic. It's not like this blank sound space. It's more personal. And I went for that as a. I wanted it to feel more like we were in the room together rather than you're just listening to me pontificate on my history.
+Obviously, he's a singer. He's wonderful with his voice. It’s - You feel like you're just having a conversation with Jeff. And the other one is Elizabeth Gilbert's book, Big Magic. Elizabeth Gilbert famously wrote Eat, Pray, Love, but she also wrote one of my favorite books of the last five years, which is called a piece of fiction called The Signature of All Things, which is a jaw-droppingly beautiful book. And in Big Magic, she reads, and in a very—her audio book and Jeff's are almost an ASMR type. Like I'm really close to the mic. It's not like this blank sound space. It's more personal. And I went for that as a. I wanted it to feel more like we were in the room together rather than you're just listening to me pontificate on my history.
 
 [00:08:07] Norm:  
 Do they have you read it in order, chapter order? Okay, so it's not like different order. So you have a different amount of energy.

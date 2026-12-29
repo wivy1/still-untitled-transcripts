@@ -128,7 +128,7 @@ But I will tell you that after we went and saw Captain Marvel, we were both so l
 Yeah.
 
 [00:02:34] Adam:  
-And then the next night we watched Guardians two, and the next night we watched. I we didn't watch Civil War. No, a few nights later we watched Winter Soldier, and then when we went and saw End Game, we came back and the next night we watched Ragnarok, and we finished that last night. So. It's like, it's just back in that lovely. It was just like going back into that lovely universe, and I found it even more affecting the second time. I found the emotional beats hit me nice and hard. And wow, I love it when Captain Marvel goes, "Hello, Peter Parker."
+And then the next night we watched Guardians two, and the next night we watched. I we didn't watch Civil War. No, a few nights later we watched Winter Soldier, and then when we went and saw End Game, we came back and the next night we watched Ragnarok, and we finished that last night. So, it's like, it's just back in that lovely—it was just like going back into that lovely universe, and I found it even more affecting the second time. I found the emotional beats hit me nice and hard. And wow, I love it when Captain Marvel goes, "Hello, Peter Parker."
 
 [00:03:12] Norm:  
 Yeah,

@@ -194,7 +194,7 @@ I think the right. Will did the right preparation. I think the Russo brothers di
 Mm hmm.
 
 [00:04:05] Norm:  
-And that led a lot of people to believe, oh, they're making one big movie, cutting in half, like they did with The Hobbit, like they did with a bunch of other big franchises, Deathly Hallows, Harry Potter. But it really became really once watching this film. Not only yes, it is two parts of a bigger story, right? It is Thanos, Infinity Stones, all that jazz, a direct continuation. But tonally, emotionally, it is a very different movie. Even though all the same players are there, the same production team, the same composer,
+And that led a lot of people to believe, oh, they're making one big movie, cutting in half, like they did with The Hobbit, like they did with a bunch of other big franchises, Deathly Hallows, Harry Potter. But it really became real. And once watching this film, not only—yes, it is two parts of a bigger story, right? It is Thanos, Infinity Stones, all that jazz, a direct continuation. But tonally, emotionally, it is a very different movie. Even though all the same players are there, the same production team, the same composer,
 
 [00:04:35] Will:  
 And I mean, they were shot back to back.

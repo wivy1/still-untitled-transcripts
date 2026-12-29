@@ -482,7 +482,7 @@ How dare you? And I think that's like, I guess that's what I learned from you. I
 Yeah.
 
 [00:27:23] Melissa:  
-And that also comes down to the things that you make. I don't want people to say I don't want them to look at my stuff and say you can only wear that with another like fantasy armor piece. I feel like that's where it can start.
+And that also comes down to the things that you make. I don't want people to say—I don't want them to look at my stuff and say you can only wear that with another like fantasy armor piece. I feel like that's where it can start.
 
 [00:27:34] Adam:  
 Oh, I love that you think of it as also as high fashion.

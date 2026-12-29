@@ -136,10 +136,10 @@ It's oxygen deprivation. It's the entire second and third act.
 [00:03:12] Norm:  
 Yes, but before we talk about Birdman, two recommendations. One is on Amazon streaming, Amazon Prime streaming. It's a pilot. They do pilot season every year.
 
-[00:03:12] Will:  
+[00:03:22] Will:  
 Okay.
 
-[00:03:12] Norm:  
+[00:03:22] Norm:  
 So Amazon commissions a bunch of pilots, which TV networks typically do. Also, but many you don't ever see because they greenlight the ones they know have so many to put on the schedule. Amazon commissions pilots and then puts them all online. They call it pilot season, and
 
 [00:03:36] Adam:  
