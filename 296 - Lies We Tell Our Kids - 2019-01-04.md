@@ -1088,13 +1088,13 @@ Marie Kondo.
 Yeah, I don't think you could do it.
 
 [00:32:16] Will:  
-I think I
+I think.
 
 [00:32:17] Norm:  
-Was thinking about the whole time.
+I was thinking about the whole time.
 
 [00:32:18] Adam:  
-This might break her.
+This just might break her.
 
 [00:32:19] Will:  
 I want to see who wins. It's like a movable object. Like no, no,
