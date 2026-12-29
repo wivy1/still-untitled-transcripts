@@ -650,7 +650,7 @@ Yeah, yeah. Is that a public tour or did you guys get special access?
 It was very special access in fact it's it was a very apparently a very rare, rare treat, but
 
 [00:27:49] Norm:  
-Wow! Scale is absolutely one of those things where it's so tough to experience that. Even if you have a 360 panorama,
+Wow! Scale is absolutely one of those things where it's so tough to experience that, even if you have a 360 panorama,
 
 [00:27:56] Will:  
 Yeah, nothing captures it.

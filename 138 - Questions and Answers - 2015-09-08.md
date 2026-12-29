@@ -764,7 +764,7 @@ The one at the end of The Weather Girl.
 The one of the Weather Girl,
 
 [00:26:48] Will:  
-the Nicole Kidman movie.
+The Nicole Kidman movie?
 
 [00:26:49] Adam:  
 Oh, what's that? To die for.

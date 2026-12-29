@@ -800,7 +800,7 @@ And while that may be interesting, even for the audience member to know as a per
 Well, and we live in an age now where our internet is nothing but a bunch of like turd blossom Dwight Schrutes out there who's like, I found one opposing case to your argument, therefore you are invalid.
 
 [00:20:03] Will:  
-My favorite the best thing I saw on Twitter today was. Like you know, the Goofs page on IMDb. It was a goof for the Bourne Supremacy.
+My favorite the best thing I saw on Twitter today was like, you know, the Goofs page on IMDb. It was a goof for the Bourne Supremacy.
 
 [00:20:03] Unknown speaker:  
 Yeah,

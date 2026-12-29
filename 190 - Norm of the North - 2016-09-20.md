@@ -563,7 +563,7 @@ But to answer your question, like it's it was life changing. There are moments w
 I just read this long, wonderful blog post by a guy who was hired to fly. He was hired to fly a private plane from Sweden to San Diego,
 
 [00:14:05] Will:  
-that's a long way.
+That's a long way.
 
 [00:14:06] Adam:  
 And you do this hop: you go Sweden to Iceland, Iceland to Greenland, Greenland to Canada, and then down. And there's this. As he was doing the map, you notice that he gets to Hudson Bay and goes south instead of east or south, and it's because Hudson Bay up there. I didn't realize how big things are up there. The going right across Hudson Bay would be a wider stretch than either of the ocean crossings from Sweden.

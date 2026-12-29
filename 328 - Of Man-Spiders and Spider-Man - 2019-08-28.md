@@ -941,7 +941,7 @@ It's the thing. Watching the movie three times, I'm like, oh, wow, she's doing a
 So that's an interesting thing that like maybe he doesn't see that she's more like him than he realizes. But she's fantastic in both movies. I just I she's very compelling and very real, and they don't just make her a cardboard cutout at all.
 
 [00:22:48] Will:  
-She was really served well by the first movie. Not you not realizing that she's MJ until the very end of the film, and her kind of debt. You think she's like the female sidekick, deadpan comic relief character, and then you're like, oh, oh, wait, I missed something important here. The thing that I love is. Him figuring out the Edith bit, like the Edith, is a really lovely MacGuffin for this movie because it actually gives him way too much power.
+She was really served well by the first movie. Not you not realizing that she's MJ until the very end of the film, and her kind of debt. You think she's like the female sidekick, deadpan comic relief character, and then you're like, oh, oh, wait, I missed something important here. The thing that I love is him figuring out the Edith bit, like the Edith, is a really lovely MacGuffin for this movie because it actually gives him way too much power.
 
 [00:23:18] Adam:  
 It's incredible.

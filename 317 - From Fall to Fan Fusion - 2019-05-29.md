@@ -1121,7 +1121,7 @@ It doesn't even.
 You're probably fine.
 
 [00:30:30] Norm:  
-You don't need to. But the thing I should. I'll give some new links to. Is after every episode this past season, because every episode this last season was an hour and a half, basically a movie that they made for like $15 million
+You don't need to. But the thing I should. I'll give some new links to, is after every episode this past season, because every episode this last season was an hour and a half, basically a movie that they made for like $15 million
 
 [00:30:30] Adam:  
 Yeah.
