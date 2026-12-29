@@ -491,15 +491,15 @@ Did you ever work fast food?
 I never worked fast food. I did work. I feel like a sort of equivalent. I worked in a survey call center.
 
 [00:10:51] Will:  
-Oh, oh, that's much worse. That is like a hold on like a legit call center or a oh yeah like a customer service call center.
+Oh, oh, that's much worse. That is like a hold on like a legit call center or a oh yeah like a customer service call center?
 
 [00:10:59] Adam:  
-No no no no. This was a call center where we did surveys literally. So people would hire us to like call some town in Connecticut and do. Really, impossibly large numbers of questions, like 70 questions.
+No no no no. This was a call center where we did surveys literally. So people would hire us to like call some town in Connecticut and do really impossibly large numbers of questions, like 70 questions.
 
-[00:10:59] Will:  
+[00:11:12] Will:  
 Oh, wow!
 
-[00:10:59] Adam:  
+[00:11:13] Adam:  
 On the two people running for office in that city,
 
 [00:11:17] Will:  

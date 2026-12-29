@@ -770,7 +770,7 @@ After looking at the exhibit,
 Yeah.
 
 [00:21:47] Adam:  
-Yeah, I think that Kubrick shot as much as he possibly could, so that when he got into the edit room, he could the film that came out of the edit bay could be what it wanted to be. That he had all the coverage necessary to let the thing unfold in and of itself, and I, it's an amazing. That's a wonderful way to work, but it's very different than the mythos of the hyper precision.
+Yeah, I think that Kubrick shot as much as he possibly could, so that when he got into the edit room, he could—the film that came out of the edit bay could be what it wanted to be, that he had all the coverage necessary to let the thing unfold in and of itself, and I, it's an amazing—that's a wonderful way to work, but it's very different than the mythos of the hyper precision.
 
 [00:22:10] Norm:  
 And it just happens that because he has a great eye, every shot that he shot was probably fantastic.

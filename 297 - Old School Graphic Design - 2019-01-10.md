@@ -362,7 +362,7 @@ I've never been able to figure out InDesign even a little bit.
 You're a Quark person.
 
 [00:10:38] Adam:  
-I am. Not only am I Quark person, but I am. I'm like I need to find a Quark jockey because I have all I Quark is and what you're describing is QuarkXPress works the way pre digital designers think.
+I am. Not only am I a Quark person, but I am. I'm like I need to find a Quark jockey because I have all I Quark is and what you're describing is QuarkXPress works the way pre digital designers think.
 
 [00:10:53] Will:  
 Yeah,
@@ -893,7 +893,7 @@ Well, figuring out the routes was unbelievably challenging on those. Yeah,
 Amazing.
 
 [00:28:02] Will:  
-I watched. I did a double feature this weekend of Bourne the Third Bourne movie, the Bourne Ultimatum. I think
+I did a double feature this weekend of Bourne, the third Bourne movie, The Bourne Ultimatum, I think.
 
 [00:28:14] Adam:  
 That's the last one with Matt Damon.

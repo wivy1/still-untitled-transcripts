@@ -754,14 +754,14 @@ One recommendation I have on Netflix is a Dave Attell, Jeff Ross comedy special.
 [00:25:08] Adam:  
 Yeah.
 
-[00:25:08] Norm:  
+[00:25:17] Norm:  
 Called Bumping Mics.
 
 [00:25:18] Adam:  
-Bumping mics.
+Bumping Mics.
 
 [00:25:19] Norm:  
-Bumping mics, and their humor may not be everyone, but their Jeff Ross is the.
+Bumping Mics, and their humor may not be everyone, but they're... Jeff Ross is the.
 
 [00:25:24] Adam:  
 Oh, Jeffrey Ross.

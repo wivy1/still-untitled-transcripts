@@ -1232,10 +1232,10 @@ Avengers. There have been three Avengers films.
 One, three, two.
 
 [00:32:54] Adam:  
-Wait, name them again.
+Wait, name them again?
 
 [00:32:55] Norm:  
-Avengers: Age of Ultron, Infinity War.
+Avengers, Age of Ultron, Infinity War.
 
 [00:32:59] Adam:  
 Yeah, one, three, two. I'm going to go with that too. Wow, this seems to be a pattern. One, three, two.

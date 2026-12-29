@@ -980,7 +980,7 @@ I introduce
 It's the thing. It's where I can it puts my imposter complex the farthest into the distance.
 
 [00:21:15] Rebecca:  
-Yes, yes. I introduced Lucky Yates to Terry Gilliam, and it was maybe like one of the great, top 10 greatest moments of my life.
+Yes, yes. I introduced Lucky Yates to Terry Gilliam, and it was maybe like one of the top 10 greatest moments of my life.
 
 [00:21:23] Adam:  
 Wow.

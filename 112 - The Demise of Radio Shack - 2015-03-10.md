@@ -74,7 +74,7 @@ Perfect. That's good.
 [unclear: Nutra second] flavor.
 
 [00:02:58] Will:  
-And we're back. The screwdriver shops are places where you could go to buy PC components in the early days of PC building, say the early to mid '90s, before everybody got internet access, and then were able to take advantage of things like what was it? Price Watch was the one. Is it was the first one? Like the PC Price Matching Engine, which was a nationwide network of screwdriver shops, and they would all compete to get the lowest prices on white box hardware that was straight from the east. It was a short period of time that stuff happened because then CompUSA rose and those places went away. But both Radio Shack and screwdriver shops are kind of, in my mind, is the same thing because there were places that old nerds would go to share information and talk shop and find out what was the latest stuff. Yeah. In the days before message boards,
+And we're back. The screwdriver shops are places where you could go to buy PC components in the early days of PC building, say the early to mid '90s, before everybody got internet access, and then were able to take advantage of things like what was it? Price Watch was the one—was the first one? Like the PC Price Matching Engine, which was a nationwide network of screwdriver shops, and they would all compete to get the lowest prices on white box hardware that was straight from the east. It was a short period of time that stuff happened because then CompUSA rose and those places went away. But both Radio Shack and screwdriver shops are kind of, in my mind, is the same thing because there were places that old nerds would go to share information and talk shop and find out what was the latest stuff. Yeah. In the days before message boards,
 
 [00:03:44] Norm:  
 I am not too young to remember these. It's when you would also find the price in the magazine. There were small chains of these shops. I didn't call them screwdrivers; other computer shops, but there would be like you'd have to get one of those trade publications or something like Computer Currents or Computer Shopper, and oh yeah, the franchise would like they would issue you know this month this went down $7 and you bring the magazine in and they would have a copy and that's how they would figure out their own prices as well. Wow.
@@ -596,7 +596,7 @@ Synergy, that's right.
 And their vertical integration partners. You have to enhance your core competencies so you can lean into new verticals and you know expand into emerging markets around the world.
 
 [00:24:19] Adam:  
-You're so. Do you know about Battledecks?
+You're so—do you know about Battledecks?
 
 [00:24:21] Will:  
 Ah, no.

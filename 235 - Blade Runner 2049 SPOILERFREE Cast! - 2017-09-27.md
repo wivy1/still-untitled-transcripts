@@ -107,7 +107,7 @@ Let's talk about something that happened to me recently.
 Oh, okay. Do tell.
 
 [00:02:37] Adam:  
-I was lucky enough to be among the early people to see a screening of Denis Villeneuve's new sequel to Blade Runner to 2049.
+I was lucky enough to be among the early people to see a screening of Denis Villeneuve's new sequel to Blade Runner, Blade Runner 2049.
 
 [00:02:48] Unknown speaker (Norm or Mark):  
 Oh my goodness!

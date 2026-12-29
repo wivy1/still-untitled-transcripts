@@ -317,7 +317,7 @@ Oscars, you mean
 The Oscars? Sorry,
 
 [00:07:28] Adam:  
-I'll. You know what? I don't know, but I suspect you know same in the same way that the Creative Arts Emmys, the Schmies that I have gone to, is cut down to like 75 minutes and aired on during the daytime on some.
+I'll. You know what? I don't know, but I suspect you know same in the same way that the Creative Arts Emmys, the Schmies that I have gone to, is cut down to like 75 minutes and aired during the daytime on some.
 
 [00:07:45] Norm:  
 Yeah, for the Oscars, it's barely acknowledged. You have like one shot of Patrick Stewart and some of the recipients.

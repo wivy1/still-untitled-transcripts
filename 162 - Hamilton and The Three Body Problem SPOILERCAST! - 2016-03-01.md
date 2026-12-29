@@ -179,7 +179,7 @@ Well, so when we, when occasionally we put out calls for books, and this is one 
 And it's pretty dense,
 
 [00:07:43] Will:  
-Epic, but it's dense, and it jumps back and forth in places and times. The framework story is takes place on Earth over the last 60 years or so, starting in the Chinese Cultural Revolution, which happened in the late '50s, started in the late '50s, early '60s. We've talked about it a little bit. It's interesting to me. Because it parallels our kind of modern American rejection of science and scientific study,
+Epic, but it's dense, and it jumps back and forth in places and times. The framework story takes place on Earth over the last 60 years or so, starting in the Chinese Cultural Revolution, which happened in the late '50s, started in the late '50s, early '60s. We've talked about it a little bit. It's interesting to me because it parallels our kind of modern American rejection of science and scientific study,
 
 [00:08:09] Adam:  
 Such as the cultural revolution.

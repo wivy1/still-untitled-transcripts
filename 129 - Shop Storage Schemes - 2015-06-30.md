@@ -542,7 +542,7 @@ What do you think about what's normally in them? It's TV dinners, right?
 Yeah. So if you are going to invest in these and you want them to hold weight, I might recommend that you run strips of UHMW, rivet it to the underside of the drawers, drawer slides, so that they move easier.
 
 [00:20:07] Will:  
-UHMW.
+UHMW?
 
 [00:20:07] Adam:  
 UHMW is a type of bearing plastic that, if you look it up, UHMW, you can buy scraps of this on eBay, or you can buy it in sheets at any supplier like McMaster-Carr. It stands for ultra high molecular weight plastic, and you can buy it in white or black. It's easy to drill, easy to sand, easy to machine. It doesn't gall up like nylon does, but it has this very specific property that's awesome. We used it. I first used it in the theater industry. Its main mechanical property is that it feels a little like Teflon in its density, but not slippery like that. But UHMW has this property that the harder you push on it, the better it slides.

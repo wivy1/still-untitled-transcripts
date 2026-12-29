@@ -839,7 +839,7 @@ And you don't know how it's going to go for nine hours after the event.
 Right. Oh my god.
 
 [00:27:22] Will:  
-Or and we won't get all the data for what I think they said two years is what it's coming in at like 300 baud or whatever the speed of the deep space network is in that range. God. Yeah,
+Or and we won't get all the data for what I think they said two years is what it's coming in at like 300 baud or whatever the speed of the Deep Space Network is in that range. God. Yeah,
 
 [00:27:31] Adam:  
 Wow!

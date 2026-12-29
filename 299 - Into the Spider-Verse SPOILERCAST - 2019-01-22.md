@@ -1904,7 +1904,7 @@ Of course. How is that not like the last season of the O. C. ? It was one. The b
 And that's exactly where this is.
 
 [00:43:40] Adam:  
-Oh, the Americans.
+Oh, The Americans.
 
 [00:43:41] Norm:  
 It's about a marriage. It's a great partnership,
