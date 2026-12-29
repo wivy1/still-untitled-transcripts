@@ -650,7 +650,7 @@ No, just immerse yourself.
 Happen.
 
 [00:18:14] Kishore:  
-And I, when I saw it, I got tickets sort of last minute, and I was sitting near the back, and Frank Oz was sitting next to me, like he was just sitting like two chairs down from you.
+And I, when I saw it, I got tickets sort of last minute, and I was sitting near the back, and Frank Oz was sitting next to me, like he was just sitting like two chairs down from me.
 
 [00:18:25] Adam:  
 Frank Oz directed in and of itself.

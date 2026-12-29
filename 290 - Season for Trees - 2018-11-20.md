@@ -179,7 +179,7 @@ No, I like the full yams. I love love Pecan pie too.
 See, I am. We're pumpkin and apple. I don't know. Yeah. I only make pecan if we have a guest that really is into pecan pie. But the spatchcock turkey, like we've talked about it before on the podcast,
 
 [00:05:20] Adam:  
-Kenji's Kenji López-Alt is going off on it on Twitter.
+Kenji López-Alt is going off on it on Twitter.
 
 [00:05:25] Will:  
 Well, so he said he's doing a pulled turkey recipe that I haven't looked at the recipe yet. But it seems it seemed interesting. It's like a slow cooked, and you end up with like essentially a pulled turkey, which I am fascinated by.

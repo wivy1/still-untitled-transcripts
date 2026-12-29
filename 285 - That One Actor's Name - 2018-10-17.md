@@ -497,7 +497,7 @@ Kurt Russell destroys the guitar.
 That's right. Not even Jeff Bridges, but he plays like the Kurt Russell character.
 
 [00:11:18] Adam:  
-10 years from now, you'll be some up up and coming director going, Kurt. This will be a great moment for the audience, and Kurt will stare at them and go, too soon. Sorry, I interrupted.
+10 years from now, you'll be some up and coming director going, "Kurt, this will be a great moment for the audience," and Kurt will stare at them and go, "Too soon." Sorry, I interrupted.
 
 [00:11:30] Norm:  
 No, it’s all right. And this is also something that would have better played as a play, I think.

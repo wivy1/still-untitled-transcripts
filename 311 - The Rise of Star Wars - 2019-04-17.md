@@ -563,7 +563,7 @@ This Christmas.
 Okay,
 
 [00:10:58] Norm:  
-That's right. But of course, the movie has been a little bit. The production for this movie has been a little different than the past ones because they had a director, Colin Trevorrow, and then they decided to not go with him, and so they went back to JJ Abrams, who came on board under the condition that he would to co-write the script.
+That's right. But of course, the movie has been a little bit—the production for this movie has been a little different than the past ones because they had a director, Colin Trevorrow, and then they decided to not go with him, and so they went back to JJ Abrams, who came on board under the condition that he would to co-write the script.
 
 [00:11:17] Jeremy:  
 Start from scratch.
