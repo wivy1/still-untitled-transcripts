@@ -530,7 +530,7 @@ But the committee, the makeup of the committee is always very interesting becaus
 Right?
 
 [00:12:16] Norm:  
-And I think that there should be nerd committee, like the national. There should be a subset of the counterparts of that committee for the National Film Archives. We're having the very same discussion that they're having,
+And I think that there should be nerd committee, like the national - there should be a subset of the counterparts of that committee for the National Film Archives. We're having the very same discussion that they're having,
 
 [00:12:29] Adam:  
 National Nerd Archives, right? About what about import?

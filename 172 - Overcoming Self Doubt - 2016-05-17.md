@@ -413,7 +413,7 @@ So you have to find your own kind of pace and rhythm.
 Have you ever felt that? We were saying earlier that feeling when you finish an awesome project. And you wonder, can you top this?
 
 [00:15:46] Adam:  
-Oh, are you kidding? What welcome to the first half of 2016. I mean I've just completed a 14 year project, and I'd love for it to happen again. No, totally. You have postpartum, slight postpartum blues at the end of. I mean I went down to LA a few weeks ago, and we pitched a bunch of networks on a show, and even that just a full week of pitching.
+Oh, are you kidding? Well, welcome to the first half of 2016. I mean I've just completed a 14 year project, and I'd love for it to happen again. No, totally. You have postpartum, slight postpartum blues at the end of - I mean, I went down to LA a few weeks ago, and we pitched a bunch of networks on a show, and even that just a full week of pitching.
 
 [00:16:08] Will:  
 Yeah.

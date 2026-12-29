@@ -386,7 +386,7 @@ Here's the I'm gonna not to play devil's advocate, but I'm gonna play devil's ad
 All right, go for it.
 
 [00:08:20] Will:  
-We're talking cellular networks are shared pipes, so everybody that's connected to the same tower shares the maximum theoretical bandwidth, just across all the devices in the thing. So if you and I and Norm are all connected to the same cellular tower, and Norm's sucking down Netflix 4K videos as fast as he can, then that means I'm gonna have a bad experience when I need to get email or whatever. So when we have a shared infrastructure
+We're talking cellular networks are shared pipes, so everybody that's connected to the same tower shares the maximum theoretical bandwidth, just across all the devices in the thing. So if you and I and Norm are all connected to the same cellular tower, and Norm's sucking down Netflix 4K videos as fast as he can, then that means I'm gonna have a bad experience when I need to get email or whatever. So when we have a shared infrastructure -
 
 [00:08:48] Norm:  
 Make the better infrastructure.
