@@ -362,7 +362,7 @@ Most most of America never watched the trailers because it did not do well. Has 
 Oh.
 
 [00:11:13] Norm:  
-But it's a fascinating. The reception to it is very fascinating because undeniably it's a fantastic film. I think we agree. It's maybe
+But the reception to it is very fascinating because undeniably it's a fantastic film. I think we agree. It's maybe
 
 [00:11:22] Adam:  
 It's phenomenal,

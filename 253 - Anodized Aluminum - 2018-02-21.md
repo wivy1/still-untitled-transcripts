@@ -484,16 +484,16 @@ Okay.
 [00:14:02] Adam:  
 So when you laser cut plywood. Cheap plywood will have voids sometimes between, and those can help; those can assist your laser cutter in burning your house down, because you can get hot gases in there, and then a little fire will shoot out. That's why at Industrial Light and Magic, it was required that you only use marine grade plywood for plywood cutting.
 
-[00:14:02] Will:  
+[00:14:22] Will:  
 Well, that’s interesting.
 
 [00:14:22] Norm:  
 Ingenuity of designing something so that could be made with the tools he had on hand - in this case, cutting quarter-inch ply and 3D printing parts the volume about the size of that bottle, right?
 
-[00:14:22] Adam:  
+[00:14:33] Adam:  
 Yeah.
 
-[00:14:22] Norm:  
+[00:14:33] Norm:  
 At most no machining, right? No metal parts.
 
 [00:14:38] Unknown speaker (Will or Adam):  

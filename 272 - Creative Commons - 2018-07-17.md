@@ -548,7 +548,7 @@ Last year, and that video is on their site, and I believe on our site as well, s
 It won't be the last time that Nicholas and I have a public conversation. We had dinner a couple of weeks ago. And there's a lot to go over. It's a really fun, it's a really lovely subject to talk about that that protection. I'm obviously I'm totally obsessed.
 
 [00:15:57] Will:  
-So just before the show, we talked about it being the 30th anniversary yesterday for us. I guess for you guys too was the 30th 30th anniversary of the release of Akira, the film.
+So just before the show, we talked about it being the 30th anniversary yesterday for us. I guess for you guys too was the 30th anniversary of the release of Akira, the film.
 
 [00:16:08] Adam:  
 Crazy, right? I saw that you tweeted that,

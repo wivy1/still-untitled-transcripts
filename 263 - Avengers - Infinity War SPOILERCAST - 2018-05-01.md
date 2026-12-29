@@ -413,7 +413,7 @@ You, Adam, saw Thursday night at a I would say a special showing because you wat
 Unbelievable how big a Thanos fan Kishore Hari actually is.
 
 [00:12:50] Will:  
-I've gotten my friend Mike is a huge Thanos fan too, and I didn't realize that there were Thanos fans before I had a conversation with him.. He's like, yeah, it's kind of an interesting world.
+I've gotten my friend Mike is a huge Thanos fan too, and I didn't realize that there were Thanos fans before I had a conversation with him. He's like, "Yeah, he's kind of got an interesting world."
 
 [00:13:01] Norm:  
 So let's set it up for us, Adam. What was it like watching the movie with Kishore?

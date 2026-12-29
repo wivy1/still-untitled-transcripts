@@ -1538,7 +1538,7 @@ Watching it is an amazing exercise in understanding why Steven Soderbergh wanted
 Right, right,
 
 [00:37:29] Norm:  
-Hour of getting people together, but it's. I want to say it's great, but it's really interesting.
+Hour of getting people together, but it's. I'm going to say it's great, but it's really interesting.
 
 [00:37:52] Will:  
 Well, there's a vibe to it that like it is a cool movie.

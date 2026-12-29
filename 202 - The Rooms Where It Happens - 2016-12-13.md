@@ -992,7 +992,7 @@ Flying is the right choice.
 It feels, even though I just got back from a crazy trip. Before that, I was back home for more than two weeks, which is the longest I've been home in six months.
 
 [00:29:53] Will:  
-Good thing you slowed down since MythBusters shut down. Adam feels.
+Good thing you slowed down since MythBusters shut down, Adam.
 
 [00:29:56] Adam:  
 Have I already said this on the podcast? We've flown 150,000 miles, 40,000 miles this year.
