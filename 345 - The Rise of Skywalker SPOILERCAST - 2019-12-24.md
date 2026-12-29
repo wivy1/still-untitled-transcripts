@@ -1328,7 +1328,7 @@ Because it's universal acclaim; it deserves it. He deserves all the praise for t
 Yeah, yeah. movie." Well, I mean, it's - I mean, look, movie executives should pay less attention to YouTube and more, more to the work, right? Like, look at the work.
 
 [00:30:45] Adam:  
-I am look at the work and look at specifically the prop that I wanted to make from this movie, the Sith Wayfinder.
+I am. Look at the work and look at specifically the prop that I wanted to make from this movie, the Sith Wayfinder.
 
 [00:30:52] Will:  
 Yeah, that cute, that
