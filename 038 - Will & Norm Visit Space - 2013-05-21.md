@@ -260,7 +260,7 @@ Yeah. Yeah.
 That was just a floor above where the current Mission Control -
 
 [00:05:59] Will:  
-We didn't go. We should have gone in there. But we also got to see next-gen mission controls. So right now they have like LCDs jammed into the big blue stations that, that you know from movies. They painted them green at some point during the shuttle days.
+We didn't go. We should have gone in there. But we also got to see next-gen mission controls. So right now they have like LCDs jammed into the big blue stations that you know from movies. They painted them green at some point during the shuttle days.
 
 [00:06:13] Adam:  
 Right.

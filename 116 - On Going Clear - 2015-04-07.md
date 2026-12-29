@@ -161,7 +161,7 @@ And to be to you know to finish this, when the writer of the book Going Clear, w
 I can't even imagine.
 
 [00:02:01] Adam:  
-And apparently HBO had. By the press accounts, 160 lawyers go over every second of going clear. The HBO doc that aired Sunday night
+And apparently HBO had, by the press accounts, 160 lawyers go over every second of going clear. The HBO doc that aired Sunday night
 
 [00:02:12] Will:  
 Yeah, Sunday night, a week ago.

@@ -896,7 +896,7 @@ There you go.
 Yeah,
 
 [00:21:10] Adam:  
-And thanks, Dad." Wick is full of little efficiencies like that. That you are just like, " Okay, I'll buy this. Okay, I'll buy this. I'll buy that too."
+And thanks, Dad." Wick is full of little efficiencies like that, that you are just like, " Okay, I'll buy this. Okay, I'll buy this. I'll buy that too."
 
 [00:21:16] Will:  
 Oh yeah!

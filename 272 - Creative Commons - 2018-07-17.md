@@ -917,7 +917,7 @@ I mean, the ideal situation is that the person over there is you're able to send
 No, that's true. That's true too. The more I talk about it out loud, the more it sounds sort of ludicrous. But for me to get precious about it.
 
 [00:28:49] Will:  
-But I mean the fear that you're going to sell the digital copy and then somebody's going to chuck it up on Pirate Bay or on BitTorrent or whatever and it's that it'll be there forever and ever. I mean we were just talking about Liquid Television being on Archive. dot org. I'm sure somebody at Viacom is pissed off about that.
+But I mean the fear that you're going to sell the digital copy and then somebody's going to chuck it up on Pirate Bay or on BitTorrent or whatever and it's that it'll be there forever and ever. I mean we were just talking about Liquid Television being on Archive.org. I'm sure somebody at Viacom is pissed off about that.
 
 [00:29:03] Adam:  
 Right.

@@ -332,7 +332,7 @@ Yes, okay, yeah.
 I was really pleased about it.
 
 [00:06:38] Norm:  
-The trailer promised a Superman movie that was full of action that we've never seen before, and had a, had, had ties to his Kryptonian father and his Earth father.
+The trailer promised a Superman movie that was full of action that we've never seen before, and had ties to his Kryptonian father and his Earth father.
 
 [00:06:52] Adam:  
 Two great pieces of casting, by the way.

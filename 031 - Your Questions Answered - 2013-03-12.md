@@ -224,7 +224,7 @@ So that's, since so that's a good example of a skill in which I you know while I
 But you wanted that experience?
 
 [00:05:56] Adam:  
-Oh yeah, no, and that it was an invaluable experience. So I guess my thing is you should try everything once. And if it's pleasurable, you should keep on trying it. And if you like the results, but you also should be merciless about about how it is. Like, watch it today, and then watch it tomorrow, and then watch it in a week. And I mean, every time you do, you're gonna, each time you leave it for a while, you're gonna hate it when you come back to it.
+Oh yeah, no, and that it was an invaluable experience. So I guess my thing is you should try everything once. And if it's pleasurable, you should keep on trying it. And if you like the results, but you also should be merciless about how it is. Like, watch it today, and then watch it tomorrow, and then watch it in a week. And I mean, every time you do, you're gonna, each time you leave it for a while, you're gonna hate it when you come back to it.
 
 [00:06:24] Will:  
 Well, and the other thing I like to do is watch people watching
