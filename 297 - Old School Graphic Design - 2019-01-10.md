@@ -278,7 +278,7 @@ There was always some really cool stuff going on. Like the Duffy Group released 
 Wow!
 
 [00:08:04] Adam:  
-I mean, I actually managed to get one of these by calling the company and pretending to be an investor. That was what you did as a designer. Like you collect, you could only collect this stuff. That way,
+I mean, I actually managed to get one of these by calling the company and pretending to be an investor. That was what you did as a designer. Like you collect, you could only collect this stuff that way,
 
 [00:08:14] Norm:  
 Who does it? Who has that collection?

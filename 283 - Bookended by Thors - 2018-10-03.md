@@ -443,7 +443,7 @@ Unless you're making batches of 50.
 Yeah.
 
 [00:11:59] Adam:  
-I but I am seriously looking forward. To New York Comic Con,
+I but I am seriously looking forward to New York Comic Con,
 
 [00:12:03] Will:  
 Yeah, you are going to be wearing the Martian suit. It's going to be really great. People are going to be really excited.
