@@ -398,7 +398,7 @@ I don't.
 Well, that's coming, right?
 
 [00:08:50] Adam:  
-No, I don't disagree with that idea about pipes. But if that's the case, if that is the case, I ask you, why would you make Wi-Fi assist? Unsearchable in the settings because you'd rather make it searchable.
+No, I don't disagree with that idea about pipes. But if that's the case, if that is the case, I ask you, why would you make Wi-Fi assist unsearchable in the settings? Because you'd rather make it searchable.
 
 [00:09:03] Will:  
 It's chemtrails. Adam.

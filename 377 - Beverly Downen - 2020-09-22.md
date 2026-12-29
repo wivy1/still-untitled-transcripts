@@ -305,7 +305,7 @@ Absolutely, yeah. I think that those moments are pretty funny. If you can get pa
 In the interest of helping other cosplayers work out their photography ideas, what has been one of the least conducive spaces you and your husband have filmed or photographed a costume in?
 
 [00:25:56] Beverly:  
-Gosh. Oh, oh, that's. That is interesting. Um, well, I will say that since we're talking about like the house that we're in now being so great, the house that we were in before was was was a wonderful place. But we kept all of our furniture like modular so that we could pile it all in the dining room and set up his photo studio if we needed to.
+Gosh. Oh, oh, that's. That is interesting. Um, well, I will say that since we're talking about like the house that we're in now being so great, the house that we were in before was a wonderful place. But we kept all of our furniture like modular so that we could pile it all in the dining room and set up his photo studio if we needed to.
 
 [00:26:22] Adam:  
 I see.

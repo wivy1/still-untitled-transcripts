@@ -464,7 +464,7 @@ Okay,
 And so it had. I think if I remember correctly, it was built in the '70s and it was a teaching ship for a couple decades. When Peter Weir's production bought it, I actually got reached out to by one of the art department from the film who had told me some wonderful stories via Twitter DMs of working on the film and some of the props that they built.
 
 [00:19:06] Will:  
-And is it's a partial scale or is it a full scale? Because I know like -
+And it's a partial scale or is it a full scale? Because I know like -
 
 [00:19:09] Adam:  
 The Surprise is full scale.

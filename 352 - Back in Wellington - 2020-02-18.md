@@ -380,7 +380,7 @@ Every Monday morning, these guys come in and I point, I said, I built some stuff
 Yeah, and I actually think it was the signature that we brought to the collectibles business. There are incredible artists in the collectibles business, and but when we had the opportunity to get into this business, when we got a chance to collaborate with Sideshow on the early Lord of the Rings collectibles, which are actually right behind your head by total chance, it was exactly the desire that we had had to bring that the world onto the characters, the mud of the world onto the characters, the pigments that we then carried through to the collectibles, and people weren't really doing that at the time. People wanted to collect beautiful, shiny, perfect collectibles, so that that was a nice opportunity to do something really special. And I agree. I go down and enjoy art directing that final pass when I get the chance.
 
 [00:31:46] Adam:  
-It's like it's so thrilling when you I I've talked about it on Tested a lot that weathering always requires. At least three different colors, no matter how light your weathering is, and that fact is, is that second and third pass of like a light brown or green or whatever it is that made the things pop is always a magic trick to me. It always
+It's like it's so thrilling when you I I've talked about it on Tested a lot that weathering always requires at least three different colors, no matter how light your weathering is, and that fact is, is that second and third pass of like a light brown or green or whatever it is that made the things pop is always a magic trick to me. It always
 
 [00:32:08] Richard Taylor:  
 Absolutely just last night after you guys left the building, I went down to check. I'd asked if I could go and check some hanging sheep carcasses. Our guys had spent the whole afternoon airbrushing perfectly, and they were looking pretty good, but they weren't right. So what I did is I mixed up three tubs of sloppy paint and tipped them from the top.
@@ -404,7 +404,7 @@ Because it’s.
 And I was taught that lesson myself. We were working on a TV commercial 30 years ago for Folgers coffee beans, and these two brilliant model makers that had built this rock face that the actor was going to climb up was in there with tiny brushes, tickling away like this. And the art director, a guy called Rick Kofoed, just walked in, picked up a bucket of paint, and just threw it like this all over their paint job. Literally, like as exactly as I describe it, just chucked the paint, and it was like this huge intake of. And these two guys were somewhat taken aback. But of course, over the next three or four minutes, the paint settled and ran, and I was like, boy, there's a life lesson in model making right there. So when I aged my G scale railway carriages and locomotives, same thing. I put the pigments on spritzes with methylated spirits, and then Don't touch it. Just let the world do what the world does.
 
 [00:33:59] Adam:  
-You and I shared the experience that, like most of my best paint jobs, are happen as I'm trying to scrape off my worst paint job.
+You and I shared the experience that, like most of my best paint jobs happen as I'm trying to scrape off my worst paint job.
 
 [00:34:06] Richard Taylor:  
 Yeah, Fix a bad paint job. No. Yes, I think we've all. The trick is to know that you're actually making it better as you try and fix it.
