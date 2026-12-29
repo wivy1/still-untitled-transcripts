@@ -74,7 +74,7 @@ Where?
 He's asking about your headphones.
 
 [00:02:52] Adam:  
-Oh wait, who are these? These are, um, no, they have an S logo on the side. There's somebody else.
+Oh wait, who are these? These are - um, no, they have an S logo on the side. There's somebody else.
 
 [00:02:58] Will:  
 Somebody that starts with an S. Okay.

@@ -328,10 +328,10 @@ Oh man.
 [00:09:13] Adam:  
 He, what he was trying to do is so noble. He was attempting to replicate his experience where his father brought him out and said, " Look up, you see that thing moving across the sky? That's a satellite."
 
-[00:09:13] Will:  
+[00:09:23] Will:  
 Yeah.
 
-[00:09:13] Adam:  
+[00:09:24] Adam:  
 And he was like, " Whoa, that's my overview moment. That's the moment at which I realized we weren't, you know, alone. That there was this bigger universe." And he wanted to give that to people. It's going to come out of the atmosphere in a literally like within the next few days. But we got up at 5:31 morning and we actually watched it, and we got to watch it sparkle three times as it went across the sky, and we got a bonus shooting star.
 
 [00:09:47] Will:  

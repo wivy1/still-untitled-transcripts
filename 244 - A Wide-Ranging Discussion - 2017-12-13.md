@@ -710,12 +710,12 @@ I don't know if either of you have been to.
 No, I have never been, but Thing Thing Two performed at the Dickens Fair many years ago.
 
 [00:21:13] Norm:  
-So it's a tradition in San Francisco. I think it's going on for 35 years.
+So it's a tradition in San Francisco. I think it's been going on for 35 years.
 
-[00:21:13] Adam:  
+[00:21:17] Adam:  
 Wow!
 
-[00:21:13] Norm:  
+[00:21:18] Norm:  
 It's exactly what you think it is. It's the same people who run like the Ren Fair. We don't have a Ren Fair, I think, in San Francisco because
 
 [00:21:24] Adam:  

@@ -125,7 +125,7 @@ Oh no, mine goes down to 30, and then that's when it needs filling. And it's got
 It's really bad with a fuel injected. Car to let your car run out of gas. Just to be clear.
 
 [00:02:03] Adam:  
-Yeah, no, I know. I did that. In my friend lent me a Jaguar mid '80s XJ6, which is -
+Yeah, no, I know. I did that. My friend lent me a Jaguar mid '80s XJ6, which is -
 
 [00:02:10] Will:  
 Oh, that’s a gorgeous car.

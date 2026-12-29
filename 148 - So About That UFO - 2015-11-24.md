@@ -797,7 +797,7 @@ Well, read the Dark Knight Returns, right, or Transmetropolitan, or any of those
 Yeah,
 
 [00:18:18] Will:  
-Because you know the Ronald Reagan or maybe it was Nixon. I can't remember whatever the whoever the TV president was in Dark Knight Returns, written by Frank Miller.
+Because you know the Ronald Reagan or maybe it was Nixon. I can't remember whoever the TV president was in Dark Knight Returns, written by Frank Miller.
 
 [00:18:28] Adam:  
 Oh, it's Reagan.

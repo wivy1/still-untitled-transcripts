@@ -1001,7 +1001,7 @@ Really? Really?
 Isn't it about the Cock brothers?
 
 [00:22:51] Norm:  
-No, no, no, no, no. It's about the.
+No, no, no, no, no. It's about the -
 
 [00:22:54] Will:  
 I pronounce it the way I pronounce it, Adam.
@@ -1478,7 +1478,7 @@ We have to do a movie club.
 We have a movie club.
 
 [00:31:23] Adam:  
-Ah, criminy, there's so much, so many things on our list.
+Ah, criminy, there's so much - so many things on our list.
 
 [00:31:26] Will:  
 I know.

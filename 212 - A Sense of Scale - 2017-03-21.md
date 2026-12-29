@@ -355,10 +355,10 @@ That's the one policed by BPRD, right?
 [00:14:51] Norm:  
 Yeah, exactly, exactly. But they have robots, so
 
-[00:14:51] Will:  
+[00:14:55] Will:  
 What?
 
-[00:14:51] Norm:  
+[00:14:56] Norm:  
 Yeah, so there's a monorail track that goes all the way around the ring, and the monorail track was originally built for construction purposes.
 
 [00:15:04] Will:  
