@@ -908,7 +908,7 @@ We'll post the correct link.
 Yeah, I'll repost it instead of
 
 [00:26:58] Adam:  
-That the. One of the lovely things about it feeling like such a safe space is that when you are playing games, there is a way in which that allows you to be both more and less competitive in a way that is super enjoyable. It's like you can be hyper competitive and even be like activated in playing. Well, I was experiencing playing Werewolf, but the stakes are still really low.
+One of the lovely things about it feeling like such a safe space is that when you are playing games, there is a way in which that allows you to be both more and less competitive in a way that is super enjoyable. It's like you can be hyper competitive and even be like activated in playing. Well, I was experiencing playing Werewolf, but the stakes are still really low.
 
 [00:27:26] Will:  
 It's

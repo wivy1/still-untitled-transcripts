@@ -437,7 +437,7 @@ The answer is always yes.
 And just hold on, but just to be clear, the Bill Gates pitch is through all of technology one of the scariest because he has a reputation for taking a pitch, knowing more about the thing that you're pitching than you do when you take it, and then dismantling people. Well, so like people came out of his office broken after pitching products that didn't go well.
 
 [00:13:01] Adam:  
-And. One of the things that they wanted, I felt here's where I got a little bit of confidence. One of the things they wanted us to participate in this for was to hopefully get the video to have more reach, to quote unquote,
+And one of the things that they wanted, I felt here's where I got a little bit of confidence. One of the things they wanted us to participate in this for was to hopefully get the video to have more reach, to quote unquote,
 
 [00:13:16] Unknown speaker:  
 Yeah,
