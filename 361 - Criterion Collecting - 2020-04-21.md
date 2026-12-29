@@ -275,7 +275,7 @@ Yeah.
 Yes.
 
 [00:17:12] Will:  
-Somebody had recommended it to me as because it's on Criterion right now, and I saw some friends of mine discussing it in a Discord or someplace, and was like, "Oh, this sounds like something we should watch on, for Still Untitled." And then we started talking about a spoiler cast. I brought it up, and I thought it'd be fun.
+Somebody had recommended it to me because it's on Criterion right now, and I saw some friends of mine discussing it in a Discord or someplace, and was like, "Oh, this sounds like something we should watch for Still Untitled." And then we started talking about a spoiler cast. I brought it up, and I thought it'd be fun.
 
 [00:17:26] Adam:  
 Yeah,

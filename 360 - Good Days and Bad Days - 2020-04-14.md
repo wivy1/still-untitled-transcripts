@@ -413,7 +413,7 @@ Like a space program cap.
 Yeah.
 
 [00:20:46] Will:  
-Gina and I on Saturday night were playing board games or working on a puzzle or something, and literally couldn't figure out. Usually we put a movie or something on, and we didn't want to watch a movie, so I just loaded up the first season of The Good Place, and we accidentally watched the entire first season of The Good Place, which, it turns out, is like - it's just the best thing. Like it is so smart and so well done. And even when you know what's coming, it still is absolutely wonderful. We lost Norm.
+Gina and I on Saturday night were playing board games or working on a puzzle or something, and literally couldn't figure out. Usually we put a movie or something on, and we didn't want to watch a movie, so I just loaded up the first season of The Good Place, and we accidentally watched the entire first season of The Good Place, which, it turns out, is like - it's just the best thing. Like it is so smart and so well done. And even when you know what's coming, it still is absolutely wonderful. Oh, we lost Norm.
 
 [00:21:16] Adam:  
 We lost Norm.
