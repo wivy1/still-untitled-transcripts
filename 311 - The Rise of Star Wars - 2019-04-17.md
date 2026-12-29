@@ -2168,7 +2168,7 @@ Yeah, yeah. Mandalorian, very excited. That's at the end of this year as well as
 Is it Steam and Oculus?
 
 [00:42:29] Norm:  
-I think it's going to be.
+I think it's going to be—
 
 [00:42:30] Jeremy:  
 I think it's Oculus Studios. Yeah,

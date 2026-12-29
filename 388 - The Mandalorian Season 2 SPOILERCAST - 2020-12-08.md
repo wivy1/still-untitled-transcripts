@@ -401,7 +401,7 @@ That's awesome.
 That's an awesome audition.
 
 [00:24:57] Joey:  
-Did you guys catch that Apollo? 13,
+Did you guys catch that Apollo 13?
 
 [00:25:01] Norm:  
 13.
