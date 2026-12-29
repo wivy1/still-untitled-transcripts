@@ -673,10 +673,10 @@ Right. That's like a whole.
 [00:17:13] Will:  
 It's a lovely podcast. I highly recommend it. Can we jump back to something a minute ago?
 
-[00:17:13] Adam:  
+[00:17:17] Adam:  
 Yeah, by all means.
 
-[00:17:13] Will:  
+[00:17:18] Will:  
 So we were talking about Star Wars and how they did massive reshoots on Solo and Rogue One. I mean, and I think we all ended up on the same page with Last Jedi. I mean, it is I think my favorite Star Wars movie at this point. But it's interesting to me that they did massive reshoots on Rogue One, and it turned out really well. Like that, I think that movie works on every like it. It tells a really compelling story at the end. I'm really sad about the way it ends, but it's really the perfect way for that movie to end.
 
 [00:17:46] Adam:  

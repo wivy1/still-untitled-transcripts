@@ -274,7 +274,7 @@ Off camera,
 [00:05:26] Adam:  
 My costume is all sitting here,
 
-[00:05:29] Unknown speaker (Will or Norm):  
+[00:05:29] Will:  
 So many colors.
 
 [00:05:29] Adam:  

@@ -1856,7 +1856,7 @@ Yeah,
 Cut short. Thanos comes. Big battle. All right. Now we can talk about the final battle.
 
 [00:43:00] Will:  
-This, yeah, like so up until this point, surprisingly not very punchy movie. Like we used to. I remember when.
+This, yeah, like so up until this point, surprisingly not very punchy movie. Like we used to, I remember when...
 
 [00:43:07] Adam:  
 Yeah. No, a lot of stor-, a lot of groundwork being laid
@@ -2279,7 +2279,7 @@ He doesn't need to go to the bench. He tells Sam to go to the bench because Buck
 But according to the rules of time travel, before he goes back, he wouldn't have been able to talk to Bucky.
 
 [00:52:07] Norm:  
-Doesn't matter. The movie. Watch it again.
+Doesn't matter. It's a movie. Watch it again.
 
 [00:52:10] Will:  
 Okay,
