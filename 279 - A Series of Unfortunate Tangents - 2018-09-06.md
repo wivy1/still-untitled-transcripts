@@ -92,7 +92,7 @@ It's not the Mars show.
 Oh damn!
 
 [00:01:23] Norm:  
-Back to back is really interesting because the watching you in the past three months when we when we podcast when you pop in to the cave and we see you like your creative energies were in mode right. You're getting into a groove of producing a TV show and working with other collaborators
+Back to back is really interesting because the watching you in the past three months when we podcast when you pop in to the cave and we see you like your creative energies were in mode right. You're getting into a groove of producing a TV show and working with other collaborators
 
 [00:01:43] Adam:  
 Yeah.

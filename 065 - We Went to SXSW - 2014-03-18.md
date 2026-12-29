@@ -1136,7 +1136,7 @@ And the story of how he composes these without having seen the movie, sometimes.
 Really?
 
 [00:23:56] Norm:  
-Like his - Oh yeah. Like he did the thing poster with on a very short notice, never had
+Like his - Oh yeah. Like he did the thing poster without - on a very short notice, never had
 
 [00:24:06] Adam:  
 And that's the one with the glowing face?

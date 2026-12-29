@@ -842,7 +842,7 @@ Were shady practice. Oh,
 Nice.
 
 [00:25:11] Will:  
-Yeah, I mean, like it's a fine line between hey, your work inspired me. You know, if you if you look at the people that followed, say Olly Moss, right? Olly started releasing movie posters, but about 10 years ago now, almost, and he informed an entire generation of designers with this kind of minimalist, hidden silhouette stuff that that he started out doing. But if you look at what Olly's doing now versus what he was doing eight years ago, he's continued to evolve and continue to grow. So the people who are knocking off the posters that are on Norm's living room wall are very much like they're eight years behind.
+Yeah, I mean, like it's a fine line between hey, your work inspired me. You know, if you look at the people that followed, say Olly Moss, right? Olly started releasing movie posters, but about 10 years ago now, almost, and he informed an entire generation of designers with this kind of minimalist, hidden silhouette stuff that that he started out doing. But if you look at what Olly's doing now versus what he was doing eight years ago, he's continued to evolve and continue to grow. So the people who are knocking off the posters that are on Norm's living room wall are very much like they're eight years behind.
 
 [00:25:45] Adam:  
 Yeah,

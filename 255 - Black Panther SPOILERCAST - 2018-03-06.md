@@ -548,7 +548,7 @@ It seems and feels and smells exactly like that. Like it is a complete vision th
 Bunch of middle-aged white guys in Black Panther armor. It's just what everybody needs.
 
 [00:15:16] Adam:  
-God, I hope not. I loved the range of costumes. I loved the range of iconography and masks and dress and I mean, one of the things that's great about world building is what you understand, but also what you don't understand. And we've said this before, but I think that Spirited Away is probably the greatest example of this. Is a this is a world with rules, and you're only going to ever learn like one tiny smidgen of them. But you can tell there's an internal consistency and depth, right?
+God, I hope not. I loved the range of costumes. I loved the range of iconography and masks and dress and I mean, one of the things that's great about world building is what you understand, but also what you don't understand. And we've said this before, but I think that Spirited Away is probably the greatest example of this. This is a world with rules, and you're only going to ever learn like one tiny smidgen of them. But you can tell there's an internal consistency and depth, right?
 
 [00:15:51] Norm:  
 And to give you a glimpse into that depth while not feeling superficial and to show that there is more there,

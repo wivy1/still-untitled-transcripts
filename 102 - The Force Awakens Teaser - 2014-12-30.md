@@ -800,7 +800,7 @@ It doesn't look possible, right? Like when you think about painting, you're like
 I just assumed those were CG.
 
 [00:19:35] Adam:  
-No. Well, sorry. Most of the time they were, but in order to give the CG the CG guys the painting reference, they very frequently would even paint something full scale for lighting reference on set, so that you had something and you knew what it was supposed to look like in situ.
+No. Well, sorry. Most of the time they were, but in order to give the CG guys the painting reference, they very frequently would even paint something full scale for lighting reference on set, so that you had something and you knew what it was supposed to look like in situ.
 
 [00:19:55] Will:  
 So the interesting thing to me about the fact that J. J. Abrams is doing this, he's saying he's committed to doing practical effects is where possible and where it makes sense.

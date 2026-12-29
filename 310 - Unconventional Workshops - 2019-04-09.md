@@ -128,7 +128,7 @@ Oh wow!
 Uncommon and rare.
 
 [00:02:30] Melissa:  
-And yeah, so tier three is rare. Four is legendary. Two is like masterwork. One is basic. Sorry. But what I think is important it's not it's not less than the other tiers. I want them to stand on their own.
+And yeah, so tier three is rare. Four is legendary. Two is like masterwork. One is basic. Sorry. But what I think is important it's not less than the other tiers. I want them to stand on their own.
 
 [00:02:30] Adam:  
 Yeah.

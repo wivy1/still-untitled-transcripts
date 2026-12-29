@@ -1334,7 +1334,7 @@ No, it's a public, public call for them. Yeah, get in touch.
 What am I forgetting about New York Comic Con? I got to see Tom Sachs and I got to visit his shop and see some of the things he was working on and see his team, and that was all delightful.
 
 [00:37:54] Norm:  
-I don't think we're missing anything. That that was that was
+I don't think we're missing anything. That was -
 
 [00:37:57] Will:  
 A pretty big weekend,

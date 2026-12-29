@@ -326,7 +326,7 @@ I wrote to Dick Smith. I got the course when I was in high school, I believe.
 Can you explain what the course is for people who don't know?
 
 [00:07:52] Frank:  
-Yeah. The Dick Smith course is basically, like a telephone book size, how to how to do everything, and it's a little bit on the advanced side. So you would have to write into Dick Smith and show him photos of your work. And when he thought that you kind of did enough that you can comprehend this course,
+Yeah. The Dick Smith course is basically, like a telephone book size, how to do everything, and it's a little bit on the advanced side. So you would have to write into Dick Smith and show him photos of your work. And when he thought that you kind of did enough that you can comprehend this course,
 
 [00:08:07] Adam:  
 Then he would actually sell it to you?

@@ -719,7 +719,7 @@ And you balance it, and then the whole thing.
 Oh
 
 [00:28:17] Kevin:  
-Boy! Right, right, right. So, so, so, so, so it is worth looking at some of the newest one of these, and actually, I have a favorite that actually shows the markings are show it on show the feet and the inches together for each marking. In other words, they don't just
+Boy! Right, right, right. So it is worth looking at some of the newest one of these, and actually, I have a favorite that actually shows the markings are show it on show the feet and the inches together for each marking. In other words, they don't just
 
 [00:28:37] Will:  
 Oh, so it says six feet four inches
