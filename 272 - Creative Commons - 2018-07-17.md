@@ -37,7 +37,7 @@ Well, I woke up this morning. I went to bed early last night and like looked at 
 [00:01:08] Norm:  
 Yeah, that's awesome.
 
-[00:01:09] Will:  
+[00:01:09] Norm:  
 So, what's the haps?
 
 [00:01:10] Adam:  
