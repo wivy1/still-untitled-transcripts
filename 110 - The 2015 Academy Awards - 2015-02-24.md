@@ -980,7 +980,7 @@ Well,
 You don't need to spend $100 million.
 
 [00:23:39] Adam:  
-I think that that delineation is going to get softer and softer. Where you will have these companies that can spend the two hundred million on the tentpole, but for the rest of the filmmaking world, it's a fundraising thing. And it's going to it's like poli. It's and fortunately, it's like politics. You've just got to go around and find people who want to fund your movie without with while hoping that they don't mess it up too much with whatever input they want for their money.
+I think that that delineation is going to get softer and softer, where you will have these companies that can spend the two hundred million on the tentpole, but for the rest of the filmmaking world, it's a fundraising thing. And it's going to it's like poli. It's and fortunately, it's like politics. You've just got to go around and find people who want to fund your movie without with while hoping that they don't mess it up too much with whatever input they want for their money.
 
 [00:24:05] Will:  
 Well, this is the thing.

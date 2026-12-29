@@ -119,7 +119,7 @@ So this strikes me as a really fertile genre of science fiction based on the mos
 It's like the William Gibson.
 
 [00:02:42] Adam:  
-What happened? Right. So what it is, it's the natural extension of Guns, Germs, and Steel, right? Which was arguably Along with salt, one of the earliest books to kind of frame history through the lens of like these things, these trivial things were far more important than you thought. So now we project into the future, and you're like self-loading gasket technology that's slightly pre-loaded was advanced by this company who then owned the market, and freshness became totally theirs,
+What happened? Right. So what it is, it's the natural extension of Guns, Germs, and Steel, right? Which was arguably, along with Salt, one of the earliest books to kind of frame history through the lens of like these things, these trivial things were far more important than you thought. So now we project into the future, and you're like self-loading gasket technology that's slightly pre-loaded was advanced by this company who then owned the market, and freshness became totally theirs,
 
 [00:03:16] Will:  
 And thus was born Weyland-Yutani.

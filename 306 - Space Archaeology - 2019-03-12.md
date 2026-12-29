@@ -509,7 +509,7 @@ I'm like, that is a mind-blowing thing to think of a culture so stable. This cav
 It was rent control. Right.
 
 [00:31:12] Adam:  
-Oh my gosh, it's so like, it's so. I love reading about ancient history because one of the things I feel like is if I was suddenly zapped to a Roman market 2,000 years ago, the thing that would surprise me the most is how unsurprising it would be. How much I would feel familiarly like I am in a city.
+Oh my gosh, it's so like, it's so. I love reading about ancient history because one of the things I feel like is if I was suddenly zapped to a Roman market 2,000 years ago, the thing that would surprise me the most is how unsurprising it would be, how much I would feel familiarly like I am in a city.
 
 [00:31:31] Sarah:  
 Yeah, I mean, yeah, walking around a site like Pompeii, it's just like walking around the old part of any European city, and you sort of imagine the tavernas and the drunken, rowdy people. And

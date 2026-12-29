@@ -206,7 +206,7 @@ But at the same time it's like I'm fully cognizant that I could probably grow my
 Yeah,
 
 [00:10:44] Simone:  
-Yeah, but that's also when you get lured into putting out stuff that you don't really like yourself. Yeah, like it's just like I don't want to water it down with making like. Oh, this is what I have for breakfast type videos, or whatever. Like, it's. I want to keep a certain standard, and you can't. I mean, a standard that's my standard, which is terrible, but still you want to stick to that, and it's really hard to do that when other things happen in your life, and you have other things taking your time.
+Yeah, but that's also when you get lured into putting out stuff that you don't really like yourself. Yeah, like it's just like I don't want to water it down with making like, "Oh, this is what I have for breakfast" type videos, or whatever. Like, it's - I want to keep a certain standard, and you can't. I mean, a standard that's my standard, which is terrible, but still you want to stick to that, and it's really hard to do that when other things happen in your life, and you have other things taking your time.
 
 [00:11:14] Laura Kampf:  
 Yeah, for sure.

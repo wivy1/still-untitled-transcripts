@@ -785,7 +785,7 @@ What would I do?
 Right.
 
 [00:31:49] Andy Weir:  
-Yeah. Well funny story about that. When I so I went down to JPL earlier this month and gave a talk there, and they that was awesome. It was like one of the most awesome days of my life. It's just like getting to take a tour of the place, look at the you know spacecraft assembly rooms, and like look at their mission control room. They let me sit at the seats and take pictures, and it was awesome. But after my talk people came up and talked to me a bit, and one of them was a guy who works in the kind of the graphics department, and JPL has like a graphics department and stuff like that, and they'll you know if they're going to have a meeting about something like, oh, we're going to have a meeting and we're going to talk about what we're going to do with Curiosity tomorrow,
+Yeah. Well funny story about that. When I—so I went down to JPL earlier this month and gave a talk there, and they—that was awesome. It was like one of the most awesome days of my life. It's just like getting to take a tour of the place, look at the you know spacecraft assembly rooms, and like look at their mission control room. They let me sit at the seats and take pictures, and it was awesome. But after my talk people came up and talked to me a bit, and one of them was a guy who works in the kind of the graphics department, and JPL has like a graphics department and stuff like that, and they'll you know if they're going to have a meeting about something like, oh, we're going to have a meeting and we're going to talk about what we're going to do with Curiosity tomorrow,
 
 [00:32:28] Adam:  
 Right?

@@ -179,7 +179,7 @@ So because you got in on Thursday this year, you didn't get a chance to walk the
 No.
 
 [00:03:46] Norm:  
-And we have so much stuff going on that it's tough to get a sense of maybe like even 10% of what goes on at Comic Con. It is. It's still going on right now as we're recording this. Have you guys read online, seen what news has come out, or what? What are the big things?
+And we have so much stuff going on that it's tough to get a sense of maybe like even 10% of what goes on at Comic Con. It is—it's still going on right now as we're recording this. Have you guys read online, seen what news has come out, or what? What are the big things?
 
 [00:04:01] Will:  
 Affleck is directing a Batman movie, which, like 10 years ago, would have been the worst news ever, and now it's the only hope for the franchise.
