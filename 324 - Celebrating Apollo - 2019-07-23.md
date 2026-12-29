@@ -196,7 +196,7 @@ And all those museums like the Air and Space Museum is incredible.
 [00:05:39] Adam:  
 Yes,
 
-[00:05:39] Will:  
+[00:05:42] Will:  
 But the American History Museum, the Natural History Museum, the art museums, they're all
 
 [00:05:46] Adam:  

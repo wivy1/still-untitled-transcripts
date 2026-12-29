@@ -847,7 +847,7 @@ Oh, really? Okay, I think you’re right. Such an amazing film.
 [00:30:51] Norm:  
 It’s an incredible film..
 
-[00:30:51] Adam:  
+[00:30:55] Adam:  
 I barely remember what I ate because in the mood for love is so distractingly lovely on screen.
 
 [00:31:01] Norm:  

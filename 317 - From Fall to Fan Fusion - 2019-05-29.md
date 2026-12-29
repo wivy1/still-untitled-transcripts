@@ -178,7 +178,7 @@ And it got to a point where the cinematic universe could be its own thing, and p
 [00:05:23] Adam:  
 Right?
 
-[00:05:23] Norm:  
+[00:05:28] Norm:  
 With Star Wars, there's nothing but the movies that people hold as the most precious thing, and maybe that's why
 
 [00:05:34] Adam:  
@@ -439,7 +439,7 @@ I don't know. or can it doesn't even make sense to have a type of build up like
 [00:11:37] Adam:  
 I don't know
 
-[00:11:37] Norm:  
+[00:11:42] Norm:  
 Isn't it more important like this or the stakes and because we've talked about this in the past one of the reasons like there's a whole trend of movies that we didn't really like because the world being at stake every time got boring.
 
 [00:11:54] Will:  

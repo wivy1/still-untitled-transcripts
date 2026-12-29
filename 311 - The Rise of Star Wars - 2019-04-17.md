@@ -1537,7 +1537,7 @@ And I think that's it works for this franchise.
 [00:30:04] Jeremy:  
 Yes,
 
-[00:30:04] Norm:  
+[00:30:07] Norm:  
 I really, really like that about at least what I've seen from the teaser.
 
 [00:30:10] Will:  

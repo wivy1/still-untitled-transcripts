@@ -553,7 +553,7 @@ I'm not sure, but what's been making the rounds is a quartet of pictures.
 [00:30:35] Norm:  
 That's right.
 
-[00:30:35] Adam:  
+[00:30:40] Adam:  
 Where the environmental suits are, I'm getting chills as I'm describing this. The environmental suits are damn good looking. The Xenomorph, and all of this is done with like garbage cans and foam and camping and.
 
 [00:30:51] Melissa:  

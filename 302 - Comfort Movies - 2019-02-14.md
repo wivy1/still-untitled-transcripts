@@ -913,7 +913,7 @@ Premise the '50s giant ant insect movies, right? Like something like that.
 [00:26:52] Adam:  
 Yeah,
 
-[00:26:52] Will:  
+[00:26:57] Will:  
 I mean, we kind of have we kind of get that with monster movies now, with your Pacific Rims and your whatever, but they're you know fantasy monsters, basically. I feel like a giant ant movie. You could really do some work with today.
 
 [00:27:10] Adam:  
