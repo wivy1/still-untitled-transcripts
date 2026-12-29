@@ -1124,7 +1124,7 @@ Oh yeah. Oh yeah. It's really really really cool. Holly, Space Girl. Yeah, that'
 not Astro. No, she's she works she worked in Mission Control on ISS.
 
 [00:30:34] Adam:  
-Yes, yes. Let's link to her Twitter feed below this. Yes, she's how I found that, and like then went down this whole rabbit hole of T-shirt printing at NASA. She's she is an awesome follow on Twitter if you're interested in NASA stuff, both the official and the unofficial. She tweets behind the scenes stuff about the decision making process, which I find really fascinating.
+Yes, yes. Let's link to her Twitter feed below this. Yes, she's how I found that, and like then went down this whole rabbit hole of T-shirt printing at NASA. She is an awesome follow on Twitter if you're interested in NASA stuff, both the official and the unofficial. She tweets behind the scenes stuff about the decision making process, which I find really fascinating.
 
 [00:30:56] Will:  
 I can't find her Twitter right now.

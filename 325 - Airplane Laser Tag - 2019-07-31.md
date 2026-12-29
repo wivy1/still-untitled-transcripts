@@ -451,16 +451,16 @@ Yes, totally,
 [00:19:39] Zach:  
 And rightfully so. But then once we actually like got it all hooked up and they got to do it, they were just like little kids in a candy shop. I mean, and everybody was. I remember that first flight. It was late in the day. It was just literally like a test. It the first time, and it was you know golden hour.
 
-[00:19:39] Adam:  
+[00:19:55] Adam:  
 Oh my god!
 
-[00:19:39] Zach:  
+[00:19:56] Zach:  
 And it just was so beautiful. And and I'm just kind of waiting here with the crew on the on the ground, going, I don't know what's going to happen. It may not work at all.
 
-[00:19:39] Adam:  
+[00:20:02] Adam:  
 Right.
 
-[00:19:39] Zach:  
+[00:20:03] Zach:  
 But you guys came back and just were laughing, and it was just such a like a '80s movie moment where like everybody's like, " Yes, it works! Oh my gosh!
 
 [00:20:12] Adam:  

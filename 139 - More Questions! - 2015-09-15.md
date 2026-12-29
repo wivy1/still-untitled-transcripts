@@ -1058,13 +1058,13 @@ So I happen to know some people who work on Billy Joel's touring crew, and we go
 Oh, really?
 
 [00:32:03] Adam:  
-Who was terrific and got an amazing voice. And his whole band were huge fans of MythBusters. I took a picture with them. They all seem like they're like 12. I mean, I think they're all in their mid 20s, and they're amazing musicians, but they all seem like they were 12 to me. And then we went out to the sound booth, which is the best sound in the whole place because that's where they.
+Who was terrific and got an amazing voice. And his whole band were huge fans of MythBusters. I took a picture with them. They all seem like they're like 12. I mean, I think they're all in their mid 20s, and they're amazing musicians, but they all seem like they were 12 to me. And then we went out to the sound booth, which is the best sound in the whole place because that's where they -
 
 [00:32:22] Will:  
 Yeah,
 
 [00:32:22] Adam:  
-Adjust all the speakers too. We watched most of the show there, and then we went backstage again to watch Billy sing the last few songs, like
+Adjust all the speakers to. We watched most of the show there, and then we went backstage again to watch Billy sing the last few songs, like
 
 [00:32:32] Will:  
 What's the big close?

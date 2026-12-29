@@ -119,7 +119,7 @@ It was all cathedral.
 Yeah. It was a good moment.
 
 [00:04:07] Adam:  
-I really like. I said I watched hundreds of hours of build videos every year, and even the bad ones, especially the bad ones, I find they're not bad because I'm enjoying watching somebody get something done. It's almost like the it's like the costumes that I find at Comic Con that are really inspiring. Ah, certainly the ones that take months of effort and huge amounts of ingenuity and great craft. But I also love the ones that it's like someone just took duct tape and put it on a T-shirt that morning because they just wanted to play.
+I really like. I said I watched hundreds of hours of build videos every year, and even the bad ones, especially the bad ones, I find they're not bad because I'm enjoying watching somebody get something done. It's almost like the it's like the costumes that I find at Comic Con that are really inspiring. Ah, certainly the ones that take months of effort and huge amounts of ingenuity and great craft, but I also love the ones that it's like someone just took duct tape and put it on a T-shirt that morning because they just wanted to play.
 
 [00:04:39] Laura Kampf:  
 Yeah, yeah.

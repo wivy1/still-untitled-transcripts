@@ -1367,7 +1367,7 @@ You could share it to Dropbox.
 I certainly could share it to Dropbox, and I've done screen sharing sometimes, but I've never found that I needed it because my laptop is almost always within six feet of me.
 
 [00:43:19] Max:  
-I something I really like about this organization of the photos, like I am a procrastinator and I'm a pretty lazy person like and so I a lot of times like if I have a project that needs to get done, I'm kind of waiting for the spirit to strike, of like, I kind of need to be into it to work on it, and then sometimes I am just like, boy, I hope I feel like working on this before the deadline. And then when that, when the muse strikes, I am like, here we go, it's we're off, I am doing it. I don't want to not be able to find my pen,
+Something I really like about this organization of the photos, like I am a procrastinator and I'm a pretty lazy person like and so I a lot of times like if I have a project that needs to get done, I'm kind of waiting for the spirit to strike, of like, I kind of need to be into it to work on it, and then sometimes I am just like, boy, I hope I feel like working on this before the deadline. And then when that, when the muse strikes, I am like, here we go, we're off, I am doing it. I don't want to not be able to find my pen,
 
 [00:43:48] Adam:  
 Right?
