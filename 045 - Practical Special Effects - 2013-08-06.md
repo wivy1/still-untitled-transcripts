@@ -155,7 +155,7 @@ It's very specific.
 But what were the creature movies that you loved growing up and what about you know the prosthetics and the makeup stuff because you know you work with Frank to do your Ackbar.
 
 [00:02:48] Adam:  
-Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to work with him on that because. I haven't. I've commissioned a lot of different things over time, but that was the first real movie quality prosthetic. I mean, it wasn't glued to my face; I wore it over my head.
+Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to work with him on that because I haven't - I've commissioned a lot of different things over time, but that was the first real movie quality prosthetic. I mean, it wasn't glued to my face; I wore it over my head.
 
 [00:03:09] Will:  
 Could have glued it to your face.

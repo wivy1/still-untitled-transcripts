@@ -89,7 +89,7 @@ Really?
 And the title of the poem is Tablespoons because that's as close as the Newton could get to Jabberwocky.
 
 [00:01:45] Will:  
-Well, so back in the day, I was a pretty accomplished Palm Pilot user. I was a Palm Three, Palm Five. We used them for work, and once you got the knack of that Jot stuff that you used on, or whatever the thing was called Jot, I can't remember, but it was like it was almost like stenography, you had a specific set of. It was almost like chording with you know. You made a symbol and it translated that and it was really fast.
+Well, so back in the day, I was a pretty accomplished Palm Pilot user. I was a Palm Three, Palm Five. We used them for work, and once you got the knack of that Jot stuff that you used on, or whatever the thing was called Jot, I can't remember, but it was almost like stenography, you had a specific set of. It was almost like chording with you know. You made a symbol and it translated that and it was really fast.
 
 [00:01:45] Adam:  
 That language. Yeah, it was very. It was easy to learn.
