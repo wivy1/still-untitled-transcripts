@@ -605,7 +605,7 @@ How in the hell does he?
 Okay, I’ve seen him do it right in front of me, and it's mind-bending, and He's a he's truly a beautiful card mechanic, as well as a deeply thoughtful storyteller, and so the DelGaudio Shuffle is something you can see on YouTube. You can see people doing it. You can see how remarkable it really is. You can purchase, I think, a guide on how to do it. I don't want to know how it's done. And he had another previous run at the Geffen, which was another kind of unmagic show. But Derek is a major. Like, he’s a disclosure. He's a friend of mine. Went out to dinner last time I was in New York and saw the show along with a Carbonaro from the Carbonaro Effect. Okay. And like, it's just it's such a refreshing bit of theater that's totally unique. Let's just say that it's a refreshing bit of theater that's completely unique.
 
 [00:18:28] Will:  
-Currently scheduled to end in August.
+Currently scheduled to end in August?
 
 [00:18:30] Adam:  
 Currently scheduled to end in August. I think this is the last extension.

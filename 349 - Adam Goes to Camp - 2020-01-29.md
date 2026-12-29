@@ -959,7 +959,7 @@ Well, but even if you, one a large part of what they do at ORD Camp and specific
 That's very, very much a central ethos and a really lovely one.
 
 [00:28:32] Will:  
-So even if you don't know anyone, I know I have a good friend who came last now a good friend who came last year for the first time. She didn't know anyone,
+So even if you don't know anyone, I know I have a good friend who came last - now a good friend who came last year for the first time. She didn't know anyone,
 
 [00:28:40] Adam:  
 Right?
