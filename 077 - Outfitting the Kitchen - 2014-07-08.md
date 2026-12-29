@@ -604,7 +604,7 @@ No extra arms. How about organizing?
 [00:18:33] Will:  
 I was going to say mixing bowls. Nested mixing bowls are another can’t miss.
 
-[00:18:33] Adam:  
+[00:18:36] Adam:  
 Nested mixing bowls are worth their weight in gold.
 
 [00:18:38] Will:  

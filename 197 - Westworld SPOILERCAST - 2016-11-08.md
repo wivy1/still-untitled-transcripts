@@ -155,7 +155,7 @@ Your pile is of four or seven, yeah, as opposed to 30, you have a lot of small p
 I like the small piles. The small piles are very soothing to me.
 
 [00:03:57] Adam:  
-We I'll tweet this in a few minutes, but Mrs. Julia and I. This is us at the table last night.
+I'll tweet this in a few minutes, but Mrs. Julia and I, this is us at the table last night.
 
 [00:04:05] Norm:  
 Oh, you need a good surface for that.
@@ -167,7 +167,7 @@ We played Sushi Go last night.
 What is Sushi Go?
 
 [00:04:09] Will:  
-Sushi Go is a board game. So it's a card game actually. It's but it's a German style card game where you basically you're you serve as I think you're playing a sushi chef
+Sushi Go is a board game. So it's a card game actually, but it's a German style card game where you basically you're you serve as I think you're playing a sushi chef
 
 [00:04:19] Adam:  
 Sushi chef

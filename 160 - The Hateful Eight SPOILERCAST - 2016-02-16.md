@@ -1052,7 +1052,7 @@ Well, Bruce Dern isn't one of them.
 Bruce Dern is not one of them.
 
 [00:26:10] Adam:  
-Is not one of the hateful eight. And who's the other that's not? No, the hateful eight. There's there were there's nine because it turns out spoiler big spoiler alert the Channing Tatum's hiding in the basement.
+Is not one of the hateful eight. And who's the other that's not? No, the hateful eight. There's nine because it turns out spoiler big spoiler alert the Channing Tatum's hiding in the basement.
 
 [00:26:20] Will:  
 I think the stagecoach driver isn't one of them.

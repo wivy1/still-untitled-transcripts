@@ -272,7 +272,7 @@ Of course, you should.
 It's great. Yeah,
 
 [00:05:27] Will:  
-I wear my nicest T-shirt. I.
+I wear my nicest T-shirt.
 
 [00:05:30] Norm:  
 The saddest thing is the first people in first class who are slumming it, who are just like wearing the
