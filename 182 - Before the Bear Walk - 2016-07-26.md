@@ -374,7 +374,7 @@ They had a Guardians of the Galaxy Milano ship, which like that's again when the
 Right.
 
 [00:14:48] Norm:  
-There's no maquette. There's no consideration about the weight and the geometry and how it could actually fit in the real world, but So it's a real challenge for model makers.
+There's no maquette. There's no consideration about the weight and the geometry and how it could actually fit in the real world. But, so it's a real challenge for model makers.
 
 [00:14:56] Adam:  
 Yes.

@@ -1223,7 +1223,7 @@ Yeah, he just listens.
 Wow, isn't that fascinating?
 
 [00:36:17] Will:  
-I, yeah, I'm just flummoxed. The whole thing. I'm gonna go back and rewatch the whole thing with Gina because she hasn't watched any of it yet. She's never read the graphic novels. So I'm fascinated to see how.
+I, yeah, I'm just flummoxed. The whole thing. I'm gonna go back and rewatch the whole thing with Gina because she hasn't watched any of it yet. She's never read the graphic novels. So I'm fascinated to see how -
 
 [00:36:29] Norm:  
 That's what. That's the big question of, I think, can someone watch the show, read the graphic novels,

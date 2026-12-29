@@ -1430,7 +1430,7 @@ Not if the cherries are ripe.
 It's pretty good.
 
 [00:38:05] Will:  
-The one I didn't feel so bad when I was watching America's Test Kitchen one day, and Christopher Kimball, who is The least, least impressed by gadgets person I think I've ever seen, busted out his apple peeling and coring mechanism, which is one of those old timey ones.
+The one I didn't feel so bad when I was watching America's Test Kitchen one day, and Christopher Kimball, who is the least, least impressed by gadgets person I think I've ever seen, busted out his apple peeling and coring mechanism, which is one of those old timey ones.
 
 [00:38:19] Adam:  
 Oh yeah,

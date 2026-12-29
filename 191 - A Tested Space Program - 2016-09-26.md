@@ -443,7 +443,7 @@ They also carved up the floor with a jackhammer at the Gagosian in LA.
 Okay.
 
 [00:17:22] Adam:  
-Okay. And just like a lunar mission, every single sample that they gather from the gallery space gets serial numbered, tagged, bagged, and put in a vessel and stored as part of the mission. You might call it detritus. Tom actually calls it bricolage, and it is his name for all of the ancillary pieces and bits of the story made extant by the object, right? So each one of like every finger, every fingerprint, and bit of dirt and pencil mark on this is part of the work being made entirely clear. And we've talked about Tom's work a lot on the podcast and on Tested before, but this whole aspect of The plywood is painted on both sides, but not on the edge, so you see everything’s plywood.
+Okay. And just like a lunar mission, every single sample that they gather from the gallery space gets serial numbered, tagged, bagged, and put in a vessel and stored as part of the mission. You might call it detritus. Tom actually calls it bricolage, and it is his name for all of the ancillary pieces and bits of the story made extant by the object, right? So each one of like every finger, every fingerprint, and bit of dirt and pencil mark on this is part of the work being made entirely clear. And we've talked about Tom's work a lot on the podcast and on Tested before, but this whole aspect of - the plywood is painted on both sides, but not on the edge, so you see everything’s plywood.
 
 [00:18:11] Will:  
 That's part of that's one of the bullets.

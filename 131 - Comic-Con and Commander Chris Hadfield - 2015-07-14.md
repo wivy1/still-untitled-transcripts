@@ -572,7 +572,7 @@ Wow.
 Like oh wow. It was moving this that amount of heat. But then once I put fans in the helmet, which is really the thing I was trying to use the cooling to do, I was able to keep the visor clear and I only had to turn on the garment about you know two out of every five minutes. And I've got switches that are easily accessible in the backpacks that we can use to turn on both our blowers and our cooling units.
 
 [00:20:21] Chris Hadfield:  
-When you come out of the pool training for a spacewalk. It's weird. You're working hard, so you have the thing turned up, keep you really cool. And then for like the last 10 minutes, there's a quiet period. They're extricating you out of your suit, and almost everybody comes out of the suit hypothermic because they forget to turn the temperature back up.
+When you come out of the pool training for a spacewalk, it's weird. You're working hard, so you have the thing turned up, keep you really cool. And then for like the last 10 minutes, there's a quiet period. They're extricating you out of your suit, and almost everybody comes out of the suit hypothermic because they forget to turn the temperature back up.
 
 [00:20:36] Adam:  
 Right.

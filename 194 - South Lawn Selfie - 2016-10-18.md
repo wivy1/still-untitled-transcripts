@@ -473,7 +473,7 @@ The other funny thing about Jen is that she and I have almost both of us were sh
 Really,
 
 [00:16:49] Adam:  
-Like we have an almost identical drawing style. So as we were before the you know in advance of this, because this all came together very quickly. Like we were first talking about the sign maybe 25 days before the event, and Like she was cutting the pieces three days before the event, so there was lots of back and forth of me taking drawing in my notebook and sending her a screen grab of it, and she's doing the same thing. And I saw her drawing, and I was like, " Did I don't remember drawing that? It's oh, it's not my drawing." And she had had the exact same experience.
+Like we have an almost identical drawing style. So as we were before the you know in advance of this, because this all came together very quickly. Like we were first talking about the sign maybe 25 days before the event, and like she was cutting the pieces three days before the event, so there was lots of back and forth of me taking drawing in my notebook and sending her a screen grab of it, and she's doing the same thing. And I saw her drawing, and I was like, " Did I don't remember drawing that? It's oh, it's not my drawing." And she had had the exact same experience.
 
 [00:17:20] Will:  
 Oh, that's funny.
