@@ -134,7 +134,7 @@ Yeah, it was great.
 There's just there. There's a yeah. It feels like a weirdly safe space because the action is so weirdly clear, given what a giant mess of a scene it can it could easily be.
 
 [00:05:12] Joey:  
-I mean that that whole thing, that whole Marvel franchise, how easily it could have just gone to hell. Like just to wrap your, to, as filmmakers to wrap your mind around that many moving elements and moving parts and moving actors, like A-list actors, and make it all work the way they did. I mean, whether you like those movies or not, like the fact that they were able to do what they did is just mind blowing.
+I mean that that whole thing, that whole Marvel franchise, how easily it could have just gone to hell. Like just to wrap your - to, as filmmakers, to wrap your mind around that many moving elements and moving parts and moving actors, like A-list actors, and make it all work the way they did. I mean, whether you like those movies or not, like the fact that they were able to do what they did is just mind blowing.
 
 [00:05:33] Norm:  
 Can you yeah? Can you unsee the gaffe though in the effects the one thing that continuity error that bugs me every time? Okay, I'm gonna unleash it for you and for those listening,

@@ -71,7 +71,7 @@ Right.
 I'm kind of outing Norm here. We all have our proclivities, but yeah, like having somebody that he can having somebody that can guide him along the way is good for him.
 
 [00:02:04] Kayte:  
-I always try to be very like. Sort of non-confrontational, or like I ease people through things. I never want to be like, " This is how you do it," and I am going to show you what you don't know. It's like, "Hey, I am going to do this thing. You could ride along with me, and maybe you'll pick up a few things."
+I always try to be very like, sort of non-confrontational, or like I ease people through things. I never want to be like, "This is how you do it, and I am going to show you what you don't know." It's like, "Hey, I am going to do this thing. You could ride along with me, and maybe you'll pick up a few things."
 
 [00:02:20] Will:  
 You know, it's funny
@@ -137,7 +137,7 @@ Exactly. Um. Yeah. You're reminding me that we when we bought our house here in 
 Whoa!
 
 [00:04:10] Adam:  
-I would have not a thing I would have done, but I'm happy that it's there. But we stared at that thing for like four months before touching it because then all these like levers.
+Not a thing I would have done, but I'm happy that it's there. But we stared at that thing for like four months before touching it because then all these like levers.
 
 [00:04:20] Kayte:  
 Yeah.

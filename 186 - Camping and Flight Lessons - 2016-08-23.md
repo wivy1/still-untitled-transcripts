@@ -257,7 +257,7 @@ There wasn't even a cat. No cat in there.
 No cat.
 
 [00:04:08] Rebecca:  
-You can have a bodega in a, in Bodega Bay and not have a bodega cat.
+You can have a bodega in a, in Bodega Bay and not have a bodega cat?
 
 [00:04:11] Adam:  
 There used to be this bodega cat around the corner from me in New York. I lived in Hell's Kitchen.

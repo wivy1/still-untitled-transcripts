@@ -278,7 +278,7 @@ Right.
 Yeah.
 
 [00:07:49] Adam:  
-So have you noticed? Because I have done my cosplay walk, but I was staring through a sweat-soaked visor that was foggy, so I couldn't see much of anything. Is has a single costume stood out somewhere? No,
+So have you noticed? Because I have done my cosplay walk, but I was staring through a sweat-soaked visor that was foggy, so I couldn't see much of anything. Has a single costume stood out somewhere? No,
 
 [00:08:03] Norm:  
 No. I thought it would be Deadpool this year again because the movie came out, and there's a lot of Deadpool presence in general. Like, but not there's nothing. And maybe it speaks a way for Saturday. Saturday is the crazy costume day, and it's going to be the crazy, most packed day on the floor. And I'll have to keep an eye out for trends. Yeah, not. I think it's a little more mellow this year, and I like that. Yeah, I like Comic Con just being a little more mellow. People just enjoying themselves.

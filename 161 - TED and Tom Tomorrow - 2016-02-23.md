@@ -167,7 +167,7 @@ It is a conference that is run by somebody who actually Norm and I used to work 
 Chris Anderson.
 
 [00:03:24] Will:  
-Chris Anderson, not Wired's Chris Anderson, but future and now of course TED's Chris Anderson,
+Chris Anderson, not Wired's Chris Anderson, but Future and now of course TED's Chris Anderson,
 
 [00:03:30] Adam:  
 Chris Anderson, who apparently got out of the magazine industry at just the right time.
@@ -554,7 +554,7 @@ One of the great TED fake TED talks when we did it at Sketchfest. I can't rememb
 Did you see the gravitational wave talk?
 
 [00:19:12] Adam:  
-I did, Alan, who gave that talk. We became fast friends, and it was a beautiful talk. And actually, the gravitational waves thing is so thrilling. It's so wonderful, and there was a that was heavily discussed both on stage and backstage.
+I did, Allan, who gave that talk. We became fast friends, and it was a beautiful talk. And actually, the gravitational waves thing is so thrilling. It's so wonderful, and there was a that was heavily discussed both on stage and backstage.
 
 [00:19:30] Norm:  
 Timing was right.
@@ -566,7 +566,7 @@ Yeah.
 Yeah, absolutely.
 
 [00:19:32] Adam:  
-Truly amazing. Alan actually played recordings. Yeah, recordings of his friends who had discovered them about like getting almost weepy and laughing uncontrollably about the fulfillment of a life of trying to gather this data and capturing it. And I don't know. Did you follow the gravitational waves thing?
+Truly amazing. Allan actually played recordings. Yeah, recordings of his friends who had discovered them about like getting almost weepy and laughing uncontrollably about the fulfillment of a life of trying to gather this data and capturing it. And I don't know. Did you follow the gravitational waves thing?
 
 [00:19:49] Dan:  
 Yes, but not closely.

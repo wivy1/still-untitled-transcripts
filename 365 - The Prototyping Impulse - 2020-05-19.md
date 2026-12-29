@@ -710,7 +710,7 @@ We watched something this weekend, and it's complete. I have no idea what it was
 It's so much like that.
 
 [00:33:38] Will:  
-Yeah, completely, it completely evaporated the moment I finished. Turned off the television. I -
+Yeah, completely, it completely evaporated the moment I finished - turned off the television. I -
 
 [00:33:43] Adam:  
 Oh, yeah.

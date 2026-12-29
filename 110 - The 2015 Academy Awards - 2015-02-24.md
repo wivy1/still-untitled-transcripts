@@ -788,7 +788,7 @@ We did need something. I still need something. That's my problem. I still need s
 The writers should have used the you know two minutes they had on stage to explain the ending. Well, except the award. Richard Linklater not getting best director, I thought was that was
 
 [00:18:22] Will:  
-Who won best director.
+Who won best director?
 
 [00:18:24] Norm:  
 It was Iñárritu.
@@ -818,7 +818,7 @@ Yeah,
 And
 
 [00:19:22] Adam:  
-He's incredibly smart. And incredibly loving. I mean, that's why he loves his characters and he wants the best things to happen for them.
+He's incredibly smart and incredibly loving. I mean, that's why he loves his characters and he wants the best things to happen for them.
 
 [00:19:29] Norm:  
 And he directed a film over 12 years.
@@ -902,7 +902,7 @@ Wow,
 Like it depends on the channel. Yeah, but watching ESPN stuff on the ESPN app, when it works. Definitely better looking,
 
 [00:21:23] Adam:  
-Super stunning. So all in all. I liked the Oscars. I was sad at some of the winners, and I mean, even for special effects category, all five of those movies should have won an Oscar for their special effects.
+Super stunning. So all in all, I liked the Oscars. I was sad at some of the winners, and I mean, even for special effects category, all five of those movies should have won an Oscar for their special effects.
 
 [00:21:37] Will:  
 What were

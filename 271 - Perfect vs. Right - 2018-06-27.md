@@ -149,7 +149,7 @@ This is why it was a great thing to be a 14 year old boy in 1981. We had Raiders
 Wow.
 
 [00:05:55] Adam:  
-Right, Blowout, The Howling, Thief, Chariots of Fire, Quest for Fire. A great movie that no one talks about anymore. Let's see, Arthur Gallipoli.
+Right, Blowout, The Howling, Thief, Chariots of Fire, Quest for Fire. A great movie that no one talks about anymore. Let's see, Arthur, Gallipoli.
 
 [00:06:08] Kishore:  
 Arthur. Wow.
