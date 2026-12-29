@@ -905,7 +905,7 @@ Right.
 Right and when you get into the car, maybe it's Google's car, and there won't even be a steering wheel in their car because they don't even they believe so much in their system. Right.
 
 [00:18:01] Adam:  
-No, I've been reading about that. That is a bad idea to have a steering wheel in a in an autonomous car because you're not paying enough attention to for that to be useful to you.
+No, I've been reading about that. That is a bad idea to have a steering wheel in an autonomous car because you're not paying enough attention to for that to be useful to you.
 
 [00:18:09] Will:  
 Well, if it's mechanically connected and it's actually turning, you could hurt yourself if it needs to swerve or something like that.

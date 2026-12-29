@@ -143,7 +143,7 @@ That's a different category.
 That's a different category.
 
 [00:02:57] Adam:  
-See, movies that you can watch over and over again aren't necessarily perfect movies. They're just really enjoyable, and they might not even be the best movies. So, there's movies you can watch repeatedly. There's movies that you consider perfect. There's movies that are really important to you, which is also could be very different. For instance, so one of the most important films for me is Brazil. It is a totally seminally vital film in my aesthetic and narrative makeup as a, film lover and a lover of stories. Brazil plays heavily into the aesthetic that I had while making art, and into what I love about doing certain kinds of special effects. It's why I love the Jeunet Brothers, City of Lost Children, and Delicatessen. And Brazil, I worked as a my first job as an adult was as a projectionist in the Eighth Street Playhouse Theater in New York City, which is where the Rocky Horror Picture Show fad began. I know those of you who grew up in New York. It actually began at the Waverly, but only after six months it moved to the Eighth Street Playhouse. So I'm right. So buzz off.
+See, movies that you can watch over and over again aren't necessarily perfect movies. They're just really enjoyable, and they might not even be the best movies. So, there's movies you can watch repeatedly. There's movies that you consider perfect. There's movies that are really important to you, which is also could be very different. For instance, so one of the most important films for me is Brazil. It is a totally seminally vital film in my aesthetic and narrative makeup as a film lover and a lover of stories. Brazil plays heavily into the aesthetic that I had while making art, and into what I love about doing certain kinds of special effects. It's why I love the Jeunet Brothers, City of Lost Children, and Delicatessen. And Brazil, I worked as a - my first job as an adult was as a projectionist in the Eighth Street Playhouse Theater in New York City, which is where the Rocky Horror Picture Show fad began. I know those of you who grew up in New York. It actually began at the Waverly, but only after six months it moved to the Eighth Street Playhouse. So I'm right. So buzz off.
 
 [00:03:59] Will:  
 Dibs.
@@ -563,7 +563,7 @@ Right, right, commenting on the history of film. So they're commenting on the hi
 Well, just pushing it's just modernizing. I mean, and you kind of look at that now. I mean, it's not just modernizing is diminutive, but I mean they're taking the tropes from the existing things that they love.
 
 [00:17:17] Adam:  
-So, but I find myself wondering, you know, if you look at the history of film, like you look at the war movie and you look at it from the '30s and the '40s and the '50s and the '60s, and you see how it changes according to the American con- I’m talking about American films, American consciousness about war. So they get darker around the Vietnam War, but they're very gung ho during the Second World War. They're slightly detached in between the two wars, and it's not really a subject that people want to go see about, right? So. For the that part of the 20th century, film is responding to the culture, and things are altering. But round about the time Raiders comes out, the '70s is when filmmakers start making films that are commenting not only on the culture but on film as a part of the culture.
+So, but I find myself wondering, you know, if you look at the history of film, like you look at the war movie and you look at it from the '30s and the '40s and the '50s and the '60s, and you see how it changes according to the American con- I’m talking about American films, American consciousness about war. So they get darker around the Vietnam War, but they're very gung ho during the Second World War. They're slightly detached in between the two wars, and it's not really a subject that people want to go see about, right? So. For that part of the 20th century, film is responding to the culture, and things are altering. But round about the time Raiders comes out, the '70s is when filmmakers start making films that are commenting not only on the culture but on film as a part of the culture.
 
 [00:17:59] Will:  
 Right?
@@ -572,10 +572,10 @@ Right?
 So you get this meta commentary on it, and Tarantino to me is the pinnacle of that kind of form. And I know that he pisses off a lot of old time filmmakers because of that, because they know all the shots that he is literally pulling out of film history and just plugging into his movies.
 
 [00:18:15] Will:  
-If you go watch Vanishing Point and Death Proof one after the other, then it's things become real clear.
+If you go watch Vanishing Point and Death Proof one after the other, then things become real clear.
 
 [00:18:20] Adam:  
-Right? But at the same time, again, there's this gestalt of what the final product is, and it's wonderful. And I have, I'm a huge Tarantino lover. I love everything he's done. I love Death Proof. I don't think it's too talky. I think -
+Right? But at the same time, again, there's this gestalt of what the final product is, and it's wonderful. And I have - I'm a huge Tarantino lover. I love everything he's done. I love Death Proof. I don't think it's too talky. I think -
 
 [00:18:33] Will:  
 Oh, I think it's fantastic. Yeah.

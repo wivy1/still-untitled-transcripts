@@ -488,7 +488,7 @@ And we asked people on Twitter, so always send us emails, questions for Adam in 
 Podcast@tested.com is the email address.
 
 [00:12:56] Norm:  
-That's the one podcast@tested.com, and we'll get those, Adam, when we can. We'll do these occasionally. But one of the questions that came up is I'm actually paraphrasing it. Now that you know the final season of MythBusters is done, and you obviously you're interested in producing more, what are the stories you want to tell? What kind of stories in when you produce? And this is from Jack.
+That's the one podcast@tested.com, and we'll get those, Adam, when we can. We'll do these occasionally. But one of the questions that came up is I'm actually paraphrasing it. Now that you know the final season of MythBusters is done, and obviously you're interested in producing more, what are the stories you want to tell? What kind of stories when you produce? And this is from Jack.
 
 [00:13:19] Adam:  
 Um, yeah, that's an interesting question. So when you talk about stories, producing stories, you mean for television?
