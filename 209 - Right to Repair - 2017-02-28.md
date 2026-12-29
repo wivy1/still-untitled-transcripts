@@ -442,7 +442,7 @@ Did you have trouble setting it up, or was it relatively straightforward? Or did
 [00:25:26] Adam:  
 They sent a guy. They sent a guy.
 
-[00:25:28] Will:  
+[00:25:30] Will:  
 It's a little little bit of a unique situation then.
 
 [00:25:33] Adam:  

@@ -938,7 +938,7 @@ It's really beautiful. What a great little twist that we get to see that we get 
 And it's not a comp, it's not complex. It's more complex than just light or dark. It's not seduced. He is just a bad person.
 
 [00:31:35] Will:  
-Well, but interesting. More interesting than that is it solves what I think is the main problem with all the Star Warses except for the first Star Wars, which is that you know you open on the Tantive IV, you see Darth Vader for the first time. He is clearly just an evil motherfucker, right? Like he is the worst guy in the universe. And then they immediately in the next movie introduce a bigger bad who maybe isn't as big and as bad, but and scary. But he is with Kylo Ren. They've written a character that is truly truly terrifying, really really scary. Like he's impulsive and he has a temper and he's destructive and he has no kind of filters and he's the actual first villain since Darth Vader that's good.
+Well, but more interesting than that is it solves what I think is the main problem with all the Star Warses except for the first Star Wars, which is that you know you open on the Tantive IV, you see Darth Vader for the first time. He is clearly just an evil motherfucker, right? Like he is the worst guy in the universe. And then they immediately in the next movie introduce a bigger bad who maybe isn't as big and as bad, but and scary. But he is with Kylo Ren. They've written a character that is truly truly terrifying, really really scary. Like he's impulsive and he has a temper and he's destructive and he has no kind of filters and he's the actual first villain since Darth Vader that's good.
 
 [00:32:15] Norm:  
 Yes, that's right.

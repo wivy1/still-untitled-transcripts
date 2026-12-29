@@ -1246,7 +1246,7 @@ Yeah, there's that's that beautiful thing of her saying " egg." Yeah,
 [00:31:48] Norm:  
 And apparently it's sign language, circa ASL, circa nineteen. 1960s,
 
-[00:31:48] Adam:  
+[00:31:52] Adam:  
 Which is different. Cool little bit of Easter egg stuff.
 
 [00:31:54] Norm:  

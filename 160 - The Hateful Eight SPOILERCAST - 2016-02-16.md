@@ -602,7 +602,7 @@ It was unclear to me, like I assumed that story was untrue. Yes. Right.
 Yeah.
 
 [00:11:03] Will:  
-I was. I was under the assumption.
+I was under the assumption.
 
 [00:11:10] Norm:  
 I mean, that's part of the storytelling, right?
