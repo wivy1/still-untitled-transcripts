@@ -1160,7 +1160,7 @@ So one of the problems I found most surprising in Watney's execution of a soluti
 Right? Because the whole point is like, forward progress, forward progress, and now he's like, " God!"
 
 [00:45:26] Adam:  
-Yes, yeah. And he has to backtrack for days in order to figure out which whether or not he's making the right forward progress. That's, I mean, are there is there a history of a certain mission from NASA that helped really inspire or guide your thinking?
+Yes, yeah. And he has to backtrack for days in order to figure out which whether or not he's making the right forward progress. That's, I mean, are there—is there a history of a certain mission from NASA that helped really inspire or guide your thinking?
 
 [00:45:43] Andy Weir:  
 Obviously, Apollo 13.

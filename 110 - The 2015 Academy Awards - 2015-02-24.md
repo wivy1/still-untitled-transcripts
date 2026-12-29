@@ -263,7 +263,7 @@ He's he is he, but he is like that opening number. Usually, I don't like Oscar o
 No, I thought actually,
 
 [00:06:57] Will:  
-I thought that was the right amount of self. That was a shocking amount of self awareness for the Oscars. I thought. But he and Anna Kendrick were unbelievable. But like, I want to talk about how the technical aspects of that opening number. They had a big giant screen behind him at the beginning, right?
+I thought that was the right amount of self—that was a shocking amount of self-awareness for the Oscars, I thought. But he and Anna Kendrick were unbelievable. But like, I want to talk about how the technical aspects of that opening number. They had a big giant screen behind him at the beginning, right?
 
 [00:07:12] Adam:  
 Did they also, I believe, kind of shot a whole music video about it that they were intercutting with the song that he was thinking singing, so that it and sometimes felt like he was in a virtual environment.

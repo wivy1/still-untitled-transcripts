@@ -65,7 +65,7 @@ Then I think it's Raising Arizona. Then I think it's Miller's Crossing.
 And then it's like Hudsucker or something after that.
 
 [00:01:11] Adam:  
-Yeah, it's all those are in those early days, and I love Hudsucker Proxy too. I mean, it's just wonderful. Jennifer Jason Leigh, she can't do anything wrong.
+Yeah, all those are in those early days, and I love Hudsucker Proxy too. I mean, it's just wonderful. Jennifer Jason Leigh, she can't do anything wrong.
 
 [00:01:19] Will:  
 She's the best My Girl Friday ever.

@@ -290,7 +290,7 @@ They're amazing over there, and I got a full tour of their shop a couple of year
 Oh, like in a prison.
 
 [00:10:12] Adam:  
-Right, and laser cut. Right, again, laser cut, but it's visible. So if something's missing, there is a plane that's not put back. It's visible, and this is even better than the outlines because they all sit there. It's nice. I mean, it's you want to keep the shop clean because of the meticulous nature by which they built it.
+Right, and laser cut. Right, again, laser cut, but it's visible. So if something's missing, there is a plane that's not put back. It's visible, and this is even better than the outlines because they all sit there. It's nice. I mean, you want to keep the shop clean because of the meticulous nature by which they built it.
 
 [00:10:30] Will:  
 And that's also important if you are in a shared workspace too, where everybody's using the same tools. If one person is bad about putting stuff off, I know that's the thing. That's the kind of thing you get fired for, right? It's like you don't your contract isn't renewed. You don't come back if you don't clean up after yourself. Right.
