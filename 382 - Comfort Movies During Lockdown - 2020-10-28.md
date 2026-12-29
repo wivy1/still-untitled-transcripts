@@ -65,7 +65,7 @@ Yeah. Yeah.
 I may never call upon them, but one day.
 
 [00:00:54] Norm:  
-It's funny they call people who. If you are in the club quote unquote I'm using air quotes here of people who've made the front page, it's the Eternity Club.
+It's funny they call people who - if you are in the "club," quote unquote - I'm using air quotes here - of people who've made the front page, it's the Eternity Club.
 
 [00:01:04] Adam:  
 The Eternity Club.

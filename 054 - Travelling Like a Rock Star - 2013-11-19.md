@@ -812,7 +812,7 @@ And then I turned around and I said, calm down. It was a joke, and they all like
 Well, sounds good. Lion's mouth head. Why would you not want to do that?
 
 [00:22:34] Adam:  
-So for me, this show is like a. It's again still like the learn while you earn program. It's like I'm getting this master's degree in changing up a script every night and playing around with joke timings and adding bits and you know every now and then you'll get an audience that's just off the charts enthusiastic and that allows you to play around with some all new stuff because they'll love everything and they kind of give you some even better feedback. It's really fun.
+So for me, this show is like a - it's again still like the learn while you earn program. It's like I'm getting this master's degree in changing up a script every night and playing around with joke timings and adding bits and you know every now and then you'll get an audience that's just off the charts enthusiastic and that allows you to play around with some all new stuff because they'll love everything and they kind of give you some even better feedback. It's really fun.
 
 [00:22:59] Will:  
 And then you guys actually build all the stuff right?

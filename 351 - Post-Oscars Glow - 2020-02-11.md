@@ -1001,7 +1001,7 @@ Yeah. Incredibly cool thing, and that is also another project where, because of 
 Oh my God, this build for Spot that that is going up on Thursday, I was so ecstatic about it. I would go home every night and ogle pictures on my phone of the build.
 
 [00:26:21] Will:  
-Is this the one that I came in and I was like? And I think everybody else that hit the door was like, " Where the hell are you going to store this thing?"
+Is this the one that I came in and I was like - and I think everybody else that hit the door was like, " Where the hell are you going to store this thing?"
 
 [00:26:25] Adam:  
 Everyone, yeah, everyone. We put it in storage yesterday.

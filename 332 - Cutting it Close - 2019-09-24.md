@@ -299,7 +299,7 @@ Need more cowboy, cowboy for that voice. Well,
 How are you guys? I was actually in Tennessee last week for a couple of days. Am
 
 [00:09:24] Will:  
-I everyone that I went to high school with and still lives there? Let me know. Yeah, you went to you went to as Jay Leno said. I can't believe that there's a place called Johnson City. You were in Johnson City. Right?
+I everyone that I went to high school with and still lives there? Let me know. Yeah, you went to you went to as Jay Leno said, "I can't believe that there's a place called Johnson City." You were in Johnson City, right?
 
 [00:09:38] Adam:  
 I was in Johnson City. I flew into the Tri Cities Airport.
