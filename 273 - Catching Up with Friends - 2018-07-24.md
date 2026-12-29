@@ -575,7 +575,7 @@ Right? Working On a script. Peter sent Joey to his camera department.
 Yeah, pick out a camera.
 
 [00:16:39] Adam:  
-And Joey just got to go pick the camera that shot the hobbit.
+And Joey just got to go pick the camera that shot The Hobbit.
 
 [00:16:42] Norm:  
 Go go scout the location. It's a little bit of the things that you would have to do to make a film, and we did one for a film about two and a half minutes long.
