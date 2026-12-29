@@ -74,7 +74,7 @@ Okay.
 And there's only one place in the continental United States you're actually allowed to create a sonic boom over land. Hmm. In fact, it's the reason that the Concorde only went over the Atlantic Ocean.
 
 [00:01:44] Norm:  
-You're saying in the air over land because cars have broken the sound barrier.
+You're saying in the air over land because cars have broken the sound barrier?
 
 [00:01:48] Adam:  
 Yes, but we're talking about - sorry, we're talking about like on a regular occurrence.

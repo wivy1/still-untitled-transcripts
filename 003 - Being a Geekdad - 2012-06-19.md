@@ -425,7 +425,7 @@ The shop and the woodwork and the machining and the auto repair and all that stu
 Yeah.
 
 [00:19:19] Will:  
-But it definitely dissuaded you, which I think was, I, it's bizarre looking back now.
+But it definitely dissuaded you, which I think was - it's bizarre looking back now.
 
 [00:19:24] Norm:  
 Well, we should go back. I mean, the whole conversation started with this idea of being a geek dad, and yes, we've had this conversation before, where that it doesn't need to just be a geek dad. I know there's a geek mom blog now.

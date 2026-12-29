@@ -494,7 +494,7 @@ Yeah, the Ricky Gervais interview. Yeah,
 Yeah. They like they always talk. The ones that they talk about are the ones that they bombed, and that has to be like the shared. That has to be a shared thing for comedy.
 
 [00:14:24] Adam:  
-To be sure, to be able to get to be able to work your material again through that meat grinder. I think of it as a meat grinder against unfriendly audiences, and until you've really bombed and suffered and taken that on, and then gone through that, that to me is a gauntlet of fire, and it's one of the reasons I think comedians often make the best actors.
+To be sure, to be able to work your material again through that meat grinder. I think of it as a meat grinder against unfriendly audiences, and until you've really bombed and suffered and taken that on, and then gone through that, that to me is a gauntlet of fire, and it's one of the reasons I think comedians often make the best actors.
 
 [00:14:46] Kishore:  
 Speaking of fire. Let's talk about grapes again.

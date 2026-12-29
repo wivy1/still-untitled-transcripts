@@ -605,7 +605,7 @@ Photos that you are not going to find anywhere.
 Photos from behind the scenes of, like somebody sanding the tooth of the worm that goes after Harrison Ford's Millennium Falcon in Empire. Animatronic stuff. I read these. I've been reading this magazine since I was 15. Trying to save up to buy the issues, $250 for all of them.
 
 [00:20:39] Will:  
-It's up through episode issue 176 or 127
+It's up through issue 176 or 127
 
 [00:20:42] Adam:  
 126 127

@@ -752,10 +752,10 @@ I mean, it's analogous to driving a car, right? There's a reason that most peopl
 Oh, really?
 
 [00:23:30] Will:  
-And it's because it takes X number of years. This is why all the driver's license legislation is changing across the country, is it takes a long period of time to change your sensorium to detect the car as the body analog, and just know like right after you've been driving for 10 years okay, this is how big my car is. This is how it goes. And when you get a new car, you have to adjust to that. But it doesn't take very long. When you're first learning to drive, it takes a really long time to get an innate sense of how big the car is and what kind of space you take up. And once you once you've logged enough flight hours with a quad to do the same thing, then you have that same ability. But it you have to really work at it.
+And it's because it takes X number of years. This is why all the driver's license legislation is changing across the country, is it takes a long period of time to change your sensorium to detect the car as the body analog, and just know like right after you've been driving for 10 years okay, this is how big my car is. This is how it goes. And when you get a new car, you have to adjust to that. But it doesn't take very long. When you're first learning to drive, it takes a really long time to get an innate sense of how big the car is and what kind of space you take up. And once you've logged enough flight hours with a quad to do the same thing, then you have that same ability. But you have to really work at it.
 
 [00:24:17] Adam:  
-The term that I that I've been using more and more lately, because we use it on MythBusters when we're talking about this stuff, is proprioception. And I've said it on the podcast before. It means your spatial awareness of the of your body or the thing you're in, and the space around you. And proprioception is it's Hard to develop in new vehicles and with new devices, but it's absolutely vital in order to do it safely.
+The term that I've been using more and more lately, because we use it on MythBusters when we're talking about this stuff, is proprioception. And I've said it on the podcast before. It means your spatial awareness of the of your body or the thing you're in, and the space around you. And proprioception is it's Hard to develop in new vehicles and with new devices, but it's absolutely vital in order to do it safely.
 
 [00:24:39] Norm:  
 That's what Batman would do.

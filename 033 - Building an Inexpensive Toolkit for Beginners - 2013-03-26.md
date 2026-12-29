@@ -950,7 +950,7 @@ That's what we used when I was a kid. My grandfather was a watch repairer,
 Right?
 
 [00:28:35] Will:  
-And he we had tons of those.
+And we had tons of those.
 
 [00:28:37] Adam:  
 Yes.

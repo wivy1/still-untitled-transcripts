@@ -242,7 +242,7 @@ We have the footage. We recorded the footage of my view, and there's fur at the 
 Oh yeah.
 
 [00:06:19] Adam:  
-So when people hugged me, their face buries into the fur at the bottom of frame. Yeah. I Totoro, how do I say this? This is one of the most engaging and deeply satisfying costume walks I have done, save for No Face. And I want to take Totoro out again. I'm saying this out loud in public. We're gonna post up a one-day build. I built it in 14 hours. It's built like a paper lantern and only weighs about 15 pounds. It's a very reasonable costume to make, both expense-wise and materials and skill level. And the build will demonstrate how to do that. I want to. I want to go to. I'm going to do other costumes, but I think Totoro might become a regular appearance at different.
+So when people hugged me, their face buries into the fur at the bottom of frame. Yeah. Totoro - how do I say this? This is one of the most engaging and deeply satisfying costume walks I have done, save for No Face. And I want to take Totoro out again. I'm saying this out loud in public. We're gonna post up a one-day build. I built it in 14 hours. It's built like a paper lantern and only weighs about 15 pounds. It's a very reasonable costume to make, both expense-wise and materials and skill level. And the build will demonstrate how to do that. I want to. I want to go to. I'm going to do other costumes, but I think Totoro might become a regular appearance at different.
 
 [00:07:04] Will:  
 Oh, That's so good

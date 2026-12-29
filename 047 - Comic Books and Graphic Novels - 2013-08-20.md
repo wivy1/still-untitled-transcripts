@@ -104,7 +104,7 @@ Yes. And for me, getting them up getting the costumes up onto mannequins involve
 So the first thing we have to do is make a bunch of mannequins.
 
 [00:03:11] Adam:  
-Well, so then I bought some of these cheap poseable mannequins, and the guy who makes them, it's they're fine, but they don't really hold up a costume. So my V for Vendetta is sitting on an expensive cloth poseable mannequin, which is more than I want to spend. To buy, I mean, they're like $700 or $800 a piece.
+Well, so then I bought some of these cheap poseable mannequins, and the guy who makes them, it's they're fine, but they don't really hold up a costume. So my V for Vendetta is sitting on an expensive cloth poseable mannequin, which is more than I want to spend to buy, I mean, they're like $700 or $800 a piece.
 
 [00:03:29] Will:  
 That's a lot.

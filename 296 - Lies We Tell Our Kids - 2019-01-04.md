@@ -1327,8 +1327,8 @@ Things seem, yeah, things seem better. Fingers crossed.
 [00:35:51] Norm:  
 Stay tuned for more awesome stuff. We got a lot of stuff.
 
-[00:35:56] Adam:  
-Oh, hey! The just before we started the podcast, the Blade Runner blimp. Now that we've revealed it,
+[00:35:54] Adam:  
+Oh, hey! Just before we started the podcast, the Blade Runner blimp. Now that we've revealed it,
 
 [00:36:00] Norm:  
 Yes,

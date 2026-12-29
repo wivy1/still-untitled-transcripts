@@ -1921,14 +1921,14 @@ It's a really amazing meditation on relationships. It's fantastic.
 [00:43:45] Ben:  
 Oh, wow.
 
-[00:43:45] Adam:  
+[00:43:50] Adam:  
 All right.
 
 [00:43:51] Will:  
 Okay. Yeah, I think that does it for us.
 
 [00:43:53] Norm:  
-I have one thing I want to address. Couple weeks ago, we talked about the documentary " Free Solo" and also " Meru."
+I have one thing I want to address. A couple weeks ago, we talked about the documentary "Free Solo" and also "Meru."
 
 [00:44:02] Will:  
 Yes,
@@ -1940,7 +1940,7 @@ About rock climbing.
 Both amazing.
 
 [00:44:05] Norm:  
-We talked about the directors of the film. One of whom is Jimmy Chin, and then the other director is E. Chai Vasarhelyi, who is his wife. But we only referred to her as Jimmy Chin's wife, and so I apologize.
+We talked about the directors of the film, one of whom is Jimmy Chin, and then the other director is E. Chai Vasarhelyi, who is his wife. But we only referred to her as Jimmy Chin's wife, and so I apologize.
 
 [00:44:17] Ben:  
 Messed up.

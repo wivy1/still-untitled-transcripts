@@ -332,7 +332,7 @@ On what?
 There's only 13 episodes. They're all famous episodes,
 
 [00:07:55] Adam:  
-Right? But. This is the episode where Jayne, the warmongering tough guy, gets this goofy hat from his mom or his grandmother.
+Right? But this is the episode where Jayne, the warmongering tough guy, gets this goofy hat from his mom or his grandmother.
 
 [00:08:03] Will:  
 I can't remember.
