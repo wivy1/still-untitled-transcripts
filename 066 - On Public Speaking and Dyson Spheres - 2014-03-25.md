@@ -443,7 +443,7 @@ Yeah,
 And then, but you're right when you're interviewing someone, your brain power is split.
 
 [00:09:18] Adam:  
-Like you're trying to listen, but you're trying to think of what the next question is, and then you're trying to segue. Oh, is this a segue to one of the questions I have prepared? And then half really so much brain power gets used up with this. Oh, that's a great comment. I can use that to segue the thing.
+Like you're trying to listen, but you're trying to think of what the next question is, and then you're trying to segue. Oh, is this a segue to one of the questions I have prepared? And then half - really, so much brain power gets used up with this. Oh, that's a great comment. I can use that to segue the thing.
 
 [00:09:31] Norm:  
 Yes,
@@ -848,7 +848,7 @@ So, hold on, I am going to go back again. Does that mean? I mean when you go in 
 I had built it. No, so it often depends upon how comfortable and familiar I am with the material I am putting down. With South by, I had been working it for so long that I didn't do a practice run through of the material until about three hours before, and I did it about probably 15 or 20 times.
 
 [00:27:33] Will:  
-So you did that, so you know how long you were going to run and kind of find the beats on the slides?
+So you did that, so you'd know how long you were going to run and kind of find the beats on the slides?
 
 [00:27:36] Adam:  
 Yeah, and I just started. I started working through stuff, and it's mostly like polishing off the rough spots. So I am going, going, going, going, going, going, going. That transition felt weird. Okay, let me see what's wrong with that. And I go and I find pictures, or I'll find a rhythm or a cadence or a link that works, and then I okay, start from a little bit back from that. Go go go go go go go until the next one doesn't quite work. And then I go through it again. I start at the beginning and I do the same thing again. And I take little breaks, take five minutes, 10 minutes to you know watch some TV and take a bath, and then come jump back into it. And each time, I'm finding new stuff. Just like editing writing.

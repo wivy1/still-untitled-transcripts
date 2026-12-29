@@ -218,10 +218,10 @@ I was in Mexico City earlier this year, and one of the things I noticed is that 
 And it's often much less expensive than you think.
 
 [00:07:01] Adam:  
-No, and my son found this out. I gave him an old jacket a few years ago, and he was like, " It's too big for me." And I said, " Take it and get it tailored." And he's like, " I can't afford that." I'm like, " It's like $15 to get a jacket taken in,
+No, and my son found this out. I gave him an old jacket a few years ago, and he was like, " It's too big for me." And I said, " Take it and get it tailored." And he's like, " I can't afford that." I'm like, " It's like $15 to get a jacket taken in."
 
 [00:07:11] Norm:  
-And it makes the world think about your favorite pair of shoes or your favorite shirt and why it's your favorite shirt. It's probably because it fits well and because you think you look good in it. That feeling is kind of priceless. And when you think like you can turn any shirt or any piece of clothing that you get off the rack and make it feel like that, the $15 is worth it.
+And it makes a world of... Think about your favorite pair of shoes or your favorite shirt and why it's your favorite shirt. It's probably because it fits well and because you think you look good in it. That feeling is kind of priceless. And when you think like you can turn any shirt or any piece of clothing that you get off the rack and make it feel like that, the $15 is worth it.
 
 [00:07:29] Will:  
 Well, it's the same thing for shoes. There's a cobbler down just down the street from here. Again, this is one of the benefits of living in a big city. If you live in a smaller town, someplace you may not have quite accessible. Yeah, but like I have a pair of shoes that I really love, and they had gotten damaged, and I took them down. He was like, "Yeah, okay, it'll be like three days, and it's going to be $15 to fix what was a $200 pair of shoes."
