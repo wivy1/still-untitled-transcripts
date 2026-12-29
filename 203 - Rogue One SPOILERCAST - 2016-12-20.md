@@ -1061,10 +1061,10 @@ I feel like we're getting ahead of ourselves.
 Yes, yes.
 
 [00:26:01] Adam:  
-I'd like to go back and talk about main performances
+I'd like to go back and talk about main performances.
 
 [00:26:04] Norm:  
-And the story
+And the story.
 
 [00:26:05] Adam:  
 And the story.
@@ -1091,13 +1091,13 @@ Yeah.
 And this was the fundamental difference between the John Knoll pitch, which was about a team of commandos and each having like a very Seven Samurai type of film, to one about a personal story of the hero's journey, Jyn Erso, and in her relationship with her father.
 
 [00:26:31] Adam:  
-And her father, Mads Mikkelsen, was terrific
+And her father, Mads Mikkelsen, was terrific.
 
 [00:26:34] Will:  
-Really really like I was on the edge of bawling within the first four minutes of the movie
+Really, really, like, I was on the edge of bawling within the first four minutes of the movie.
 
 [00:26:39] Norm:  
-Both fathers right
+Both fathers, right?
 
 [00:26:40] Adam:  
 Absolutely and really like. I love a movie that starts late into the action and puts you right into the middle of it. And boy, and they really, really do that. I also thought, well, the one that I'm holding back that was maybe my favorite character in the film was Alan Tudyk.
@@ -1880,16 +1880,16 @@ Yeah,
 It was an inside job all along.
 
 [00:44:54] Will:  
-I. I yeah I I was
+I, I, yeah, I, I was...
 
 [00:44:58] Adam:  
-Just really just a really really lovely good good solid movie
+Just really, just a really, really lovely, good, good, solid movie.
 
 [00:45:02] Will:  
-And you saw what the money is on the screen right yeah they spent a ton of money on it and it looks like it so yeah
+And you saw what the money is on the screen, right? Yeah, they spent a ton of money on it, and it looks like it, so yeah.
 
 [00:45:07] Adam:  
-I love this new Star Wars universe and I don't just mean the standalone films but I also mean the creative collaborations the looking for plots and worlds to build outside the main arc of Star Wars it is it it a harbinger of excellent things to come
+I love this new Star Wars universe, and I don't just mean the standalone films, but I also mean the creative collaborations, the looking for plots and worlds to build outside the main arc of Star Wars. It is, it, it a harbinger of excellent things to come.
 
 [00:45:26] Norm:  
 And it doesn't feel gratuitous
