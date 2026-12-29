@@ -259,7 +259,7 @@ Because I think this may be of interest to our listeners.
 [00:07:31] Adam:  
 Yes.
 
-[00:07:31] Will:  
+[00:07:33] Will:  
 Applications for the next wave of astronauts
 
 [00:07:36] Adam:  
@@ -812,7 +812,7 @@ He loves Jennifer Jason Leigh.
 She's amazing. So she's amazing, and this is an incredible cast. You only have to look at the poster to see how incredible the cast is. She's incredible.
 
 [00:22:09] Will:  
-So the thing for me over the years with the Tarantino films, I've realized, and it took me a while to get here, is that the further on you get, the less I'm able to rewatch. So, for example, I have watched Kill Bill hundreds of times. I watched Jackie Brown, which, by the way, if you haven't watched Jackie Brown lately, go watch Jackie Brown.
+So the thing for me over the years with the Tarantino films, I've realized, and it took me a while to get here, is that the further on you get, the less I'm able to rewatch. So, for example, I have watched Kill Bill hundreds of times. I've watched Jackie Brown, which, by the way, if you haven't watched Jackie Brown lately, go watch Jackie Brown.
 
 [00:22:24] Adam:  
 Jackie Brown improves on every viewing. I've said this before. I'll say it again. It's just like hanging out with Ordell and Jackie and Robert Forster, Max Cherry, all those guys. It's amazing.

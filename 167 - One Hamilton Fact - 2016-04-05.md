@@ -911,7 +911,7 @@ Oh, it's even more than that, and I don't want to. This is actually a spoiler, b
 Okay.
 
 [00:27:09] Adam:  
-That's amazing. It's also it also has incredible depth to it, and I've said this. Everyone has their own way of rapping. There's layering in the language, but it's just more than each repeated listening yields more depth and more clarity and more understanding. It's it just keeps on giving, and that's why I keep on saying that it's like Shakespeare. It's like Shakespeare was to the people of Shakespeare's time. It's a vernacular musical approach to history and to drama that involves that brings the audience in.
+That's amazing. It also has incredible depth to it, and I've said this. Everyone has their own way of rapping. There's layering in the language, but it's just more than - each repeated listening yields more depth and more clarity and more understanding. It just keeps on giving, and that's why I keep on saying that it's like Shakespeare. It's like Shakespeare was to the people of Shakespeare's time. It's a vernacular musical approach to history and to drama that involves that brings the audience in.
 
 [00:27:42] Will:  
 I mean, that was a lot of it for me. Is that you know, it made me think about something that I hadn't thought about in a really long time, seriously, and maybe look at it from a different perspective, and gave me a little bit more of a human perspective on things that were three paragraphs in a history book in my junior year in high school.

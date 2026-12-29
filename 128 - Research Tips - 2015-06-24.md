@@ -425,7 +425,7 @@ Oh, that's so good.
 I am going to use it on the show tomorrow, and it's a stunning little thing that added a totally new dimension to what we can do experimentally.
 
 [00:16:15] Will:  
-One of the things that you said when we did the captain's chair was every time you've ever fooled with these like microcontrollers that are essentially an Arduino is essentially a prototyping board. Yeah, it's not you are not supposed to use in a production environment. You said this has never worked right. It's always been a problem. Blah blah blah blah blah, and then it didn't work right, and it was a problem. But eventually, it worked right, and it was not a problem.
+One of the things that you said when we did the captain's chair was every time you've ever fooled with these like microcontrollers that are essentially an Arduino is essentially a prototyping board. Yeah, you're not supposed to use it in a production environment. You said this has never worked right. It's always been a problem. Blah blah blah blah blah, and then it didn't work right, and it was a problem. But eventually, it worked right, and it was not a problem.
 
 [00:16:36] Adam:  
 It was not a problem, and the captain's chair is still working magnificently.
