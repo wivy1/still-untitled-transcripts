@@ -473,7 +473,7 @@ So I'll be very excited to see that.
 But have you been to the World's Fair fairgrounds out in Queens with the model of New York City?
 
 [00:13:31] Norm:  
-No, I have not been in the model because that's where Maker Faire New York is out in Flushing. But I've never had a chance to see the Futurama right.
+No, I have not been in the model because that's where Maker Faire New York is out in Flushing. But I've never had a chance to see the Futurama, right?
 
 [00:13:40] Adam:  
 The model is shocking.
@@ -656,7 +656,7 @@ And I, when I saw it, I got tickets sort of last minute, and I was sitting near 
 Frank Oz directed in and of itself.
 
 [00:18:28] Kishore:  
-He's just watching the show, and what I thought was so magical about it is after the show, there's things that happen in the show with people in the audience. Is people don't just leave; they hang out. And they're talking about the show, and there's some people that are trying to figure it out. But I managed to run into one of the people that was kind of in the show, and we talked, and we ended up talking for like an hour, just about all these personal stories. So there was this weird way where it just like took strangers, put them in a cauldron, and out came out the other side. I felt like I knew these people afterwards, and that was the magic.
+He's just watching the show, and what I thought was so magical about it is after the show, there's things that happen in the show with people in the audience, is people don't just leave; they hang out. And they're talking about the show, and there's some people that are trying to figure it out. But I managed to run into one of the people that was kind of in the show, and we talked, and we ended up talking for like an hour, just about all these personal stories. So there was this weird way where it just like took strangers, put them in a cauldron, and out came out the other side. I felt like I knew these people afterwards, and that was the magic.
 
 [00:19:08] Norm:  
 And it wasn't a it's not a big theater because I'm looking for tickets.

@@ -137,7 +137,7 @@ Right. That's tricky. It's a little harder. I mean I think so. I discovered that
 Yeah. Totally like that.
 
 [00:07:59] Kevin:  
-Yeah, so this idea that that tools are kind of handle at one end and opportunity at the other, I think is the main message of this book, Cool Tools, which is it's aimed at young people really to open up and say, hey there's so much more possibilities in the world than you think there are, and that the college is even going to tell you. And here is here's a thing that shows you how you can run for public office and win, or here's how to
+Yeah, so this idea that that tools are kind of handle at one end and opportunity at the other, I think is the main message of this book, Cool Tools, which is it's aimed at young people really to open up and say, hey there's so much more possibilities in the world than you think there are, and that the college is even going to tell you. And here's a thing that shows you how you can run for public office and win, or here's how to
 
 [00:08:32] Will:  
 Build a treehouse,

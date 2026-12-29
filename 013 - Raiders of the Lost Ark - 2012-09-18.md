@@ -596,7 +596,7 @@ Yeah, it's great.
 Um, I -
 
 [00:18:46] Adam:  
-You know what I haven't seen, which I've been wanting to see recently. This total sidebar Soldier, which I didn't realize.
+You know what I haven't seen, which I've been wanting to see recently? This total sidebar - Soldier, which I didn't realize.
 
 [00:18:52] Will:  
 Oh, uh -

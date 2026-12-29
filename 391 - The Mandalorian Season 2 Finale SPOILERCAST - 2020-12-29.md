@@ -608,7 +608,7 @@ What you need are the memory pills that you know erase your short-term memory ju
 The Eternal Sunshine of the Spotless Mind.
 
 [00:28:26] Norm:  
-Yeah, yeah, yeah. I'll say that I wasn't spoiled that it was Luke, but I knew that there was because everyone, you know, the thing that was popular on Twitter was like, don't read. So I knew something was going to happen. Yeah, and I became too infatuated with the idea as the X-wing landed. I didn't have the timelines perfectly aligned, but in my mind, like, "Oh, is this Kylo Ren? Is this Ben Solo after he leaves Luke?" Oh, because that would have been he -
+Yeah, yeah, yeah. I'll say that I wasn't spoiled that it was Luke, but I knew that there was - because everyone, you know, the thing that was popular on Twitter was like, "Don't read." So I knew something was going to happen. Yeah, and I became too infatuated with the idea as the X-wing landed. I didn't have the timelines perfectly aligned, but in my mind, like, "Oh, is this Kylo Ren? Is this Ben Solo after he leaves Luke?" Oh, because that would have been he -
 
 [00:28:53] Adam:  
 No, I knew it was too early for that because yeah, Ben Solo is would only be five years old or something.

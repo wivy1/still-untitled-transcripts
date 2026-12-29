@@ -638,7 +638,7 @@ Bastards.
 That's it.
 
 [00:19:55] Norm:  
-And We're gonna put more stuff on this table.
+And we're gonna put more stuff on this table.
 
 [00:19:57] Will:  
 Yeah.

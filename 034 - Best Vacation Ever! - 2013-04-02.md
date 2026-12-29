@@ -686,7 +686,7 @@ Well, and an important part of it for me is to have a little bit of a schedule, 
 I, well, I will quote Kurt. I'll finish with a quote from Kurt Vonnegut, where he says, "Travel plans gone astray are dancing lessons from God."
 
 [00:21:04] Will:  
-It's perfect. We'll see you guys next week. YouTube, iTunes, all the normal stuff. Thank you guys for supporting us, and if you should check out Tested because we have good stuff up there this week.
+It's perfect. We'll see you guys next week. YouTube, iTunes, all the normal stuff. Thank you guys for supporting us, and if - you should check out Tested because we have good stuff up there this week.
 
 [00:21:13] Norm:  
 Any questions for Adam, please email us

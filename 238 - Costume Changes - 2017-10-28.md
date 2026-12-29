@@ -656,7 +656,7 @@ This definitely feels while Fincher directed didn't direct all the episodes of M
 Yeah.
 
 [00:14:56] Adam:  
-Not a lot of hit. Not nearly any handheld. Your subject stays in the center of frame. The cameras move very deliberately, and it's gorgeous. Jonathan Groff is the star. He played King George in Hamilton. If you want to see Jonathan Groff is wonderful in the series, but he's definitely hiding his speed, as it were, because he plays a kind of a straight laced FBI man. I would recommend that if you would like eight minutes of pure joy, watch Jonathan Groff at a fundraiser singing and performing Anything Goes with the dancers from the Broadway show Anything Goes. It is. I will spend my whole life aspiring to be as generously. As generously competent and delightful in doing something physical as he is in that dance number.
+Not a lot of hit. Not nearly any handheld. Your subject stays in the center of frame. The cameras move very deliberately, and it's gorgeous. Jonathan Groff is the star. He played King George in Hamilton. If you want to see - Jonathan Groff is wonderful in the series, but he's definitely hiding his speed, as it were, because he plays a kind of a straight laced FBI man. I would recommend that if you would like eight minutes of pure joy, watch Jonathan Groff at a fundraiser singing and performing Anything Goes with the dancers from the Broadway show Anything Goes. It is. I will spend my whole life aspiring to be as generously. As generously competent and delightful in doing something physical as he is in that dance number.
 
 [00:16:13] Will:  
 My, I have I've spent more time than I probably care to admit trying to isolate the tittering laugh from the end of " They'll Be Back," the last one. The

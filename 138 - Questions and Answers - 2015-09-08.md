@@ -155,7 +155,7 @@ Yeah. Cut,
 But you should. I love the idea of them seeing his ear.
 
 [00:06:45] Will:  
-I do the hard cuts. I just, I've leaned into YouTube. It's just like all of a sudden, everything's everybody's heads over three inches to the left.
+I do the hard cuts. I've leaned into YouTube. It's just like all of a sudden, everybody's heads over three inches to the left.
 
 [00:06:51] Adam:  
 So now we are properly latted up,

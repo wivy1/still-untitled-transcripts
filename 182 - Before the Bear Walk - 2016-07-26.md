@@ -680,7 +680,7 @@ Oh my God.
 You can ring out.
 
 [00:25:12] Simone:  
-But we were so we were riding down the harbor and I was like stop because the cast of Game of Thrones were getting off one of the boats and getting into a car their car and I was like stop turn around and I don't like I very rarely get starstruck and for one like I don't let myself get starstruck because I feel that it's a little bit I'm like a little bit too proud for it so I'm always playing it cool I was so not playing it cool like I ran up to Sir Davos and was like can I please please take a photo
+But we were so we were riding down the harbor and I was like stop because the cast of Game of Thrones were getting off one of the boats and getting into a car, their car, and I was like, "Stop! Turn around!" And I don't, like, I very rarely get starstruck. And for one, like I don't let myself get starstruck because I feel that it's a little bit I'm like a little bit too proud for it so I'm always playing it cool I was so not playing it cool like I ran up to Sir Davos and was like can I please please take a photo
 
 [00:25:49] Adam:  
 Well you did you got a photo
