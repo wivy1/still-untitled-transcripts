@@ -278,7 +278,7 @@ And I heard the exchange rate wasn't so bad.
 The exchange rate was terrific. We ate on the last night at a Michelin star restaurant called Costes around the corner from our hotel. It was fantastic. The menu was all in Hungarian, and they were like, " If you'd like, you can get the chef's tasting menu, and you can choose, or we can choose." And we were all like, " You guys choose!" And boy, was that a good choice,
 
 [00:10:39] Joey Fameli:  
-Which is like the my ideal way to eat.
+Which is like my ideal way to eat.
 
 [00:10:39] Adam:  
 Yes,

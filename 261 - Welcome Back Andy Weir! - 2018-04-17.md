@@ -161,7 +161,7 @@ And that led me to go like, okay, well, this all this means is that I came up wi
 Right.
 
 [00:04:17] Andy:  
-And so, this what I did was I put it on a back burner. Is what I told myself. But then later I turned that burner off.
+And so, this what I did was I put it on a back burner, is what I told myself. But then later I turned that burner off.
 
 [00:04:28] Adam:  
 Is that, do will any parts of that end up in any future work?

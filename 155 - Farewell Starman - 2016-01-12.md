@@ -287,7 +287,7 @@ Okay.
 It's the way the system works, right? The producers at Fox submitted it for this category because, like you said, they knew it's a good movie, but that kind of genre film usually doesn't win.
 
 [00:10:52] Adam:  
-Yeah, and I don't mean to be disdainful of * The Martian*. I loved it; wonderful movie. But when it comes to best comedy, that feels like gamesmanship, as far as I'm concerned.
+Yeah, and I don't mean to be disdainful of *The Martian*. I loved it; wonderful movie. But when it comes to best comedy, that feels like gamesmanship, as far as I'm concerned.
 
 [00:11:04] Rebecca:  
 But also, I kind of like that because the entire awards thing is such a sham.

@@ -800,7 +800,7 @@ Wonderful. I mean, there's the speculation now is exactly who these people may b
 Right?
 
 [00:18:48] Norm:  
-And there was some analysis and taking it. It's fun to ponder and. Analyze the one photo.
+And there was some analysis and taking it. It's fun to ponder and analyze the one photo.
 
 [00:18:56] Adam:  
 Yes.

@@ -1619,10 +1619,10 @@ No, you don't.
 But I mean, today you don't. It depends. A lot of these shows are written though. I think for and they don't know where they're going to end up when they write them. So if you're writing something for a network and it needs 13 episodes, but then it gets bought by Netflix and they only need eight, then who knows what happens?
 
 [00:41:08] Adam:  
-I you know it could be look there's could be a lot of reasons for it. I felt like the OA was magnificent. Storytelling and really interesting science fiction. And when I got to the end, I felt like I had lost a few hours. And I probably would watch it again because I found the acting so compelling.
+I you know it could be look there's could be a lot of reasons for it. I felt like the OA was magnificent storytelling and really interesting science fiction. And when I got to the end, I felt like I had lost a few hours. And I probably would watch it again because I found the acting so compelling.
 
 [00:41:28] Norm:  
-And maybe it's I don't know. It's maybe it's a distribution model, or maybe it's a production deal. It happens a lot more with serialized shows on Netflix, i feel like than on an HBO, for example. HBO, I feel like because of the teams they work with.
+And maybe it's I don't know. It's maybe it's a distribution model, or maybe it's a production deal. It happens a lot more with serialized shows on Netflix, I feel like than on an HBO, for example. HBO, I feel like because of the teams they work with.
 
 [00:41:43] Adam:  
 I'm sorry, but I felt the same way at the end of Westworld.

@@ -341,7 +341,7 @@ We know people who know him, and we haven't met him. But the thing that gets acr
 That's great. That's great.
 
 [00:21:46] Norm:  
-He tells this story about when he was first working on like Avatar: The Last Airbender and like Nickelodeon, and Lucasfilm called him up under the recommendation of George Lucas, and he thought it was a joke to work on the Clone Wars or the animated show that he ended up. Show running and being the head producer on, and he didn't came in for an interview with George Lucas, and he was like a super fan who got to pick George Lucas's brain about did you this is what when you meant when you wrote this in the prequels and when you wrote this in the original trilogy, and he didn't think he was going to get the job, and the prevailing thing top of his mind he says was he knew he was never going to speak to George Lucas again. This was his 10 minutes of
+He tells this story about when he was first working on like Avatar: The Last Airbender and like Nickelodeon, and Lucasfilm called him up under the recommendation of George Lucas, and he thought it was a joke to work on the Clone Wars or the animated show that he ended up show running and being the head producer on, and he didn't came in for an interview with George Lucas, and he was like a super fan who got to pick George Lucas's brain about did you this is what when you meant when you wrote this in the prequels and when you wrote this in the original trilogy, and he didn't think he was going to get the job, and the prevailing thing top of his mind he says was he knew he was never going to speak to George Lucas again. This was his 10 minutes of
 
 [00:22:22] Will:  
 Right, right.

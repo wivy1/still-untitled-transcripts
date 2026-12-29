@@ -62,7 +62,7 @@ And that 152 by the reservoir and all that is my favorite part of the drive now.
 Oh yeah, no, totally. 152 is phenomenal. This is totally different.
 
 [00:02:46] Norm:  
-It's depressing because you see the reservoir levels get lower and lower. But then you can also stop by. Casa de fruta. Get some great dried fruits.
+It's depressing because you see the reservoir levels get lower and lower. But then you can also stop by Casa de Fruta. Get some great dried fruits.
 
 [00:02:54] Will:  
 I have gotten some dried fruits. They tend to make a create some problems a little bit later in the drive occasionally. But delicious dried fruits.

@@ -188,7 +188,7 @@ Yeah,
 How much detail.
 
 [00:09:14] Jen Schachter:  
-Yeah, and he you know he based it off of the scan, so it's directly modeled off of the drawings and the original scan data. So it's perfectly to scale. I mean, it's as close as I think we could ever get to having a real model of a piece of space hardware that's fully functioning. It’s, I mean, it’s like it's amazing. I know Andrew is listening and he's building this with us currently as this is airing, and it's like. Andrew, you did an amazing job.
+Yeah, and he you know he based it off of the scan, so it's directly modeled off of the drawings and the original scan data. So it's perfectly to scale. I mean, it's as close as I think we could ever get to having a real model of a piece of space hardware that's fully functioning. It’s, I mean, it’s like it's amazing. I know Andrew is listening and he's building this with us currently as this is airing, and it's like, "Andrew, you did an amazing job."
 
 [00:09:40] Adam:  
 Well, so Andrew, Andrew is one of the collaborators, but there's over 40 other collaborators on this project.

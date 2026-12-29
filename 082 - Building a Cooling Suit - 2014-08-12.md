@@ -869,7 +869,7 @@ Oh, it was so good.
 Was just insane.
 
 [00:29:38] Will:  
-What was is that? Is that from something? I just don't know.
+What was - is that? Is that from something? I just don't know.
 
 [00:29:40] Norm:  
 I think Lord of the Rings.

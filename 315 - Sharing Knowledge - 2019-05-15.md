@@ -191,13 +191,13 @@ Right. So I think it can be a lot more creative in that way. But one of the thin
 Totally.
 
 [00:06:38] Kevin:  
-For the accelerant that it's doing to culture and learning, I think maybe in 50 years from now, people look back and point to this time saying, " You guys had no idea the role that this YouTube verse is doing in terms of being able to accelerate learning and how things are learned, and not just you know a new welding techniques, but Science,
+For the accelerant that it's doing to culture and learning, I think maybe in 50 years from now, people look back and point to this time saying, "You guys had no idea the role that this YouTube verse is doing in terms of being able to accelerate learning and how things are learned, and not just you know a new welding techniques, but science,
 
 [00:07:00] Adam:  
 Absolutely
 
 [00:07:01] Kevin:  
-Technical stuff.
+technical stuff."
 
 [00:07:02] Adam:  
 The number of, and I find myself really invigorated by the sheer generosity of it because while there are a lot of high-profile players, like us, like Man at Arms and other maker channels, Clickspring, etc. There's tons of those. There are also for every one of those, there's like 1,000 of some guy in his shop in the winter in Connecticut who's like, I just learned this new thing with a hammer. Let me show this to you and walks you through it. I have learned to fix so many things by just watching. Like, oh, okay, that's pretty straightforward.

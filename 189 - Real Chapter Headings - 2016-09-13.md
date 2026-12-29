@@ -1085,7 +1085,7 @@ But I said by making this trip, we put a real chapter heading on this key separa
 Yeah, of course.
 
 [00:28:11] Adam:  
-We ate some great food. We ate some absolutely terrible food. We ate in some roadside place near Devil's Tower where. I think there was six people eating in the restaurant, and it took me 20 minutes to find a waitress and get my check.
+We ate some great food. We ate some absolutely terrible food. We ate in some roadside place near Devil's Tower where I think there was six people eating in the restaurant, and it took me 20 minutes to find a waitress and get my check.
 
 [00:28:26] Will:  
 They were just enjoying having you there, Adam.

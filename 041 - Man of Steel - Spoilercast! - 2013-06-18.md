@@ -1496,7 +1496,7 @@ Oh,
 Roger Moore, right?
 
 [00:29:29] Norm:  
-And in Star Trek, J. J. Abrams does the same thing with Spock. At the end, when he's chasing Benedict Cumberbatch.
+And in Star Trek, J. J. Abrams does the same thing with Spock at the end, when he's chasing Benedict Cumberbatch.
 
 [00:29:35] Adam:  
 Oh yes.

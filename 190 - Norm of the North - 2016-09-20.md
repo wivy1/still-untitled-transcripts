@@ -155,7 +155,7 @@ So, as somebody who has gone and done, let's say something like 60 pitches in th
 in terms of how you are pitching something
 
 [00:04:00] Will:  
-as anything. I've ever seen.
+as anything I've ever seen.
 
 [00:04:04] Adam:  
 Look, I've met the hosts of Shark Tank. They're nice people. They shoot a whole season in 17 days. More power to them. But losing to them four times in a row, especially for our final season of MythBusters, we were sad. My crew was sad. I would have. That's mostly what I wanted to see. Like most of the producers, right? So they nominate all the producers for the episode who were credited, and the ones who I were in LA with me, most of them started out as excuse me, most of them started out as runners and interns on our show. So it was a real farm team. So I got to watch these guys grow from newbies into one of the best production teams in television, and that's what I wanted to see. I wanted to see those guys get rewarded. Wouldn't have minded a gold statue. So

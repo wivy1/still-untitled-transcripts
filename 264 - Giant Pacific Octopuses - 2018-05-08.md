@@ -896,10 +896,10 @@ That's an alien.
 It's. I don't want to. It's from the first episode. It's kind of not a spoiler, but I like. Here's the thing: the science is just blisteringly dumb. Like they do they get it. Like it's the kind of blisteringly dumb that's really frustrating. It's not like smart, blisteringly dumb like the core, which like that movie is intentional in its
 
 [00:21:11] Adam:  
-Hillary swank,
+Hilary Swank,
 
 [00:21:12] Will:  
-Hillary swank, and um uh uh yeah, I mean I like the just to be clear, I really like the core, maybe Crispin Glover,
+Hilary Swank, and um uh uh yeah, I mean I like the just to be clear, I really like the core, maybe Crispin Glover,
 
 [00:21:21] Will / Norm:  
 [Will] It's, um. [Norm] no, no, no.

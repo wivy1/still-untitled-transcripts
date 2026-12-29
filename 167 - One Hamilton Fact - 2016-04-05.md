@@ -125,7 +125,7 @@ Okay, so speaking of when only three people listen to the podcast,
 Yes,
 
 [00:02:40] Adam:  
-And where we are now, I was at Ritual yesterday buying some coffee, and this is my neighborhood. coffee shop.
+And where we are now, I was at Ritual yesterday buying some coffee, and this is my neighborhood coffee shop.
 
 [00:02:46] Will:  
 I do that too.

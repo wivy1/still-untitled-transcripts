@@ -254,7 +254,7 @@ There's a lot of like. There's a lot. It feels to me like her and Ted Lasso are 
 I think you're totally right about that.
 
 [00:18:23] Joey:  
-They both kind of. They are both looking at these people, and there's a like there's that line early on where he says, " I can't remember the first couple episodes where he's talking to I think Sam, and he's just like talking about the goldfish analogy, which comes back in the last episode, but he's like, 'It should be a goldfish.' Like 10 seconds of memory, and just like keep moving. And there is this bit of like. Don't let you know. Don't let your these things define you and become you know make you a sad or bad person. Like there's very much that that optimistic life view that she has.
+They both kind of. They are both looking at these people, and there's a like there's that line early on where he says - I can't remember the first couple episodes where he's talking to I think Sam, and he's just like talking about the goldfish analogy, which comes back in the last episode, but he's like, "It should be a goldfish." Like 10 seconds of memory, and just like keep moving. And there is this bit of like. Don't let you know. Don't let your these things define you and become you know make you a sad or bad person. Like there's very much that that optimistic life view that she has.
 
 [00:18:54] Adam:  
 And as soon as you see Keeley, who's a beautiful young woman, and Rebecca, who's a beautiful older woman, you think, well, now they're gonna we're gonna see a lot of drama that plays up conflict between these two women and their classically defined office roles. And this is, and it's not that at all. Keeley, like Ted, Joey, always enjoys seeing the best in people,

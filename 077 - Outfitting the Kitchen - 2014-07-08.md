@@ -986,7 +986,7 @@ One of the nice things that's happened in the past 10 years is because cooking h
 That’s true.
 
 [00:26:44] Adam:  
-And that variable speed Vitamix blender is a masterpiece. I just we use that thing almost every other day.
+And that variable speed Vitamix blender is a masterpiece. I just - we use that thing almost every other day.
 
 [00:26:51] Will:  
 See, I've never gotten to the point that I can. We went food pross. I think at some point like in the early '90s, you go either grunge or rap, right? Oh, we go food processor or blender.
@@ -995,13 +995,13 @@ See, I've never gotten to the point that I can. We went food pross. I think at s
 Do you buy for your blender extra extra vessels?
 
 [00:27:04] Adam:  
-Not yet. Well. We ended up with two for some strange reason. So I use I go back and forth with both vessels. But I'm also very assiduous about cleaning it out very quickly.
+Not yet. Well, we ended up with two for some strange reason. So I use - I go back and forth with both vessels. But I'm also very assiduous about cleaning it out very quickly.
 
 [00:27:14] Will:  
 I like the stick blender as a starter because it's $20. Yes, and you can fix a lot of crimes with a stick blender.
 
 [00:27:20] Adam:  
-We have one. We have not yet used it. I just I got it. I got it for Christmas.
+We have one. We have not yet used it. I just - I got it for Christmas.
 
 [00:27:23] Will:  
 You have a real blender though, so it's a different thing. Yes, like if you don't if you haven't shelled out for a blender, then like it you can fix gravy if you get lumpy gravy.

@@ -1103,7 +1103,7 @@ I haven't seen Primer either.
 We got to write this down.
 
 [00:28:13] Will:  
-I'll send you an Evernote. Okay. And that'll do it for us this week. If you like us on iTunes. Like us on review us on iTunes. Like us on YouTube. Leave comments. I want to know when you realized it was all one shot. If you did it all, and if you did not realize it, that's interesting data too.
+I'll send you an Evernote. Okay. And that'll do it for us this week. If you like us on iTunes - like us on - review us on iTunes. Like us on YouTube. Leave comments. I want to know when you realized it was all one shot. If you did it all, and if you did not realize it, that's interesting data too.
 
 [00:28:27] Norm:  
 Yes.

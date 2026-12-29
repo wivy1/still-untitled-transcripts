@@ -590,7 +590,7 @@ Okay.
 In Source Code plays a very similar computer scientist with the glasses.
 
 [00:16:50] Adam:  
-He's wonderful. He's an actor. I think of I put him in a category with Oliver Platt as a truly, really rounded, amazing character actor who's never fully gotten there to. It's never really hit it. Big. I think of them both as slightly under recognized by Hollywood.
+He's wonderful. He's an actor. I think of I put him in a category with Oliver Platt as a truly, really rounded, amazing character actor who's never fully gotten there to. It's never really hit it big. I think of them both as slightly under recognized by Hollywood.
 
 [00:17:07] Will:  
 Thandie Newton.

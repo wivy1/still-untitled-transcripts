@@ -272,7 +272,7 @@ Yes.
 Who's I mean he is championing him and Andy Serkis to some extent, championing people who are motion capture actors and people in suits as they're legitimately acting.
 
 [00:06:42] Adam:  
-Yeah, absolutely, absolutely. And I when I was in L. A. A few weeks ago and got a tour of Rick Baker's shop, and he was extolling the virtues of actors, of performers he'd worked with, who you put them in a costume and they just did. Unbelievably beautiful things with the costume, and that it really it becomes clear that even for a movie like the Klumps when Rick is dressing up Eddie Murphy, that Eddie's ability to inhabit the costume that Rick has made for him, it is a real collaboration. The amount of humanity that Peter Mayhew brings to Chewbacca,
+Yeah, absolutely, absolutely. And I when I was in L. A. A few weeks ago and got a tour of Rick Baker's shop, and he was extolling the virtues of actors, of performers he'd worked with, who you put them in a costume and they just did unbelievably beautiful things with the costume, and that it really it becomes clear that even for a movie like the Klumps when Rick is dressing up Eddie Murphy, that Eddie's ability to inhabit the costume that Rick has made for him, it is a real collaboration. The amount of humanity that Peter Mayhew brings to Chewbacca,
 
 [00:07:23] Will:  
 It's amazing.

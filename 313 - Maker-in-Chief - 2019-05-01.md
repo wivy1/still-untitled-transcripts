@@ -284,7 +284,7 @@ Well, I average, a pretty good average of 25 pages an hour.
 Okay.
 
 [00:06:52] Adam:  
-So I think all in all, it was a six-hour day, and a two-hour day. So about 14, 15 hours.
+So I think all in all, it was a six-hour day, a six-hour day, and a two-hour day. So about 14, 15 hours.
 
 [00:06:58] Will:  
 That's not too bad.

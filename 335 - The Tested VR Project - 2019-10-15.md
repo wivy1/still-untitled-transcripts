@@ -692,7 +692,7 @@ So they've solved it with the software.
 They've solved it. It's probably not as good as having a proper stereographer do it, but it gets the 99% of people who don't, 99.9% of people who don't have access to a stereographer, it gets them. It makes them able to create this kind of content. So it basically unwraps the each lens according to that calibration and lines it up, and it's usually very close.
 
 [00:44:06] Adam:  
-This is reminding me of this back in the '80s. There, somebody figured out. I remember this was a big thing within stereos within home stereos. Someone figured out this ideal relationship between your main speaker and your woofers and your tweeters, and there was this ideal sort of cabinet with the right amount of airflow, and that was what everyone was doing for their speakers. And then I. Met John Meyer of Meyer Sound early on in our MythBuster days, and I said, "Do you have some special alchemy for your speakers?" And he went, "Hell no, we do it all with software." Yeah, bits move a lot faster than the speed of sound.
+This is reminding me of this back in the '80s. There, somebody figured out. I remember this was a big thing within stereos within home stereos. Someone figured out this ideal relationship between your main speaker and your woofers and your tweeters, and there was this ideal sort of cabinet with the right amount of airflow, and that was what everyone was doing for their speakers. And then I met John Meyer of Meyer Sound early on in our MythBuster days, and I said, "Do you have some special alchemy for your speakers?" And he went, "Hell no, we do it all with software." Yeah, bits move a lot faster than the speed of sound.
 
 [00:44:38] Eric Cheng:  
 Yeah, you drag the microphone in the middle and it plays.

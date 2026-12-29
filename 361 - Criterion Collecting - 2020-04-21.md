@@ -437,7 +437,7 @@ I think some of it's done through projection, but a lot of it is actually practi
 Like B units of cars driving around and stuff like that.
 
 [00:25:09] Norm:  
-Because those plates when they would do the old films, and it's something they did in The Matrix too, right? When Neo goes back. Into the Matrix. Do you remember when he on the mission, right? And he sees the world. He goes, " I used to, you know, get Chinese food there." Holy shit! Right. That whole scene was filmed with a projection, a plate, so he would be distanced from the world that he knew. Right.
+Because those plates when they would do the old films, and it's something they did in The Matrix too, right? When Neo goes back into the Matrix, do you remember when he on the mission, right? And he sees the world. He goes, "I used to, you know, get Chinese food there." Holy shit! Right. That whole scene was filmed with a projection, a plate, so he would be distanced from the world that he knew. Right.
 
 [00:25:33] Will:  
 Well, they shot one at different frame. They shot the exterior at different frame rates or something than the interiors of the car too. There was a weird, or maybe it was just different exposure. I can't remember.

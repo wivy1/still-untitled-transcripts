@@ -473,7 +473,7 @@ poking fun at Hollywood, and narcissism and myopia and the culture of. Yeah, it'
 Like the Matt LeBlanc show,
 
 [00:10:33] Adam:  
-It's a little like episodes. It's cringy. It's super cringy, and it's more cringy than it is funny. But you do, I have to say, at the end of the first episode, I was like, I don't know if I can take this show. This is, I mean, it's super hinky
+It's a little like Episodes. It's cringy. It's super cringy, and it's more cringy than it is funny. But you do, I have to say, at the end of the first episode, I was like, I don't know if I can take this show. This is, I mean, it's super hinky
 
 [00:10:48] Will:  
 On the scale between like Ricky Gervais and say the American Office.

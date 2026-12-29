@@ -254,10 +254,10 @@ And then I tell another story, and they improv for 20 minutes based on that stor
 Who’s the story.
 
 [00:06:10] Adam:  
-The first, so they take a suggestion from the audience, and the first suggestion was rodeo, and like. I have nothing. I have nothing
+The first, so they take a suggestion from the audience, and the first suggestion was rodeo, and like, I have nothing. I have nothing.
 
 [00:06:19] Will:  
-You didn't do any rodeo myths over the years.
+You didn't do any rodeo myths over the years?
 
 [00:06:21] Adam:  
 We never did.
