@@ -431,7 +431,7 @@ So how do you know that you need that tool? The trick is I bought a really cheap
 Or like the lathe. I mean, you know that you are proficient with the lathe, and you use it a lot. And anything that you can put on a spindle and turn, you’re - that’s going to be one of your preferred ways to carve material off of it, right?
 
 [00:17:06] Adam:  
-So, so on that front you know flea markets and places like Harbor Freight are great warehouses for getting your first tool of the your first of a tool.
+So on that front you know flea markets and places like Harbor Freight are great warehouses for getting your first of a tool.
 
 [00:17:16] Will:  
 Right.

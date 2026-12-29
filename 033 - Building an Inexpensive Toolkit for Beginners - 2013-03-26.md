@@ -425,7 +425,7 @@ And I happen to know that Lowe's now sells Knipex cutters for a really reasonabl
 Oh wow!
 
 [00:11:05] Adam:  
-I used to spend have to spend like $60 or $70 for a good pair of Knipex cutters.
+I used to have to spend like $60 or $70 for a good pair of Knipex cutters.
 
 [00:11:10] Will:  
 Yeah.

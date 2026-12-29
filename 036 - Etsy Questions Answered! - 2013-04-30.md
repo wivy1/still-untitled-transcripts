@@ -110,7 +110,7 @@ Well, so yeah, the feedback from the sensor, it looks like something from a scie
 Yeah, point graph.
 
 [00:02:11] Adam:  
-Yeah, exactly. It's really really cool. I, I, I'm - it's gorgeous. I'm very excited about the Google, about the autonomous car. I think that our kids, I think that in 20 or 30 years most major currently congested downtowns of major cities won't allow non-autonomous cars.
+Yeah, exactly. It's really really cool. It's gorgeous. I'm very excited about the Google, about the autonomous car. I think that our kids, I think that in 20 or 30 years most major currently congested downtowns of major cities won't allow non-autonomous cars.
 
 [00:02:32] Will:  
 Yeah.

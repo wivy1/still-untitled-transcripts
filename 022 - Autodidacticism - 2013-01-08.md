@@ -170,7 +170,7 @@ That's also because I mean, you should always at least double your materials ord
 Well, I was just going to say my wife might disagree, but you know -
 
 [00:05:57] Adam:  
-I just, I - there's a key moment that happened between Jamie and I at one point. We're out on a site, and he's like, "Oh, I need to screw this little thing in. Can you get me six 8-32 machine screws with a round head?" And the assistant runs away, and I said, "Get eight." And Jamie goes, "No, no, no, get six." And he had six holes to fill, and the assistant brought them back, and he good and immediately dropped one.
+There's a key moment that happened between Jamie and I at one point. We're out on a site, and he's like, "Oh, I need to screw this little thing in. Can you get me six 8-32 machine screws with a round head?" And the assistant runs away, and I said, "Get eight." And Jamie goes, "No, no, no, get six." And he had six holes to fill, and the assistant brought them back, and he immediately dropped one.
 
 [00:06:21] Will:  
 And it's gone.

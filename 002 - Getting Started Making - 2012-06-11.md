@@ -104,7 +104,7 @@ And in machining, it's, well, it's all sorts of other stuff.
 Or machining and then welding. Yeah, machining you might use tap screws to join things with welding, with metalwork, with - I mean, all of these processes that I learned, they're all the same thing. And so I love the fact that sewing's in there. It took me a long time before I realized that I was good at sewing because it's effectively the same thing as carpentry.
 
 [00:04:48] Will:  
-It makes a ton of sense when you say it that way. Yeah. So okay, so you're a kid and you're starting out. You go get a bunch of corrugated cardboard. I know that there's a bunch of tools that teach you how to do paper folding, the kind of computerized aids that help you do that stuff. Like the Pepakura stuff and some of that. Like what, what's - what do you think the next step is?
+It makes a ton of sense when you say it that way. Yeah. So okay, so you're a kid and you're starting out. You go get a bunch of corrugated cardboard. I know that there's a bunch of tools that teach you how to do paper folding, the kind of computerized aids that help you do that stuff. Like the Pepakura stuff and some of that. Like what do you think the next step is?
 
 [00:05:07] Adam:  
 Well it's a great time to be jumping into a pool like that because right now on the web it's a very deep pool. We have websites like Instructables, which are fantastic at giving step by step, often to me, slightly underambitious projects. Like sometimes I see an Instructable and I'm like, "Oh, I'd love to see two versions of this: the A level, and then once you've done that and you want to do it again, the B level."
