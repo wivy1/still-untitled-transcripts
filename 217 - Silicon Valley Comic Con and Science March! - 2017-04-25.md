@@ -458,7 +458,7 @@ Well, so when I was walking as three sorry as Chewie just a few minutes ago and 
 Well, there's a giant cheeseburger on my head. It's hard to recognize.
 
 [00:24:34] Adam:  
-My thought was, I love that. I can tell that was made by the person who was wearing it. It might not be expertly made, but it is made with love and gumption, right? And that's again some of the simplest costumes. Where I complimented a guy on his suit yesterday, and he said, " Actually, I think it looks like crap." And I said, " Right, but you did it, and you're wearing it, and that's something that I find beautiful. It doesn't have to be an amazing costume in order to wear it. It's just about the experience."
+My thought was, I love that. I can tell that was made by the person who was wearing it. It might not be expertly made, but it is made with love and gumption, right? And that's again some of the simplest costumes where I complimented a guy on his suit yesterday, and he said, " Actually, I think it looks like crap." And I said, " Right, but you did it, and you're wearing it, and that's something that I find beautiful. It doesn't have to be an amazing costume in order to wear it. It's just about the experience."
 
 [00:25:03] Norm:  
 Now, Adam, I know you have a big panel later today, and your autograph session. I hope you get a chance though to walk the floor a little bit. There's some really cool stuff. There's actually a screen used auction happening next door where they have some amazing props

@@ -644,10 +644,10 @@ There was a Delta and there was a SpaceX last week both Delta
 It was a Delta and it was unfortunately like 30 minutes later than it should have been which meant that when it was supposed to go was 15 minutes before Brain Candy went on stage and so 15 minutes before my entire crew was on the roof of our theater because we would have been able to see it from Melbourne Florida
 
 [00:27:38] Norm:  
-Yeah yeah is that a public tour or did you guys get special access
+Yeah, yeah. Is that a public tour or did you guys get special access?
 
 [00:27:42] Adam:  
-It was very special access in fact it's it was a very apparently a very rare. Rare treat, but
+It was very special access in fact it's it was a very apparently a very rare, rare treat, but
 
 [00:27:49] Norm:  
 Wow! Scale is absolutely one of those things where it's so tough to experience that. Even if you have a 360 panorama,
@@ -656,7 +656,7 @@ Wow! Scale is absolutely one of those things where it's so tough to experience t
 Yeah, nothing captures it.
 
 [00:27:57] Norm:  
-And on the flip side, like you're talking about big scale, but same with small scale. When I got back, there's a new VR experience that NASA worked with to create called Mission ISS. It's a recreation of the International Space Station that you can actually fly through in VR, and I tried it and it convinced me how small that that those rooms are.
+And on the flip side, like you're talking about big scale, but same with small scale. When I got back, there's a new VR experience that NASA worked with to create called Mission ISS. It's a recreation of the International Space Station that you can actually fly through in VR, and I tried it and it convinced me how small those rooms are.
 
 [00:27:57] Adam:  
 Wow!

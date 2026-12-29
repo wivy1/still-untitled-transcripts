@@ -1265,13 +1265,13 @@ The Moraga Stairs are great.
 Yeah,
 
 [00:34:20] Adam:  
-And each one is a little bit of an adventure. Like there's wonderful things you can see. You usually have great views. And then I want to give a shout out to my one of my favorite restaurants here in the Mission is a local eatery that's been there I think for more than four decades. Panchitas, Salvadorian pupusas, which is a Salvadorian kind of quesadilla with meat and other stuff inside as well as cheese. You eat it with a coleslaw and a hot sauce, and here on tested we eat there probably once a week. In fact, I've catered New Year's parties with their pupusas.
+And each one is a little bit of an adventure. Like there's wonderful things you can see. You usually have great views. And then I want to give a shout out to one of my favorite restaurants here in the Mission is a local eatery that's been there I think for more than four decades. Panchitas, Salvadorian pupusas, which is a Salvadorian kind of quesadilla with meat and other stuff inside as well as cheese. You eat it with a coleslaw and a hot sauce, and here on tested we eat there probably once a week. In fact, I've catered New Year's parties with their pupusas.
 
 [00:34:51] Will:  
 I've eaten there a lot with you. It's very good.
 
 [00:34:53] Adam:  
-Yeah, and it's wonderful down home. This is what the mission has always felt like to me. Panchitas used to have a Panchitas two and a Panchitas three; those two paired back, but now they have a new Panchitas on Valencia Street, around the corner from their old place. And if you're visiting San Francisco and you go into the one on 16th and it's packed, walk around the corner to the other one; it's probably not as packed, and they both have the same great food. So those are my quick San Francisco shout-outs, but I can build up some more.
+Yeah, and it's wonderful down home. This is what the mission has always felt like to me. Panchitas used to have a Panchitas two and a Panchitas three; those two pared back, but now they have a new Panchitas on Valencia Street, around the corner from their old place. And if you're visiting San Francisco and you go into the one on 16th and it's packed, walk around the corner to the other one; it's probably not as packed, and they both have the same great food. So those are my quick San Francisco shout-outs, but I can build up some more.
 
 [00:35:21] Norm:  
 And let's we'll do that as a full episode.

@@ -893,7 +893,7 @@ So, this you have actually alighted on the one problem I had with the film overa
 Yeah.
 
 [00:22:01] Adam:  
-And the studio was against him on that, and. We all agreed after seeing that. I still I watched the movie recently. That's like the most important part of that movie. You need that for that character building and to have that space to recover.
+And the studio was against him on that. And we all agreed after seeing that. I still I watched the movie recently. That's like the most important part of that movie. You need that for that character building and to have that space to recover.
 
 [00:22:14] Will:  
 They're human. It makes them human.

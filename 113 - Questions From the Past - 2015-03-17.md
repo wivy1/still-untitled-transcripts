@@ -389,7 +389,7 @@ Yeah, and that's the kind of degree you want. You might not be interested in pro
 Or at least understand enough about the other stuff down the line from the part that you do, so you don't get fleeced or make bad choices or whatever.
 
 [00:14:52] Adam:  
-Exactly. So there's industrial design. There's art. You know, again, people might feel like an Art degree is too nebulous. A degree in making a living at as an artist is really difficult. I submit that making a living doing anything really specific is incredibly difficult. Any degree, any any specific, you know, if you want to be a forensic pathologist, I'll wager high-paying jobs in forensic pathology are highly competitive
+Exactly. So there's industrial design. There's art. You know, again, people might feel like an art degree is too nebulous. A degree in making a living at as an artist is really difficult. I submit that making a living doing anything really specific is incredibly difficult. Any degree, any any specific, you know, if you want to be a forensic pathologist, I'll wager high-paying jobs in forensic pathology are highly competitive
 
 [00:15:19] Will:  
 And take a while to get there.
@@ -404,7 +404,7 @@ High school labs should be putting 3D printers in now.
 Yeah, and give you experience with working with those things. So I would say choose the degree that gives you access to the most parts of the college within the making sphere that you can find.
 
 [00:15:50] Will:  
-One of the things I usually recommend people, because I talked to a couple of freshmen after the event, people who are going to be freshmen in college in a couple of years, and they. Wondered what they should take. They wanted to, you know, they didn't know what they wanted to do, but they liked making stuff.
+One of the things I usually recommend people, because I talked to a couple of freshmen after the event, people who are going to be freshmen in college in a couple of years, and they wondered what they should take. They wanted to, you know, they didn't know what they wanted to do, but they liked making stuff.
 
 [00:15:50] Adam:  
 Yeah.
@@ -479,7 +479,7 @@ Yes,
 That's a terrible problem.
 
 [00:17:49] Adam:  
-While what you're saying makes sense, I think that the I personally feel like college costs. Dumbly too much.
+While what you're saying makes sense, I think that the I personally feel like college costs dumbly too much.
 
 [00:17:56] Will:  
 Agree,

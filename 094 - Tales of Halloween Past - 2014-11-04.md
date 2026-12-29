@@ -395,7 +395,7 @@ Now this is a lovely device, which is completely obviated by a magnetized needle
 Yeah.
 
 [00:10:08] Adam:  
-Right. The compass renders it obsolete, and then it becomes a ludicrously Ornate execution of something that can be done really simply, and the Segway. While I don't think it's a south facing compass, it is a the number of engineering successes within a Segway are jaw dropping. The battery life, the motor power, the balancing, the torque, the feedback loops,
+Right. The compass renders it obsolete, and then it becomes a ludicrously Ornate execution of something that can be done really simply. And the Segway, while I don't think it's a south facing compass, it is a - the number of engineering successes within a Segway are jaw dropping. The battery life, the motor power, the balancing, the torque, the feedback loops,
 
 [00:10:32] Will:  
 Recharging, all that,

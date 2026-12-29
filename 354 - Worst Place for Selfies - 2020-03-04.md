@@ -533,7 +533,7 @@ She might have dropped a couple of teasers for season two. Homelander, which are
 The boys
 
 [00:15:18] Adam:  
-That was basically, if you thought the first season was whacked out, the second season's. You're not ready for the second season.
+That was basically, if you thought the first season was whacked out, the second season's - you're not ready for the second season.
 
 [00:15:27] Will:  
 They're gonna double down, huh?

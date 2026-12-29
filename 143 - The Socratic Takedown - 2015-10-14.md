@@ -938,7 +938,7 @@ What about Chester?
 I don't know. The Marquee? I don't know. I have to come up with a name for the giant phone. Oh. Oh. Wait. Last thing about this, I will tell you. I had a wonderful experience on this big screen, which is Hail Caesar, the new Coen Brothers movie. The trailer is out, and it is one of the great trailers ever made.
 
 [00:25:35] Will:  
-They do good trailers. usually.
+They do good trailers, usually.
 
 [00:25:36] Adam:  
 They really do good trailers.

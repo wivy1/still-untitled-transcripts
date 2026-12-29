@@ -626,7 +626,7 @@ They're very comfy for wearing around the house.
 I love mine for around the house.
 
 [00:23:19] Adam:  
-The Sweat pant of shoes.
+The sweat pant of shoes.
 
 [00:23:20] Will:  
 Yes, yes. I think that's as good a place as any to call it a day. We're gonna go do the walk now. We haven't done it. For us, this is all - you're living way in our future. Yes, it's wrapping around in interesting ways. Thank you so much for.
