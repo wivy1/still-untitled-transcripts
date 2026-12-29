@@ -365,7 +365,7 @@ I totally agree. Watching them put lettering on the walls,
 Yeah, all the vinyl
 
 [00:20:10] Adam:  
-Put in the shelves, and they sent me a note like one of the hoses on your 2001 suit has broken. Our archivists suggest this fix. I mean, I'm so cavalier with my stuff here in the cave that it's funny to think of them like. “Ah!”
+Put in the shelves, and they sent me a note like, "One of the hoses on your 2001 suit has broken. Our archivists suggest this fix." I mean, I'm so cavalier with my stuff here in the cave that it's funny to think of them like. “Ah!”
 
 [00:20:24] Norm:  
 Well, in the most recent one-day build we put out was you making a shadow box for the Radio City Music Hall earrings, right?

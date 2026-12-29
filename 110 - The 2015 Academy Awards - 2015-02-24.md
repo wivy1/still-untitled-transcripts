@@ -536,7 +536,7 @@ Oh, really?
 Yeah. Have you never? If you've never watched that, it's worth watching.
 
 [00:13:01] Adam:  
-He’s wonderful. He's one of my favorite actors, so I'm really glad to see him. Get his due.
+He’s wonderful. He's one of my favorite actors, so I'm really glad to see him get his due.
 
 [00:13:06] Will:  
 Yeah.

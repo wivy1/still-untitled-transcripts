@@ -590,7 +590,7 @@ Emmanuel Lubezki,
 Yes.
 
 [00:13:12] Norm:  
-There's one thing that I mean. Technically, I would say if you haven't seen it yet, when you watch it, well, don't try to get distracted by the technical aspects. It's very easy to want to try to pick out. Oh, there's a cut. There's a cut.
+There's one thing that I mean. Technically, I would say if you haven't seen it yet, when you watch it, well, don't try to get distracted by the technical aspects. It's very easy to want to try to pick out, "Oh, there's a cut. There's a cut."
 
 [00:13:12] Adam:  
 Right. Yeah, I can’t not do that.

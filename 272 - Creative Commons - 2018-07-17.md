@@ -1292,7 +1292,7 @@ Wow!
 Yeah, I'm so excited. This was a big trip.
 
 [00:38:40] Adam:  
-That I and Tested made earlier this year to a magical place, and we. Achieved a fairly magical narrative version of Stone Soup.
+That I and Tested made earlier this year to a magical place, and we achieved a fairly magical narrative version of Stone Soup.
 
 [00:38:52] Norm:  
 Remember, yes, yes, yes.

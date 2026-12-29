@@ -533,7 +533,7 @@ Okay. And Sean takes care of us, and he likes to think it's his show. We let him
 Yeah, I have to imagine the Antiques Roadshow audience is less likely to require bouncing than you know your whatever more you know less PBS reality shows are. Maybe.
 
 [00:26:13] Norm:  
-Do you find that the breadth of things that people bring, not even the stuff that you show, is representative of? Like manufacturing in America throughout the 20th century, and has that changed over?
+Do you find that the breadth of things that people bring, not even the stuff that you show, is representative of, like, manufacturing in America throughout the 20th century, and has that changed over?
 
 [00:26:24] Sam Farrell:  
 That's a thread, isn't it? I mean, so there are all these threads. There's, you know, how people came here. So we see painted chests from Scandinavia. We see manufacturing. We see advertising, and that's a huge thing. Cultural things we see.

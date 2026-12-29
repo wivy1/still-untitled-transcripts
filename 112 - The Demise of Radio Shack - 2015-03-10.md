@@ -125,7 +125,7 @@ Right. So my experience
 Blank discs, just to be clear,
 
 [00:05:47] Adam:  
-Exactly. So my experience of Radio Shack over the past 25 years I've been in San Francisco is that they've never lived up to the promise of what I hoped they would be. I mean, if I needed a switch. And I needed three or four of them they would have two or three of them. It was amazing their ability to not have in stock the thing I needed, or to have the wrong number.
+Exactly. So my experience of Radio Shack over the past 25 years I've been in San Francisco is that they've never lived up to the promise of what I hoped they would be. I mean, if I needed a switch and I needed three or four of them, they would have two or three of them. It was amazing their ability to not have in stock the thing I needed, or to have the wrong number.
 
 [00:06:09] Norm:  
 That was the token business. It was like we have it because that's what we're kind of known for. But that's not where they're making money from.
@@ -218,7 +218,7 @@ In the internet age? I mean, that's scary if it's such a case because there's a 
 Look, I feel like - I mean, it's a very - it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
 
 [00:11:34] Will:  
-Show Showrooming.
+Showrooming.
 
 [00:11:35] Adam:  
 Right. I mean Circuit City. It's not Circuit City.

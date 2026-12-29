@@ -497,7 +497,7 @@ I feel - I watched the movie and I felt, at the end of it, I was like, man, I fe
 Yeah
 
 [00:10:35] Will:  
-Like it could have made it. The reason I compare it to the Matrix is because for the first hour you're kind of going okay there's a story about this woman that's cleaning toilets and then huh because it kept cutting back and forth between these two places. Totally. You’re like, what the hell's going on I don't know I thought it was I was not disappointed that I watched it and I thought it was quite fun even though it was incomprehensible I probably watch it again
+Like it could have made it. The reason I compare it to the Matrix is because for the first hour you're kind of going, okay, there's a story about this woman that's cleaning toilets, and then, huh? Because it kept cutting back and forth between these two places. Totally. You’re like, what the hell's going on? I don't know. I thought it was - I was not disappointed that I watched it, and I thought it was quite fun even though it was incomprehensible. I probably watch it again.
 
 [00:10:58] Adam:  
 All right, [unclear: Yeah], I, I should watch it again I I don't have a segue but I wanted to talk a little bit about this week about a rekindling of an old love for me

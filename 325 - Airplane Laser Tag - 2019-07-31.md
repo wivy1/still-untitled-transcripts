@@ -164,7 +164,7 @@ Where anyone is allowed to come, and it was the year that they revealed that six
 So good,
 
 [00:06:50] Jeremy:  
-And I just remember thinking that that. The most amazing feat of engineering is not even happening on our planet, like this year.
+And I just remember thinking that that, the most amazing feat of engineering is not even happening on our planet, like this year.
 
 [00:06:50] Adam:  
 Right,
@@ -206,7 +206,7 @@ Over the patchwork quilt of New Zealand, which is literally like a Disney dream 
 Yeah.
 
 [00:09:43] Adam:  
-And Peter's super. One of the things about him that's so amazing is, obviously, he makes these incredible movies in order to give people transformative experiences, but also as a person. He wants to do that for his friends too, so he's like, when I'm up in the plane, he's driving Norm and Joey over in the viewing van, the modified.
+And Peter's super. One of the things about him that's so amazing is, obviously, he makes these incredible movies in order to give people transformative experiences, but also as a person, he wants to do that for his friends too, so he's like, when I'm up in the plane, he's driving Norm and Joey over in the viewing van, the modified.
 
 [00:10:01] Norm:  
 He's driving the van.

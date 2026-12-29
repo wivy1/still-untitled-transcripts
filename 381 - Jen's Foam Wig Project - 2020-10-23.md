@@ -161,7 +161,7 @@ I didn't build the dress, but I got. Let's see if I can pull it out, extricate i
 Amazing.
 
 [00:14:26] Jen:  
-But I thought I kind of tried to tie in the color scheme, and I felt like I could have gone 18th century with a big hoop dress, but I was like, whatever. I'm going to be doing. I'm going to be doing on Zoom. No one's going to see the bottom part of this, so I need. I need drama at the top, and I thought it'd be a great kind of mashup to do 18th century Versailles with '80s glam rock, and I thought that was a great. That was a great mashup. So that's what I went for.
+But I thought I kind of tried to tie in the color scheme, and I felt like I could have gone 18th century with a big hoop dress, but I was like, whatever I'm going to be doing, I'm going to be doing on Zoom. No one's going to see the bottom part of this, so I need. I need drama at the top, and I thought it'd be a great kind of mashup to do 18th century Versailles with '80s glam rock, and I thought that was a great. That was a great mashup. So that's what I went for.
 
 [00:14:50] Adam:  
 As Sofia Coppola demonstrated, I think they're closer than most people realize.
@@ -338,7 +338,7 @@ No, as I say, it's just - Halloween's just a social event, and that you know cos
 I know it's very curious. I'm kind of interested to see how it plays out here in San Francisco, which is a very famously celebratory town for Halloween.
 
 [00:22:03] Jen:  
-Yeah I mean, I feel like everyone's doing a different version of it, but it'll - it's always like you watch the Halloween movies, you get the pumpkins, you do all that stuff. But it'd be cool to see. I haven't been invited to any yet, but it'd be cool to see if people do some like online Halloween stuff. Costume parties, and I've heard of - I think there's a pet costume party that I've heard about. So there's
+Yeah I mean, I feel like everyone's doing a different version of it, but it'll - it's always like you watch the Halloween movies, you get the pumpkins, you do all that stuff. But it'd be cool to see. I haven't been invited to any yet, but it'd be cool to see if people do some like online Halloween stuff, costume parties, and I've heard of - I think there's a pet costume party that I've heard about. So there's
 
 [00:22:25] Adam:  
 I have always wanted to take my terrier and do the two dogs carrying a package costume for her.
