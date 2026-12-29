@@ -341,7 +341,7 @@ So that's good.
 All right. Next question.
 
 [00:10:28] Will:  
-Next question comes from Martin underscore David. He says, " How do you handle fanboyness?
+Next question comes from Martin underscore David. He says, "How do you handle fanboyness?"
 
 [00:10:33] Adam:  
 How do I handle fanboyness?
@@ -722,7 +722,7 @@ Let me see here.
 There was a one. There was a question about things that you regretted having to say no to. That's down toward the bottom of the list.
 
 [00:22:01] Adam:  
-Wave says, " Move to Oakland.
+Wave says, "Move to Oakland."
 
 [00:22:03] Will:  
 It's not that much cheaper.

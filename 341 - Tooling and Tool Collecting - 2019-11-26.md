@@ -710,7 +710,7 @@ Yeah,
 Yeah. I deal with that all the time because people want to say, " Oh, how much is it going to cost to build a thing?" And I go, " Well, it depends. Are you going to build 2 or 2,000 or 2 million?"
 
 [00:23:36] Adam:  
-Well, that's a, my friend Kevin Binkert has SMP here in the city, and he has people call him up and say, " Hey, ballpark, what does it cost to machine something?" He's like, " That's not a question. Yeah, that's not. There's no. There's no actual question in the sentence you spoke.
+Well, that's a, my friend Kevin Binkert has SMP here in the city, and he has people call him up and say, " Hey, ballpark, what does it cost to machine something?" He's like, " That's not a question. Yeah, that's not. There's no. There's no actual question in the sentence you spoke."
 
 [00:23:49] Norm:  
 How much does it cost to write something? Right, write a song.

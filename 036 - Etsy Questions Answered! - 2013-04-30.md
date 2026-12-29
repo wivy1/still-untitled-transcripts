@@ -713,13 +713,13 @@ Chopped?
 Chopped up, okay, in an omelet, and it was fantastic. Spectacular. Okay, next sexy Etsy question. Next
 
 [00:26:58] Will:  
-Sexy Etsy question. Gina Garvin says, " What advice would you give kids interested in pursuing science and the arts? Do you think science and the arts can be combined?
+Sexy Etsy question. Gina Garvin says, " What advice would you give kids interested in pursuing science and the arts? Do you think science and the arts can be combined?"
 
 [00:27:07] Adam:  
 Ah.
 
 [00:27:07] Will:  
-And do you think science and the arts can be combined into new fields of study and/or employment?"
+"And do you think science and the arts can be combined into new fields of study and/or employment?"
 
 [00:27:12] Adam:  
 I totally do. Well, I see. I think that the thing that's happening now, and I think MythBusters has hopefully played a small role in getting people to understand this, is that science is a deeply creative field.

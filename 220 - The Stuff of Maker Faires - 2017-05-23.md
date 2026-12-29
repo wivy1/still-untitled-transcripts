@@ -770,7 +770,7 @@ we have this we have an artist that that comes to our event every year. His name
 That's pretty good, yeah.
 
 [00:31:00] Ian:  
-He caught me one day after one of the fairs, and he said, " I have to tell you, he says I do a lot of events. This crowd is different." I'm like, " Okay, different how? Like what they do?" Yeah. He says, " No, no." He says, " Most most crowds." He says, " I go and they go. Oh, that's cool. I get the I get the reference. I get the joke." And he said, " This crowd asks me, you know, what paint I used, what paper I used, what's my digital process. Would I show them this?" And he's like, " I have this great time explaining it to them." And I say, " Well, the reason we invite you back every year is because you have that conversation, and you will, you know, you've inspired others to do what you do, and that's a you know that that's what it's about.
+He caught me one day after one of the fairs, and he said, " I have to tell you," he says, "I do a lot of events. This crowd is different." I'm like, " Okay, different how? Like what they do?" Yeah. He says, " No, no." He says, " Most most crowds." He says, " I go and they go. Oh, that's cool. I get the I get the reference. I get the joke." And he said, " This crowd asks me, you know, what paint I used, what paper I used, what's my digital process. Would I show them this?" And he's like, " I have this great time explaining it to them." And I say, " Well, the reason we invite you back every year is because you have that conversation, and you will, you know, you've inspired others to do what you do, and that's a you know that that's what it's about.
 
 [00:31:40] Will:  
 It's awesome. Well, thank you so much for coming by.

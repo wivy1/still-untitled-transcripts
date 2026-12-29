@@ -155,13 +155,13 @@ Yeah.
 This year we had a wonderful sponsor.
 
 [00:04:24] Will:  
-Well, so this year, Whalerock, which is the company that owns Tested, and AOL and Mandatory, which is one of our sister sites with Whalerock, said, " You know what? Here's a here's some some money.
+Well, so this year, Whalerock, which is the company that owns Tested, and AOL and Mandatory, which is one of our sister sites with Whalerock, said, " You know what? Here's a here's some some money."
 
 [00:04:37] Adam:  
 Yeah.
 
 [00:04:38] Will:  
-Make it stretch it out. Stretch it out. Make a party, and we did. So it's something we've been working on for a long time.
+"Make it stretch it out. Stretch it out. Make a party," and we did. So it's something we've been working on for a long time.
 
 [00:04:44] Adam:  
 So we took over the bar. We had a VIP area, which was about a third of the bar.
@@ -800,7 +800,7 @@ Well, I was gonna say, I mean,
 Communal,
 
 [00:23:42] Will:  
-Yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and at the most selfish level, like that's motivation to share and share alike.
+Yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and at the most selfish level, like that's motivation to share and share alike."
 
 [00:24:06] Adam:  
 Well, and here's another that I'm going to say because surprisingly they are not horn tooters, but the 501st, right? The group of guys that dress up as stormtroopers and Darth Vader, and then their sister the Rebel Legion, which dresses up as the good guys from Star Wars. Those are all they do all that stuff for charity. None of them get paid. If you bring them to your event, and we've had them come to our events, they refuse payment. They do not want it. They go to hospitals. They go to birthday parties. They help out kids in cancer wards, and they go to fundraisers. I mean, that is absolutely again like the R2 group, the early adopters of the recognition that that kind of passion can be used for a certain awesome kind of activism.

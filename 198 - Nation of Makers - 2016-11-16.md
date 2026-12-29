@@ -1325,7 +1325,7 @@ Right.
 Yeah.
 
 [00:36:11] Will:  
-Right. I had never considered that before. And he said, " And and if you put double-sided tape on all the tabs before you do the cut, it's just self-assembles. You just take it out, cut it, fold it, and stick them all together.
+Right. I had never considered that before. And he said, " And and if you put double-sided tape on all the tabs before you do the cut, it's just self-assembles. You just take it out, cut it, fold it, and stick them all together."
 
 [00:36:21] Norm:  
 You can probably use different materials too.

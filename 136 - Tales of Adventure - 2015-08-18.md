@@ -71,13 +71,13 @@ And the thing is, is I'm. I have. Everyone knows I'm pale. I don't like the sun,
 It says it's blue-eyed people. Yes, have real problems with this.
 
 [00:02:11] Adam:  
-And then these are a pair of sunglasses with the monofilament bottom. They're frameless. Yeah, and they had broken, and they had gone into a bin, and I hadn't seen them for a year and a half, and I finally found them, and one of the lenses was totally messed up. So, I took them to the eyeglass place, and I was like, " Can you do prescription lenses with the mirrors?" And they're like, " Well, they're going to take a few weeks." And I'm like, " I don't care.
+And then these are a pair of sunglasses with the monofilament bottom. They're frameless. Yeah, and they had broken, and they had gone into a bin, and I hadn't seen them for a year and a half, and I finally found them, and one of the lenses was totally messed up. So, I took them to the eyeglass place, and I was like, " Can you do prescription lenses with the mirrors?" And they're like, " Well, they're going to take a few weeks." And I'm like, "I don't care."
 
 [00:02:11] Will:  
 Yeah,
 
 [00:02:11] Adam:  
-Yeah, do it.
+"Yeah, do it."
 
 [00:02:33] Will:  
 This is an investment.
@@ -956,7 +956,7 @@ Yeah,
 you can get up there and look down on. Wow, like you could look right into the bombardier's compartment on the Enola Gay, and it's all restored.
 
 [00:27:08] Adam:  
-Insane. Speaking of this, by the way, we were watching episodes the Matt LeBlanc BBC David Chase series on Showtime, and it's amazing. If you haven't watched it, you should watch it. But there's a point in the third season when Matt LeBlanc says, " I'm thinking of getting a drone," and his friend says, " What kind of stuff you want to do with it?" He goes, " You know, drone shit. Look at the tops of birds.
+Insane. Speaking of this, by the way, we were watching episodes the Matt LeBlanc BBC David Chase series on Showtime, and it's amazing. If you haven't watched it, you should watch it. But there's a point in the third season when Matt LeBlanc says, " I'm thinking of getting a drone," and his friend says, " What kind of stuff you want to do with it?" He goes, "You know, drone shit. Look at the tops of birds."
 
 [00:27:33] Will:  
 That's it.

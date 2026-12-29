@@ -467,7 +467,7 @@ Good, good job. Well done. Well done. Um, yes, we are old. Is the point of that 
 Yes.
 
 [00:09:11] Adam:  
-John Hodgman wrote this beautiful " uh, S, uh, Shouts and Murmurs" in the New Yorker a few years ago, and he wanted to talk about watching Downton Abbey with his kids. But he said, " I want to tell you about my kids. I'm going to miss. I'm going to mangle this opening. But he said, 'I want to tell you about my kids.' But all short stories about kids are the same story, and they're this story. Kids are hilarious, and I am old and dying.
+John Hodgman wrote this beautiful " uh, S, uh, Shouts and Murmurs" in the New Yorker a few years ago, and he wanted to talk about watching Downton Abbey with his kids. But he said, " I want to tell you about my kids." I'm going to miss. I'm going to mangle this opening. But he said, 'I want to tell you about my kids.' But all short stories about kids are the same story, and they're this story. Kids are hilarious, and I am old and dying.
 
 [00:09:42] Norm:  
 This is true. And every comedian who has kids, their bit, their act becomes a variation of that story.

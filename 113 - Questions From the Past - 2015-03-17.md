@@ -293,7 +293,7 @@ Breaking Bad.
 Yeah.
 
 [00:11:31] Adam:  
-Oh. Yes. Did you hear the? Sorry, we'll get to questions in a second. But Aaron Paul was tweeting with someone, and they said, " I would love to have you call me bitch in person." And Aaron Paul said, " Well, I'm at Gate 34B in Orlando Airport, so cut to a line of people at his gate coming up so he can call them bitch.
+Oh. Yes. Did you hear the? Sorry, we'll get to questions in a second. But Aaron Paul was tweeting with someone, and they said, " I would love to have you call me bitch in person." And Aaron Paul said, " Well, I'm at Gate 34B in Orlando Airport," so cut to a line of people at his gate coming up so he can call them bitch.
 
 [00:11:53] Will:  
 That's amazing.
@@ -410,7 +410,7 @@ One of the things I usually recommend people, because I talked to a couple of fr
 Yeah.
 
 [00:16:04] Will:  
-And I said, " Look, the general advice for everybody that's going to college the first year is, unless you want to be an engineer or a doctor or a lawyer or something that has a well-defined track that requires four or five years of school and you have to take stuff in a specific order, take that first semester and just take a ton of 100-level survey courses in a bunch of different disciplines, and you might find something that you absolutely love that you didn't even know existed. So, worst case, out of four years, you learn how to learn how to learn things, and you find an avocation.
+And I said, " Look, the general advice for everybody that's going to college the first year is, unless you want to be an engineer or a doctor or a lawyer or something that has a well-defined track that requires four or five years of school and you have to take stuff in a specific order, take that first semester and just take a ton of 100-level survey courses in a bunch of different disciplines, and you might find something that you absolutely love that you didn't even know existed. So, worst case, out of four years, you learn how to learn how to learn things, and you find an avocation."
 
 [00:16:34] Adam:  
 And frankly, I also frankly, there's one of my verbal tics. I say frankly too much.
@@ -545,7 +545,7 @@ If nothing else, you make a network of friends that you'll surround yourself wit
 Exactly.
 
 [00:21:03] Will:  
-So this is a. I thought this is a fabulous question. This is from Dave Tavrez. He says, " Hey guys, what's the best way to preserve a soda can? By preserve, I mean I want to fill it with something that has the same mass and strength as it will filled, but I don't want to leave a filled can on my shelf because I'm going to surround it with a bunch of other props. So specifically, he has a can of Tab Cola that he wants to add to his Back to the Future shelf, and he doesn't want to have a full can of Tab because eventually the can will break and explode and blow sticky, awful Tab all over his precious Back to the Future collectibles. He he can empty it. That's easy. Drilling two holes in the bottom is a piece of cake. But when he fills it with sand, it doesn't have the right kind of heft, and he doesn't know if there's anything he can put in it that will give it the right kind of heft and sloshiness of a can of cola without all the caustic, horrible chemicals that came with the tab.
+So this is a. I thought this is a fabulous question. This is from Dave Tavrez. He says, " Hey guys, what's the best way to preserve a soda can? By preserve, I mean I want to fill it with something that has the same mass and strength as it will filled, but I don't want to leave a filled can on my shelf because I'm going to surround it with a bunch of other props." So specifically, he has a can of Tab Cola that he wants to add to his Back to the Future shelf, and he doesn't want to have a full can of Tab because eventually the can will break and explode and blow sticky, awful Tab all over his precious Back to the Future collectibles. He he can empty it. That's easy. Drilling two holes in the bottom is a piece of cake. But when he fills it with sand, it doesn't have the right kind of heft, and he doesn't know if there's anything he can put in it that will give it the right kind of heft and sloshiness of a can of cola without all the caustic, horrible chemicals that came with the tab.
 
 [00:21:52] Adam:  
 Fascinating. My first thought would be plaster.
@@ -953,7 +953,7 @@ Usually meetings have pants. That's all I'm saying.
 All all good meetings have pants.
 
 [00:32:33] Will:  
-Our last question comes from Andy I, and he says, " You guys have all spoken of ideas for things to build that were percolating your minds for ages before you actually started the project. What's the usual tipping point that moves you from 'I want to do this sometime' to 'I'm going to start ordering stuff and building it right now'? Can you identify a point of no return when you realize that you're now absolutely committed to finishing something?
+Our last question comes from Andy I, and he says, " You guys have all spoken of ideas for things to build that were percolating your minds for ages before you actually started the project. What's the usual tipping point that moves you from 'I want to do this sometime' to 'I'm going to start ordering stuff and building it right now'? Can you identify a point of no return when you realize that you're now absolutely committed to finishing something?"
 
 [00:32:54] Adam:  
 Wow. No, it's not. It's not specific. It's very random. Sometimes it could be as simple. I've started working on my 32 inch Millennium Falcon. I did that because Comic Con. What I finished, like I finished two long-term projects for Comic Con, but I also mostly finished two other long-term projects, which we're going to reveal later on this year, or maybe even early next year. At this point, so like a whole bunch that had been sitting on the benches and on shelves went into deep storage because I didn't need to work on it anymore. So I looked around for the first time in years and thought, what would I like to work on? And the 32-inch Falcon was sitting there on top of my vacuum former, and I pulled it down and started playing.
