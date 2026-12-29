@@ -1034,7 +1034,7 @@ That was great. That was.
 That was when I felt I was in really good hands. I was like, oh, they're dispensing with this question right away,
 
 [00:32:05] Norm:  
-And then they do just enough to convince you he's the child, and then they do the gut. Punch the false, but they
+And then they do just enough to convince you he's the child, and then they do the gut punch, the false, but they
 
 [00:32:10] Adam:  
 Do just enough to make you feel like you figured out he's the child early, like maybe early,

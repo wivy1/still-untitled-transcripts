@@ -695,7 +695,7 @@ Right? Yeah. And your reaction to Kingsman I don't ever begrudge anyone not lovi
 or the other way around, to be fair, loving something that I didn't love.
 
 [00:22:47] Adam:  
-Yes, exactly. These are tastes. They're you know you some people love Sour Patch Kids, some people hate Red Vines and love Twizzlers, and vice versa. I view this as the exact. Same kind of debate. It either hits you where you live or it doesn't. But it doesn't say anything about someone to hate John Wick or love or hate Kingsman. It just, for me, Kingsman and John Wick grab me in a place about they inform a deep place in which I love movies, both of them. But I totally get why you could watch each of them and be like, I can't believe I'm wasting my time on this. And
+Yes, exactly. These are tastes. They're you know you some people love Sour Patch Kids, some people hate Red Vines and love Twizzlers, and vice versa. I view this as the exact same kind of debate. It either hits you where you live or it doesn't. But it doesn't say anything about someone to hate John Wick or love or hate Kingsman. It just, for me, Kingsman and John Wick grab me in a place about they inform a deep place in which I love movies, both of them. But I totally get why you could watch each of them and be like, I can't believe I'm wasting my time on this. And
 
 [00:23:23] Will:  
 They're both kind of pulpy pulpy movies, right? 

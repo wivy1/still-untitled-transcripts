@@ -329,7 +329,7 @@ How does he keep trim?
 And you know, the party was really lovely. It was press based, so a lot of the folks, the attendees, were kind of jaded about being there. They're the press corps; they live, eat, and breathe DC.
 
 [00:10:09] Will:  
-So it wasn't just science. Communicators and science press.
+So it wasn't just science communicators and science press.
 
 [00:10:12] Adam:  
 No, no, no. I met Josh from TPM Talking Points. Yeah, I mean, I am a big fan. Yeah, he brought his son to introduce his son to me, and then I was like, " Wait a minute, I know you." The president and first lady took pictures with everyone at the party. Let me.

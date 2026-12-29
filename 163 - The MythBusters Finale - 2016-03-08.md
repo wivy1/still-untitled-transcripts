@@ -479,7 +479,7 @@ Walk away
 insurance.
 
 [00:15:59] Will:  
-The back half of the van that got ripped. Off was the one that I thought was entertaining.
+The back half of the van that got ripped off was the one that I thought was entertaining.
 
 [00:16:04] Adam:  
 Okay, let's go to Buster.

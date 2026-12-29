@@ -1052,7 +1052,7 @@ It does not infantilize her.
 And there was a fear of like because she's mute because she has.
 
 [00:25:55] Adam:  
-Excuse me, I don't mean. Yeah, and I like she shows up as a fully. Formed female human
+Excuse me, I don't mean. Yeah, and I like she shows up as a fully formed female human
 
 [00:26:01] Norm:  
 Within the first scene.
