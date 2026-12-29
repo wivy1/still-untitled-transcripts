@@ -290,7 +290,7 @@ Yeah, right.
 And the format, because it's in first person, is his journal. So he's typing these journals.
 
 [00:07:38] Adam:  
-Well, and so it's yeah, it's a journal or it's recorded, but it's basically as he's trying to survive, he recognizes that this. The chronicle of his survival will be interesting to somebody else who comes to Mars. So, for posterity, he's recording it, and it all - it's a very honest voice.
+Well, and so it's yeah, it's a journal or it's recorded, but it's basically as he's trying to survive, he recognizes that this - the chronicle of his survival will be interesting to somebody else who comes to Mars. So, for posterity, he's recording it, and it all - it's a very honest voice.
 
 [00:07:55] Will:  
 Well, but I think it starts out that way, and I think about let's say because he's on. We're going to spoil here.
@@ -314,7 +314,7 @@ Oh, absolutely,
 Like, absolutely.
 
 [00:08:11] Adam:  
-Right, right, right. No, I agree, and that's what I mean is that the journal goes through a progression that doesn't ever feel you never feel like you are being handed exposition,
+Right, right, right. No, I agree, and that's what I mean is that the journal goes through a progression that doesn't ever feel - you never feel like you are being handed exposition,
 
 [00:08:11] Will:  
 Right?
@@ -1268,10 +1268,10 @@ And
 In equal measures,
 
 [00:33:49] Norm:  
-The connection that he has with an entire planet and an entire planet's connection with him, which is not direct, and you in the book never get you never see that reciprocated. That I think for viewers, you need to have that. All the people at NASA, all the supporting members,
+The connection that he has with an entire planet and an entire planet's connection with him, which is not direct, and you in the book never get - you never see that reciprocated. That I think for viewers, you need to have that. All the people at NASA, all the supporting members,
 
 [00:34:06] Adam:  
-And the clarity that astronauts get chosen for a specific type of tenacity and unflappability, and also a desire to explore. Like Watney never loses the understanding that he is doing something that no one else has ever undergone, and it's important for science. He keeps on throughout the entire book collecting soil samples and noting where he got them from for posterity. And just a second, it's that exploration. I asked Hadfield during a Q and A we did down at NASA last year. Admittedly, a softball question, but it needs to be you know one he’s totally ready for, but needs to be answered all the time. Which is why go to space. We have plenty of problems down here to spend money on. And Chris Hadfield pointed out in this beautiful way. He said every generation since we've been around a campfire has sent its best and its brightest out to the edge to explore what's there
+And the clarity that astronauts get chosen for a specific type of tenacity and unflappability, and also a desire to explore. Like Watney never loses the understanding that he is doing something that no one else has ever undergone, and it's important for science. He keeps on throughout the entire book collecting soil samples and noting where he got them from for posterity. And just a second, it's that exploration. I asked Hadfield during a Q and A we did down at NASA last year. Admittedly, a softball question, but it needs to be you know one he’s totally ready for, but needs to be answered all the time, which is: why go to space? We have plenty of problems down here to spend money on. And Chris Hadfield pointed out in this beautiful way. He said every generation since we've been around a campfire has sent its best and its brightest out to the edge to explore what's there
 
 [00:35:04] Will:  
 To the frontier.

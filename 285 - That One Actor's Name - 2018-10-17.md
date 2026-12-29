@@ -695,7 +695,7 @@ And the silent.
 Dude, that movie holds up 100%.
 
 [00:17:04] Will:  
-That that that this when the shuttle leaves the Enterprise and it goes silent and the score stops.
+This, when the shuttle leaves the Enterprise and it goes silent and the score stops.
 
 [00:17:04] Norm:  
 As she screams in labor,

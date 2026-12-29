@@ -578,10 +578,10 @@ My whole paycheck comes down to this moment.
 If you blow it, then I'm going to have to go and be back on that other talent show back in the U.K.
 
 [00:15:42] Adam:  
-I got to. There was a season. With Kristen Bowersox, the American Idol season with the Kristen Bowersox was one was the season that my kids and my wife and I all watched religiously, and I managed to get tickets to the finale.
+I got to. There was a season with Kristen Bowersox, the American Idol season with the Kristen Bowersox was one was the season that my kids and my wife and I all watched religiously, and I managed to get tickets to the finale.
 
 [00:16:02] Will:  
-Oh, nice! You went to a finale of an American Idol.
+Oh, nice! You went to a finale of an American Idol?
 
 [00:16:04] Norm:  
 Yeah, wow.

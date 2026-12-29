@@ -752,7 +752,7 @@ Archie,
 Archie. Yeah,
 
 [00:20:23] Will:  
-I think it's short for Archimedes,  isn't it?
+I think it's short for Archimedes, isn't it?
 
 [00:20:24] Adam:  
 Oh, it could be. Yeah, right, right.

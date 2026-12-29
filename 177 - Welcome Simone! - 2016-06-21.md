@@ -671,7 +671,7 @@ Oh wow!
 He is such a genuinely sweet man. It's amazing how calm and generous he is in the midst of that melee of that show happening.
 
 [00:18:05] Simone:  
-I don't understand how you can do it. I just admire so many of the talk show hosts because doing that every day. I mean, they're not so they recorded on Thursday. They recorded two episodes, and then they have Friday offish. But still, like being on camera. Four days a week and doing like such a high stressful thing. I don't understand how you can do it.
+I don't understand how you can do it. I just admire so many of the talk show hosts because doing that every day. I mean, they're not so they recorded on Thursday. They recorded two episodes, and then they have Friday offish. But still, like being on camera four days a week and doing like such a high stressful thing. I don't understand how you can do it.
 
 [00:18:24] Adam:  
 Yeah, I have a friend years ago who was a technology writer for Wired, and so he got sent to the morning shows in New York once a year to go be Wired's like guy in the studio.

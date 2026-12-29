@@ -308,7 +308,7 @@ It's usually between five and seven minutes because I try to make videos that I 
 Yeah, yeah, yeah.
 
 [00:15:23] Laura Kampf:  
-So I try to make my own experiments and my own experiences. So those videos, yeah, usually it's four to seven minutes depending on what I'm doing. And I think I experimented with super short content. I made 10 second videos and 60 second videos, and that is super interesting as well. And I think the interesting part about it is that it depends on the quality of the idea. A really good idea can be told in 10 seconds, and if the idea Needs a bit more explanation. You need more time to talk about it.
+So I try to make my own experiments and my own experiences. So those videos, yeah, usually it's four to seven minutes depending on what I'm doing. And I think I experimented with super short content. I made 10 second videos and 60 second videos, and that is super interesting as well. And I think the interesting part about it is that it depends on the quality of the idea. A really good idea can be told in 10 seconds, and if the idea needs a bit more explanation, you need more time to talk about it.
 
 [00:15:55] Adam:  
 Ah, yes, yes.

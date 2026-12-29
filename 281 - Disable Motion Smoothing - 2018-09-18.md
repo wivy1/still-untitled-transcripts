@@ -722,7 +722,7 @@ And this is going to be more relevant next year when Disney turns on their strea
 All yeah, that's going to be a weird world.
 
 [00:27:05] Norm:  
-Getting the disc now for a present is like. The new getting the socks for a present, like you know how like
+Getting the disc now for a present is like the new getting the socks for a present, like you know how like
 
 [00:27:11] Adam:  
 You have to understand. I'm of the age where actually I love socks.

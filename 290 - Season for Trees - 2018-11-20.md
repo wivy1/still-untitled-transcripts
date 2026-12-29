@@ -128,7 +128,7 @@ So hello, everybody.
 It's Thanksgiving week.
 
 [00:03:59] Adam:  
-It is Thanksgiving week. At as this is being played, we're recording this a week early. But as this is being played, my wife and I are in Vienna. Yeah, so we are going to participate in a couple of events, but we're also going to do a bunch of sightseeing, and I think there's going to be some trains involved, and absolutely lots of really great food.
+It is Thanksgiving week. As this is being played, we're recording this a week early. But as this is being played, my wife and I are in Vienna. Yeah, so we are going to participate in a couple of events, but we're also going to do a bunch of sightseeing, and I think there's going to be some trains involved, and absolutely lots of really great food.
 
 [00:04:18] Kayte:  
 Yes,
@@ -149,7 +149,7 @@ Right?
 It's not like the pilgrim day,
 
 [00:04:32] Adam:  
-And I love Thanksgiving cuisine. I'm like a big fan of the whole of the whole menu.
+And I love Thanksgiving cuisine. I'm like a big fan of the whole menu.
 
 [00:04:37] Will:  
 It's, I

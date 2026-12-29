@@ -644,7 +644,7 @@ No, don't do a single one.
 No owl shot.
 
 [00:32:53] Adam:  
-No owl shot, man. And it's that's. I really respect that. I really like. I love the subtlety of. It. It's clear that the guiding hand of a master artist and a vision that is trans. That transports you somewhere else, which is what was so amazing about Blade Runner. Its vision of the future was so immersive and so complete. This film feels of the same kind and the same piece. I don't know whether this is a classic. I don't know how it's going to weather, but I cannot wait to see it again. I really like. I'm itching to sit down.
+No owl shot, man. And it's that's. I really respect that. I really like. I love the subtlety of it. It's clear that the guiding hand of a master artist and a vision that is trans. That transports you somewhere else, which is what was so amazing about Blade Runner. Its vision of the future was so immersive and so complete. This film feels of the same kind and the same piece. I don't know whether this is a classic. I don't know how it's going to weather, but I cannot wait to see it again. I really like. I'm itching to sit down.
 
 [00:33:32] Norm:  
 What is your relationship with a movie like this? We're in the pre watching it. You’re in post now. So are you in the future?

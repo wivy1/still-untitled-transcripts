@@ -116,7 +116,7 @@ T-shirt and shorts.
 T-shirt and shorts in New York, as we went to meet up for dinner.
 
 [00:04:55] Adam:  
-And I used some time in the hotel room over the last couple of days to finish up the third season of The Good Place, which I had not yet. Binged. I'm here to tell you. I think that have you are you guys?
+And I used some time in the hotel room over the last couple of days to finish up the third season of The Good Place, which I had not yet binged. I'm here to tell you. I think that have you are you guys?
 
 [00:05:07] Joey:  
 I watched it like live, so it's been a little while since I’ve seen the third. Okay, third is the latest.

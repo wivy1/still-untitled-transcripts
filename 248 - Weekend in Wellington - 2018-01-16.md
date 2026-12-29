@@ -449,7 +449,7 @@ And it's well, and that's what I mean. That's sort of the subject of what we're 
 Yeah. What else are you hoping to do in the next while you're here in Australia?
 
 [00:17:42] Adam:  
-I have a, there's a few places that. There's a few people who I don't often get to see that I'm going to see when I'm in Australia. There's a few people who I follow on YouTube actually that I'm going to get to meet for the first time while I'm traveling through Australia, and I'm really looking forward to that. I'm not going to give anything away right now, but hopefully I'll post some pictures later. I'm super psyched. It's great to come down to this part of the world. I love Australia and Australians and New Zealand and New Zealanders, and I still haven't even been to the South Island, which Given the way everyone says, “You’ve been to the South Island”it sounds like it's totally different.
+I have a, there's a few places that. There's a few people who I don't often get to see that I'm going to see when I'm in Australia. There's a few people who I follow on YouTube actually that I'm going to get to meet for the first time while I'm traveling through Australia, and I'm really looking forward to that. I'm not going to give anything away right now, but hopefully I'll post some pictures later. I'm super psyched. It's great to come down to this part of the world. I love Australia and Australians and New Zealand and New Zealanders, and I still haven't even been to the South Island, which, given the way everyone says, “You’ve been to the South Island”it sounds like it's totally different.
 
 [00:18:19] Norm:  
 Oh, wow! They open the ceiling. They're undergoing some little bit of construction here, so we're gonna have some skylights being lifted up. But yeah,

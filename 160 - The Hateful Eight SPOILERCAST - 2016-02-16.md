@@ -773,10 +773,10 @@ He played the Confederate major, right?
 Yeah, and Walter Scoggins, you'd know him as the villain from Justified, but he's been around forever. I've been a fan of his since The Apostle. He's in The Bourne Identity. He's terrific. Anyway, he reveals that there is no way the letter could be real, and the moment he does, Samuel Jackson fesses up. No, the letter is not real, and Kurt Russell, who has been enjoying knowing about this letter for months because he had met Sam Jackson eight months before, is angry. And Sam Jackson says, " Well, I am sorry I hurt your feelings. I am sorry if I hurt your feelings," and Kurt Russell says, " Well, you did." And I love any bloody western that gets to a point where a grizzled old bounty hunting hangman cowboy goes. You hurt my feelings.
 
 [00:16:36] Will:  
-It was. Kurt Russell was like this. Is one of the great, not that Kurt Russell needed dredging up in the same way that John Travolta did before * Pulp Fiction*, but we haven't seen Kurt Russell like this in a really, really long time.
+It was. Kurt Russell was like this. Is one of the great, not that Kurt Russell needed dredging up in the same way that John Travolta did before *Pulp Fiction*, but we haven't seen Kurt Russell like this in a really, really long time.
 
 [00:16:48] Adam:  
-Also, let's be clear: this movie, the entire movie, including its setting, is an homage to * The Thing*.
+Also, let's be clear: this movie, the entire movie, including its setting, is an homage to *The Thing*.
 
 [00:16:53] Will:  
 Yeah.

@@ -545,7 +545,7 @@ And that's what causes jet lag is your soul catching up with your body.
 I forgot about that construction.
 
 [00:13:24] Will:  
-But yeah, I that like that that that waking up and sitting there like getting up in the middle of the night to go to the bathroom in the pitch black hotel room without my glasses on. I have literally gotten up and turned right instead of left and walked into walls because I thought I was in the room for the day before.
+But yeah, I, that, like, that waking up and sitting there like getting up in the middle of the night to go to the bathroom in the pitch black hotel room without my glasses on. I have literally gotten up and turned right instead of left and walked into walls because I thought I was in the room for the day before.
 
 [00:13:38] Adam:  
 Yeah. Yeah. Regularly, this happens in the hotel in hotel rooms. I will be reading something and they'll be funny, and I'll reach over to tell my wife about them. And she won't be there.

@@ -844,7 +844,7 @@ Yeah, look, you know, the first time we did Letterman, it felt like it lasted al
 [00:27:04] Will:  
 So, hold on, I am going to go back again. Does that mean? I mean when you go in for a talk like South by, did you practice that? Were you practicing that in the hotel room? Were you practicing it before you came out, or had you just built the structure in your head and came and delivered it?
 
-[00:27:04] Adam:  
+[00:27:14] Adam:  
 I had built it. No, so it often depends upon how comfortable and familiar I am with the material I am putting down. With South by, I had been working it for so long that I didn't do a practice run through of the material until about three hours before, and I did it about probably 15 or 20 times.
 
 [00:27:33] Will:  

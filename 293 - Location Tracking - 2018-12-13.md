@@ -713,10 +713,10 @@ Yeah. Rogue Nation Fallout, which that itself is, I think, is a trilogy. It's th
 The Brad Bird one is going to be like an in betweener.
 
 [00:24:43] Norm:  
-Yeah, it sets up one or two of the characters. It
+Yeah, it sets up one or two of the characters.
 
 [00:24:46] Will:  
-Brings well. It introduces. Simon Pegg and Jeremy Renner, right?
+It brings, well, it introduces Simon Pegg and Jeremy Renner, right?
 
 [00:24:50] Norm:  
 Yeah, Simon Pegg was in the third one.

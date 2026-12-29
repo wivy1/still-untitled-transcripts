@@ -446,10 +446,10 @@ Yeah, it speaks to the confidence in the showrunners also, where they can really
 There's ties in soccer.
 
 [00:35:28] Norm:  
-Yeah, the fact that they do get relegated means that they get to extend that story. Where whenever they end up winning or getting back in their Premier League, like that becomes much more satisfying. And this show is renewed for two more seasons. So
+Yeah, the fact that they do get relegated means that they get to extend that story where whenever they end up winning or getting back in their Premier League, like that becomes much more satisfying. And this show is renewed for two more seasons. So
 
 [00:35:43] Adam:  
-Two more seasons. So I had a theory, which is that this show is based off of. Am I correct? A set of commercials,
+Two more seasons. So I had a theory, which is that this show is based off of, am I correct, a set of commercials?
 
 [00:35:50] Norm:  
 Like a web series, right? I think the character was created as I read an article about this. The Ted Lasso was created by Sudeikis as part of this like NBC web series to help integrate us football into American audiences.

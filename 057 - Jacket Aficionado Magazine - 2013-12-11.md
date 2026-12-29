@@ -560,7 +560,7 @@ Oh, cool.
 Who was very cool. I mean, we sat and had lunch and talked about art and philosophy and life together for a few hours.
 
 [00:22:01] Will:  
-He used to work in the shop, right? He was he started out as an intern or as a as an assistant or whatever in the shop.
+He used to work in the shop, right? He was - he started out as an intern or as an assistant or whatever in the shop.
 
 [00:22:08] Adam:  
 I think that's correct. Yeah.

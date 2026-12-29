@@ -1292,7 +1292,7 @@ Yeah. I'm super stoked. I'm going on Thursday night.
 I have tickets for Sunday because I'm out of town on Thursday night, and I've got a performance on Friday.
 
 [00:35:39] Will:  
-I have Friday four o'clock at the Japan. Town.
+I have Friday four o'clock at the Japantown.
 
 [00:35:41] Adam:  
 Or it's Saturday. Saturday is my final performance of the tour. Right. Yeah.

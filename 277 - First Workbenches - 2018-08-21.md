@@ -470,13 +470,13 @@ Yes, so that as the glass would slip and gouge the surface, it wouldn't create a
 Well, why was it no longer viable? Basically, did you wear it out or did your techniques change?
 
 [00:20:51] Kayte Sabicer:  
-My techniques changed, and I built it for how I thought I was going to use it, and then. As I used it, I discovered you know it would be better if it were longer this way. Or if it wasn't as deep, I noticed I made it a little too deep. One side of it wasn't being utilized enough, so I started redesigning.
+My techniques changed, and I built it for how I thought I was going to use it, and then as I used it, I discovered, you know, it would be better if it were longer this way or if it wasn't as deep. I noticed I made it a little too deep. One side of it wasn't being utilized enough, so I started redesigning.
 
 [00:21:07] Adam:  
 It's funny, as you said, I made it just deep enough, and I thought, oh, this measurement is easy with a tape measure. You can put your arm out and going, yeah, that's comfortable. But this one, I've gotten that my welding table there is too deep, and I've been thinking the top weighs like 200 pounds, and it's so tiring to think about changing that. After, I've toyed with just plasma cutting off the front foot, but yeah, depth of the workbench is really really important.
 
 [00:21:30] Kayte Sabicer:  
-And then I ended up moving away from stained glass a little more, and I set up I started renting a studio space closer to where I work and everything, and I got an amazing drafting table from Phil Tippett. He was like, here, take this, and as his daughter described it, it's pre-stained with red wine and frustration. So it was exactly everything I wanted. So now, and by then, I knew exactly what I need. I need storage for this. I needed ways to store glue and paint. So it was a It was great that by the time I did that, I had learned all the things I needed.
+And then I ended up moving away from stained glass a little more, and I set up I started renting a studio space closer to where I work and everything, and I got an amazing drafting table from Phil Tippett. He was like, here, take this, and as his daughter described it, it's pre-stained with red wine and frustration. So it was exactly everything I wanted. So now, and by then, I knew exactly what I need. I need storage for this. I needed ways to store glue and paint. So it was great that by the time I did that, I had learned all the things I needed.
 
 [00:22:04] Adam:  
 That's that process of watching the watcher, of monitoring your own usage patterns. Yes, it's constantly ongoing, isn't it?

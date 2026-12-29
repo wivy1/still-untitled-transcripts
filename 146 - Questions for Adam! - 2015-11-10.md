@@ -518,7 +518,7 @@ Jim Meigs.
 Jim Meigs, who wrote an editorial for the New York Times this week as we're recording the podcast, talking about why we should thank MythBusters. And he goes, I think he puts in the words a great in really appropriate detail why the storytelling that you guys did resonated. And
 
 [00:15:22] Adam:  
-And over the years, we fought off a lot of storylines that weren't organic. It didn't make sense, or they seemed to make superficial sense, but when you actually started to execute them, it Feels weird, and you got to be ready to listen to that. I watch a lot of reality television these days, and what I see is that's good enough. We can use that to move on.
+And over the years, we fought off a lot of storylines that weren't organic. It didn't make sense, or they seemed to make superficial sense, but when you actually started to execute them, it feels weird, and you got to be ready to listen to that. I watch a lot of reality television these days, and what I see is that's good enough. We can use that to move on.
 
 [00:15:46] Will:  
 Yeah,

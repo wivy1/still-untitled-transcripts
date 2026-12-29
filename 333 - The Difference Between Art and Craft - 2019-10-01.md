@@ -929,7 +929,7 @@ I finished a video game last week. That's. Do you know what SCP the SCP is?
 Uh-uh.
 
 [00:30:44] Will:  
-Okay, so I'm going to look it up because I didn't know about this until I started playing this. The SCP Is a fictional organization documented by a web-based collaborative fiction project, where in the website's fictional setting, the foundation is responsible for locating and containing individuals, entities, locations, and objects that violate natural law. So it's like the good episodes of the X Files, but it's written in a what's the thing the beautiful the fiction writing thing where you write a sentence, hand it off to the next person.
+Okay, so I'm going to look it up because I didn't know about this until I started playing this. The SCP is a fictional organization documented by a web-based collaborative fiction project, where in the website's fictional setting, the foundation is responsible for locating and containing individuals, entities, locations, and objects that violate natural law. So it's like the good episodes of the X Files, but it's written in a what's the thing the beautiful the fiction writing thing where you write a sentence, hand it off to the next person.
 
 [00:31:12] Norm:  
 Exquisite corpse.

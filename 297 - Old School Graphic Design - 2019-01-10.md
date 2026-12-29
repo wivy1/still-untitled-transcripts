@@ -797,7 +797,7 @@ Yeah.
 Like that's how measured those guys can be in the face of the worst adversity.
 
 [00:26:06] Norm:  
-I think the whole time we're watching, like the question we're asking is, "Who's filming this? Who's filming this?" And like. They're filming it.
+I think the whole time we're watching, like the question we're asking is, "Who's filming this? Who's filming this?" And like, they're filming it.
 
 [00:26:12] Adam:  
 I have a theory. I don't think that they were filming when the hutch broke. I think that they added that footage because Chin knew that they needed some footage of like ah, the thing broke.

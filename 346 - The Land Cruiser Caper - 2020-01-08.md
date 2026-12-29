@@ -170,7 +170,7 @@ Yep.
 We're in year three.
 
 [00:01:40] Adam:  
-It's lights are integrated into the stock, although one string went out this year.
+Its lights are integrated into the stock, although one string went out this year.
 
 [00:01:46] Norm:  
 Oh, that's

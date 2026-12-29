@@ -860,7 +860,7 @@ That that
 No.
 
 [00:18:38] Will:  
-Well, I was just saying the thing about that movie is you watch it, and the whole time I was watching it in the theater, all I was thinking was, "How the hell did they get Sony to make this movie like over and over again?" Because Sony doesn't take chances like that on movies traditionally.
+Well, I was just saying the thing about that movie is you watch it, and the whole time I was watching it in the theater, all I was thinking was, "How the hell did they get Sony to make this movie?" Like, over and over again, because Sony doesn't take chances like that on movies traditionally.
 
 [00:18:51] Adam:  
 Right?

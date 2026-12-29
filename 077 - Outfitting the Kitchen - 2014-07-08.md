@@ -1049,7 +1049,7 @@ Doesn't it? There's this. Did we talk about plenty?
 No,
 
 [00:29:03] Adam:  
-The cookbook. It's a vegetarian cookbook, which honestly, I would give up meat if all my food could taste this good. But more than that, as I said, there are different cookbooks which. Are better and worse at giving you a high quality product. We've cooked about probably half of the Plenty Cookbook at this point, and not a single thing hasn't come out insanely good.
+The cookbook. It's a vegetarian cookbook, which honestly, I would give up meat if all my food could taste this good. But more than that, as I said, there are different cookbooks which are better and worse at giving you a high quality product. We've cooked about probably half of the Plenty Cookbook at this point, and not a single thing hasn't come out insanely good.
 
 [00:29:25] Will:  
 Wow!

@@ -827,7 +827,7 @@ War of the Worlds. I've been. I wanted to go back and rewatch World War of the W
 I was a big fan of that movie when it came out. I really enjoyed it.
 
 [00:23:05] Will:  
-I enjoyed it when I saw it in the theaters. I and I. I haven't watched it since, probably.
+I enjoyed it when I saw it in the theaters, and I haven't watched it since, probably.
 
 [00:23:09] Adam:  
 I've watched pieces of it. It was on a hotel. It was in a hotel recently. I mean, recently was like within the last year and a half. And I watched pieces of it, and it's still. I mean,

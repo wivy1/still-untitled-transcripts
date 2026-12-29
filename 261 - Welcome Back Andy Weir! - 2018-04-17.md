@@ -194,7 +194,7 @@ That one of my favorite authors of all time is Raymond Chandler, who famously go
 Well, sure, that makes sense because he had more time to revise it and blend them in and stuff.
 
 [00:06:35] Adam:  
-Okay, so I want to talk about about science fiction that you imbibe, and I'm wondering if you're noticing culturally some long tail effects from The Martian on science fiction in general.
+Okay, so I want to talk about science fiction that you imbibe, and I'm wondering if you're noticing culturally some long tail effects from The Martian on science fiction in general.
 
 [00:06:48] Andy:  
 Honestly, not as much as I'd hoped, because I would really like there to be a bunch of hard sci fi, a bunch of scientifically accurate fiction out there that I could read, because that's my favorite kind.

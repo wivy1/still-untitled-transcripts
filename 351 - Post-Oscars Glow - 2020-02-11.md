@@ -725,7 +725,7 @@ And I was just like, this is this. How is this movie? How is this person not jus
 Right, right. That just slay you?
 
 [00:16:03] Will:  
-Especially because it's such a different voice and it's something. Completely unexpected.
+Especially because it's such a different voice and it's something completely unexpected.
 
 [00:16:06] Norm:  
 Well, What We Do in the Shadows.
@@ -737,13 +737,13 @@ Yeah.
 Mm-hmm.
 
 [00:16:09] Will:  
-Yeah. And Thor Ragnarok. Honestly,
+Yeah. And Thor: Ragnarok. Honestly,
 
 [00:16:12] Unknown speaker:  
 Of course.
 
 [00:16:12] Will:  
-Thor Ragnarok still is the number one watched Marvel movie in my house.
+Thor: Ragnarok still is the number one watched Marvel movie in my house.
 
 [00:16:16] Adam:  
 Yeah, no, it's stunning.
