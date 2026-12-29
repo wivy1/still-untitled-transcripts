@@ -862,13 +862,13 @@ Right?
 [00:30:43] Will:  
 But they were designed to not be, not take the entire day. And this was based, this was modeled off of the internship that I had as a 19 year old on Capitol Hill working for a congressman.
 
-[00:30:43] Adam:  
+[00:31:14] Adam:  
 Nice.
 
-[00:30:43] Will:  
+[00:31:15] Will:  
 And there I basically had a set of tasks that ate up, let's say, three or four hours of an eight hour day,
 
-[00:30:43] Adam:  
+[00:31:20] Adam:  
 Right?
 
 [00:31:21] Will:  

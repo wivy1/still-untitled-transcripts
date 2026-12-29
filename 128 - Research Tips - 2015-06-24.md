@@ -20,7 +20,7 @@ Hello, gentlemen.
 Hello.
 
 [00:01:05] Norm:  
-Hey, Adam. I don't know when this podcast is airing, but a couple of weekends ago,
+Hey, Adam. I don't know when this podcast is airing, but a couple of weekends ago...
 
 [00:01:10] Will:  
 Today.

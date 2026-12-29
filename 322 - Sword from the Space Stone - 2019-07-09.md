@@ -395,13 +395,13 @@ Fireworks have a standout moment on a piece of television that debuted this past
 yes,
 
 [00:09:15] Norm:  
-dropped on July 4, July 3, maybe. I've binged it all. Did you see any of it? I
+dropped on July 4, July 3, maybe. I've binged it all. Did you see any of it?
 
 [00:09:20] Adam:  
-haven't seen a single bit of it. I
+I haven't seen a single bit of it.
 
-[00:09:22] Will:  
-didn't watch season two because people were like, "Yeah, season two is not so good."
+[00:09:21] Will:  
+I didn't watch season two because people were like, "Yeah, season two is not so good."
 
 [00:09:24] Adam:  
 Season two, I felt a little exhausted towards the beginning of season two. With there is an entire episode that seems to be devoted just to Hop yelling at Eleven, and that that tired me out dramatically. Later in season two, with Sean Astin's character and also the sorry, I'm now. It's been so long since I watched season two. I'm blanking on all the names, but with Sean Astin's character and the adventures they all go through,

@@ -4,14 +4,14 @@
 **Duration:** 36m 24s  
 Episode URL: https://www.youtube.com/watch?v=XHWbusu6MYA
 
-[00:01:31] Will:  
+[00:01:36] Will:  
 Welcome to Still Untitled, the Adam Savage Project. I am Will.
 
-[00:01:39] Adam:  
-I am Adam Savage. And
+[00:01:38] Adam:  
+I am Adam Savage.
 
 [00:01:40] Norm:  
-I am Norm.
+And I am Norm.
 
 [00:01:40] Frank Ippolito:  
 And I am Frank
