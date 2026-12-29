@@ -2123,7 +2123,7 @@ Yeah. Well, but I mean, I think by having them by having the idea of a main seri
 And also not like they put too much pressure on the main series to be yeah a perfect movie.
 
 [00:41:16] Will:  
-Yeah. Well, and also the frankly also those in between movies like just the fact that Solo only made like $1 billion instead of $1.5 billion or $2 billion or whatever makes it a disappointment and that's like that's a tough thing to do if you are going back and you are telling story if you are if your pitch for the movie is hey what if we explain why the Kessel Run was 12 parsecs instead of a length of time you know it's hard to get people excited about that I think
+Yeah. Well, and also the frankly also those in between movies like just the fact that Solo only made like $1 billion instead of $1.5 billion or $2 billion or whatever makes it a disappointment and that's like that's a tough thing to do if you are going back and you are telling story if you are if your pitch for the movie is, "Hey, what if we explain why the Kessel Run was 12 parsecs instead of a length of time?" You know, it's hard to get people excited about that, I think.
 
 [00:41:43] Norm:  
 Yeah I think there is less pressure on the Mandalorian and people are gonna be more forgiving for it and
@@ -2213,7 +2213,7 @@ They did not say, but they
 Couple of years is what the word was, kind of.
 
 [00:43:00] Norm:  
-In past Interviews they've said that the things that they have announced are still going on. Rian Johnson is still working on his new trilogy. That's not a Skywalker saga. So presumably that will be a couple years. I don't think it's going to be 10 years before we see another Star Wars movie.
+In past interviews they've said that the things that they have announced are still going on. Rian Johnson is still working on his new trilogy. That's not a Skywalker saga. So presumably that will be a couple years. I don't think it's going to be 10 years before we see another Star Wars movie.
 
 [00:43:14] Jeremy:  
 What do they need to figure out exactly? I mean, do they need to figure out how to make a Star Wars film as good as the first three that we grew up with? It's a totally different era now.

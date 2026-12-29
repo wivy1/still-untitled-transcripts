@@ -740,16 +740,16 @@ I have a random tangent to go on.
 Go for it.
 
 [00:21:35] Norm:  
-I'm going to go back to films and recommendation for film that has a bit of animation in it that's not in the trailers, but I will say it has a great piece of stop motion animation in it. Is sorry to bother you.
+I'm going to go back to films and recommendation for film that has a bit of animation in it that's not in the trailers, but I will say it has a great piece of stop motion animation in it is Sorry to Bother You.
 
 [00:21:48] Adam:  
 Oh, so you know.
 
 [00:21:50] Will:  
-What's Sorry to bother you.
+What's Sorry to Bother You?
 
 [00:21:51] Adam:  
-Sorry to bother you is Boots Riley's film starring Lakeith Stanfield from Atlanta and from Get Out? It's apparent. I have been steadfastly not learning anything about it because I've been hearing it's so amazing. Actually, at Sketchfest about three or four years ago, Boots Riley was here in the cave telling me about his screenplay for this movie and telling me that he had shown it to Dave Eggers, who said it was the best screenplay he'd ever seen, and then published it. Wow! And now it is out, and I like I. I've been a little busy, but I cannot wait to see it. Everyone I know who's seen it says it is completely astounding - an experience.
+Sorry to bother you is Boots Riley's film starring Lakeith Stanfield from Atlanta and from Get Out. It's apparent. I have been steadfastly not learning anything about it because I've been hearing it's so amazing. Actually, at Sketchfest about three or four years ago, Boots Riley was here in the cave telling me about his screenplay for this movie and telling me that he had shown it to Dave Eggers, who said it was the best screenplay he'd ever seen, and then published it. Wow! And now it is out, and I like I. I've been a little busy, but I cannot wait to see it. Everyone I know who's seen it says it is completely astounding - an experience.
 
 [00:22:34] Norm:  
 Shot in the Bay Area, shot in Oakland, set in Oakland.

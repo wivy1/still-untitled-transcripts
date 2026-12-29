@@ -284,13 +284,13 @@ Volta, yes, and it's a touring show. And actually, one of the listeners of the p
 Yep, that's what most people who deal with tour stuff want to know: how many trucks, and they know most of what they need to know based on that metric.
 
 [00:09:59] Norm:  
-I had no idea, but I tried to guess how many trucks the show was, and then I found out, but Guess how many trucks?
+I had no idea, but I tried to guess how many trucks the show was, and then I found out, but guess how many trucks...
 
 [00:09:59] Adam:  
 Okay,
 
 [00:09:59] Norm:  
-Is this show?
+...is this show?
 
 [00:10:08] Adam:  
 The very top end is the last is a U2 tour, which is like 85 trucks.

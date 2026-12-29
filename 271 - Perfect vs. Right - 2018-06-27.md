@@ -686,7 +686,7 @@ And without going, we're not going to go into the specifics. I'm going to see it
 You got to text me after.
 
 [00:20:09] Norm:  
-I will absolutely. The fact that you know these type of shows are you know when magicians perform shows they are usually they're written and performed by the magician, but they're also directed right. So this one Frank Oz directed. So I'm really interested what how what the collaboration is and what does a director bring to a show if the magician knows all the tricks and the magician is a performer. What can a director bring?
+I will absolutely. The fact that you know these type of shows are you know when magicians perform shows they are usually they're written and performed by the magician, but they're also directed right. So this one Frank Oz directed. So I'm really interested what the collaboration is and what does a director bring to a show if the magician knows all the tricks and the magician is a performer? What can a director bring?
 
 [00:20:34] Kishore:  
 You'll see because I think the core of the show is that it's not a magic show. And like that's the beauty of it; it is a stage show.

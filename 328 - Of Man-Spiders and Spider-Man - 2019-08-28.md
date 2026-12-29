@@ -1187,7 +1187,7 @@ Sony and Marvel are having trouble figuring out their deal so that they can both
 I mean, look, Sony made a Spider Man movie that is, I think, my favorite Spider Man movie ever.
 
 [00:30:03] Adam:  
-Spider Verse is in the so we were talking about this before the podcast. There is definitely a film festival to be done of how did a studio let a movie this great. Just happened.
+Spider Verse is in the so we were talking about this before the podcast. There is definitely a film festival to be done of how did a studio let a movie this great just happened?
 
 [00:30:12] Will:  
 I think somebody. I think they just sacked enough executives as they were going. That was you know
@@ -1208,7 +1208,7 @@ However, the contrast between the Andrew Garfield Spider Man movies and the Tom 
 There's a thing that Tom Holland does, but
 
 [00:30:55] Norm:  
-He's still doing it. I mean, he's going to be Spider Man. He's come out and said it may be different in terms of how it's connected, but they're making more Spider Man films. The people in front of camera are presumably the same people. I mean, as long as The creative team, I think, is there. Well, I'm excited for it.
+He's still doing it. I mean, he's going to be Spider Man. He's come out and said it may be different in terms of how it's connected, but they're making more Spider Man films. The people in front of camera are presumably the same people. I mean, as long as the creative team, I think, is there. Well, I'm excited for it.
 
 [00:31:15] Will:  
 I mean, the thing that Tom Holland brings is in a is like Tom Holland seems like he's okay not being cool, which is a thing that's important for Spider Man.

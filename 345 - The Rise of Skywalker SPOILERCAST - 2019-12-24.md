@@ -1079,7 +1079,7 @@ Was very cute,
 Delightful bot.
 
 [00:25:43] Norm:  
-And Matt Denton friend of Tested, who's guest on the pod. Helped work on all those droids.
+And Matt Denton friend of Tested, who's guest on the pod, helped work on all those droids.
 
 [00:25:48] Adam:  
 Did he really?

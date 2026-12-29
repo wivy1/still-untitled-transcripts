@@ -449,7 +449,7 @@ And you can Google all of these, like this list of things. Most famously, recent
 But they're mistaking that for the Shaq movie where Shaq played a genie called
 
 [00:11:49] Norm:  
-Shazam. That's right. And they found the source of this this collective memory, which was that Sinbad at one point hosted a TV marathon of movies, and he was dressed like a genie.
+Shazam. That's right. And they found the source of this collective memory, which was that Sinbad at one point hosted a TV marathon of movies, and he was dressed like a genie.
 
 [00:12:01] Jeremy:  
 Oh wow! Okay.
