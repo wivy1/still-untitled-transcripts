@@ -458,7 +458,7 @@ I think it might be. And it's look, it's also about you know knowing your film h
 Yeah.
 
 [00:08:51] Adam:  
-But so wait, I had that segue was for a point. What was it? City on oh the Japanese version or the like foreign versions and American versions of films and of course the greatest split between those two things is Wings of Desire and City of Angels.
+But so wait, I had that segue was for a point. What was it? City on - oh, the Japanese version or the like foreign versions and American versions of films and of course the greatest split between those two things is Wings of Desire and City of Angels.
 
 [00:09:15] Will:  
 City of Angels is the

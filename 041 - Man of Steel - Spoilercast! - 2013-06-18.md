@@ -1565,7 +1565,7 @@ Portrait of Dorian Gray.
 Oh, gotcha. Okay.
 
 [00:30:34] Adam:  
-And then along the same line, how I don't know if you've been keeping current with Mad Men, but Harry Hamlin has reinvigorated my respect for him. He's a character in Mad Men. He's one of the executives of the new partners of Sterling Cooper Draper Pryce.
+And then along the same line, how - I don't know if you've been keeping current with Mad Men, but Harry Hamlin has reinvigorated my respect for him. He's a character in Mad Men. He's one of the executives of the new partners of Sterling Cooper Draper Pryce.
 
 [00:30:52] Will:  
 Okay,

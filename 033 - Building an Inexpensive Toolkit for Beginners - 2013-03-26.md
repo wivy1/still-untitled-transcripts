@@ -332,7 +332,7 @@ And that's how I built up a lot of my early tools.
 Yeah, it's a good way to kind of kickstart the collection.
 
 [00:08:03] Adam:  
-The other thing is is that with things like screwdrivers you can buy cheap versions of some of these things. Screwdrivers is, well, you know, a mallet and a hammer. Go ahead and buy the cheapest one you can get to start out because that's going to serve you just fine when you're starting out.
+The other thing is is that with things like screwdrivers you can buy cheap versions of some of these things. Screwdrivers is - well, you know, a mallet and a hammer. Go ahead and buy the cheapest one you can get to start out because that's going to serve you just fine when you're starting out.
 
 [00:08:20] Will:  
 Do you like a wooden handle or a fiber handle on a hammer?

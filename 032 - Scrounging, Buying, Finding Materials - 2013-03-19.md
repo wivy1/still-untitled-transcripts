@@ -527,7 +527,7 @@ We can also talk about this other aspect of starting relationships with people w
 Okay.
 
 [00:15:00] Adam:  
-And when you call up a place and you say, "Hi, cabinet manufacturer company. How are you? My name is Bill. I'm 19 years old. I'm interested in making things for a living. I would like to come in and talk to you for 20 or 30 minutes about how you do your business, how you hire, what the industry is like, and just to get a picture of it." And I did a lot of this when I was freelancing. I did it at a couple of different, a few different companies. When I was looking to branch out because there wasn't any work in special effects and you can end up with both a relationship with someone who might be able to help you with materials, but also the side benefit is you end up understanding. Excuse me.
+And when you call up a place and you say, "Hi, cabinet manufacturer company. How are you? My name is Bill. I'm 19 years old. I'm interested in making things for a living. I would like to come in and talk to you for 20 or 30 minutes about how you do your business, how you hire, what the industry is like, and just to get a picture of it." And I did a lot of this when I was freelancing. I did it at a couple of different - a few different companies. When I was looking to branch out because there wasn't any work in special effects and you can end up with both a relationship with someone who might be able to help you with materials, but also the side benefit is you end up understanding. Excuse me.
 
 [00:15:41] Will:  
 Wow, that was a good one.
