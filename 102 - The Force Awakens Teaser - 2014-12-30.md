@@ -524,7 +524,7 @@ I can't quite remember the actual speed, but we played around with them. No, a l
 Oh, really?
 
 [00:09:37] Adam:  
-Yeah. But interesting. So I think that what... Look, all we can do is we can look at Abrams' previous work and see that he loves this early '80s Spielberg Lucas aesthetic and storytelling device. He's brought in Larry Kasdan to write that script. So again, he's going back to the roots of Star Wars, and he's also going to add in new stuff that's going to freshen it up. And I don't think there's any director right now who is better qualified than J.J. Abrams to do all of the above.
+Yeah. But, so I think that what... Look, all we can do is we can look at Abrams' previous work and see that he loves this early '80s Spielberg Lucas aesthetic and storytelling device. He's brought in Larry Kasdan to write that script. So again, he's going back to the roots of Star Wars, and he's also going to add in new stuff that's going to freshen it up. And I don't think there's any director right now who is better qualified than J.J. Abrams to do all of the above.
 
 [00:10:16] Will:  
 He has a amazing history of taking existing, coming into existing franchises and making them his own while not losing the essence. Like if you look what he did with Mission Impossible three, which we haven't talked about,

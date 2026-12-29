@@ -737,13 +737,13 @@ Jason Statham.
 With Jason Statham, right?
 
 [00:22:15] Will:  
-Wow. Which he did the Ed Norton Incredible Hulk.
+Wow. Which he did the Ed Norton Incredible Hulk?
 
 [00:22:17] Norm:  
-He did the Ed Norton Incredible Hulk
+He did the Ed Norton Incredible Hulk.
 
 [00:22:19] Adam:  
-With William Hurt.
+With William Hurt?
 
 [00:22:20] Norm:  
 Yes. Yeah. He did that Jet Li movie Unleashed or Danny the Dog.

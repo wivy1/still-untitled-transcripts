@@ -1259,7 +1259,7 @@ We all like this movie a lot.
 We love this movie. I can't wait till you - I want to borrow the Blu-ray from you because I want to see extra materials.
 
 [00:30:09] Will:  
-Absolutely. Yeah, I want to know how they did a lot of the like. There's a. I want to know if they talk about the world.
+Absolutely. Yeah, I want to know how they did a lot of the, like... There's a... I want to know if they talk about the world.
 
 [00:30:16] Adam:  
 Yeah.

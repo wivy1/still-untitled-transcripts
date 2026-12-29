@@ -1366,10 +1366,10 @@ Pictures of their own doors.
 [00:35:09] Adam:  
 We've had a couple of people that have their own doors in progress, but no, I haven't seen. I haven't seen many in a couple weeks.
 
-[00:35:09] Will:  
+[00:35:16] Will:  
 Okay,
 
-[00:35:09] Adam:  
+[00:35:17] Adam:  
 And I'm curious.
 
 [00:35:18] Will:  
