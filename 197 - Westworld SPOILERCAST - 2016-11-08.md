@@ -535,10 +535,10 @@ Yes,
 [00:14:49] Will:  
 Because what they've essentially done is put human faces on what are typically viewed as kind of thin characters of non-player characters in video games, right?
 
-[00:14:49] Adam:  
+[00:14:58] Adam:  
 Right, right,
 
-[00:14:49] Will:  
+[00:14:59] Will:  
 And The behavior that say Ed Harris exhibits in the first episode of the show, and even going forward for what I've seen so far, is exactly the kind of stuff that players do in games like World of Warcraft and Skyrim, and without even without without any kind of thought or consequence.
 
 [00:15:15] Norm:  

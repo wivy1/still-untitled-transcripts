@@ -1027,10 +1027,10 @@ I am totally going there. The Smithsonian is one of my favorite museums in the w
 [00:29:57] Will:  
 I mean, it's an amazing. It's one of my favorite things about going. I mean, I have family in D.C., so I've gone for when I was a kid. I went to D.C. every summer for multiple weeks, and just the wealth of amazing stuff you can do. It's all the entry in the museums is free.
 
-[00:29:57] Adam:  
+[00:30:13] Adam:  
 Yeah.
 
-[00:29:57] Will:  
+[00:30:13] Will:  
 So you can go into the Natural History, American History, the Art Museums, Air and Space, all of that stuff, and it's just. I mean, it's astounding. The zoo,
 
 [00:30:20] Adam:  

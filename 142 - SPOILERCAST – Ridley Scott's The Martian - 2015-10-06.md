@@ -1003,10 +1003,10 @@ It's the beginning of his downfall.
 [00:33:11] Adam:  
 It is, and it's the most important moment in the film, and it's a perfect use of one-time use by the MPAA. Given that in the book Watney curses almost constantly, and the opening line is " Well, I'm pretty much fucked."
 
-[00:33:11] Will:  
+[00:33:26] Will:  
 Yeah,
 
-[00:33:11] Adam:  
+[00:33:27] Adam:  
 You're wondering how are they going to do this, and I posited with Andy that it was going to be the first line of the film, which it might have been in an early draft, but it turns out to be the first word you hear Watney actually say.
 
 [00:33:40] Will:  
