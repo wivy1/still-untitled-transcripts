@@ -260,7 +260,7 @@ Luke is a supporting character in this film. I mean, pretty clearly, which is I 
 Also, can I a shout out? Like, there is not there's not a single performance in the film that isn't stellar. Carrie Fisher, John Boyega.
 
 [00:11:01] Will:  
-Hold on, We're getting into spoiler territory. if we're not careful here.
+Hold on, we're getting into spoiler territory if we're not careful here.
 
 [00:11:02] Norm:  
 We're going into some spoiler territory. Let's say, which of the performances did you find the most affecting?

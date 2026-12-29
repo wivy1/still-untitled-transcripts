@@ -596,7 +596,7 @@ Right? And I'm like giving my peace sign, " Hey, how's it going?" And then get t
 Oh, that’s crazy. That’s great.
 
 [00:15:48] Adam:  
-And that’s I walked in, and I walked in. The first person I saw was Amy Berg. My friend, who’s a wonderful writer, -
+And that’s I walked in, and I walked in. The first person I saw was Amy Berg, my friend, who’s a wonderful writer, -
 
 [00:16:07] Will:  
 Producer, Eureka. Yeah, Eureka. Yeah.

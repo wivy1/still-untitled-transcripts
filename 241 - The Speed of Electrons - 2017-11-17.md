@@ -185,7 +185,7 @@ So you were traveling, Adam. This you started tour a couple days ago. We're late
 Yes. Ooh. That was really really fun. I have never been. I know Brandon and Stephen Lane from Prop Store very well, but I have never been to one of their warehouses, and that was absolutely thrilling.
 
 [00:08:12] Norm:  
-It's their new warehouse, and I hadn't been to it either. But it's a massive space. It really feels like the ending of Indiana Jones and the warehouse. Everything gets crated into because it's really high ceilings. It's endless, and every crate is filled with these treasures.
+It's their new warehouse, and I hadn't been to it either. But it's a massive space. It really feels like the ending of Indiana Jones and the warehouse everything gets crated into because it's really high ceilings. It's endless, and every crate is filled with these treasures.
 
 [00:08:31] Adam:  
 Yeah, it's totally incredible, and not just treasures, but it's like it's rare that you walk into a warehouse and you can recognize most of the things in it, even though you've never been there.

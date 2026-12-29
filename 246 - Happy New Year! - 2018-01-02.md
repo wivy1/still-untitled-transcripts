@@ -890,7 +890,7 @@ I'm going to go see it this week. I like. We'll bust out.
 That's not a full spoiler cast. We'll
 
 [00:21:51] Adam:  
-Talk about it because it's a beautiful fairy tale and. I love that it's getting so much critical acclaim, that it's doing so well. It's doing well in the box office, right?
+Talk about it because it's a beautiful fairy tale, and I love that it's getting so much critical acclaim, that it's doing so well. It's doing well in the box office, right?
 
 [00:22:01] Norm:  
 It's still a limited release.

@@ -1181,7 +1181,7 @@ God, I hope so.
 That's the hope.
 
 [00:27:52] Will:  
-I haven't been this excited about a TV show, and this kind of not even excited, just engaged. Like it is so relentlessly engaged. Like there's not a wasted minute in any of the eight episodes that I seven episodes I've seen so far.
+I haven't been this excited about a TV show, and this kind of not even excited, just engaged. Like it is so relentlessly engaged. Like there's not a wasted minute in any of the eight episodes that I - seven episodes I've seen so far.
 
 [00:28:07] Adam:  
 Crackles along, yeah,

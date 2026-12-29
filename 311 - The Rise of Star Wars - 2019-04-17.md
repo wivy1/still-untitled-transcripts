@@ -1370,7 +1370,7 @@ So yeah, the Emperor is back. This is confirmed. J J Abrams in interviews at Cel
 He was on stage at Celebration.
 
 [00:25:46] Norm:  
-He was on stage at Celebration. We don't know if he is Palpatine in a corporeal form, in a force ghost, Sith ghost, whatever that means. Form.
+He was on stage at Celebration. We don't know if he is Palpatine in a corporeal form, in a force ghost, Sith ghost, whatever that means, form.
 
 [00:25:55] Will:  
 Did you guys play Battlefront 2?

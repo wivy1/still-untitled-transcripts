@@ -518,7 +518,7 @@ All The electronic stuff, all the mechanical stuff, all the woodworking stuff.
 Being a lab maintenance guy is one of my secret favorite jobs.
 
 [00:15:56] Will:  
-So I didn't get to do the carpentry stuff. Yeah, we just had one guy who right all year round. Making cabinets. It was and
+So I didn't get to do the carpentry stuff. Yeah, we just had one guy who right all year round making cabinets. It was and
 
 [00:16:05] Adam:  
 Can I say that sometimes that sounds blissful to me.

@@ -707,7 +707,7 @@ You built some love into your house, and I'm like, that is exactly the right way
 Well, I lost my thought. Sorry, thinking about Nick Offerman giving you woodworking advice and got really excited for him.
 
 [00:27:37] Adam:  
-Nick Offerman is he and I still have not met IRL. We've been Text friends and interview buddies for about three years now, but we've never met in real life.
+Nick Offerman is he and I still have not met IRL. We've been text friends and interview buddies for about three years now, but we've never met in real life.
 
 [00:27:48] Will:  
 Only he lived someplace not too far away from here.
