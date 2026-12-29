@@ -2312,7 +2312,7 @@ I want to know what the moment was like after. Is it like the theater, art theat
 Right.
 
 [00:52:30] Will:  
-There's no post credit scene, so they
+There's no post credit scene, so they—
 
 [00:52:31] Adam:  
 Oh no, they didn't say that in the art.

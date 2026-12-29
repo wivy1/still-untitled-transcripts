@@ -850,19 +850,19 @@ Yeah.
 [00:24:14] Will:  
 Whereas Marvel's like, well, we just destroyed like 12 blocks. It's no big deal.
 
-[00:24:14] Adam:  
+[00:24:18] Adam:  
 Yeah.
 
-[00:24:14] Norm:  
+[00:24:18] Norm:  
 Yeah. Feels more comic booky.
 
-[00:24:19] Will:  
+[00:24:20] Will:  
 Yeah. Marvel feels much more comic booky, and frankly, the DC stuff feels more like a graphic novel. But I think that's a lot harder to pull off and execute.
 
-[00:24:19] Adam:  
+[00:24:27] Adam:  
 It's true.
 
-[00:24:19] Will:  
+[00:24:28] Will:  
 Although the Suicide Squad trailer looked really good,
 
 [00:24:30] Adam:  

@@ -554,7 +554,7 @@ So same script and everything. They just act it with different people in another
 Yeah,
 
 [00:19:49] Adam:  
-Yeah. I mean, if you want the awkward American version, watch the very first episode of the American Office because it is the same script as the first episode of the British Office, and it doesn't work,
+Yeah. I mean, if you want the awkward American version, watch the very first episode of the American Office because it is the same script as the first episode of the British Office, and it doesn't work.
 
 [00:19:59] Norm:  
 Right?

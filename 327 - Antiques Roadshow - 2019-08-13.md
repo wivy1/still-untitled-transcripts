@@ -425,13 +425,13 @@ So everyone gets an appraisal if they get to the point the first?
 Everybody gets an appraisal,
 
 [00:18:38] Norm:  
-And it's not necessarily the monetary value that gets them selected. It's
+And it's not necessarily the monetary value that gets them selected. It's—
 
 [00:18:42] Sam Farrell:  
-Correct
+Correct.
 
 [00:18:42] Norm:  
-the story, the interesting provenance.
+The story, the interesting provenance.
 
 [00:18:43] Sam Farrell:  
 There was a fabulous piece which I happened to pick, and it gives you goosebumps because this is especially this being shortly after the 100th anniversary of the First World War. It was a peach can label, and this American, GI, had and you know resources were scarce, so he peeled off the peach can label, and he decided to write to the company that made the can of peaches, and he wrote this letter, and at the end he wrote, you know, "These peaches are worth fighting for," and it sort of gives you goosebumps, right?

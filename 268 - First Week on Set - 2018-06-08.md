@@ -791,7 +791,7 @@ Raw avarice.
 Yeah, exactly, and it's really fascinating. I didn't realize.
 
 [00:22:16] Will:  
-I wonder if that's one of the things that doesn't come across on the home video. I wonder if you don't get. I wonder if you lose the detail on the small screen versus the big screen.
+I wonder if that's one of the things that doesn't come across on the home video. I wonder if you lose the detail on the small screen versus the big screen.
 
 [00:22:25] Kayte:  
 Could be.

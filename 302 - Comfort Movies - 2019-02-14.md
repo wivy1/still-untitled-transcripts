@@ -796,10 +796,10 @@ You. That's a comfort movie for you?
 [00:21:41] Norm:  
 It is because I've only seen it the once, and so now 10 years later, when it pops on,
 
-[00:21:41] Adam:  
+[00:21:46] Adam:  
 Yeah,
 
-[00:21:41] Norm:  
+[00:21:46] Norm:  
 I will watch the whole thing and realize, oh, it's still a Spielberg film.
 
 [00:21:50] Adam:  
