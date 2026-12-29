@@ -776,7 +776,7 @@ Right?
 Yeah.
 
 [00:19:33] Will:  
-I mean, well, it's kind of what started with Ang Lee with Crouching Tiger, Hidden Dragon, right? Like he made a. An Asian film for American audiences
+I mean, well, it's kind of what started with Ang Lee with Crouching Tiger, Hidden Dragon, right? Like he made an Asian film for American audiences
 
 [00:19:41] Adam:  
 That was not in English,

@@ -724,8 +724,8 @@ We I'm I was working on something this morning when you arrived Norm
 [00:18:48] Norm:  
 This is so funny because I know you're on set so to give people a little bit of context you're on, Adam, you're on set like multiple days a week now it very much is like when Will and I were working with you when you were filming MythBusters and even back then you know we would come in to the cave here and you would have projects new projects that you had done very early in the morning very very early in the morning or very very late at night
 
-[00:18:48] Adam:  
-Yeah
+[00:19:10] Adam:  
+Yeah.
 
 [00:19:10] Norm:  
 And I think we got a little spoiled in the maybe the past two years when you were on hiatus between filming because we would get to watch you build a lot of this stuff. And now we're back in that world where I'm coming into the cave and you have something cool to show. Like, when did you build this? How did you find the time?
@@ -784,7 +784,7 @@ I'm trying. I'm trying, Ringo.
 [00:21:33] Norm:  
 It's so funny because when you say, " Oh, you missed it by 10% too short or something," anyone working digital sculpting today would think that's no problem. That's press a prompt and type a number, and the problem is solved. But when I look over the shelf behind us of the iterations of you have and the other Maltese Falcons that you've seen and collected, like these are all physically sculpted.
 
-[00:21:33] Adam:  
+[00:21:56] Adam:  
 Yeah,
 
 [00:21:56] Norm:  

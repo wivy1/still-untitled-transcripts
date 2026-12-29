@@ -329,7 +329,7 @@ Yes.
 So what you're saying is,
 
 [00:08:18] Adam:  
-The rock is going to star in the movie about this.
+The Rock is going to star in the movie about this.
 
 [00:08:20] Will:  
 It's an amount that either one of us could dig in two shovel scoops, or maybe a really hard work, maybe two hard work days.

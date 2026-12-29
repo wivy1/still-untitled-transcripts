@@ -1205,7 +1205,7 @@ So this is happening. Going into this,
 This is happening.
 
 [00:28:42] Will:  
-My assumption was since these were all new characters we hadn't seen in Star Wars before. They were all doomed from the beginning.
+My assumption was since these were all new characters we hadn't seen in Star Wars before, they were all doomed from the beginning.
 
 [00:28:48] Adam:  
 See, I didn't. I hadn’t thought through that

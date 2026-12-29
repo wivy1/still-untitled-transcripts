@@ -124,7 +124,7 @@ Yeah. Yeah. And Kristin Chenoweth is rad,
 [00:02:00] Adam:  
 Absolutely, totally rad. So, yes, the Oscars, but Ellen did a lot of crowd work. She did a lot of sort of funny wandering the aisles and talking to people and doing crowd work.
 
-[00:02:00] Will:  
+[00:02:11] Will:  
 How much of that do you think is staged?
 
 [00:02:11] Norm:  

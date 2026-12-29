@@ -242,7 +242,7 @@ Who's Retaining, yes.
 Well, this is we're six weeks in the past from that now. This is a distant future podcast.
 
 [00:05:22] Adam:  
-But I was thinking about that. I was actually specifically thinking about that because I read that redditors, the former Comcast employee redditors' response to it, saying, " No, no, no. You know, this is an egregious example, but the culture, corporate culture of the retention specialist actually foments this kind of behavior because this guy is going to lose his job or lose money for his whole team by losing this customer, etc. But wait, yeah, you're right. We should have talked about that call. But I wanted to talk about
+But I was thinking about that. I was actually specifically thinking about that because I read that redditors, the former Comcast employee redditors' response to it, saying, "No, no, no. You know, this is an egregious example, but the culture, corporate culture of the retention specialist actually foments this kind of behavior because this guy is going to lose his job or lose money for his whole team by losing this customer, etc." But wait, yeah, you're right. We should have talked about that call. But I wanted to talk about
 
 [00:05:50] Will:  
 Good jobs.
@@ -578,7 +578,7 @@ Yes, and the amount that I brought to jobs where, when I was allowed to breathe 
 This is pre MythBusters.
 
 [00:18:18] Adam:  
-Pre MythBusters, 2003. Jamie hires me out of the theater industry to work in commercial special effects, and he had just been hearing about me and said, "Hey, I heard about you. Can you come in?" And I actually was working for Berkeley Repertory Theater for Woman Warrior. Maxine Hong Kingston
+Pre MythBusters, 2003, Jamie hires me out of the theater industry to work in commercial special effects, and he had just been hearing about me and said, "Hey, I heard about you. Can you come in?" And I actually was working for Berkeley Repertory Theater for Woman Warrior, Maxine Hong Kingston
 
 [00:18:32] Will:  
 Doing stage design.

@@ -701,7 +701,7 @@ Three of them have the bubble view, which go above the train.
 Oh, nice!
 
 [00:16:25] Adam:  
-And do they have sleepers underneath.
+And do they have sleepers underneath?
 
 [00:16:26] Norm:  
 I think it's just seating underneath.
