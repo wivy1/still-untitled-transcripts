@@ -266,7 +266,7 @@ Nobody says Green Lantern, Adam. Nobody says Green Lantern.
 I just like Ryan Reynolds.
 
 [00:06:43] Will:  
-Did you see? So I watched Deadpool finally.
+Did you see? So I watched Deadpool finally -
 
 [00:06:46] Adam:  
 Yeah.

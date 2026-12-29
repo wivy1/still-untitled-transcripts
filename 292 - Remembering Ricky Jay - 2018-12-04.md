@@ -773,7 +773,7 @@ Seriously,
 So they all buy the same thing and put it on the same wall, because that's the world they live in.
 
 [00:25:47] Adam:  
-That is far out, and I have.
+That is far out, and I have...
 
 [00:25:49] Norm:  
 The documentary is wonderful.

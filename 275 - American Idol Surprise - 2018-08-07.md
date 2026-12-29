@@ -1628,7 +1628,7 @@ No, no, that was number two.
 That was number two. Number
 
 [00:36:45] Norm:  
-One, it's from Lost. And.
+One, it's from Lost. And...
 
 [00:36:48] Will:  
 I didn't watch Lost.

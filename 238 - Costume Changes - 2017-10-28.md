@@ -284,7 +284,7 @@ My Mr. Incredible, which I should send you a picture of so we can post it under 
 Did you see the muscle suit?
 
 [00:06:30] Adam:  
-Yes. Nice. So it was. This is my favorite. This most dumbly simple costume I've ever put together. It's like a $10 Amazon spandex Mr. Incredible onesie.
+Yes. Nice. So it was. This is my favorite. This most dumbly simple costume I've ever put together. It's like a $10 Amazon spandex Mr. Incredible onesie -
 
 [00:06:41] Will:  
 Okay.

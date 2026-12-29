@@ -53,7 +53,7 @@ Because it's
 Very cold.
 
 [00:01:02] Adam:  
-I should receive. I’ve got some travel coming up for a client.
+I should receive. I’ve got some travel coming up for a client -
 
 [00:01:06] Will:  
 Okay.

@@ -659,7 +659,7 @@ A great
 YouTube search term.
 
 [00:17:44] Adam:  
-By the way, I just got a lovely text from friend of tested Randall Munroe, who thanks me. I interviewed him on stage here in San Francisco on his book tour.
+By the way, I just got a lovely text from friend of tested Randall Munroe, who thanks me. I interviewed him on stage here in San Francisco on his book tour -
 
 [00:17:54] Will:  
 Yeah,

@@ -491,7 +491,7 @@ Oh, I saw some photos on Facebook. So this is the Walking with Dinosaurs people.
 Yeah,
 
 [00:14:19] Norm:  
-They do a stage show.
+They do a stage show -
 
 [00:14:21] Adam:  
 Oh, oh,

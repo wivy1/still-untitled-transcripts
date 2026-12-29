@@ -248,7 +248,7 @@ Go up and meet your heroes, buy a print directly from them, signed to you. It's 
 Get a commission, even.
 
 [00:07:19] Adam:  
-But I'd been to Comic Con three times before I first went to Dragon Con, and I was like, oh, cool, Dragon Con. I knew about that. I'd love to go to that, and I went to that, and I was thinking, oh my gosh, do you know what? So there are two of these. One is that alcoholics call New Year's Eve amateur night, right?
+But I'd been to Comic Con three times before I first went to Dragon Con, and I was like, "Oh, cool, Dragon Con. I knew about that. I'd love to go to that," and I went to that, and I was thinking, oh my gosh, do you know what? So there are two of these. One is that alcoholics call New Year's Eve amateur night, right?
 
 [00:07:38] Norm:  
 Yes.

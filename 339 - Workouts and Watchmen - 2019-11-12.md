@@ -1310,7 +1310,7 @@ Yeah,
 It's a really really walkable city. Get the you can get your Clipper card so you can ride BART and the Muni, and the cable cars and the streetcars and the whole thing and yeah, bring your walking shoes.
 
 [00:36:31] Adam:  
-I think that when we do this episode, let's do some of our memories of doing those things.
+I think that when we do this episode, let's do some of our memories of doing those things -
 
 [00:36:34] Will:  
 Yeah,

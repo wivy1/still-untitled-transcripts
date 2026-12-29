@@ -1127,7 +1127,7 @@ Fourth season's coming soon. By the way,
 I think as long as we don't talk about the very last episode of the boys, that we're fine.
 
 [00:32:57] Adam:  
-Sure. There's so much development of different characters on different fronts within the. Is it eight episodes? It is eight.
+Sure. There's so much development of different characters on different fronts within the - is it eight episodes? It is eight.
 
 [00:33:06] Norm:  
 Yeah.

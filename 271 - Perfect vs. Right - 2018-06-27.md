@@ -188,7 +188,7 @@ So I kept on thinking, "Wow, we're already at this part." That was the thing I k
 It moves. It, yeah, really moves
 
 [00:07:25] Adam:  
-As well as I know that movie, I'm always surprised how quickly they reach the well of.
+As well as I know that movie, I'm always surprised how quickly they reach the well of...
 
 [00:07:29] Kishore:  
 So let's see if Adam actually knows this fact.

@@ -68,7 +68,7 @@ It no, no, this isn't a dad business. Look, we talked about Peter Rabbit last we
 No, no, I feel it. I feel you. I feel you.
 
 [00:01:20] Will:  
-It is a charming, well shot movie.
+It is a charming, well shot movie -
 
 [00:01:20] Adam:  
 Okay.

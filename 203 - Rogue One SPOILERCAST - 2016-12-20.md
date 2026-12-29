@@ -314,7 +314,7 @@ Doesn't he
 Or a John Legend-esque?
 
 [00:07:50] Adam:  
-He's playing a John Legend-esque character, right? The guy with Charisma in buckets.
+He's playing a John Legend-esque character, right? The guy with Charisma in buckets -
 
 [00:07:54] Will:  
 Yeah,

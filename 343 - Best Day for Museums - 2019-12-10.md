@@ -1076,7 +1076,7 @@ Isn't that the man in the shack? Isn't that his role?
 Are you talking about Dogma?
 
 [00:24:43] Will:  
-Oh, it is. It is Dogma. No, no, no, no. There's a Douglas Adams character, the man who's the ruler of the universe.
+Oh, it is. It is Dogma. No, no, no, no. There's a Douglas Adams character, the man who's the ruler of the universe -
 
 [00:24:52] Adam:  
 Right, right, right.

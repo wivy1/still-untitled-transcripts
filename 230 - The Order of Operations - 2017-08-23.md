@@ -728,7 +728,7 @@ Yes, original. I want to say there was a four, the 4K. There is a 4K screening o
 Fascinating.
 
 [00:24:08] Jeremy Williams:  
-I thought it was, and I thought it was nationwide.
+I thought it was, and I thought it was nationwide -
 
 [00:24:12] Norm:  
 Yeah,

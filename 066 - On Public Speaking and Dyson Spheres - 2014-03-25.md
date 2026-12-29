@@ -563,7 +563,7 @@ It is a universal human emotion, and it's almost never ever talked about.
 Well, the thing I told one of my business managers years ago, the guy who ran the business side of something I was doing at the time, was that everybody who creates stuff is maybe not cripplingly insecure, but insecure about what they do. And because he would come in and treat people not intentionally poorly, but as if he was working in a like sales room or something like that. It's like, dude, you can't do this. You are going to break these people. They'll be crippled and unable to continue working for the most part if you come in and swing swing the way you were swinging. So, but that knowing the room is important. That South by crowd is a crowd of people who make stuff. Yeah. And they're going and XO is the same way.
 
 [00:16:02] Adam:  
-It's a smart crowd, and I really I also prefer those audiences. And not to say that there are dumb audiences, but there are audiences that get a specific genre of my jokes.
+It's a smart crowd, and I really I also prefer those audiences. And not to say that there are dumb audiences, but there are audiences that get a specific genre of my jokes -
 
 [00:16:10] Will:  
 Yeah.

@@ -455,7 +455,7 @@ Oh, you’ve never done it before, okay?
 You know more than I do about what it entails.
 
 [00:12:40] Will:  
-It is a. It is kind of a bullshit quiz show.
+It is a. It is kind of a bullshit quiz show -
 
 [00:12:40] Adam:  
 Okay.
