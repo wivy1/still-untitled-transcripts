@@ -827,7 +827,7 @@ And you can never not see it again. Yeah. I don't. I have.
 Thanks for ruining that for me.
 
 [00:23:41] Adam:  
-Oh, really? Have you never? had that?
+Oh, really? Have you never had that?
 
 [00:23:42] Will:  
 No, I've never. I have literally. I've always been the person who's like, no, I can't see the rainbow at all. So now that I know the trick.

@@ -614,7 +614,7 @@ Right,
 If you're projecting X many thousands year into the future, how does language, culture, communication change, and identity?
 
 [00:20:54] Adam:  
-And by the way, if you go to Amazon and you look at The Martian, it suggests that you read Seveneves, and I feel like we might be partially responsible. for that.
+And by the way, if you go to Amazon and you look at The Martian, it suggests that you read Seveneves, and I feel like we might be partially responsible for that.
 
 [00:21:02] Will:  
 I mean, hard science fiction is hard science fiction. It's funny because last year three amazing hard sci-fi books came out. The Martian, Seveneves, and then Aurora by Kim Stanley Robinson.

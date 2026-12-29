@@ -341,7 +341,7 @@ And if you ask me to remember all the cities we went to this year, I probably co
 I'm just wondering if you have filmed at Mount Vernon.
 
 [00:12:18] Sam Farrell:  
-We certainly are considering it at some point, but we haven't yet. It's one of the it's exactly the sort of thing that would be a lot of fun to shoot at.
+We certainly are considering it at some point, but we haven't yet. It's one of the... It's exactly the sort of thing that would be a lot of fun to shoot at.
 
 [00:12:26] Adam:  
 So I have a wish.

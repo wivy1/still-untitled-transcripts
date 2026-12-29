@@ -1490,7 +1490,7 @@ Friendster,
 All of that.
 
 [00:33:32] Will:  
-The Live Journal, and all of these places. We are Pinterest. Pin us on Pinterest. We'd love that.
+The Live Journal, and all of these places we are. Pinterest, pin us on Pinterest. We'd love that.
 
 [00:33:37] Adam:  
 Pinterest, yes.

@@ -101,7 +101,7 @@ Yeah, I couldn’t tell you that.
 I couldn't tell you. I watched Keanu this week.
 
 [00:03:09] Norm:  
-Oh, was it good? the Key and Peele movie?
+Oh, was it good? The Key and Peele movie?
 
 [00:03:12] Will:  
 The Key and Peele movie, yeah, is stupendously dumb in the best possible way.

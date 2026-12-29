@@ -200,22 +200,22 @@ I'm a big fan of the Burbs.
 The Burbs never saw the Burbs.
 
 [00:04:11] Will:  
-Oh, the Burbs is real dark. It's very good. It's darker than Joe versus the volcano.
+Oh, the Burbs is real dark. It's very good. It's darker than Joe Versus the Volcano.
 
 [00:04:15] Adam:  
-Oh God, I love Joe versus the volcano. John Patrick Shanley is a national treasure.
+Oh God, I love Joe Versus the Volcano. John Patrick Shanley is a national treasure.
 
 [00:04:20] Will:  
 That's absolutely true.
 
 [00:04:21] Adam:  
-He's the writer of Doubt and many other really important and amazing plays, but also wrote and directed Joe versus the volcano. In fact, we have a perfect replica of the hula girl lamp.
+He's the writer of Doubt and many other really important and amazing plays, but also wrote and directed Joe Versus the Volcano. In fact, we have a perfect replica of the hula girl lamp.
 
 [00:04:21] Will:  
 Oh right!
 
 [00:04:21] Adam:  
-Because it turns out that the hula girl lamp is based on a pottery line of tiki pottery that you can still buy. And then my friend Mark Yturralde from Comic Con, San Diego Comic Con, had some replicas made of the lampshade, and so my wife's bedside table is the lamp from Joe versus the volcano.
+Because it turns out that the hula girl lamp is based on a pottery line of tiki pottery that you can still buy. And then my friend Mark Yturralde from Comic Con, San Diego Comic Con, had some replicas made of the lampshade, and so my wife's bedside table is the lamp from Joe Versus the Volcano.
 
 [00:04:21] Will:  
 Awesome!

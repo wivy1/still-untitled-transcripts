@@ -587,7 +587,7 @@ And Hadfield actually did a lovely video about it with his tears splashing like 
 Right? Because the surface tension holds it there,
 
 [00:13:38] Adam:  
-But from a storytelling standpoint, this is the thing. Is this is I will give it up for that, and so will anybody else. I'll go toe to toe against that Amsterdam shit any day of the week. That that needs to you know let's all put it in perspective.
+But from a storytelling standpoint, this is the thing - is, this is - I will give it up for that, and so will anybody else. I'll go toe to toe against that Amsterdam shit any day of the week. That that needs to you know let's all put it in perspective.
 
 [00:13:53] Norm:  
 So the movie starts,

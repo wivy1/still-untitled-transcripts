@@ -422,7 +422,7 @@ What's that?
 Kyle Chandler, he's one of the main characters.
 
 [00:11:56] Adam:  
-Yeah, Ron Livingston, and Damian Lewis are the two main actors. I also watched. I also watched the Rock's movie Rampage.
+Yeah, Ron Livingston, and Damian Lewis are the two main actors. I also watched the Rock's movie Rampage.
 
 [00:12:04] Will:  
 Oh, that's a based on the hit 1988 video game Rampage.

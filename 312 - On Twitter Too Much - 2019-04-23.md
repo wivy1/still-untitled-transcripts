@@ -785,7 +785,7 @@ And that is a moment, and you engage that moment and digest it.
 That's awesome. I'm curious, is there anything coming up that you're really excited about?
 
 [00:31:48] Michael Green:  
-Well, we're talking about comics. I'm involved in the Blade Runner comic we're putting together. That I think I'm allowed to say this. We're hoping to have it out for Comic Con this year.
+Well, we're talking about comics. I'm involved in the Blade Runner comic we're putting together. That... I think I'm allowed to say this. We're hoping to have it out for Comic Con this year.
 
 [00:31:57] Adam:  
 Fabulous.

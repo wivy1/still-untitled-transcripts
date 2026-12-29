@@ -629,7 +629,7 @@ I love mine for around the house.
 The Sweat pant of shoes.
 
 [00:23:20] Will:  
-Yes, yes. I think that's as good a place as any to call it a day. We're gonna go do the walk now. We haven't done it for us. This is all you're. You're living way in our future. Yes, it's wrapping around in interesting ways. Thank you so much for.
+Yes, yes. I think that's as good a place as any to call it a day. We're gonna go do the walk now. We haven't done it. For us, this is all - you're living way in our future. Yes, it's wrapping around in interesting ways. Thank you so much for.
 
 [00:23:34] Adam:  
 I will also point out that I replicated the lunchbox that Floyd and his team have lunch with in the rocket bus on the way to Tycho. And Chris and I are going to be walking around with these lunchboxes with actual sandwiches in them. At a certain point, I think we may sit down and have some lunch.

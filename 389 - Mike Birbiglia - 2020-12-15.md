@@ -485,7 +485,7 @@ That make that means the world to me. It's that interesting thing about that. Bo
 Right.
 
 [00:40:45] Mike Birbiglia:  
-And at a certain point, I feel like what happened in my life where I was like, " There's no such thing as the Mike Birbiglia persona. It's just whatever I do is that." And so I started to take more risks with that, and I'm I feel like, I mean, even like the toys thing we're talking about is like that. I've never had a prop in a show like that.
+And at a certain point, I feel like what happened in my life where I was like, "There's no such thing as the Mike Birbiglia persona. It's just whatever I do is that." And so I started to take more risks with that, and I'm I feel like, I mean, even like the toys thing we're talking about is like that. I've never had a prop in a show like that.
 
 [00:41:11] Adam:  
 You've outdone Carrot Top now.

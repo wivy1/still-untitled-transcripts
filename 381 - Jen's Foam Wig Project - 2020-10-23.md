@@ -224,7 +224,7 @@ Yeah, I couldn't recreate this exactly, even if I have the pattern, I can't make
 I'm curious. So, what is inside the two millimeter foam?
 
 [00:17:51] Jen:  
-It's a fin structure. So I made like a slot construction. So the bottom of it is all curved and it glues onto the head, and then I basically just wrapped a skin. So each of these are it's maybe Five, five or six inches wide piece of foam, and I just wrapped those and skinned around the skeleton, basically.
+It's a fin structure. So I made like a slot construction. So the bottom of it is all curved and it glues onto the head, and then I basically just wrapped a skin. So each of these are it's maybe five, five or six inches wide piece of foam, and I just wrapped those and skinned around the skeleton, basically.
 
 [00:18:14] Adam:  
 Amazing! It looks stunning. I can't wait to watch this video.

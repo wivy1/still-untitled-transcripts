@@ -131,7 +131,7 @@ I think he probably knows the film a little better than
 Yeah. Oh yeah, that came true.
 
 [00:04:18] Adam:  
-It is so. I remember seeing. I remember seeing Raiders when it came out, '81. Right, same year as Octopussy, and that was the summer. So we were up at the summer. We go. We have a summer house in Cape Cod, and I was there with my cousins. And we had been seeing. Look up a list of the movies that came out in 1981. It will blow your freaking mind. Actually, you know what? Sorry, this is worth doing. And maybe if you have,
+It is so. I remember seeing Raiders when it came out, '81. Right, same year as Octopussy, and that was the summer. So we were up at the summer. We go. We have a summer house in Cape Cod, and I was there with my cousins. And we had been seeing. Look up a list of the movies that came out in 1981. It will blow your freaking mind. Actually, you know what? Sorry, this is worth doing. And maybe if you have,
 
 [00:04:41] Norm:  
 Yeah, yeah, no, that's okay. Adam's going to look. While he mentions that. The reason I brought it up is because when we talked about it last, Will was here and he was saying that every time you watch Raiders, you see something new because there's something new to discover. And I wasn't at that screening, so I hadn't seen it for a while. But I went to my copy of it last night and revisited because there was a Twitter thread revealing some things that I did not know were goofs and gaffes and things.

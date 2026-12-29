@@ -689,7 +689,7 @@ But he
 Doesn't do full crazy Beetlejuice Michael Keaton.
 
 [00:16:53] Adam:  
-I will submit to you that there is that we think that there might be a Michael Keatonness, but I don't think there is. I think Michael Keaton has repeatedly done kind of an amazing thing. He turned down a lot of money to keep playing the glib young man that he was playing in movies like Night Shift and other stuff like that.
+I will submit to you that there is - that we think that there might be a Michael Keatonness, but I don't think there is. I think Michael Keaton has repeatedly done kind of an amazing thing. He turned down a lot of money to keep playing the glib young man that he was playing in movies like Night Shift and other stuff like that.
 
 [00:17:11] Unknown speaker:  
 Mm-hmm.
@@ -698,7 +698,7 @@ Mm-hmm.
 And then he turned down a lot of money to keep playing superhero Batman and made movies that were really like introspective, quiet movies like My Life with Nicole Kidman and Clean and Sober, both terrific movies.
 
 [00:17:22] Will:  
-Didn't he also make after Batman? Wasn't the Pacific Heights? Wasn't that after Batman? Was that before?
+Didn't he also make after Batman - wasn't the Pacific Heights? Wasn't that after Batman? Was that before?
 
 [00:17:27] Adam:  
 As a villain,

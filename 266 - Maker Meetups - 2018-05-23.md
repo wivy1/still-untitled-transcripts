@@ -587,7 +587,7 @@ July, yeah, two months,
 Really early.
 
 [00:19:09] Adam:  
-I'm just making sure I don't get caught out. I also have before Comic Con, I'm also heading to do a to an artist colony to do some construction of a special project I'm working on. And so that too is also something that I have to get up and running, and I might be using photogrammetry of some old data that I gathered in order to make this other project work.
+I'm just making sure I don't get caught out. I also have before Comic Con, I'm also heading to do a... to an artist colony to do some construction of a special project I'm working on. And so that too is also something that I have to get up and running, and I might be using photogrammetry of some old data that I gathered in order to make this other project work.
 
 [00:19:35] Norm:  
 That's cool.

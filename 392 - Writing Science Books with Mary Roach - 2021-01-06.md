@@ -86,7 +86,7 @@ For me, the timing was. I don't mean to say anything positive about COVID, but t
 Oh neat
 
 [00:04:02] Mary Roach:  
-That could all be done at home. It's basically just take 80,000 words, turn it into 20,000 words, and rewrite every single one of those 20,000 words. I was like, hey, no problem. We'll just jettison some chapters, throw it together. Well, no, no, no more work than you'd think, but fun. So I had and then I yeah had. I'm doing an update. Stiff. It's been 20 years since Stiff came out.
+That could all be done at home. It's basically just take 80,000 words, turn it into 20,000 words, and rewrite every single one of those 20,000 words. I was like, hey, no problem. We'll just jettison some chapters, throw it together. Well, no, no, no more work than you'd think, but fun. So I had and then I yeah had. I'm doing an update, Stiff. It's been 20 years since Stiff came out.
 
 [00:04:28] Adam:  
 Wow,
@@ -473,7 +473,7 @@ When we were working on when Simon and Schuster and I were working on my book, a
 Bastards!
 
 [00:32:04] Adam:  
-Alternative, and I was like, " You bastards, exactly!" But
+Alternative, and I was like, "You bastards, exactly!" But
 
 [00:32:08] Norm:  
 Like a movie director on a movie poster. Like,

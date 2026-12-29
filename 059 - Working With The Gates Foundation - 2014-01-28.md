@@ -665,7 +665,7 @@ That turns out to be the way.
 Let's come up.
 
 [00:21:49] Adam:  
-That turns out to be the way that I keep it from being awkward and to my best ability. I want to make the interaction engaging and fun for the person I'm meeting. I want them to go, "Oh, that was really cool." So that's actually. Always the thing that's running through my mind, and that actually makes the interaction really. Excuse me. That makes it good.
+That turns out to be the way that I keep it from being awkward and to my best ability. I want to make the interaction engaging and fun for the person I'm meeting. I want them to go, "Oh, that was really cool." So that's actually always the thing that's running through my mind, and that actually makes the interaction really. Excuse me. That makes it good.
 
 [00:22:07] Will:  
 That makes it more

@@ -734,7 +734,7 @@ Yeah.
 And it's like these tiny, tiny, tiny little changes that made that movie a phenomenally, but like I can't imagine what the movie would have been like as the way the script was originally described.
 
 [00:20:42] Adam:  
-Fascinating that that kind of unpacking. There's a really great documentary, or no, it was a long form article about the making, and we talked about this on the podcast, the making of the thing.
+Fascinating that that kind of unpacking. There's a really great documentary, or no, it was a long form article about the making, and we talked about this on the podcast, the making of The Thing.
 
 [00:20:42] Will:  
 Yeah.

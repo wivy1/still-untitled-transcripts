@@ -308,7 +308,7 @@ Lots of books, and I do the books thing where I just buy them on my phone when I
 Yeah.
 
 [00:04:52] Norm:  
-And then I'd never that. That's like instantly goes away.
+And then I'd never that - that's like instantly goes away.
 
 [00:04:56] Adam:  
 Buying something on your phone, you just don't remember.
@@ -326,7 +326,7 @@ Oh yeah, and then it doesn't come out for like a year and a half.
 Exactly.
 
 [00:05:08] Will:  
-Yeah. Pre-order stuff does is is bad about that, just in general. I don't like pre-orders because of that, but sometimes you don't have a choice. Yeah, these are the real internet, the first worldiest to first world problems.
+Yeah. Pre-order stuff is bad about that, just in general. I don't like pre-orders because of that, but sometimes you don't have a choice. Yeah, these are the real internet, the first worldiest to first world problems.
 
 [00:05:19] Adam:  
 My pre-order toy has not arrived, and it's been a year.

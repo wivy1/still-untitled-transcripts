@@ -482,7 +482,7 @@ It was such an ass kicker.
 Yeah. Now there's going to be a full video about this whole project and the whole build, but how did you come out at the end of it?
 
 [00:10:27] Adam:  
-I came out victorious by the seat of my pants, which turns out to be my brand. Just like I didn't plan it that way. So I had the Strandbeest that I built was with 12 legs, so six pairs of legs. Each leg has. One, two, three, four, five, six, seven, eight, nine, 10, 11, 12, 13, 13 spars. Each leg has 13 spars. Every spar has bushings at the end.
+I came out victorious by the seat of my pants, which turns out to be my brand. Just like I didn't plan it that way. So I had the Strandbeest that I built was with 12 legs, so six pairs of legs. Each leg has... One, two, three, four, five, six, seven, eight, nine, 10, 11, 12, 13, 13 spars. Each leg has 13 spars. Every spar has bushings at the end.
 
 [00:10:53] Rebecca:  
 What's a spar? What's a bushing?

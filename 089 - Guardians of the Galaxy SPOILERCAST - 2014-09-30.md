@@ -1568,13 +1568,13 @@ We should watch that. For we need to do more. Oh, to do ruining the movie.
 Yes.
 
 [00:38:25] Will:  
-So let's let's.
+So let's -
 
 [00:38:26] Adam:  
 I could do that on Sunday if you want it. Let's talk about when we can do it.
 
 [00:38:30] Will:  
-Yeah, yeah. Let's have some scheduling time and let's have some. Let's do that right now. It's a great time
+Yeah, yeah. Let's have some scheduling time and let's have some - let's do that right now. It's a great time
 
 [00:38:30] Adam:  
 On the podcast.

@@ -596,7 +596,7 @@ Yeah,
 Because that I'm in for that. That sounds great. Yeah,
 
 [00:13:30] Norm:  
-Arrival will. It's just Arrival.
+Arrival, Will. It's just Arrival.
 
 [00:13:32] Will:  
 Oh, and then we'll also go see Passengers.

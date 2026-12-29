@@ -101,10 +101,10 @@ Well, it's tough. That's like that's one of the things that's always stopped me.
 That is a trouble. That's why I haven't done a Batman cosplay, even though Batman is one of my all-time favorite superheroes. I don't have the chin for it.
 
 [00:02:27] Will:  
-You got to have well, you know, if only we knew some Hollywood makeup people that could chin you up.
+You got to have - well, you know, if only we knew some Hollywood makeup people that could chin you up.
 
 [00:02:32] Adam:  
-I'm not willing to have a bunch of prosthetics done over the beard. That's just it's going to look all weird. It's not the Batman that I was looking for.
+I'm not willing to have a bunch of prosthetics done over the beard. That's just - it's going to look all weird. It's not the Batman that I was looking for.
 
 [00:02:41] Norm:  
 You can add beard, but you can't.

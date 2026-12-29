@@ -761,7 +761,7 @@ The Steinhart Aquarium and the Academy of Sciences has, I think, the second larg
 Really?
 
 [00:19:16] Adam:  
-Oh yeah. They it's an amazing collection.
+Oh yeah. It's an amazing collection.
 
 [00:19:37] Frank Ippolito:  
 That was the place where we went for Halloween, right?

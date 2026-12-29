@@ -218,7 +218,7 @@ David. There we go.
 Yes,
 
 [00:04:46] Adam:  
-And I, Janet is a friend of mine. Cole has become a friend of mine, and so has David. And I've done lots of stuff for them over the years when they come. So I've interviewed the all the puppeteers from Labyrinth on stage at the Castro. I've participated with RiffTrax, Bill Corbett, Kevin Murphy, those guys at the on stage at the Castro multiple times. We do a w00tstock Founders Night every year, so
+And I - Janet is a friend of mine. Cole has become a friend of mine, and so has David. And I've done lots of stuff for them over the years when they come. So I've interviewed all the puppeteers from Labyrinth on stage at the Castro. I've participated with RiffTrax, Bill Corbett, Kevin Murphy, those guys on stage at the Castro multiple times. We do a w00tstock Founders Night every year, so
 
 [00:05:15] Norm:  
 It's not just stand-up comedy.

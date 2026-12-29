@@ -212,7 +212,7 @@ Yeah, but that's also when you get lured into putting out stuff that you don't r
 Yeah, for sure.
 
 [00:11:15] Adam:  
-Have you? We've filmed videos for tested that we've ended up scrapping.
+Have you? We've filmed videos for Tested that we've ended up scrapping.
 
 [00:11:18] Norm:  
 Yep, absolutely.

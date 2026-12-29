@@ -89,7 +89,7 @@ So amazing, and the revelation of the trip was pointed out by my wife, who came 
 Oh, man.
 
 [00:03:47] Adam:  
-But she pointed out that the most remarkable thing about Aspen's flora is the aspen tree itself? So the aspen tree itself has small leaves, like the size of silver dollars.
+But she pointed out that the most remarkable thing about Aspen's flora is the aspen tree itself. So the aspen tree itself has small leaves, like the size of silver dollars.
 
 [00:04:02] Unknown speaker, Will or Norm:  
 Okay.

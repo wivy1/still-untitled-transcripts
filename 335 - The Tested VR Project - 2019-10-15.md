@@ -140,7 +140,7 @@ Right. So I mean, well, just to put this in context, if you haven't seen, we did
 And the experience is that when you put on the goggles, you're sitting at the other side of the workbench from these makers, and you're in their shops and in their space and watching them do their thing.
 
 [00:10:29] Norm:  
-Which goes back to the very first test, which was literally across the workbench. The way you have your little leather working demo you did, you know, we quickly realize the camera is, the avatar for the viewer. So where do we want the viewer to be when they're if they're a new visitor that's welcome into a space? Well, they want to be the best place. The Best seat in the house is going to be across the workbench,
+Which goes back to the very first test, which was literally across the workbench. The way you have your little leather working demo you did, you know, we quickly realize the camera is, the avatar for the viewer. So where do we want the viewer to be when they're if they're a new visitor that's welcome into a space? Well, they want to be the best place. The best seat in the house is going to be across the workbench,
 
 [00:10:52] Joey Fameli:  
 Right? And then just going from there, we would just think about what are the areas that they can't get to, right? Like sitting that close to a welding, you know, a welding bench, or like being that close to a bandsaw. Like, will that be disorienting, or will that be someplace that the viewer can kind of almost be become a fly on the wall that they couldn't do as a human?
@@ -683,7 +683,7 @@ Fascinating.
 Yeah. Now I can take this into Adobe Premiere and like I said, everything's there and I can edit with it pretty easily. I guess, are there other options if you were doing like a consumer version? Do they have their own little editing suites or is it pretty easy just to go straight from the camera to the headset?
 
 [00:43:06] Eric Cheng:  
-Yeah, they're all basically the same in terms of workflow, which is great because you don't have to learn anything new once you've learned that. But they get stitched, and I use stitched in air quotes because it's not really stitching; it's taking a factory calibration from the camera because these lenses in traditional stereo, Adam, you've worked in traditional stereo, right? So the lenses. And the film plane or the sensors are aligned and calibrated meticulously because they have to be perfectly matched. That has all essentially gone away. Now we're doing digital calibration. So they're calibrating the lenses. They're taking pictures of the lenses and lining them up in a calibration profile, and then that is used to.
+Yeah, they're all basically the same in terms of workflow, which is great because you don't have to learn anything new once you've learned that. But they get stitched, and I use stitched in air quotes because it's not really stitching; it's taking a factory calibration from the camera because these lenses in traditional stereo, Adam, you've worked in traditional stereo, right? So the lenses and the film plane or the sensors are aligned and calibrated meticulously because they have to be perfectly matched. That has all essentially gone away. Now we're doing digital calibration. So they're calibrating the lenses. They're taking pictures of the lenses and lining them up in a calibration profile, and then that is used to.
 
 [00:43:45] Adam:  
 So they've solved it with the software.
