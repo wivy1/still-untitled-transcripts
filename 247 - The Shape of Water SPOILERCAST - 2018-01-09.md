@@ -973,10 +973,10 @@ In the water with you know silicone hands and an animatronic rigs in the back fo
 [00:23:09] Adam:  
 No, it's an incredible performance. Incredible. All the performances in the movie: Richard Jenkins, Sally Hawkins, Octavia Spencer, Michael Shannon.
 
-[00:23:09] Norm:  
+[00:23:18] Norm:  
 Yeah.
 
-[00:23:09] Adam:  
+[00:23:19] Adam:  
 Everybody is amazing in this movie. Wow. Everybody is is it, and the main character who is a mute janitor played by Sally Hawkins is it's a lot like we talked about downsizing. I said in both downsizing and Shape of Water, you meet women you haven't met frequently in movies before, and Sally Hawkins' character is an amazing character.
 
 [00:23:41] Norm:  
@@ -1009,10 +1009,10 @@ Stop now. But Will is gonna get spoiled.
 [00:24:24] Will:  
 But I mean, the thing you told me, we talked about this before the show, and you said, " Look, this is a movie that's gorgeous. There is no, there is no big twist.
 
-[00:24:24] Adam:  
+[00:24:32] Adam:  
 Right?
 
-[00:24:24] Will:  
+[00:24:32] Will:  
 You are not going to miss anything by coming in spoiled. It's just like Man of Steel when we talked about that years ago. You said it's fine to talk about this without having seen the movie. I am sorry, Guillermo. Well done. I didn't really mean that.
 
 [00:24:45] Adam:  

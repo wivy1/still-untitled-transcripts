@@ -160,10 +160,10 @@ Right.
 [00:13:29] Evan:  
 And my thing is, I'm writing a prequel, so now I've got to act like she's been around the whole time. And she was the toughest character for me to crack initially because the stories of T'Challa that I read as a young man growing up, he was always lonely kind of heavy lies the head that wears a crown, kind of tortured, a lot of weight of responsibility. In the Christopher Priest series that I love from 1998, T'Challa was emotionally opaque. You can't read him. He was a master strategist, right? Three steps ahead of his enemies, five steps ahead of his friends. So my thing is, well, I want a character that will still, I want to write a character, a version of T'Challa that will still honor that, but I've also got to make sure that Shuri's around. Because in my head, if you're sitting around brooding on the throne, well, I got to go go to war to Doctor Doom, and she would walk up, smack him the backside of his head, be like, " Come on, snap out of it! You know you're the king. You find another way." So that's kind of a relationship I wrote
 
-[00:13:29] Adam:  
+[00:14:27] Adam:  
 Yeah, yeah.
 
-[00:13:29] Evan:  
+[00:14:28] Evan:  
 In the series, like some sibling rivalry. She'll always take him down a peg, give him shit, and the great thing was my editor on the series after he saw a screening, early screening of the movie, is like, " You know what's great is that that relationship in the movie exists in the comics now because of you." And I had no idea what they were doing.
 
 [00:14:46] Adam:  

@@ -746,7 +746,7 @@ Well, and if you think about it, those digital calculators. I mean, I remember w
 Yeah.
 
 [00:16:18] Will:  
-That was the foldable. It had the little little folding thing, and you could do. I think it had eight decimal places you could go, and that was magic.
+That was the foldable. It had the little little folding thing, and you could do - I think it had eight decimal places you could go, and that was magic.
 
 [00:16:26] Adam:  
 No, I know. I mean -

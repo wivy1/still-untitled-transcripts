@@ -20,13 +20,13 @@ We're someplace different again.
 We are now in my dining room.
 
 [00:00:12] Will:  
-Yeah, we're gonna run out. How many rooms do we? We don't have that many rooms left.
+Yeah, we're gonna run out. How many rooms do we - we don't have that many rooms left.
 
 [00:00:15] Adam:  
 There's, there's, I mean, I don't think we're gonna do a podcast from my bedroom, but we could do it from my deck.
 
 [00:00:20] Will:  
-What about the bathroom? Do you have like a? Is there a seating area in there?
+What about the bathroom? Do you have like a - is there a seating area in there?
 
 [00:00:23] Adam:  
 Three and a half of those.

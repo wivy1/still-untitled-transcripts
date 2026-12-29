@@ -421,10 +421,10 @@ And it just all rushed over, but it was as absurd to me as if it were her. I wou
 [00:20:45] Will:  
 that coming year. Shit’s weird, yo. Yeah. Well, the so the whole thing, the thing to me about it is that there's a Neil Postman book called " Amusing Ourselves to Death" that's basically about the rise of trivia and how the human brain is unable to differentiate things that are important. Like immediately in a kind of five five core needs you know the hierarchy of needs versus being presented constantly with these things that that aren't important and that feel important because they're just repeated over and over and over again and figuring out how to manage that kind of information overload which is I think he wrote that in like 1980 or 1985
 
-[00:20:46] Janet Varney:  
+[00:21:22] Janet Varney:  
 Crazy
 
-[00:20:46] Will:  
+[00:21:23] Will:  
 And like presenting that with the world of today where you can have a phone that updates you every time somebody says something every time somebody writes a story about a thing where you're just constantly inundated with what seems like awful awful too terrible too apocalyptic news it's figuring out how to manage that is is hard and I don't think there's anything wrong with just saying no I'm gonna be over here
 
 [00:21:48] Adam:  

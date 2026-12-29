@@ -1250,7 +1250,7 @@ It's like the Good Night Story for the baby every night.
 The skeleton book?
 
 [00:30:18] Will:  
-No, No, Chu, Chu story.
+No, no, Chu, Chu story.
 
 [00:30:20] Adam:  
 Oh, okay.

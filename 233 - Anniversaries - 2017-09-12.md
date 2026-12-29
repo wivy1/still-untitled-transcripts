@@ -946,10 +946,10 @@ That's right, football season.
 [00:24:19] Will:  
 Football season started last week. Right, it was on, and people can like call or Skype in to talk to Carl. He has this whole big virtual set. He drinks beer. He eats chicken wings, and the so the guys who made the original Aqua Teen are the are voicing Carl and some of the other characters. It was really, I think it was a I've loved Adult Swim for a really really long time,
 
-[00:24:19] Adam:  
+[00:24:44] Adam:  
 Yeah.
 
-[00:24:19] Will:  
+[00:24:44] Will:  
 Starting with Space Ghost. Way back when I was probably in college, still, like what they do with animation is kind of it's kind of like what Mike Judge did with Beavis and Butt Head and the Liquid Television people were doing on MTV and the in the '90s. Like it's really fascinating. It was amazing to go in there and watch those folks work and get to be the tiniest little. I mean, I guess we do animate all do all the animation, so we're not the tiniest little.
 
 [00:25:09] Adam:  

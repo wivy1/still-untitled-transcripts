@@ -382,11 +382,11 @@ And the costume was super shitty looking, like vinyl or pleather pants. Pants. I
 [00:14:47] Norm:  
 It was her in modern day, after running a corporation, but also still being fighting as Wonder Woman. And at the end, it was very David E. Kelley. I don't want to say like Ally McBeal Wonder Woman, but at the end, she's on her computer. Signing up for like a social media account or like a dating account or something, yeah.
 
-[00:14:47] Adam:  
+[00:15:05] Adam:  
 Wow.
 
-[00:14:47] Norm:  
-Which was I'm glad this movie wasn't that. The journey for a Wonder Woman movie to be made has it's gone. Hollywood very resistant to making movies with female stars.
+[00:15:05] Norm:  
+Which was I'm glad this movie wasn't that because the journey for a Wonder Woman movie to be made has it's gone. Hollywood very resistant to making movies with female stars.
 
 [00:15:16] Adam:  
 As Joss Whedon famously said after Guardian's success, well, now that Hollywood has seen that a raccoon can anchor a tentpole film, maybe they'll let a woman try it.
