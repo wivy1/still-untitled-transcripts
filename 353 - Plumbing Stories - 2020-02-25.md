@@ -446,7 +446,7 @@ They didn't earn it just full stop the script didn't earn that moment and it lik
 I know it's been a while since I saw the movie
 
 [00:10:51] Adam:  
-Here comes the spoiler her fiance turns on her she's in here he says when he realizes he's about to lose her
+Here comes the spoiler. Her fiance turns on her. She's in here, he says, when he realizes he's about to lose her
 
 [00:10:57] Will:  
 Oh yeah
