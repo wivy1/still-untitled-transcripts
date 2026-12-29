@@ -368,7 +368,7 @@ Well, and two different things can have two completely different senses of feeli
 Yes.
 
 [00:13:54] Will:  
-I have a completely different attachment to that.
+I have a completely different attachment to that -
 
 [00:13:56] Adam:  
 Yes.

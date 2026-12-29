@@ -68,7 +68,7 @@ He had a particular bee in his bonnet about critical theory. He hated critical t
 So you mean East Coast intellectual elitism and, as a -
 
 [00:01:20] Adam:  
-Which was the only intellectual elitism back in the mid century, right in the '30s and the '40s? So he sought out what - he looked around for a type of American based fiction that had not - that no one was paying attention to.
+Which was the only intellectual elitism back in the mid century, right in the '30s and the '40s? So he sought out what - he looked around for a type of American based fiction that had not - that no one was paying attention to -
 
 [00:01:39] Will:  
 Okay.
