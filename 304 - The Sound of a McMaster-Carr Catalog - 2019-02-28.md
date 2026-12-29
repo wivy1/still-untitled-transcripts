@@ -98,7 +98,7 @@ That's what's funny about places that get really cold when it just gets a little
 Years ago, MythBusters filmed in Alaska, and it was 30 below. Wow! Where we were filming, 30 below. It was so cold you would get a headache moving from the van into the hotel. Just that like 100 foot walk, but it was also during prom weekend that we were filming there. So we're like huddling up like we're on hoth to make it from the car to the hotel. Meanwhile, there's like girls in miniskirts climbing out of limos with their boyfriends and like just taking it all in stride.
 
 [00:03:38] Joey:  
-There was a moment when Norm and I were just in New York and it was starting to snow there. It was getting really cold, and we're kind of outside waiting to get into our car. And I'm looking around like, oh look at the snow! It's so cold. I'm looking at Norm like, we were in the Arctic. Why am I? What am I complaining about?
+There was a moment when Norm and I were just in New York and it was starting to snow there. It was getting really cold, and we're kind of outside waiting to get into our car. And I'm looking around like, "Oh, look at the snow! It's so cold." I'm looking at Norm like, "We were in the Arctic. Why am I... What am I complaining about?"
 
 [00:03:52] Norm:  
 I think the difference was that when we were in the Arctic, we were surrounded by ice, like ice. Here is a city and we're both from the West Coast, so our familiarity with snow extends to, you know, skiing Tahoe, right?

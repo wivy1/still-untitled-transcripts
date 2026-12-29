@@ -233,7 +233,7 @@ Take a step back.
 Look, sir. No, I mean, look,
 
 [00:05:44] Norm:  
-Exactly to your point, Adam, in a in an age in the past couple years where the Oscars have been criticized for being archaic as an institution,
+Exactly to your point, Adam, in an age in the past couple years where the Oscars have been criticized for being archaic as an institution,
 
 [00:05:54] Adam:  
 The criticism is warranted and completely correct.
@@ -248,7 +248,7 @@ So I don't think that that's the crux of the argument. I mean,
 But that is the more interesting argument to have.
 
 [00:06:11] Adam:  
-Well, actually, I think it goes one step even further. How do we take in our media? I mean, look, I'm confronting this right now. I'm making a television show after two and a half years of making content in here, and what I've come to understand by listening to the people that watch me on television, watch our stuff on Tested here, is those two use cases are completely different. I mean, they're radically different consciousnesses about taking in media. When people watch YouTube videos, they often put our stuff up at the end of their workbench or craft table or apartment while they're doing something else, and we spend time together. It's a very congenial. There's something totally much more personal about that than sitting down and watching a movie. That being said, I've been watching a lot more movies lately because my attention span is diminished to the size of a matchstick. Because I watch short things all day long, and I've been trying to
+Well, actually, I think it goes one step even further. How do we take in our media? I mean, look, I'm confronting this right now. I'm making a television show after two and a half years of making content in here, and what I've come to understand by listening to the people that watch me on television, watch our stuff on Tested here, is those two use cases are completely different. I mean, they're radically different consciousnesses about taking in media. When people watch YouTube videos, they often put our stuff up at the end of their workbench or craft table or apartment while they're doing something else, and we spend time together. It's a very congenial... There's something totally much more personal about that than sitting down and watching a movie. That being said, I've been watching a lot more movies lately because my attention span is diminished to the size of a matchstick. Because I watch short things all day long, and I've been trying to
 
 [00:07:02] Norm:  
 That’s why we have the webbies

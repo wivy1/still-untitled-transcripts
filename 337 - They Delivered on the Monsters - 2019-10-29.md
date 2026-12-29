@@ -1088,7 +1088,7 @@ Huh?
 It's very plausible that just off the top of my head that Chabon and Murakami are my two favorite writers of all time.
 
 [00:36:12] Will:  
-The Chabon is definitely my one of my favorites.
+The Chabon is definitely one of my favorites.
 
 [00:36:15] Adam:  
 I actually just bought because I kept giving it away. I just bought another copy of Yiddish Policeman's Union because I want to read it again. I want to go back to Sitka. I want to talk about the Verbover Mafia.

@@ -374,7 +374,7 @@ Oh yeah yeah yeah. No, $100 for a pair of three. I bought my first pair from Bri
 Yeah.
 
 [00:12:34] Adam:  
-Will I have a pair of clubs upstairs? I will loan them to you.
+Will, I have a pair of clubs upstairs. I will loan them to you.
 
 [00:12:38] Will:  
 Oh, I would. That would be wonderful. I was gonna go order some cheap Chinese ones.

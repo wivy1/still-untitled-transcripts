@@ -392,7 +392,7 @@ It's cool too. I rewatched Space Odyssey for the first time in a really long tim
 Yes.
 
 [00:12:39] Jen Schachter:  
-There’s there’s a lot of really cool throwbacks in there.
+There’s a lot of really cool throwbacks in there.
 
 [00:12:42] Norm:  
 Yeah, Mandalorian. Yeah, continuing on that.

@@ -191,7 +191,7 @@ And she sits down, finds a corner. She and her her handler and her family, and i
 Rebecca Watson,
 
 [00:05:08] Norm:  
-Rebecca Watson, went up to Nichelle Nichols. Entered casually into a conversation, and then went from kneeling in front of her, in terms of like being in conversation group, to slowly one person closer and one person closer.
+Rebecca Watson went up to Nichelle Nichols, entered casually into a conversation, and then went from kneeling in front of her, in terms of like being in conversation group, to slowly one person closer and one person closer.
 
 [00:05:24] Adam:  
 Were they were

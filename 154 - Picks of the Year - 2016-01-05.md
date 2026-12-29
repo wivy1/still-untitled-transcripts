@@ -1025,7 +1025,7 @@ Somewhere in the YouTube comments,
 Hey, The Martian came out of the internet.
 
 [00:28:01] Adam:  
-Hey, is there? Yeah, is there? That’s right. Yes, it is. Is there a Chrome? Extension, which will allow me to never have to read comments again.
+Hey, is there? Yeah, is there? That’s right. Yes, it is. Is there a Chrome extension which will allow me to never have to read comments again?
 
 [00:28:09] Will:  
 Yes.

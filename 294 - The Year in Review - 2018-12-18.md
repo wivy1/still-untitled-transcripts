@@ -101,7 +101,7 @@ Yes.
 Otherwise, there's something about my brain I can't wrap my head around it unless I can see everything at once and know the context.
 
 [00:04:55] Adam:  
-Well, so this is I think what makes you. I'm going to pay you a compliment. This is what makes you a wonderful model maker is that you are always paying attention to that big picture while you're working on the small picture, and that's not easy to find in this industry. There's a lot of people who I've worked with who are excellent at one thing, they don't care about the big picture at all, and that's fine. That's their prerogative. I prefer to know, and so do you.
+Well, so this is, I think, what makes you... I'm going to pay you a compliment. This is what makes you a wonderful model maker is that you are always paying attention to that big picture while you're working on the small picture, and that's not easy to find in this industry. There's a lot of people who I've worked with who are excellent at one thing, they don't care about the big picture at all, and that's fine. That's their prerogative. I prefer to know, and so do you.
 
 [00:05:16] Kayte:  
 Yes,

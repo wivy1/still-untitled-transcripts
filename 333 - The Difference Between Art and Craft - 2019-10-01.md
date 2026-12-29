@@ -311,7 +311,7 @@ And I also think the subject matter. Like we go to a lot of conventions where th
 and one of the things I loved most was how much granular detail there was on each costume and all of the processes involved to create that costume. People might not know this, but 15 or 20 years ago, there was a huge distinction people made between craft and art, and there was this whole thing of like crafters aren't making art, and art is something. And that the maker movement has, in my estimation, from what I've seen, kind of killed that debate. And I think it's good and dead. It deserves to be killed. I don't make a distinction between craft and art. And
 
 [00:13:25] Will:  
-when you say craft, you mean things like things that we like quilting would
+When you say craft, you mean things like things that we like quilting would
 
 [00:13:29] Adam:  
 Things that people would call crafting, yes, scrapbooking, quilting. Again, cosplay would

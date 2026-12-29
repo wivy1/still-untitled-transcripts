@@ -173,7 +173,7 @@ Yeah. And a producer on her show interviewed me about MythBusters Junior in a wi
 In your favorite podcast app
 
 [00:04:03] Adam:  
-Or your favorite on your favorite. On your favorite podcast app,
+Or your favorite... on your favorite... on your favorite podcast app,
 
 [00:04:07] Will:  
 Codpass app is a different thing,

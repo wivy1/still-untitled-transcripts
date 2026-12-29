@@ -329,7 +329,7 @@ Yeah, she is amazing.
 She's fantastic.
 
 [00:14:57] Norm:  
-Oh my god, she as I mean, just as a Like a,
+Oh my god, she as I mean, just as a like a,
 
 [00:15:01] Frank Ippolito:  
 I like the way that they developed her character.

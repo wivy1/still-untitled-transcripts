@@ -410,7 +410,7 @@ Bleeding gives him the ability to reset the day. Okay.
 Yeah.
 
 [00:08:11] Adam:  
-So then he's able to reset the day, and he goes through that day a few dozen times before finally meeting Emily Blunt and like working with her. And she says, " Meet me when you wake up." And he she starts to fill him in on this power he has.
+So then he's able to reset the day, and he goes through that day a few dozen times before finally meeting Emily Blunt and like working with her. And she says, " Meet me when you wake up." And he - she starts to fill him in on this power he has.
 
 [00:08:28] Will:  
 Is this on the first meeting?

@@ -119,10 +119,10 @@ Oh wow! Right in the center.
 Yeah.
 
 [00:01:54] Will:  
-Nailed it. Nailed - One in a million shot, Adam. Good
+Nailed it. Nailed - One in a million shot, Adam. Good job.
 
 [00:01:56] Adam:  
-job. So I finished my talk, and people were clapping, and then I had another 30 minutes of Q and A to do, and that's when the one of the organizers that had hired me. Came up to the foot of the stage and said, " Here's a napkin. You've cut yourself. I didn't even realize I'd lacerated.
+So I finished my talk, and people were clapping, and then I had another 30 minutes of Q and A to do, and that's when the one of the organizers that had hired me. Came up to the foot of the stage and said, " Here's a napkin. You've cut yourself. I didn't even realize I'd lacerated.
 
 [00:02:11] Norm:  
 So, you’re bleeding.

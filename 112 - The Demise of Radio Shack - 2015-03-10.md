@@ -131,7 +131,7 @@ Exactly. So my experience of Radio Shack over the past 25 years I've been in San
 That was the token business. It was like we have it because that's what we're kind of known for. But that's not where they're making money from.
 
 [00:06:17] Adam:  
-No, and I realized that. I also have. I've been looking into this lately, and I've been reading a bunch of ex-employee blogs of Radio Shack employees, and it sounds like for at least the last 30 years, it's been one of the like uniquely worst places to work.
+No, and I realized that. I also have - I've been looking into this lately, and I've been reading a bunch of ex-employee blogs of Radio Shack employees, and it sounds like for at least the last 30 years, it's been one of the like uniquely worst places to work.
 
 [00:06:32] Will:  
 Yeah, I mean like for a while when I would go into Radio Shack in the '90s and buy batteries, and they'd be like, " Hey, I think there's a there's a comedy bit about this. Why the fuck do you need my phone number to buy batteries?"

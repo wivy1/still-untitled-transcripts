@@ -668,7 +668,7 @@ For a rainy day that turns out to be this day. So bits of lamp parts and old pie
 This is the third question I ask. I think
 
 [00:15:43] Adam:  
-It's you know we're gonna move it over to the tested offices. You know that's where.
+It's you know we're gonna move it over to the Tested offices. You know that's where.
 
 [00:15:49] Will:  
 We could just be on the set. It'll be a new podcast.

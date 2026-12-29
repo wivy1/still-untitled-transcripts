@@ -1268,7 +1268,7 @@ Thank you.
 But you're talking about like the post carrier and Clue or something like that, where there's somebody who walks in, rings the doorbell, and you open the front door, and they see a bunch of people standing around with knives and guns and blood all over them, and
 
 [00:38:04] Adam:  
-right. And it's a way for the audience to remember that this is happening in a world.
+Right. And it's a way for the audience to remember that this is happening in a world.
 
 [00:38:07] Will:  
 Yeah.

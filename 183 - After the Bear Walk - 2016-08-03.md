@@ -950,7 +950,7 @@ Darkseid,
 Darkseid. I haven't seen it.
 
 [00:23:20] Will:  
-It's like that whole thing. You could have dropped that and the movie; would have been awesome. I thought that it was much better than it got.
+It's like that whole thing. You could have dropped that and the movie would have been awesome. I thought that it was much better than it got.
 
 [00:23:26] Norm:  
 Oh, you mean Doomsday?

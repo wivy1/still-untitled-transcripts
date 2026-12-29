@@ -179,7 +179,7 @@ Don’t underestimate soft robotics.
 At the Mars conference last year, Ken Goldberg did a talk about robot grasping. Ken Goldberg is one of the heads of the robotic department at Cal, and they talked about robots being human beings can, at their highest pace, choose and grasp 600 objects per hour or something like that.
 
 [00:05:36] Will:  
-And that's off of an uneven surface. It's not like they're in trays. Organized.
+And that's off of an uneven surface. It's not like they're in trays organized.
 
 [00:05:39] Adam:  
 I think it's in a bin, right? And robots have Ken's robots are up to like 200. At least last earlier this year, they were up to 200 objects per hour, which is a massive improvement over previous year. Yeah,

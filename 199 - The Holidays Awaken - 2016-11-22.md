@@ -1484,7 +1484,7 @@ Yeah, I gotta look. I am. I'm.
 You need to put like six, seven people in your basement. That'll solve it.
 
 [00:29:29] Norm:  
-Yeah. Let us know what where you shop, and if there was something particularly awesome that you don't think people know about, because I gotta get Adam a gift now.
+Yeah. Let us know where you shop, and if there was something particularly awesome that you don't think people know about, because I gotta get Adam a gift now.
 
 [00:29:37] Will:  
 I gotta run, guys.

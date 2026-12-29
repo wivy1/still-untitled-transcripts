@@ -275,7 +275,7 @@ Totally,
 It was awesome to make to have that happen.
 
 [00:08:58] Adam:  
-I love having fans share the stories of stuff that they're making, stuff that they're working on, stuff that they learned on Tested. I mean, that was also the depth of the Tested passion was lovely to experience because just so many people had talked about videos where they learned this technique or that thing, or they had a modified modification on something that they learned, and it's just those are my favorite conversations.
+I love having fans share the stories of stuff that they're making, stuff that they're working on, stuff that they learned on Tested. I mean, that was also the depth of the Tested passion was lovely to experience because just so many people had talked about videos where they learned this technique or that thing, or they had a modified - modification on something that they learned, and it's just - those are my favorite conversations.
 
 [00:09:23] Norm:  
 And so many people that we've interviewed, they were all in the same place.
@@ -647,7 +647,7 @@ Wow, there's yeah, some really cool prop store was there, and we have a video wi
 Prop store has some beautiful things on display. They had a prop from Excalibur, one of the helms. They had Rick Baker's inflatable underback structure from American Werewolf in London during the transformation. They had some beautiful props from Pacific Rim on display.
 
 [00:19:50] Norm:  
-They had suits. They had a full suit, and they had two suits that were going on auction. They had, and I met Darnell, who works at Legacy Effects at the party. He's one of the creative directors at Legacy who designed the suits. We got to see the suit where, from the beginning of Pacific Rim, where the fluid fills up.
+They had suits. They had a full suit, and they had two suits that were going on auction. They had - and I met Darnell, who works at Legacy Effects at the party. He's one of the creative directors at Legacy who designed the suits. We got to see the suit where, from the beginning of Pacific Rim, where the fluid fills up.
 
 [00:20:11] Adam:  
 Yes.

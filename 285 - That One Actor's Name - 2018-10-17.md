@@ -218,10 +218,10 @@ Yeah.
 Of older Hollywood actors for flashback scenes is getting so much better. It's like the young Michael Douglas shots were blew my mind to a certain extent.
 
 [00:05:24] Will:  
-There's still hints of Jeff Bridges in those young Michael Douglas shots. Like you can see that that shiny Barbie face there.
+There's still hints of Jeff Bridges in those young Michael Douglas shots. Like you can see that shiny Barbie face there.
 
 [00:05:30] Adam:  
-It's ever it's getting slighter and slighter.
+It's ever... it's getting slighter and slighter.
 
 [00:05:33] Will:  
 It's better.

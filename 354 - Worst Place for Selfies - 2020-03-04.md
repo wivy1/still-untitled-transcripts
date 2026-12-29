@@ -50,7 +50,7 @@ Totally,
 I save them up for road trips because I can listen to like 10 in a row, no problem.
 
 [00:01:17] Adam:  
-99% invisible is just it's one of my safe spaces during this time, right?
+99% Invisible is just it's one of my safe spaces during this time, right?
 
 [00:01:21] Will:  
 Yeah.

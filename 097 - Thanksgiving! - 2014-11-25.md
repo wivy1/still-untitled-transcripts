@@ -554,7 +554,7 @@ I might have to add poutine to the Thanksgiving run. That seems like it should b
 Can you do fancy poutine?
 
 [00:11:43] Adam:  
-You can do fancy poutine. I've had there's a restaurant. So Julia's mode of travel is look up where Anthony Bourdain has filmed segments and go there. We have never gone wrong doing this, and in Montreal there's an amazing restaurant called Pied de Cochon, Feet of the Pig, and we had deep fried foie gras balls.
+You can do fancy poutine. I've had - there's a restaurant. So Julia's mode of travel is look up where Anthony Bourdain has filmed segments and go there. We have never gone wrong doing this, and in Montreal there's an amazing restaurant called Pied de Cochon, Feet of the Pig, and we had deep fried foie gras balls.
 
 [00:12:06] Will:  
 Oh wow!
