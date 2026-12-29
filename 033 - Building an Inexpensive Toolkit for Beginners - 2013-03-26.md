@@ -1037,7 +1037,7 @@ Yeah,
 So yeah, the cutting steel, like I, the one thing that we had the rule in the electronics shop when I first my first job out of college was, for the love of God, don't use the wire snips on any kind of steel wire. Nothing but copper. Nope.
 
 [00:31:07] Adam:  
-No. Yeah. Yeah. Yeah. Okay. So now moving into slightly into the electronics, there is a thing called a clip lead, which is effectively a length of wire with an alligator clip at each end. If you're going to do any kind of electrical work at all, buy a set of clip leads. It's like $3 at Fry's for a set of 10 of these. They're all multicolored. They'll allow you to hook a nine volt up to a light bulb. It's just a way of testing a circuit before you put it together. And clip leads are have been a staple of my toolkit for 25 years.
+No. Yeah. Yeah. Yeah. Okay. So now moving slightly into the electronics, there is a thing called a clip lead, which is effectively a length of wire with an alligator clip at each end. If you're going to do any kind of electrical work at all, buy a set of clip leads. It's like $3 at Fry's for a set of 10 of these. They're all multicolored. They'll allow you to hook a nine volt up to a light bulb. It's just a way of testing a circuit before you put it together. And clip leads are have been a staple of my toolkit for 25 years.
 
 [00:31:39] Will:  
 And it's to save you from having to solder.

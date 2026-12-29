@@ -692,30 +692,30 @@ It's the thing that I kept saying is that it was felt so lucky that MythBusters 
 I mean, there there was a reason it resonated so well. Yeah, at that moment, right? And that I think that had a lot to do with it.
 
 [00:18:04] Norm:  
-That’s so bizarre in my mind. Like growing up with that, like I grew up with that, and there are now kids who grew up. And like kids who had first robotics and don't know a world without
+That’s so bizarre in my mind. Like growing up with that, like I grew up with that, and there are now kids who grew up. And like kids who had FIRST Robotics and don't know a world without
 
-[00:18:04] Adam:  
+[00:18:15] Adam:  
 Right
 
-[00:18:04] Norm:  
+[00:18:15] Norm:  
 Those organizations
 
-[00:18:04] Adam:  
+[00:18:16] Adam:  
 Right, right, right.
 
-[00:18:16] Will:  
+[00:18:17] Will:  
 Right, it's the thing I always say about Maker Faire, which is I love that by the time a kid is walking around Maker Faire for four hours, they're so tired of seeing robots. They're like, "No, Dad, I don't need to see another robot," you know let's like what those kids that saw enough robots by like at age five I could have never gotten tired of seeing robots
 
-[00:18:16] Adam:  
+[00:18:35] Adam:  
 Right right right
 
-[00:18:16] Will:  
+[00:18:36] Will:  
 Right. I like the fact that stuff that those kids are going to build is astounding.
 
-[00:18:16] Norm:  
+[00:18:40] Norm:  
 Yeah yeah
 
-[00:18:16] Will:  
+[00:18:41] Will:  
 And just the world they live in is really cool
 
 [00:18:44] Adam:  

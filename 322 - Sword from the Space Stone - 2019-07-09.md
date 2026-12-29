@@ -224,7 +224,7 @@ no, no, no,
 like 10 years ago, probably.
 
 [00:04:08] Adam:  
-And I was thinking about the crew, right? Because they have rain on stage. I've worked on stages where we made it rain, and it is a, it is never not a nightmare to make water rain on stage.
+And I was thinking about the crew, right? Because they have rain on stage. I've worked on stages where we made it rain, and it is never not a nightmare to make water rain on stage.
 
 [00:04:19] Will:  
 Yeah, because you have like you have the water, but you also have thousands of

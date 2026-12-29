@@ -500,10 +500,10 @@ That's got to be exhausting in and of itself.
 Exactly. Right. Right. Well, can't wait to hear what your thoughts on that are. What have you? Where have you been? You're now on the West Coast. I think since we talked to you last, you were at least in the Midwest.
 
 [00:23:54] Adam:  
-I was in the Midwest. I was very excited to go through Tucson and Mesa, Arizona, home of two of the biggest airplane boneyards in the country. Unfortunately, I went through those cities on the weekends, and thus there were no places open that sell airplane ephemera. I was hoping to add a new airplane pilot seat to my collection there in the cave, but unfortunately, the weekend is not a good time to do that. We had an amazing, amazing show last night in Mesa, Arizona, sold-out show. Same thing in Tucson. The crowds have been really, really phenomenal. It's an inspire. You guys will see when you get to see it later on this week. The audience is super inspiring. It is. It's a really lovely crowd every night to perform for. Michael and I are having so much fun.
+I was in the Midwest. I was very excited to go through Tucson and Mesa, Arizona, home of two of the biggest airplane boneyards in the country. Unfortunately, I went through those cities on the weekends, and thus there were no places open that sell airplane ephemera. I was hoping to add a new airplane pilot seat to my collection there in the cave, but unfortunately, the weekend is not a good time to do that. We had an amazing, amazing show last night in Mesa, Arizona, sold-out show. Same thing in Tucson. The crowds have been really, really phenomenal. It's an inspire - you guys will see when you get to see it later on this week. The audience is super inspiring. It is. It's a really lovely crowd every night to perform for. Michael and I are having so much fun.
 
 [00:24:48] Norm:  
-I didn't realize when you visit an airplane boneyard, you can. They have like a like an outlet or a depot where you can buy stuff.
+I didn't realize when you visit an airplane boneyard, you can - they have like a like an outlet or a depot where you can buy stuff.
 
 [00:24:55] Adam:  
 Sometimes. Sometimes, some not always, and the big boneyard in Tucson actually is where the military parks its old stuff. So no, there is no outlet. They auction stuff off occasionally, and there are some local places that buy that stuff and sell it. But those were all closed over the weekend.

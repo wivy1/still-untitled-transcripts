@@ -494,7 +494,7 @@ Oh, wow!
 Yeah, it was a nice little five minute segment during the red carpet.
 
 [00:11:53] Will:  
-Oh, so it's gone. It's gone at the end of oh end of March.
+Oh, so it's gone. It's gone at the end of March?
 
 [00:11:55] Adam:  
 End of March. Yeah, I'm actually toying around with the idea of heading down this week for a one day just to go see.

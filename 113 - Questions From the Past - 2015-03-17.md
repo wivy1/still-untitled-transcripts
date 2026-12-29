@@ -356,7 +356,7 @@ And that is from David Martin.
 Okay, so I have some friends that have actually gone through college programs with a goal towards gaining making skills. One of them went to MIT.
 
 [00:13:03] Will:  
-We get just just we get this question about what should I do in college a lot.
+We get this question about what should I do in college a lot.
 
 [00:13:07] Adam:  
 Right. Okay. And this is a very general answer, but I think it will. What I get the feeling is the questioner isn't sure what they want to make or what they want to work with to make, but they know that there are these facilities at the college. What degree choice, degree track, will afford them the ability to figure out

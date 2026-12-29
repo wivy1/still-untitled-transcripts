@@ -437,7 +437,7 @@ Beautiful.
 Um, yeah, so I am just really happy to bring Jeremy into the Mythbusters fray.
 
 [00:16:44] Will:  
-What about when you are troubleshooting something? Like when you are troubleshooting, when you are figuring out how to do something, and you want when you want more information about how to do that thing, do you go to YouTube? Do you go like?
+What about when you are troubleshooting something? Like when you are troubleshooting, when you are figuring out how to do something, and when you want more information about how to do that thing, do you go to YouTube? Do you go like?
 
 [00:16:55] Adam:  
 I actually, I have to say, I found YouTube. YouTube is almost like a last resort because of the wheat to chaff ratio.

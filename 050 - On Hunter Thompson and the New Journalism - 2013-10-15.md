@@ -533,7 +533,7 @@ Well, to be clear, Tom Wolfe and Hunter Thompson and Tom Wolfe are kind of you s
 Absolutely.
 
 [00:12:36] Will:  
-In that, the core tenet is: Hey, you can't. You Heisenberg's uncertainty principle, not not the Breaking Bad Heisenberg, but the original, is that you can't look at something without changing it fundamentally. And they both took that information and this kind of new world of physics and science. That were rising in the '40s and '50s and early '60s, and they went completely different ways with it, so anyway, sorry.
+In that, the core tenet is: Hey, you can't. You Heisenberg's uncertainty principle, not not the Breaking Bad Heisenberg, but the original, is that you can't look at something without changing it fundamentally. And they both took that information and this kind of new world of physics and science that were rising in the '40s and '50s and early '60s, and they went completely different ways with it, so anyway, sorry.
 
 [00:13:02] Adam:  
 No, now I'm remembering. My favorite bit from one of the compilations was the he managed to snake a late night interview with Muhammad Ali. Do you remember this story?

@@ -134,7 +134,7 @@ And he was a huge fan of the Continental Op and of Hammett's writing, and yet I 
 A hidden truth about humanity, or life, or about himself.
 
 [00:05:06] Adam:  
-About himself, and he even says it's you won't even know what the hidden truth he discovers is because it's not yours; it's his. It belongs to him because it belongs to the world that he lives in. He says the story is the adventure is the search for a hidden truth, and it would be no adventure if it didn't happen to a man fit for adventure. He says he is the best man in his world and must be a good enough man for any world. In one of his letters, he wrote to somebody. He said he is realistic in every single way except for the single fact that nobody of his character would ever be a private eye. But there's a way in which the so the other things he says in that essay are so important to me about the character's range of awareness is - always surprises you,
+About himself, and he even says it's you won't even know what the hidden truth he discovers is because it's not yours; it's his. It belongs to him because it belongs to the world that he lives in. He says the story is the adventure is the search for a hidden truth, and it would be no adventure if it didn't happen to a man fit for adventure. He says he is the best man in his world and must be a good enough man for any world. In one of his letters, he wrote to somebody. He said he is realistic in every single way except for the single fact that nobody of his character would ever be a private eye. But there's a way in which the - so the other things he says in that essay are so important to me about the character's range of awareness is - always surprises you,
 
 [00:06:01] Will:  
 And that it's expanded or that it's narrow.

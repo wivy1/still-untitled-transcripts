@@ -245,7 +245,7 @@ Exactly. So Chewbacca, we should when you know if we're talking about creature e
 Mm-hmm.
 
 [00:05:37] Adam:  
-For Empire Strikes Back. He also built Moonwatcher, the ape man costumes from 2001. Tremendous, tremendous genius when it came to adding stuff. Rick Baker is also an expert at this, adding effects into the masks that are hardwired into the actor's movements. So. Chewbacca and Moonwatcher both had a linkage inside, so that when the actor opened their mouth, the lips curl, and you get all this extra extra value out of that. It makes the performance much more believable. Look, I'm getting light over there. That's awesome.
+For Empire Strikes Back. He also built Moonwatcher, the ape man costumes from 2001. Tremendous, tremendous genius when it came to adding stuff. Rick Baker is also an expert at this, adding effects into the masks that are hardwired into the actor's movements. So Chewbacca and Moonwatcher both had a linkage inside, so that when the actor opened their mouth, the lips curl, and you get all this extra extra value out of that. It makes the performance much more believable. Look, I'm getting light over there. That's awesome.
 
 [00:06:13] Will:  
 Oh yeah, it's worth mentioning. There's a little construction going on in the shop today, so

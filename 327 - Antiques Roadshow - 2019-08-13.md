@@ -701,7 +701,7 @@ Well, there's that famous case of the sideboard in which they'd stripped off the
 Well.
 
 [00:36:59] Adam:  
-I seem to remember. It was a it was an 18th century piece of furniture, if I remember correctly.
+I seem to remember. It was an 18th century piece of furniture, if I remember correctly.
 
 [00:37:04] Will:  
 Adam, did you just on episode C 31 part two?

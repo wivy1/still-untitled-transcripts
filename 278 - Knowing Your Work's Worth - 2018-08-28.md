@@ -404,13 +404,13 @@ Mm-hmm.
 Bow before me.
 
 [00:10:11] Bill:  
-I mean, I'm I like to think I'm a little more humble than that, but yeah, we I quit my day job. I worked at Microsoft, publishing video of all things, quit that in 2012. Started making props and costumes, turned that into a YouTube channel, turned that into books, and now we just moved into a new shop space, a real big kid shop space, not in my basement.
+I mean, I like to think I'm a little more humble than that, but yeah, we... I quit my day job. I worked at Microsoft, publishing video of all things, quit that in 2012. Started making props and costumes, turned that into a YouTube channel, turned that into books, and now we just moved into a new shop space, a real big kid shop space, not in my basement.
 
 [00:10:34] Adam:  
 So awesome!
 
 [00:10:35] Bill:  
-And we have my wife and I have two employees, and we're just hitting the ground running. We're we have no intention of stopping.
+And my wife and I have two employees, and we're just hitting the ground running. We have no intention of stopping.
 
 [00:10:42] Adam:  
 Wow,
