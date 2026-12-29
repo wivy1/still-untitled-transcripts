@@ -401,7 +401,7 @@ Tell us about the underwater stuff.
 Yeah, I was going to say that. Yeah, I want to say I want to hear.
 
 [00:30:17] Ariel:  
-Okay, so the coolest thing to do in McMurdo. That anyone can do. You don't have to be a scientist to do this. Is there is a thing called the ob tube, which is known as the observation tube, and the ob tube is literally a pipe that is barely the width of a human that they insert into the sea ice, and you can crawl down this pipe, and it's I don't know, I don't know, it's maybe three to four times my height or something. Look
+Okay, so the coolest thing to do in McMurdo that anyone can do (you don't have to be a scientist to do this) is there is a thing called the ob tube, which is known as the observation tube, and the ob tube is literally a pipe that is barely the width of a human that they insert into the sea ice, and you can crawl down this pipe, and it's I don't know, I don't know, it's maybe three to four times my height or something. Look
 
 [00:30:43] Will:  
 Tall enough to be a scary ladder.
