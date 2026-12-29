@@ -866,10 +866,10 @@ It's
 days and days.
 
 [00:21:09] Will:  
-Like if you went out with trucks for two weeks and we're dredging some field in Iceland or something. And then you didn't find the meteorite. It's not a great episode of TV. No, I'm not an expert here.
+Like if you went out with trucks for two weeks and we're dredging some field in Iceland or something. And then you didn't find the meteorite. It's not a great episode of TV, Adam. No, I'm not an expert here.
 
 [00:21:18] Norm:  
-Didn’t you call in the PA with the eBay box? Yeah. Look, we found this. Oh, this one. Perfect. We found
+Then you call in the PA with the eBay box. Yeah. Look, we found this. Oh, this one. Perfect. We found
 
 [00:21:23] Will:  
 the eBay
