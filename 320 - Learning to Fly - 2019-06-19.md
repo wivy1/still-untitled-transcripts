@@ -1447,16 +1447,16 @@ Yeah, you did there's there's there's one sense when you first meet her she's no
 [00:39:34] Adam:  
 and they give her some really interesting things right she's a paint she's a shitbird but she's a painter and she's an excellent painter
 
-[00:39:34] Will:  
-yeah
+[00:39:40] Will:  
+Yeah.
 
-[00:39:34] Adam:  
-she's a wonderful artist
+[00:39:40] Adam:  
+She's a wonderful artist.
 
-[00:39:34] Will:  
-yeah.
+[00:39:41] Will:  
+Yeah.
 
-[00:39:34] Adam:  
+[00:39:42] Adam:  
 Right, like that. That's a lovely thing to do - to give a character that level of complexity.
 
 [00:39:47] Will:  

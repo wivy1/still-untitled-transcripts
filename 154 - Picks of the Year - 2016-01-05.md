@@ -203,10 +203,10 @@ Hold on.
 Well, I had a really fun time over there. It’s really got a fun shop.
 
 [00:05:52] Will:  
-It's like a playground. Isn't that the best shop you've ever seen? It
+It's like a playground. Isn't that the best shop you've ever seen?
 
 [00:05:54] Adam:  
-Is a great shop.
+It is a great shop.
 
 [00:05:55] Will:  
 Turns out, super villains always have good shops.

@@ -163,10 +163,10 @@ Like she gets the timing and she gets the pace of the whole thing, and it's good
 [00:02:52] Adam:  
 She's smart. She's empathetic. She's really funny. She's got that timing knowledge honed by decades. Decades on the road.
 
-[00:02:52] Will:  
+[00:02:59] Will:  
 Yep,
 
-[00:02:52] Adam:  
+[00:02:59] Adam:  
 Yeah, she. I really liked the weird crowd work that she did. I thought getting the pizza for everybody in the aisle and like Brad Pitt chowing down on pizza. Her joke to Liza Minnelli, she said, " There's a Liza Minnelli impersonator here tonight who's amazing." That got a laugh, and then she said, " Seriously, excellent work, sir."
 
 [00:03:21] Norm:  

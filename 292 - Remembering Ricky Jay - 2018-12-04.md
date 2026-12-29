@@ -325,7 +325,7 @@ They've said I think Lee Child said he's they're done with Tom Cruise, and that 
 [00:08:26] Adam:  
 Tom Cruise was absurd from a height standpoint, but I think the first Jack Reacher movie is a terrific movie, and I defend it heartily. It's a super enjoyable action movie.
 
-[00:08:26] Norm:  
+[00:08:35] Norm:  
 I believe it was a Chris McQuarrie's first directorial debut.
 
 [00:08:38] Adam:  

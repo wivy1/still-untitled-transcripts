@@ -394,10 +394,10 @@ Yeah, that was a huge hit on Kazaa.
 [00:06:48] Adam:  
 Who knew? What was I saying? Oh, wait. Ministry of Silly Walks. John Cleese. I will tell you, and I'm pretty sure I'm right about this. I have not watched a single one of the Pierce Brosnan Bond films.
 
-[00:06:48] Will:  
+[00:06:58] Will:  
 What?
 
-[00:06:48] Adam:  
+[00:06:59] Adam:  
 All the way through? I've seen many parts of them, but I haven't sat through a single one.
 
 [00:07:03] Norm:  

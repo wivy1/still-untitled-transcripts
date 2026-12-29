@@ -1492,7 +1492,7 @@ And something I learned from going to Comic Con with you, Norm, is that people w
 [00:34:04] Adam:  
 Yeah.
 
-[00:34:04] Will:  
+[00:34:19] Will:  
 Because they spent a lot of time on this and they practice the poses and they get good at it.
 
 [00:34:22] Adam:  
