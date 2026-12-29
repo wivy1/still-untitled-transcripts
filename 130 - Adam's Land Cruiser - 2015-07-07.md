@@ -491,7 +491,7 @@ They're cruising through the universe that's it's really good world building the
 A to - beautiful world building I give it that that the script was bizarre and weird but the world building was amazing
 
 [00:10:25] Will:  
-I feel I watched the movie and I felt at the end of it I was like man I feel like if there were a couple more establishing shots for that whole B story the whole what's happening in space story
+I feel - I watched the movie and I felt, at the end of it, I was like, man, I feel like if there were a couple more establishing shots for that whole B story, the whole what's happening in space story
 
 [00:10:34] Norm:  
 Yeah

@@ -323,10 +323,10 @@ Nice,
 But he's yeah, I love him because he starts off as a character and he has like these wildly just like offbeat comedic moments. You know when Rebecca sees him, goes to his house at the end and he grows his like his bass playing beard or whatever it is. The trump- he plays the instrument, but yeah. But when they form that, the
 
 [00:23:10] Adam:  
-The diamond dogs,
+The Diamond Dogs,
 
 [00:23:11] Norm:  
-The diamond dogs, yes, yeah, yeah.
+The Diamond Dogs, yes, yeah, yeah.
 
 [00:23:14] Adam:  
 So that there's this early on in the show, you get to witness this beautiful dynamic between Lasso and Coach Beard. And Coach Beard is a man of almost no words. Right, he nods. There's like eye, like eye stuff. Very rarely says things, and you get to witness actually, and as the show progresses, you get to witness more conversations between Lasso and Beard, and you always feel privileged to hear Beard say anything. Ah. But the way that those two talk becomes expanded when they realize that Higgins and Nate are also both really psycho educated, and they form this little cadre called the Diamond Dogs, and they're there solving emotional problems. Which is, I swear to God, when Roy Kent goes to them with his issues with Keeley, and they like unpack it, that is one of the again I'm going to use this phrase. That is one of the more psycho educated sequences I've ever seen in television. And Roy Kent is like, I can't control my emotions, and Ted goes, Well, by all means, you should let them control you.

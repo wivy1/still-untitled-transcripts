@@ -788,13 +788,13 @@ Yeah. So that paint job was designed by my friend Brian Gernand, and Brian ran t
 It’s beautiful.
 
 [00:19:20] Adam:  
-I was on site when they like wheeled that out of the booth, and it was like, dude, that is magnificent. It's one of my favorite paint jobs I've ever seen.
+I was on site when they like wheeled that out of the booth, and it was like, "Dude, that is magnificent." It's one of my favorite paint jobs I've ever seen.
 
 [00:19:27] Frank:  
 Well, I was.
 
 [00:19:28] Adam:  
-It doesn't look possible, right? Like when you think about painting, you're like, I wouldn't have thought that one could do that.
+It doesn't look possible, right? Like when you think about painting, you're like, "I wouldn't have thought that one could do that."
 
 [00:19:33] Will:  
 I just assumed those were CG.

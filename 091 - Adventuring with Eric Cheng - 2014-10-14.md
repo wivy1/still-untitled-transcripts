@@ -1091,7 +1091,7 @@ Yeah, actually, that would have been great. I was just taking pictures, to be ho
 Right, right, right.
 
 [00:26:42] Eric Cheng:  
-And so if you look at the video, the behind the scenes, I looked terrible. Like I just looked so tired because that was excuse me, that was like the next morning.
+And so if you look at the video, the behind the scenes, I looked terrible. Like I just looked so tired because that was - excuse me - that was like the next morning.
 
 [00:26:50] Adam:  
 Yeah.

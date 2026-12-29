@@ -671,7 +671,7 @@ When we went to Weta now two years ago, he showed us he was just a guy in their 
 Whoa!
 
 [00:29:53] Norm:  
-And he built this. It was a maybe like a like four feet by four feet maze with pieces that interlock, and it's for tabletop gaming.
+And he built this... It was a maybe like a, like four feet by four feet maze with pieces that interlock, and it's for tabletop gaming.
 
 [00:30:03] Kayte Sabicer:  
 Okay,

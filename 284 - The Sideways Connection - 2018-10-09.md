@@ -455,10 +455,10 @@ For me it was I missed the panel but it was Jodie Whittaker coming out about Doc
 Attack the Block
 
 [00:26:35] Kishore:  
-oh I can't even start talking about Attack the Block I love that movie so much she was great
+Oh, I can't even start talking about Attack the Block. I love that movie so much. She was great.
 
 [00:26:42] Adam:  
-Was she
+Was she?
 
 [00:26:42] Kishore:  
 Really wonderful debut as a doctor. Very different. Like everyone expects a little quirkiness with the doctor, and like she has her quirks as a doctor, but played it in a way that I think going to totally set a different tone for the character. Loved it.

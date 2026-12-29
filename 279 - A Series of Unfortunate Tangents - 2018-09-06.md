@@ -1496,7 +1496,7 @@ Oh my goodness.
 List of desert island discs episodes. And then yeah, it's very good. It's a list of lists.
 
 [00:34:58] Adam:  
-Did you see that wonderful film? Speaking of. Lists that wonderful short film that made the rounds last week of the film curator from the Museum of Modern Art in New York comparing kung fu films to Wuxia films.
+Did you see that wonderful film, speaking of lists? That wonderful short film that made the rounds last week of the film curator from the Museum of Modern Art in New York comparing kung fu films to Wuxia films.
 
 [00:35:11] Norm:  
 Oh, I've not seen that.

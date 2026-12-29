@@ -962,7 +962,7 @@ You could get kits that were Back to the Future and Portal and Star Wars and I t
 Oh neat!
 
 [00:31:45] Will:  
-So you could have Luke and the Spider Man all in the same.
+So you could have Luke and the Spider-Man all in the same...
 
 [00:31:49] Adam:  
 I dig it.

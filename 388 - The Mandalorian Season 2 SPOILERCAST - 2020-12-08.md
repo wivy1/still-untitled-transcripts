@@ -680,7 +680,7 @@ Here's the thing that I get really excited about watching this show is that I fe
 He makes friends with everyone. There were ongoing jokes on Twitter. You know, this is a show about a single dad freelancer who just goes around the galaxy making best friends. Right? I'm gonna fight you. Now you're my best friend, the Marshal.
 
 [00:42:12] Adam:  
-That was me just before Mythbusters started.
+That was me just before MythBusters started.
 
 [00:42:16] Joey:  
 It's true. There's, as I say, there's two shows that because of this format, it's making me think of there's two shows that I really like that I recommend if you do enjoy the style and format of this show to check out. And one is probably Firefly. You guys have both seen Firefly, I'm assuming, but it's similar in terms of your main overarching plot kind of happens the beginning of the season, end of the season, and then everything in between are sort of little adventures, little bottle episodes that just like you said help you understand the characters when you get to those main plot heavy episodes. There's very little dialogue that needs to happen, exposition that needs to happen to show what the characters are doing and why. And that and Cowboy Bebop is a very similar, yeah, anime that that is almost identical to that in the format and how it works with the plots on that are bookending the show and then kind of a small crew going on all these different adventures.
