@@ -32,7 +32,7 @@ What the heck is a Zojirushi?
 That is a Zojirushi.
 
 [00:01:01] Adam:  
-Oh, that's Tom Sachs loves those, too.
+Oh, that's... Tom Sachs loves those, too.
 
 [00:01:03] Will:  
 It's a thermal mug.

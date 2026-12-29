@@ -530,7 +530,7 @@ So for me, the composite shots made it feel more like a real place to me than th
 Quality to it,
 
 [00:16:49] Will:  
-Yeah. It was it felt more like the what I was expecting, I guess.
+Yeah. It was - it felt more like the - what I was expecting, I guess.
 
 [00:16:52] Adam:  
 Well, so and this actually segues nicely to what I think of as a key thing about film influence is that you can never predict what your deal breakers are going to be.

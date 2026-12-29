@@ -608,10 +608,10 @@ For a world that for a movie that had so much world building, as much as the fir
 That's true. Yeah. And it wasn't to save the world, although maybe it was. I don't know. We'll see.
 
 [00:18:02] Adam:  
-I mean, yeah. Look, I've now seen it three times. My ultimate, my first take upon seeing it three times is, oh my god, see it in Dolby, not an IMAX, if you have a choice. Did
+I mean, yeah. Look, I've now seen it three times. My ultimate, my first take upon seeing it three times is, oh my god, see it in Dolby, not an IMAX, if you have a choice.
 
 [00:18:15] Will:  
-You see an IMAX in the fake IMAX at Lincoln Center, or no?
+Did you see an IMAX in the fake IMAX at Lincoln Center, or no?
 
 [00:18:17] Adam:  
 I saw it in IMAX at the AMC 25 in Times Square.

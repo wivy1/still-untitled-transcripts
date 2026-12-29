@@ -32,10 +32,10 @@ Very excited that you're in town, Melissa. It's good to see you again.
 Always happy to drop by if I can.
 
 [00:00:43] Adam:  
-And Kayte, we I haven't seen much of you since we finished the Blade Runner blimp.
+And Kayte, I haven't seen much of you since we finished the Blade Runner blimp.
 
 [00:00:48] Kayte:  
-Yeah, I've been hibernating. Basically.
+Yeah, I've been hibernating, basically.
 
 [00:00:50] Adam:  
 Is it time maybe to bring you in to start painting Cain?

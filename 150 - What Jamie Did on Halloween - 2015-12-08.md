@@ -854,7 +854,7 @@ That was amazing. Being in Africa was the only time I've been was astounding and
 Yeah, film set or production,
 
 [00:19:59] Adam:  
-I mean, it'd be hard to pass up just wanting to visit the Millennium Falcon on the original set of Star Wars. And it's The Shining is an interesting one, but I might find myself more interested in visiting the set of 2001 simply because of this. I don't know.. That was the first thing that came to my mind.
+I mean, it'd be hard to pass up just wanting to visit the Millennium Falcon on the original set of Star Wars. And it's The Shining is an interesting one, but I might find myself more interested in visiting the set of 2001 simply because of this. I don't know. That was the first thing that came to my mind.
 
 [00:20:18] Will:  
 I figured it would be a Kubrick, but I wasn't sure which one.
@@ -1088,7 +1088,7 @@ Speaking speaking of Make, and this is a side, I apologize, but I was at a Make 
 Oh, really?
 
 [00:29:29] Will:  
-From people that we have covered on the past, Norm. I know you talked to Zach from Inventables. About the Carvey, which is a desktop router, a desktop CNC router, yeah, milling machine that looks rad. But I also saw, I also met Brook from Printrbot. Oh, we've covered his 3D printers in the past. He they make the Printrbot Metal Simple, which is a 530 printer kit, 3D printer kit that's a great way to learn about 3D printers if you want to get into that and start making stuff. You can tune it to make some incredible things. Jeremy and I both had pretty good success with it. But he has a variable size router that you can basically CNC router that rides on top of a piece of four by eight plywood. It has rails you can extend it in and out.
+From people that we have covered on the past, Norm. I know you talked to Zach from Inventables about the Carvey, which is a desktop router, a desktop CNC router, yeah, milling machine that looks rad. But I also saw, I also met Brook from Printrbot. Oh, we've covered his 3D printers in the past. He they make the Printrbot Metal Simple, which is a 530 printer kit, 3D printer kit that's a great way to learn about 3D printers if you want to get into that and start making stuff. You can tune it to make some incredible things. Jeremy and I both had pretty good success with it. But he has a variable size router that you can basically CNC router that rides on top of a piece of four by eight plywood. It has rails you can extend it in and out.
 
 [00:30:14] Unknown speaker:  
 Oh my gosh.

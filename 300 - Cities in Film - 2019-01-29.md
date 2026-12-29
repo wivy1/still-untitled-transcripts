@@ -53,7 +53,7 @@ Wow. You were in Baltimore previously.
 Yeah, I've been in Baltimore for about 12 years, so this was it was almost like home, and this was a big move. So,
 
 [00:00:44] Norm:  
-What was the what made you want to move to San Francisco?
+What was the... What made you want to move to San Francisco?
 
 [00:00:47] Jen:  
 Well, I had a really great opportunity to work with this gentleman here on a number of different projects, and yeah, the timing was just right. And I've been coming out for you know projects over the past several years, and this seemed like a good time to finally commit and be in San Francisco. So

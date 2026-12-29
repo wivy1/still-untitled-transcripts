@@ -1178,7 +1178,7 @@ I mean Chewbacca even got his medal of Yavin finally.
 I cried at that. I had legit tears when Chewbacca got the medal. I was like, this is the shittiest fan servicey thing ever, and I'm like, yes, he got the medal.
 
 [00:27:59] Norm:  
-Wedge Antilles. Popped in at the end.
+Wedge Antilles popped in at the end.
 
 [00:28:01] Will:  
 Where was he? I didn't see him.

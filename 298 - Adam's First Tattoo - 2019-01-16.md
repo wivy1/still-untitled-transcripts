@@ -887,7 +887,7 @@ Yeah, lots lots going on.
 Lots going on. Will, I hope you listen to this podcast and regret not being here. But we'll do
 
 [00:30:21] Adam:  
-We'll do a spoiler cast with you, Will, and I will watch Spider Verse again before then.
+We'll do a spoiler cast with you, Will, and I will watch Spider-Verse again before then.
 
 [00:30:25] Norm:  
 Yeah, awesome. Thank you out there. We'll see you next time. Thanks for listening this week. We'll see you next week.

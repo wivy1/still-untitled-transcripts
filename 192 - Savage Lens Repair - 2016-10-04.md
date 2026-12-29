@@ -182,7 +182,7 @@ So I gave him his first line, and then he was home free. Like you give him a mar
 That always helps when you're in that situation.
 
 [00:05:53] Norm:  
-It’s How brains work? Yeah, it's just like you have these words, these verbal tics, whatever you want to call them, to help you get to your thought. Everyone performs differently on camera or in conversation, and it's not a bad thing to go and review yourself on camera. I think and think about how you say words. I think just like how when you're talking with someone. You mimic, right?
+It’s How brains work? Yeah, it's just like you have these words, these verbal tics, whatever you want to call them, to help you get to your thought. Everyone performs differently on camera or in conversation, and it's not a bad thing to go and review yourself on camera. I think and think about how you say words. I think just like how when you're talking with someone, you mimic, right?
 
 [00:06:14] Will:  
 You pick up their accent, you pick up their cadence,

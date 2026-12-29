@@ -254,7 +254,7 @@ Migs Mayfeld.
 Yeah, there you go.
 
 [00:12:03] Adam:  
-That that is such a. I swear, I feel like they almost must have picked that up from Hammett or Chandler or some Pulp Fiction type because it feels like such a. Mid century, I talked to Migs Mayfeld down at Toots Shor's.
+That is such a. I swear, I feel like they almost must have picked that up from Hammett or Chandler or some Pulp Fiction type because it feels like such a mid-century "I talked to Migs Mayfeld down at Toots Shor's."
 
 [00:12:16] Joey:  
 Yeah, mid century L.A. detective,

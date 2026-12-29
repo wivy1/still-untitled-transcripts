@@ -104,7 +104,7 @@ Bryant Gumbel would be there.
 So how many products are premiered at CES, like this year? Is there a number? Does someone compile?
 
 [00:02:01] Norm:  
-I don't think there is a number. The numbers they only released were there are 150,000 people there. At CES every day.
+I don't think there is a number. The numbers they only released were there are 150,000 people there at CES every day.
 
 [00:02:07] Will:  
 That's a little low.

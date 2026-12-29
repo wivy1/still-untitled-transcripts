@@ -824,7 +824,7 @@ The guy that makes it is a friend of Frank Ippolito.
 Oh, Immortal Mask made it.
 
 [00:28:55] Adam:  
-Like everybody. Is a friend of Frank Ippolito’s.
+Like, everybody is a friend of Frank Ippolito’s.
 
 [00:28:57] Will:  
 Yeah, of course. This is when you're walking around Comic Con with Frank, then it's just like yeah.

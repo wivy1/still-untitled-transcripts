@@ -1043,7 +1043,7 @@ Yeah,
 It's real high.
 
 [00:25:47] Adam:  
-I just watched Fabulous Baker Boys. about a year ago.
+I just watched Fabulous Baker Boys about a year ago.
 
 [00:25:48] Will:  
 How is that

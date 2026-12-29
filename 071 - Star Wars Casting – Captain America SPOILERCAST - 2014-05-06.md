@@ -1049,7 +1049,7 @@ Right?
 Kind of remind people of that character.
 
 [00:26:14] Will:  
-It Was a very not heavy handed way.
+It was a very not heavy handed way.
 
 [00:26:14] Adam:  
 Yeah, yeah, I love that sort of effortless exposition. It doesn’t feel like it’s being pounded into your head.

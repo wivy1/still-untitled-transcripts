@@ -521,7 +521,7 @@ Oh, I'm totally going to go.
 Okay,
 
 [00:19:43] Adam:  
-I'm going on opening day. Why? That's why I'm wearing my cap cap gloves for this podcast.
+I'm going on opening day. Why? That's why I'm wearing my Cap gloves for this podcast.
 
 [00:19:50] Adam:  
 I'm already excited. I'm dying to go.

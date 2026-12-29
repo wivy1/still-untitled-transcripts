@@ -500,7 +500,7 @@ So
 Academy Award winner for that movie.
 
 [00:10:21] Adam:  
-And here's the meeting where someone was like, " Yes, we got the rights to Wings of Desire. The angel will be played by Nicolas Cage. Now, let's get to the girl. In the German film, she's a circus performer. What if in the American version she's a famous brain surgeon played by Meg Ryan?
+And here's the meeting where someone was like, "Yes, we got the rights to Wings of Desire. The angel will be played by Nicolas Cage. Now, let's get to the girl. In the German film, she's a circus performer. What if in the American version she's a famous brain surgeon played by Meg Ryan?"
 
 [00:10:41] Will:  
 Wow, really?

@@ -38,7 +38,7 @@ Is that what you do?
 Yes.
 
 [00:00:53] Adam:  
-Someone paid me the high compliment, right after my audiobook came out, of saying, I'm enjoying this so much, I've slowed you down to one.
+Someone paid me the high compliment, right after my audiobook came out, of saying, "I'm enjoying this so much, I've slowed you down to one."
 
 [00:00:53] Norm:  
 Wow,

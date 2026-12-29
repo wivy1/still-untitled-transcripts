@@ -59,7 +59,7 @@ He went far east. Maybe a little too far, but anyway, Adam will be back next wee
 Hi.
 
 [00:01:12] Norm:  
-Of tested and of our other podcasts, this is only a test.
+Of Tested and of our other podcasts, This Is Only a Test.
 
 [00:01:16] Will:  
 The one and only Jerome Williams.

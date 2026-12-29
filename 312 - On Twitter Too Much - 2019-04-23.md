@@ -41,7 +41,7 @@ You have to get photographed, and I was there with American Gods, and normally i
 Sorry,
 
 [00:00:58] Michael Green:  
-Simply no. It's mostly for them. I just come on, they're better people. Like. And we were on a very long line together, but then we started the words " Blade Runner" were uttered, and we had something to talk about.
+Simply no. It's mostly for them. I just come on, they're better people. Like. And we were on a very long line together, but then we started... the words "Blade Runner" were uttered, and we had something to talk about.
 
 [00:01:10] Adam:  
 You introduced yourself to me, and I know Neil Gaiman very well. So it was like it was a really that was actually a really fun line.

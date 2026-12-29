@@ -539,7 +539,7 @@ Yes.
 Two teasers in one episode.
 
 [00:12:05] Adam:  
-Speaking of teasing and to be continued, can we talk about some shows that are currently airing on a weekly basis that I'm loving,
+Speaking of teasing and to be continued, can we talk about some shows that are currently airing on a weekly basis that I'm loving?
 
 [00:12:11] Will:  
 Like The Watchmen?

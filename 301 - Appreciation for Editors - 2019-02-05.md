@@ -56,7 +56,7 @@ Yeah, it's a great time to go there.
 Oh man, it was brutal. I was loading some of Chico MacMurtrie's sculptures into the Art Institute there back in probably '92, '93.
 
 [00:01:13] Will:  
-Was it like? Did was it? Let me ask. I have some new perspective on cold. That I gained this weekend.
+Was it like? Did was it? Let me ask. I have some new perspective on cold that I gained this weekend.
 
 [00:01:18] Adam:  
 This was not nearly as when I went. It was not nearly as cold as it is this week. Okay, not at all.

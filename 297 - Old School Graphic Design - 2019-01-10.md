@@ -1019,7 +1019,7 @@ When he gets out of the car, walks over and just stands there, puts the hat on. 
 Yeah, and Herzog is a wonderfully scary, awful villain.
 
 [00:30:50] Will:  
-Yeah. So and the thing. So I went back and watched. Watched Fallout a few weeks ago again, second time, and I wanted to see kind of this path because Chris McQuarrie is started as working with Chris Nolan, right?
+Yeah. So and the thing. So I went back and watched Fallout a few weeks ago again, second time, and I wanted to see kind of this path because Chris McQuarrie is started as working with Chris Nolan, right?
 
 [00:31:03] Norm:  
 Chris McQuarrie wrote script for Usual Suspects.

@@ -503,7 +503,7 @@ A gentle con if there ever was one.
 And then I think I did Maker Faire after that, Monsterpalooza after that, then San Diego Comic Con was a big shock, and then I even got to go to New York Comic Con as well. So I got to Go all over the place and really get immersed in it. And being there with you guys was a great introduction. I mean, there's no better way.
 
 [00:24:08] Adam:  
-No, it feels like our family, and each one feels like different aspects of our family. And we have relationships with the folks behind the scenes and in front of the cameras. It's it's. I've been going to cons now for 11 or 12 years, and in the last couple, it has started to feel just like family reunions at each one.
+No, it feels like our family, and each one feels like different aspects of our family. And we have relationships with the folks behind the scenes and in front of the cameras. It's... I've been going to cons now for 11 or 12 years, and in the last couple, it has started to feel just like family reunions at each one.
 
 [00:24:29] Norm:  
 Yeah, it doesn't even matter that you're not at the panels. You're not seeing all the things on the floor that you want to see, as long as you see the people.

@@ -380,7 +380,7 @@ I will watch that.
 That's yes.
 
 [00:07:52] Adam:  
-I want to watch it again immediately. If You had it on your laptop. I’d watch it with you now.
+I want to watch it again immediately. If you had it on your laptop, I’d watch it with you now.
 
 [00:07:54] Norm:  
 Oh wow,

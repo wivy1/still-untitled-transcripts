@@ -713,7 +713,7 @@ Why would I have friends who are not that?
 It happens. Sometimes it's hard to pay attention and remember. And you reach, you get in that situation where it's like two weeks before Christmas, you are like, man, he totally said something in August that he that I thought, oh man, that would be great, but then I can't remember why I have these fish. Right. And here we are.
 
 [00:12:58] Norm:  
-The other thing that I do is I don't buy Blu rays anymore. I download the digital, the I get the digital copy.
+The other thing that I do is I don't buy Blu rays anymore. I download the digital - I get the digital copy.
 
 [00:12:58] Adam:  
 Yeah.

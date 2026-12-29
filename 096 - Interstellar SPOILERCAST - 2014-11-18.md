@@ -158,7 +158,7 @@ And Inception,
 Yeah. Yes. And very peculiar. This is the first Chris Nolan movie not a long time without his cinematographer Wally Pfister, who did Transcendence? And I think they should get back together and put each other back in line.
 
 [00:02:36] Adam:  
-I actually I thought this film was beautiful to look at. I really thought it was gorgeous, specifically the space stuff.
+I actually thought this film was beautiful to look at. I really thought it was gorgeous, specifically the space stuff.
 
 [00:02:46] Will:  
 I yes, I

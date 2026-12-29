@@ -80,7 +80,7 @@ Probably.
 Yeah.
 
 [00:01:09] Adam:  
-And I was like, dude, there's just. I said it's a great idea. Actually, I didn't poo-poo the idea. I said the idea is brilliant. But in order to make that happen, you're gonna have to live, eat, sleep, and breathe this for like half a decade to make it happen. It's so much infrastructure to make that work.
+And I was like, dude, there's just - I said it's a great idea. Actually, I didn't poo-poo the idea. I said the idea is brilliant. But in order to make that happen, you're gonna have to live, eat, sleep, and breathe this for like half a decade to make it happen. It's so much infrastructure to make that work.
 
 [00:01:25] Will:  
 At the time, by the time you finish, it would be like that road, the road that goes all the way across the length of Mexico, where they start and then they finish and then they just go back again and start again because it's -

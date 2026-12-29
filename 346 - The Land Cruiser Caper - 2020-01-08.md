@@ -1031,7 +1031,7 @@ Ooh.
 Let's talk about Little Women.
 
 [00:24:05] Will:  
-Have you seen Little Women? Little Women before? Is this your first Little Women?
+Have you seen Little Women before? Is this your first Little Women?
 
 [00:24:08] Norm:  
 No, I've seen Little Women before.

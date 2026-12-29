@@ -512,7 +512,7 @@ Oh, graduate degrees. The same advice kind of applies.
 Yeah, I think so.
 
 [00:19:11] Will:  
-Look at your arts and architecture and design stuff. The question is, I don't know if he'll, if you don't have the right undergraduate degree or experience, you'll be able to get into those programs.
+Look at your arts and architecture and design stuff. The question is, I don't know if he'll - if you don't have the right undergraduate degree or experience, you'll be able to get into those programs.
 
 [00:19:20] Norm:  
 There are a lot of graduate degrees now which are interdisciplinary by design.
@@ -524,7 +524,7 @@ There are. I know that Art Center has a bunch.
 NYU.
 
 [00:19:23] Adam:  
-Absolutely, and some of these colleges, some of the lesser expensive colleges are incredibly hard to get into. Cooper Union is free and one of the most difficult colleges to get into. But it's really worth applying to those programs. One because of the cost savings, but two because hopefully at the graduate level, you've already built a body of work that is real and competitive, and there's no reason not to make an attempt to get into those programs.
+Absolutely, and some of these colleges, some of the lesser expensive colleges are incredibly hard to get into. Cooper Union is free and one of the most difficult colleges to get into. But it's really worth applying to those programs, one, because of the cost savings, but two, because hopefully at the graduate level, you've already built a body of work that is real and competitive, and there's no reason not to make an attempt to get into those programs.
 
 [00:19:54] Will:  
 Excellent, and then. The other thing is that there's also there's a ton of other free resources that if you aren't going to spend money and you don't then you don't have the requirement for money. You can audit tons of classes at MIT and Carnegie Mellon and stuff like that. They're all available for you.

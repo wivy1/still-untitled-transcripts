@@ -785,7 +785,7 @@ Turns out I have time.
 If you,
 
 [00:21:24] Adam:  
-It's going to be playing in January here at the. Alamo.
+It's going to be playing in January here at the Alamo.
 
 [00:21:27] Will:  
 I want to. I'm going to go. I'm. I'm down to see it twice. I want to go see the full.

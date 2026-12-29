@@ -47,7 +47,7 @@ Yeah.
 Ah. Wow. What's in Golden, Colorado? If you can say
 
 [00:01:00] Adam:  
-In Golden, Colorado is one of the. Is a very prestigious, lovely engineering school called the Colorado School of Mines. We talked about them.
+In Golden, Colorado is one of the... is a very prestigious, lovely engineering school called the Colorado School of Mines. We talked about them.
 
 [00:01:10] Norm:  
 Yes, yes,
