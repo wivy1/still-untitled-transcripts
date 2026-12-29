@@ -406,7 +406,7 @@ Which was enough to do it.
 [00:13:31] Adam:  
 Well, it actually turns -
 
-[00:13:31] Will:  
+[00:13:52] Will:  
 Sorry, go ahead.
 
 [00:13:53] Norm:  
