@@ -590,7 +590,7 @@ Not only pace, but shot.
 Yeah,
 
 [00:18:13] Adam:  
-Right. So there's tons, and that's the thing I love. Second episode even goes, leans heavier into that, where shots feel very cinematically like Kurosawa shots from samurai films, which are also borrowing heavily from the film iconography of John Ford and the early Western makers.
+Right. So there's tons, and that's the thing I love. Second episode even leans heavier into that, where shots feel very cinematically like Kurosawa shots from samurai films, which are also borrowing heavily from the film iconography of John Ford and the early Western makers.
 
 [00:18:29] Will:  
 It's all.

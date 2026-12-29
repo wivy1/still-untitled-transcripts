@@ -1109,7 +1109,7 @@ Oh, I am mixing up my.
 I think the stunt choreographers -
 
 [00:28:47] Adam:  
-I am mixing up the foreign films. I am mixing up other countries' films that the US has ripped off for their brand.
+I am mixing up the foreign films. I am mixing up other countries' films that the US has ripped off for their brands.
 
 [00:28:53] Norm:  
 And I don't want to say ripped off, but I do think that the choreographers do admire the work that you know.

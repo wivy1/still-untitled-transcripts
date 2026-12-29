@@ -800,13 +800,13 @@ Yeah, a lot of people. Yeah, and hopped up on Red Bull and
 One big conference.
 
 [00:21:19] Adam:  
-Right, right, right. It was a very intense crowd to perform for, and of course, you're performing for two crowds. You're performing for the crowd that's in front of you, and you know that you're recording this because you know you want people to see it. So there are times that you - like when I'm out on the touring show, one of my favorite things that I've gotten to really understand is that relationship that the performer can have with the audience. It's not just I hope they like me. It's way much more of an interaction between the performer and the audience, and what they expect, and how you can play with those expectations, how you can subvert them, how you can redirect them, how you can lose them. I'm we were down south in some football college, and I made a joke about oh, is this the one with the pointy ball? And the whole crowd was like oh,
+Right, right, right. It was a very intense crowd to perform for, and of course, you're performing for two crowds. You're performing for the crowd that's in front of you, and you know that you're recording this because you know you want people to see it. So there are times that you - like when I'm out on the touring show, one of my favorite things that I've gotten to really understand is that relationship that the performer can have with the audience. It's not just I hope they like me. It's way much more of an interaction between the performer and the audience, and what they expect, and how you can play with those expectations, how you can subvert them, how you can redirect them, how you can lose them. I'm we were down south in some football college, and I made a joke about, "Oh, is this the one with the pointy ball?" And the whole crowd was like, "Oh!"
 
 [00:22:03] Will:  
 No, no, no, no, no.
 
 [00:22:06] Adam:  
-And then I turned around and I said, calm down. It was a joke, and they all like oh. It's like you can that that relationship with the audience is a very interesting one, and stand up comedians really. That's the thing that I'm most fascinated by. What stand up comedians do is have that deep interaction with the audience in a way that most people find absolutely terrifying. But it's like a comedian sits up there and puts his head in the lion's mouth every night.
+And then I turned around and I said, "Calm down. It was a joke," and they all like oh. It's like you can that that relationship with the audience is a very interesting one, and stand up comedians really. That's the thing that I'm most fascinated by. What stand up comedians do is have that deep interaction with the audience in a way that most people find absolutely terrifying. But it's like a comedian sits up there and puts his head in the lion's mouth every night.
 
 [00:22:30] Will:  
 Well, sounds good. Lion's mouth head. Why would you not want to do that?

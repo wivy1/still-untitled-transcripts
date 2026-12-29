@@ -332,7 +332,7 @@ Yes, this is when you first meet Juliet. Yes. And then we watched the finale tog
 I like it. I like it now.
 
 [00:07:48] Adam:  
-I did too. Here's the thing about the finale: it doesn't explain huge chunks of what happened on Lost. But that was never.
+I did too. Here's the thing about the finale: it doesn't explain huge chunks of what happened on Lost. But that was never -
 
 [00:07:56] Will:  
 They didn't know. No,

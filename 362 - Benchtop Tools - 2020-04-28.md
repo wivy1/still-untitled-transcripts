@@ -98,7 +98,7 @@ Yeah.
 Because it's just arriving, just so good. We actually have. Go ahead.
 
 [00:04:02] Will:  
-Oh, I was going to say on Saturday I actually made pizza. I made dough and everything. So I got up in the morning. I was like, I want to do pizza, and like the delivery experience wasn't great the last time. So I dug out. I usually like when I have a day when I'm not going to leave it overnight to proof. I do. There's a James Beard quick dough recipe that's like two hours, and it uses some olive oil and some stuff you're not supposed to put in pizza dough. But I had enough time to do their long recipe, which I'd never done before, and it's very similar to the Roberta's. It's just flour and yeast and salt,
+Oh, I was going to say on Saturday I actually made pizza. I made dough and everything. So I got up in the morning. I was like, "I want to do pizza," and like the delivery experience wasn't great the last time. So I dug out - I usually like when I have a day when I'm not going to leave it overnight to proof, I do - There's a James Beard quick dough recipe that's like two hours, and it uses some olive oil and some stuff you're not supposed to put in pizza dough. But I had enough time to do their long recipe, which I'd never done before, and it's very similar to the Roberta's. It's just flour and yeast and salt,
 
 [00:04:31] Adam:  
 Yeah,

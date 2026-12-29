@@ -1064,7 +1064,7 @@ Exactly.
 So yeah, I guess that's
 
 [00:30:30] Adam:  
-This is. I think in the end that comments on the web are going to be something that in like 10 years will be like well. Can you imagine? Remember what it used to be like. Like there will be a way in which this thing it doesn't get settled, but at least it gets understood, and perhaps the right solutions become more universal.
+This is - I think in the end that comments on the web are going to be something that in like 10 years will be like, "Well, can you imagine? Remember what it used to be like?" Like there will be a way in which this thing it doesn't get settled, but at least it gets understood, and perhaps the right solutions become more universal.
 
 [00:30:50] Will:  
 Well, and just to be clear, if you want to go and have a horrible conversation with awful people, there will always be places to do that. Like that is, yes, that is a thing.

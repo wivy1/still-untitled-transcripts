@@ -704,13 +704,13 @@ like that was yeah yeah but it was
 so it's
 
 [00:16:00] Will:  
-it's it is a lovely lovely exercise in making. There's some single player stuff in there. Don't if you're not like the single player stuff exists to show you what you can do with the editor, basically.
+It is a lovely lovely exercise in making. There's some single player stuff in there. Don't if you're not like the single player stuff exists to show you what you can do with the editor, basically.
 
 [00:16:12] Adam:  
 Right, right.
 
 [00:16:12] Will:  
-The real meat of is is making levels and then jumping into the matchmaking thing and just just playing stuff and seeing what you like and what you don't like.
+The real meat of is is making levels and then jumping into the matchmaking thing and just playing stuff and seeing what you like and what you don't like.
 
 [00:16:20] Adam:  
 And that's awesome.

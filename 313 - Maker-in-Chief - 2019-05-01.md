@@ -770,12 +770,12 @@ Let's keep it optimistic.
 Totally keep it optimistic. What was that like to be tapped to be the advisor for making?
 
 [00:28:46] Steph:  
-I mean, I feel like I've. Peaked very early in my career, which is very sad. But no, no, no, no. But um, no, no. But I mean, it was really a once in a lifetime opportunity. I hope it's not the only opportunity, but
+I mean, I feel like I've peaked very early in my career, which is very sad. But no, no, no, no. But um, no, no. But I mean, it was really a once in a lifetime opportunity. I hope it's not the only opportunity, but
 
-[00:28:46] Adam:  
+[00:28:59] Adam:  
 I don't think it is.
 
-[00:28:46] Steph:  
+[00:29:00] Steph:  
 But it really did feel a bit like a dream that I had this opportunity to come and serve for a president that cared so deeply and continues to care very deeply about the maker movement and the maker community and the ways that you know this community of creative individuals has the potential to change education, to change and foster entrepreneurship, to solve some really big and important problems in our world. Whether we're talking about you know social justice or environmental conservation, these are all you know those those things are all priorities for President Obama, and I think he really saw and he really still believes that makers are going to really contribute to those areas and to make society better. So, I mean, for me, it was a great opportunity. I mean, it's great to work in an office where you don't even have to describe what the maker movement is. Everybody already knows what it is. I mean, I was working in the office of science and tech policy on the tech and innovation team, and
 
 [00:30:04] Adam:  

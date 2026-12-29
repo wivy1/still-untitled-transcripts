@@ -481,13 +481,13 @@ Maker and you still need to prove yourself, your craft, then they can choose to.
 [00:11:38] Adam:  
 Did you notice, by the way? Sorry to interrupt, but on the red carpet, they did a pass to Deborah Nadoolman Landis's costume exhibit.
 
-[00:11:38] Norm:  
+[00:11:45] Norm:  
 Oh, really?
 
-[00:11:38] Adam:  
+[00:11:45] Adam:  
 At the Academy? Yeah, and they went and interviewed her, and they covered the exhibit.
 
-[00:11:38] Norm:  
+[00:11:49] Norm:  
 Oh, wow!
 
 [00:11:50] Adam:  

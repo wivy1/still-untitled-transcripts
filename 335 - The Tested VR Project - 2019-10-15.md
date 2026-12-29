@@ -38,7 +38,7 @@ Yeah, exactly.
 Thanks for having me.
 
 [00:01:47] Norm:  
-People who may not know, or people actually, if you watch Tested for a long time, you've seen Eric because Eric, you're the guy that like introduced us to. A lot of cool tech.
+People who may not know, or people actually, if you watch Tested for a long time, you've seen Eric because Eric, you're the guy that like introduced us to a lot of cool tech.
 
 [00:01:59] Adam:  
 That's been our friendship since its inception. Eric brought a Lytro camera over to the MythBusters set. But at this point, like 10 years ago or more,

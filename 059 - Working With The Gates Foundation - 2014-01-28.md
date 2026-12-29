@@ -305,7 +305,7 @@ There's a monorail.
 It's one of the only functional monorails outside of Disney World in the world.
 
 [00:06:39] Adam:  
-So the building it's incredibly green. It has things like living roofs and a 1 million gallon cistern of rainwater that runs all the faucets and toilets in the place. It is.
+So the building it's incredibly green. It has things like living roofs and a 1 million gallon cistern of rainwater that runs all the faucets and toilets in the place. It is -
 
 [00:06:54] Will:  
 Do they do like electrical generation and stuff like that?

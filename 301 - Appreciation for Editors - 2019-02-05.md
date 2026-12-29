@@ -853,11 +853,11 @@ I barely remember what I ate because In the Mood for Love is so distractingly lo
 [00:31:01] Norm:  
 Yeah, I guess that makes watching films in foreign cinema and having that sense memory. It's a synesthetic experience as you're eating some delicious food.
 
-[00:31:01] Adam:  
+[00:31:09] Adam:  
 Right, right,
 
-[00:31:01] Norm:  
-You're being evoked in the back in the corner of your eye.
+[00:31:09] Norm:  
+You're being evoked in the back, in the corner of your eye.
 
 [00:31:12] Adam:  
 Having your nohito and yeah, yeah, yeah.
