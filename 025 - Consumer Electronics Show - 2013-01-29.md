@@ -254,7 +254,7 @@ So I would assume that in this vast mix of all these products, there are, there'
 Yes.
 
 [00:04:42] Adam:  
-There's things that are surprises that show up that make a big splash that you want to see, and then there's stuff that other people are not being paying attention to, but that you come across and stumble across that are really awesome.
+There's things that are surprises that show up that make a big splash that you want to see, and then there's stuff that other people are not paying attention to, but that you come across and stumble across that are really awesome.
 
 [00:04:52] Will:  
 That's the best stuff.

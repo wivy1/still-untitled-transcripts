@@ -65,7 +65,7 @@ Exactly, and then you get to you know interact with everyone and say, " Oh, I've
 Yeah,
 
 [00:04:01] Beverly:  
-But for now we have virtual things, and I for one, I’m really glad to be seeing a lot of the conventions pivoting into the virtual realm and figuring that out. And I kind of I hope that that continues well past the time when we get to go physically back to conventions, because I think there's a lot of value to bringing the virtual audience to a convention. I don't know. It's exciting. It's like a like another metamorphosis, I guess.
+But for now we have virtual things, and I for one, I’m really glad to be seeing a lot of the conventions pivoting into the virtual realm and figuring that out. And I kind of, I hope that that continues well past the time when we get to go physically back to conventions, because I think there's a lot of value to bringing the virtual audience to a convention. I don't know. It's exciting. It's like a like another metamorphosis, I guess.
 
 [00:04:30] Norm:  
 Yeah, especially for the. Well, I was gonna say, especially the folks who never get a chance to go to Dragon Con or Comic Con, just kind of see it from the outside. I know we know this is all gonna be temporary, but like all these lessons learned can definitely be beneficial to the wider fan community.

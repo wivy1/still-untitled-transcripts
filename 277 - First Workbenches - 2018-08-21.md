@@ -419,7 +419,7 @@ So, interviewing people is something I've done a lot of. I did it on the talking
 And that three seconds will feel like an eternity,
 
 [00:18:33] Adam:  
-An absolute eternity. And they're just thinking, what an idiot. This book, however it is talking about my favorite subject about making stuff. And if you know, I'm not an expert in anything that I in any specific thing that I do, but I think I am an expert in thinking about the box that it all goes in, from a creative and execution standpoint, and I love learning from other people about what their process is like.
+An absolute eternity. And they're just thinking, "What an idiot." This book, however it is talking about my favorite subject about making stuff. And if you know, I'm not an expert in anything that I in any specific thing that I do, but I think I am an expert in thinking about the box that it all goes in, from a creative and execution standpoint, and I love learning from other people about what their process is like.
 
 [00:19:05] Kayte Sabicer:  
 Totally, I love to surround myself with people who know things I don't, because I can only gain things from that relationship. You know what I mean? And hopefully, it'll be a two way street.

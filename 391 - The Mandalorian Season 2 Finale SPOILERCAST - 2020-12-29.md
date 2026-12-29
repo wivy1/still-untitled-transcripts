@@ -605,7 +605,7 @@ I was kind of in the same thing as you, Adam. Like I, but mine is due to Mark Ha
 What you need are the memory pills that you know erase your short-term memory just before watching the show.
 
 [00:28:23] Adam:  
-The eternal sunshine of the spotless mind.
+The Eternal Sunshine of the Spotless Mind.
 
 [00:28:26] Norm:  
 Yeah, yeah, yeah. I'll say that I wasn't spoiled that it was Luke, but I knew that there was because everyone, you know, the thing that was popular on Twitter was like, don't read. So I knew something was going to happen. Yeah, and I became too infatuated with the idea as the X-wing landed. I didn't have the timelines perfectly aligned, but my mind like, oh, is this Kylo Ren? Is this Ben Solo after he leaves Luke? Oh, because that would have been he.
@@ -614,7 +614,7 @@ Yeah, yeah, yeah. I'll say that I wasn't spoiled that it was Luke, but I knew th
 No, I knew it was too early for that because yeah, Ben Solo is would only be five years old or something.
 
 [00:28:59] Joey:  
-Yeah. So what they could have done, what they could have done was instead of R2 show up behind Mark Hamill, Mark behind Luke, you have four-year-old. Ben walk out and go, " Come with me, Grogu. I'll I'll look after you until the end, and then just and then just do a thriller freeze frame eyes.
+Yeah. So what they could have done, what they could have done was instead of R2 show up behind Mark Hamill, Mark behind Luke, you have four-year-old Ben walk out and go, "Come with me, Grogu. I'll I'll look after you until the end." And then just and then just do a thriller freeze frame eyes.
 
 [00:29:21] Adam:  
 Joey, I won't consider my life complete until you direct a horror feature. I'm just I'm laying that out there.
@@ -842,7 +842,7 @@ So. That was the emotional core. I mean, like as much as there was such joy in s
 Like Luke CG didn't bother me, but it was probably because I was trying to look through just a wall of tears. I couldn't see him.
 
 [00:42:33] Adam:  
-I also, when Mando says he doesn't want to go with you, I said to the television, " He needs your permission." And then Luke's like, " He needs your permission." I'm like, " Exactly."
+I also, when Mando says, "He doesn't want to go with you," I said to the television, "He needs your permission." And then Luke's like, "He needs your permission." I'm like, "Exactly."
 
 [00:42:46] Joey:  
 Just like the touch on the face. Oh, everything was just.

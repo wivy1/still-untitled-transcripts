@@ -821,7 +821,7 @@ So, I would strongly recommend the amazing video series " The History of Film," 
 No, I've not seen this.
 
 [00:28:55] Adam:  
-It's absolutely incredible. It is 10 parts, I believe, and it's an hour per roughly an hour per part, like 45 to 55 minutes per. He's very, very centered on non American films, so he really takes you all over the world from the turn of the 19th to the 20th century all the way till now, showing you all the ways and places in which film was new territory and film was being braved in Japan, in India, in Turkey, in Russia, in I mean that influenced American film because the history of film is very America centric and the lang the actual history of film isn't. Necessarily, so the history of film is a really watchable series that gives you a deep insight into the language of filmmaking and how that language was invented and developed.
+It's absolutely incredible. It is 10 parts, I believe, and it's an hour per roughly an hour per part, like 45 to 55 minutes per. He's very, very centered on non American films, so he really takes you all over the world from the turn of the 19th to the 20th century all the way till now, showing you all the ways and places in which film was new territory and film was being braved in Japan, in India, in Turkey, in Russia, in I mean that influenced American film because the history of film is very America centric and the lang the actual history of film isn't necessarily, so the history of film is a really watchable series that gives you a deep insight into the language of filmmaking and how that language was invented and developed.
 
 [00:29:46] Will:  
 So the last thing I'll say, oh, go ahead.

@@ -701,7 +701,7 @@ This is a, This is of all the years that I've known Prop Store. This is the auct
 Puppet head on that
 
 [00:24:11] Adam:  
-Page of * Empire Strikes Back*. Here's one of Teddy's from AI. Wow. Indiana Jones hat and whip are for sale.
+Page of *Empire Strikes Back*. Here's one of Teddy's from AI. Wow. Indiana Jones hat and whip are for sale.
 
 [00:24:18] Unknown, possibly Will:  
 Oh, is that a Michelle Pfeiffer Catwoman?

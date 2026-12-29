@@ -914,7 +914,7 @@ Wow, that is really great. Yeah, we're talking about ranking all 21.
 Whatever.
 
 [00:28:20] Norm:  
-That's a great Jeopardy answer. Bookended in quality by Thor movies. What is the Marvel Cinematic Universe? Trebek,
+That's a great Jeopardy answer: "Bookended in quality by Thor movies." "What is the Marvel Cinematic Universe, Trebek?"
 
 [00:28:26] Will:  
 Iron Man, Thor 2, Thor Ragnarok.

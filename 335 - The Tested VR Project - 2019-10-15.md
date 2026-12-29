@@ -737,7 +737,7 @@ Exactly, right? And we've been filming the baby like you know semi regularly, on
 Wow!
 
 [00:46:17] Eric Cheng:  
-Oh, you capture all the movements and you know their sort of way of being in headset, and it doesn't. I mean, this rig on a rail, so one of these consumer cameras. I travel with this all the time. I mean, that's why it's on here. I usually have there's a spatial audio recorder all in one from Zoom that sits right here in the back. And I just I literally just shove this in my bag and I pull it out and put it on a tripod. That's the part that I think a lot of people have to get used to is that if you stabilize the camera, you're going to get great results.
+Oh, you capture all the movements and you know their sort of way of being in headset, and it doesn't. I mean, this rig on a rail, so one of these consumer cameras. I travel with this all the time. I mean, that's why it's on here. I usually have, there's a spatial audio recorder all in one from Zoom that sits right here in the back. And I just I literally just shove this in my bag and I pull it out and put it on a tripod. That's the part that I think a lot of people have to get used to is that if you stabilize the camera, you're going to get great results.
 
 [00:46:43] Adam:  
 Right.

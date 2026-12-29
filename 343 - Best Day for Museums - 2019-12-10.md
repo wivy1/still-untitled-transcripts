@@ -587,7 +587,7 @@ But the balance is because of the hive mind that we exist in now
 It's very difficult to hide. It's very difficult. I mean, it's basically like I post a picture of some scraps on my floor, and someone's like, " Oh, well, clearly you've made the blah blah blah armor from this movie." because I noticed this shape.
 
 [00:12:58] Norm:  
-Exactly, It takes the one person to guess, and that's it. And everyone's like, " That's right, that's right." Now we will jump on this theory, and the surprise will be. So there is something to stepping away from the conversation and just enjoying the episodes.
+Exactly. It takes the one person to guess, and that's it. And everyone's like, "That's right, that's right." Now we will jump on this theory, and the surprise will be. So there is something to stepping away from the conversation and just enjoying the episodes.
 
 [00:13:11] Will:  
 Lovely. I'm not. I'm not participating in conversation at all. But the other thing that's good about this is if it was an eight episode or nine episode drop on Netflix in one night.

@@ -980,7 +980,7 @@ Like my the point is my daughter has been swinging around in this fake fake fake
 Yeah
 
 [00:26:54] Will:  
-And she's like dad I need to go to Central Park can you help me get there and I'm like oh
+And she's like, "Dad, I need to go to Central Park. Can you help me get there?" And I'm like, "Oh."
 
 [00:26:58] Adam:  
 That's the greatest thing I've ever heard

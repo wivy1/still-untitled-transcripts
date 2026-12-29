@@ -341,7 +341,7 @@ It's not like you get the humidity sucking all the warmth out of you.
 Yeah, it's extremely dry, and I think that was something that really caught me off guard is that you know Antarctica is a desert. It's a polar desert, and it's drier than any regular desert that I've been in, and it ruins your skin. And you have to. I had to sleep with a humidifier, which I never do, just to like not wake up and feel like my face was concrete every day. So actually, the dryness like hits you way more than the cold.
 
 [00:25:52] Norm:  
-The area around the base, I imagine, is pretty well explored. And so, what are the expeditions like when people leave base? How far they go out, and where are there set destinations people go to, or are is there actually new new places they go?
+The area around the base, I imagine, is pretty well explored. And so, what are the expeditions like when people leave base? How far they go out, and where are there set destinations people go to, or is there actually new places they go?
 
 [00:26:07] Ariel:  
 Yeah, so usually there's set field camps for a lot of the people who do go off base. So most people stay in McMurdo, and a lot of science is done like in the sea ice area and surrounding area. And most of the support staff and everyone stays in McMurdo, but there are set field camps. So in the Dry Valleys, there's three main camps. There's Lake Bonney, which has Blood Falls, which is that like if you've ever seen a picture of red stuff coming out of a glacier. Yeah. There's Lake Hoare, which has

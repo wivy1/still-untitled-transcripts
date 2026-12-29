@@ -875,7 +875,7 @@ Top Chef,
 Top Chef Masters, and how grueling that shoot really is, and how disconnected you end up getting from reality because it's like 16 solid days and incredibly long. And when you're done with all the cooking, it's like hours and hours of videotaped interviews at the end of every day. It's just
 
 [00:29:18] Will:  
-Well, they. Stick you in the room with infinite wine, hoping that people are going to get loaded and dish.
+Well, they stick you in the room with infinite wine, hoping that people are going to get loaded and dish.
 
 [00:29:23] Adam:  
 She and Mary Sue Milliken have. I've heard some really great toe curling stories from them. Oh

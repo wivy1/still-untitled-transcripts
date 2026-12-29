@@ -215,7 +215,7 @@ Totally reasonable as long as they have what you need. So you're right. What is 
 In the internet age? I mean, that's scary if it's such a case because there's a lot of edge businesses.
 
 [00:11:25] Adam:  
-Look, I feel like - I mean, it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
+Look, I feel like - I mean, it's a very - it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
 
 [00:11:34] Will:  
 Show Showrooming.

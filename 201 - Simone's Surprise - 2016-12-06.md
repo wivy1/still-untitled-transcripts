@@ -500,10 +500,10 @@ I did take a photo with Jamie. He was very grumpy.
 That was the last time anyone saw him.
 
 [00:13:04] Simone:  
-He was right about to go to the restroom, and I was like, Jamie, please. Can I take a photo? And he was like, " Okay, it's a terrible photo." And I remember at the end of it, I was like, " At least I'm going to get some sweet swag. Like I can get like a Mythbusters t-shirt or whatever." All I got was a pen.
+He was right about to go to the restroom, and I was like, Jamie, please. Can I take a photo? And he was like, " Okay, it's a terrible photo." And I remember at the end of it, I was like, " At least I'm going to get some sweet swag. Like I can get like a MythBusters t-shirt or whatever." All I got was a pen.
 
 [00:13:21] Adam:  
-I think I've got a Mythbusters t-shirt upstairs for you if you want one.
+I think I've got a MythBusters t-shirt upstairs for you if you want one.
 
 [00:13:26] Simone:  
 Please remedy this, Adam.

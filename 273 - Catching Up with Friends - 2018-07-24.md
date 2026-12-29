@@ -581,7 +581,7 @@ And Joey just got to go pick the camera that shot the hobbit.
 Go go scout the location. It's a little bit of the things that you would have to do to make a film, and we did one for a film about two and a half minutes long.
 
 [00:16:51] Adam:  
-But and everyone you're talking to is like our son, our stunt our monster. Was played like every orc in all the movies, and a guy who the monster kills also played a bunch of orcs and elves and hobbits and background characters. Like this, these movies were part of lives of all the people we knew and know in Wellington for the last 20 years. So everyone has amazing stories about it.
+But and everyone you're talking to is like our son, our stunt our monster was played like every orc in all the movies, and a guy who the monster kills also played a bunch of orcs and elves and hobbits and background characters. Like this, these movies were part of lives of all the people we knew and know in Wellington for the last 20 years. So everyone has amazing stories about it.
 
 [00:17:14] Norm:  
 Yeah,

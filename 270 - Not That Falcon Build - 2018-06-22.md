@@ -485,7 +485,7 @@ We all got on.
 Wow.
 
 [00:11:49] Adam:  
-It was a 17-hour.
+It was a 17-hour...
 
 [00:11:50] Will:  
 I talked to one of your fellow travelers

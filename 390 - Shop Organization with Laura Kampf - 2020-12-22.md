@@ -317,7 +317,7 @@ It's an antidepressant, isn't it?
 It is. It is, and I - I get questioned or people ask me. Why my videos are not more instructional? Why I don't do a voiceover? Why I don't do plans for that? And that's another thing I learned about myself: I don't like to follow an instruct-instruction. I like to. So when I'm going to the shop, I rarely sketch anything. I have an idea of how, if I want to build a table, I have an idea of how I want the table to feel like, and probably one or two features or materials that I want to use. That's the stuff that gets me excited to do it, but everything else I don't want to know because it feels like I'm reading myself a story that I don't know the ending to. So it's very, very entertaining not to know how this works and not to know that this is the right path. I enjoy failing. I enjoy problem solving, and that's why I'm so bad at doing instructions because I don't like instructions.
 
 [00:21:42] Adam:  
-But that's what you're doing is you're super honestly making the videos for yourself the videos that you would be watching if you didn't exist.
+But that's what you're doing is you're super honestly making the videos for yourself, the videos that you would be watching if you didn't exist.
 
 [00:21:51] Laura:  
 Exactly. If I wanted to learn from somebody, I would like to watch these videos. Yeah.

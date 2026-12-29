@@ -527,7 +527,7 @@ He's amazing.
 Yeah, he just comes in, he does the big smile, he does the aw shucks grin, and then he does some capital A acting and chews some scenery.
 
 [00:14:14] Adam:  
-What is the year the computer wore tennis shoes came out?
+What is the year The Computer Wore Tennis Shoes came out?
 
 [00:14:17] Will:  
 Like 1983 or something, right?

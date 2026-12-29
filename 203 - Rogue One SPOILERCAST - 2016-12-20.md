@@ -770,7 +770,7 @@ No, no, it's a great point.
 At least the first act. It doesn't matter if you watch the whole movie.
 
 [00:19:12] Norm:  
-You should watch a New Hope before you watch this, if you have the time. And if you really have the time, I actually encourage you to watch Episode Three and a New Hope.
+You should watch A New Hope before you watch this, if you have the time. And if you really have the time, I actually encourage you to watch Episode Three and A New Hope.
 
 [00:19:20] Will:  
 I encourage no one to ever watch any of the prequels again.

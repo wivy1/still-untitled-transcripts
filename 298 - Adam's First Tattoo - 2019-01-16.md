@@ -545,7 +545,7 @@ Why would they patent that? That doesn't need patenting.
 It doesn't need patenting.
 
 [00:21:56] Adam:  
-You just need to. Sony don't patent it. You got to let other people try it out. Then you’ll learn about it.
+You just need to... Sony, don't patent it. You got to let other people try it out. Then you’ll learn about it.
 
 [00:22:00] Norm:  
 Yeah.

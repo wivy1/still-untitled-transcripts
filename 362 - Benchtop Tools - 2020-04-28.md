@@ -47,7 +47,7 @@ The '90s are going to be a really interesting place. 50 Years down from now, whe
 Right.
 
 [00:01:43] Norm:  
-And the small CCDs that were able to and the way TV shows were shot in kind of the mid '90s and the early very earliest of 2000s before better sensors and before HD became a standard, they're kind of like in this weird intermediate period, this limbo period where There's not anything you can do with that footage. That footage is what it is, and you know now that you know we have 4K and 8K cameras it's approaching film. We're back to that original quality, but it's a dip in the way people are shot.
+And the small CCDs that were able to and the way TV shows were shot in kind of the mid '90s and the early very earliest of 2000s before better sensors and before HD became a standard, they're kind of like in this weird intermediate period, this limbo period where there's not anything you can do with that footage. That footage is what it is, and you know now that you know we have 4K and 8K cameras it's approaching film. We're back to that original quality, but it's a dip in the way people are shot.
 
 [00:02:18] Adam:  
 Oh, interesting. Yeah, yeah.

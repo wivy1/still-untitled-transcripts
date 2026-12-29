@@ -521,7 +521,7 @@ Fabulous. Fabulous.
 Very, very looking forward to that.
 
 [00:17:54] Adam:  
-Joey, we were having dinner the other night, and our dinner companion and asked us how we relaxed when we got home.
+Joey, we were having dinner the other night, and our dinner companion asked us how we relaxed when we got home.
 
 [00:18:04] Joey Fameli:  
 Oh yeah,

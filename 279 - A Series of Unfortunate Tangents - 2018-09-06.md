@@ -1247,7 +1247,7 @@ I prefer his. I prefer him as an accountant.
 I mean, that accountant movie's okay.
 
 [00:29:59] Adam:  
-It is so. Terrible.
+It is so terrible.
 
 [00:30:00] Will:  
 Yeah, it's really, but it's really grim. The puzzle upside down puzzle.

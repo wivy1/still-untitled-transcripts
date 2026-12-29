@@ -965,7 +965,7 @@ He had that.
 That's the
 
 [00:21:49] Ben:  
-Lineage. He failed to save. Spider Man, and that drives him to understand: with great power comes great responsibility. Right, and so I am coming into this movie going, I don't know how you do that,
+Lineage. He failed to save Spider-Man, and that drives him to understand: with great power comes great responsibility. Right, and so I am coming into this movie going, I don't know how you do that,
 
 [00:22:00] Adam:  
 Right?

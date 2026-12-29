@@ -548,7 +548,7 @@ I also love love love love Tilda Swinton.
 Who's that?
 
 [00:20:52] Adam:  
-Tilda Swinton is the ancient one. But she's an actress. She's been in everything from Snowpiercer, Orlando, Michael Clayton. She's an incredible British actress. She's So beautiful.
+Tilda Swinton is the Ancient One. But she's an actress. She's been in everything from Snowpiercer, Orlando, Michael Clayton. She's an incredible British actress. She's so beautiful.
 
 [00:21:04] Simone:  
 Oh right, yeah.

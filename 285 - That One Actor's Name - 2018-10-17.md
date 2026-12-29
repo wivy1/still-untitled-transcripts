@@ -1043,7 +1043,7 @@ Corey Stoll.
 Corey
 
 [00:25:46] Norm:  
-Also from Ant Man. the Wasp. I'm sorry, Ant Man.
+Also from Ant-Man, the Wasp. I'm sorry, Ant-Man.
 
 [00:25:49] Adam:  
 Look, he's one of those actors. He's like a. I swear, he's a little like a Gene Hackman. Like you put him in your movie, your movie's going to be better. He's always going to come in and just kill at the part you've given.

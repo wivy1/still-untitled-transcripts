@@ -674,7 +674,7 @@ Yeah. Vegan sushi. The idea does not appeal to me.
 Yeah.
 
 [00:24:23] Adam:  
-However, however, if I served this to you and I did not tell you, after like 10 minutes, you go, "What is this?" Because it'd be like, " This is delicious sushi," and yet everything, it's just, it tells you that what sushi is about is not about the fish; it's about the texture in each bite and the flavor profile of the umami and the sweet and sour and the acid in each bite. And Shizen is world class sushi that just happens to not have fish.
+However, however, if I served this to you and I did not tell you, after like 10 minutes, you go, "What is this?" Because it'd be like, "This is delicious sushi," and yet everything, it's just, it tells you that what sushi is about is not about the fish; it's about the texture in each bite and the flavor profile of the umami and the sweet and sour and the acid in each bite. And Shizen is world class sushi that just happens to not have fish.
 
 [00:24:52] Jen:  
 Hmm. Yeah, I definitely want to look into that. People have been telling me about it, but I haven't had an opportunity to be like, "Oh, let me go get vegan sushi."
