@@ -512,7 +512,7 @@ You get the new trailers for Blade Runner also.
 I haven't seen it yet.
 
 [00:12:12] Norm:  
-You haven’t seen it? Okay. It's a very small tease, and will this is the point where you can decide whether you want to see trailers or not?
+You haven’t seen it? Okay. It's a very small tease, and Will, this is the point where you can decide whether you want to see trailers or not.
 
 [00:12:18] Will:  
 I think look, I'm in a position professionally now where I don't feel an urge to watch trailers.
@@ -560,7 +560,7 @@ Interesting
 Spoilers come out.
 
 [00:13:34] Norm:  
-But it's always fun to go back and watch how they marketed the films. And one of the best messages they got over the weekend and. It was from Joey, who did not know much about Rogue One going into it. He said, " Donnie Yen's in this movie."
+But it's always fun to go back and watch how they marketed the films. And one of the best messages they got over the weekend and it was from Joey, who did not know much about Rogue One going into it. He said, " Donnie Yen's in this movie."
 
 [00:13:47] Adam:  
 I love Donnie Yen in this movie. Let's talk about Rogue One.
@@ -890,7 +890,7 @@ Like, yeah, there's uncanny valley whenever he turns. The animations were great,
 You're right. You're right. You're right. I don't mean to. I didn't mean to lead with it's terrible, but it really it ended up bugging me.
 
 [00:21:53] Will:  
-The thing about it is the film is better for Tark, Tarkin being an onscreen presence.
+The thing about it is the film is better for Tarkin being an onscreen presence.
 
 [00:21:57] Adam:  
 I totally agree with you on that.

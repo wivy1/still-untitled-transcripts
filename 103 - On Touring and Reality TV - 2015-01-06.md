@@ -185,7 +185,7 @@ Everybody makes their own choices. They're all valid. Valid.
 Yeah. Exactly.
 
 [00:05:08] Frank Ippolito:  
-I didn't like most of the people I went to high school with, so I. Really don't care about any of the reunions.
+I didn't like most of the people I went to high school with, so I really don't care about any of the reunions.
 
 [00:05:12] Adam:  
 I didn't stay friends with nearly anybody I went to high school with, except for a couple of people. But I'd love to catch up with some of the lovely women I went to high school with.
@@ -422,7 +422,7 @@ And it's just dressing rooms as far as the eye can see.
 Yeah, of course, it seats almost 6,000 people in that house, and when you consider that everyone who comes through with a big stadium type show comes through that theater in LA if they're not playing one of the ballparks, the dressing rooms can accommodate all manner of lots of different groups of famous people. So you can imagine American Idol back there; it's got to be pretty cool.
 
 [00:09:01] Norm:  
-right. You had a typical, very stark dressing room with a private bathroom, with a row of window or mirrors
+Right. You had a typical, very stark dressing room with a private bathroom, with a row of window or mirrors
 
 [00:09:06] Adam:  
 Yeah.
@@ -494,7 +494,7 @@ Yeah. And you have to just proceed with assuming that's happening because you go
 So you talk about maybe microphones.
 
 [00:11:13] Adam:  
-But I will say that it helps when you can hear. Yeah. So we've talked, and I talked to my sound guy about this. That the next time we play some stadiums, we'll probably play some contact mics out and feed them back through my monitors so I can actually get some crowd feedback.
+But I will say that it helps when you can hear. Yeah. So we've talked, and I talked to my sound guy about this, that the next time we play some stadiums, we'll probably play some contact mics out and feed them back through my monitors so I can actually get some crowd feedback.
 
 [00:11:26] Norm:  
 I don't hear all the farts.

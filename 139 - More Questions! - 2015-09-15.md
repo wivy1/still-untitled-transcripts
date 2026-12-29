@@ -497,7 +497,7 @@ I assume that one day he'll level up and become unstoppable Murph.
 Yeah. All right. Go ahead.
 
 [00:17:23] Will:  
-He says, " I'd love your guys' opinion on the Kingkiller Chronicles books if you've read them. If not, you definitely should. By the way, these are Patrick Rothfuss's fantasy books, and I have read them.
+He says, " I'd love your guys' opinion on the Kingkiller Chronicles books if you've read them. If not, you definitely should." By the way, these are Patrick Rothfuss's fantasy books, and I have read them.
 
 [00:17:33] Adam:  
 I have not.

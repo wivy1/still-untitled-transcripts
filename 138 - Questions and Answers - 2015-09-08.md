@@ -332,7 +332,7 @@ See one, do one. And one of the lead questions was from a bibliophile, a book lo
 We can totally do that.
 
 [00:12:10] Adam:  
-And I totally think we should do that. But the questioner also asked, " Why am I looking at some of the spine, some of the pages of the books? The spines. Why are the books turned the way they are?
+And I totally think we should do that. But the questioner also asked, " Why am I looking at some of the spine, some of the pages of the books? The spines. Why are the books turned the way they are?"
 
 [00:12:21] Will:  
 You put the spine down or spine up sometimes.

@@ -176,7 +176,7 @@ But with drones and imaging technology now, you can do a flyby and get a complet
 Don’t underestimate soft robotics.
 
 [00:05:15] Adam:  
-At the Mars conference last year, Ken Goldberg did a talk about robot grasping. Ken Goldberg is one of the heads of the robotic department at Cal, and they talked about robots being human beings can, at their highest pace, choose and grasp 600 objects per hour or something like that.
+At the Mars conference last year, Ken Goldberg did a talk about robot grasping. Ken Goldberg is one of the heads of the robotic department at Cal, and they talked about robots being... Human beings can, at their highest pace, choose and grasp 600 objects per hour or something like that.
 
 [00:05:36] Will:  
 And that's off of an uneven surface. It's not like they're in trays organized.

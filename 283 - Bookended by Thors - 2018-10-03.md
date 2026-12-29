@@ -1139,7 +1139,7 @@ Not at all.
 Let's go.
 
 [00:31:20] Will:  
-We can be continued.
+We can... To be continued.
 
 [00:31:20] Norm:  
 Iron Man.
@@ -1255,10 +1255,10 @@ I think two, and then one. I think Adam might be right on this one.
 [00:33:15] Adam:  
 I two makes. I love them both, and this is the finest of hair splitting because they're both fantastic movies. But I have seen, but and I've seen both multiple times. Two, I really, I just don't feel like there's a wrong note in the whole thing, and not that I feel like there's a wrong note in the first one, but I love sitting through two. It's like there's a certain kind of movie that you love so much. If it's on, you're just going to finish it. The Departed is one of those for me. Jackie Brown.
 
-[00:33:15] Will:  
+[00:33:44] Will:  
 Yeah.
 
-[00:33:15] Adam:  
+[00:33:46] Adam:  
 Get Shorty. And Guardians too, absolutely. If it's on, I'm just watching it all the way.
 
 [00:33:51] Norm:  

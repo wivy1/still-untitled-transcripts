@@ -212,7 +212,7 @@ I don't like to do it. I don't like to do it, but it's one of those. It's one of
 It is a big detour. It breaks your cadence.
 
 [00:04:11] Will:  
-Honestly, it's the one thing I'm. It's the it's one of the things that I think about when I think I should buy an electric car, like a pure electric, because then I just plug it in every night and I never have to go to the gas station again.
+Honestly, it's one of the things that I think about when I think I should buy an electric car, like a pure electric, because then I just plug it in every night and I never have to go to the gas station again.
 
 [00:04:21] Adam:  
 I feel like it is one of my worst selfish qualities that I dislike pumping gas so much.

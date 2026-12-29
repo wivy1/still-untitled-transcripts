@@ -425,7 +425,7 @@ Oh, No, no, no, you did that. How did that work out?
 What's that? Tried stand up.
 
 [00:10:33] Will:  
-You've Tried stand up.
+You've tried stand up.
 
 [00:10:34] Adam:  
 Yeah, I tried stand up about the kids.
@@ -644,7 +644,7 @@ I'm four. I watched four episodes back to back.
 You finished it.
 
 [00:19:09] Will:  
-, and then if we talk about this without Norm here, he’s gonna be upset with us.
+And then if we talk about this without Norm here, he’s gonna be upset with us.
 
 [00:19:11] Adam:  
 No, no, we got to talk about it with Norm. We got to do a spoiler cast about it because it's a phenomenally great show, and I love how much deeper you're about to see that it's going to go deeper than you. It's going to go deeper and different than you think. I

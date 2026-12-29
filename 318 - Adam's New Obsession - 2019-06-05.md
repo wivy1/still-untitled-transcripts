@@ -590,7 +590,7 @@ Oh, did they ?
 Last year? The year before? It's very good.
 
 [00:14:09] Adam:  
-And it's so I went and looked up tips and tricks of professional Beat Saber competitors, and to be honest, here's where I'm not interested. So I watched a bunch of YouTube videos of people playing exceedingly hard levels on Expert Plus, and I found it just as Distancing, and as uninteresting to me as watching the other game that was just like this, which is Rock Band,
+And it's so I went and looked up tips and tricks of professional Beat Saber competitors, and to be honest, here's where I'm not interested. So I watched a bunch of YouTube videos of people playing exceedingly hard levels on Expert Plus, and I found it just as distancing, and as uninteresting to me as watching the other game that was just like this, which is Rock Band,
 
 [00:14:33] Will:  
 Yeah,

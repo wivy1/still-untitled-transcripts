@@ -944,7 +944,7 @@ I... A giant sprawling novels like that are... It's very difficult to boil them 
 Very heady heady concepts.
 
 [00:32:00] Adam:  
-I mean, that's the short story is the perfect nugget to adapt into a feature film. But back to Interstellar. I agree. I love the idea of these films that have more reach than just wasn't this one thing we're covering really amazing.
+I mean, that's the short story is the perfect nugget to adapt into a feature film. But back to Interstellar. I agree. I love the idea of these films that have more reach than just "Wasn't this one thing we're covering really amazing?"
 
 [00:32:17] Norm:  
 Yeah. Other awards movies. One thing I did get to see, Destroyer, which is Nicole Kidman,

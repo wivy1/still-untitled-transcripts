@@ -215,7 +215,7 @@ It was originally titled that too.
 All You Need Is Kill is amazing.
 
 [00:04:52] Will:  
-Some marketing department was like, " We need to." Nobody's gonna know this is science fiction if we don't put a good name on it. Let's call it a Edge of Tomorrow.
+Some marketing department was like, "We need to - nobody's gonna know this is science fiction if we don't put a good name on it. Let's call it a Edge of Tomorrow."
 
 [00:04:59] Adam:  
 Edge of Tomorrow is such a non name. You could call anything Edge of Tomorrow.

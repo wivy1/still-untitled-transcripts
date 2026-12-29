@@ -431,7 +431,7 @@ I think on that side as well as a mirror for K and his desires.
 And it's funny I, I argue with this, not, I, Denis and I discussed this a lot. I always felt like I wanted her to be real, and therefore I'm but I couldn't. But the story had to allow her to be both, you know. That is there a an epochal moment in her coding where she becomes something she wasn't, or is it all fantasy, or does it matter?
 
 [00:15:30] Adam:  
-And I think that that you know Francis Bacon, the painter. Talks about how every artist moves towards solving the problem they've tasked themselves with, and they move towards solving that problem, and they never end up solving the initial problem they thought they were going to solve. That's kind of the point of the whole exercise.
+And I think that that you know Francis Bacon, the painter, talks about how every artist moves towards solving the problem they've tasked themselves with, and they move towards solving that problem, and they never end up solving the initial problem they thought they were going to solve. That's kind of the point of the whole exercise.
 
 [00:15:48] Michael Green:  
 That's sort of like sometimes you start a screenplay with a line of dialogue that eventually gets cut. You're like, oh, I get the whole. You have a tuning fork of line of dialogue. Really, I'll write a whole movie to suspend this one thing, and then you get rid of it.

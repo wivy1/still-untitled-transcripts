@@ -581,7 +581,7 @@ This is the Christian Rivers directed movie from a series of novels, * Mortal En
 Oh, that's grim.
 
 [00:21:25] Adam:  
-This is it. Is grim. It's a and it's a completely new look on a post apocalyptic future. The books were considered very steampunk. Tested, of course. We went down to not, of course, if you don't know, but we went down to New Zealand. We did some coverage. I got to talk to the effects directors and art director and the director, Christian Rivers and Peter Jackson, about this world building. Look, the film is really fun. The world building is incredible. The world building is some of the best I've ever seen because they. It feels steampunk, but they stayed very away from a lot of the normal tropes, and so I feel like they expanded what you can really think of as steampunk. There's aspects of Miyazaki in there in the design. It's a fun fun fun romp. I really enjoyed it.
+This is... It is grim. It's a and it's a completely new look on a post apocalyptic future. The books were considered very steampunk. Tested, of course. We went down to not, of course, if you don't know, but we went down to New Zealand. We did some coverage. I got to talk to the effects directors and art director and the director, Christian Rivers and Peter Jackson, about this world building. Look, the film is really fun. The world building is incredible. The world building is some of the best I've ever seen because they. It feels steampunk, but they stayed very away from a lot of the normal tropes, and so I feel like they expanded what you can really think of as steampunk. There's aspects of Miyazaki in there in the design. It's a fun fun fun romp. I really enjoyed it.
 
 [00:22:15] Will:  
 Mortal Engines.
