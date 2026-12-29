@@ -118,19 +118,19 @@ It is. Oh man,
 [00:03:59] Norm:  
 Absolutely. He did Lost, yeah, TV show.
 
-[00:03:59] Adam:  
+[00:04:03] Adam:  
 Yep.
 
-[00:03:59] Norm:  
+[00:04:03] Norm:  
 And very
 
 [00:04:04] Adam:  
 Alias. He started with alias,
 
-[00:04:04] Norm:  
+[00:04:06] Norm:  
 Yeah.
 
-[00:04:04] Adam:  
+[00:04:07] Adam:  
 And his beginning was he went to film school, then he went to Juilliard. Then he was in marketing for years.
 
 [00:04:14] Will:  

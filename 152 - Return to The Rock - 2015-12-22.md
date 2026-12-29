@@ -266,7 +266,7 @@ There's the person that knows everything. Feeds me information.
 But then after that, there's we don't have anything planned.
 
 [00:13:03] Dave Miller:  
-We have things in extended mission as well. Like New Horizons is now has a new target. It probably goes by some numerical name that I don't know, but it's heading out into the Kuiper Belt to see to explore new new objects. The James Webb Space Telescope, which is going to look In the infrared, six meters in diameter, are going to unfold out at Earth's Sun L2. Launches in 2018, and is going to see back to about first light, sort of ignition in the universe.
+We have things in extended mission as well. Like New Horizons now has a new target. It probably goes by some numerical name that I don't know, but it's heading out into the Kuiper Belt to explore new new objects. The James Webb Space Telescope, which is going to look in the infrared, six meters in diameter, going to unfold out at Earth's Sun L2, launches in 2018, and is going to see back to about first light, sort of ignition in the universe.
 
 [00:13:32] Will:  
 So hold on, it can see back to the Big Bang?

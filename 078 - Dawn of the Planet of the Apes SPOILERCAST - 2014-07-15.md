@@ -122,10 +122,10 @@ So it makes one very afraid for the future. When your courts don't have the tech
 I feel like that is self-correcting over a period of half centuries.
 
 [00:02:10] Adam:  
-But there's been so many decisions in which appellate courts and circuit courts make decisions that are based on such a limited knowledge of what a website is and what hyperlinking is that for the Supreme Court to define a phone as something that's deeply embedded across your entire life with data in the cloud, so that the phone is not even merely a storage device but an access point, therefore it has much broader protections that the founders would have absolutely given it. Made me so happy to read.
+But there's been so many decisions in which appellate courts and circuit courts make decisions that are based on such a limited knowledge of what a website is and what hyperlinking is that for the Supreme Court to define a phone as something that's deeply embedded across your entire life with data in the cloud, so that the phone is not even merely a storage device but an access point, therefore it has much broader protections that the founders would have absolutely given it, made me so happy to read.
 
 [00:02:41] Will:  
-Well, the that would there were a couple of interesting technology judgments that came down last week because the Aereo decision came down at the same time.
+Well, there were a couple of interesting technology judgments that came down last week because the Aereo decision came down at the same time.
 
 [00:02:41] Adam:  
 Yes,
@@ -167,7 +167,7 @@ I think Thomas was on the other side. I can't remember. Okay, I don't remember w
 Right.
 
 [00:03:44] Will:  
-Not about cloud services related to copyrighted material, so they came out and were very explicit.
+Not about cloud services related to copyrighted material." So they came out and were very explicit.
 
 [00:04:07] Adam:  
 They tried to Limit their decision.
@@ -227,13 +227,13 @@ The dissent on the Aereo thing, though.
 Yeah, sorry. Go ahead.
 
 [00:05:13] Will:  
-No, it was interesting because the dissent was basically look the dissent said, hey, the Constitution is does not have us here to close loopholes. That's Congress's job. We're just to enforce the law as written, and this does not violate the law as written. It is a loophole. That is what lawyers are supposed to do is find loopholes.
+No, it was interesting because the dissent was basically look the dissent said, hey, the Constitution does not have us here to close loopholes. That's Congress's job. We're just to enforce the law as written, and this does not violate the law as written. It is a loophole. That is what lawyers are supposed to do is find loopholes.
 
-[00:05:13] Adam:  
+[00:05:31] Adam:  
 Right, right, right.
 
-[00:05:13] Will:  
-So I I think actually the conservatives.
+[00:05:32] Will:  
+So I think actually the conservatives.
 
 [00:05:34] Adam:  
 I'll bet the split was quite interesting there.

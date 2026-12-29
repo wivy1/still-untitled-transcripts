@@ -458,7 +458,7 @@ Right.
 Right when we blink this dot, and you, and then you can watch the scene they shot.'
 
 [00:16:57] Michael Green:  
-Right, that's fantastic. That makes me so happy. Yeah, there's always things where you're like, I will stand over this piece with a samurai sword, and anyone who dares try, and then you're in the editing room going like, Get that shit out of here. What are you doing? Because you're a different person in the editing room. Is when you're writing. It's funny. I realize we're talking about Blade Runner, and I might be one of the least qualified people to talk about 2049 because when you're done with something, like there comes a point of psychological disenfranchisement with it, where like right now, I have so many active stories in my head of things I'm working on right now that are just those are the problems my brain's trying to solve.
+Right, that's fantastic. That makes me so happy. Yeah, there's always things where you're like, I will stand over this piece with a samurai sword, and anyone who dares try, and then you're in the editing room going like, "Get that shit out of here. What are you doing?" Because you're a different person in the editing room. Is when you're writing. It's funny. I realize we're talking about Blade Runner, and I might be one of the least qualified people to talk about 2049 because when you're done with something, like there comes a point of psychological disenfranchisement with it, where like right now, I have so many active stories in my head of things I'm working on right now that are just—those are the problems my brain's trying to solve.
 
 [00:17:31] Adam:  
 Those are the voices in your head,
@@ -851,7 +851,7 @@ It is so spot on. Yeah.
 Yeah, it's true. Mark Hamill is
 
 [00:34:41] Michael Green:  
-He's the greatest. Yeah. Yeah. Someone speaking of Twitter, someone had the Who's Your Batman Joker, and I'm just like,
+He's the greatest. Yeah. Yeah. Someone speaking of Twitter, someone had the "Who's your Batman Joker?" and I'm just like,
 
 [00:34:45] Adam:  
 Yeah.
@@ -860,7 +860,7 @@ Yeah.
 Come on.
 
 [00:34:46] Adam:  
-Yeah. It's really hard to.
+Yeah. It's really hard to—
 
 [00:34:48] Michael Green:  
 Conroy Hamill's mine. Yeah. So, so reaching across, so oh, other things coming up. What do I have coming up? Yeah, there's some things in the works. They all going to take a really long time to come out, though. It's funny, like in no other field are people like, "Wow, that took a long time." I'm like, my brother builds buildings. No one ever says, "Why isn't that building?"

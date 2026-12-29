@@ -779,7 +779,7 @@ Yeah.
 And that sends a very specific message.
 
 [00:27:00] Adam:  
-Right, and these tend to be very famous shots, but Every Frame a Picture took a took 15 minutes to educate the public on the fact that Steven Spielberg regularly uses minute plus long shots, but never draws attention to them. Just uses them as really efficient bits of filmmaking, and so does Woody Allen. There's an entire scene in Bullets Over Broadway where the camera walks into a bar and sits at the bar watching Chazz Palminteri and John Cusack have a conversation for like. 10 minutes,
+Right, and these tend to be very famous shots, but Every Frame a Picture took a took 15 minutes to educate the public on the fact that Steven Spielberg regularly uses minute plus long shots, but never draws attention to them, just uses them as really efficient bits of filmmaking, and so does Woody Allen. There's an entire scene in Bullets Over Broadway where the camera walks into a bar and sits at the bar watching Chazz Palminteri and John Cusack have a conversation for like. 10 minutes,
 
 [00:27:32] Will:  
 And they're in the mirror, right, or something.
