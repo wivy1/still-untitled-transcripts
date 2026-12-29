@@ -884,7 +884,7 @@ If I remember correctly,
 There's still the Tom Sachs exhibit.
 
 [00:28:45] Adam:  
-Tom Sachs's A Space Program. It's still at Yerba Buena Center for the Arts. If you've ever heard me mention him on the podcast, and you live in San Francisco, go see it. It is a, the deepest of dives into Tom's whole whole oeuvre, and it's really thrilling and overwhelming and amazing. It's an incredible show, and it's got some pieces from his whole history.
+Tom Sachs's A Space Program is still at Yerba Buena Center for the Arts. If you've ever heard me mention him on the podcast, and you live in San Francisco, go see it. It is the deepest of dives into Tom's whole whole oeuvre, and it's really thrilling and overwhelming and amazing. It's an incredible show, and it's got some pieces from his whole history.
 
 [00:29:07] Norm:  
 Yeah, and even like the lobby and the cafe, it's all decked out.

@@ -503,7 +503,7 @@ Right. And I thought that when I saw the trailer, tree and raccoon, mostly racco
 The trailer was really good.
 
 [00:13:21] Adam:  
-The trailer was really good, but I had real - basically, I had real reservations. And the first thing that I'm going to say about Guardians is, I was shocked at the degree to which I fell in love with Rocket Raccoon as a character. I actually think he's the most rounded character in the film.
+The trailer was really good, but basically, I had real reservations. And the first thing that I'm going to say about Guardians is, I was shocked at the degree to which I fell in love with Rocket Raccoon as a character. I actually think he's the most rounded character in the film.
 
 [00:13:37] Norm:  
 He's the one that grows the most for sure,

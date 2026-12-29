@@ -485,7 +485,7 @@ So ones for letter drills, ones for number drills, ones for fractional drills, o
 That was the origin, right?
 
 [00:17:52] Adam:  
-That was the first origin of my shop first order retrievability. I realized these tops were places I could put the things I use most frequently. i.e., I have holders for taps, but they hold all my regular size taps from 1-72 up to 5/16-18, but they include not only the tap drill but also the through drill.
+That was the first origin of my shop first order retrievability. I realized these tops were places I could put the things I use most frequently; i.e., I have holders for taps, but they hold all my regular size taps from 1-72 up to 5/16-18, but they include not only the tap drill but also the through drill.
 
 [00:18:12] Will:  
 Okay.

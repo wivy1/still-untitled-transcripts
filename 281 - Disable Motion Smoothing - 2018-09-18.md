@@ -83,7 +83,7 @@ Yeah.
 And as a result, they're better at making video games because when they say one thing, they all have the exact same mental picture of it now, which is a hard thing to do.
 
 [00:02:54] Adam:  
-Look, I'll tell you, talking about stuff is completely useful. There are many of the primary realizations I had about what MythBusters was about came about on stage in interviews with a interlocutor and Jamie and I,
+Look, I'll tell you, talking about stuff is completely useful. There are many of the primary realizations I had about what MythBusters was about came about on stage in interviews with an interlocutor and Jamie and I,
 
 [00:03:09] Norm:  
 And when it's for the public, there are some stakes to it, and you're definitely in a different frame of mind.

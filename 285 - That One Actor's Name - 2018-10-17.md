@@ -211,10 +211,10 @@ Well, I mean, it sets up the whole thing because it's then, I mean, you need tha
 [00:05:09] Adam:  
 Also, the I haven't read much about this, but the youngifying
 
-[00:05:09] Will:  
+[00:05:14] Will:  
 Yeah.
 
-[00:05:09] Adam:  
+[00:05:15] Adam:  
 Of older Hollywood actors for flashback scenes is getting so much better. It's like the young Michael Douglas shots blew my mind to a certain extent.
 
 [00:05:24] Will:  

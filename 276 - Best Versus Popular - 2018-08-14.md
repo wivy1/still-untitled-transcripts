@@ -1811,7 +1811,7 @@ I feel like I'm a prop in your philosophy here.
 Like with Norm has the little Adam Will dolls.
 
 [00:39:18] Norm:  
-This is truly the Adam Will project. What? What's the debate we had? The debate we had is fun. I think that's what the Oscar, the Academy wants for the Oscars. They want that type of engagement where the people care about the films intensely. We'll debate them because most of the American public aren't going to care about debating between La La Land and Moonlight, right? They want a debate about Winter Soldier and Guardians of the Galaxy.
+This is truly the Adam Will project. What? What's the debate we had? The debate we had is fun. I think that's what the Oscar, the Academy wants for the Oscars. They want that type of engagement where the people care about the films intensely, and we'll debate them because most of the American public aren't going to care about debating between La La Land and Moonlight, right? They want a debate about Winter Soldier and Guardians of the Galaxy.
 
 [00:39:47] Adam:  
 Ah, interesting.

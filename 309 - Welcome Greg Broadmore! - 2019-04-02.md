@@ -517,10 +517,10 @@ So I have to imagine at some point some network engineer was like, "Why the hell
 [00:22:45] Adam:  
 Oh, by the way, so sorry. Do you remember a couple of weeks ago I said I went on an iTunes rant on Twitter? Have we talked about this?
 
-[00:22:45] Will:  
+[00:22:53] Will:  
 No,
 
-[00:22:45] Adam:  
+[00:22:54] Adam:  
 I went on an iTunes rant.
 
 [00:22:55] Will:  

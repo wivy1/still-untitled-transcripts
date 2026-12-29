@@ -257,7 +257,7 @@ Really?
 Right?
 
 [00:10:08] Adam:  
-And yet, it's a very funny movie with some big laughs, so they stuck it in comedy. And then Ridley - this was the really shameful part: is that Ridley Scott got up to accept the award for Best Picture and went comedy, which is like I am totally dissing all of these actual comedies that I'm up against. Yeah.
+And yet, it's a very funny movie with some big laughs, so they stuck it in comedy. And then Ridley - this was the really shameful part: is that Ridley Scott got up to accept the award for Best Picture and went, "Comedy," which is like, I am totally dissing all of these actual comedies that I'm up against. Yeah.
 
 [00:10:30] Rebecca:  
 Oh my goodness.
