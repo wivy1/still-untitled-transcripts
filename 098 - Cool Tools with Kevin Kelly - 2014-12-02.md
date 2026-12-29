@@ -73,7 +73,7 @@ Until that point.
 [00:03:14] Adam:  
 And it hadn't even occurred to me to do one more than once, or to workshop it or refine it.
 
-[00:03:14] Kevin:  
+[00:03:19] Kevin:  
 Exactly.
 
 [00:03:20] Adam:  

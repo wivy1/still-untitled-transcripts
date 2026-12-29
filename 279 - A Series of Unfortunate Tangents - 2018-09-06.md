@@ -388,10 +388,10 @@ Jeremy Irons and Jeremy Irons in a Kafka movie sounds great.
 [00:09:11] Adam:  
 And it's effectively almost a. If I ever meet Soderbergh, I really want to talk about it because I think it's deeply inspired by Terry Gilliam. And understand that after he made Sex Lies, he was offered every movie.
 
-[00:09:11] Will:  
+[00:09:23] Will:  
 Yeah.
 
-[00:09:11] Adam:  
+[00:09:23] Adam:  
 And he made two really tiny movies, and I don't know what he made after King of the Hill. It might. It might actually be out of sight.
 
 [00:09:31] Will:  

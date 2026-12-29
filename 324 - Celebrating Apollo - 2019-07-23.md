@@ -679,10 +679,10 @@ What happened? Well, well, what really grinds your gears?
 [00:26:40] Adam:  
 Well, at the end of a full day of filming on Friday, out on the mall, outdoors, so I was hot and in need of some succor because I was going to have to put a tux on two hours later. I went back to my hotel, and the air conditioning had gone out.
 
-[00:26:40] Will:  
+[00:26:55] Will:  
 Oh no!
 
-[00:26:40] Adam:  
+[00:26:56] Adam:  
 So my room was 80 degrees. I look, it
 
 [00:26:59] Will:  

@@ -73,10 +73,10 @@ I was totally geeked for you being there. I was like, Greg Broadmore’s in the 
 [00:01:29] Will:  
 I have never been more jealous than when Adam and Norm and Joey came back from New Zealand and were like, "Listen, we went there and we saw all these things, and we went and did this and this and this and this and this and this and this." It's like, oh my god, it's got to be like it's like the place where they make Disneyland.
 
-[00:01:29] Adam:  
+[00:01:47] Adam:  
 But before we,
 
-[00:01:29] Will:  
+[00:01:49] Will:  
 Yeah, we should introduce Greg.
 
 [00:01:50] Adam:  

@@ -554,7 +554,7 @@ Well, on whether you're making or doing science stuff on MythBusters, you have t
 Absolutely. Yeah. Absolutely.
 
 [00:20:36] Will:  
-Elizabeth Ringwald asks, " Where do you feel the indie crafts movement is going, and where will it end up? Is mainstream America ready to go back to its roots and toss out mass-produced, outsourced products? "
+Elizabeth Ringwald asks, "Where do you feel the indie crafts movement is going, and where will it end up? Is mainstream America ready to go back to its roots and toss out mass-produced, outsourced products?"
 
 [00:20:48] Adam:  
 Well, it's funny, yeah. I don't. I can't see a future where we toss out mass-produced products. I don't

@@ -602,7 +602,7 @@ That sounds so, so much like a fake hipster website.
 And it is such a hipster website, except for the fact that when they have stuff, what they have is really good. So I just bought this.
 
 [00:12:43] Will:  
-So is it? So is it? I mean, are they finding heritage stuff? Are they getting stuff recreated in the in Asia?
+So is it? So is it? I mean, are they finding heritage stuff? Are they getting stuff recreated in Asia?
 
 [00:12:48] Adam:  
 I think it's a mix of several things. For instance -

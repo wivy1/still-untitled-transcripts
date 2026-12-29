@@ -97,10 +97,10 @@ Yeah, both times. In fact, yeah, we had to... We saw it at the Alamo Drafthouse 
 [00:01:45] Norm:  
 Wow, I'm glad to hear that. People who are watching the box office are nervous now because the drop off. It's closed its run in some places overseas. I think it's wrapped up its run in China, and so it might not beat Avatar as the highest-grossing film ever, even though everyone thought it was a foregone conclusion,
 
-[00:01:45] Will:  
+[00:02:02] Will:  
 Wow!
 
-[00:01:45] Norm:  
+[00:02:03] Norm:  
 It would actually it would do that after the first weekend's success.
 
 [00:02:05] Will:  

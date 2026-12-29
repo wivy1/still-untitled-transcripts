@@ -235,7 +235,7 @@ And you thought it was terrific.
 [00:05:15] Norm:  
 I thought it was terrific. I thought the premise was really interesting.
 
-[00:05:15] Adam:  
+[00:05:18] Adam:  
 Wow!
 
 [00:05:19] Norm:  

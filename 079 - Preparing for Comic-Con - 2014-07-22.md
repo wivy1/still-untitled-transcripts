@@ -1489,7 +1489,7 @@ Exactly, but yeah, it is a theater. It is absolutely a theater, and it's a compl
 [00:34:04] Will:  
 And something I learned from going to Comic Con with you, Norm, is that people who are in costume, if you want a picture, ask them for a picture, and they'll give you their pose. They'll give you an awesome picture. Don't just take a creeper shot from across the room.
 
-[00:34:04] Adam:  
+[00:34:19] Adam:  
 Yeah.
 
 [00:34:19] Will:  

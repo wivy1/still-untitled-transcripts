@@ -497,7 +497,7 @@ We were waiting for that to that ball to drop.
 So yeah. So the road trip. The road trip. The thing that you brought up is something I hadn't really appreciated. Is that you don't have to do that because when I was a kid, doing the research for the trip was a big thing.
 
 [00:14:26] Adam:  
-All that research had to happen beforehand, you had to look at guides and go to the library. Now we're we live in a place where Chowhound and Yelp and other food places will get you to some fantastic meals.
+All that research had to happen beforehand, you had to look at guides and go to the library. Now we live in a place where Chowhound and Yelp and other food places will get you to some fantastic meals.
 
 [00:14:39] Will:  
 And Chowhound is a real hidden gem. I mean, it is an amazing resource. If you go there, you go to the city that you're going to, and you look at the - I mean, you don't even have to ask. You just look for the stuff.

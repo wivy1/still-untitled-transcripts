@@ -332,10 +332,10 @@ Right.
 That’s just another
 
 [00:07:58] Adam:  
-Some other amazing guy. And I think Spina and Gordon Tarpley know who it is. Yes, it's a
+Some other amazing guy. And I think Spina and Gordon Tarpley know who it is. Yes.
 
 [00:08:04] Norm:  
-Small community. Yeah, it's a very small community.
+It's a small community. Yeah, it's a very small community.
 
 [00:08:07] Adam:  
 If there's an excellent Chewie, it's only a few people.

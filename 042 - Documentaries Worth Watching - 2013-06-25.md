@@ -1211,7 +1211,7 @@ Really, really, really riveting, beautifully done, short and to the point.
 Okay.
 
 [00:26:15] Adam:  
-And he's working on a new one right now on a bigger scale. And I've talked to him a little bit about it. I called him up after I saw " Everything Is a Remix" just to say, dude, that was awesome. I haven't seen stuff that compelling in a long time.
+And he's working on a new one right now on a bigger scale. And I've talked to him a little bit about it. I called him up after I saw "Everything Is a Remix" just to say, dude, that was awesome. I haven't seen stuff that compelling in a long time.
 
 [00:26:30] Will:  
 I will go cue that up on the PC connected to the TV tonight.
