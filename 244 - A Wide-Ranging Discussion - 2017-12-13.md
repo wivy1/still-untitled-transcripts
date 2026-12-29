@@ -1391,7 +1391,7 @@ The wind rises.
 After our conversation about our frustration with Apple, I got several tweets from people going, " I work for Apple. There's no way to solve your problem." Yeah.
 
 [00:35:30] Will:  
-I. I. My favorite stealth Christmas movie, by the way, Batman Returns.
+My favorite stealth Christmas movie, by the way, Batman Returns.
 
 [00:35:35] Adam:  
 Ah, wow.

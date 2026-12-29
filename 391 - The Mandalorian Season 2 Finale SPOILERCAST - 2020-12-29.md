@@ -614,7 +614,7 @@ Yeah, yeah, yeah. I'll say that I wasn't spoiled that it was Luke, but I knew th
 No, I knew it was too early for that because yeah, Ben Solo is would only be five years old or something.
 
 [00:28:59] Joey:  
-Yeah. So what they could have done, what they could have done was instead of R2 show up behind Mark Hamill, Mark behind Luke, you have four-year-old Ben walk out and go, "Come with me, Grogu. I'll I'll look after you until the end." And then just and then just do a thriller freeze frame eyes.
+Yeah. So what they could have done was instead of R2 show up behind Mark Hamill, Mark behind Luke, you have four-year-old Ben walk out and go, "Come with me, Grogu. I'll I'll look after you until the end." And then just and then just do a thriller freeze frame eyes.
 
 [00:29:21] Adam:  
 Joey, I won't consider my life complete until you direct a horror feature. I'm just I'm laying that out there.
