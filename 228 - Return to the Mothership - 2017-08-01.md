@@ -496,7 +496,7 @@ No, we jumped right into working on this project,
 [00:14:47] Simone:  
 Yeah.
 
-[00:14:47] Adam:  
+[00:14:50] Adam:  
 And that was every day last week, long days.
 
 [00:14:53] Simone:  

@@ -286,7 +286,7 @@ They're geniuses, and they keep a notebook of every foam mix they've ever made
 [00:09:44] Tom Spina:  
 Yeah.
 
-[00:09:44] Adam:  
+[00:09:49] Adam:  
 And the temperature, humidity, elevation, everything matters.
 
 [00:09:55] Norm:  
@@ -709,7 +709,7 @@ Without going into, I feel like they do her a little bit of a disservice by the 
 [00:22:14] Tom Spina:  
 Um,
 
-[00:22:14] Norm:  
+[00:22:19] Norm:  
 Like, not as developed as I'd hoped.
 
 [00:22:22] Tom Spina:  

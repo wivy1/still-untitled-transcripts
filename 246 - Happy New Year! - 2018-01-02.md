@@ -403,7 +403,7 @@ It was cold as all. Get out!
 [00:10:03] Will:  
 Really,
 
-[00:10:03] Adam:  
+[00:10:07] Adam:  
 And there was a snow and ice storm.
 
 [00:10:10] Will:  

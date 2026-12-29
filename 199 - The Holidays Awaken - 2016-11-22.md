@@ -244,7 +244,7 @@ Really?
 [00:06:17] Adam:  
 Yeah.
 
-[00:06:17] Will:  
+[00:06:20] Will:  
 Do they not have lemons? What?
 
 [00:06:22] Adam:  

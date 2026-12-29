@@ -1159,7 +1159,7 @@ I watched Riverdale. Riverdale, the Archie and Veronica and Betty teen drama.
 [00:29:33] Adam:  
 Yeah,
 
-[00:29:33] Will:  
+[00:29:40] Will:  
 I think it was on the C W. Maybe I don't know.
 
 [00:29:42] Adam:  

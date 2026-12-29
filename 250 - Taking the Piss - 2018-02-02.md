@@ -193,7 +193,7 @@ And so one of the things that Gina and I were talking about the other day becaus
 [00:04:49] Adam:  
 Yeah.
 
-[00:04:49] Will:  
+[00:05:04] Will:  
 Spider Man was more than two hours.
 
 [00:05:06] Adam:  
@@ -598,7 +598,7 @@ John Reyes, who had sent me the pop vinyl figure that he built of me, showed up 
 [00:17:42] Norm:  
 Wait, what?
 
-[00:17:42] Adam:  
+[00:17:56] Adam:  
 That he had done with the graphics
 
 [00:17:58] Norm:  

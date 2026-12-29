@@ -88,7 +88,7 @@ You would need to shave the head. Have it. Have it a dome
 [00:02:07] Adam:  
 Yes.
 
-[00:02:07] Norm:  
+[00:02:11] Norm:  
 If you wanted to really have it. Yeah.
 
 [00:02:13] Adam:  
