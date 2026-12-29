@@ -164,7 +164,7 @@ Speaking of obsession, research.
 Yes. Well, I wanted to talk about research because all three of us are people who have done it for a living and do it as a hobby and really enjoy. Really enjoy delving into a subject and learning and gathering what we can about it on a deep level, and I just I wanted to talk about that because we've talked some about my research techniques, but I'd like to talk about your guys as well.
 
 [00:04:09] Will:  
-Well, so when I one of the things I realized really quickly in college was that having access to a lib the university library at a major American major you know university wherever it is in this of course I went to so to date myself I went to college in the fall of 1993. So we when we checked into school we were the first wave of kids that were issued a Unix or a VAX account. We had access to Usenet, IRC, Gopher, Archie, Telnet, like basic console shell commands. Lynx, I don't think they had on the system at that point because nobody could use. Why would you use the web? It makes no sense. And email, so we had
+Well, so when I - one of the things I realized really quickly in college was that having access to the university library at a major American major you know university wherever it is in this of course I went to so to date myself I went to college in the fall of 1993. So we when we checked into school we were the first wave of kids that were issued a Unix or a VAX account. We had access to Usenet, IRC, Gopher, Archie, Telnet, like basic console shell commands. Lynx, I don't think they had on the system at that point because nobody could use. Why would you use the web? It makes no sense. And email, so we had
 
 [00:04:51] Adam:  
 The web was for amateurs,

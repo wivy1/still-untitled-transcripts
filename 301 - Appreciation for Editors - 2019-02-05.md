@@ -710,7 +710,7 @@ I always wonder how editor directors do their thing, and I know because Rian Joh
 I'm not sure.
 
 [00:26:25] Adam:  
-I think that it's look. I think of editing. Look, I've done stop motion animation. I've done it enough to know that I could do it if you forced me to. But it's a very specific gene pool of people who need to animate. We've met a lot of them through Tippett, et cetera, and I know that's not my gene pool. And same with editing. I've done it. I've learned enough about it to have genuine, deep respect for the practitioners of it at a high level. And it's not my gene pool. But like, I can really understand being a director. Steven Soderbergh shoots his own movies, and I totally get that.
+I think that it's - look, I think of editing - look, I've done stop motion animation. I've done it enough to know that I could do it if you forced me to. But it's a very specific gene pool of people who need to animate. We've met a lot of them through Tippett, et cetera, and I know that's not my gene pool. And same with editing. I've done it. I've learned enough about it to have genuine, deep respect for the practitioners of it at a high level. And it's not my gene pool. But like, I can really understand being a director. Steven Soderbergh shoots his own movies, and I totally get that.
 
 [00:27:05] Will:  
 I can see that.
