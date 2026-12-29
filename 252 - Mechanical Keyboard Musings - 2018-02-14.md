@@ -280,10 +280,10 @@ And gives me what I need
 [00:07:40] Norm:  
 Because you want reliability and you want the satisfaction of a mechanical keyboard,
 
-[00:07:40] Adam:  
+[00:07:44] Adam:  
 Mm-hmm.
 
-[00:07:40] Norm:  
+[00:07:45] Norm:  
 And sometimes those things come at odds.
 
 [00:07:47] Adam:  
@@ -443,7 +443,7 @@ That is so awesome.
 I'm on a couple.
 
 [00:10:14] Will:  
-There's a hole. There's a hole that once you go down. It started when Norm and I built. The I got him completely blanking on the name. The columnar. You want a normal QWERTY layout too? That's the thing
+There's a hole. There's a hole that once you go down. It started when Norm and I built. The I got him completely blank on the name. The columnar. You want a normal QWERTY layout too? That's the thing
 
 [00:10:27] Adam:  
 Yeah. I don’t need the Dvorak.

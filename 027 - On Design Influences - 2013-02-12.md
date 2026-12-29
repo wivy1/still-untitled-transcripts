@@ -32,7 +32,7 @@ I think they saw it last time.
 Oh, sure.
 
 [00:00:19] Will:  
-Yeah, with the wide shot on the, of us on the couch? But yeah, I'm back. Everybody's here.
+Yeah, with the wide shot of us on the couch? But yeah, I'm back. Everybody's here.
 
 [00:00:25] Adam:  
 Welcome back.

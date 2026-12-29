@@ -238,7 +238,7 @@ We had some other Star Wars related activities in the office around our shop thi
 [00:10:17] Adam:  
 Yeah.
 
-[00:10:17] Norm:  
+[00:10:26] Norm:  
 Because we haven't talked about this yet. Last week,
 
 [00:10:29] Adam:  

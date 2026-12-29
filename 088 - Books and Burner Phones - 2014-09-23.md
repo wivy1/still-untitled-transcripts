@@ -890,7 +890,7 @@ Right.
 Like I miss the page turning.
 
 [00:20:47] Adam:  
-It's funny because I was thinking this directly segues into something that I was thinking while reading one of the books I read Wild by Cheryl Strayed. Which is just about to be a movie starring Reese Witherspoon.
+It's funny because I was thinking this directly segues into something that I was thinking while reading one of the books I read, Wild by Cheryl Strayed. Which is just about to be a movie starring Reese Witherspoon.
 
 [00:20:58] Will:  
 Okay.

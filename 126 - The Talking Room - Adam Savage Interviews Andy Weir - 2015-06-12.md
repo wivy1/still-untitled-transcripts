@@ -326,7 +326,7 @@ I can't believe I'm that.
 I do now.
 
 [00:12:33] Adam:  
-The most surprising, I figure we're getting to that. But that's one of the most surprising things I find about this book is that this is all research you've done without talking to NASA engineers. I'm gobsmacked by that.
+That's maybe the most surprising, I figure we're getting to that. But that's one of the most surprising things I find about this book is that this is all research you've done without talking to NASA engineers. I'm gobsmacked by that.
 
 [00:12:45] Andy Weir:  
 Oh, well, I really enjoy doing research. I enjoy doing the science and sitting down doing the math. It's like that's fun to me.

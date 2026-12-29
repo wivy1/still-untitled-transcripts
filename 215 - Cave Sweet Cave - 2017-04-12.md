@@ -1498,7 +1498,7 @@ And both that and Ghost in the Shell pull from the visual language of movies,
 [00:41:51] Adam:  
 Yes.
 
-[00:41:51] Norm:  
+[00:41:56] Norm:  
 Which is not a bad thing.
 
 [00:41:57] Adam:  

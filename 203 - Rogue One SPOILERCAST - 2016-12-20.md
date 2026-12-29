@@ -560,7 +560,7 @@ Interesting
 Spoilers come out.
 
 [00:13:34] Norm:  
-But it's always fun to go back and watch how they marketed the films. And one of the best messages they got over the weekend and it was from Joey, who did not know much about Rogue One going into it. He said, " Donnie Yen's in this movie."
+But it's always fun to go back and watch how they marketed the films. And one of the best messages they got over the weekend and it was from Joey, who did not know much about Rogue One going into it. He said, " Donnie Yen's in this movie?"
 
 [00:13:47] Adam:  
 I love Donnie Yen in this movie. Let's talk about Rogue One.

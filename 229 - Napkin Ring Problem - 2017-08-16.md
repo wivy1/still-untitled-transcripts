@@ -1123,10 +1123,10 @@ At any rate, we spent some time talking about the napkin ring paradox. Wow! I me
 [00:25:06] Will:  
 So it has to work with a sphere, though it has to be a perfect sphere or something close to a perfect sphere. Yeah.
 
-[00:25:06] Adam:  
+[00:25:10] Adam:  
 Absolutely.
 
-[00:25:06] Will:  
+[00:25:11] Will:  
 So the Earth wouldn't work; it's squish.
 
 [00:25:13] Norm:  

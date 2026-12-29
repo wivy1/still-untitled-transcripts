@@ -1418,10 +1418,10 @@ I finished it
 I finished Dark Forest.
 
 [00:37:06] Norm:  
-Let's say. The Tuesday after Thanksgiving.
+Let's say the Tuesday after Thanksgiving.
 
 [00:37:10] Adam:  
-Tuesday after Thanksgiving, we'll talk about Dark Forest, and then now it's then it's time to start reading the third one.
+Tuesday after Thanksgiving, we'll talk about Dark Forest, and then now it's time to start reading the third one.
 
 [00:37:14] Will:  
 Yeah, I've had enough of a buffer because it's been like a month and a half. Okay, see you guys next week.

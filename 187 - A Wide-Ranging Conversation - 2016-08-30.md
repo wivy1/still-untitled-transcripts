@@ -14,10 +14,10 @@ I am Simone.
 I am Tom.
 
 [00:00:42] Will:  
-Hey, so Tom Sachs is is our, I guess, you’re our substitute Adam this week. Is that fair?
+Hey, so Tom Sachs is our, I guess, you’re our substitute Adam this week. Is that fair?
 
 [00:00:48] Tom:  
-I've got my. I am wearing my fedora.
+I've got my - I am wearing my fedora.
 
 [00:00:51] Will:  
 Okay, very good. So, Tom, if you don't know Tom, Tom is a sculptor. He has made amazing art, and you kind of I shall let you describe because I always feel like a jerk describing other people's work.
