@@ -437,7 +437,7 @@ At least it felt like it had a plan. Yeah,
 22 films. I think I did the math last night. Something like $4.5 billion worth of film making.
 
 [00:11:48] Will:  
-Yeah. So, the theater that I went to see this in Japan Town because that's where I could get tickets on Friday afternoon after it opened. They had a sign on the door as you walked out that said, "Hey, don't talk about the film until you're out of the lobby."
+Yeah. So, the theater that I went to see this in Japan Town because that's where I could get tickets on Friday after it opened. They had a sign on the door as you walked out that said, "Hey, don't talk about the film until you're out of the lobby."
 
 [00:12:02] Adam:  
 Nice,

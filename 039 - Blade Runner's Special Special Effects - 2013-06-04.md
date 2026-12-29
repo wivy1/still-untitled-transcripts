@@ -272,7 +272,7 @@ So it was after he died.
 I watched. It was a DVD, yeah.
 
 [00:05:12] Adam:  
-Right. So after he died, his family passed all of his material and sketches and script onto Spielberg to direct it, and so it was unbelievable to me to actually get to work on this film I've been following. I couldn't. I thought we were working on another Blade Runner, and my team and I at Industrial Light and Magic, our job was to take the buildings for New York and make them look like they'd been immersed in water for 50 years to do all the damage and destroy buildings in New York. And I've rarely had so much fun.
+Right. So after he died, his family passed all of his material and sketches and script onto Spielberg to direct it, and so it was unbelievable to me to actually get to work on this film I've been following. I couldn't - I thought we were working on another Blade Runner, and my team and I at Industrial Light and Magic, our job was to take the buildings for New York and make them look like they'd been immersed in water for 50 years to do all the damage and destroy buildings in New York. And I've rarely had so much fun.
 
 [00:05:42] Will:  
 That, that, that it seems like, like that's, that's got to be right up there with like blowing up the White House in Independence Day.

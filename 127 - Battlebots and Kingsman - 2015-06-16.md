@@ -740,10 +740,10 @@ No, no, but I mean, I so I watched the Sean Connery ones and loved those because
 I totally agree,
 
 [00:24:16] Will:  
-But those start out really gritty, and then they get a little silly, and then they get gritty again, and then Roger Moore comes in, and Roger Moore is just silly and campy from the go. Yeah. I also had seen in like Flint when I was a or one of those Flint movies on like the Saturday afternoon movies when I was a kid. They were regular regularly shown after cartoons, and like between those, at some point I couldn't tell the difference. I remember
+But those start out really gritty, and then they get a little silly, and then they get gritty again, and then Roger Moore comes in, and Roger Moore is just silly and campy from the go. Yeah. I also had seen in like Flint when I was a or one of those Flint movies on like the Saturday afternoon movies when I was a kid. They were regularly shown after cartoons, and like between those, at some point I couldn't tell the difference. I remember
 
 [00:24:41] Adam:  
-That James Coburn was Flint.
+That James Coburn was Flint?
 
 [00:24:42] Will:  
 I think so. Yeah. 
@@ -1013,7 +1013,7 @@ It wasn't as bad as a Mission Impossible movie.
 Yeah.
 
 [00:30:34] Norm:  
-But think about if the theme of the movie is the these super agents are all working on their own and they're all superheroes basically and they're bringing in and Mark Strong hammers in you got to work together because otherwise they'll die.
+But think about if the theme of the movie is these super agents are all working on their own and they're all superheroes basically and they're bringing in and Mark Strong hammers in you got to work together because otherwise they'll die.
 
 [00:30:34] Adam:  
 Right.

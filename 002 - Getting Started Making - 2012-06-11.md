@@ -410,7 +410,7 @@ Yeah. So there are -
 Hardware stores.
 
 [00:19:24] Adam:  
-Hardware stores are phenomenal sources. My parents understood my penchant for making things, and if parents, if you have a kid who is interested in making, my parents gave me the charge account, the ability to use the charge account at the hardware store in my hometown. And there are a few things they did for me that were more, more important in terms of making me feel autonomous. So then when I wanted to make juggling rings, and I found a book that told you a cheap way to do it out of plastic hose, I just went down to the hardware store and bought a bunch of plastic hose and tape. And they never begrudged me those expenses. I never abused it. Amazingly, I'm shocked that I never set anything on fire and then I never abused the -
+Hardware stores are phenomenal sources. My parents understood my penchant for making things, and if - parents, if you have a kid who is interested in making, my parents gave me the charge account, the ability to use the charge account at the hardware store in my hometown. And there are a few things they did for me that were more, more important in terms of making me feel autonomous. So then when I wanted to make juggling rings, and I found a book that told you a cheap way to do it out of plastic hose, I just went down to the hardware store and bought a bunch of plastic hose and tape. And they never begrudged me those expenses. I never abused it. Amazingly, I'm shocked that I never set anything on fire and then I never abused the -
 
 [00:20:05] Will:  
 Diesel and, yeah, fertilizer.

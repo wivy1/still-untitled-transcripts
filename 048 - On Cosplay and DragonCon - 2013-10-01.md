@@ -539,7 +539,7 @@ In their own work,
 Absolutely.
 
 [00:18:44] Norm:  
-And there was a documentary I saw recently about the Atlanta cosplay scene. I think it was the public television station. It's online. I'll link to it in the show notes. But it's wonderful because these there are seamstresses, there are prop makers, and husband wife. Couples who are working together.
+And there was a documentary I saw recently about the Atlanta cosplay scene. I think it was the public television station. It's online. I'll link to it in the show notes. But it's wonderful because there are seamstresses, there are prop makers, and husband-wife couples who are working together.
 
 [00:19:04] Adam:  
 Well, I've been finding, as I look about and commission different people for different types of costume work that I need done, I'm finding the cosplayers of Etsy to be a fantastic and wonderful resource because they're out there showing the stuff that they've made, the commissions they made for other people, the stuff they've made for themselves. You get to see them wearing it at the cons, and then you know because you're a cosplayer, instead of you know I've taken I guess my V for Vendetta tunic was made by buying one that was pretty close, buying fabric that was dead to rights, perfect, and then taking it to my tailor. I got a guy who does tailoring for me in San Francisco, and you know it cost about the same as it would to commission someone on Etsy, but there wasn't that interaction of the thrill of working on something together.
@@ -665,7 +665,7 @@ Well, I know Ben Affleck doesn't do it.
 No, and I generally don't do it. I don't do it on the MythBuster forums, but I do do it on the Tested forums because I feel like the community is really, really. It's a great community, and there's nobody. There's no trolling going on out there, and I really appreciate it. So I read those. We read those comments on iTunes. It really matters.
 
 [00:27:04] Norm:  
-I also want to give one last shout out. We have the Inventern competition going right now. We're looking for your next assistant to work with you on a special project. The official deadline is October 7, so it's about a week left. All information
+I also want to give one last shout out. We have the Inventern competition going right now. We're looking for your next assistant to work with you on a special project. The official deadline is October 7, so it's about a week left. All information -
 
 [00:27:19] Adam:  
 The clock is ticking. We've got a lot of entries, and they're fantastic.

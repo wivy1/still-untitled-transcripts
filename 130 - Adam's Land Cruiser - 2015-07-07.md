@@ -617,7 +617,7 @@ It's a diesel with two tanks, two batteries. This is a real zombie prepper survi
 Yeah,
 
 [00:14:59] Adam:  
-And I've. Just I've fallen back in love with it. I've been making this more mods on it, and I want to do a piece on it.
+And I've just fallen back in love with it. I've been making this more mods on it, and I want to do a piece on it.
 
 [00:14:59] Will:  
 Yeah,

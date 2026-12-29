@@ -626,7 +626,7 @@ I think I always crave doing whatever I'm not doing at the time.
 Yeah, that checks out.
 
 [00:26:34] Michael Green:  
-No, I try to. I mean, you're usually juggling a couple things. No, you know what? I am happiest when we're making something. When we're taking an idea and actualizing it into a script, or we're taking a script and actualizing it into a cut. Or we're shooting something, or we're producing something like just making stuff with your hands. But I guess not with your hands because I don't know how to do that. Like I can't draw. Really, I cannot. I cannot draw. Fun fact: Ridley Scott paints like a Dutch master.
+No, I try to. I mean, you're usually juggling a couple things. No, you know what? I am happiest when we're making something, when we're taking an idea and actualizing it into a script, or we're taking a script and actualizing it into a cut. Or we're shooting something, or we're producing something like just making stuff with your hands. But I guess not with your hands because I don't know how to do that. Like I can't draw. Really, I cannot. I cannot draw. Fun fact: Ridley Scott paints like a Dutch master.
 
 [00:27:03] Adam:  
 I am. I love his drawings. I think I recently.

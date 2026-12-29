@@ -32,7 +32,7 @@ I think that's still running right now. They're still live. Last I saw, George L
 I very much appreciate it. Last night during Sean Penn's reading for Best Picture, he said something about that the only crime in filmmaking is dullness. And Paul F. Tompkins immediately tweeted, " The only crime is dullness." Was just spoken unironically from the Oscar stage
 
 [00:01:39] Norm:  
-by Sean Penn.
+By Sean Penn.
 
 [00:01:42] Adam:  
 Yeah.
@@ -43,10 +43,10 @@ Ah, we're talking about the Oscars today.
 [00:01:45] Will:  
 Yeah. So, so what? I stopped. I watched the first three awards and was like, " Well, this is. I got all I need. I'm good."
 
-[00:01:45] Adam:  
+[00:01:51] Adam:  
 Oh.
 
-[00:01:45] Will:  
+[00:01:52] Will:  
 I came back in for the Lady Gaga musical number, which was amazing.
 
 [00:01:55] Adam:  
