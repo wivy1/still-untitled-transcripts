@@ -1040,10 +1040,10 @@ No, it's not in the cockpit. It's actually it's from the cabin. It's a cabin rea
 I thought a Vickers was a pew pew pew airplane, not a swoosh airplane.
 
 [00:27:49] Adam:  
-No, I think it
+No, I think.
 
 [00:27:50] Will:  
-Makes sense. It looks like
+It makes sense. It looks like
 
 [00:27:51] Adam:  
 It looks like the portcullis of my knowledge.

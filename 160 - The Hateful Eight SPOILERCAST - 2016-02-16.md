@@ -950,7 +950,7 @@ From the future or the past? I don't know which. The thing that I loved, one of 
 And I got to talk to Samm Levine a few years ago. Kevin Pollak came up to San Francisco and interviewed me on his wonderful podcast, and Samm Levine is his right hand in that podcast. Samm Levine was in Freaks and Geeks; it's a wonderful actor, and he's also in. He is also in. I'm sorry, Inglourious Basterds.
 
 [00:22:07] Will:  
-He's one of the. He's one of Brad Pitt's guys.
+He's one of Brad Pitt's guys.
 
 [00:22:09] Adam:  
 He's one of Brad Pitt's men. Yeah, Aldo Raine's men. And he told me that the prop master on Tarantino's films is having so much fun. All of their pockets were full of period stuff, stuff you never see on camera: matchbooks and business cards and lighters. And I mean, it's just like they had a field day.

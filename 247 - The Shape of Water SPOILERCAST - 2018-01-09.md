@@ -752,10 +752,10 @@ Exactly. Exactly. Still Doug Jones though, and so
 As the performer,
 
 [00:15:54] Norm:  
-Yeah. And so Shape of Water, an idea that. Actually, from his writing partner on The Strain, I believe, came up the idea. It said, " What if it was a love story between a creature and not the scientists, but of like the janitors in the place?" Or the
+Yeah. And so Shape of Water, an idea that. Actually, from his writing partner on The Strain, I believe, came up the idea. It said, " What if it was a love story between a creature and not the scientists, but of like the janitors in the place?" Or
 
 [00:16:10] Will:  
-People who have to take care of the people you don't see in the movie usually.
+The people who have to take care of the people you don't see in the movie usually.
 
 [00:16:13] Norm:  
 Exactly, and he laughed.
