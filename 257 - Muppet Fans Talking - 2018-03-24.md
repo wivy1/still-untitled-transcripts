@@ -569,7 +569,7 @@ And we're even starting to see legislative small at this point legislative victo
 Totally, yeah, totally. So I just wanted to get that out there.
 
 [00:16:59] Norm:  
-Oh, absolutely. One thing that also happened since we recorded last episode was the release of a film that premiered at South by Southwest, I believe, last year. Muppet Guys. Talking.
+Oh, absolutely. One thing that also happened since we recorded last episode was the release of a film that premiered at South by Southwest, I believe, last year. Muppet Guys Talking.
 
 [00:17:11] Adam:  
 Yes.
@@ -599,7 +599,7 @@ I saw it with you.
 Yes.
 
 [00:17:59] Norm:  
-Yes, and I don't know them personally, but watching it made them feel like real. And gave me such a better sense of who they were as people.
+Yes, and I don't know them personally, but watching it made them feel like real and gave me such a better sense of who they were as people.
 
 [00:18:11] Adam:  
 Totally.

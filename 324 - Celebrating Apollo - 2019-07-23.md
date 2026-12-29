@@ -1079,7 +1079,7 @@ Yeah, he was sitting in your seat.
 Oh my god! All those weird compositions. And I described it to someone else. I watched it a second time. I was like, "You know what this feels like? This feels like what if you gave Werner Herzog the job to make this documentary?" Because of all these unbroken, beautiful cuts, right? Just those long cuts are something that more documentaries should have because you end up your consciousness ends up changing while you're watching this stuff for so long.
 
 [00:38:53] Will:  
-I mean, you think about what our field of vision is as humans, and those long cuts are the long sweeping shots are how you get as close to that as you can.
+I mean, you think about what our field of vision is as humans, and those long cuts are... the long sweeping shots are how you get as close to that as you can.
 
 [00:39:00] Adam:  
 Yeah.

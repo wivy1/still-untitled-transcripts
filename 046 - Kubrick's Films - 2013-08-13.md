@@ -347,7 +347,7 @@ Wait, and what? Letting them see American remakes of classic films, good and bad
 Yeah.
 
 [00:06:24] Adam:  
-Seven Samurai, The Magnificent Seven Sanjuro, Yojimbo.
+Seven Samurai, The Magnificent Seven, Sanjuro, Yojimbo.
 
 [00:06:31] Will:  
 Hidden Fortress. Star Wars.
@@ -617,7 +617,7 @@ It was a good segue. You gave like four intros.
 There were many opportunities.
 
 [00:13:38] Will:  
-It's been a great show, guys. We'll see you all next Thursday. I guess we're going to talk about Stanley Kubrick. Then
+It's been a great show, guys. We'll see you all next Thursday. I guess we're going to talk about Stanley Kubrick then.
 
 [00:13:44] Adam:  
 Let's talk about Stanley.

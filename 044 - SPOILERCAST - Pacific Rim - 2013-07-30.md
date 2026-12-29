@@ -164,7 +164,7 @@ Maybe three and a half. Yeah,
 I've got some around here somewhere.
 
 [00:04:14] Will:  
-I'm I, Why am I not surprised?
+Why am I not surprised?
 
 [00:04:17] Norm:  
 Well, if we're talking about things that are scaled big and small,

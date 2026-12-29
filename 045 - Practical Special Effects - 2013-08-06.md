@@ -362,7 +362,7 @@ So we should explain how those work. They were men, obviously men inside the big
 Yes,
 
 [00:10:51] Will:  
-But then the heads were all. Remote-controlled prosthetics, puppets, basically.
+But then the heads were all remote-controlled prosthetics, puppets, basically.
 
 [00:10:56] Adam:  
 Not only that, they were controlled by a kind of a really smart system. And over the last decade, a couple of decades, there's been a lot of advancements in this. But these, where the puppeteers were actually moving their hands to make the characters talk, and they were getting extra gesture in the hand, just like a muppet does. You know, Jim Henson moved his hand in a specific way, and Kermit would frown or smile or look nonplussed. All of that is just based on the hand. So they built that functionality into the puppeteer. So just a couple guys could run all these really elaborate facial mechanics and get an impressively wide range of emotion.
