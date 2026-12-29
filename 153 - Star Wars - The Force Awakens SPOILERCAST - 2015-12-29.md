@@ -409,10 +409,10 @@ Well, I think that I felt like I was watching a plot that was as goofy as Star W
 [00:08:49] Will:  
 Well, it was as goofy as Star Wars because it was Star Wars,
 
-[00:08:49] Adam:  
+[00:08:52] Adam:  
 Right?
 
-[00:08:49] Will:  
+[00:08:52] Will:  
 Like it's the same movie.
 
 [00:08:53] Norm:  
