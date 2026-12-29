@@ -215,7 +215,7 @@ That should listen. I think that's. I totally think we should post that.
 I tweeted out just a small selection. It is a giant collection. It was amazing. It was the look in his eyes, and every time we walked into a new section to see what was there, it was pure joy. Oh,
 
 [00:08:51] Norm:  
-But I think to answer your question, that was at the Barbican Center for this special exhibit, which I knew having read about it online. I would want to bring a DSLR. For the first half of the trip, I didn't bring the DSLR around and walking around because it's a little heavy. It's five pounds, and we want to do a lot of walking. And I just had the iPhone, and I wasn't happy with those photos. Yeah,
+But I think to answer your question, that was at the Barbican Center for this special exhibit, which I knew, having read about it online, I would want to bring a DSLR. For the first half of the trip, I didn't bring the DSLR around and walking around because it's a little heavy. It's five pounds, and we want to do a lot of walking. And I just had the iPhone, and I wasn't happy with those photos. Yeah,
 
 [00:09:09] Adam:  
 Really,
@@ -290,7 +290,7 @@ It is the title of this podcast. It is going to be a spoiler cast. The funny sto
 Yeah,
 
 [00:11:39] Norm:  
-The movie came out I think June 1. First, I want to say in the states, and the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
+The movie came out I think June 1, I want to say, in the states, and the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
 
 [00:12:05] Adam:  
 They thought that globally or U S.

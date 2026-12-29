@@ -1151,7 +1151,7 @@ Hmm.
 Right, the sentience of the alleged sentience. So it's a fascinating thing to interact with these beings. They're just so alien.
 
 [00:28:11] Will:  
-Well, I mean, years ago I read a document or watched a documentary. read a article in one after the other. can't remember which way it was about octopus problem solving and like how fiendish how fiendishly difficult it is to keep octopuses in captivity because they are escape artists.
+Well, I mean, years ago I read a document or watched a documentary, read a article in one after the other. Can't remember which way it was, about octopus problem solving and like how fiendish how fiendishly difficult it is to keep octopuses in captivity because they are escape artists.
 
 [00:28:11] Unknown speaker (Will, Adam second reply possible):  
 [Will] Yeah. [Adam] Yeah.

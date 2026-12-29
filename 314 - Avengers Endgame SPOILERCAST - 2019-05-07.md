@@ -251,7 +251,7 @@ Almost very self aware of that.
 Yeah.
 
 [00:05:15] Adam:  
-And Also, like I really approve. So we'll get to spoilers. We're still talking impressions, but I thought that the way in which they put a bow on the entire MCU, all 21 films plus this one, was really well done. And I know the word the phrase "fan service" gets bandied around both as an explanatory phrase, but also as an insulting phrase sometimes. I thought this was a great example of them. I could see them sitting around in a room, Feige and his team, going, "All right, well, we really want to we want to hit these marks, but we don't want it to feel like we're just hitting them just to hit them." And it really didn't. It really felt like
+And also, like I really approve. So we'll get to spoilers. We're still talking impressions, but I thought that the way in which they put a bow on the entire MCU, all 21 films plus this one, was really well done. And I know the word the phrase "fan service" gets bandied around both as an explanatory phrase, but also as an insulting phrase sometimes. I thought this was a great example of them. I could see them sitting around in a room, Feige and his team, going, "All right, well, we really want to we want to hit these marks, but we don't want it to feel like we're just hitting them just to hit them." And it really didn't. It really felt like
 
 [00:05:52] Norm:  
 There were culminations. They were earned.
@@ -260,7 +260,7 @@ There were culminations. They were earned.
 Yeah, we were getting full arcs,
 
 [00:05:55] Will:  
-And the fan service felt entirely earned and was lovely and felt impactful in a way that it often. Doesn't
+And the fan service felt entirely earned and was lovely and felt impactful in a way that it often doesn't.
 
 [00:06:04] Adam:  
 I also? This was the first time I cosplayed to a film screening. I put on my Civil War Captain America suit.

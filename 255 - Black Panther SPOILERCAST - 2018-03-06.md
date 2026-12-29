@@ -404,7 +404,7 @@ On Lord of the Rings, they had I think four and sometimes five units, and I know
 Huh. I mean, part of me says, yeah, that's awesome that he's like watches the whole thing. The other part of me says, hey, that's a valuable spot for people who are coming up to like get time on camera.
 
 [00:09:55] Adam:  
-Yeah, totally. No, I mean that was the thing. Those I can't remember if we talked about this on the podcast, but we've talked about it personally so much is that on the behind the scenes of Lord of the Rings, you can watch them having to watch. Two hours plus of dailies every single day from all the multiple camera departments, and the only one who could seem to stay awake till the end of every single session was Peter.
+Yeah, totally. No, I mean that was the thing. Those I can't remember if we talked about this on the podcast, but we've talked about it personally so much is that on the behind the scenes of Lord of the Rings, you can watch them having to watch two hours plus of dailies every single day from all the multiple camera departments, and the only one who could seem to stay awake till the end of every single session was Peter.
 
 [00:10:17] Will:  
 I mean, look, you know him better than we do, than I do, obviously. But I mean, he seems like he is just a an unstoppable force, basically.

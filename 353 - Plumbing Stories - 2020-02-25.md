@@ -734,7 +734,7 @@ Norm and I we had a meal in Auckland Airport. We had a two hour layover in Auckl
 Oh man!
 
 [00:15:24] Adam:  
-In the Auckland Airport, I had some pork and shrimp dumplings with a pork steamed pork bun. Those dumplings were legit, as good as any dumplings I've ever had. They were stellar.
+In the Auckland Airport, I had some pork and shrimp dumplings with a steamed pork bun. Those dumplings were legit, as good as any dumplings I've ever had. They were stellar.
 
 [00:15:38] Will:  
 How they set up the kingdom of?

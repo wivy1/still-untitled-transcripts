@@ -1403,7 +1403,7 @@ something happens, right? Like.
 So the thing for me watching Birdman is, I the tension because there was no cut. You wait for those cuts for the tension to release tension in the film. And by the end of that movie, I was so just like my shoulders were clenched.
 
 [00:31:11] Norm:  
-Well, Birdman had the passing of time. They would do. He would pan to looking out a window, and you would see the sunset.
+Well, Birdman had the passing of time. They would do - he would pan to looking out a window, and you would see the sunset.
 
 [00:31:16] Unknown (Adam, Norm, or Will):  
 So.

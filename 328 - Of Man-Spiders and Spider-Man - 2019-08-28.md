@@ -395,7 +395,7 @@ I do want to give a couple shout outs at Silicon Valley Comic Con. Got a chance 
 Yeah.
 
 [00:08:08] Norm:  
-And I mean, artist alley, I think for a con like this size, is the best place. Where artists have small tables, and you can find all sorts of diverse art. There was someone there doing Miyazaki inspired art, but set in San Francisco, like Catbus running through the Golden Gate Bridge.
+And I mean, artist alley, I think for a con like this size, is the best place where artists have small tables, and you can find all sorts of diverse art. There was someone there doing Miyazaki inspired art, but set in San Francisco, like Catbus running through the Golden Gate Bridge.
 
 [00:08:23] Will:  
 Oh, man. Really?
@@ -428,7 +428,7 @@ Scale. Yeah, real small, and they're all wax sculpted and then hand cast. I boug
 Like lost wax sculpting?
 
 [00:09:05] Adam:  
-That's awesome. That's rad. I love Silicon Valley Con. It's a. It is a delightful. It's lovely that it's homegrown, but I also the fan interactions just feel more and more. Like a long term friendship.
+That's awesome. That's rad. I love Silicon Valley Con. It's a. It is a delightful. It's lovely that it's homegrown, but I also the fan interactions just feel more and more like a long term friendship.
 
 [00:09:18] Will:  
 I had intended to come this year and was sad that I had to cancel, but next year I'll be there. It sounds like it's a really good time.

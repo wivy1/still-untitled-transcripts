@@ -1070,7 +1070,7 @@ I'm going to try and go this week.
 Yeah.
 
 [00:27:08] Norm:  
-So there, if you're going to watch that, God, I don't want to get the name of the movie wrong, but the Daveed Diggs movie as well. Is both worth watching?
+So there, if you're going to watch that, God, I don't want to get the name of the movie wrong, but the Daveed Diggs movie as well is both worth watching.
 
 [00:27:20] Adam:  
 Right, right, right. What is that movie called?
