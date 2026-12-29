@@ -284,7 +284,7 @@ And, sorry.
 Sorry, since it's been you know tentatively completed because I know you guys are going to continue some work on it, mm-hmm you've been doing improvements. Like every time we stop by the cave, there's check out this thing you've done to it, and check out this thing.
 
 [00:14:00] Adam:  
-Well, so and I went through many iterations of how to display it. At first, I thought that it might. Sail around the pool table, and I designed, I built this whole idea in my head of a of an oval track around the pool table, so the blimp would go, and you could turn it on. And then once it was done, it was so singularly beautiful that I didn't want to add an extra show to it. I wanted it to be something that you could just really grok and see. And so I bought on eBay a chunk of inch and a quarter thick steel plate, plasma cut out of a piece of trench plate, and I could tell that it's trench plate because I ground a bunch of asphalt off the top of it.
+Well, so and I went through many iterations of how to display it. At first, I thought that it might sail around the pool table, and I designed, I built this whole idea in my head of a of an oval track around the pool table, so the blimp would go, and you could turn it on. And then once it was done, it was so singularly beautiful that I didn't want to add an extra show to it. I wanted it to be something that you could just really grok and see. And so I bought on eBay a chunk of inch and a quarter thick steel plate, plasma cut out of a piece of trench plate, and I could tell that it's trench plate because I ground a bunch of asphalt off the top of it.
 
 [00:14:44] Unknown (Kayte or Norm):  
 Wow!

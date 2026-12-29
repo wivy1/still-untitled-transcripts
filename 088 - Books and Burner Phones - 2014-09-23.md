@@ -647,7 +647,7 @@ Well, no. So I guess about a week in our assistant realized that we were being s
 Oh, okay.
 
 [00:13:38] Adam:  
-And frankly. That is phenomenal for travel because you don't really need to be calling people and being available on text to the U.S. was actually fantastic in terms of my ability to conduct business. In some parts of Australia, in New Zealand, you're five hours. You're well. It's technically you're 19 hours ahead.
+And frankly, that is phenomenal for travel because you don't really need to be calling people and being available on text to the U.S. was actually fantastic in terms of my ability to conduct business. In some parts of Australia, in New Zealand, you're five hours. You're well. It's technically you're 19 hours ahead.
 
 [00:14:13] Will:  
 Yeah.
@@ -656,7 +656,7 @@ Yeah.
 Right. Or five hours behind, except it's tomorrow.
 
 [00:14:15] Will:  
-Tomorrow, Yeah.
+Tomorrow, yeah.
 
 [00:14:16] Adam:  
 And in Australia, you're seven hours behind or nine hours behind, and I have to say, nine hours behind, which is where you are when you're in Perth on the west coast of Australia, is the most diabolical. Can't do anything to the United States with a nine-hour lag.

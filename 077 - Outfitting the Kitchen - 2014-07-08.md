@@ -1610,7 +1610,7 @@ I think that's everything. Saucepan,
 Baking sheet.
 
 [00:40:51] Adam:  
-Baking sheet. I'll tell you one thing that I've started to do now that we all have printers that are also copiers and fax machines and telex machines, etc. Is that when I'm copying a recipe, I go and take the cookbook upstairs and I make a copy of it so that I don't have to have the cookbook open. I know it sounds a little precious.
+Baking sheet. I'll tell you one thing that I've started to do now that we all have printers that are also copiers and fax machines and telex machines, etc. is that when I'm copying a recipe, I go and take the cookbook upstairs and I make a copy of it so that I don't have to have the cookbook open. I know it sounds a little precious.
 
 [00:41:07] Will:  
 Hold on.
@@ -1637,10 +1637,10 @@ With the complete everything we've made for the last since I started doing this 
 I like that.
 
 [00:41:29] Will:  
-It's a and then we just have it. It's on the iPad when you're in the kitchen. The iPad is a surprisingly indestructible kitchen device.
+And then we just have it. It's on the iPad when you're in the kitchen. The iPad is a surprisingly indestructible kitchen device.
 
 [00:41:35] Adam:  
-I totally I have a bunch of recipes on Evernote, but I haven't put them together like that. I think that's a great idea. There you go. Maybe we can share some.
+I have a bunch of recipes on Evernote, but I haven't put them together like that. I think that's a great idea. There you go. Maybe we can share some.
 
 [00:41:42] Will:  
 Yeah, yeah. I’ll send some over.

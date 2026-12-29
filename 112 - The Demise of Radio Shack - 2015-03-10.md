@@ -617,7 +617,7 @@ Well we can make that happen.
 Let's do that. We have to do that.
 
 [00:24:38] Will:  
-We'll see you guys next week. Like us on YouTube. Review us on iTunes. Thank you guys for supporting. Still Untitled. See you guys next week.
+We'll see you guys next week. Like us on YouTube. Review us on iTunes. Thank you guys for supporting Still Untitled. See you guys next week.
 
 [00:24:44] Adam:  
 Bye.

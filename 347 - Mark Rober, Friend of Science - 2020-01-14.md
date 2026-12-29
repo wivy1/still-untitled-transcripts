@@ -185,7 +185,7 @@ But this is a whole nother. Yeah,
 Yeah,
 
 [00:04:49] Adam:  
-Yeah. You know it's funny. I like talk to crowds and. I'll do appearances, like I'm sure you do,
+Yeah. You know it's funny. I like talk to crowds and I'll do appearances, like I'm sure you do,
 
 [00:04:55] Mark Rober:  
 Yeah, sure.

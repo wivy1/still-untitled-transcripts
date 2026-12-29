@@ -470,7 +470,7 @@ Like so, for example, there are companies that are really good about privacy, li
 Of course, they would be.
 
 [00:16:29] Will:  
-Yeah, but yeah, I mean, nothing's guaranteed in this day. But yeah, you have to pay. You have to think about if you connect it to Wi-Fi, you should really think about it and think about what it's doing and what it's selling about you because the old thing that that Cory Doctorow was saying in like 2003, which is if you're not paying for something, you're probably the product, not the customer. Is is more true now than ever, and as more devices and more things become connected to the internet, you really, really, really should think about it with everything.
+Yeah, but yeah, I mean, nothing's guaranteed in this day. But yeah, you have to pay. You have to think about if you connect it to Wi-Fi, you should really think about it and think about what it's doing and what it's selling about you because the old thing that that Cory Doctorow was saying in like 2003, which is "if you're not paying for something, you're probably the product, not the customer," is more true now than ever, and as more devices and more things become connected to the internet, you really, really, really should think about it with everything.
 
 [00:17:03] Adam:  
 Exactly. Do your research.

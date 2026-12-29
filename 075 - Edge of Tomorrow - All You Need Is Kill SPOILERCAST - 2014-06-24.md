@@ -1262,7 +1262,7 @@ And I’m Norm.
 Hey, thanks for joining us, everybody.
 
 [00:28:48] Will:  
-It's a good show this week. So edge of tomorrow, like I'm just bummed. When a science fiction movie that reviews well seems like it's pretty pretty well thought out, maybe a couple of holes comes out and it doesn't do well in movie theaters. I get a little bummed out because we had a long stretch there where nobody made big budget science fiction movies because they bombed.
+It's a good show this week. So Edge of Tomorrow, like I'm just bummed when a science fiction movie that reviews well seems like it's pretty pretty well thought out, maybe a couple of holes comes out and it doesn't do well in movie theaters. I get a little bummed out because we had a long stretch there where nobody made big budget science fiction movies because they bombed.
 
 [00:28:48] Adam:  
 Yeah. And it - Would be a shame if this was part of the same trend.

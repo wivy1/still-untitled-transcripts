@@ -1034,7 +1034,7 @@ Uh huh.
 Well, I read it on a Kindle, so I probably didn't get that.
 
 [00:34:38] Adam:  
-Which pages have numbers actually matters in the plot?
+Which pages have numbers actually matters in the plot.
 
 [00:34:43] Will:  
 How the hell do you translate that?
@@ -1046,7 +1046,7 @@ It's hard to explain. It's just that.
 Do you put the secret decoder page over the pages so that the words you pick only the words?
 
 [00:34:53] Adam:  
-It's kind of like you start to realize that even though the book. Proceeds linearly. That actually, there's a whole separate thing happening on the left page than the right page as you're reading the book.
+It's kind of like you start to realize that even though the book proceeds linearly, that actually there's a whole separate thing happening on the left page than the right page as you're reading the book.
 
 [00:35:06] Unknown speaker:  
 Wow.
@@ -1067,13 +1067,13 @@ Is am I reading the translation that I should be reading? I mean,
 The Cixin Liu situation, Dark Forest. The translation for that is not anywhere near as lyrical as the one is for the first. I can't remember the name of the first book.
 
 [00:35:33] Adam:  
-Yeah. No, I agree. And so for like, I've quoted letters to a young poet by Rilke, and there's three different translations that I know of, and one of them is three times as good as the other two, in my opinion, in the way that it's written. Murakami actually speaks English,
+Yeah. No, I agree. And so for like, I've quoted Letters to a Young Poet by Rilke, and there's three different translations that I know of, and one of them is three times as good as the other two, in my opinion, in the way that it's written. Murakami actually speaks English,
 
 [00:35:50] Will:  
 Oh.
 
 [00:35:50] Adam:  
-So he goes over his translations after they've been done and. I think I don't know whether he what the full process is, but I know that the translation gets his okay.
+So he goes over his translations after they've been done, and I think I don't know whether he what the full process is, but I know that the translation gets his okay.
 
 [00:36:00] Will:  
 Oh, that's fascinating.

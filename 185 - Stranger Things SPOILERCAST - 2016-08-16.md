@@ -1346,7 +1346,7 @@ Look it up. I'm sorry, I'm forgetting her name. There's a lot of facts in the wo
 Yeah,
 
 [00:34:58] Adam:  
-And I only know the useless. ones.
+And I only know the useless ones.
 
 [00:35:00] Rebecca:  
 You only know the stuff about twins. Yeah,

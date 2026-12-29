@@ -437,10 +437,10 @@ I was. I got retweeted by Russell Crowe.
 Oh, nice!
 
 [00:18:07] Adam:  
-Who carefully explained that I could not be captain of his boat? Oh, because the HMS Surprise, the boat from Master and Commander, is in San Diego. So I went by it after TwitchCon and took photos out front.
+Who carefully explained that I could not be captain of his boat. Oh, because the HMS Surprise, the boat from Master and Commander, is in San Diego. So I went by it after TwitchCon and took photos out front.
 
 [00:18:19] Will:  
-I was going to say you should have gone in and been like, " Hey, can I go take some pictures?" Behind the helm?
+I was going to say you should have gone in and been like, "Hey, can I go take some pictures?" Behind the helm?
 
 [00:18:22] Adam:  
 They, it turns, we talked to the Maritime Museum people, and the guy with the keys to the Surprise had just left for the day. So I got to go back.

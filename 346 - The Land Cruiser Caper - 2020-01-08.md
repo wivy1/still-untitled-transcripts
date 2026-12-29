@@ -260,7 +260,7 @@ Um.
 You've got to have the RGB LEDs so you can change from red and green and white to something that can last all year round. Right?
 
 [00:03:53] Will:  
-That's the way. Did you saw? Do you know that they make addressable? Christmas tree lights now.
+That's the way. Did you saw? Do you know that they make addressable Christmas tree lights now?
 
 [00:03:58] Adam:  
 I do. Matt Haughey was tweeting
@@ -272,7 +272,7 @@ About Matt
 Haughey and Wave were tweeting about them.
 
 [00:04:02] Will:  
-Twinkle, I think is what  they’re called.
+Twinkle, I think is what they’re called.
 
 [00:04:03] Adam:  
 So apparently, you put the string on your tree, and then you turn it on, and you're controlling it via Bluetooth while pointing your phone at it, so your phone can figure out where each light is.

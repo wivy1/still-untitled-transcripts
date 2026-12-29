@@ -527,7 +527,7 @@ Right.
 We talked briefly at the launch event about you know how to deal with motion, how to move the camera on some kind of motion control system, or what and if that would add anything of importance.
 
 [00:36:32] Adam:  
-Here's a question. Sometimes in VR, when I'm looking at the a static shot like our videos, and I do this, I move my head in. Obviously, it doesn't move with me. And there are times when I've been like. Shit! Like I want that. Is there a possibility that a current or future camera has a high enough resolution to do a false zoom for me within just the space of my head, so that as I move my head within this 18-inch circle, I do get a kind of a false actual VR space?
+Here's a question. Sometimes in VR, when I'm looking at the a static shot like our videos, and I do this, I move my head in. Obviously, it doesn't move with me. And there are times when I've been like, "Shit! Like I want that." Is there a possibility that a current or future camera has a high enough resolution to do a false zoom for me within just the space of my head, so that as I move my head within this 18-inch circle, I do get a kind of a false actual VR space?
 
 [00:37:03] Eric Cheng:  
 Yeah, I have seen some creators do that on the playback side. You know, where they're faking six-DOF movement. Within some very small head volume, you can move your head around, and forward and backward is usually done by zooming because there's no real 3D information. It's just stereoscopic.

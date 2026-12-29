@@ -638,7 +638,7 @@ There was no self awareness. Han Solo is the one going: Can you believe all this
 I'm just the guy you picked up at the bar to ferry you to some other place.
 
 [00:13:45] Adam:  
-And I'll give you another example along similar lines: is Starship Troopers. Whose source material is also totally ludicrous, and yet what Verhoeven does is instead of having anyone in the movie make fun of the movie, the movie itself makes fun of itself.
+And I'll give you another example along similar lines: is Starship Troopers, whose source material is also totally ludicrous, and yet what Verhoeven does is instead of having anyone in the movie make fun of the movie, the movie itself makes fun of itself.
 
 [00:13:59] Will:  
 Would you like to know more?
@@ -659,7 +659,7 @@ Yeah,
 It's dark stuff.
 
 [00:14:21] Adam:  
-And yet it's also a great movie. So I like the idea that that we go back, do we see Han Solo again 30 years later? I mean, he is the he's the rogue's rogue man. He's the one of my favorite characters in film.
+And yet it's also a great movie. So I like the idea that we go back, do we see Han Solo again 30 years later? I mean, he is the he's the rogue's rogue man. He's the one of my favorite characters in film.
 
 [00:14:32] Will:  
 Is Han Solo 30 years later fat on the couch? I mean, it looks like a different

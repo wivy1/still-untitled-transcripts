@@ -245,7 +245,7 @@ We were.
 I'm really proud of that episode. Proud of this whole season.
 
 [00:06:59] Will:  
-It was. It was a dramatic change in as Gina said, Gina hasn't watched a ton of MythBusters because it's kind of out of her wheelhouse. But we were watching on Saturday night. She was like, " This seems. This seems a little bit more kind of mature, not not not in terms of tone and dialogue and stuff, but in terms of like how it's shot and how it's produced and post processing and post effects and stuff like that. Like, it looked like a different show in a lot of ways.
+It was. It was a dramatic change in as Gina said, Gina hasn't watched a ton of MythBusters because it's kind of out of her wheelhouse. But we were watching on Saturday night. She was like, "This seems. This seems a little bit more kind of mature, not not not in terms of tone and dialogue and stuff, but in terms of like how it's shot and how it's produced and post processing and post effects and stuff like that. Like, it looked like a different show in a lot of ways."
 
 [00:07:28] Adam:  
 It did. And to us, it feels like we're making a different show. And we looked at a lot of the things that we've been doing. You get into patterns, just like any relationship.

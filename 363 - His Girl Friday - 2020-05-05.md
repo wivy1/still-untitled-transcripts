@@ -122,7 +122,7 @@ Oh.
 What a girl.
 
 [00:06:12] Norm:  
-She's your girl on Monday, the day of recording this. There's no transition. We're going to talk about his girl Friday, guys.
+She's your girl on Monday, the day of recording this. There's no transition. We're going to talk about His Girl Friday, guys.
 
 [00:06:22] Will:  
 Wait. Today's Monday, Norm.
@@ -131,13 +131,13 @@ Wait. Today's Monday, Norm.
 Yes, I know.
 
 [00:06:27] Adam:  
-His girl Friday. Holy cow! What a. Okay. Can we set the frame here?
+His Girl Friday. Holy cow! What a. Okay. Can we set the frame here?
 
 [00:06:32] Norm:  
 Let's do that.
 
 [00:06:33] Adam:  
-Yeah. This is a Howard Hawks film, a classic and important Hollywood director, the inventor of that quick style of rapid fire speech with all sorts of like characters talking over each other. It's very funny. The Coen brothers famously. Paid great homage to it in the Hudsucker Proxy. Jennifer Jason Leigh saying it took sometimes 20 or 30 takes to talk as fast as she was talking in that movie. His Girl Friday is Rosalind Russell and Cary Grant at their absolute best. It's a when is It's a Wonderful Life? Is that '38?
+Yeah. This is a Howard Hawks film, a classic and important Hollywood director, the inventor of that quick style of rapid fire speech with all sorts of like characters talking over each other. It's very funny. The Coen brothers famously paid great homage to it in The Hudsucker Proxy. Jennifer Jason Leigh saying it took sometimes 20 or 30 takes to talk as fast as she was talking in that movie. His Girl Friday is Rosalind Russell and Cary Grant at their absolute best. It's a when is It's a Wonderful Life? Is that '38?
 
 [00:07:13] Norm:  
 Yeah, and this is '40.

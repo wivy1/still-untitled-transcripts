@@ -761,7 +761,7 @@ Is that the one where you could look through the head.
 You could look through the head.
 
 [00:19:36] Adam:  
-Well, if he had Oscar Goldman. He had Maskatron because that's the only Oscar Goldman they revealed.
+Well, if he had Oscar Goldman, he had Maskatron because that's the only Oscar Goldman they revealed.
 
 [00:19:40] Will:  
 I believe he had Maskatron.
@@ -770,10 +770,10 @@ I believe he had Maskatron.
 We talked about Maskatron.
 
 [00:19:42] Will:  
-We have talked about this, but yeah, I remember you could take the you could take like the covering off the arms and stuff and see the circuits inside the Six Million Dollar Man. Yeah, really cool.
+We have talked about this, but yeah, I remember you could take like the covering off the arms and stuff and see the circuits inside the Six Million Dollar Man. Yeah, really cool.
 
 [00:19:50] Adam:  
-This is it's the tested comments where I realized I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon.
+It's the Tested comments where I realized I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon.
 
 [00:20:04] Will:  
 Oh right,

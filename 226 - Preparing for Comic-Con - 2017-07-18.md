@@ -983,7 +983,7 @@ No such thing as a stupid question, Adam. Wow, I have completely lost the thread
 We were talking about Comic Con. We're talking about Kubo. We're talking about puppets.
 
 [00:25:13] Norm:  
-Documenting the behind the scenes, and so often the stuff that goes in the making of film that's all lost. It's not. I don't think in the studio's interest to archive that.
+Documenting the behind the scenes, and so often the stuff that goes in the making of film that's all lost. It's not, I don't think, in the studio's interest to archive that.
 
 [00:25:24] Will:  
 Like you don't want to see the drama of the day that the guy blew glitter on the set, right? Like that's lost all time.

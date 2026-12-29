@@ -617,7 +617,7 @@ You go spend as little money and time as you feel is right.
 Yeah.
 
 [00:23:25] Will:  
-And then go walk see if it sticks. And maybe you get out there, you don't like it at all.
+And then go walk, see if it sticks. And maybe you get out there, you don't like it at all.
 
 [00:23:29] Adam:  
 And out there on eBay and on Etsy and a lot of other places, there are great costumes you can get made. You can take stuff that's cheaply made, buy some slightly better fabric, and pay a seamstress to make it. It's not that expensive. My V shirt, my V for Vendetta costume, right? Everyone has a very difficult time with that costume finding the fabric. I found a fabric that was very close. It was expensive. The fabric was expensive, like something like $75 a yard.
