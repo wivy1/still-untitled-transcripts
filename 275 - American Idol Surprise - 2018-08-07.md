@@ -1079,7 +1079,7 @@ Look, like eight people watch Breaking Bad by that point.
 Okay, let's get to number eight.
 
 [00:26:06] Will:  
-Yeah, number eight.
+What's number eight?
 
 [00:26:07] Norm:  
 The Sopranos.
