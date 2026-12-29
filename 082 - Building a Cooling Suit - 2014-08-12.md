@@ -850,10 +850,10 @@ They were in your gallery, right?
 [00:29:16] Adam:  
 Yeah, yeah, and it was just like we're badass. That seemed to be the main theme. Am I right? Yeah,
 
-[00:29:16] Norm:  
+[00:29:22] Norm:  
 Yeah,
 
-[00:29:16] Adam:  
+[00:29:23] Adam:  
 That's good. That gallery, man, I lost like two and a half hours to that gallery.
 
 [00:29:28] Will:  
@@ -862,7 +862,7 @@ Click, Click, click, click, click, click, click, click, click, click, click. The
 [00:29:32] Adam:  
 The freaking dwarf on barrels.
 
-[00:29:32] Will:  
+[00:29:35] Will:  
 Oh, it was so good.
 
 [00:29:37] Adam:  

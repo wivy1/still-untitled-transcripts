@@ -443,7 +443,7 @@ It's incredible
 As like the new public library, but even in the old institutions like public libraries and schools that then incorporate makerspaces, how do they reconcile like just the different skills needed and the mindset of people going in?
 
 [00:11:57] Adam:  
-Well, again, you there are in a library you don't necessarily need to have dust making tools, but you could have a variety of 3D printers where the access. The execution is much more reasonable for a low threshold of somebody who doesn't have a lot of technical. Still, can still actually get something done, and the library is perfect for this. I talked to the superintendent of a school in which they had placed sewing machines in the local libraries.
+Well, again, there are - in a library you don't necessarily need to have dust making tools, but you could have a variety of 3D printers where the access, the execution is much more reasonable for a low threshold of somebody who doesn't have a lot of technical. Still, can still actually get something done, and the library is perfect for this. I talked to the superintendent of a school in which they had placed sewing machines in the local libraries.
 
 [00:12:22] Will:  
 I mean, look,

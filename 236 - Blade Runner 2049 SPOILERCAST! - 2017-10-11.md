@@ -2033,7 +2033,7 @@ I think my only issue with him is that they hired Jared Leto because he has a my
 The character has to be evil.
 
 [01:01:11] Adam:  
-Well, I know, the character is evil. And I look Leto's performance gets better for me also each time I've seen the film. Yeah, it gets more nuanced. Once I understand, once I know the dialogue, it becomes I can concentrate on other aspects of the performance and what's going on.
+Well, I know, the character is evil. And I look Leto's performance gets better for me also each time I've seen the film. Yeah, it gets more nuanced. Once I understand, once I know the dialogue, it becomes - I can concentrate on other aspects of the performance and what's going on.
 
 [01:01:28] Norm:  
 The character has to be evil objectively, and is, but you have to also understand that why he sees himself as good.

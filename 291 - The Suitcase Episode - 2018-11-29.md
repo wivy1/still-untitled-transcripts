@@ -812,7 +812,7 @@ That's actually one of the most fascinating things about the show is the emotion
 Making it your whole life,
 
 [00:23:07] Adam:  
-Making it your whole life. And so the it's a fascinating meditation on marriage, frankly, because they have a fake marriage but real children that they both really love.
+Making it your whole life. And so it's a fascinating meditation on marriage, frankly, because they have a fake marriage but real children that they both really love.
 
 [00:23:20] Will:  
 Yeah,

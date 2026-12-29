@@ -983,7 +983,7 @@ You build the Tyrannosaurus to fit your arms.
 Yeah, your arm length is the T-Rex. Everything scales up.
 
 [00:26:51] Will:  
-What was it? We saw it was the Left for Dead costume. The giant monster was the first one of those like oversized with the armature that I had ever seen, and we saw it at Comic Con, and maybe like 2000. It was before we started Tested. It was 2008, probably.
+What was it? We saw it was the Left 4 Dead costume. The giant monster was the first one of those like oversized with the armature that I had ever seen, and we saw it at Comic Con, and maybe like 2000. It was before we started Tested. It was 2008, probably.
 
 [00:27:04] Norm:  
 Yeah, you had the puppet.

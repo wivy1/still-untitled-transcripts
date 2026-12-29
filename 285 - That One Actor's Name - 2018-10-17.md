@@ -995,7 +995,7 @@ But the crux of the film is, hey, here is this human being. Here is the story of
 And that's the thing that I found the most affecting about it was they. Chazelle shows really, really clearly how, what it is to be the spearpoint of new inventions to do impossible things.
 
 [00:24:18] Will:  
-The we Gina and I went and saw it in the screening, and Ariel was there. Afterwards, I think she said that it's it reminded her of the quote that he's famous for about being just the man on the at the point of 100,000 people, and that's very much what the film felt like.
+The we Gina and I went and saw it in the screening, and Ariel was there. Afterwards, I think she said that it reminded her of the quote that he's famous for about being just the man at the point of 100,000 people, and that's very much what the film felt like.
 
 [00:24:33] Adam:  
 Absolutely,
