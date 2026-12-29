@@ -707,7 +707,7 @@ Yeah,
 It's beautiful.
 
 [00:22:06] Adam:  
-Yeah, it's really lovely, and one of the things about UD Replicas is everything's made out of leather. So everything is. It's not urethane. They're not movie props. They're making motorcycle armor and. It's real and like it's made for humans, not for superheroes.
+Yeah, it's really lovely, and one of the things about UD Replicas is everything's made out of leather. So everything is. It's not urethane. They're not movie props. They're making motorcycle armor and it's real and like it's made for humans, not for superheroes.
 
 [00:22:20] Danica:  
 What I enjoyed about it is when you're looking at it and the form is beautiful. Being able to see the stitching, it's not trying to be metal.

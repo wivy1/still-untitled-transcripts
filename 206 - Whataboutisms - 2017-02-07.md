@@ -221,7 +221,7 @@ And before you went on that trip, you were in the middle of Sketchfest. You, Wil
 Yeah,
 
 [00:06:35] Norm:  
-I'm so jealous because I did not put two and two together that she's a she acts on one of my favorite shows.
+I'm so jealous because I did not put two and two together that she acts on one of my favorite shows.
 
 [00:06:35] Adam:  
 What's that?

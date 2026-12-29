@@ -770,7 +770,7 @@ Comes back with the vibranium arm.
 Yeah,
 
 [00:21:55] Will:  
-I like it's one of the things that bums me out now is when you see a character, like an actor, gets their one shot at the MCU. Get they, whoever makes the movie whiffs it, and you end up with a with an amazing like the example of Michael Keaton as Vulture in Spider Man was fine, but. You could do a lot more with Michael Keaton than a one-off bad guy.
+I like it's one of the things that bums me out now is when you see a character, like an actor, gets their one shot at the MCU. Get they, whoever makes the movie whiffs it, and you end up with a with an amazing like the example of Michael Keaton as Vulture in Spider Man was fine, but you could do a lot more with Michael Keaton than a one-off bad guy.
 
 [00:22:17] Adam:  
 I thought it

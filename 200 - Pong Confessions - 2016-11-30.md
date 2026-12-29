@@ -449,7 +449,7 @@ Really?
 I mean, radically, like not like I liked it. I didn't. It was like I liked this and I didn't like that. I mean, I personally, I loved it. I thought that there was just one character thing that didn't quite mesh with me, but for the most part, I really dug it. One of the smartest movies in years, and thank goodness someone like Denis Villeneuve is making smart science fiction. And boy, is he the right person to take Blade Runner on, which is what he's doing right now.
 
 [00:14:33] Norm:  
-What I've said always about his films, and he has his oeuvre is getting bigger and the diverse. Is he loves giving you a gut punch?
+What I've said always about his films - and he has his oeuvre is getting bigger and the diverse - is he loves giving you a gut punch.
 
 [00:14:41] Adam:  
 Yep,
@@ -551,7 +551,7 @@ That's my compressor. It's muffled. That's the quiet mode.
 Oh wow.
 
 [00:18:59] Adam:  
-I can't even tell you how much I love hearing. I love Tested. I you know that people are actually watching this and getting inspired, and we just put up a photo gallery of builds that people have put up, inspired by stuff that we've done on Tested, and sorting methods and projects that people are working on. It's really exciting. So it was all in all a fantastic trip to Los Angeles.
+I can't even tell you how much I love hearing, "I love Tested." I you know that people are actually watching this and getting inspired, and we just put up a photo gallery of builds that people have put up, inspired by stuff that we've done on Tested, and sorting methods and projects that people are working on. It's really exciting. So it was all in all a fantastic trip to Los Angeles.
 
 [00:19:22] Norm:  
 Sounds like a good long holiday.

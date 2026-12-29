@@ -788,7 +788,7 @@ Yeah.
 You have these episodes that have these characters. I mean, even Boba Fett. I'm glad he wasn't a main character. He was kind of a supporting character. That makes sense. They want to save a lot of his personality development for this next show, including Ahsoka and the rest. But I think that was an odd thing at the time that I felt that I'm now understanding. Like, right, they're getting ready for a ton of shows.
 
 [00:38:30] Norm:  
-With these, a question though: Do you think because of the success of Mandalorian, I think just from a from an acknowledgement of the fans part of it, like Grogu's got to come back at some point, right? I don't think Grogu and Mando. That's the heart of the show. I think they're going to find a way somehow to reunite them. Maybe it's a time jump. Who knows, right? But is a Mandalorian the show their flagship show? Is that going to be the anchor for which all these shows kind of revolve around? And maybe that's a creative thing. Maybe like
+With these, a question though: Do you think because of the success of Mandalorian, I think just from a from an acknowledgement of the fans part of it, like Grogu's got to come back at some point, right? I don't think Grogu and Mando - that's the heart of the show. I think they're going to find a way somehow to reunite them. Maybe it's a time jump. Who knows, right? But is a Mandalorian the show their flagship show? Is that going to be the anchor for which all these shows kind of revolve around? And maybe that's a creative thing. Maybe like
 
 [00:39:05] Adam:  
 So is Mando the Tony Stark of the Star Wars Extended Universe?
@@ -836,7 +836,7 @@ Has has ever been right.
 And then there's the beautiful parting of Grogu and Mando.
 
 [00:41:59] Norm:  
-So. That was the emotional core. I mean, like as much as there was such joy in seeing Luke do his thing and fulfill that fantasy, his that performance, the CG performance, I think was extra stiff in contrast to what was happening on the other side of the room, which was the Mando taking off his helmet and saying goodbye to Grogu. Like that was just so so powerful.
+So. That was the emotional core. I mean, like as much as there was such joy in seeing Luke do his thing and fulfill that fantasy, his - that performance, the CG performance, I think was extra stiff in contrast to what was happening on the other side of the room, which was the Mando taking off his helmet and saying goodbye to Grogu. Like that was just so so powerful.
 
 [00:42:25] Joey:  
 Like Luke CG didn't bother me, but it was probably because I was trying to look through just a wall of tears. I couldn't see him.

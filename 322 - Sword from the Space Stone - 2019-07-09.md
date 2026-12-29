@@ -179,7 +179,7 @@ style Nick Cage noir Spider Man.
 There was a lovely couple that came to Silicon Valley one year that was dressed as a black and white photo, and they were fabulous.
 
 [00:03:00] Norm:  
-Yes. Random tangent. Adam Rogers, our friend at Wired, wrote a story about is Spider Man's costume red and blue or red and Black, and what the origins of that are, and is it because that the in the printing back in the day, when Ditko and Stan Lee were doing the comic, that the color separations were not good enough to do the blue and made it was black.
+Yes. Random tangent. Adam Rogers, our friend at Wired, wrote a story about is Spider Man's costume red and blue or red and black, and what the origins of that are, and is it because that the in the printing back in the day, when Ditko and Stan Lee were doing the comic, that the color separations were not good enough to do the blue and made it was black.
 
 [00:03:21] Adam:  
 Oh, oh,

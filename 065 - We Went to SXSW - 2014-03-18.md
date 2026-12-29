@@ -314,7 +314,7 @@ You are married. It doesn't matter.
 I am totally kidding.
 
 [00:06:19] Will:  
-Man, speaking of so the little chevron they're not chevrons are they chevrons
+Man, speaking of, so the little chevron, they're not chevrons. Are they chevrons?
 
 [00:06:25] Norm:  
 They’re chevrons-ish.
@@ -329,13 +329,13 @@ They're called chevrons in Trek lore.
 It's the little Trek logo the Enterprise logo on that reminds me when we were at South by last week we went to the Game of Thrones exhibit
 
 [00:06:36] Adam:  
-Oh yeah how was that
+Oh, yeah. How was that?
 
 [00:06:36] Will:  
-It was unbelievable
+It was unbelievable.
 
 [00:06:38] Norm:  
-There are photos on the website
+There are photos on the website.
 
 [00:06:39] Will:  
 There are a ton of photos on the website. We went there waited in line went in, and you know, I was expecting - like I've seen the Star Wars prop, the original series, the original three episodes traveling. I saw the Star Trek stuff there for the original series in the TNG, and we've talked about it a lot on the cave videos especially, but a lot of times the props look kind of shabby in person.

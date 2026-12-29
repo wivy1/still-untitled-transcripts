@@ -188,7 +188,7 @@ It’s How brains work? Yeah, it's just like you have these words, these verbal 
 You pick up their accent, you pick up their cadence,
 
 [00:06:16] Norm:  
-And not only that, but you pick up. I think some of the phrases they use.
+And not only that, but you pick up, I think, some of the phrases they use.
 
 [00:06:19] Will:  
 You used to be really, really bad about that when you were doing interviews. It was all

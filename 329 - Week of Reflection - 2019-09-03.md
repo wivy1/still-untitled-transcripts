@@ -122,7 +122,7 @@ Oh, that's lovely.
 Yeah. Yeah. I got to find a picture. I'll show it to you.
 
 [00:02:56] Will:  
-Yeah. Bill posted a picture of a guy with a horse. Head that the horse head was poking through the floor.
+Yeah. Bill posted a picture of a guy with a horse head that the horse head was poking through the floor.
 
 [00:03:01] Adam:  
 Yeah, so it's a famous scene from the Neverending Story.
@@ -317,7 +317,7 @@ And then once you're boarded, the attendant says you got 30 seconds to buckle in
 Is it like a fast ride? Is it like a roller coaster? Or is it like a Star Tours? Kind of situation?
 
 [00:09:53] Norm:  
-It's like a Star Tours ride. It's a motion simulator, right? But you're fully. It's a video game where you know you're there are two pilots. One person controls yaw. One person controls. Pitch. One pilot gets to pull the hyperdrive lever.
+It's like a Star Tours ride. It's a motion simulator, right? But you're fully. It's a video game where you know you're there are two pilots. One person controls yaw. One person controls pitch. One pilot gets to pull the hyperdrive lever.
 
 [00:10:07] Will:  
 Oh, yeah. Whoa. Yeah. Did you load? Did you have the pad app on your phone so you could do the stuff there?
