@@ -958,11 +958,11 @@ I mean, I will tell you, watching the third episode, I couldn't figure out becau
 [00:16:40] Will:  
 When he rolls out of a mid '90s Crown Vic, I'm like, wow, is the Louisiana PD so so hard up that they're still driving 15 year old Crown Vics?
 
-[00:16:40] Adam:  
+[00:16:50] Adam:  
 Yeah.
 
-[00:16:40] Norm:  
-So that. They first meet in 1995 as to become partners in Louisiana, but the show is also framed in 2012 interviews with where they have become
+[00:16:51] Norm:  
+So they first meet in 1995 as to become partners in Louisiana, but the show is also framed in 2012 interviews with where they have become
 
 [00:17:02] Adam:  
 Right right

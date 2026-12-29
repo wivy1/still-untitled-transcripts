@@ -758,7 +758,7 @@ They look very similar.
 I so I the thing I one of the last thing I was stunned that they killed the dog. I mean, I knew they were going to kill the dog as soon as the dog appeared.
 
 [00:16:25] Adam:  
-The killing the dog. So so this is the first big trope, right? So and we should point out that within film language, there's a whole school, and there's a lot of filmmakers who like hate this idea, but there's a school that if you've got a main character and The audience isn't fully identifying with him. You've got to do put in what's called a save the cat moment, in which he literally saves a cat, and you see, oh, he's a nice guy. Like he gives up his parking space for the old lady across the street, or he gives up his subway seat, or
+The killing the dog. So so this is the first big trope, right? So and we should point out that within film language, there's a whole school, and there's a lot of filmmakers who like hate this idea, but there's a school that if you've got a main character and the audience isn't fully identifying with him, you've got to put in what's called a save the cat moment, in which he literally saves a cat, and you see, oh, he's a nice guy. Like he gives up his parking space for the old lady across the street, or he gives up his subway seat, or
 
 [00:16:52] Will:  
 He sticks his hand out no, stops the elevator door from closing.

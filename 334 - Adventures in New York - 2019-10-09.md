@@ -905,7 +905,7 @@ That was Friday.
 We had alluded to it many times on this podcast.
 
 [00:23:40] Adam:  
-And do you know that we put up on Twitter a photograph of I workshopped No-Face's jaw mechanism in foam core before I built it in aluminum, and then I had to build it three more two more times in aluminum. But the once I made the foam core mockup and I saw that I had the right size, I then cut it all apart and threw it on the ground, and we took a picture of the detritus.
+And do you know that we put up on Twitter a photograph of I workshopped No-Face's jaw mechanism in foam core before I built it in aluminum, and then I had to build it three more two more times in aluminum. But once I made the foam core mockup and I saw that I had the right size, I then cut it all apart and threw it on the ground, and we took a picture of the detritus.
 
 [00:24:04] Will:  
 And somebody sussed it out.
