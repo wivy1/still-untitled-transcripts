@@ -437,7 +437,7 @@ Larger than life. It is a completely other, nearly cinematic kind of experience.
 Fascinating. And we got to meet some great artists. I don't think we mentioned, but we met a new artist friend of ours, Gino Acevedo, who works at Weta Digital and worked on many projects here in the states in L.A.
 
 [00:12:15] Adam:  
-Gino has an enviable. Man cave,
+Gino has an enviable man cave,
 
 [00:12:15] Norm:  
 Yeah,

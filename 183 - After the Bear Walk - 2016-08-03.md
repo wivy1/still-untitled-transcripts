@@ -23,7 +23,7 @@ You could be replaced by an iPad.
 We did that for you for a long time.
 
 [00:00:37] Adam:  
-Yes. We'll get an easy button and we'll hit it, and it'll say, "
+Yes. We'll get an easy button and we'll hit it, and it'll say -
 
 [00:00:42] Will:  
 Look, you have like 200 of them right now. You just have to chop one out of the beginning.

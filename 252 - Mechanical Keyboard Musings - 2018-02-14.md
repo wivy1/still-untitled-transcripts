@@ -1262,7 +1262,7 @@ Right. Right. Right. Right.
 So,
 
 [00:31:02] Will:  
-But I did not feel like it was a binging thing. It's like if I'm sitting up at midnight. I'll watch.
+But I did not feel like it was a binging thing. It's like if I'm sitting up at midnight, I'll watch.
 
 [00:31:06] Adam:  
 I was super compelled once I heard about the spoiler,
@@ -1274,7 +1274,7 @@ But my theory after watching the first two episodes is that much as we learned i
 I guess so.
 
 [00:31:18] Will:  
-I felt like every one of those communities probably has somebody who's not supposed to be there to kind of balance things out and keep the whole thing. Even keel.
+I felt like every one of those communities probably has somebody who's not supposed to be there to kind of balance things out and keep the whole thing even keel.
 
 [00:31:25] Adam:  
 That's really good. I love that idea. That's a nifty one. It’s wrong, but it’s awesome.

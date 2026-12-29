@@ -596,7 +596,7 @@ And it's an amazing time for such a craft to have been journalled because specia
 Yeah.
 
 [00:19:50] Adam:  
-Like Kubrick took some early century effects and added some real remarkable innovations, but the design and the implementation of the motion control cameras combined with The unbelievable creature effects that Phil Tippett and his team brought to Star Wars just took special effects and pushed out in the '80s and the early '90s an unbelievable amount of innovations. And Cinefex covers all of it with interviews with the creators and the makers and people like Lorne Peterson and Greg Jein.
+Like Kubrick took some early century effects and added some real remarkable innovations, but the design and the implementation of the motion control cameras combined with the unbelievable creature effects that Phil Tippett and his team brought to Star Wars just took special effects and pushed out in the '80s and the early '90s an unbelievable amount of innovations. And Cinefex covers all of it with interviews with the creators and the makers and people like Lorne Peterson and Greg Jein.
 
 [00:20:17] Norm:  
 Photos that you are not going to find anywhere.

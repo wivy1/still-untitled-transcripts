@@ -416,7 +416,7 @@ As also as balance
 As balance
 
 [00:12:35] Norm:  
-That makes sense. Yeah, two of them, one for extra balance, right? And the way he designed it, it's I didn't realize, and I have no CAD experience. We're talking about you know designing and in the computer, but you can. He did all his calculations on where on tipping points and center of balance and everything all digitally. The coolest thing was how the thing came together. When we, you and I, will tried to build a model boat, we reached a point where we had to take these plywood sheets and steam them around a jig, right?
+That makes sense. Yeah, two of them, one for extra balance, right? And the way he designed it, it's I didn't realize, and I have no CAD experience. We're talking about you know designing and in the computer, but you can. He did all his calculations on where on tipping points and center of balance and everything all digitally. The coolest thing was how the thing came together. When we, you and I, Will, tried to build a model boat, we reached a point where we had to take these plywood sheets and steam them around a jig, right?
 
 [00:13:06] Will:  
 Yeah, and that's when we were like, well. This has been fun.

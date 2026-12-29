@@ -572,7 +572,7 @@ Like you know, this is small scale because millions of people couldn't see it at
 Yeah -
 
 [00:12:15] Will:  
-People are like, " Huh?
+People are like, " Huh?"
 
 [00:12:16] Adam:  
 What the?
