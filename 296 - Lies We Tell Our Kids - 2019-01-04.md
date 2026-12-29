@@ -1355,7 +1355,7 @@ But yeah, it was. I think it is eminently worth watching. And of course, it's on
 You know, fabulous.
 
 [00:36:38] Will:  
-I was. I was. I was. I still am thinking about it.
+I was... I still am thinking about it.
 
 [00:36:43] Adam:  
 Nice.

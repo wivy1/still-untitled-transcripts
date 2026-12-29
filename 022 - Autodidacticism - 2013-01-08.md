@@ -572,7 +572,7 @@ Yeah.
 Because the kind of people that hang on hackerspaces frequently are really interesting generalists.
 
 [00:25:24] Adam:  
-And all of all they want to do with a hackerspace is provide you, the person they haven't met yet, with an opportunity to learn a new skill.
+And all they want to do with a hackerspace is provide you, the person they haven't met yet, with an opportunity to learn a new skill.
 
 [00:25:31] Will:  
 Yeah.

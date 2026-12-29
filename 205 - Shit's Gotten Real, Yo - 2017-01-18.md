@@ -779,7 +779,7 @@ It was really messing with my Zen thing, man.
 How dare they Lebowski him into? Did you think it was okay? Well,
 
 [00:32:31] Will:  
-I like the character design. I like the I like all the design around it.
+I like the character design. I like all the design around it.
 
 [00:32:34] Janet Varney:  
 The only thing you could have said. We all like the design.
@@ -842,7 +842,7 @@ Yeah, absolutely.
 I don't know why I said yo.
 
 [00:33:51] Janet Varney:  
-He really took it back to primal fear.
+He really took it back to Primal Fear.
 
 [00:33:52] Will:  
 It's the name of the episode now.

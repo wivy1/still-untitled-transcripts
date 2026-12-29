@@ -1460,7 +1460,7 @@ So it could have been anything.
 He did street photography.
 
 [00:37:02] Adam:  
-And his photography, if you go look at his photography. He was amazing.
+And his photography, if you go look at his photography, he was amazing.
 
 [00:37:04] Norm:  
 Yes, and it's one of the things that you can really appreciate. So there's a French photographer he really admired, I forget, Godard Brunson or something.
