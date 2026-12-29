@@ -1172,7 +1172,7 @@ Oh,
 Awesome!
 
 [00:28:54] Adam:  
-I believe at noon on Thursday. I think I am still coming back from Vegas, but I am going to try and see if I can get there in time about fall, which I think comes out today if I’m not incorrect.
+I believe at noon on Thursday. I think I am still coming back from Vegas, but I am going to try and see if I can get there in time about Fall, which I think comes out today if I’m not incorrect.
 
 [00:29:04] Will:  
 It was on my Kindle last night when I went to bed.

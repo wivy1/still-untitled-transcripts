@@ -725,7 +725,7 @@ So how to build a team that does that is something I'm really fascinated by.
 Joey's probably working on a one day build at some point for Project Egress.
 
 [00:28:59] Adam:  
-Yep. Yes. And it just felt like I spent an entire week inside the enthusiasm of human ingenuity. So good. With a whole bunch of people. Also dedicated to that, and it was what a sheer delight.
+Yep. Yes. And it just felt like I spent an entire week inside the enthusiasm of human ingenuity. So good. With a whole bunch of people also dedicated to that, and it was what a sheer delight.
 
 [00:29:14] Norm:  
 Once in a lifetime.

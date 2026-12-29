@@ -1031,7 +1031,7 @@ Like I used the power of the Kindle to switch from the book that I was reading t
 About the intersection of our need for religion to create a structure within which to operate.
 
 [00:28:39] Will:  
-Well, if you look at like the Baroque trilogy, the Baroque cycle, it's about the dawn of science, right?
+Well, if you look at like the Baroque trilogy, the Baroque Cycle, it's about the dawn of science, right?
 
 [00:28:43] Adam:  
 Right.

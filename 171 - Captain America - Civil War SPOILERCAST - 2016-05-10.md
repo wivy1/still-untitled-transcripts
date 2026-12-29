@@ -392,7 +392,7 @@ It’s streaming only.
 The dramatic comedies.
 
 [00:09:44] Adam:  
-I do love the dramatic. comedies.
+I do love the dramatic comedies.
 
 [00:09:45] Norm:  
 It sounds like you know Master of None, Catastrophe Girls.
@@ -404,7 +404,7 @@ It is
 Funny shows about realistic people.
 
 [00:09:53] Adam:  
-So, what warmed me up to it is one of the great dramatic comedies. Thank you for pointing out that category ever made is Sports Night, which is Aaron Sorkin's first show. Felicity Huffman, Josh Malina, Robert Guillaume. I mean, it is a masterpiece of a show. It only went for two seasons. Clark Gregg shows up at the end. William H Macy. It's phenomenal. In fact, it's something that I want to do on tested, and it's a long term plan to do
+So, what warmed me up to it is one of the great dramatic comedies - thank you for pointing out that category - ever made is Sports Night, which is Aaron Sorkin's first show. Felicity Huffman, Josh Malina, Robert Guillaume. I mean, it is a masterpiece of a show. It only went for two seasons. Clark Gregg shows up at the end. William H Macy. It's phenomenal. In fact, it's something that I want to do on tested, and it's a long term plan to do
 
 [00:10:16] Unknown speaker:  
 Where you watch it.

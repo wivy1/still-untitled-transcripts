@@ -146,7 +146,7 @@ Quite, quite expanded.
 Okay.
 
 [00:06:05] Adam:  
-And we were talking about the Yiddish Policemen's Union and Chabon's long descriptions of Alaska and the gray and the snow and Sitka and the way the place itself is a character in the book. I feel like that's absolutely Chandler. He's doing a version of Chandler's talking about L.A. and Chandler the character drives from his place in Hollywood you know up the PCH or up into the hills or down into the canyons or Pasadena and he writes about the sun and how it moves and the movie star houses and the manzanitas and the sounds and the gardeners and all of this stuff still feels quite current as you drive through L.A. now and there's a way in which he both loathes and loves L.A. as you would loathe and love any place that both you depend on and created you that you live and it's part of one of the ways that I really fell in love with Los Angeles. I think Los Angeles is an amazing and wonderful place. Even at the same time as I agree with many people's criticisms of it's too spread out, it's too big, but I will defend it all day long as having as being one of the most vital cultural cities in the United States.
+And we were talking about the Yiddish Policemen's Union and Chabon's long descriptions of Alaska and the gray and the snow and Sitka and the way the place itself is a character in the book. I feel like that's absolutely Chandler. He's doing a version of Chandler's talking about L.A., and Chandler the character drives from his place in Hollywood, you know, up the PCH or up into the hills or down into the canyons or Pasadena. And he writes about the sun and how it moves and the movie star houses and the manzanitas and the sounds and the gardeners. And all of this stuff still feels quite current as you drive through L.A. now. And there's a way in which he both loathes and loves L.A., as you would loathe and love any place that both you depend on and created you that you live. And it's part of one of the ways that I really fell in love with Los Angeles. I think Los Angeles is an amazing and wonderful place. Even at the same time as I agree with many people's criticisms of it's too spread out, it's too big, but I will defend it all day long as having as being one of the most vital cultural cities in the United States.
 
 [00:07:14] Will:  
 All because of Raymond Chandler.
@@ -365,7 +365,7 @@ See, I didn't get that far, so that was it.
 All right.
 
 [00:13:02] Will:  
-Cryptonomicon was the same thing for me. I read the first maybe five, six chapters of Cryptonomicon three or four times, and it wasn't until I took it someplace and it was the only book I had, and I pushed through that initial hump and it was like, okay. I'm in.
+Cryptonomicon was the same thing for me. I read the first maybe five, six chapters of Cryptonomicon three or four times, and it wasn't until I took it someplace and it was the only book I had, and I pushed through that initial hump and it was like, "Okay. I'm in."
 
 [00:13:15] Adam:  
 This is fantastic.

@@ -896,7 +896,7 @@ Spice. That's what they're fighting over.
 If what's his name is there,
 
 [00:28:55] Adam:  
-There is a parody Twitter feed that is only tweeting quotes from Dune, except wherever the word spice is, they've added the word. Pumpkin
+There is a parody Twitter feed that is only tweeting quotes from Dune, except wherever the word spice is, they've added the word pumpkin
 
 [00:29:08] Norm:  
 Spice.

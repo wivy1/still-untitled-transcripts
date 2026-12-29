@@ -473,7 +473,7 @@ So we had a crazy way to get there because our flights got canceled. So Kishore 
 Oh, really?
 
 [00:18:19] Norm:  
-And we met two tested fans at the Paris train station, who one was standing behind us and recognized us by voice,
+And we met two tested fans at the Paris train station, who - one was standing behind us and recognized us by voice,
 
 [00:18:29] Will:  
 Of course.
@@ -491,7 +491,7 @@ Wow,
 So awesome!
 
 [00:18:41] Norm:  
-But high-speed train from Paris to Geneva, it's like three, two and a half hours, three hours, and it. I love the train ride. Yeah.
+But high-speed train from Paris to Geneva, it's like three, two and a half hours, three hours, and it - I love the train ride. Yeah.
 
 [00:18:50] Adam:  
 Oh, the train is. I mean, I've said this many, many times. It's completely my favorite mode of conveyance of all modes of conveyance.

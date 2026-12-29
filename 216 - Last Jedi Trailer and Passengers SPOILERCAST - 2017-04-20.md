@@ -494,7 +494,7 @@ I’ve seen the film.
 Okay, so then I'd love, and you, I'd love to.
 
 [00:12:49] Norm:  
-Okay, we have to enter spoiler cast territory. Which like this is not real big warning because I don't think people are out there waiting to watch passengers and then listen to this podcast. I don't think they ever wanted a passenger spoiler cast. If we're going to get it,
+Okay, we have to enter spoiler cast territory, which, like, this is not real big warning because I don't think people are out there waiting to watch passengers and then listen to this podcast. I don't think they ever wanted a passenger spoiler cast. If we're going to get it,
 
 [00:13:02] Adam:  
 No, and if you were waiting for passengers, really don't.
