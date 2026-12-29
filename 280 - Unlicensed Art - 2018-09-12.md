@@ -395,7 +395,7 @@ It just never. The old heyday was great.
 Yeah, that
 
 [00:11:26] Norm:  
-I'm also interested from the artist perspective how important having something licensed is to them. Like if an artist is great and they're doing their own professional work, but also on the loves drawing something out of Star Wars, for example, how important is it that they work with a company that gets them in a quote unquote approved license to do a Star Wars print? If then that means
+I'm also interested from the artist's perspective how important having something licensed is to them. Like if an artist is great and they're doing their own professional work, but also on the loves drawing something out of Star Wars, for example, how important is it that they work with a company that gets them in a quote unquote approved license to do a Star Wars print? If then that means
 
 [00:11:48] Will:  
 Like Holly?
