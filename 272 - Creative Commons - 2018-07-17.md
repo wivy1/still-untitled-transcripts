@@ -692,7 +692,7 @@ A good portion of that was done here in San Francisco at Colossal Pictures.
 Oh, I didn't know that.
 
 [00:20:23] Adam:  
-Yeah, Colossal was deeply part of First Liquid Television, and they also did many of most of the animations of the. Remember how the MTV logo was always being animated in a different way? That was also Colossal.
+Yeah, Colossal was deeply part of First Liquid Television, and they also did many of most of the animations of the... Remember how the MTV logo was always being animated in a different way? That was also Colossal.
 
 [00:20:36] Will:  
 Oh, cool.

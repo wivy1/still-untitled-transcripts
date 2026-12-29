@@ -656,7 +656,7 @@ Dog, turkey whatever. Yeah, exactly.
 Duck, chicken, monkey.
 
 [00:19:15] Will:  
-Yeah, and it's a really powerful thing, and it's neat to see it done when it works well. And I wondered if you if you've been like actively exploring that, or if that's something -
+Yeah, and it's a really powerful thing, and it's neat to see it done when it works well. And I wondered if you've been like actively exploring that, or if that's something -
 
 [00:19:22] Adam:  
 I haven't actively been exploring other people's doing of that. But I particularly like that's sort of how I think, and I think I just want to support this with these ideas and these pieces. And

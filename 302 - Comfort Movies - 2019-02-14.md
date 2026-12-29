@@ -506,7 +506,7 @@ Yeah,
 I need to go back and rewatch that. It's been a long time since I've seen that movie.
 
 [00:17:03] Adam:  
-It's it's again it's an education in in pacing and drama. And at this point, the Hannibal Lecter stuff has become so culturally ingrained; it's no longer disturbing. I mean, it's messed up.
+It's it's again it's an education in pacing and drama. And at this point, the Hannibal Lecter stuff has become so culturally ingrained; it's no longer disturbing. I mean, it's messed up.
 
 [00:17:14] Will:  
 It's pretty lightweight compared to modern modern psychological horror,

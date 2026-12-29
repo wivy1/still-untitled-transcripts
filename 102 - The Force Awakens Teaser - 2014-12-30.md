@@ -476,7 +476,7 @@ It's eight completely out of context shots.
 Was the story good?
 
 [00:08:36] Will:  
-We don't know. We don't know. When we saw eight shots of of the of episode one, it looked that first teaser trailer looked amazing. It had good music. The robots come down. It looks really good.
+We don't know. We don't know. When we saw eight shots of episode one, it looked that first teaser trailer looked amazing. It had good music. The robots come down. It looks really good.
 
 [00:08:48] Adam:  
 You can't tell anything.

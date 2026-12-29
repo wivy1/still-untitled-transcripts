@@ -842,7 +842,7 @@ Oh, it's great. It's great.
 Maybe we'll make that our next one.
 
 [00:38:55] Will:  
-All right, yeah. My can I shout out my favorite thing about this movie is that at some point, Cary Grant is sending somebody to find the new husband, and he says, " Oh, you know, he yeah, he's about this tall. He looks like this. He looks a little bit like Ralph Bellamy." And that that is that is
+All right, yeah. My - can I shout out my favorite thing about this movie is that at some point, Cary Grant is sending somebody to find the new husband, and he says, " Oh, you know, he yeah, he's about this tall. He looks like this. He looks a little bit like Ralph Bellamy." And that that is that is
 
 [00:39:13] Norm:  
 The actor.

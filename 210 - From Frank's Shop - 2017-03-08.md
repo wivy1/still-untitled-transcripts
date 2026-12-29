@@ -197,7 +197,7 @@ That's so. I lived in Pittsburgh for a couple of years around my college age, an
 You know, what's really interesting is in that mid 20th century, as these 8 millimeter cameras were becoming home video cameras, as opposed to just film production cameras. The ephemera, the manuals and the guidebooks they used to be people used to sell books about how to film for home video because it was a whole new medium, and that informs so much of the style of home movies that we see when we get the see archival footage. That piece of ephemera; those are also wonderful reads because just like we have, we were over 100 years into filmmaking, but back then for home movies, it was a whole new frontier.
 
 [00:09:52] Adam:  
-Yeah. Yeah, I love I like you also really love reading into that ephemera and realizing that. You know, this is the 1930s. There were teams of people putting together these brochures by hand and typesetting them in order to promote these brands and to promote this lifestyle. It's really cool.
+Yeah. Yeah, I love I like you also really love reading into that ephemera and realizing that, you know, this is the 1930s. There were teams of people putting together these brochures by hand and typesetting them in order to promote these brands and to promote this lifestyle. It's really cool.
 
 [00:10:11] Norm:  
 Yeah. Well, speaking of some films, you did get a chance to go to some movies yesterday.

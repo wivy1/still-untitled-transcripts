@@ -368,7 +368,7 @@ I had a couple of the Parrot drones. I didn't find them that easy to fly. I didn
 The iPhone controls were bad,
 
 [00:10:07] Adam:  
-And the footage, the low-res footage was was shite. The Inspire, on the other hand, is a magnificent piece of kit that I'm continually blown away by. And I know that you know Jamie and I were at their launch event for the Inspire. So you should take my opinion with a grain of salt, but I swear, up and down, this thing is incredible.
+And the footage, the low-res footage was shite. The Inspire, on the other hand, is a magnificent piece of kit that I'm continually blown away by. And I know that you know Jamie and I were at their launch event for the Inspire. So you should take my opinion with a grain of salt, but I swear, up and down, this thing is incredible.
 
 [00:10:28] Will:  
 Just, I mean, just that that thing exists. All of those things, like from the $500 kit quads that you put together at home, all the way up to $3,000 or $4,000 for something that's pro, semi pro level in a lot of cases, is amazing.

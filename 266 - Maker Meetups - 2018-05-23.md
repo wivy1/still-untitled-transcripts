@@ -535,11 +535,11 @@ Oh
 [00:17:21] Will:  
 That used an incredibly clever magnetic link like magnetic armature to kind of like so okay it's a cork it's a screw like a screw on the outside the marble rides the screw down when it gets to the top
 
-[00:17:21] Norm:  
+[00:18:02] Norm:  
 Yeah
 
-[00:17:21] Will:  
-And then there's a magnet that just rotates around the inside of a cylinder on the inside of the screw that rides it back up to the top of the thing and they designed it they worked on it enough so that like it's 3D printed the angle of the slope was right so that the magnet wouldn't catch the ball on the way down
+[00:18:02] Will:  
+And then there's a magnet that just rotates around the inside of a cylinder on the inside of the screw that rides it back up to the top of the thing. And they designed it, they worked on it enough so that like it's 3D printed the angle of the slope was right so that the magnet wouldn't catch the ball on the way down
 
 [00:18:19] Norm:  
 Right

@@ -1115,7 +1115,7 @@ I yeah, her moment was in the third episode in the car.
 Yeah,
 
 [00:31:35] Will:  
-When Petey when she says Petey explain what I'm all about and Petey just breaks her down in front of Angela in the car ride and the third or fourth episode like that that is that is the that is her scene.
+When Petey when she says Petey explain what I'm all about and Petey just breaks her down in front of Angela in the car ride and the third or fourth episode like that is her scene.
 
 [00:31:48] Adam:  
 I also I'm thinking about aliens and I'm thinking about the abyss because I think of James Cameron as being amazing at taking characters that are main characters and parking them for good portions of a film, and have them show up later, like Hicks or the big guy from The Abyss, the guy who, like

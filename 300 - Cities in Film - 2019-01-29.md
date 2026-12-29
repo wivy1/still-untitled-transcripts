@@ -109,10 +109,10 @@ You know a lot of authors, right?
 [00:02:30] Adam:  
 I think we yes, but I think we should leave that discussion for another podcast closer to the book.
 
-[00:02:30] Norm:  
+[00:02:36] Norm:  
 Okay,
 
-[00:02:30] Adam:  
+[00:02:36] Adam:  
 I'm still way too far, way too deep into the middle of it right now. Jen, I'm curious if there's anything about moving to San Francisco that's that you've discovered about San Francisco that you hadn't in previous just visits.
 
 [00:02:52] Jen:  
@@ -334,10 +334,10 @@ How long is their load in?
 [00:10:44] Norm:  
 Two weeks. No, no, they build up. They can pack it up in two days.
 
-[00:10:44] Jen:  
+[00:10:50] Jen:  
 What?
 
-[00:10:44] Norm:  
+[00:10:50] Norm:  
 And they can deploy and start playing in two weeks.
 
 [00:10:53] Adam:  

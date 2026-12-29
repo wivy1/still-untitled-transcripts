@@ -476,7 +476,7 @@ For nominated. Most likely, you'll get invited, but it's their prerogative. For 
 Right.
 
 [00:11:30] Norm:  
-Maker and you still need to prove yourself, your craft, then they can choose to. But they are cognizant of the the diversity issue.
+Maker and you still need to prove yourself, your craft, then they can choose to. But they are cognizant of the diversity issue.
 
 [00:11:38] Adam:  
 Did you notice, by the way? Sorry to interrupt, but on the red carpet, they did a pass to Deborah Nadoolman Landis's costume exhibit.

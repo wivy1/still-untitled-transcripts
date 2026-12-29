@@ -1157,7 +1157,7 @@ Yep. Yes. Oh, Olivia Wilde’s directorial debut. Am I correct?
 Yes, it's out in theaters. It's a wide release. And it might be in theaters for just a couple more weeks because it didn't do so well for the holiday break, but so highly recommend.
 
 [00:32:10] Adam:  
-I'm so glad to hear that the trailer. I loved the trailer. Those two actresses seemed amazing, and what I've been hearing is is is like a super raunchy comedy that's not
+I'm so glad to hear that the trailer. I loved the trailer. Those two actresses seemed amazing, and what I've been hearing is like a super raunchy comedy that's not
 
 [00:32:23] Norm:  
 So

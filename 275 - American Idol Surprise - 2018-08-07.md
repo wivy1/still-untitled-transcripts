@@ -649,11 +649,11 @@ Oh man!
 [00:17:22] Adam:  
 And I'll have to look up what year it was. It's I believe it's like 2011. The boys would have been 12 years old.
 
-[00:17:22] Will:  
+[00:17:36] Will:  
 Okay.
 
-[00:17:22] Adam:  
-It's something around there, at any rate. What happened? We staged this entire. Charade, where we knew the season finale was the following week. What night did American Idol air on?
+[00:17:37] Adam:  
+It's something around there, at any rate. What happened? We staged this entire charade, where we knew the season finale was the following week. What night did American Idol air on?
 
 [00:17:49] Will:  
 Thursday, right?

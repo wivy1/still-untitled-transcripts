@@ -788,7 +788,7 @@ Right, right,
 The greatest conceit.
 
 [00:16:14] Will:  
-Well, and the realization happening. Oh, it's so good. That that scene is is like it's right up there with the yeah.
+Well, and the realization happening. Oh, it's so good. That scene is like it's right up there with the yeah.
 
 [00:16:20] Adam:  
 Tom Holland is amazing.
