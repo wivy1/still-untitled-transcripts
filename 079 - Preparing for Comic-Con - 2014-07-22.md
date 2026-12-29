@@ -599,7 +599,7 @@ Oh, that’s crazy. That’s great.
 And that’s I walked in, and I walked in. The first person I saw was Amy Berg, my friend, who’s a wonderful writer, -
 
 [00:16:07] Will:  
-Producer, Eureka. Yeah, Eureka. Yeah.
+And producer of Eureka. Yeah, Eureka. Yeah.
 
 [00:16:09] Adam:  
 And she was hanging out with Adam Rogers. That's the first night I met Adam Rogers from Wired, and we stayed fast all night and ended up in the hotel room of the CEO of SyFy. It was the year? It was the SyFy EW party.
