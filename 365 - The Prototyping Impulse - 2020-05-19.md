@@ -341,13 +341,13 @@ Yeah.
 The sunset, and you see everything reflected on his helmet, blew my freaking mind.
 
 [00:16:43] Norm:  
-And the evolution of that technology - it's been used for past 10 years in lots of ways. You know, the Tom Cruise movie * Oblivion*, where they had these cities above the clouds, and there was a ring, right? They've used them in * Star Wars*.
+And the evolution of that technology - it's been used for past 10 years in lots of ways. You know, the Tom Cruise movie *Oblivion*, where they had these cities above the clouds, and there was a ring, right? They've used them in *Star Wars*.
 
 [00:16:57] Will:  
 Well, that was motion control.
 
 [00:16:59] Adam:  
-That was front projection in * Oblivion*.
+That was front projection in *Oblivion*.
 
 [00:17:01] Norm:  
 Yeah. Right, right. But the idea is the same - that you get real reflections, real light. You know?
@@ -731,7 +731,7 @@ Oh.
 Because it's like a [twenty two thousand two / 2022] or something.
 
 [00:34:02] Adam:  
-You can now watch * Spirited Away* on Amazon.
+You can now watch *Spirited Away* on Amazon.
 
 [00:34:07] Will:  
 Ooh!
@@ -743,7 +743,7 @@ Yeah, it's the very first time Studio Ghibli has allowed any of their films to b
 Wow!
 
 [00:34:14] Adam:  
-And I think they're slowly releasing more. My knowledge of the information about it is very limited, but yeah, Thing Two watched * Spirited Away*, which he grew up on recently, and said it's you know.
+And I think they're slowly releasing more. My knowledge of the information about it is very limited, but yeah, Thing Two watched *Spirited Away*, which he grew up on recently, and said it's you know.
 
 [00:34:27] Will:  
 It's all of those movies are on Netflix in pretty much every territory, but the U.S. Apparently,

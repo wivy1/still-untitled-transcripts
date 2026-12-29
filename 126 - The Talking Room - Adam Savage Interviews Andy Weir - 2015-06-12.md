@@ -467,7 +467,7 @@ Dickens, yeah, it was all about the serials, and the Sherlock Holmes,
 Yeah,
 
 [00:18:44] Andy Weir:  
-Stories. Conan Doyle. So anyway, a few years back, I wrote a short story called " The Egg," which was really popular, like millions and millions of page views, and people post the entire content. It's 1,000 words long. It's like a page and a half, but people really liked it. It's a good digestible story for the internet era. It's something you can read in five minutes and be done with, and people liked it. So that brought a lot of readers to my site. Anyway, The Martian was just one of the things I wrote. It was just like, okay, I'm going to write a serial about a guy trapped on Mars. If you think about it, is kind of a 1950s Serial.
+Stories. Conan Doyle. So anyway, a few years back, I wrote a short story called "The Egg," which was really popular, like millions and millions of page views, and people post the entire content. It's 1,000 words long. It's like a page and a half, but people really liked it. It's a good digestible story for the internet era. It's something you can read in five minutes and be done with, and people liked it. So that brought a lot of readers to my site. Anyway, The Martian was just one of the things I wrote. It was just like, okay, I'm going to write a serial about a guy trapped on Mars. If you think about it, is kind of a 1950s Serial.
 
 [00:19:21] Adam:  
 Oh no, it's and it's relentless. Like each thing, you're like, oh, oh my god, this poor guy. So, did you put up a few a chapter at a time?
@@ -632,7 +632,7 @@ So we've done stuff here on Tested with Commander Chris Hadfield from the Intern
 Yeah, he did. That was exciting.
 
 [00:25:44] Adam:  
-And Chris is a friend of ours. And I asked him first. I asked him, " How did you like the book?" And he's like, " I just, I loved it." I mean, he was super vigorously enthusiastic about how much he loved it. But I texted him and asked him, " Do you have any questions?"
+And Chris is a friend of ours. And I asked him first. I asked him, "How did you like the book?" And he's like, "I just, I loved it." I mean, he was super vigorously enthusiastic about how much he loved it. But I texted him and asked him, "Do you have any questions?"
 
 [00:26:01] Andy Weir:  
 Just now?
@@ -989,7 +989,7 @@ That was call my dad at seven in the morning. Like as soon as I saw that email, 
 I can imagine. Is anything that you're now that you are conversing with the very engineers who you've been representing in the book? Do you have other ideas for another space-themed book?
 
 [00:40:06] Andy Weir:  
-I have. So I have. I have ideas for a for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publishers like, " What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
+I have. So I have. I have ideas for a for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publishers like, "What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
 
 [00:40:25] Adam:  
 Right.
@@ -998,7 +998,7 @@ Right.
 So it has to actually be something they think is good.
 
 [00:40:28] Adam:  
-I just worry about that because one of the other things I love about the book is that you repeatedly show the math. And I tell this to people, like. He shows the math, and it's still narratively exciting. I don't know how that works because any editor I would imagine would be like, " You've got to take that section out of all that math." It’s too much.
+I just worry about that because one of the other things I love about the book is that you repeatedly show the math. And I tell this to people, like. He shows the math, and it's still narratively exciting. I don't know how that works because any editor I would imagine would be like, "You've got to take that section out of all that math." It’s too much.
 
 [00:40:46] Andy Weir:  
 Oh, they loved that. They didn't have a problem with that.

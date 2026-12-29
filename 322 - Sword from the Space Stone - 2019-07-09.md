@@ -401,7 +401,7 @@ dropped on July 4, July 3, maybe. I've binged it all. Did you see any of it? I
 haven't seen a single bit of it. I
 
 [00:09:22] Will:  
-didn't watch season two because people were like, " Yeah, season two is not so good."
+didn't watch season two because people were like, "Yeah, season two is not so good."
 
 [00:09:24] Adam:  
 Season two, I felt a little exhausted towards the beginning of season two. With there is an entire episode that seems to be devoted just to Hop yelling at Eleven, and that that tired me out dramatically. Later in season two, with Sean Astin's character and also the sorry, I'm now. It's been so long since I watched season two. I'm blanking on all the names, but with Sean Astin's character and the adventures they all go through,
@@ -839,7 +839,7 @@ yeah, but he has apparently dealt with that more than a few times.
 Were you prepared for that?
 
 [00:20:04] Adam:  
-I was. I was. I didn't want it to crack in half, but he was. He. He set my expectations to a proper level and said, " You got to be ready. This thing could just crap the bed." Luckily, it did not.
+I was. I was. I didn't want it to crack in half, but he was. He. He set my expectations to a proper level and said, "You got to be ready. This thing could just crap the bed." Luckily, it did not.
 
 [00:20:04] Norm:  
 Wow. You also said on the episode that you were able to buy the meteorite online. Is that a difficult thing to do to buy a meteorite?
@@ -1076,7 +1076,7 @@ And then also the name Project Egress, which is also Jen's, and I love that name
 Very good.
 
 [00:28:00] Adam:  
-I it because we do these things to collaborate with people we know and people we don't know, but from all over to bring something together as a way of inspiring other people to collaborate, to share their work, to try things they haven't tried before, and so to me, it is always. Any one of these collaborative projects is about showing someone a door and opening it for them, and saying, " There's, there's this whole universe through this door, and here's this perfect analogy of we're actually making a door."
+I it because we do these things to collaborate with people we know and people we don't know, but from all over to bring something together as a way of inspiring other people to collaborate, to share their work, to try things they haven't tried before, and so to me, it is always. Any one of these collaborative projects is about showing someone a door and opening it for them, and saying, "There's, there's this whole universe through this door, and here's this perfect analogy of we're actually making a door."
 
 [00:28:33] Will:  
 Well, and like I want to, I think it's great that people are making their own sets, but I want to hear about like people that work in maker spaces or work in shared shops that everybody takes a component and does their own work and does the same thing on a different different scale. Yeah, this is it's this is a fascinating kind of project. It
@@ -1322,7 +1322,7 @@ Yeah,
 yeah, and I mean, if you're going to go buy a bunch of model kits, that might be a good. I don't think anybody would say no to more kit bashing.
 
 [00:36:25] Adam:  
-You know what? It's definitely in the plans. Actually, my son Thing Two watched one of those and said to me a couple weeks ago, " Hey, I watched that kit bashing video last night. That was awesome."
+You know what? It's definitely in the plans. Actually, my son Thing Two watched one of those and said to me a couple weeks ago, "Hey, I watched that kit bashing video last night. That was awesome."
 
 [00:36:33] Will:  
 Yeah. Every time I've watched those, it looks super fun.

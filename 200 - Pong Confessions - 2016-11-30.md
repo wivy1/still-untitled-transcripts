@@ -113,7 +113,7 @@ Uh yeah, in different locations. That's one of the events.
 Um, amazing.
 
 [00:04:44] Simone:  
-But yeah, yeah, it was a lot of fun. I got my ass whooped in ping pong. To the extent that I almost, because like I was playing like nicely with one of my friends, and we were like, yeah, yeah, it was fun. And then my friend's dad played with me, and he completely crushed me to the extent where I like, I kind of want to cry.
+But yeah, yeah, it was a lot of fun. I got my ass whooped in ping pong to the extent that I almost, because like I was playing like nicely with one of my friends, and we were like, yeah, yeah, it was fun. And then my friend's dad played with me, and he completely crushed me to the extent where I like, I kind of want to cry.
 
 [00:05:03] Norm:  
 Are you a good ping pong player?

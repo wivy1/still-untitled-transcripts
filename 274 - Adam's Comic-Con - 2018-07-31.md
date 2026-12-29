@@ -935,7 +935,7 @@ Oh, it is even so much better than that one.
 Yeah.
 
 [00:24:21] Adam:  
-And the crowd - that was the most enthusiastic panel I've ever done. The questions were amazing. Richard Taylor was the moderator. What an amazing moderator he turned out to be! Dude, I love doing that panel with him. He here's a move he did during the panel, which I am stealing forever. Someone gets up to the mic and they ask a question, and just as they finish, Richard goes, " Now, whoever's next, I'm not going to try and do his accent. Whoever's next, if you could just wait, I see a little girl about seven people back. Let's bring her up and ask her question. " And she comes up to the mic, and then when they told us, " Oh, that's your last question," he was like, " No, the woman, the mom holding a baby in her arms, come on up. Let's ask your question. It's the last question. "
+And the crowd - that was the most enthusiastic panel I've ever done. The questions were amazing. Richard Taylor was the moderator. What an amazing moderator he turned out to be! Dude, I love doing that panel with him. He here's a move he did during the panel, which I am stealing forever. Someone gets up to the mic and they ask a question, and just as they finish, Richard goes, "Now, whoever's next, I'm not going to try and do his accent. Whoever's next, if you could just wait, I see a little girl about seven people back. Let's bring her up and ask her question." And she comes up to the mic, and then when they told us, " Oh, that's your last question," he was like, "No, the woman, the mom holding a baby in her arms, come on up. Let's ask your question. It's the last question."
 
 [00:25:01] Will:  
 Good, good for him.

@@ -1103,7 +1103,7 @@ It's I mean you look at it and it's still a piece of film history that is the th
 Right?
 
 [00:29:05] Will:  
-But the thing that the thing that's good is the dancing at the end. Right when
+But the thing that's good is the dancing at the end. Right when
 
 [00:29:10] Adam:  
 The dancing at the end, his challenge to meet out inside the ballpark where he throws baseball at me.

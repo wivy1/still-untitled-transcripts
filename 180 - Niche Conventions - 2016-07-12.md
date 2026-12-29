@@ -593,7 +593,7 @@ We weren't going to get another three days at the Exploratorium to build this th
 No, and it was really fun to have people watch.
 
 [00:15:38] Norm:  
-Yeah, and it was a good crowd. A lot of people made it out just for that. Had heard about it on the podcast, and either were in town or like some. I think someone flew in from Dallas. There were a couple of overseas people who spent the day, and like they were on vacation for a week in San Francisco, and they spent one of their days here. Watching and building.
+Yeah, and it was a good crowd. A lot of people made it out just for that. Had heard about it on the podcast, and either were in town or like some. I think someone flew in from Dallas. There were a couple of overseas people who spent the day, and like they were on vacation for a week in San Francisco, and they spent one of their days here, watching and building.
 
 [00:15:55] Adam:  
 That's far out.

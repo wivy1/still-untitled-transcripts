@@ -227,7 +227,7 @@ No, no. I like
 My mom is a so my mom is throw her into the deep end of any social pool, and she will have everyone in the room's life story within five minutes.
 
 [00:05:10] Will:  
-I mean, that's it. Your mom is a wonderful conversationalist, Gina. Talked to her, my wife Gina talked to her at a party one time, and she's like, " Adam's mom is awesome." I was like, " Oh, what did you guys talk about?" She's like, " I don't really remember, but it was kind of intense."
+I mean, that's it. Your mom is a wonderful conversationalist, Gina. Talked to her, my wife Gina talked to her at a party one time, and she's like, "Adam's mom is awesome." I was like, "Oh, what did you guys talk about?" She's like, "I don't really remember, but it was kind of intense."
 
 [00:05:21] Adam:  
 Yeah, I guess. So I've seen her do it to waitresses on their way past the table.

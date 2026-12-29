@@ -149,7 +149,7 @@ It seems like it.
 But you did, you were there for - you did an incognito?
 
 [00:02:23] Adam:  
-I did. I did a Star Lord incognito, and this was one. This was a hasty incognito. It was about three weeks ago that we were like, " Whoa, we're back from DC, and Silicon Valley is like just around the corner." So I scrambled, and for a mad scramble, I mean, this is the luxury of having this shop and these amazing people working with me. But Mel and Jen and Kayte Sabicer came in, and we put in like a full, probably all four of us for like six days.
+I did. I did a Star Lord incognito, and this was one. This was a hasty incognito. It was about three weeks ago that we were like, "Whoa, we're back from DC, and Silicon Valley is like just around the corner." So I scrambled, and for a mad scramble, I mean, this is the luxury of having this shop and these amazing people working with me. But Mel and Jen and Kayte Sabicer came in, and we put in like a full, probably all four of us for like six days.
 
 [00:02:56] Norm:  
 Yeah,
@@ -575,7 +575,7 @@ They offered him a digital costume.
 Oh,
 
 [00:11:47] Adam:  
-And he was like, " No, you got to. I want to wear something. I want something that glows. I want the thing." Yeah.
+And he was like, "No, you got to. I want to wear something. I want something that glows. I want the thing." Yeah.
 
 [00:11:52] Norm:  
 So, can we make this like a semi-spoiler cast? Because I do want to talk spoilers at some point.
@@ -761,7 +761,7 @@ Yeah, they were on a bridge, and yeah, everybody. Yeah,
 It was in Holland. That was the best when he's in. Well, he's he pops in Holland and he's with the other the footballers, and they're just like the nicest folks because everyone's super nice. They’re gonna borrow your cellphone. Yeah, no problem. Here you go.
 
 [00:15:21] Will:  
-I was like, " Where are you?" And it's some in cup. Yeah, he's like, " Can you just say it into the phone?" It was so. It was all like the good European movie road trip tropes jammed into a Spider-Man movie, which I really appreciated.
+I was like, "Where are you?" And it's some in cup. Yeah, he's like, "Can you just say it into the phone?" It was so. It was all like the good European movie road trip tropes jammed into a Spider-Man movie, which I really appreciated.
 
 [00:15:33] Norm:  
 I did think that Homecoming did a better job of feeling like a teen, like a John Hughes movie, or a classic '80s coming-of-age movie.
@@ -989,7 +989,7 @@ Yeah, is my one of my favorite. Like, we've seen a lot of those kind of dream se
 Right, right, yeah.
 
 [00:24:19] Will:  
-Where it's all like maybe it's CG, maybe it's real, we don't know. And they did such a good job keeping it grounded, so you could actually follow the action. And then you don't know the switch o change o on Nick Fury four times in that movie is astounding. Like he comes up, he confesses to Nick Fury. He's like, " Here's who I told." He's like, " Oh well, that's unfortunate." And then when
+Where it's all like maybe it's CG, maybe it's real, we don't know. And they did such a good job keeping it grounded, so you could actually follow the action. And then you don't know the switch o change o on Nick Fury four times in that movie is astounding. Like he comes up, he confesses to Nick Fury. He's like, "Here's who I told." He's like, "Oh well, that's unfortunate." And then when
 
 [00:24:38] Norm:  
 Yeah.
@@ -1400,7 +1400,7 @@ It's a real. Yeah, that's a real. That's a real niche market there, Adam. Congra
 It is, but there's a way in which when you're in your own head trying to fit something together, and you get it to go, and you hear a crowd behind you, go, oh, and you're like, oh, it's like your own mental landscape being voiced by this Greek chorus around you.
 
 [00:36:09] Will:  
-There was a moment in that build when I was watching on the live stream when you were trying to get the window in, I think, and you just picked up the mallet and started working on it. And there were gasps, like the audience gasped, and then when it went in, they were like, " Ooh, it's very good. It's very satisfying."
+There was a moment in that build when I was watching on the live stream when you were trying to get the window in, I think, and you just picked up the mallet and started working on it. And there were gasps, like the audience gasped, and then when it went in, they were like, "Ooh, it's very good. It's very satisfying."
 
 [00:36:23] Adam:  
 It is,
@@ -1430,7 +1430,7 @@ Yeah,
 and just doing the kind of like the kind of the grunt work, like the small brushing and the Taking stuff off and putting it back on, and all that, and a lot of more ones that that had been at that time were had repaired those. What was it? A B-19, B-25. I can't remember. Anyway, World War Two era bombers because they served and were the mechanics for World War Two era bombers. It was so cool. So cool.
 
 [00:37:35] Adam:  
-The first time I saw the flying fortress and I saw the beautiful clear plastic gunner's ball on the underside. I saw one of those up close and I was like, " Oh my god! I understand another 30% of George Lucas's aesthetic." How did they make so many Star Wars ships exemplified by that one ball?
+The first time I saw the flying fortress and I saw the beautiful clear plastic gunner's ball on the underside. I saw one of those up close and I was like, "Oh my god! I understand another 30% of George Lucas's aesthetic." How did they make so many Star Wars ships exemplified by that one ball?
 
 [00:37:54] Will:  
 Yeah. How did they make those domes in 1940?

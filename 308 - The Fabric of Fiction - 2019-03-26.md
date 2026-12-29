@@ -62,7 +62,7 @@ Work the beard. He did. He did the first w00tstock. I went. He read from his chi
 What did you do?
 
 [00:01:45] Will:  
-I just walked up to him. I was like, I I really love like your book is really good. It's the only fantasy I'm not embarrassed to recommend to my friends, and then I just walked away because I was like, " Well, that's done. I can never speak to him again."
+I just walked up to him. I was like, I I really love like your book is really good. It's the only fantasy I'm not embarrassed to recommend to my friends, and then I just walked away because I was like, "Well, that's done. I can never speak to him again."
 
 [00:01:59] Adam:  
 Well, that ought to do it.
@@ -101,7 +101,7 @@ It was crazy
 Before like the show was over.
 
 [00:03:00] Max:  
-It was. It was a huge break for us. And then I became friends with Ryan because I reached out and I was like, " Thank you for doing that." And Ryan was. Did you know Ryan?
+It was. It was a huge break for us. And then I became friends with Ryan because I reached out and I was like, "Thank you for doing that." And Ryan was. Did you know Ryan?
 
 [00:03:08] Adam:  
 No,
@@ -158,7 +158,7 @@ Buttigieg.
 Buttigieg.
 
 [00:04:42] Adam:  
-And I started for some reason. I was like, " Wow! I just I really like Mayor Pete." And then saying that phrase in my head, I was like, " Wait a minute! Wait a minute! Wait a minute!" And I looked through my calendar, and it turns out, yeah, in 2018, I actually spoke in Indiana at North at what do you call it, Notre Dame, and I sat on a panel at City Hall with Mayor Pete talking about city infrastructure. That I met him.
+And I started for some reason. I was like, " Wow! I just I really like Mayor Pete." And then saying that phrase in my head, I was like, "Wait a minute! Wait a minute! Wait a minute!" And I looked through my calendar, and it turns out, yeah, in 2018, I actually spoke in Indiana at North at what do you call it, Notre Dame, and I sat on a panel at City Hall with Mayor Pete talking about city infrastructure. That I met him.
 
 [00:05:11] Will:  
 Oh, oh, so you have a relationship?
@@ -449,7 +449,7 @@ And I pointed to the. I point. I was talking to these two female researchers. Th
 Oh, like the Borg Queen puts on Brent Spiner and starts her First Contact. Right. Yeah.
 
 [00:14:59] Adam:  
-So I'm talking to her, and we're chatting, and we're talking about the conference. And I said, " Wait, let's listen to this crowd. " About 100 people around the fire pit, and 40 conversations going on, and. I'm realizing, you know, a party where everyone's drinking. Usually, you're hearing a lot of loud stories, a lot of hearty laughter, a lot of posturing, and the sound of this. And it's like 11:30 at night. Is all these people just trading information as fast as they can, all really, really excited, and you can feel that energy. And it was stunning. So last night was the final night of the conference. I interviewed.
+So I'm talking to her, and we're chatting, and we're talking about the conference. And I said, "Wait, let's listen to this crowd." About 100 people around the fire pit, and 40 conversations going on, and. I'm realizing, you know, a party where everyone's drinking. Usually, you're hearing a lot of loud stories, a lot of hearty laughter, a lot of posturing, and the sound of this. And it's like 11:30 at night. Is all these people just trading information as fast as they can, all really, really excited, and you can feel that energy. And it was stunning. So last night was the final night of the conference. I interviewed.
 
 [00:15:35] Max:  
 Was Jeff Bezos there?
@@ -1145,7 +1145,7 @@ Max's DMs are open.
 Is that we've had that every episode is going to include a lot of that iterative. Failure or iterative, not think things not quite working until maybe they do, and you know that tension is much more extant in this because I consider that one of my favorite stories to tell.
 
 [00:35:45] Max:  
-There's a book I really like. I think it's called " 99 Things I Learned in Architecture School," and it's like a design theory book. And he has a list in there of things that are important to the creative process. And one of them that I think about all the time is part of becoming like creatively successful is learning to embrace as normal the anxiety of not knowing what to do next. And I think to people who I work with, I mean, I have many friends. I work with people who like they get an idea in their head and they're like, " What if I never have another idea? Like, this is it." Like, and part of it is part of it is no, is you have to be at peace with sometimes you don't know what to do next.
+There's a book I really like. I think it's called " 99 Things I Learned in Architecture School," and it's like a design theory book. And he has a list in there of things that are important to the creative process. And one of them that I think about all the time is part of becoming like creatively successful is learning to embrace as normal the anxiety of not knowing what to do next. And I think to people who I work with, I mean, I have many friends. I work with people who like they get an idea in their head and they're like, "What if I never have another idea? Like, this is it." Like, and part of it is part of it is no, is you have to be at peace with sometimes you don't know what to do next.
 
 [00:36:19] Adam:  
 You know, when I was a graphic designer for a few years, and there was a point at which I decided to go take some classes in graphic design because I hadn't done that. I was I learned on a stat machine that was like ordering the [unclear: Sertronics / Sotronics] type. This is just before computers,
@@ -1166,13 +1166,13 @@ I was a type speccer.
 Oh, nice!
 
 [00:36:39] Adam:  
-And at one point, a teacher at School of Visual Arts said, " It doesn't matter what you're designing, whether it's a logo or a page or a paragraph or a wanted ad. If you're really going to do it right, it's going to take at least five hours to get to something useful." And that's like that was so liberating to me because it took me at least that long to get any kind of page to a place where I felt like it really had a flow and a balance to it. And until you find that flow, it's five hours of fuck. So wait, well,
+And at one point, a teacher at School of Visual Arts said, "It doesn't matter what you're designing, whether it's a logo or a page or a paragraph or a wanted ad. If you're really going to do it right, it's going to take at least five hours to get to something useful." And that's like that was so liberating to me because it took me at least that long to get any kind of page to a place where I felt like it really had a flow and a balance to it. And until you find that flow, it's five hours of fuck. So wait, well,
 
 [00:37:18] Will:  
 This one's terrible. Yeah, throw it out. Yeah,
 
 [00:37:20] Adam:  
-Yeah, and it's lots of sketching and lots of iteration, and yeah, living inside that tension. I mean, one of the things I have always talked about is that there wasn't a single build in the five years I worked at Industrial Light and Magic. There wasn't a single build I did in which, at some point, I was I didn't have the, sorry. On every build I did, at some point during the build, I was sure someone was going to come up and tap me on the shoulder and go, " It's time for you to go." Clearly, you don't know what you're doing.
+Yeah, and it's lots of sketching and lots of iteration, and yeah, living inside that tension. I mean, one of the things I have always talked about is that there wasn't a single build in the five years I worked at Industrial Light and Magic. There wasn't a single build I did in which, at some point, I was I didn't have the, sorry. On every build I did, at some point during the build, I was sure someone was going to come up and tap me on the shoulder and go, "It's time for you to go." Clearly, you don't know what you're doing.
 
 [00:37:49] Will:  
 Five years,
@@ -1184,7 +1184,7 @@ Yeah,
 Yeah.
 
 [00:37:50] Adam:  
-12 films. At some point, I was like, " Oh my god, I'm such an idiot. Why do I even do this?"
+12 films. At some point, I was like, "Oh my god, I'm such an idiot. Why do I even do this?"
 
 [00:37:55] Will:  
 I'm going to go Google how do I become less self-aware.

@@ -188,7 +188,7 @@ A little bit.
 And doing one of those kind of push up,
 
 [00:04:33] Adam:  
-and I kept on thinking I would kick myself up, and my legs were flailing around, which was throwing off my center of gravity a lot. And if you watch Richard go, his legs are almost vestigial at the moment he takes the air; they just hang there. And it really what's funny for me when I watch the footage is it looks. If I was watching it and I hadn't made the show, I'd be like, " Well, I feel like they're painting out a wire."
+and I kept on thinking I would kick myself up, and my legs were flailing around, which was throwing off my center of gravity a lot. And if you watch Richard go, his legs are almost vestigial at the moment he takes the air; they just hang there. And it really what's funny for me when I watch the footage is it looks. If I was watching it and I hadn't made the show, I'd be like, "Well, I feel like they're painting out a wire."
 
 [00:04:55] Will:  
 Yeah,
@@ -1649,7 +1649,7 @@ And then, yeah. Anyway,
 it was those oh those moments of grace between dad and flea bag are really are you're right. They're super super moving.
 
 [00:43:22] Will:  
-Well, because and it's made that that that is made stronger by the fact that in the early parts of the show, when her dad comes to confront her about stealing the statue, he's just like, " Well, that's all I can do." I clearly have no relationship with this woman, and then as it goes on, it becomes clear that they really everybody everybody involved really loves each other except maybe the stepmother.
+Well, because and it's made that that that is made stronger by the fact that in the early parts of the show, when her dad comes to confront her about stealing the statue, he's just like, "Well, that's all I can do." I clearly have no relationship with this woman, and then as it goes on, it becomes clear that they really everybody everybody involved really loves each other except maybe the stepmother.
 
 [00:43:45] Adam:  
 But dad deserves to be happy. He's right.

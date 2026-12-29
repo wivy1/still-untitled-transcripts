@@ -227,16 +227,16 @@ They can't even precisely count them because there's just too damn many.
 And they've been getting them for 150 years at this point, and like it's just yeah. You when you I got to go on the backstage the back scenes tour once when I was a kid, and they just have rooms and rooms and rooms of these. They're not quite card catalog drawers, but they're like wide. They're just like wide drawers that are flat, and when you open. They'll open one. They'd be like, I have no idea what's going to be in here, and then it's just a million different butterflies from like Polynesia or something,
 
 [00:06:50] Adam:  
-Or arrowheads or nails from a ship that got dug up. Yeah. I will say in getting to meet the Neil Armstrong suit before the museum opened. So the Neil Armstrong suit was revealed on Thursday, I believe, last week. And the public's appetite for seeing it was incredible. There was a line out the door every single day. Usually, like an hour to two hour wait to get in to see it. I got to see it before the museum opened, so I decided to put on Ryan Nagata's spacesuit to see it. Yes. And the best part was, is that Ryan is good friends with Lisa Young, and she's every bit as enthusiastic and dedicated as you would hope her to be. And when she saw me wearing Ryan's suit, she was like, " Oh, come over here! I want to see it. I haven't seen Ryan's work up close." It was like that kind of wonderful collaborative relationship. I wore Anthony Kovacs's checklist pocket on my leg and Tom Sachs's Mars Yard Moon boots.
+Or arrowheads or nails from a ship that got dug up. Yeah. I will say in getting to meet the Neil Armstrong suit before the museum opened. So the Neil Armstrong suit was revealed on Thursday, I believe, last week. And the public's appetite for seeing it was incredible. There was a line out the door every single day. Usually, like an hour to two hour wait to get in to see it. I got to see it before the museum opened, so I decided to put on Ryan Nagata's spacesuit to see it. Yes. And the best part was, is that Ryan is good friends with Lisa Young, and she's every bit as enthusiastic and dedicated as you would hope her to be. And when she saw me wearing Ryan's suit, she was like, "Oh, come over here! I want to see it. I haven't seen Ryan's work up close." It was like that kind of wonderful collaborative relationship. I wore Anthony Kovacs's checklist pocket on my leg and Tom Sachs's Mars Yard Moon boots.
 
 [00:07:45] Will:  
-You could tell the sneakerheads in the Twitter replies on that thread. Oh, really? Right? Because they're like, " Those are moon. Those are those are Mars Yard Moon boots. " It's very good.
+You could tell the sneakerheads in the Twitter replies on that thread. Oh, really? Right? Because they're like, "Those are moon. Those are those are Mars Yard Moon boots." It's very good.
 
 [00:07:54] Adam:  
-I got. I wore Tom's regular Mars Yard shoes the whole week, and the two times people noticed it was like young men on the street, like, " Hey, man, nice sneaks."
+I got. I wore Tom's regular Mars Yard shoes the whole week, and the two times people noticed it was like young men on the street, like, "Hey, man, nice sneaks."
 
 [00:08:05] Will:  
-One of the things from the build was I heard somebody on like in the crowd on mic going, " Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
+One of the things from the build was I heard somebody on like in the crowd on mic going, "Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
 
 [00:08:23] Adam:  
 And this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
@@ -335,7 +335,7 @@ So they
 No,
 
 [00:11:38] Adam:  
-They did a tremendous job at building a really exciting narrative about the whole history of the Apollo space program using countdown clocks and archival footage and all the supporting material on side projections that were on, plus an incredible sound system. So at the end of the gala on Friday night, there were performances at 9:30, 10:30, 11:30. And I think 12:30. Yes, as well. So we saw the 10:30, 11:30, 12:30. So I had to leave the gala in my full tux, meet up with the tested crew, who had my spacesuit, and I didn't have anything interim. All I had was the tux or the A seven L. And I'm all so I'm sitting in the bleachers, watching the performance in my tux, and everyone's like, and sometimes if you don't move too, if you don't start sweating, yeah, you can kind of maintain, yeah. So I'm in the tux. I'm moving sort of slowly, and after about half an hour, I saw Michael Giacchino, and he was like, " Aren't you sweating balls in that thing?" And I'm like, " Actually, no." And I'm kind of like getting off on looking this good in this heat, just wearing the full tux. One of the Nick, one of the organizers of this entire event went and found me a Apollo 50th t shirt, so I was able to wear that under the spacesuit, and we got some pictures of me. Right up next to the rocket, down there on the mall. That was just - I mean, we were up until like 1:30 in the morning, two in the morning.
+They did a tremendous job at building a really exciting narrative about the whole history of the Apollo space program using countdown clocks and archival footage and all the supporting material on side projections that were on, plus an incredible sound system. So at the end of the gala on Friday night, there were performances at 9:30, 10:30, 11:30. And I think 12:30. Yes, as well. So we saw the 10:30, 11:30, 12:30. So I had to leave the gala in my full tux, meet up with the tested crew, who had my spacesuit, and I didn't have anything interim. All I had was the tux or the A seven L. And I'm all so I'm sitting in the bleachers, watching the performance in my tux, and everyone's like, and sometimes if you don't move too, if you don't start sweating, yeah, you can kind of maintain, yeah. So I'm in the tux. I'm moving sort of slowly, and after about half an hour, I saw Michael Giacchino, and he was like, "Aren't you sweating balls in that thing?" And I'm like, "Actually, no." And I'm kind of like getting off on looking this good in this heat, just wearing the full tux. One of the Nick, one of the organizers of this entire event went and found me a Apollo 50th t shirt, so I was able to wear that under the spacesuit, and we got some pictures of me. Right up next to the rocket, down there on the mall. That was just - I mean, we were up until like 1:30 in the morning, two in the morning.
 
 [00:13:05] Will:  
 How long did the show? The show ran for a couple hours, right?
@@ -359,7 +359,7 @@ Not a dry eye in the house every single time.
 Oh, I can’t imagine.
 
 [00:13:16] Adam:  
-I mean, so like I'm watching it and I look over just as it finishes and it's bubba, and I'm like, " Oh, hey, man, how's it going?" And we had been corresponding about whether or not we were going to connect while we were in DC, and there he is like sitting right next to me, and I'm trying to talk to him, and I realize, " Oh, he's been crying because it's so moving." Yeah. It was like that was every single one of the performances kind of hit you in the gut like that.
+I mean, so like I'm watching it and I look over just as it finishes and it's bubba, and I'm like, "Oh, hey, man, how's it going?" And we had been corresponding about whether or not we were going to connect while we were in DC, and there he is like sitting right next to me, and I'm trying to talk to him, and I realize, " Oh, he's been crying because it's so moving." Yeah. It was like that was every single one of the performances kind of hit you in the gut like that.
 
 [00:13:40] Will:  
 When last night I've been following this Apollo 50th account, which on Twitter, which has been brilliant,
@@ -386,7 +386,7 @@ For a tweet.
 Well, at the gala that I went to on Friday night, there was a wonderful onstage interview with Michael with Mike Collins and Buzz Aldrin, and my takeaway from this week is that Mike Collins is a comedy genius. He is one of the driest, funniest mofos I have ever seen. He was hilarious, and of course, he got the question. Well, at that point, you were the loneliest man in human history, and he's like, everyone keeps talking about loneliest man on the loneliest journey on the dark side of the moon. He's like, I was in constant communication with NASA and the CM the entire time, except for those brief periods of time I was on the backside of the moon, which was delightful.
 
 [00:15:00] Will:  
-Well, I mean, that so that's the thing is like. He was talking all the time. They were like when those guys were on the lab. I didn't realize this, but they didn't know where they landed. Like NASA, NASA had to figure out where exactly they had landed, and that involved them telling him, " Hey, look in this sector," and then he would look out the window and see if he could see them when he was on a pass. Well, be like, " Nope, not that time. I can only look at one of these at a time, guys. You got to give me more specific instructions." Well,
+Well, I mean, that so that's the thing is like. He was talking all the time. They were like when those guys were on the lab. I didn't realize this, but they didn't know where they landed. Like NASA, NASA had to figure out where exactly they had landed, and that involved them telling him, " Hey, look in this sector," and then he would look out the window and see if he could see them when he was on a pass. Well, be like, "Nope, not that time. I can only look at one of these at a time, guys. You got to give me more specific instructions." Well,
 
 [00:15:23] Adam:  
 And then so Buzz was giving this wonderful description of exactly why they landed the way that they did. He goes, " Look, we could see that the landing site we'd spec was at the bottom of a of a crater, and that's not good." He says, " So you have three options. You can pull up short. The problem with that is it involves coming to a pitch to use your rockets to slow yourself down, and at that point you can't see the moon because you
@@ -446,7 +446,7 @@ Watching the first like couple hours in a Discord with some other people who wer
 Well, hats off to the Smithsonian's team because the place they put you in was a stage where people can basically stand all around you, yeah, and they were filming it because they were projecting, they were broadcasting locally.
 
 [00:18:04] Adam:  
-So it's the Beyond Earth Gallery, and they have like. They have half a dozen remote cameras in there that they can change the angles and move them around. So, actually, at the end, here's what it was like working with the Smithsonian. At the end of it, we go to them and we're like, " So you guys got recorded a bunch of footage up there?" And they said, " Yeah." And they said, " Could we get maybe could we use that?" And he's like, " Have you got a hard drive?" And we hand him a hard drive, and 10 minutes later, he hands us all the cameras' coverage of the footage.
+So it's the Beyond Earth Gallery, and they have like. They have half a dozen remote cameras in there that they can change the angles and move them around. So, actually, at the end, here's what it was like working with the Smithsonian. At the end of it, we go to them and we're like, "So you guys got recorded a bunch of footage up there?" And they said, "Yeah." And they said, "Could we get maybe could we use that?" And he's like, "Have you got a hard drive?" And we hand him a hard drive, and 10 minutes later, he hands us all the cameras' coverage of the footage.
 
 [00:18:29] Will:  
 I mean, whoever was doing the production on that did a really good job of keeping, like it's hard to keep the thing that's interesting happening at any given moment in there, and they did a lovely job with it.
@@ -458,7 +458,7 @@ Here's the other thing about that construction, and I had some experience doing 
 Open these boxes faster,
 
 [00:19:23] Adam:  
-Right? Yeah. And there was a moment at which I turned to Jen quietly, and I was like, " We're in the home stretch." She's like, " Really?" I was like, " Yeah, yeah." Once that thing went, everything else is going to be easy. Just to kind of like give her a little bit of succor from all the stress, because Jen Schachter has really been holding all of this project in her head.
+Right? Yeah. And there was a moment at which I turned to Jen quietly, and I was like, "We're in the home stretch." She's like, "Really?" I was like, "Yeah, yeah." Once that thing went, everything else is going to be easy. Just to kind of like give her a little bit of succor from all the stress, because Jen Schachter has really been holding all of this project in her head.
 
 [00:19:42] Will:  
 You had six hours to do it, seven hours,
@@ -518,7 +518,7 @@ So the one-day build on the floor couldn't have gone better. Microsoft Prototype
 Audible gasps in the crowd on that one. By the way, that was the when I tuned in just in time for that. I was like, oh wow, this is so. So that's how this is going to go.
 
 [00:22:01] Adam:  
-This was the only time I was looking at the tools. And I was a little bit performative about it because every time I stopped doing what I was doing and I went and looked at the tools, I could tell there was like a pause in the room, and people were like, " What's he going to grab next?" And so I'm holding this window up, and I've been grinding it, and it's not quite working. It's not quite working, but I got it sort of in, so it's wedged in, but it's not good. And I'm looking down, down, down, down, and I pick up the mallet, and I hear like the whole crowd going, " Here we go!"
+This was the only time I was looking at the tools. And I was a little bit performative about it because every time I stopped doing what I was doing and I went and looked at the tools, I could tell there was like a pause in the room, and people were like, "What's he going to grab next?" And so I'm holding this window up, and I've been grinding it, and it's not quite working. It's not quite working, but I got it sort of in, so it's wedged in, but it's not good. And I'm looking down, down, down, down, and I pick up the mallet, and I hear like the whole crowd going, "Here we go!"
 
 [00:22:33] Will:  
 So did you crack the? I couldn't tell if you cracked the window or cracked the door.

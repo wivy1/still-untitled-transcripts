@@ -893,7 +893,7 @@ Mona Lisa Overdrive, and then Virtual Light, Idoru, and All Tomorrow's Parties.
 Yeah,
 
 [00:22:11] Adam:  
-Are those, is that the second trilogy.
+Are those, is that the second trilogy?
 
 [00:22:13] Will:  
 I think All Tomorrow's Parties is a short story collection, isn't it? I can't remember.

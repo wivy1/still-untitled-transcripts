@@ -644,7 +644,7 @@ And because they feel like oh, we earned our R
 And.
 
 [00:19:03] Will:  
-Well, I think it's also to lay the stake in the ground that says, " Hey, we're going to have this kind of movie," so they can't pull back at the last minute.
+Well, I think it's also to lay the stake in the ground that says, "Hey, we're going to have this kind of movie," so they can't pull back at the last minute.
 
 [00:19:08] Adam:  
 Right. I think you're totally right, and I think that's great. It's a great kickass. It's a phenomenal script. I am saddened by this situation. So, you want to know what the practical result are? If you're watching, you're like, " Well, I see a lot of R-rated movies." Okay, here's the problem: Guillermo del Toro couldn't get Mountains of Mad. He had the plug pulled on Mountains of Madness because his script is a hard R, and it's a very intense and violent story. And the studio didn't want to pay the rate for that, even though he had Tom Cruise attached.

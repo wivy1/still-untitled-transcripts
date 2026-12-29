@@ -476,7 +476,7 @@ You know,
 Right.
 
 [00:17:41] Michael Green:  
-But the closest I've come was like there was one screening we went to where we're doing a panel, and I walked into the theater for the last like three minutes, and I actually like sunk into maybe 30 seconds or a minute of it and felt something, and I was like, " Oh, that worked." And that was it. And the rest is like the closest is. I'll turn on the TV and it's on HBO, and a scene comes on. I'm like, " Oh, that's a pretty Deakins shot." I remember being there for that one, but like I still, and yeah, the dump file on it is just a survival mechanism. Otherwise, you can just keep playing it out or thinking what I could have done.
+But the closest I've come was like there was one screening we went to where we're doing a panel, and I walked into the theater for the last like three minutes, and I actually like sunk into maybe 30 seconds or a minute of it and felt something, and I was like, "Oh, that worked." And that was it. And the rest is like the closest is. I'll turn on the TV and it's on HBO, and a scene comes on. I'm like, "Oh, that's a pretty Deakins shot." I remember being there for that one, but like I still, and yeah, the dump file on it is just a survival mechanism. Otherwise, you can just keep playing it out or thinking what I could have done.
 
 [00:18:15] Norm:  
 So that's the material, but your relationship with that film is in the years that leading up to and the making of, and I think you wrote a whole like your journey.
@@ -758,7 +758,7 @@ It's you know just switching medium out as much as I can. Like I got into comics
 Right.
 
 [00:30:41] Michael Green:  
-But like this is a different way of communication. Feature script is a different way of communicating than a television script is a different way of communicating with. And I love comic scripts because you're basically writing a love letter to an artist. You're talking to one person, and you know you can call them up on the phone and say, " How do you like being communicated with?" Or you - Or you're writing to their strengths, and you can you don't have to edit yourself if you want to describe something a lot, or you can just say, " Batman strikes a pose," and you know.
+But like this is a different way of communication. Feature script is a different way of communicating than a television script is a different way of communicating with. And I love comic scripts because you're basically writing a love letter to an artist. You're talking to one person, and you know you can call them up on the phone and say, "How do you like being communicated with?" Or you - Or you're writing to their strengths, and you can you don't have to edit yourself if you want to describe something a lot, or you can just say, " Batman strikes a pose," and you know.
 
 [00:31:05] Adam:  
 There and there are aspects to that, like the early Frank Miller collaborations with people like Bill Sienkiewicz, the Elektra Assassin series, one of those, the unbelievable collaboration between a vision and an.
@@ -791,13 +791,13 @@ Well, we're talking about comics. I'm involved in the Blade Runner comic we're p
 Fabulous.
 
 [00:31:57] Michael Green:  
-Yeah, I'm doing it with Mike Johnson, my longtime friend and comic collaborator. Mike Johnson is this wonderful guy. We went to college together, and he was the only person I knew who, other than my roommate, who read comics. So he was the guy. Like everyone most people, it was about like God. It was mostly trying. I was in the sciences at the time and realized that that is probably not where my brain is. And just trying to figure out academic stuff. And like, here's the one person who's like we just trade Batman books and talk about Sandman at the time. Like, and then we got out of college and we kept talking about comics and I started writing my first one. And the same, I was doing Superman, Batman. And I was on like the third issue I was doing, and I and my first show that I was running got picked up to series, and I realized I was going to start missing deadlines. So I said, " Hey, instead of reading all these comic scripts that I'm writing, telling me what you think because I always sent them stuff, why don't you help me write them?" And he's gone on; he's written more Star Trek comics than anyone else out there. And so when
+Yeah, I'm doing it with Mike Johnson, my longtime friend and comic collaborator. Mike Johnson is this wonderful guy. We went to college together, and he was the only person I knew who, other than my roommate, who read comics. So he was the guy. Like everyone most people, it was about like God. It was mostly trying. I was in the sciences at the time and realized that that is probably not where my brain is. And just trying to figure out academic stuff. And like, here's the one person who's like we just trade Batman books and talk about Sandman at the time. Like, and then we got out of college and we kept talking about comics and I started writing my first one. And the same, I was doing Superman, Batman. And I was on like the third issue I was doing, and I and my first show that I was running got picked up to series, and I realized I was going to start missing deadlines. So I said, "Hey, instead of reading all these comic scripts that I'm writing, telling me what you think because I always sent them stuff, why don't you help me write them?" And he's gone on; he's written more Star Trek comics than anyone else out there. And so when
 
 [00:32:55] Adam:  
 How awesome,
 
 [00:32:55] Michael Green:  
-Yeah, oh, he's great. I mean, he's got shelves of books at your local comic store. And so when they said Blade Runner comics, I said, " Let me call Mike." And so yeah, where you we're having a good time doing those. Just got the second book. I think I just got pencils, and that's always that's the fun. The reason it's doing comics is you write something out you talk about it, and then some artist sends you these beautiful pages.
+Yeah, oh, he's great. I mean, he's got shelves of books at your local comic store. And so when they said Blade Runner comics, I said, "Let me call Mike." And so yeah, where you we're having a good time doing those. Just got the second book. I think I just got pencils, and that's always that's the fun. The reason it's doing comics is you write something out you talk about it, and then some artist sends you these beautiful pages.
 
 [00:33:17] Norm:  
 It's like a pen pal relationship.
@@ -806,7 +806,7 @@ It's like a pen pal relationship.
 It is. Evan Narcisse said the same exact thing.
 
 [00:33:20] Michael Green:  
-It is a pen pal. It's exactly that, and you like you get a lot of emails that are bummers, and then you get an email that's just like, " Look at that! There's a spinner." Yeah, and it's you know like. There are some things I do. My brother always says, " Like you're doing exclusively for bar mitzvah you, like for the bar mitzvah me."
+It is a pen pal. It's exactly that, and you like you get a lot of emails that are bummers, and then you get an email that's just like, "Look at that! There's a spinner." Yeah, and it's you know like. There are some things I do. My brother always says, " Like you're doing exclusively for bar mitzvah you, like for the bar mitzvah me."
 
 [00:33:39] Adam:  
 That’s a, that’s exactly, yeah
@@ -863,7 +863,7 @@ Come on.
 Yeah. It's really hard to.
 
 [00:34:48] Michael Green:  
-Conroy Hamill's mine. Yeah. So, so reaching across, so oh, other things coming up. What do I have coming up? Yeah, there's some things in the works. They all going to take a really long time to come out, though. It's funny, like in no other field are people like, " Wow, that took a long time." I'm like, my brother builds buildings. No one ever says, " Why isn't that building?"
+Conroy Hamill's mine. Yeah. So, so reaching across, so oh, other things coming up. What do I have coming up? Yeah, there's some things in the works. They all going to take a really long time to come out, though. It's funny, like in no other field are people like, "Wow, that took a long time." I'm like, my brother builds buildings. No one ever says, "Why isn't that building?"
 
 [00:35:10] Adam:  
 Well, so

@@ -35,7 +35,7 @@ Oh, really?
 So if you want to really spoil maybe four minutes of the movie for yourself in various pieces, you can do that. I don't recommend it. We can say that the Japanese trailer, the international trailer, is pretty great.
 
 [00:01:37] Will:  
-I so I I managed my expectations incredibly well until that last trailer came out. You guys made me watch it before we did the podcast, and then I saw it,. I was like, " This trailer looks really good. Oh, this movie better be so good."
+I so I managed my expectations incredibly well until that last trailer came out. You guys made me watch it before we did the podcast, and then I saw it. I was like, " This trailer looks really good. Oh, this movie better be so good."
 
 [00:01:51] Adam:  
 What you actually said was, " If this movie sucks, I'm going to be so mad."
@@ -860,7 +860,7 @@ I mean, it'd be hard to pass up just wanting to visit the Millennium Falcon on t
 I figured it would be a Kubrick, but I wasn't sure which one.
 
 [00:20:20] Adam:  
-But at the same time, visiting, you know, what would it have been like to watch an under 30 year old Steven Spielberg directing Jaws and solving those problems on a day to day basis and basically. Inventing the mod, the a genre of film with that movie.
+But at the same time, visiting, you know, what would it have been like to watch an under 30 year old Steven Spielberg directing Jaws and solving those problems on a day to day basis and basically inventing the mod, the a genre of film with that movie?
 
 [00:20:39] Norm:  
 It'd be every. Why isn't the shark working today? Why isn't the shark working today?

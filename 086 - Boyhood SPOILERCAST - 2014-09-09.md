@@ -668,7 +668,7 @@ Yeah, yeah, oh yeah. I think it's earlier. I think later.
 Gattaca was late '90s, but this was this wasn't too far off of like peak Ethan Hawke,
 
 [00:15:03] Norm:  
-Right? And they would say, " Oh, we're we're making a movie. You know, once a year, my buddies and I, we make a short film. " Is how they would describe it.
+Right? And they would say, "Oh, we're we're making a movie. You know, once a year, my buddies and I, we make a short film." Is how they would describe it.
 
 [00:15:11] Adam:  
 Is it?
@@ -1061,7 +1061,7 @@ But the zeitgeisty things that they filmed, you can just imagine. He was obvious
 So they do bring in bits of popular culture from each of the years that they're in, and he knew that they would be doing that.
 
 [00:26:53] Norm:  
-And I'm sure they shot a ton of that, like here, what possibly what could endure, and then so there's a great scene where they're at a campsite and they're talking about like a Star Wars video game, and there's a great line, " Oh, they'll never make more Star Wars films." And they shot that you know six years ago, right
+And I'm sure they shot a ton of that, like here, what possibly what could endure, and then so there's a great scene where they're at a campsite and they're talking about like a Star Wars video game, and there's a great line, "Oh, they'll never make more Star Wars films." And they shot that you know six years ago, right
 
 [00:27:07] Will:  
 When they really thought

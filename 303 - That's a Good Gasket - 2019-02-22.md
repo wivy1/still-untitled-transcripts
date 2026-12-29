@@ -170,7 +170,7 @@ Here's the thing. This is ostensibly somewhat of a semi prequel because it takes
 Does it? Is does is it like a cultural cultural revolution story as well or no?
 
 [00:04:11] Adam:  
-Yes, it involves the cultural revolution and Chinese culture, scientific culture, deeply, and it's totally mind blowing and phenomenal. Like I really enjoyed it. I read it in two days flat. My wife was at the bookstore and she was like, " Hey, isn't this the guy you like? This is a book that seems to have just come out." I'm like, " Get it for me!" And I burned through it last week, and it's fantastic.
+Yes, it involves the cultural revolution and Chinese culture, scientific culture, deeply, and it's totally mind blowing and phenomenal. Like I really enjoyed it. I read it in two days flat. My wife was at the bookstore and she was like, "Hey, isn't this the guy you like? This is a book that seems to have just come out." I'm like, "Get it for me!" And I burned through it last week, and it's fantastic.
 
 [00:04:34] Will:  
 Oh that's great.
@@ -473,10 +473,10 @@ Which is a part laundromat, part cafe.
 It's always been a hipster mecca for 30 years.
 
 [00:12:36] Kishore:  
-Yeah, totally. And so I remember my first set, and I had written political humor, so that was going to go over well. And then I get off stage, and the MC is like, " That was an incredible set. I wish he told some jokes." Oh, and I was like, " Ah, this is great."
+Yeah, totally. And so I remember my first set, and I had written political humor, so that was going to go over well. And then I get off stage, and the MC is like, "That was an incredible set. I wish he told some jokes." Oh, and I was like, "Ah, this is great."
 
 [00:12:56] Adam:  
-I a few years ago for Sketchfest, I had Janet would will occasionally on Sketchfest just text me and be like, " Hey, there's this thing. Do you want to participate in this?" And I'll be like, " Yes." And on this particular year, I said yes, and then forgot about it until the night. Oh no! And then Janet texted me, and I was having dinner with my family, and she was like, " Hey, you're supposed to go on stage at Cobb's in 30 minutes, and yet you're not there. What is up?" And I was like, " I'll be there." And so I raced to Cobb's, parked, got out, ran up, ran on stage, and experienced for the first time a comedy club audience, which is a radically different audience than I had ever faced before, and that was totally intense. I did about 12 minutes.
+I a few years ago for Sketchfest, I had Janet would will occasionally on Sketchfest just text me and be like, "Hey, there's this thing. Do you want to participate in this?" And I'll be like, "Yes." And on this particular year, I said yes, and then forgot about it until the night. Oh no! And then Janet texted me, and I was having dinner with my family, and she was like, "Hey, you're supposed to go on stage at Cobb's in 30 minutes, and yet you're not there. What is up?" And I was like, "I'll be there." And so I raced to Cobb's, parked, got out, ran up, ran on stage, and experienced for the first time a comedy club audience, which is a radically different audience than I had ever faced before, and that was totally intense. I did about 12 minutes.
 
 [00:13:40] Will:  
 Oh God!
@@ -554,7 +554,7 @@ But part of that is also probably the larger effect. There is that the steam act
 But so let me say that I am not positive that that question was a genuinely honest question because at the very same time, Kyle Hill released a video about slapping a chicken to cook it, and then I found out that it was this thread on Reddit. So part of me thinks that someone may have and look. It could totally be honest if that is your daughter that asks. She is a smart kid, and I think it's a great question.
 
 [00:16:21] Will:  
-She may have also seen the thread on Reddit and was like, " Hey, is this a real thing? Let's ask somebody who would know." If your daughter
+She may have also seen the thread on Reddit and was like, "Hey, is this a real thing? Let's ask somebody who would know." If your daughter
 
 [00:16:26] Adam:  
 Is perusing threads on Reddit, you have bigger problems to deal with
@@ -677,7 +677,7 @@ It's worth seeing.
 Does it have Stephen Tobolowsky in it? Because I am in.
 
 [00:20:31] Adam:  
-No, it doesn't, but it's got this very funny bit. One guy walks into his office, and he's like. Don't drop your phone, Cal. Hey, how's it going? Right, he's doing that whole Groundhog Day thing, and he gets into the back, and this other coworker confronts him and goes, " Dude, are you having a Groundhog Day?" And then they talk about it from this meta perspective, and the degree to which he's like the guy, the unknown, unknowing guy is asking questions about it, and the depths that they get into are really, really funny.
+No, it doesn't, but it's got this very funny bit. One guy walks into his office, and he's like. Don't drop your phone, Cal. Hey, how's it going? Right, he's doing that whole Groundhog Day thing, and he gets into the back, and this other coworker confronts him and goes, "Dude, are you having a Groundhog Day?" And then they talk about it from this meta perspective, and the degree to which he's like the guy, the unknown, unknowing guy is asking questions about it, and the depths that they get into are really, really funny.
 
 [00:21:00] Will:  
 This is like the Stephen Hawking time traveler party that he had, where he published the existence of the party after the actual event happened.
@@ -773,7 +773,7 @@ Over the summer. I like. I cry. I was crying during the trailer.
 Oh my gosh!
 
 [00:24:45] Kishore:  
-It was just phenomenal. I was like, " What? Where did this come from?" And obviously, they're doing because of the 50th anniversary. But
+It was just phenomenal. I was like, "What? Where did this come from?" And obviously, they're doing because of the 50th anniversary. But
 
 [00:24:53] Adam:  
 All space, all the time, 2019.
@@ -824,7 +824,7 @@ Yeah. This is Matt Parker from Numberphile.
 He's the best.
 
 [00:25:41] Adam:  
-I love him. And yeah, so my wife was like, " You get to see one of your math friends tonight," because she she's been making fun of me. I'll sit there with headphones on, watching Numberphile, and then deep dives into mathematics. And literally, about every 10 minutes, I'll go, " Oh, oh!" As some geometric thing is revealed of its symmetry to the pi and Fibonacci, and she's like, " You guys can get all emotional about math together."
+I love him. And yeah, so my wife was like, " You get to see one of your math friends tonight," because she she's been making fun of me. I'll sit there with headphones on, watching Numberphile, and then deep dives into mathematics. And literally, about every 10 minutes, I'll go, "Oh, oh!" As some geometric thing is revealed of its symmetry to the pi and Fibonacci, and she's like, "You guys can get all emotional about math together."
 
 [00:26:10] Kishore:  
 He's incredible. The video he did where he basically used a massive set of dominoes and set them up to perform calculations

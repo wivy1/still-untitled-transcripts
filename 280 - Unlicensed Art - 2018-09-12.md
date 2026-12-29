@@ -104,13 +104,13 @@ Five months, and we started looking... we started looking for places to get marr
 Like the dust in fog. It's all good.
 
 [00:02:45] Adam:  
-Yeah, and it's a beautiful building, having been restored by a bunch of architects, chief primarily, I believe, David Ireland, who did things like peeled some of the 90 years of paint off the walls, but not consistently, so that there's this whole calico color scheme across. Yeah, and it's a big open kitchen in the reception area, so. So we asked them, " Can we get married this year?" This is like April of 2004, and we're like, " Can we get married this year?" And they were like, " No." We're like, " Really? You don't have any Saturdays?" Because we didn't want to get married on a Sunday. We want to get married on a Saturday because you know all the reasons.
+Yeah, and it's a beautiful building, having been restored by a bunch of architects, chief primarily, I believe, David Ireland, who did things like peeled some of the 90 years of paint off the walls, but not consistently, so that there's this whole calico color scheme across. Yeah, and it's a big open kitchen in the reception area, so. So we asked them, " Can we get married this year?" This is like April of 2004, and we're like, " Can we get married this year?" And they were like, "No." We're like, "Really? You don't have any Saturdays?" Because we didn't want to get married on a Sunday. We want to get married on a Saturday because you know all the reasons.
 
 [00:03:23] Will:  
 Yes, yes,
 
 [00:03:23] Adam:  
-All the reasons. And they said, " No, we have no Saturdays available." There's a certain.
+All the reasons. And they said, "No, we have no Saturdays available." There's a certain.
 
 [00:03:28] Will:  
 What are the reasons for getting married on Saturday instead of Sunday?
@@ -128,13 +128,13 @@ And if you're asking people to fly in from elsewhere, asking them to fly home on
 No, that sucks.
 
 [00:03:40] Adam:  
-Yeah. So, I have this thing. When I was first building stuff here in San Francisco, I'd go to a hardware store and I'd go, " ah, I'm building a prop and I need a chrome ring about this big." And the guy would go, " We don't have any of those."
+Yeah. So, I have this thing. When I was first building stuff here in San Francisco, I'd go to a hardware store and I'd go, "ah, I'm building a prop and I need a chrome ring about this big." And the guy would go, "We don't have any of those."
 
 [00:03:52] Will:  
 Yeah.
 
 [00:03:52] Adam:  
-And you'd be like, " How do you know? I haven't even described a product." And then you realize, oh, what I really want is that thing that goes around the bottom of a toilet bowl. And you're like, you buy it, and it's a chrome ring, and it fits for a prop.
+And you'd be like, "How do you know? I haven't even described a product." And then you realize, oh, what I really want is that thing that goes around the bottom of a toilet bowl. And you're like, you buy it, and it's a chrome ring, and it fits for a prop.
 
 [00:04:03] Norm:  
 It's the maker's equivalent of Clerks.
@@ -350,7 +350,7 @@ Yeah, that's a good policy.
 That is hilarious. Well, hello, gentlemen. So I,
 
 [00:09:35] Will:  
-I had not to bag on Etsy, but I had a conversation with some artist friends of mine the other day. Yeah. Who were talking about the problem of bootlegging, right? People who make prints in the, I don't want to out anybody, but people who make like custom art prints and they're finding constantly people are hitting them on Instagram and saying, " Hey, I saw one of your things over here, and it doesn't look like it's your store." And they mentioned like Teespring and some of the like the DIY t-shirt places, but then they also said Etsy is a big home to that kind of bootlegging, and I was kind of surprised because I had never really seen it there, but I also kind of don't
+I had not to bag on Etsy, but I had a conversation with some artist friends of mine the other day. Yeah. Who were talking about the problem of bootlegging, right? People who make prints in the, I don't want to out anybody, but people who make like custom art prints and they're finding constantly people are hitting them on Instagram and saying, "Hey, I saw one of your things over here, and it doesn't look like it's your store." And they mentioned like Teespring and some of the like the DIY t-shirt places, but then they also said Etsy is a big home to that kind of bootlegging, and I was kind of surprised because I had never really seen it there, but I also kind of don't
 
 [00:10:11] Norm:  
 Etsy and eBay.
@@ -365,10 +365,10 @@ There is a Twitter account that I follow called For Exposure.
 Oh yeah, that's
 
 [00:10:19] Adam:  
-I and it's basically all the shitty, awful messages people get from people who are stealing their stuff. Yeah. So this is you reach out to someone on Instagram and say, " Hey, you're posting this without attribution. It's mine." And they get like, " F you, you stupid! You're just an artist, and I’m giving you exposure. You should give it to me for free."
+I and it's basically all the shitty, awful messages people get from people who are stealing their stuff. Yeah. So this is you reach out to someone on Instagram and say, "Hey, you're posting this without attribution. It's mine." And they get like, "F you, you stupid! You're just an artist, and I’m giving you exposure. You should give it to me for free."
 
 [00:10:38] Will:  
-The Mark Frauenfelder posted a great one the other day that was like the whole dialogue from, " Hey, I'd like to commission a print." To fuck you, no, $250 is too much. It's for my kid dying of cancer, and he's like, " Okay, well, if your kid's dying of cancer, I'll do it. I'll do it for $200." He's like, " No, your work's not worth that." I was like, " You're the one who reached out to me because you wanted to commission me." Yeah, anyway,
+The Mark Frauenfelder posted a great one the other day that was like the whole dialogue from, "Hey, I'd like to commission a print." To fuck you, no, $250 is too much. It's for my kid dying of cancer, and he's like, " Okay, well, if your kid's dying of cancer, I'll do it. I'll do it for $200." He's like, "No, your work's not worth that." I was like, "You're the one who reached out to me because you wanted to commission me." Yeah, anyway,
 
 [00:10:59] Norm:  
 Yeah, and it's not just for prints. It's all anything, anything anyone makes.
@@ -797,7 +797,7 @@ Yeah, my head is a lot bigger than that.
 So my Raiders hats are canon. Ooh.
 
 [00:25:40] Norm:  
-The best part is going to like a prop meetup event where there are some FX guys who worked on these movies, and they'll flip through a catalog list and like, " What? That's going for £15,000, and I made that in two hours that one night before shoot day because the set decorator needed it."
+The best part is going to like a prop meetup event where there are some FX guys who worked on these movies, and they'll flip through a catalog list and like, "What? That's going for £15,000, and I made that in two hours that one night before shoot day because the set decorator needed it."
 
 [00:25:56] Will:  
 But it has intrinsic value.

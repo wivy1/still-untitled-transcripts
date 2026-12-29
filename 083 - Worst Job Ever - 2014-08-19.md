@@ -932,7 +932,7 @@ It is a weird business model. Not only that, you didn't start in the building; y
 This sounds like a money laundering.
 
 [00:24:17] Adam:  
-On a bicycle, and you only got paid for the books that you delivered, which means that you were the last point of sale. So, if you took the book to the house, and at the point you got there, they're like, " I'm not sure I want it." You didn't get credit for it. You didn't get paid for it. You only got paid
+On a bicycle, and you only got paid for the books that you delivered, which means that you were the last point of sale. So, if you took the book to the house, and at the point you got there, they're like, "I'm not sure I want it." You didn't get credit for it. You didn't get paid for it. You only got paid
 
 [00:24:36] Norm:  
 When

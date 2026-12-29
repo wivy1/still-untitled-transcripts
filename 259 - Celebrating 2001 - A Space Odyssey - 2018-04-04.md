@@ -584,7 +584,7 @@ Also brought her Onewheel, and yeah, we were riding them all over the place.
 Everyone had a chance to ride around the Onewheel and
 
 [00:15:03] Will:  
-Did you do races and stuff.
+Did you do races and stuff?
 
 [00:15:04] Adam:  
 No,

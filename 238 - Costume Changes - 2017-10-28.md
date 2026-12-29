@@ -59,7 +59,7 @@ October, that’s great.
 October.
 
 [00:00:44] Adam:  
-It's like you know some people like they live in the they live in Martha's Vineyard for during the summer part during the winter during the summer and then in Florida for the summer. It's like you could live anywhere in the world just so long as you lived in New York. In April and in October,
+It's like you know some people like they live in the they live in Martha's Vineyard for during the summer part during the winter during the summer and then in Florida for the summer. It's like you could live anywhere in the world just so long as you lived in New York in April and in October,
 
 [00:00:57] Will:  
 I was like a friend of mine has an apartment in Chinatown, and we went up on his roof and we were playing board games and like had this. I'll show you the panorama afterwards. It was incredible. Of like, and I was like, man, I could totally live here. This is totally doable.

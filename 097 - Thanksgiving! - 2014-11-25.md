@@ -875,7 +875,7 @@ My mom always used to do the same, assumed that when you said gave offered the s
 Oh, second coffee.
 
 [00:19:34] Will:  
-Yes, you pour the first cup of coffee, and then they're supposed to say, " Oh, thank you." After they finish the coffee, you leave.
+Yes, you pour the first cup of coffee, and then they're supposed to say, "Oh, thank you." After they finish the coffee, you leave.
 
 [00:19:38] Norm:  
 You gotta have friends who are very aware.

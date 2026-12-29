@@ -485,7 +485,7 @@ I also really appreciated how upsetting it was to watch the Razor Crest get more
 Totally. And then the Jedi, the second, the most recent episode. This, written and directed by Dave Filoni, takes us to Corvus where. Ahsoka Tano's there. There's so much to say about this episode. Where do you guys want to start?
 
 [00:30:49] Adam:  
-I so actually before that episode aired, I went back and rewatched * Sanjuro*, Kurosawa's sequel to * Yojimbo*. And I don't know how long it's been since I. If you guys have both seen it,
+I so actually before that episode aired, I went back and rewatched *Sanjuro*, Kurosawa's sequel to *Yojimbo*. And I don't know how long it's been since I. If you guys have both seen it,
 
 [00:31:07] Norm:  
 I've seen it, yep.

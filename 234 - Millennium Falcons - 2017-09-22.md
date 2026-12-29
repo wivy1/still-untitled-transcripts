@@ -23,7 +23,7 @@ Jeremy Williams.
 Greetings.
 
 [00:00:54] Adam:  
-Is this your third time on the podcast.
+Is this your third time on the podcast?
 
 [00:00:56] Jeremy Williams:  
 Ah, yes, it is.

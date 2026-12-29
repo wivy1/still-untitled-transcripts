@@ -485,7 +485,7 @@ I didn't even watch that last trailer because I don't need to. Yeah, like I'm so
 Have we talked about the West Wing special on HBO?
 
 [00:33:11] Norm:  
-I wanted. I would love to talk about that. I don't know, Joe, if you if you saw this.
+I wanted. I would love to talk about that. I don't know, Joe, if you saw this.
 
 [00:33:15] Joey:  
 I've never seen West Wing.

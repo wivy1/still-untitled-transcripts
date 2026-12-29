@@ -293,7 +293,7 @@ I'm just thinking of Jay and Silent Bob Strike Back when he has a cameo as the c
 Oh no, not again!
 
 [00:11:59] Norm:  
-But he clearly is invested in the role and into the making of this film, both in terms of the tongue-in-cheek aspects, the winks and nods, and the emotional impact. In a way that of the three main actors that came back Harrison Ford, Carrie Fisher, and Mark Hamill, I think he does the best.
+But he clearly is invested in the role and into the making of this film, both in terms of the tongue-in-cheek aspects, the winks and nods, and the emotional impact in a way that of the three main actors that came back Harrison Ford, Carrie Fisher, and Mark Hamill, I think he does the best.
 
 [00:12:16] Will:  
 Well, so. Like he knows why people love Luke, and he's been invested in owning Luke for a long time, right? the thing that struck me about this film more than anything, especially watching it a couple times, is that it usurps expectations, all of your expectations, no matter what your expectations were coming into this film, they were almost immediately thrown out. You should you realize immediately you have to throw them out the window,
@@ -1082,7 +1082,7 @@ Jakku. Okay, that is kind of the middle of nowhere. That was great.
 That was great. Yeah, Look Mark Hamill had the good lines. Yep, totally. The other thing that I loved was Adam Driver breaking fourth wall, like representing the viewer. Hey, what can you see where I am? I can. I can't see where you are. I can just see you, right?
 
 [00:35:24] Adam:  
-Can you put on a shirt.
+Can you put on a shirt?
 
 [00:35:24] Will:  
 Yeah, can you put on a shirt? Can you put on a cowl or something? I don't want to do this right now, right? Like those. Like that was.

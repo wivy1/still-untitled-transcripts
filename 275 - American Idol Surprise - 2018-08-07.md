@@ -446,7 +446,7 @@ They're not there to give you anything.
 Yeah, exactly.
 
 [00:11:16] Adam:  
-And then one of the kids was asked during one of the interviews, " Why kids? Why do a show with kids now?" And she said, " This is Allie." And she said, " Because children aren't the future. We're happening right now, and we're not going to change the world. We're currently changing it."
+And then one of the kids was asked during one of the interviews, "Why kids? Why do a show with kids now?" And she said, "This is Allie." And she said, "Because children aren't the future. We're happening right now, and we're not going to change the world. We're currently changing it."
 
 [00:11:36] Will:  
 Man, that's awesome.
@@ -548,13 +548,13 @@ This is so this is actually one of my favorite quotes. There's a book called Let
 But that's awesome.
 
 [00:13:32] Adam:  
-He's incredibly generous, and at one point, his correspondent is saying that he's very sad about this thing that happened, and it was difficult. And Rilke makes this wonderful thing, which has been a guiding light for me ever since I read it, and it is. He says, " It is really vital. I'm going to butcher this quote." And there's multiple translations of Rilke, but the one there's a cover which I'll make sure we post below. That is my favorite translation of this book, and it's to me, it's I've read them all, and it's really important that you get this translation
+He's incredibly generous, and at one point, his correspondent is saying that he's very sad about this thing that happened, and it was difficult. And Rilke makes this wonderful thing, which has been a guiding light for me ever since I read it, and it is. He says, "It is really vital. I'm going to butcher this quote." And there's multiple translations of Rilke, but the one there's a cover which I'll make sure we post below. That is my favorite translation of this book, and it's to me, it's I've read them all, and it's really important that you get this translation
 
 [00:13:32] Will:  
 Okay.
 
 [00:13:32] Adam:  
-If you want to, if you're inspired. So he says it's really important to be lonely and attentive when one is sad. He says the reason we find our sadness terrifying, I know how this relates to what we were just talking about will come apparent in a minute. He said the reason we find moments of sadness terrifying is because we find ourselves standing in a place that we cannot remain standing. The past has left us, and the future has not yet taken hold. We are in this liminal state, and it is really unpleasant and uncomfortable to be in that state. I've never read anything truer than that about those moments. And then he said, " This is why it is important to be lonely and attentive when one is sad, because if you are paying attention at that moment, that's when your future." Takes hold in you. Not he points out. It's not at the quote noisy and fortuitous time in the future when your future will seem to happen as if from the outside. It happens in that moment you've been attentive to the real important work of being a person and being with your sadness and understanding what it is and moving through it rather than avoiding it.
+If you want to, if you're inspired. So he says it's really important to be lonely and attentive when one is sad. He says the reason we find our sadness terrifying, I know how this relates to what we were just talking about will come apparent in a minute. He said the reason we find moments of sadness terrifying is because we find ourselves standing in a place that we cannot remain standing. The past has left us, and the future has not yet taken hold. We are in this liminal state, and it is really unpleasant and uncomfortable to be in that state. I've never read anything truer than that about those moments. And then he said, "This is why it is important to be lonely and attentive when one is sad, because if you are paying attention at that moment, that's when your future." Takes hold in you. Not he points out. It's not at the quote noisy and fortuitous time in the future when your future will seem to happen as if from the outside. It happens in that moment you've been attentive to the real important work of being a person and being with your sadness and understanding what it is and moving through it rather than avoiding it.
 
 [00:15:14] Will:  
 That's very true.
@@ -1271,7 +1271,7 @@ He goes. You have to remember these two careful words when the IRS says where yo
 Oh my gosh.
 
 [00:29:37] Adam:  
-And literally said, " Oh, I forgot to pay taxes. " The production didn't tell me that I would have to pay taxes on the winnings.
+And literally said, "Oh, I forgot to pay taxes." The production didn't tell me that I would have to pay taxes on the winnings.
 
 [00:29:42] Will:  
 It turns out.
@@ -1970,7 +1970,7 @@ Did?
 Well, we can make this Karl Urban thing happen?
 
 [00:43:17] Adam:  
-Did I ever? Years ago, I was corresponding with Hodgman, and he said something about Oh, Serpent in the Rainbow was. He said, " Oh, Serpent in the Rainbow. That's my favorite of the Let's Fuck with Bill Pullman's Mind genre. " Oh my god! Oh my god!.
+Did I ever? Years ago, I was corresponding with Hodgman, and he said something about Oh, Serpent in the Rainbow was. He said, "Oh, Serpent in the Rainbow. That's my favorite of the Let's Fuck with Bill Pullman's Mind genre." Oh my god! Oh my god!.
 
 [00:43:33] Will:  
 Wasn't he in Jacob's Ladder too?

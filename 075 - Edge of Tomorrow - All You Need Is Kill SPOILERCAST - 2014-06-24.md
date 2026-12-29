@@ -1016,7 +1016,7 @@ Adam. Don't worry; they focus tested it enough to know that that was the best po
 I’m sure they did a voiceover.
 
 [00:24:17] Adam:  
-I really appreciate David Cronenberg said he loves audience testing, and the interviewer was like, "Serious?" and he was like, " Well, who the who the hell am I making movies for? I want to know what the audience wants out of a movie, and I appreciate that." Now, I mean, that being said, he still makes difficult movies that are intense, but he likes the process of getting that feedback.
+I really appreciate David Cronenberg said he loves audience testing, and the interviewer was like, "Serious?" and he was like, "Well, who the who the hell am I making movies for? I want to know what the audience wants out of a movie, and I appreciate that." Now, I mean, that being said, he still makes difficult movies that are intense, but he likes the process of getting that feedback.
 
 [00:24:36] Will:  
 So like this movie reviewed really well, and it has performed very poorly.

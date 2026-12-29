@@ -335,7 +335,7 @@ Pixar wasn't nominated.
 There’s no Pixar movie this year, is there?
 
 [00:06:07] Norm:  
-And there is no new Pixar movie this year. So it'll be two years in a row. I was a little disappointed that * Wind Rises* didn't win, but I know people love * Frozen*. It's I haven't seen it yet.
+And there is no new Pixar movie this year. So it'll be two years in a row. I was a little disappointed that *Wind Rises* didn't win, but I know people love *Frozen*. It's I haven't seen it yet.
 
 [00:06:16] Adam:  
 Was the Wind Rises actually nominated?

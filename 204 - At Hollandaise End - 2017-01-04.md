@@ -257,7 +257,7 @@ It does,
 And it's super simple to use.
 
 [00:04:59] Will:  
-And Breville. Like just Breville is Australian. I mean, they own the Australian espresso market. And if you don't know. In Australia, people don't drink brewed coffee. I mean, they, I'm sure they do now, but for the most part, everybody has an espresso machine in their house. And if you want an americano, you can get an americano. But that's pretty much what you get.
+And Breville. Like just Breville is Australian. I mean, they own the Australian espresso market. And if you don't know, in Australia, people don't drink brewed coffee. I mean, they, I'm sure they do now, but for the most part, everybody has an espresso machine in their house. And if you want an americano, you can get an americano. But that's pretty much what you get.
 
 [00:04:59] Adam:  
 Yeah.

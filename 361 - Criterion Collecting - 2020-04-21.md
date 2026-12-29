@@ -392,7 +392,7 @@ What's up, Doc?
 I don't know that
 
 [00:22:41] Adam:  
-Peter Bogdanovich's third film after * Paper Moon* and * The Last Picture Show*. It's an amazing Ryan O'Neal and Barbra Streisand. Some of the best physical comedy in any movie. The pane of glass on the street. One of the great visual sight gags ever put to film.
+Peter Bogdanovich's third film after *Paper Moon* and *The Last Picture Show*. It's an amazing Ryan O'Neal and Barbra Streisand. Some of the best physical comedy in any movie. The pane of glass on the street. One of the great visual sight gags ever put to film.
 
 [00:23:01] Norm:  
 Yeah, it's a screwball comedy of and maybe one of the first kind of manic pixie dream girl type characters that Barbra Streisand plays. And it goes all there's a chase through San Francisco, and you go through Russian Hill, yeah, Marina, the Richmond - it's all connected.
@@ -407,7 +407,7 @@ Yes, Van Ness, absolutely, yeah.
 What and what was the third film?
 
 [00:23:28] Norm:  
-The third one - it's on Amazon. It's called * The Last Black Man in San Francisco*. Came out last year.
+The third one - it's on Amazon. It's called *The Last Black Man in San Francisco*. Came out last year.
 
 [00:23:32] Adam:  
 I was meaning to jump into that. I hear it's so beautiful and so amazing.
@@ -419,7 +419,7 @@ So amazing, yes. All three of those highly recommended. Not required homework fo
 You know what? Go ahead, Adam.
 
 [00:23:54] Adam:  
-I was going to say there's a couple of additions I'd make to this list. One is the funniest San Francisco appearance in any movie is in the Kevin Bacon bicycle messenger thriller called * Quicksilver*, in which he's a bicycle messenger in Manhattan, but during a chase scene he makes a left and all of a sudden is bombing down Lombard Street.
+I was going to say there's a couple of additions I'd make to this list. One is the funniest San Francisco appearance in any movie is in the Kevin Bacon bicycle messenger thriller called *Quicksilver*, in which he's a bicycle messenger in Manhattan, but during a chase scene he makes a left and all of a sudden is bombing down Lombard Street.
 
 [00:24:14] Will:  
 Wait, is that Quicksilver or the? Oh, oh no, yeah, Quicksilver. Yeah, yes, yes, yes, yes, yes.

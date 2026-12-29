@@ -203,7 +203,7 @@ Well, that's so. I'm about to do something I've never done before, which is to t
 Oh.
 
 [00:03:10] Adam:  
-And they said, " Wow." Full disclosure: we're just not used to people of your stature being so cooperative.
+And they said, "Wow." Full disclosure: we're just not used to people of your stature being so cooperative.
 
 [00:03:37] Steph:  
 You’re making a good name for yourself. This is good for a branding purpose.
@@ -341,7 +341,7 @@ Yeah, he would sometimes say that just that part wasn't really clear. Or could y
 Huh, that's fascinating.
 
 [00:09:17] Adam:  
-And so then I read until I have a natural stopping point, and he'll then say, " Okay, let's go." And then when I reach the end of the chapter, if I haven't screwed up something egregiously, he'll say, " All right, on page you know 25, there's a sentence. This was weird. Let's just re-record that." But again, I have enough experience on camera and with my voice, I can almost always tell when I've flubbed something, and I know how they're editing, so I'll just reread that word and continue on. So they pretty much it was a very efficient process.
+And so then I read until I have a natural stopping point, and he'll then say, "Okay, let's go." And then when I reach the end of the chapter, if I haven't screwed up something egregiously, he'll say, "All right, on page you know 25, there's a sentence. This was weird. Let's just re-record that." But again, I have enough experience on camera and with my voice, I can almost always tell when I've flubbed something, and I know how they're editing, so I'll just reread that word and continue on. So they pretty much it was a very efficient process.
 
 [00:09:45] Will:  
 Onomatopoeia. Onomatopoeia. Onomatopoeia.
@@ -614,7 +614,7 @@ And to lower the threshold to entry to as close to zero as it can get.
 Right. And in terms of what constitutes makerspace, you mentioned in the Chattanooga library there was a whole floor for more production-oriented making. How much of that do you see becoming a place of interest?
 
 [00:18:05] Adam:  
-I feel like that's something. I feel like that's dawning out of the maker movement. I write here in the book extensively that making is anything, any time you are making something from nothing. So it is poetry, and it's. I talked to a reporter who was like, " I was surprised you considered writing making because I've always thought of it as doing in a different way." And to me, being able to join those all those disciplines together and realize that what we're really talking about is iterative creativity. Again, it's just another way to lower the threshold to incorporate more people in this. Coding is making, despite all the coders who tell me at Maker Faire every year, " I code, I don't make."
+I feel like that's something. I feel like that's dawning out of the maker movement. I write here in the book extensively that making is anything, any time you are making something from nothing. So it is poetry, and it's. I talked to a reporter who was like, "I was surprised you considered writing making because I've always thought of it as doing in a different way." And to me, being able to join those all those disciplines together and realize that what we're really talking about is iterative creativity. Again, it's just another way to lower the threshold to incorporate more people in this. Coding is making, despite all the coders who tell me at Maker Faire every year, "I code, I don't make."
 
 [00:18:44] Steph:  
 Yeah, and I agree with that. I mean, I think just to build off of that, I think. One way we talk a lot about one of the big areas of focus for Nation of Makers and NOMCon is really to broaden access to making and to continue to make the maker community more inclusive and more diverse. And I think that the way we get there is by acknowledging that there's value in a wide variety of kinds of making, right? So as much as we look to, you know, making that integrates science and technology and engineering, we know that it's not really making unless you really talk about the arts and design and humanities.
@@ -683,7 +683,7 @@ Yeah
 Route, right?
 
 [00:25:17] Adam:  
-And I really appreciate that. Nick had another way when we started our interview. We were just shooting the breeze and kind of warming up, and he said, " What have you made lately?" And I said, " Oh, actually, this last weekend, I..." Came into my shop. There's this big under the sink cabinet in the island in my kitchen, and it was with these terrible sort of container store upright metal racks.
+And I really appreciate that. Nick had another way when we started our interview. We were just shooting the breeze and kind of warming up, and he said, "What have you made lately?" And I said, "Oh, actually, this last weekend, I..." Came into my shop. There's this big under the sink cabinet in the island in my kitchen, and it was with these terrible sort of container store upright metal racks.
 
 [00:26:49] Will:  
 Oh, the wobbly ones.

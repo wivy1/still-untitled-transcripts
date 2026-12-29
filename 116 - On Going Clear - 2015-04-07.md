@@ -1250,7 +1250,7 @@ You know what? Here's what we're gonna do. I'll do an intro.
 Yeah.
 
 [00:30:36] Will:  
-And then I'll say, " Hey, stay tuned after the end of the show, and we have feedback on the driving episode."
+And then I'll say, "Hey, stay tuned after the end of the show, and we have feedback on the driving episode."
 
 [00:30:40] Adam:  
 That’s great. Awesome.

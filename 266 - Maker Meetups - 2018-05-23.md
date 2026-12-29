@@ -416,7 +416,7 @@ Yeah, yeah. Like the things that the these kids are exposed to. Shapes the way t
 And what's possible
 
 [00:14:20] Will:  
-And what's possible for them to do. And my daughter walks away from this; she's five. She walks away from this, and she says, " Oh, I want to be. I want to make everything. I want to do everything when I grow up." What do you want? Did you see anything you might want to do when you grow up? I want to do everything.
+And what's possible for them to do. And my daughter walks away from this; she's five. She walks away from this, and she says, "Oh, I want to be. I want to make everything. I want to do everything when I grow up." What do you want? Did you see anything you might want to do when you grow up? I want to do everything.
 
 [00:14:42] Adam:  
 Everything. You know what else I love about Maker Faire is how many of our awesome friends and colleagues come to town.

@@ -767,7 +767,7 @@ It is, and the pace at which it's evolving is also staggering. I mean, it's so a
 Right.
 
 [00:48:52] Eric Cheng:  
-Video, and then when it gets to 60 frames a second, that's going to be another challenge. And so that's a lot of what's happening in the headset is you know our headsets play back 5K, 5.7K video, and it and it makes a visible difference. And so we're right at that bar where people are starting to talk about the content and not the fact that they can look around.
+Video, and then when it gets to 60 frames a second, that's going to be another challenge. And so that's a lot of what's happening in the headset is you know our headsets play back 5K, 5.7K video, and it makes a visible difference. And so we're right at that bar where people are starting to talk about the content and not the fact that they can look around.
 
 [00:49:13] Adam:  
 Right, right, exactly.

@@ -65,7 +65,7 @@ Awesome, awesome, and I hear that you're a listener of the podcast too.
 I am very much a watcher of the podcast. I absolutely am.
 
 [00:01:42] Adam:  
-I mentioned on the podcast recently because Mom doesn't like it when I hide my face behind the microphone in order to talk. She says, " Could you make your beautiful face visible." And I'm like, maybe
+I mentioned on the podcast recently because Mom doesn't like it when I hide my face behind the microphone in order to talk. She says, "Could you make your beautiful face visible." And I'm like, maybe
 
 [00:01:54] Norm:  
 It's the best way to get the right audio.
@@ -86,7 +86,7 @@ Get your sleep in when you can.
 It was more. I mean, you meant more that you were you loved them so much that you were a hostage to fortune at this point now more than you ever had been, and it's a rare discovery.
 
 [00:02:53] Adam:  
-It's a book I recommend to new parents. To every new parent is Operating Instructions by Anne Lamott. Anne Lamott is a local writer. She lives up in Marin. An incredible writer, and she's written both fiction and nonfiction. And her nonfiction is what I'm most familiar with. And I find her to be a rigorous and unflinching reporter of her own life. And she talks. The reason I love Operating Instructions is because it discusses what it's like to raise a child, but it discusses all the really dark feelings, and they happen. They are part of the process, and you feel terrible about hating your kid when at four in the morning when you can't see straight, and yet those emotions arise. And she described living through both of her parents dying of cancer over a period of a few years, and thinking, " Well, I could deal with anything now." And then she said she met her son, and she said, " The moment I saw my son, I thought, 'Oh, I'm fucked.'"
+It's a book I recommend to new parents. To every new parent is Operating Instructions by Anne Lamott. Anne Lamott is a local writer. She lives up in Marin. An incredible writer, and she's written both fiction and nonfiction. And her nonfiction is what I'm most familiar with. And I find her to be a rigorous and unflinching reporter of her own life. And she talks. The reason I love Operating Instructions is because it discusses what it's like to raise a child, but it discusses all the really dark feelings, and they happen. They are part of the process, and you feel terrible about hating your kid when at four in the morning when you can't see straight, and yet those emotions arise. And she described living through both of her parents dying of cancer over a period of a few years, and thinking, "Well, I could deal with anything now." And then she said she met her son, and she said, " The moment I saw my son, I thought, 'Oh, I'm fucked.'"
 
 [00:03:57] Norm:  
 I just took notes. Yeah.
@@ -185,7 +185,7 @@ Ah, yeah. So this, you know, when the boys were born in '99, it seemed like ever
 Really,
 
 [00:07:44] Adam:  
-We realized we polled each other and realized neither of us wanted to hear anybody else's opinion. Yeah, we were both completely aligned. Like we don't care what anyone thinks, and we don't want to hear what anyone thinks, and we don't even want a conversational aspect where they go, " Have you decided?" And you go, " Yeah, but we're not telling." Well, I really like the name Logan, and none of that. We didn't want to, We didn't want that conversation one bit. So. The second we realized that we chose both names for the boys within a matter of days, and we didn't know whether they were two boys or two girls, so we chose a boy name and we chose a girl name, and we had a backup second boy name. And when they turned out to be both boys, boop, we went with those. We told everyone.
+We realized we polled each other and realized neither of us wanted to hear anybody else's opinion. Yeah, we were both completely aligned. Like we don't care what anyone thinks, and we don't want to hear what anyone thinks, and we don't even want a conversational aspect where they go, "Have you decided?" And you go, "Yeah, but we're not telling." Well, I really like the name Logan, and none of that. We didn't want to, We didn't want that conversation one bit. So. The second we realized that we chose both names for the boys within a matter of days, and we didn't know whether they were two boys or two girls, so we chose a boy name and we chose a girl name, and we had a backup second boy name. And when they turned out to be both boys, boop, we went with those. We told everyone.
 
 [00:08:28] Karen Savage:  
 What was the girl name?
@@ -473,7 +473,7 @@ I actually I was able to tell that story to Vince Gilligan, and he rightly appre
 There you go. That's some good parenting advice. I feel like this is the deepest episode of this podcast yet.
 
 [00:24:44] Adam:  
-It is, you know, it the degree to which your kids open up your own vulnerability is astounding, and what you do with that vulnerability is is the choice that you constantly make with. Kids all of your anger at them when they screw up is masked terror at their future, and it's that exact thing that Robin Williams said so articulately. It's like half of you sees your kid accepting the Nobel Prize, and the other half sees them going, " Do you want fries with that?" And you bounce between both of these extremes constantly. And then, frankly, you know, the thing I feel like I learned from you guys is what really screws people out of life. What the it's true that everyone suffers. It is not true that everyone suffers equally. That is the tragedy of human existence. And the people that really suffer are the people I think who did not feel like they were loved. And I knew no matter how badly I was going to screw up, my kids weren't going to suffer that illusion that they weren't loved, as I was not. I knew deeply that you guys held me incredibly close the whole time.
+It is, you know, it the degree to which your kids open up your own vulnerability is astounding, and what you do with that vulnerability is is the choice that you constantly make with. Kids all of your anger at them when they screw up is masked terror at their future, and it's that exact thing that Robin Williams said so articulately. It's like half of you sees your kid accepting the Nobel Prize, and the other half sees them going, "Do you want fries with that?" And you bounce between both of these extremes constantly. And then, frankly, you know, the thing I feel like I learned from you guys is what really screws people out of life. What the it's true that everyone suffers. It is not true that everyone suffers equally. That is the tragedy of human existence. And the people that really suffer are the people I think who did not feel like they were loved. And I knew no matter how badly I was going to screw up, my kids weren't going to suffer that illusion that they weren't loved, as I was not. I knew deeply that you guys held me incredibly close the whole time.
 
 [00:25:55] Norm:  
 Yeah, it's like what Mister Rogers said. You know, the greatest thing you can do is let someone know that they can be loved and that they have the capacity for love,

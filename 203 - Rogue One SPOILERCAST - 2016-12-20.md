@@ -1820,7 +1820,7 @@ Yeah, and like
 Totally true,
 
 [00:42:52] Will:  
-Like that that to me totally recovered the Jyn Erso scene at the council. In a way that I kind of wasn't expecting quite so quick. It's like, oh man, that's a yeah. Okay,
+Like that that to me totally recovered the Jyn Erso scene at the council in a way that I kind of wasn't expecting quite so quick. It's like, oh man, that's a yeah. Okay,
 
 [00:43:03] Adam:  
 I totally agree.

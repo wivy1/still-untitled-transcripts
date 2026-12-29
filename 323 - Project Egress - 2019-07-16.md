@@ -224,7 +224,7 @@ Yeah, there's two. I think at least two that I've seen fully full scale 3D print
 And also, all of these wonderful collaborators are we've given them lots of latitude to film, photograph, and cover in every medium that they choose the build. And I've been following it on my Twitter feed, and it's just been so delightful. The enthusiasm of people like Jimmy DiResta and all these other folks, like showing their work and really getting excited about it.
 
 [00:11:40] Jen Schachter:  
-Yeah, yeah, and seeing how different people approach it. I know, like for Jimmy's. Pieces. He 3D printed all of the parts so that he could understand them mechanically, and then manufactured them in brass and some like exotic hardwood. And it's absolutely beautiful. But I heard him talking about it on his podcast, and he was saying, " I was terrified when I saw the drawings because it's that mechanically intimidating." And so he did the three dimensional print first, and then manufactured it.
+Yeah, yeah, and seeing how different people approach it. I know, like for Jimmy's. Pieces. He 3D printed all of the parts so that he could understand them mechanically, and then manufactured them in brass and some like exotic hardwood. And it's absolutely beautiful. But I heard him talking about it on his podcast, and he was saying, "I was terrified when I saw the drawings because it's that mechanically intimidating." And so he did the three dimensional print first, and then manufactured it.
 
 [00:12:08] Adam:  
 And I just want to do a shout out, Jen. This has been your baby now for the better part of a year.

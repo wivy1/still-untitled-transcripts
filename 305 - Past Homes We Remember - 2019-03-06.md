@@ -44,7 +44,7 @@ who we've loved for a long time. I she has this song on this new album about mee
 Wow!
 
 [00:01:17] Adam:  
-And I was like, " How is it possible no one's come up with that rhetorical flourish before now?"
+And I was like, "How is it possible no one's come up with that rhetorical flourish before now?"
 
 [00:01:22] Will:  
 Well,
@@ -743,7 +743,7 @@ I think the whole retreat storyline was meandering.
 I mean, here's the thing: Don's story climax with the Hershey bar episode, when he's doing the Hershey bar pitch and he starts talking about his actual childhood instead of made-up childhood.
 
 [00:21:27] Adam:  
-That's when Roger says, " Hey, you really shit the bed in there," and Don goes, " Yeah, well."
+That's when Roger says, " Hey, you really shit the bed in there," and Don goes, "Yeah, well."
 
 [00:21:33] Will:  
 Yeah, but I mean, but like that's the moment Don's whole story. It's been leading up to that moment because you know he's going to break, and he breaks, and then everything after that is a disappointment for him because he's a broken man.
@@ -914,13 +914,13 @@ My mom just got back from Israel.
 Oh, cool.
 
 [00:26:59] Adam:  
-Yeah. So somebody on Twitter recently, somebody I follow, I've been following a lot of female journalists, and one of them, somebody on there was like, " Hey, post your most outlandish thing that you want, and I'll support you." And it was just this sort of fun free for all where someone was like, " I love this dress," and she's like, " You deserve it."
+Yeah. So somebody on Twitter recently, somebody I follow, I've been following a lot of female journalists, and one of them, somebody on there was like, "Hey, post your most outlandish thing that you want, and I'll support you." And it was just this sort of fun free for all where someone was like, " I love this dress," and she's like, "You deserve it."
 
 [00:27:22] Unknown (Will or Norm):  
 Okay.
 
 [00:27:23] Adam:  
-Somebody else was like, " I love this puppy," and she's like, " Go get it." And somebody else was like, " I want this ridiculous $5 million house in Garrison, New York," and they posted this Zillow ad for this ludicrous $5 million house in Garrison, New York. And I went and looked at it because I love real estate porn.
+Somebody else was like, " I love this puppy," and she's like, "Go get it." And somebody else was like, " I want this ridiculous $5 million house in Garrison, New York," and they posted this Zillow ad for this ludicrous $5 million house in Garrison, New York. And I went and looked at it because I love real estate porn.
 
 [00:27:39] Unknown speaker (Adam or Norm):  
 Oh yeah!
@@ -977,7 +977,7 @@ Can be yours for the bargain price,
 $5 million. Um, yeah, that was a weird trip down memory lane. I didn't expect.
 
 [00:29:16] Will:  
-Did I tell you about the time I was on r/architecture, and they're like, " What the hell were they thinking?" Thread of that day featured my old apartment.
+Did I tell you about the time I was on r/architecture, and they're like, "What the hell were they thinking?" Thread of that day featured my old apartment.
 
 [00:29:23] Norm:  
 Yes, I saw you tweet that. Really, your old apartment in San Francisco. Yeah,

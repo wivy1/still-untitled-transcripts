@@ -710,7 +710,7 @@ Okay,
 So that's a good question.
 
 [00:15:53] Will:  
-But like that opening shot with Sandra Bullock. Like the chair and the table are in frame, then she just slides into it, and you're just like, " Wow, that is a Soderbergh ass Soderbergh shot right there."
+But like that opening shot with Sandra Bullock. Like the chair and the table are in frame, then she just slides into it, and you're just like, "Wow, that is a Soderbergh ass Soderbergh shot right there."
 
 [00:16:02] Adam:  
 I really, really liked it. It is light.
@@ -785,7 +785,7 @@ Which one has the unforgivable meta thing where Julia Roberts plays somebody who
 That's the Ocean's Twelve.
 
 [00:17:22] Will:  
-At that point, I was just like, " This is terrible. How unwatchable!" Sorry.
+At that point, I was just like, "This is terrible. How unwatchable!" Sorry.
 
 [00:17:27] Adam:  
 Anne Hathaway is delightful in Ocean's Eight. Playing Anne Hathaway. Playing
@@ -842,7 +842,7 @@ Yeah, she's great in Crazy Rich Asians.
 Also, just chews the scenery, but like * Hells Bells*, I would hire Rihanna to chew the scenery anywhere. She's super compelling.
 
 [00:18:47] Norm:  
-One of the best things I love about those films is a lot of like the tech conceit and like they have more money than they stole to do these heists. So much of it's like the woman who made the dress. Is in on the heist, like these public figures? But it's about outsmarting. It's outsmarting the viewer and letting the viewer feel like they're catching up to the story, and then saying, " We let you do that. That was on purpose."
+One of the best things I love about those films is a lot of like the tech conceit and like they have more money than they stole to do these heists. So much of it's like the woman who made the dress. Is in on the heist, like these public figures? But it's about outsmarting. It's outsmarting the viewer and letting the viewer feel like they're catching up to the story, and then saying, "We let you do that. That was on purpose."
 
 [00:19:10] Adam:  
 Yeah. And I would love to retire the " I put a film of the camera in front of the camera so that you were looking at the wrong feed." I'm so tired of that one. It’s,
@@ -878,7 +878,7 @@ Oh, So I was going to bring that up in terms of heist films with stakes because
 It's at the other end of the heist, like goofy, fun, crazy, intense.
 
 [00:21:18] Adam:  
-I have Heat has one of my favorite moments in any movie, which is when Val Kilmer's comes out of the bank and he thinks he sees a cop. He picks up his M16 and just starts spraying the street with bullets. There is not a pause. There is nothing, and I was like, " Whoa!" I had not seen that before.
+I have Heat has one of my favorite moments in any movie, which is when Val Kilmer's comes out of the bank and he thinks he sees a cop. He picks up his M16 and just starts spraying the street with bullets. There is not a pause. There is nothing, and I was like, "Whoa!" I had not seen that before.
 
 [00:21:41] Norm:  
 Well, and then that that whole scene that begins it right because they're so confident, they're smiling. Ray Winstone’s in the car. They're ready to drive off, and I mean it's completely unrealistic. And then Pacino, you know, the detective has an equivalent automatic weapon running down the street. Like it's one of the craziest firefights in a film ever.
@@ -1460,7 +1460,7 @@ No, she's totally not a Mary Sue. Yeah. Although she is pretty good at everythin
 She's wonderful.
 
 [00:33:43] Adam:  
-The person who had purchased the fundraiser, we were talking about Jack Reacher because I was finishing a Jack Reacher novel, and they said, " Oh, there's a Jack Reacher television series coming up," and I was like, " Oh my god, that sounds amazing!" And we went down this long garden path before I looked it up on my phone and realized it was Jack Ryan, not Jack Reacher.
+The person who had purchased the fundraiser, we were talking about Jack Reacher because I was finishing a Jack Reacher novel, and they said, " Oh, there's a Jack Reacher television series coming up," and I was like, "Oh my god, that sounds amazing!" And we went down this long garden path before I looked it up on my phone and realized it was Jack Ryan, not Jack Reacher.
 
 [00:34:01] Will:  
 Have I told you that I found the ultimate page on the internet, like the all-time greatest page on the internet ever?

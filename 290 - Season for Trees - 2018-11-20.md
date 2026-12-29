@@ -368,7 +368,7 @@ Yeah. If I didn't feel like a jerk, I would have put a lawn chair out in the bac
 Yeah.
 
 [00:09:32] Will:  
-Because like when the guy who came out to assess the tree at first, who was like the main the lead contractor on the job came, he was like this 80 year old guy, and he looked at the tree. He's like, " Well, this one's got to come down, so I can use my spikes." And he was excited, right? So he usually doesn't get to use the boot spikes because they're bad.
+Because like when the guy who came out to assess the tree at first, who was like the main the lead contractor on the job came, he was like this 80 year old guy, and he looked at the tree. He's like, "Well, this one's got to come down, so I can use my spikes." And he was excited, right? So he usually doesn't get to use the boot spikes because they're bad.
 
 [00:09:55] Adam:  
 He put on a full ninja costume.
@@ -542,7 +542,7 @@ Well, so with our boys, thing one and thing two, they did that for years. They g
 Oh no!
 
 [00:18:12] Adam:  
-And so. I'm I. This is the first news I have at 6 a.m. and I'm like, oh, and I start to think, okay, let's be positive about this. What are all the things they could have hurt on the TV that won't destroy it? Maybe they knocked the speaker grill off. Maybe they dented the outer frame. And so I said, hoping for a certain kind of answer, I said, " What happened, buddy?" And he said, " Something colorful."
+And so. I'm I. This is the first news I have at 6 a.m. and I'm like, oh, and I start to think, okay, let's be positive about this. What are all the things they could have hurt on the TV that won't destroy it? Maybe they knocked the speaker grill off. Maybe they dented the outer frame. And so I said, hoping for a certain kind of answer, I said, "What happened, buddy?" And he said, "Something colorful."
 
 [00:18:37] Will:  
 Oh, no, the magic got out.
@@ -554,7 +554,7 @@ And in the, I swear to God, in the middle of this screen was a perfect rose of b
 Did you get the extended warranty?
 
 [00:18:55] Adam:  
-Actually, the other part of this story is that as I bought that TV, it was the only time I have ever said, " Do you know who I am?"
+Actually, the other part of this story is that as I bought that TV, it was the only time I have ever said, "Do you know who I am?"
 
 [00:19:03] Will:  
 Wow. And this is an important lesson, Adam.
@@ -581,7 +581,7 @@ But every once in a while, you'd be like you should get these cables. They're go
 Yeah.
 
 [00:19:48] Will:  
-He was like, " Hey, you know, I appreciate you doing that." He was very cool about it, but he also he was kind of broken and sad. And I was like, " Oh, I made this person feel really, really bad." But also, he was kind of scamming a nice old lady.
+He was like, "Hey, you know, I appreciate you doing that." He was very cool about it, but he also he was kind of broken and sad. And I was like, "Oh, I made this person feel really, really bad." But also, he was kind of scamming a nice old lady.
 
 [00:20:32] Adam:  
 So, I mean, and it's he's only being forced to scam by his bosses who are giving him quotas to hit and all that stuff. I don't blame the on the ground employees. All of this is a long way of saying that after my kids broke my television, it required a response, and the response was no television all summer.
@@ -590,7 +590,7 @@ So, I mean, and it's he's only being forced to scam by his bosses who are giving
 Oh wow!
 
 [00:20:32] Adam:  
-This happened right on my birthday, which is mid July, and I was like, " All right, till the end of August, no more television." Oh yeah.
+This happened right on my birthday, which is mid July, and I was like, "All right, till the end of August, no more television." Oh yeah.
 
 [00:21:01] Will:  
 Does that mean movies too?
@@ -896,7 +896,7 @@ Oh, yeah.
 [unclear: ∅ / Yeah / Yeah, yeah]
 
 [00:29:42] Kayte:  
-And so it was their job to bring in the diners that would have to eat the food they're making, and so a bunch of my friends used to go all the time. They're like, " Yeah, we're going to go eat this meal." But one of the things about it is that on camera, it doesn't look good to see the difference in like wine glasses and like how much you've drank, and so for like for what do you call it continuity, they're constantly refilling. So by the end of the night, and it takes hours. By the end of the night, the diners are just trash, and so actually, for to make sure they don't get in trouble, the production always pays for people to take cabs home because people leave there just trash. But it sounds like a fun night, I guess. You have to eat some food.
+And so it was their job to bring in the diners that would have to eat the food they're making, and so a bunch of my friends used to go all the time. They're like, "Yeah, we're going to go eat this meal." But one of the things about it is that on camera, it doesn't look good to see the difference in like wine glasses and like how much you've drank, and so for like for what do you call it continuity, they're constantly refilling. So by the end of the night, and it takes hours. By the end of the night, the diners are just trash, and so actually, for to make sure they don't get in trouble, the production always pays for people to take cabs home because people leave there just trash. But it sounds like a fun night, I guess. You have to eat some food.
 
 [00:30:25] Adam:  
 It's a fun night. It's not a fun next day.

@@ -734,13 +734,13 @@ Yeah, exactly. Why not?
 Nobody's out.
 
 [00:33:52] Norm:  
-I will give you this other recommendation: if you are going to watch * His Girl Friday*, it is a movie to watch with subtitles.
+I will give you this other recommendation: if you are going to watch *His Girl Friday*, it is a movie to watch with subtitles.
 
 [00:33:58] Adam:  
 Okay. Oh, really?
 
 [00:34:00] Will:  
-Is it the origin of the * Girl Friday* accent?
+Is it the origin of the *Girl Friday* accent?
 
 [00:34:05] Norm:  
 No,

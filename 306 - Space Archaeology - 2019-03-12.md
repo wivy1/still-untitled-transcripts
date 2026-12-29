@@ -137,7 +137,7 @@ Right?
 And that, okay, that's fascinating.
 
 [00:09:23] Adam:  
-So one of the things I love about you, Sarah, is that you are such an unabashed nerd for this stuff. Like when we get together and we start talking about it, your eyes light up. And when I visited your house, I loved it. You said we're like in your living room, and your son's running around, and you said, " Would you like to come upstairs and see a real Egyptologist's library?" And it literally matched my mental image of what it should look like, right? Like books everywhere, scrolls sticking out of these shelves,
+So one of the things I love about you, Sarah, is that you are such an unabashed nerd for this stuff. Like when we get together and we start talking about it, your eyes light up. And when I visited your house, I loved it. You said we're like in your living room, and your son's running around, and you said, "Would you like to come upstairs and see a real Egyptologist's library?" And it literally matched my mental image of what it should look like, right? Like books everywhere, scrolls sticking out of these shelves,
 
 [00:09:53] Will:  
 The Venetian library from the third Indiana Jones movie, you know, where X never marks the spot, but oh, maybe it does this time
@@ -179,7 +179,7 @@ Wow. You had a long Twitter thread the other day helping people, helping walk pe
 Oh God! Don't get me started. Do not get me started.
 
 [00:16:18] Adam:  
-And then I think the very first tweet response was, " It's aliens."
+And then I think the very first tweet response was, "It's aliens."
 
 [00:16:23] Norm:  
 That's about right. 30 years of internet, and that's what we can't we've come to
@@ -329,7 +329,7 @@ When I visited the archives where the Declaration of Independence sits,
 Get out the black light?
 
 [00:22:57] Adam:  
-I said to the security guard, " So does this really drop down the shaft and get put in?"
+I said to the security guard, "So does this really drop down the shaft and get put in?"
 
 [00:23:03] Sarah:  
 I worked with Brendan Fraser on something about five or six years ago, and at one point he turned to me and he just I'm so sorry about the mummy. So sorry. I'm like, no, it was great. It's great. You made a librarian a heroine. Like, my field loves you.

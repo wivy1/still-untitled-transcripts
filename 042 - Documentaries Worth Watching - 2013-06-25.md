@@ -806,10 +806,10 @@ But September issue is great because it shows you the work that goes into making
 Right?
 
 [00:19:56] Will:  
-500 page magazine, which is amazing. You get to see a character that you don't see in the real world, a character that you probably saw portrayed in * The Devil Wears Prada* portrayed in the real world.
+500 page magazine, which is amazing. You get to see a character that you don't see in the real world, a character that you probably saw portrayed in *The Devil Wears Prada* portrayed in the real world.
 
 [00:20:07] Adam:  
-By the way, I'm going to do a shout out here for * The Devil Wears Prada*. I love that.
+By the way, I'm going to do a shout out here for *The Devil Wears Prada*. I love that.
 
 [00:20:10] Will:  
 It's a great movie.

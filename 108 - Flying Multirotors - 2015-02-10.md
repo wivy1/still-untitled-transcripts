@@ -134,7 +134,7 @@ Extra enjoyment.
 I was in my underwear, running down the street as fast as I could, barefoot, screaming, " Stop! Stop!"
 
 [00:03:09] Adam:  
-Right, and he's like, " Oh, cool! Now I got a story."
+Right, and he's like, "Oh, cool! Now I got a story."
 
 [00:03:11] Norm:  
 Isn’t that interesting? The iconic, the prototypical garbage can in all our minds, even though none of us have used this garbage can for years, is still

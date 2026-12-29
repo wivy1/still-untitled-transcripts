@@ -71,7 +71,7 @@ And it blew my mind. It was freaking unbelievable. I was such a geek for that. I
 I was totally geeked for you being there. I was like, Greg Broadmore’s in the house.
 
 [00:01:29] Will:  
-I have never been more jealous than when Adam and Norm and Joey came back from New Zealand and were like, " Listen, we went there and we saw all these things, and we went and did this and this and this and this and this and this and this. " It's like, oh my god, it's got to be like it's like the place where they make Disneyland.
+I have never been more jealous than when Adam and Norm and Joey came back from New Zealand and were like, "Listen, we went there and we saw all these things, and we went and did this and this and this and this and this and this and this." It's like, oh my god, it's got to be like it's like the place where they make Disneyland.
 
 [00:01:29] Adam:  
 But before we,
@@ -95,7 +95,7 @@ Just beautiful, rugged bit of coast. And he took me out and he stuck me in front
 The surprise.
 
 [00:02:23] Greg:  
-Yeah. While someone sprayed it with a hose, we're like, " Is that realistic? Does that look like we're on the water?" I don't know what the fuck I'm doing. That's just like making this boat move up and down.
+Yeah. While someone sprayed it with a hose, we're like, "Is that realistic? Does that look like we're on the water?" I don't know what the fuck I'm doing. That's just like making this boat move up and down.
 
 [00:02:33] Adam:  
 I always forget that Weta built the surprise for that show.
@@ -125,7 +125,7 @@ So I've been working there for about 17 years. I did concept design for a bunch 
 That was the movie where I looked up the design and found you and became your fan.
 
 [00:03:25] Will:  
-I went and watched that movie because of the guns that were in the trailer for the movie. I saw it and was like, " Oh, great! Okay, this is this is something I should go see."
+I went and watched that movie because of the guns that were in the trailer for the movie. I saw it and was like, "Oh, great! Okay, this is this is something I should go see."
 
 [00:03:31] Greg:  
 Yeah, that was a great fun project, and that came out of Halo. We were working on Halo with Neill Blomkamp, and that's how we met him. And that was super exciting. Like it was a fantastic opportunity, and I was I saw I'd already seen Neill Blomkamp's shorts like Alive in Joburg and so on and Tetra Vaal, which became Chappie, and so it was exciting working on it. But at the same time, and I'm a Halo fan. At the same time, it's like I'm having to kind of reinvent a known universe and like, and so that's not super exciting as an artist. So when Halo fell over, was depressing for about a day, but then the next day we were already talking about District Nine, and then Peter and Neill got this idea that we'll turn Alive in Joburg into a feature film. That became District Nine, and that was an inspiration. That was just like lit the lid off because it's like, okay, I get to design a science fiction world from the ground up. Yeah. And bring use all those sort of '80s touchstones, so it's very much inspired by '80s'80s movies, a lot of Chris Foss references and just all that good stuff. So yeah, worked on District Nine, and then most in that spare time, I was coming back to rayguns. I was had this kind of raygun world in my mind, and so I invented this idea of this kind of 1920s, 1930s Flash Gordon Buck Rogers rayguns, and then I thought I need characters and a world around this, so I started building that. Came up with the idea of Dr. Grordbort’s rayguns, and then layer by layer was building that, and then in the last. Seven years or so, we met this chap, Rony Abovitz, who was the CEO of Magic Leap, and he came to me and Richard and said, " I'm going to make this these goggles, and you're going to be able to help you know see virtual things in your real world with you. Imagine if you could. Wouldn't you like to have your ray guns in your living room and have Doctor Grordbort and Lord Cockswain in the room with you?" And I'm like, " Yes, of course I would." I also thought, " Okay, you're I don't know what you're smoking." Right. Because that this is you know a few years back, it's like that that idea doesn't exist. I had kind of thought, " Yeah, I've been thinking about the virtual coexisting with the real since I was a kid. I think we all have if you read science fiction." Yeah. But I thought it was going to happen probably when I'm gone. So [unclear: I had / I hadn’t] you know I went to Florida, met a bunch of his early early people. The first person I met actually was this guy Sam Miller, and Sam I asked Sam outside a diner in Fort Lauderdale, " So what do you do?" And he's this tall, erudite looking chap. He looks he actually. Like one of your Gemini astronaut suits, he looks like he could be. You'd put him in one of those, and he would just look like one of the astronauts.
@@ -140,7 +140,7 @@ He's from that era. He's got the DNA. He's got the bone structure.
 Like Sam Shepard.
 
 [00:05:59] Greg:  
-Yeah. And I said, " So, what are you doing?" He said, " I work at NASA." Of course you do. And so he was at the time was working on a project I think to use machine vision to dock payloads with the ISS. So I'm like, " Okay, you know what you're doing," and a bunch of other smart people who are in the room. And so that that meeting was what made me think, " Okay, these people know how to build this system. It's possible. We will be able to figure out how to put the virtual in the real world." So I spent the last seven years helping to R and D the Magic Leap platform through the process of making a game that would help to shape the system. So Rony’s brilliant idea really was like games are a really hard problem to solve. They need to solve UI, they need to solve graphics, physics, blah blah blah, lighting. So if you can solve a game, you can actually for a computer system you can solve many many many problems. You can solve the basic core problem of like visualizing the 3D in the real world.
+Yeah. And I said, "So, what are you doing?" He said, "I work at NASA." Of course you do. And so he was at the time was working on a project I think to use machine vision to dock payloads with the ISS. So I'm like, " Okay, you know what you're doing," and a bunch of other smart people who are in the room. And so that that meeting was what made me think, "Okay, these people know how to build this system. It's possible. We will be able to figure out how to put the virtual in the real world." So I spent the last seven years helping to R and D the Magic Leap platform through the process of making a game that would help to shape the system. So Rony’s brilliant idea really was like games are a really hard problem to solve. They need to solve UI, they need to solve graphics, physics, blah blah blah, lighting. So if you can solve a game, you can actually for a computer system you can solve many many many problems. You can solve the basic core problem of like visualizing the 3D in the real world.
 
 [00:06:51] Adam:  
 So by the time you're done solving all the problems of the game. All other problems seem relatively easy by comparison.
@@ -215,7 +215,7 @@ Yeah, I did. I had a project where we were doing some. It doesn't matter. Anyway
 Yeah.
 
 [00:11:01] Will:  
-For finding space, and somehow, like it, we, it had me map enough of the room that it was able to find a couple big spaces in the walls. It was able to find space on the ceiling, and it mapped down the hallway, so it spawned robots down the hallway, and then they come down the hallway. You hear them clanking down the hallway, and be like, " Oh man, this is the one that."
+For finding space, and somehow, like it, we, it had me map enough of the room that it was able to find a couple big spaces in the walls. It was able to find space on the ceiling, and it mapped down the hallway, so it spawned robots down the hallway, and then they come down the hallway. You hear them clanking down the hallway, and be like, "Oh man, this is the one that."
 
 [00:11:35] Greg:  
 I’m glad that worked. I thought you were going to say it's the worst possible space, and it didn't work.
@@ -512,7 +512,7 @@ Yeah.
 That's what it says it's coming from.
 
 [00:22:37] Will:  
-So I have to imagine at some point some network engineer was like, " Why the hell would anybody ever want to text themselves? You don't need to do this. There's no need for a loopback on this system."
+So I have to imagine at some point some network engineer was like, "Why the hell would anybody ever want to text themselves? You don't need to do this. There's no need for a loopback on this system."
 
 [00:22:45] Adam:  
 Oh, by the way, so sorry. Do you remember a couple of weeks ago I said I went on a an iTunes rant on Twitter? Have we talked about this?
@@ -725,7 +725,7 @@ And I'm I'm continually I'm coming down there in a couple of weeks, and I'm able
 Yeah, that's so cool to hear. Thank you. But that's genuine too, like Richard. That's why Richard is.
 
 [00:33:29] Adam:  
-It's amazing. Yeah. Yeah. Last time I was there, he said, " I've got to go get something at the farm. Would you like to come on a drive with me?" My accent's all shite because I haven't practiced it.
+It's amazing. Yeah. Yeah. Last time I was there, he said, "I've got to go get something at the farm. Would you like to come on a drive with me?" My accent's all shite because I haven't practiced it.
 
 [00:33:39] Greg:  
 I don't know what that is. I can hear a little Richard.
@@ -809,7 +809,7 @@ It's funny. One of my closest friends was like you never go through your detaile
 No,
 
 [00:35:58] Adam:  
-You don't ever walk through it beat by beat. He's like, " There's all this stuff I didn't know where it fit in, but now I do."
+You don't ever walk through it beat by beat. He's like, "There's all this stuff I didn't know where it fit in, but now I do."
 
 [00:36:03] Will:  
 It all makes sense now. Dark secrets.

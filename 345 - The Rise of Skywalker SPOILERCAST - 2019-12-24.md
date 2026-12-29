@@ -1316,13 +1316,13 @@ Let Rian Johnson make his trilogy.
 I totally agree with that.
 
 [00:30:04] Norm:  
-And I think the excitement. That I'm so glad * Knives Out* came out last month.
+And I think the excitement. That I'm so glad *Knives Out* came out last month.
 
 [00:30:09] Will:  
 God, it's so good!
 
 [00:30:09] Norm:  
-Because it's universal acclaim; it deserves it. He deserves all the praise for that. And I hope that Disney and Lucasfilm take a look at his work, take a step back after, of course, all this * Rise of Skywalker* stuff, and say, " I think people are going to get really excited about Rian Johnson taking something and doing something different, and the expectation is not being it being a * Star Wars* Episode X
+Because it's universal acclaim; it deserves it. He deserves all the praise for that. And I hope that Disney and Lucasfilm take a look at his work, take a step back after, of course, all this *Rise of Skywalker* stuff, and say, " I think people are going to get really excited about Rian Johnson taking something and doing something different, and the expectation is not being it being a *Star Wars* Episode X
 
 [00:30:33] Will:  
 Yeah, yeah. movie." Well, I mean, it's - I mean, look, movie executives should pay less attention to YouTube and more, more to the work, right? Like, look at the work.

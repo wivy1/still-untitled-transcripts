@@ -53,7 +53,7 @@ Yeah, yeah, we are good. I'm happy with it.
 Did you wonder twin powers? Can you exchange calendar items by high-fiving?
 
 [00:00:44] Will:  
-No. What the hell? And you know the Google Watch? You can talk to and say, " Okay, Google, tell me what time the movie starts."
+No. What the hell? And you know the Google Watch? You can talk to and say, "Okay, Google, tell me what time the movie starts."
 
 [00:00:49] Adam:  
 All I want to say is, it's Dick Tracy.

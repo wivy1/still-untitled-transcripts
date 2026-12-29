@@ -128,7 +128,7 @@ But I will tell you that after we went and saw Captain Marvel, we were both so l
 Yeah.
 
 [00:02:34] Adam:  
-And then the next night we watched Guardians two, and the next night we watched. I we didn't watch Civil War. No, a few nights later we watched Winter Soldier, and then when we went and saw End Game, we came back and the next night we watched Ragnarok, and we finished that last night. So. It's like, it's just back in that lovely. It was just like going back into that lovely universe, and I found it even more affecting the second time. I found the emotional beats hit me nice and hard. And wow, I love it when Captain Marvel goes, " Hello, Peter Parker."
+And then the next night we watched Guardians two, and the next night we watched. I we didn't watch Civil War. No, a few nights later we watched Winter Soldier, and then when we went and saw End Game, we came back and the next night we watched Ragnarok, and we finished that last night. So. It's like, it's just back in that lovely. It was just like going back into that lovely universe, and I found it even more affecting the second time. I found the emotional beats hit me nice and hard. And wow, I love it when Captain Marvel goes, "Hello, Peter Parker."
 
 [00:03:12] Norm:  
 Yeah,
@@ -497,7 +497,7 @@ With a trailer like that.
 Yeah.
 
 [00:13:00] Adam:  
-And then so one of my oldest friends, a screenwriter, was like, " Oh, he's like, it's totally decent. There's no villain, but she's great." I and I agreed. There isn't really. There is a villain. The
+And then so one of my oldest friends, a screenwriter, was like, "Oh, he's like, it's totally decent. There's no villain, but she's great." I and I agreed. There isn't really. There is a villain. The
 
 [00:13:12] Will:  
 villain is the world, kind of.
@@ -851,7 +851,7 @@ And getting them back in.
 Yeah.
 
 [00:24:50] Adam:  
-Like you lose, you could lose a couple of hours of production time with that. And so they started making cap suits more wearable. And apparently, by Winter Soldier at Civil War, he's like, " Oh, this is super comfortable. I can wear this all day long. I don't need to take it off."
+Like you lose, you could lose a couple of hours of production time with that. And so they started making cap suits more wearable. And apparently, by Winter Soldier at Civil War, he's like, "Oh, this is super comfortable. I can wear this all day long. I don't need to take it off."
 
 [00:24:58] Unknown speaker:  
 Oh, that's awesome.
@@ -896,7 +896,7 @@ Well, I didn't think of it. That comes later.
 Middle aged Cap, Norm.
 
 [00:25:18] Adam:  
-No, I'm happy to be old Cap. So I'm walking. I'm coming down the escalator into the main vendor floor, and I'm one third of the way down the escalator when the guy behind me goes, " Hey, Adam." I got this. I got found about half a dozen more times.
+No, I'm happy to be old Cap. So I'm walking. I'm coming down the escalator into the main vendor floor, and I'm one third of the way down the escalator when the guy behind me goes, "Hey, Adam." I got this. I got found about half a dozen more times.
 
 [00:25:40] Will:  
 You need to build some bad costumes. That's the only way out of this problem.
@@ -968,7 +968,7 @@ That were amazing. Like she was super, super on her physics.
 That's right.
 
 [00:27:05] Adam:  
-At five, just Fully explaining to me how atoms work, and then she says, " And they're responsible for electricity." And I said, " Well, actually, a part of them is responsible for electricity." And she was like, " What?" And I was like, " Well, there's components of an atom: a neutron, proton, and electron. Electrons make electricity." And she was like, " I gotta tell you something." And then she like downloaded some more information. It was, it turned out to be Summer Glau's daughter, I believe.
+At five, just Fully explaining to me how atoms work, and then she says, "And they're responsible for electricity." And I said, "Well, actually, a part of them is responsible for electricity." And she was like, "What?" And I was like, "Well, there's components of an atom: a neutron, proton, and electron. Electrons make electricity." And she was like, "I gotta tell you something." And then she like downloaded some more information. It was, it turned out to be Summer Glau's daughter, I believe.
 
 [00:27:27] Will:  
 Oh, that's awesome!
@@ -1301,7 +1301,7 @@ I also got to hang out with a couple of other Austinites. Although Evan Narcisse
 And it was Evan.
 
 [00:34:54] Adam:  
-And when he texted me, I was like, " Damn it, Evan, it's you! I wanted to hang out." And so, next time I go to Austin, I'll make sure I reach out.
+And when he texted me, I was like, "Damn it, Evan, it's you! I wanted to hang out." And so, next time I go to Austin, I'll make sure I reach out.
 
 [00:35:23] Will:  
 I finally saw Vice. Speaking of Cheney,

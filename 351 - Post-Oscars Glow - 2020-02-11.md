@@ -638,7 +638,7 @@ Dude. I mean, look I'm a huge fan of Brad Pitts. I know a lot of people that hav
 Especially somebody who's been working for that long.
 
 [00:14:13] Adam:  
-And to it's fun funny, I like he's the best part of both * Ad Astra* and he's my favorite part of * Once Upon a Time in Hollywood*. Right, like I think that he gives the nuanced performance that carries both of those films to the degree that I liked them. And I had problems with both of those movies but I thought he was stellar in each.
+And to it's fun funny, I like he's the best part of both *Ad Astra* and he's my favorite part of *Once Upon a Time in Hollywood*. Right, like I think that he gives the nuanced performance that carries both of those films to the degree that I liked them. And I had problems with both of those movies but I thought he was stellar in each.
 
 [00:14:34] Norm:  
 You guys should both still watch * 1917*.

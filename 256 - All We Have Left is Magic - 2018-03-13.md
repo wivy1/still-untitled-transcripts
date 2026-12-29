@@ -413,7 +413,7 @@ Off Broadway. Okay.
 It's on a small theater off of Union Square in New York, and it's called In and of Itself, and it stars Derek DelGaudio. Derek Delgaudio is an unbelievable magician. A magician. I'm not sure if this is
 
 [00:11:31] Will:  
-What kind of magician is he.
+What kind of magician is he?
 
 [00:11:32] Adam:  
 Well, I'm not sure if I'm correct in saying this, but he's a magician that hates magic.

@@ -380,7 +380,7 @@ Yeah.
 And it made me think of what would if I was to design exhibit to showcase maybe 100 years. You always have the if I was in crowd, just sleep the Futurama. You became the expert on the 20th century for the 30th century. How would you encapsulate that -
 
 [00:07:35] Adam:  
-Culture? Well, so I'll tell you a couple years ago, John Landis took me on a walk through Artist Alley because he was telling me, " You're full of shit. You don't know Comic Con unless you go into Artist Alley." And he took me down Artist Alley and introduced me to some of my favorite comic book artists who are just sitting there signing stuff at the tables, which is how Comic Con began.
+Culture? Well, so I'll tell you a couple years ago, John Landis took me on a walk through Artist Alley because he was telling me, "You're full of shit. You don't know Comic Con unless you go into Artist Alley." And he took me down Artist Alley and introduced me to some of my favorite comic book artists who are just sitting there signing stuff at the tables, which is how Comic Con began.
 
 [00:07:56] Norm:  
 Right. They're still accessible.
@@ -539,7 +539,7 @@ Oh right.
 Right, and it’s one party,
 
 [00:11:56] Adam:  
-And it’s one party. So there's Elijah Wood, and here's the cast of Pacific Rim, and there's the guys from Workaholics. And I mean, it's really it's insane. So first Comic Con, I'm having dinner with my friend Bill, who created a big TV show. So he's going to the EW party, and he says, " Oh, you don't know about it? You should come. I'm sure I can get you in." He was wrong. Oh. So we got to the door.
+And it’s one party. So there's Elijah Wood, and here's the cast of Pacific Rim, and there's the guys from Workaholics. And I mean, it's really it's insane. So first Comic Con, I'm having dinner with my friend Bill, who created a big TV show. So he's going to the EW party, and he says, "Oh, you don't know about it? You should come. I'm sure I can get you in." He was wrong. Oh. So we got to the door.
 
 [00:12:20] Will:  
 This was after MythBusters, though, right?

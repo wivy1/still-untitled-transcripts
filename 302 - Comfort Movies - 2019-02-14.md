@@ -326,7 +326,7 @@ But super enjoyable for all those scowling.
 So bad.
 
 [00:10:17] Adam:  
-Again, again, the movie's better than I remembered. And Max Mads Mikkelsen, who I got to meet last year at Silicon Valley Comic Con, his son he was there with his kid, and his son was a fan of the show. And he was he Mads Mikkelsen is so nice and so sweet. And I said I got to say to him, " You are my favorite Bond villain."
+Again, again, the movie's better than I remembered. And Max Mads Mikkelsen, who I got to meet last year at Silicon Valley Comic Con, his son he was there with his kid, and his son was a fan of the show. And he was he Mads Mikkelsen is so nice and so sweet. And I said I got to say to him, "You are my favorite Bond villain."
 
 [00:10:39] Will:  
 I no doubt
@@ -476,7 +476,7 @@ Right? And then she's there's a scene where she's standing there, kind of like t
 This is like what like 1993, supposed to take place in the late '80s, I think.
 
 [00:14:57] Adam:  
-But I mean, yeah, so it's a 25 year old film, right? And after that. They're in the car, and he says to her, " Look, you know I had to do that. I just had to get him out of our hair." And she goes, " Yeah, but they all watch what you do to see how to behave. It matters, just that." And then he hears that, and they move on. This is a deeply woke little movie about female empowerment and being present with your competence and knowing and trusting yourself. It's way more that than I remembered. Also, there's a I can't remember whether it's Tony Zhou or somebody else that did a breakdown of Demme’s technique of reverse angle conversations, where instead of over the shoulder angles for conversations, he went to direct characters staring directly into frame.
+But I mean, yeah, so it's a 25 year old film, right? And after that. They're in the car, and he says to her, "Look, you know I had to do that. I just had to get him out of our hair." And she goes, "Yeah, but they all watch what you do to see how to behave. It matters, just that." And then he hears that, and they move on. This is a deeply woke little movie about female empowerment and being present with your competence and knowing and trusting yourself. It's way more that than I remembered. Also, there's a I can't remember whether it's Tony Zhou or somebody else that did a breakdown of Demme’s technique of reverse angle conversations, where instead of over the shoulder angles for conversations, he went to direct characters staring directly into frame.
 
 [00:15:51] Will:  
 Yeah,
@@ -872,7 +872,7 @@ The one villain Tom Cruise couldn't defeat was family.
 Someone asked us this question on Twitter, and I'll propose. I don't know if we've prepared for it, but what film that's not universally well received? I don't want to say bad films, but what film would you want to remake?
 
 [00:25:35] Adam:  
-Ah, so funnily enough, I retweeted Boots Riley recently about this because he was saying, " Oh, if I was going to remake a movie, I'd remake a terrible movie."
+Ah, so funnily enough, I retweeted Boots Riley recently about this because he was saying, "Oh, if I was going to remake a movie, I'd remake a terrible movie."
 
 [00:25:43] Will:  
 That's the right call. Why go back and make something good again?
@@ -938,7 +938,7 @@ Perfect casting. Really dark and sweet and beautiful, and they didn't have a scr
 It nailed the landing, and it made the relationship. If you rewatch the first two films, made it stronger.
 
 [00:27:45] Adam:  
-And but so going back to the first film, I remember a friend of mine saying, " Oh, Men in Black drags itself out of the muck just enough to make you angry. It's not better."
+And but so going back to the first film, I remember a friend of mine saying, "Oh, Men in Black drags itself out of the muck just enough to make you angry. It's not better."
 
 [00:27:55] Will:  
 I don't dislike the first movie,

@@ -227,7 +227,7 @@ And then once we've got this one, this one's really easy. But frequently, this o
 Yeah, that's true.
 
 [00:13:28] Adam:  
-I, it's that's part of my trick of like if you if you're wondering like if you have a weird thing like oh I have a microphone where should I put this microphone I think where would I look for this right this second if I needed it oh on that shelf up there and then I like go and I put it up on that shelf.
+I, it's that's part of my trick of like if you're wondering like if you have a weird thing like oh I have a microphone where should I put this microphone I think where would I look for this right this second if I needed it oh on that shelf up there and then I like go and I put it up on that shelf.
 
 [00:13:43] Laura:  
 Yeah, yeah, that's good.

@@ -101,7 +101,7 @@ Yeah.
 And I knew what was happening. Cause I mean, we've talked about this stuff a lot, but the audience was kind of leaning forward, waiting for it. Like they were ready to go. They were. It was building the tension that they had.
 
 [00:05:23] Adam:  
-Which I've had this from real. I've had this from both sides of the equation. I've certainly had it on the show when we have experts on the show who aren't used to being on television. I can see in them the feeling of like they'll say something and they'll get halfway through and they'll flub and they'll be like, " Sorry, sorry, sorry," and you go, " It's okay, it's cool. You don't have to. You don't have to worry. We can do this again." Do you guys have we talked about Bob? Do you know Bob Parks?
+Which I've had this from real. I've had this from both sides of the equation. I've certainly had it on the show when we have experts on the show who aren't used to being on television. I can see in them the feeling of like they'll say something and they'll get halfway through and they'll flub and they'll be like, "Sorry, sorry, sorry," and you go, "It's okay, it's cool. You don't have to. You don't have to worry. We can do this again." Do you guys have we talked about Bob? Do you know Bob Parks?
 
 [00:05:49] Will:  
 No.

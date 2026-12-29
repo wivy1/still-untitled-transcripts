@@ -212,7 +212,7 @@ Yeah.
 That's like bananas.
 
 [00:12:40] Adam:  
-I did a search by album, and I was mystified by how to listen because it was all out of order. Why? I'm not exactly sure. Right. It doesn't even matter that there's probably a simple solution to this. It was not available or apparent to me with stabbing around for a few minutes, which again, but sorry, I digress. I digress into complaining. The AirPods. Are man, they really are worth the hype. They incredible sound, super wonderful user interface. In terms of like, they just work, and their little charging house that you put them back into, which charges them multiple times, is amazing.
+I did a search by album, and I was mystified by how to listen because it was all out of order. Why? I'm not exactly sure. Right. It doesn't even matter that there's probably a simple solution to this. It was not available or apparent to me with stabbing around for a few minutes, which again, but sorry, I digress. I digress into complaining. The AirPods. Are man, they really are worth the hype. They incredible sound, super wonderful user interface in terms of like, they just work, and their little charging house that you put them back into, which charges them multiple times, is amazing.
 
 [00:13:16] Will:  
 So I was talking to a friend a few weeks ago who showed me his AirPods. He was like, " Look, I am going to show you the best thing about them," and then flipped the lid open and closed a few times.

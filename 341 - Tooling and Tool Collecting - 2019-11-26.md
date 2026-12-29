@@ -638,7 +638,7 @@ Right?
 Yeah, yeah, no,
 
 [00:21:31] Adam:  
-It's exactly that. And it's something that weighs like 150 pounds and it's $1 million worth of worth of effort.
+It's exactly that. And it's something that weighs like 150 pounds and it's $1 million worth of effort.
 
 [00:21:37] Norm:  
 Oh, My God, that's a cool story right there. That's a ripe for

@@ -521,7 +521,7 @@ Oh, I think I already knew about that.
 Me too.
 
 [00:10:23] Adam:  
-Guillermo del Toro had actually. There's my name drop. That Guillermo del Toro had told me, " Holy crap, you got to see this movie. It's unbelievable what Iñárritu actually was able to do." So the entire movie is the conceit is the movie is a single shot.
+Guillermo del Toro had actually. There's my name drop. That Guillermo del Toro had told me, "Holy crap, you got to see this movie. It's unbelievable what Iñárritu actually was able to do." So the entire movie is the conceit is the movie is a single shot.
 
 [00:10:42] Will:  
 Wait, what?
@@ -602,7 +602,7 @@ I know.
 Yeah, doing it every single time.
 
 [00:13:25] Will:  
-Had I not known going in, I probably would have gotten halfway through the movie before I was like, " Wait, something's weird here."
+Had I not known going in, I probably would have gotten halfway through the movie before I was like, "Wait, something's weird here."
 
 [00:13:31] Adam:  
 But let's also talk about the key thing to me is, I was saying, actors love working with Iñárritu. They all talk about what a wonderful actor’s director is. There's lots of rehearsing and there's lots of workshopping and really refining the directing process. And it's totally clear because everyone in Birdman is phenomenal. Zach Galifianakis is like a revelation. He's not playing the standard Zach Galifianakis character, and there's a ton of subtlety and real intensity to his work. I watched the whole movie not realizing that I was seeing Emma Stone.
@@ -644,7 +644,7 @@ He was famous years ago.
 He was famous as the actor Michael Keaton. Yes. Okay.
 
 [00:15:21] Norm:  
-A version of himself, Riggan Thomson, and he was in you know a series of very successful superhero films. He stopped doing them just like Michael Keaton didn't do Batman three in real life and turned down a lot of money. This actor didn't, and then it acknowledges that superhero films are very popular now. Robert Downey Junior. has made millions, and he's trying to revitalize his career by going to theater and he directs and stars and wrote writes wrote a theatrical production of Raymond Carver's " What We Talk About When We Talk About Love."
+A version of himself, Riggan Thomson, and he was in you know a series of very successful superhero films. He stopped doing them just like Michael Keaton didn't do Batman three in real life and turned down a lot of money. This actor didn't, and then it acknowledges that superhero films are very popular now. Robert Downey Junior. has made millions, and he's trying to revitalize his career by going to theater and he directs and stars and wrote writes wrote a theatrical production of Raymond Carver's "What We Talk About When We Talk About Love."
 
 [00:15:51] Will:  
 Okay.

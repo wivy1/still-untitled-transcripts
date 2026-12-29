@@ -251,7 +251,7 @@ Almost very self aware of that.
 Yeah.
 
 [00:05:15] Adam:  
-And Also, like I really approve. So we'll get to spoilers. We're still talking impressions, but I thought that the way in which they put a bow on the entire MCU, all 21 films plus this one, was really well done. And I know the word the phrase " fan service" gets bandied around both as an explanatory phrase, but also as an insulting phrase. Sometimes, I thought this was a great example of them. I could see them sitting around in a room, Feige and his team, going, " All right, well, we really want to we want to hit these marks, but we don't want it to feel like we're just hitting them just to hit them." And it really didn't. It really felt like
+And Also, like I really approve. So we'll get to spoilers. We're still talking impressions, but I thought that the way in which they put a bow on the entire MCU, all 21 films plus this one, was really well done. And I know the word the phrase " fan service" gets bandied around both as an explanatory phrase, but also as an insulting phrase. Sometimes, I thought this was a great example of them. I could see them sitting around in a room, Feige and his team, going, "All right, well, we really want to we want to hit these marks, but we don't want it to feel like we're just hitting them just to hit them." And it really didn't. It really felt like
 
 [00:05:52] Norm:  
 There were culminations. They were earned.
@@ -428,7 +428,7 @@ And that's.
 And these characters? And they did it.
 
 [00:11:03] Adam:  
-It’s amazing. They totally did it. I came away from the film having so you. It's often written when you write about great producers, people like Gale Anne Hurd and you know Kevin Feige, and you—articles come out about them. There's often a phrase in the article says like, " Not many people know what a producer really does." But then you look at a film like Endgame, and you realize that Feige and his team conceptualized this, and I'm sure they gave themselves a lot of outs along the way of ways in which this might not go the way they planned, and yet, holy shit, it really did go the way they planned as a full arc 22 film.
+It’s amazing. They totally did it. I came away from the film having so you. It's often written when you write about great producers, people like Gale Anne Hurd and you know Kevin Feige, and you—articles come out about them. There's often a phrase in the article says like, "Not many people know what a producer really does." But then you look at a film like Endgame, and you realize that Feige and his team conceptualized this, and I'm sure they gave themselves a lot of outs along the way of ways in which this might not go the way they planned, and yet, holy shit, it really did go the way they planned as a full arc 22 film.
 
 [00:11:42] Will:  
 At least it felt like it had a plan. Yeah,
@@ -437,7 +437,7 @@ At least it felt like it had a plan. Yeah,
 22 films. I think I did the math last night. Something like $4.5 billion worth of film making.
 
 [00:11:48] Will:  
-Yeah. So, the theater that I went to see this in Japan Town because that's where I could get tickets on Friday afternoon after it opened. They had a sign on the door as you walked out that said, " Hey, don't talk about the film until you're out of the lobby."
+Yeah. So, the theater that I went to see this in Japan Town because that's where I could get tickets on Friday afternoon after it opened. They had a sign on the door as you walked out that said, "Hey, don't talk about the film until you're out of the lobby."
 
 [00:12:02] Adam:  
 Nice,
@@ -761,7 +761,7 @@ Captain Marvel saves them.
 Yeah.
 
 [00:19:08] Norm:  
-And so the stinger credit scene from Captain Marvel, where she pops up and says, " Where's Fury?" That's not actually in the movie.
+And so the stinger credit scene from Captain Marvel, where she pops up and says, "Where's Fury?" That's not actually in the movie.
 
 [00:19:16] Adam:  
 No.
@@ -1217,7 +1217,7 @@ It was, and I you saw the first glimpse of outgoing Hulk in Ragnarok, you know w
 Yeah,
 
 [00:28:53] Will:  
-Yeah, but this like I miss. I miss the fight between Bruce Banner and the Hulk. Like I like yeah. I miss the I miss Bruce Banner waking up after a few years on Sakaar, being like, " What the hell's going on, man?"
+Yeah, but this like I miss. I miss the fight between Bruce Banner and the Hulk. Like I like yeah. I miss the I miss Bruce Banner waking up after a few years on Sakaar, being like, "What the hell's going on, man?"
 
 [00:29:09] Norm:  
 We've seen that.
@@ -1928,7 +1928,7 @@ I like that.
 Oh, I love that,
 
 [00:44:41] Norm:  
-And that's why Thor says, " I knew it."
+And that's why Thor says, "I knew it."
 
 [00:44:44] Adam:  
 Right.
@@ -2030,7 +2030,7 @@ Cap. Yes, and then you hear the static. You hear Sam.
 I'm getting. I'm getting choked up.
 
 [00:46:23] Norm:  
-Sam Wilson say, " Cap, Steve, can you hear me?" And then he calls back to the beginning of Winter Soldier, where Cap runs around the in Washington D.C. He goes, " On your left, on your left," and Sam goes, " On your left," and then the circle opens, and I'm getting choked up. It's silhouettes, and it's not a strut. It's not like a hero's out. No, it's a slow walk. It's almost angelic,
+Sam Wilson say, "Cap, Steve, can you hear me?" And then he calls back to the beginning of Winter Soldier, where Cap runs around the in Washington D.C. He goes, " On your left, on your left," and Sam goes, " On your left," and then the circle opens, and I'm getting choked up. It's silhouettes, and it's not a strut. It's not like a hero's out. No, it's a slow walk. It's almost angelic,
 
 [00:46:47] Will:  
 And it's Cap when he walks up to the fight.
@@ -2060,10 +2060,10 @@ He portaled everybody in.
 He portals everyone into the battle,
 
 [00:47:07] Will:  
-And then Tony asks him, " Hey, how's it going?" He's like, " I can't tell you, Tony."
+And then Tony asks him, "Hey, how's it going?" He's like, "I can't tell you, Tony."
 
 [00:47:11] Norm:  
-Well, no, and the Cap says, " Avengers assemble!"
+Well, no, and the Cap says, "Avengers assemble!"
 
 [00:47:14] Adam:  
 Avengers assemble! I mean, the whole crowd where I was watching it all cheered,
@@ -2099,7 +2099,7 @@ I didn't know I needed Pepper Potts in the rescue suit.
 You had it before. You just forgot.
 
 [00:48:05] Norm:  
-Peter Parker comes in. He's very excited. He introduces himself to everyone. He gets the hug from Tony Stark that he never got from Homecoming when he tries to hug Stark, and Stark goes, " I'm opening the door."
+Peter Parker comes in. He's very excited. He introduces himself to everyone. He gets the hug from Tony Stark that he never got from Homecoming when he tries to hug Stark, and Stark goes, "I'm opening the door."
 
 [00:48:14] Adam:  
 Yeah, I agree. I agree. That's so sweet. You're right.
@@ -2156,13 +2156,13 @@ They get set up this little mission to set up the van.
 Oh yeah, the van.
 
 [00:49:08] Norm:  
-And there's a, they're so cute. There's this wonderful moment where Cap's like, " Someone get to the van," and then Wasp turns the Ant Man goes, " We're on it, Cap." And she's the one who gave him shit in Ant Man: The Wasp for calling him Cap.
+And there's a, they're so cute. There's this wonderful moment where Cap's like, " Someone get to the van," and then Wasp turns the Ant Man goes, "We're on it, Cap." And she's the one who gave him shit in Ant Man: The Wasp for calling him Cap.
 
 [00:49:18] Will:  
 For, yeah.
 
 [00:49:18] Norm:  
-Who calls him Cap? He goes. That's what we call him. And she does it, and they look at each other and like, " Oh, we're doing it now."
+Who calls him Cap? He goes. That's what we call him. And she does it, and they look at each other and like, "Oh, we're doing it now."
 
 [00:49:24] Will:  
 Yeah,
@@ -2174,7 +2174,7 @@ They're so plucky.
 I'm glad to see Wasp also fully among the assembled.
 
 [00:49:29] Will:  
-Well, that and every time they show Ant Man like zoomed in when he's tiny, and then they cut to the wide shot, it's like, " Bloop!" Always good. Always good.
+Well, that and every time they show Ant Man like zoomed in when he's tiny, and then they cut to the wide shot, it's like, "Bloop!" Always good. Always good.
 
 [00:49:38] Adam:  
 Okay,
@@ -2261,7 +2261,7 @@ So if you watch again, Bucky knew.
 Really,
 
 [00:51:37] Norm:  
-When Bucky says goodbye to Steve Rogers, Cap's going to go on his mission. He has Mjolnir. He has the stones. Bucky is the only one who says, " I'm going to miss you." It's goodbye because he knows that's the last time. He'll see Cap because presumably old Cap has then come back and let him know, "I’m okay."
+When Bucky says goodbye to Steve Rogers, Cap's going to go on his mission. He has Mjolnir. He has the stones. Bucky is the only one who says, "I'm going to miss you." It's goodbye because he knows that's the last time. He'll see Cap because presumably old Cap has then come back and let him know, "I’m okay."
 
 [00:51:55] Adam:  
 Oh, right. And then he passes the shield to Sam.
@@ -2306,7 +2306,7 @@ I,
 We'd love to know your comments also about some of your favorites.
 
 [00:52:24] Will:  
-I want to know what the moment was like after. Is it like the theater, art theater had big signs that said " Get the fuck out after the movie."
+I want to know what the moment was like after. Is it like the theater, art theater had big signs that said "Get the fuck out after the movie."
 
 [00:52:30] Adam:  
 Right.

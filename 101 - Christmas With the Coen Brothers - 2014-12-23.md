@@ -1340,13 +1340,13 @@ Yeah, it didn't come out on Christmas, but that was when it had been out for a l
 All they were all Christmas.
 
 [00:28:14] Will:  
-So we went to that without, and she'd never seen Fellowship, never read the books. Oh, so she got in there and she was like, " Well, what the fuck happened there?"
+So we went to that without, and she'd never seen Fellowship, never read the books. Oh, so she got in there and she was like, "Well, what the fuck happened there?"
 
 [00:28:22] Adam:  
 What's a dwarf, a man, and an elf?
 
 [00:28:25] Will:  
-Three hours later, she's like, " I had no idea the entire movie."
+Three hours later, she's like, "I had no idea the entire movie."
 
 [00:28:28] Adam:  
 And a dwarf, dwarf, a man, and a elf doing in the Riddermark.

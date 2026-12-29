@@ -2258,13 +2258,13 @@ Yeah, that was really cool. And then they made him a Jedi and messed up the whol
 Yeah.
 
 [00:44:45] Will:  
-So I hope I mean from a business side I'm sure that they're sitting back and saying okay what's our 10 what's our five year what's our 10 year what's our 20 year plan for this and you know if you look at what they did with MCU. MCU started with Iron Man, and then they were like, " Okay, well, let's let's let's make this about the Avengers." And they figured out we need three movies to do that.
+So I hope I mean from a business side I'm sure that they're sitting back and saying okay what's our 10 what's our five year what's our 10 year what's our 20 year plan for this and you know if you look at what they did with MCU. MCU started with Iron Man, and then they were like, "Okay, well, let's let's let's make this about the Avengers." And they figured out we need three movies to do that.
 
 [00:45:06] Jeremy:  
 Yeah,
 
 [00:45:07] Will:  
-And then they were like, " Okay, what what do the Avengers do? Thanos. Okay, great." And then after Thanos is done, it's going to be cosmic stuff for 10 years, I assume.
+And then they were like, "Okay, what what do the Avengers do? Thanos. Okay, great." And then after Thanos is done, it's going to be cosmic stuff for 10 years, I assume.
 
 [00:45:15] Jeremy:  
 Yeah,

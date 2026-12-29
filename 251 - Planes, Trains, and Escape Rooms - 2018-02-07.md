@@ -131,7 +131,7 @@ It's one of those like you've made a modification that I don't think is necessar
 Yeah,
 
 [00:02:53] Adam:  
-Perhaps mechanically there is a safety difference. In terms of the polarity and where that one is facing, and the amount of force that goes upon the female,
+Perhaps mechanically there is a safety difference in terms of the polarity and where that one is facing, and the amount of force that goes upon the female,
 
 [00:03:03] Norm:  
 So why can't they be bidirectional? Why can't this is the USB A problem? for cars.

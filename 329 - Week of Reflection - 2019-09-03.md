@@ -131,7 +131,7 @@ Yeah, so it's a famous scene from the Neverending Story.
 Oh, okay, so that explains why I didn't get it.
 
 [00:03:06] Adam:  
-Asriel or the kid is pulling their horse. I, it's actually, I had forgotten about that scene, but I saw the picture because Paul Sabourin, Paul and Storm tweeted it, and I was like, " That's kind of a brilliant deep cut." Let me see if I remember. And I went and looked at the scene, and it's incredible that they chose that as like their horse being sucked by quicksand as their cosplay. Oh, I've thought of some pretty fun stuff over the years, but that takes the cake.
+Asriel or the kid is pulling their horse. I, it's actually, I had forgotten about that scene, but I saw the picture because Paul Sabourin, Paul and Storm tweeted it, and I was like, "That's kind of a brilliant deep cut." Let me see if I remember. And I went and looked at the scene, and it's incredible that they chose that as like their horse being sucked by quicksand as their cosplay. Oh, I've thought of some pretty fun stuff over the years, but that takes the cake.
 
 [00:03:32] Norm:  
 This is ingenuity. I think I saw my favorite was a giant Mod Podge glue bottle.
@@ -644,7 +644,7 @@ she is fine. Sorry, mom, to be airing your dirty laundry on the podcast, but she
 Okay,
 
 [00:19:54] Adam:  
-But it was one of these roller coaster weeks where all this stuff happens, and you. It's keep happening, right? And you, I found myself having like those telltale reactions on the corners of things, where it's like, " Wow, that guy taking too long in the coffee line made me inordinately upset." Oh, it's because everything this week is super intense and really upsetting.
+But it was one of these roller coaster weeks where all this stuff happens, and you. It's keep happening, right? And you, I found myself having like those telltale reactions on the corners of things, where it's like, "Wow, that guy taking too long in the coffee line made me inordinately upset." Oh, it's because everything this week is super intense and really upsetting.
 
 [00:20:21] Norm:  
 Yeah, that makes you want to retreat and watch some Netflix and watch chill out for a little bit.
