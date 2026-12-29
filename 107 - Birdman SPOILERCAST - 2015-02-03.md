@@ -572,7 +572,7 @@ And for other, you know, when it's a long take in an action movie or something l
 Every single,
 
 [00:11:48] Norm:  
-and so there's a lot of tension by design because there can't be lulls. A Birdman is about theater. And so I think the reason to do that isn't necessarily tension, but also to create a theatrical feel to it.
+And so there's a lot of tension by design because there can't be lulls. A Birdman is about theater. And so I think the reason to do that isn't necessarily tension, but also to create a theatrical feel to it.
 
 [00:12:12] Adam:  
 Theatrical feel, yeah. And to be clear, when we talk about * Children of Men*, which was directed by Alfonso Cuarón, the director of photography of * Children of Men* is the director of photography of * Birdman*. I can’t call up his name in my head right now, but he's a bloody genius. And if you ever get a chance to see some of the behind-the-scenes footage of how they shot the 17-minute shot in * Children of Men*, it's a masterpiece of analog, digital, stunt, every kind of film craft there is comes into achieving that. And I'm sure that when I get the Cinefex about * Birdman*, there's going to be a lot of incredibly innovative rigs and sets and composition and coordination with the actors to be able to pull off this.
@@ -797,7 +797,7 @@ Okay, and but post in the comments if you went in cold,
 Yes,
 
 [00:21:37] Will:  
-and where in the movie?
+And where in the movie?
 
 [00:21:38] Adam:  
 I mean, in that famous shot in Children of Men, I didn't realize it until. So this is the scene in which they're driving in the car. The camera's panning around the car as Clive Owen and Julianne Moore are like popping a ping pong ball back and forth, and then there's these raiders with fire logs in a forest run and a chase and a shootout with cops and everything, and it's like 16 minutes, right? It's maybe it's nine minutes, whatever. It's many many many minutes, yeah, and it wasn't until probably the last 20 percent that I realized, holy crap, this is all one shot.
@@ -830,7 +830,7 @@ Yeah, I watched it, but it was probably two years ago at this point. I watched i
 It’s really, really good.
 
 [00:22:55] Norm:  
-really. I also think that movie does not stick the ending. At the end, when she’s the [unclear: plane].
+Really. I also think that movie does not stick the ending. At the end, when she’s the [unclear: plane].
 
 [00:23:00] Will:  
 We didn't promise Hanna spoilers. We should watch that on a Friday. Maybe add that to a commentary.
@@ -992,10 +992,10 @@ Well, no, it's actively detracts because then I watch it on my iPad and you see 
 Oh right, it's like those old horror movies where the knife comes all the way to the camera.
 
 [00:26:32] Will:  
-right, or the Tingler where the electricity shocks three people in the audience to make them scream. Yeah,
+Right, or the Tingler where the electricity shocks three people in the audience to make them scream. Yeah,
 
 [00:26:36] Adam:  
-ladies and gentlemen,
+Ladies and gentlemen,
 
 [00:26:38] Norm:  
 The one technical thing I really want to give a shout out for in Birdman, and this is something you should notice, is the when they employ mirrors. When you put a camera between two actors,

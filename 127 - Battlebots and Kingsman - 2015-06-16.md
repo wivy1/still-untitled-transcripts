@@ -113,7 +113,7 @@ Totally.
 Norm and I were recording this in the past, but last weekend, Norm and I spent two or three days. On location at the new incarnation of BattleBots,
 
 [00:02:04] Adam:  
-and I am incredibly jealous. You were with many of my friends. I have been part of BattleBots since pre-BattleBots, since it was Robot Wars, in I think 1994, run by Marc Thorpe back in the Fort Mason Building B.
+And I am incredibly jealous. You were with many of my friends. I have been part of BattleBots since pre-BattleBots, since it was Robot Wars, in I think 1994, run by Marc Thorpe back in the Fort Mason Building B.
 
 [00:02:21] Will:  
 Yeah. So Fon, we saw Fon Davis, who we've had on the site before. He was one of the judges at this incarnation of BattleBots, who decided what happens when the robots don't actually kill each other, and it's just a tie.
@@ -155,7 +155,7 @@ Which was different than the original Robot Wars we participated in, which was n
 Like mid '90s,
 
 [00:04:16] Adam:  
-early and mid '90s. So, it was when I was working at Colossal Pictures when Jamie, who was younger than than I am now, was running the Colossal Pictures model shop, a lot younger than than I am now, and we built Blendo together.
+Early and mid '90s. So, it was when I was working at Colossal Pictures when Jamie, who was younger than than I am now, was running the Colossal Pictures model shop, a lot younger than than I am now, and we built Blendo together.
 
 [00:04:32] Will:  
 He Fon said in the early days it was a lot of like special effects and robot people, 
@@ -188,13 +188,13 @@ Well, the thing we heard over and over again, and I literally, the first thing w
 Yeah,
 
 [00:06:17] Will:  
-and they were all there helping giving suggestions and not like sabotaging suggestions. They were saying, " Okay, here's this is this is good, but if you do this, it's going to be a little sturdier, or whatever. Here's let me help you fix the chain that's broken [unclear: and then we're going to do this and then we're] or whatever it happened to be." And it was because they all wanted to have the best possible fight. When they get into the arena, they want everybody at 100%.
+And they were all there helping giving suggestions and not like sabotaging suggestions. They were saying, " Okay, here's this is this is good, but if you do this, it's going to be a little sturdier, or whatever. Here's let me help you fix the chain that's broken [unclear: and then we're going to do this and then we're] or whatever it happened to be." And it was because they all wanted to have the best possible fight. When they get into the arena, they want everybody at 100%.
 
 [00:07:00] Adam:  
 They and they all want to fight each other at 100%. No one wants to win because your opponent has a wire that got knocked out. And let me give you an idea, lest you think through BattleBots and you think, " Well, that can't be that difficult." It's just a couple of motors and a battery, and you bang into each other. If you want to build a robot that can withstand the BattleBots arena, any given one that you want to choose from all through the past, build a robot and then while it's running, try running over it with a car and hitting it repeatedly with a sledgehammer and see if it keeps running. [unclear: Or/And] that's the type of abuse you are going to receive.
 
 [00:07:34] Norm:  
-bare minimum.
+Bare minimum.
 
 [00:07:35] Will:  
 Drop a lawnmower on it. 
@@ -227,10 +227,10 @@ The thing you said is super key, though. Like in the 12 years since BattleBots w
 Yeah,
 
 [00:08:44] Will:  
-and the. Both the number, the capacity, and power of lipo batteries that these guys are all using now
+And the. Both the number, the capacity, and power of lipo batteries that these guys are all using now
 
 [00:09:00] Adam:  
-vastly outstrips anything that was around when I'm in my day.
+Vastly outstrips anything that was around when I'm in my day.
 
 [00:09:04] Will:  
 Oh, yeah. I mean, you guys, the amount of [unclear: our] extra armor and weapon, like space they can devote to armor and weapons, is so much bigger now. People were doing redundant, multiple redundant motor systems. 
@@ -290,7 +290,7 @@ I mean, that was their thought. It's only inch and a quarter for 8 or 10 feet or
 Yeah, you know about that. Yes. So then they also had a bunch of hazards in. This was less about the hazards,
 
 [00:10:52] Adam:  
-and that was a place where BattleBots, I thought, sort of lost the plot a little bit. Was that the hazards became so difficult to surmount? That they became the opponent, and I don't think that the arena should be the primary opponent.
+And that was a place where BattleBots, I thought, sort of lost the plot a little bit. Was that the hazards became so difficult to surmount? That they became the opponent, and I don't think that the arena should be the primary opponent.
 
 [00:11:03] Will:  
 I mean, the arena, in my eyes, the arena should exist to keep everybody honest and keep it fun, 
@@ -641,7 +641,7 @@ Type of way in which action is sped up and slowed down, so you see things like p
 Matthew Vaughn.
 
 [00:21:15] Adam:  
-mid-fight,
+Mid-fight,
 
 [00:21:15] Will:  
 The director.
@@ -665,10 +665,10 @@ There you are.
 Yeah,
 
 [00:21:33] Adam:  
-they they're. How do you talk about it? Your situational awareness as a viewer is never abandoned within the fight,
+They they're. How do you talk about it? Your situational awareness as a viewer is never abandoned within the fight,
 
 [00:21:42] Will:  
-right? And I feel like that's something that usually happens in service of making fights longer than they should be, or like any time I lose track of where I am in a fight in a movie, and I we keep picking on Michael Bay for this because it's the thing that he does in later films a lot. I just never know. I like. I feel like that's just to stretch out that scene,
+Right? And I feel like that's something that usually happens in service of making fights longer than they should be, or like any time I lose track of where I am in a fight in a movie, and I we keep picking on Michael Bay for this because it's the thing that he does in later films a lot. I just never know. I like. I feel like that's just to stretch out that scene,
 
 [00:21:42] Adam:  
 Yeah.
@@ -740,7 +740,7 @@ No, no, but I mean, I so I watched the Sean Connery ones and loved those because
 I totally agree,
 
 [00:24:16] Will:  
-but those start out really gritty, and then they get a little silly, and then they get gritty again, and then Roger Moore comes in, and Roger Moore is just silly and campy from the go. Yeah. I also had seen in like Flint when I was a or one of those Flint movies on like the Saturday afternoon movies when I was a kid. They were regular regularly shown after cartoons, and like between those, at some point I couldn't tell the difference. I remember
+But those start out really gritty, and then they get a little silly, and then they get gritty again, and then Roger Moore comes in, and Roger Moore is just silly and campy from the go. Yeah. I also had seen in like Flint when I was a or one of those Flint movies on like the Saturday afternoon movies when I was a kid. They were regular regularly shown after cartoons, and like between those, at some point I couldn't tell the difference. I remember
 
 [00:24:41] Adam:  
 That James Coburn was Flint.
@@ -806,7 +806,7 @@ That is very intense.
 That is something that in this type of movie,
 
 [00:26:03] Norm:  
-tons of people die in the world.
+Tons of people die in the world.
 
 [00:26:04] Will:  
 Oh yeah.

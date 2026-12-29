@@ -134,7 +134,7 @@ I’m not actually sure what the original story was and how much Chris Nolan bro
 Okay.
 
 [00:02:02] Norm:  
-and he wanted to make it a letter to his daughter, as it becomes very clear.
+And he wanted to make it a letter to his daughter, as it becomes very clear.
 
 [00:02:13] Will:  
 It's a dad movie.
@@ -428,7 +428,7 @@ So back to the beginning, the blight. I think the portrayal of Earth, the desola
 I thought it was. I agree. I thought it was beautiful. I thought the actress that plays Matthew McConaughey's daughter was amazing.
 
 [00:09:36] Will:  
-she was so good,
+She was so good,
 
 [00:09:37] Adam:  
 Transcendent. I thought she was incredible.
@@ -437,7 +437,7 @@ Transcendent. I thought she was incredible.
 John Lithgow. John Lithgow.
 
 [00:09:40] Will:  
-both actresses actually played his daughter. What's that? Both actresses, Jessica Chastain was wonderful too.
+Both actresses actually played his daughter. What's that? Both actresses, Jessica Chastain was wonderful too.
 
 [00:09:44] Adam:  
 Jessica Chastain. Well, Jessica Chastain is a
@@ -446,10 +446,10 @@ Jessica Chastain. Well, Jessica Chastain is a
 She plays older daughter,
 
 [00:09:47] Adam:  
-genius,
+Genius,
 
 [00:09:47] Will:  
-younger daughter, older daughter. Yeah,
+Younger daughter, older daughter. Yeah,
 
 [00:09:49] Adam:  
 the cast of this movie is full stop incredible, incredible. It's the one time in years that I haven't loved Matthew McConaughey. I felt like, and I couldn't tell if that was from his dialogue, from the written dialogue, or the way he was delivering it. I love that guy. I really, he has not been able to do any wrong in the last few years. And I thought Dallas Buyers Club, which if you haven't seen, really, it is like one of the best movies I've seen in five years. No, no, and I know I'm given to hyperbole, but but
@@ -479,7 +479,7 @@ It's the him driving in a pickup truck. Yeah,
 And then so,
 
 [00:10:52] Norm:  
-but I think it's a dialogue. Because the moments that he are most touching are when he doesn't talk, when he pulls the covers to see that his daughter isn't there.
+But I think it's a dialogue. Because the moments that he are most touching are when he doesn't talk, when he pulls the covers to see that his daughter isn't there.
 
 [00:10:59] Adam:  
 When he when he's driving away from his daughter. I mean, it was. There's a lot of the plot, beats that are apparent in the trailer, and they're just as moving in the film as they would be in the trailer. And, frankly, at the very end of the film, when he sees his daughter, and big spoiler alert, she's like 95, and he's still
@@ -689,16 +689,16 @@ Yes. Yes. And I wanted when he was in black hole, I felt that there was a moment
 He told his daughter he was going to come back.
 
 [00:17:05] Norm:  
-himself. Where I wish it was in his head, like he saves his daughter
+Himself. Where I wish it was in his head, like he saves his daughter
 
 [00:17:09] Adam:  
 Right.
 
 [00:17:09] Norm:  
-by sending the information out, but maybe it's in his head that he's he believes that then he connects the dots
+By sending the information out, but maybe it's in his head that he's he believes that then he connects the dots
 
 [00:17:16] Will:  
-and then he can die in peace.
+And then he can die in peace.
 
 [00:17:17] Norm:  
 And it's not the fucking Ouija movie. It's a Ouija board. The movie is a Ouija board.
@@ -1013,7 +1013,7 @@ Yeah.
 Like at the end of the day, that was a movie
 
 [00:23:51] Norm:  
-about two guys and their dau- two daughters.
+About two guys and their dau- two daughters.
 
 [00:23:54] Will:  
 Okay, fair enough.
@@ -1025,13 +1025,13 @@ Michael Caine and Anne Hathaway; those parallels are very important to the movie
 I’m looking forward to hearing that. One was
 
 [00:24:04] Norm:  
-sending the daughter away and sacrificing himself,
+Sending the daughter away and sacrificing himself,
 
 [00:24:06] Adam:  
 Yeah.
 
 [00:24:06] Norm:  
-and one was sending sacrificing himself and sending his daughter, leaving his daughter on Earth.
+And one was sending sacrificing himself and sending his daughter, leaving his daughter on Earth.
 
 [00:24:10] Adam:  
 The three different iterations of rage, rage against the dying of the light.
@@ -1046,7 +1046,7 @@ Oh, good.
 I just remember it from
 
 [00:24:21] Norm:  
-didn't
+Didn't
 
 [00:24:21] Adam:  
 Four Weddings and a Funeral.

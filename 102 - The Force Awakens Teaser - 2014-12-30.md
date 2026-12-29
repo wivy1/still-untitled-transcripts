@@ -719,7 +719,7 @@ Yep, the shuttles.
 They did.
 
 [00:16:49] Frank:  
-in the shuttles, so so they could film it because there's a lot of things that you get in filming it and lighting it in real life that you don't get out of the CG. So. I wouldn't be shocked if we saw a lot more practical than we think we're going to.
+In the shuttles, so so they could film it because there's a lot of things that you get in filming it and lighting it in real life that you don't get out of the CG. So. I wouldn't be shocked if we saw a lot more practical than we think we're going to.
 
 [00:17:01] Norm:  
 If there was a slow-moving vehicle like a Death Star, then I absolutely believe that's a practical prop. But when we talk about fast-moving, yeah, maybe that's now. As someone who worked on in the art department for a Star Wars movie before, what did you think of the art design for the vehicles, the helmets, the guns, the uniforms?
@@ -815,7 +815,7 @@ UPS is delivering 35 million packages today, which is their biggest package, big
 35 billion
 
 [00:20:14] Will:  
-million million million in one day.
+Million million million in one day.
 
 [00:20:16] Adam:  
 Remember, UPS spells oops.
@@ -1022,7 +1022,7 @@ And then millions of people around the galaxy start here is little baby jedis.
 Here is what I find fascinating, and I just want to point this out to the folks who are out on the web. Arguing in boards about what the various clips of the trailer means, we have clearly here four completely different ideas about what those shots mean and where they fit. And guess what? It doesn't matter one bit what we think or what we imagine because we have no freaking idea. Yeah, I will say Frank and I are both party to certain pieces of information which we can't reveal because we know some folks. You know,
 
 [00:26:25] Frank:  
-we have friends.
+We have friends.
 
 [00:26:26] Adam:  
 We have friends, and we don't want to betray their confidence.

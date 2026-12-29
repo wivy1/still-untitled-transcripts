@@ -419,7 +419,7 @@ That's as deep as they go.
 Deep as they'll go. Threatening letters because it's not worth the legal time. Yeah. To pursue, but as a kid, you get the one free magazine, and then you got to cancel, or else they'll send you. And
 
 [00:07:54] Will:  
-you have to spend $0.20 on that stamp.
+You have to spend $0.20 on that stamp.
 
 [00:07:56] Norm:  
 And then you get the letters, and I wouldn't even throw them at home. I go to hide them in my pocket, and at family and go when going out to dinner, find a trash can in the middle of nowhere outside the restaurant and throw away there, so it wouldn't be in the trash at home because I didn't want my parents to know.
@@ -431,13 +431,13 @@ Wow. Yeah, you were. Wow, and they could have rescued
 you. I just didn't steal magazines; I paid for them. It's much easier. You like a subscription to this magazine? The
 
 [00:08:22] Norm:  
-way they get you, I don't know if they still do this now, but you get the like the first issue comes with some awesome model or some awesome trinket.
+Way they get you, I don't know if they still do this now, but you get the like the first issue comes with some awesome model or some awesome trinket.
 
 [00:08:28] Adam:  
 Yeah, I got a model T Ford,
 
 [00:08:30] Norm:  
-right? And you get, and I got a space a F-14 fighter jet. I remember a small one in fifth grade, and it's like the best thing ever. But you don't want,
+Right? And you get, and I got a space a F-14 fighter jet. I remember a small one in fifth grade, and it's like the best thing ever. But you don't want,
 
 [00:08:38] Adam:  
 but then you need to send them a registered letter to cancel the subscription. That's the whole thing, making it hard to get out of something. It's just, it's one of the. I think it's right. I think if they did an update of Dante's Inferno, there would be a special place in hell for the
@@ -506,7 +506,7 @@ Right. So the same conversation happened in both cases.
 So speaking of squeezing money out of children,
 
 [00:09:53] Adam:  
-it's time to talk about Christmas.
+It's time to talk about Christmas.
 
 [00:09:55] Will:  
 It's Christmas, guys, and
@@ -701,7 +701,7 @@ Registry. The Subtle Registry. The Subliminal Registry.
 It's
 
 [00:12:34] Norm:  
-life hacking mental Jedi Registry.
+Life hacking mental Jedi Registry.
 
 [00:12:37] Will:  
 So the problem with the Subtle Registry, though, is that you are relying on the people around you to be astute and pay attention.
@@ -848,7 +848,7 @@ Oh wow!
 There's a YouTube video that Warner Brothers posted. No, no, well, it looks as the best it's ever going to look. Yes. There's a YouTube video where you can see the like left right of the film transfer versus the TV transfer, and it's
 
 [00:15:40] Adam:  
-stunning. Night and day. Yeah. Chalk and cheese, as they say in the UK.
+Stunning. Night and day. Yeah. Chalk and cheese, as they say in the UK.
 
 [00:15:43] Will:  
 Pee-wee's Playhouse. There's a similar re-release of that, and it's only $99. I think that's on my list. Because that's too much to impulse buy.
@@ -872,7 +872,7 @@ Yeah, music gift.
 It's the kind of gift that you'll buy and you immediately will regret. But oh, I guess you can plug headphones in. Yeah,
 
 [00:16:33] Adam:  
-yeah. But God, as far as
+Yeah. But God, as far as
 
 [00:16:36] Will:  
 I don't know, my wife and I usually buy experiences for each other. Like we give small gifts, but then we'll like if we want to do something big, then we'll go on a trip someplace or we'll you know do something silly.
@@ -986,10 +986,10 @@ Yeah, I think so.
 The old ones were cheaper.
 
 [00:19:11] Adam:  
-and one of the MacBook Airs just wouldn't sign on to the web. Sometimes they come out of the box with a proclivity, and this one. The other one was like, " Bink, I'm online. Everything is here." And the other one was like, " I have no idea who I am or what you are." And like, an hour, and I'm I'm getting madder and madder because my son is getting upset. And meanwhile, the whole family knows that there's a car in the garage for me,
+And one of the MacBook Airs just wouldn't sign on to the web. Sometimes they come out of the box with a proclivity, and this one. The other one was like, " Bink, I'm online. Everything is here." And the other one was like, " I have no idea who I am or what you are." And like, an hour, and I'm I'm getting madder and madder because my son is getting upset. And meanwhile, the whole family knows that there's a car in the garage for me,
 
 [00:19:41] Will:  
-except for you,
+Except for you,
 
 [00:19:41] Adam:  
 Except for me. And look, basically, I came really close to getting angry enough to be really like shitty about Christmas, but I didn't. I kept it together. I called a friend who was tech support at Apple, and he walked me through a couple of solutions, and one of them finally worked. And I was like, " Okay, it works." And then Julia's like, " Can you go downstairs and get the lasagna pan?" And I go down to get the lasagna pan out of the garage.
@@ -1016,13 +1016,13 @@ Worked out for you.
 Oh, totally, totally. So I'm very glad I was able to keep my cool because that is this kind of thing that can unhinge you as a dad,
 
 [00:20:31] Will:  
-right? The things that should be working that are not working is the thing that is the, the - I don't go unhinged very often, but that will do it almost every time. Like Gina, Gina will come into the office. She'll hear me banging around on something. She's like, " Something broken?" I'll be like, " Yeah, just leave me alone." And she just, " I'll see you in a few hours."
+Right? The things that should be working that are not working is the thing that is the, the - I don't go unhinged very often, but that will do it almost every time. Like Gina, Gina will come into the office. She'll hear me banging around on something. She's like, " Something broken?" I'll be like, " Yeah, just leave me alone." And she just, " I'll see you in a few hours."
 
 [00:20:31] Adam:  
 Yeah,
 
 [00:20:31] Will:  
-trying to print something. Right, fucking printers. Christmas. So, so for us this year, Christmas, my daughter turns two in January. So this is oh, this is the Christmas.
+Trying to print something. Right, fucking printers. Christmas. So, so for us this year, Christmas, my daughter turns two in January. So this is oh, this is the Christmas.
 
 [00:20:58] Adam:  
 Yes, right.
@@ -1217,7 +1217,7 @@ Wraps up all 10 strings of Christmas lights, which are all connected in series. 
 I'll have to tell my wife; she's in charge of our lights,
 
 [00:25:45] Adam:  
-dude.
+Dude.
 
 [00:25:46] Norm:  
 Is it just a what type of cardboard tube?
@@ -1262,7 +1262,7 @@ Um, yeah, we don't have distinct Christmas plans yet. At as of this, we tend to 
 Last year you guys were in New York, I think,
 
 [00:26:27] Adam:  
-right? And the boys are not with us this Christmas. They were with us last Christmas in New York. Yeah, they're not with us this Christmas. They're with their they're with relatives in another state. So we will be by ourselves. And sometimes we just like go to a hotel and have a little quiet Christmas in San Francisco, like a little time out of time.
+Right? And the boys are not with us this Christmas. They were with us last Christmas in New York. Yeah, they're not with us this Christmas. They're with their they're with relatives in another state. So we will be by ourselves. And sometimes we just like go to a hotel and have a little quiet Christmas in San Francisco, like a little time out of time.
 
 [00:26:48] Will:  
 That's nice.
@@ -1316,7 +1316,7 @@ You guys, you're staying in town.
 I'm probably staying in town. We haven't decided yet for sure. We're we're we might punt at the last minute and go to the East Coast. But do you
 
 [00:27:53] Adam:  
-do you ever go to the movies on Christmas?
+Do you ever go to the movies on Christmas?
 
 [00:27:55] Will:  
 I used to. No, I took my sister. I took my sister when we were in Tennessee one year to see the Two Towers on Christmas Day.
@@ -1454,7 +1454,7 @@ I don't think you should cut this part out. I think this. You think we should
 Leave this discussion? Okay, yeah,
 
 [00:29:51] Norm:  
-okay. Yeah, I don't watch movies on Christmas. I never, never had that.
+Okay. Yeah, I don't watch movies on Christmas. I never, never had that.
 
 [00:29:55] Will:  
 Are you guys diehard? Do you watch Die Hard around Christmas?
@@ -1481,7 +1481,7 @@ Okay.
 Not when I'm there because that's weird. But
 
 [00:30:14] Will:  
-what are you doing, Mom? I'm just watching MythBusters, Mom.
+What are you doing, Mom? I'm just watching MythBusters, Mom.
 
 [00:30:19] Adam:  
 But when I met, I have met more than a few people who told me that it's a Christmas tradition to have MythBusters in the background through the entire Christmas day.

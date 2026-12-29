@@ -62,7 +62,7 @@ But there's other stuff that you're kind of an adventurer, and I say kind of, bu
 Yeah, yeah. Actually, I mean, the last one was this volcano thing, which is one of my favorites.
 
 [00:01:10] Adam:  
-has been blowing up.
+Has been blowing up.
 
 [00:01:11] Eric Cheng:  
 Has been blowing up. Yeah, I am getting calls from. Actually, my mother is getting calls from her friends saying they're seeing it on TV. So when that happens it's reaching the right places.
@@ -200,7 +200,7 @@ Well, we flew, so we could drive. Actually, first we could only get two about tw
 Crazy.
 
 [00:05:18] Eric Cheng:  
-way up in there. So. But I just couldn't quite get there, and I was a little bummed. I thought, well, it's good footage, but it's not what we could get,
+Way up in there. So. But I just couldn't quite get there, and I was a little bummed. I thought, well, it's good footage, but it's not what we could get,
 
 [00:06:12] Norm:  
 right? Because you need the SD card, the micro SD card from you need the quadcopter to survive.
@@ -401,7 +401,7 @@ Really?
 Yeah. So that was unexpected, and it had nothing to do with range because we had half, you know the range was easy by that point, and so and it was consistent. So you fly over the thing, video might go out,
 
 [00:12:27] Will:  
-even like the cooled lava 20 feet in front of you, or the stuff that's still red hot and further.
+Even like the cooled lava 20 feet in front of you, or the stuff that's still red hot and further.
 
 [00:12:31] Eric Cheng:  
 No, no, the explosive lava up up front, the steam steam coming off of it.
@@ -650,7 +650,7 @@ Oh my god!
 And actually fill up with gas. [unclear: And fill up with gas] without ever touching the ground,
 
 [00:17:56] Will:  
-and that's how Tom Sachs's car exploded.
+And that's how Tom Sachs's car exploded.
 
 [00:17:58] Adam:  
 No, no, it wasn't Tom. It was friends of his.

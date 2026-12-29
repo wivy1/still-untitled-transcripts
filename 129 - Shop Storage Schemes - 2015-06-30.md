@@ -98,7 +98,7 @@ And he's an idea collector. He loves diving into some bit of esoterica. I mean, 
 Oh, I can't even imagine.
 
 [00:03:39] Adam:  
-things of such depth that are absolutely astounding. Some of them that made it into seven. Some of them that turned out was research he had been doing for Seveneves, which we won't talk about yet because Norm here hasn't read it.
+Things of such depth that are absolutely astounding. Some of them that made it into seven. Some of them that turned out was research he had been doing for Seveneves, which we won't talk about yet because Norm here hasn't read it.
 
 [00:03:50] Norm:  
 Yep, I have the book. It's also an audio book on Audible.

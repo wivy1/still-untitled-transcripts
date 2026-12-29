@@ -365,7 +365,7 @@ What was the tipping point? What was the thing that? I mean, that's a pretty dir
 I liked I like monster movies. I grew up watching horror movies and sci fi movies with my dad, and I just wanted to build this stuff. And it was you know things like the making of Thriller. Like
 
 [00:08:44] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:08:45] Frank:  
 I still have the VHS tape from when I recorded it off HBO. That it's like so worn out and so staticky, but I still have that tape. And I watched a million times, and I saw Rick Baker, and all these people, and Greg Cannom, and Tony Gardner, and all these guys building these great zombies, and it just showed how they did it. And that was kind of the first time I think there's a lot of people in my generation that that was their tipping point.
@@ -707,7 +707,7 @@ J. J. Abrams, all directors who really understand the mix of those things and wh
 Yeah.
 
 [00:18:09] Adam:  
-and I love that Abrams is saying that he's doing much more practical stuff out on Star Wars.
+And I love that Abrams is saying that he's doing much more practical stuff out on Star Wars.
 
 [00:18:15] Will:  
 Did you see that? Have you seen the drone shots where people are flying over the set?
@@ -893,10 +893,10 @@ Yeah, I’ll be up here doing a couple more things.
 Yeah,
 
 [00:20:53] Will:  
-we have a lot of presented by Tested premium members featuring Frank coming up. If they're not already on the site by now, even
+We have a lot of presented by Tested premium members featuring Frank coming up. If they're not already on the site by now, even
 
 [00:20:53] Adam:  
-awesome.
+Awesome.
 
 [00:20:53] Will:  
 Thanks for watching. We'll be back next week with another edition of Still Untitled. See you guys later.

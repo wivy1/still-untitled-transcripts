@@ -227,7 +227,7 @@ The thing that Damian said that I really like is that they don't really make a d
 it's
 
 [00:06:11] Adam:  
-like it's all part of the same creative process for them, and they all participate. And it's what it feels like; it feels as important as an album, rather than a thing to help sell an album.
+Like it's all part of the same creative process for them, and they all participate. And it's what it feels like; it feels as important as an album, rather than a thing to help sell an album.
 
 [00:06:22] Will:  
 Do you think they ever just like sit down and they're talking about a song, and they're like, maybe we should just shoot this one, just lit heads on a black background, just singing?
@@ -263,7 +263,7 @@ On your phone
 Probably on your tablet yeah but
 
 [00:07:26] Adam:  
-suffice to say the Ok Go's newest video is shockingly great
+Suffice to say the Ok Go's newest video is shockingly great
 
 [00:07:29] Norm:  
 you said the Honda approached them they work with Honda's advertising agency because if you haven't seen the video they ride these scooters
@@ -419,7 +419,7 @@ Yeah, it's true and too heavy. Oh, and by the way, if you want, you could pause 
 Oh,
 
 [00:11:06] Will:  
-oh, my father crashed a Segway when we did the Pacifica Segway tour.
+Oh, my father crashed a Segway when we did the Pacifica Segway tour.
 
 [00:11:09] Adam:  
 My, I, I, when my kids were like six, we brought a Segway out to the we brought the Segway out to a park and. Both of them were run over by the Segway within 10 minutes. One ran over the other, and then I ran over that one.
@@ -491,10 +491,10 @@ Spelled both ways.
 I understand.
 
 [00:12:18] Norm:  
-rent it at amusement parks, and we were talking before the podcast. I am probably going to Disneyland in a little bit,
+Rent it at amusement parks, and we were talking before the podcast. I am probably going to Disneyland in a little bit,
 
 [00:12:23] Adam:  
-and he asked me if I go taking the kids to Disneyland, and I was like, " F that noise! Like my their grandparents could take them to Disneyland. I want no part of amusement parks. They don't make any sense to me. Standing in lines, waiting for rides that make you sick, while you eat food that makes you sick with a bunch of children who are unhappy. It's called the happiest place on earth, and I look around and nobody's happy.
+And he asked me if I go taking the kids to Disneyland, and I was like, " F that noise! Like my their grandparents could take them to Disneyland. I want no part of amusement parks. They don't make any sense to me. Standing in lines, waiting for rides that make you sick, while you eat food that makes you sick with a bunch of children who are unhappy. It's called the happiest place on earth, and I look around and nobody's happy.
 
 [00:12:45] Norm:  
 There, I think the kids are happy.
@@ -533,10 +533,10 @@ Nostalgia.
 If you want to hold on to this, yeah.
 
 [00:13:08] Norm:  
-for you,
+For you,
 
 [00:13:09] Adam:  
-so Norm's already had his childhood.
+So Norm's already had his childhood.
 
 [00:13:10] Norm:  
 Yes,
@@ -545,7 +545,7 @@ Yes,
 Well, I mean, we know his childhood. Norm's inner child is a
 
 [00:13:14] Norm:  
-that’s why I got to go back to the Disneyland.
+That’s why I got to go back to the Disneyland.
 
 [00:13:15] Will:  
 Tiny shell of a man.
@@ -725,7 +725,7 @@ It's yeah,
 Yeah, the haunted mansion
 
 [00:17:20] Will:  
-about the haunted mansion. Yeah, it's funny because the haunted mansion is one of those things that I didn't appreciate as a kid at all. Like we went through the haunted mansion, despite my parents' misgivings that it was going to give everybody involved nightmares. And when I went back and saw that as like a 24, 25 year old, I was like, " This is an incredible thing, considering that was built in like 1962."
+About the haunted mansion. Yeah, it's funny because the haunted mansion is one of those things that I didn't appreciate as a kid at all. Like we went through the haunted mansion, despite my parents' misgivings that it was going to give everybody involved nightmares. And when I went back and saw that as like a 24, 25 year old, I was like, " This is an incredible thing, considering that was built in like 1962."
 
 [00:17:20] Adam:  
 Yeah,
@@ -959,7 +959,7 @@ So I remember seeing the Jaws costume at Tundi's record shop over on Beekman Ave
 Of course,
 
 [00:22:24] Adam:  
-it didn't take much. So my kids these days with their dads making. Full foam stormtrooper costumes - they're spoiled.
+It didn't take much. So my kids these days with their dads making. Full foam stormtrooper costumes - they're spoiled.
 
 [00:22:31] Norm:  
 Getting Adam Savage to make a duck costume
@@ -986,7 +986,7 @@ My parents' secret history. I'm not ever going to ask about that one. It was the
 Yeah,
 
 [00:22:43] Will:  
-exactly. They went to costume parties, so they always had like they had hope. They had well, they had his and hers hobo costumes. They, we. My dad was an auctioneer, so they had. What?
+Exactly. They went to costume parties, so they always had like they had hope. They had well, they had his and hers hobo costumes. They, we. My dad was an auctioneer, so they had. What?
 
 [00:23:29] Adam:  
 Sorry, okay.
@@ -1280,10 +1280,10 @@ I had Ninja Turtles. I had Ghostbusters. My dad painted a mustache on me. I'm no
 Were you? Were you Ghostbusters? Yeah,
 
 [00:30:19] Norm:  
-exactly. Yeah, I remember that distinctly. Why are you doing this? Oh, but we
+Exactly. Yeah, I remember that distinctly. Why are you doing this? Oh, but we
 
 [00:30:25] Will:  
-make you're a man now, son.
+Make you're a man now, son.
 
 [00:30:26] Adam:  
 My son is taking my Ghostbusters costume to school on Friday.

@@ -299,7 +299,7 @@ Relax.
 Picked you up and just like
 
 [00:09:06] Will:  
-so. So 10 minutes later, somebody comes back with tweezers. He's like, I was like, I'll just go in the bathroom. He's like, no, you can't do that yourself.
+So. So 10 minutes later, somebody comes back with tweezers. He's like, I was like, I'll just go in the bathroom. He's like, no, you can't do that yourself.
 
 [00:09:13] Adam:  
 Turn my volume down just a little bit.
@@ -368,7 +368,7 @@ Before a show, and we're like, " Hey, what should we talk about today?" And you 
 Exactly, and I got tons of feedback just that that stuff that the stuff that we're doing really it hits on a deep level, and people really appreciate it. And
 
 [00:11:15] Norm:  
-and some nice gifts.
+And some nice gifts.
 
 [00:11:17] Adam:  
 Oh my gosh. So this kid came up to me last night. What's his name?

@@ -71,7 +71,7 @@ He's used to it,
 But he is one of my favorite actors. Actually,
 
 [00:01:48] Will:  
-really,
+Really,
 
 [00:01:49] Adam:  
 I just watched Children of Men again.
@@ -89,7 +89,7 @@ He's the one who betrays them,
 And
 
 [00:01:56] Will:  
-really,
+Really,
 
 [00:01:56] Adam:  
 First of all, Children of Men. If you haven't seen it, it's Cuarón who did.
@@ -380,7 +380,7 @@ No,
 No,
 
 [00:12:41] Will:  
-they can be whatever.
+They can be whatever.
 
 [00:12:42] Adam:  
 They can be on wheels, on tanks, on treads. They can be mice. They can be multiple swarm bots.
@@ -401,7 +401,7 @@ Oh, really?
 To the Fukushima,
 
 [00:12:58] Will:  
-like literally the one of the challenges we wanted to set up a Fukushima like situation because there was
+Like literally the one of the challenges we wanted to set up a Fukushima like situation because there was
 
 [00:13:03] Adam:  
 shoot. Okay, that's awesome. I didn't know.
@@ -719,7 +719,7 @@ It's one of our most viewed videos.
 Roboticists. It is
 
 [00:24:49] Norm:  
-even like that, and the researchers they had seen. Oh, really? They had been aware of. Oh yeah, the spider video.
+Even like that, and the researchers they had seen. Oh, really? They had been aware of. Oh yeah, the spider video.
 
 [00:24:55] Adam:  
 So, um, right after I the Robugtix folks reached out to me and said, " Oh, we're going to ship your spider in the next week," and at the moment they had emailed me. There was an article that was making the rounds about an open source prosthetic hand. They were showing it doing its various things.

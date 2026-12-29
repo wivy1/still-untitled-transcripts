@@ -242,7 +242,7 @@ Turn off, taking all the green space away.
 Well as far as talking to talking about consequences, I was talking with the kids this morning. We were going over some tax stuff. So every now and then, Juliet hands me some forms, some breakdowns from our tax records, and says, " Can you look over these and tell me if they are all corporate expenses? Let's just make sure." So going through the granularity and thing two says, " Why do you have to?" Is it really bad to spend money from your corporate card on non-corporate stuff? And so we start to explain the tax system, and then we start to explain also why you need to keep track of that stuff. Like keeping track is the lifeblood of not getting behind financially. Yeah. And then we start telling them, man, like you'll get a bank account, and they'll just start sending you credit cards in the mail that say, " Sign this," and immediately you have $3,000, which you don't have to pay off for a long time,
 
 [00:05:24] Will:  
-forever. Forever. If you pay the minimum payment, yeah.
+Forever. Forever. If you pay the minimum payment, yeah.
 
 [00:05:26] Adam:  
 And the my mom, who's been in town this week, had brought up that the British one of the British expressions for a credit card is the never never.
@@ -326,7 +326,7 @@ Yeah.
 Right. I mean, like I was explaining
 
 [00:06:52] Norm:  
-accounting, personal accounting, and writing down. Here's things kids don't realize.
+Accounting, personal accounting, and writing down. Here's things kids don't realize.
 
 [00:06:56] Adam:  
 Kids don't understand predatory lending. They don't understand that your credit card will move your payment date in order to throw you off balance and make you accidentally pay late. They don't know that your credit card company, that your bank will prioritize the checks it pays off in order to maximize the number of overdrafted checks to charge you overdraft fees for every single one. Do you know about that one?
@@ -395,10 +395,10 @@ I had to go to consumer credit counselors.
 Well, but I mean, it's one of those things that they don't. No one ever explains, unless your parents do it, unless you happen to be lucky enough that they read the book that somebody hands you,
 
 [00:09:07] Adam:  
-yeah,
+Yeah,
 
 [00:09:07] Will:  
-like that uncle gives you when you turn 15.
+Like that uncle gives you when you turn 15.
 
 [00:09:10] Adam:  
 I actually read it.
@@ -647,10 +647,10 @@ But now how it affects you directly.
 You really need to know that. Yeah, you know, my son the other day we were driving and he was he's very car oriented. Thing two is
 
 [00:16:26] Will:  
-well, he's 16 years old,
+Well, he's 16 years old,
 
 [00:16:28] Adam:  
-but I mean he really like he gets a Car and Driver and he knows all the specs of all the cars. And so we're driving, we're talking about the car, and he's like, " Yeah, you get a lot of value for your money for that car, big expensive car." And I was like, " I would I would be careful about saying things like that. You kind of sound like a little rich kid." He was like, " Oh my god, I'm so sorry. I don't want I get that. Thank you for telling me." Which is awesome.
+But I mean he really like he gets a Car and Driver and he knows all the specs of all the cars. And so we're driving, we're talking about the car, and he's like, " Yeah, you get a lot of value for your money for that car, big expensive car." And I was like, " I would I would be careful about saying things like that. You kind of sound like a little rich kid." He was like, " Oh my god, I'm so sorry. I don't want I get that. Thank you for telling me." Which is awesome.
 
 [00:16:49] Will:  
 That's good. Yeah, that's the right answer.
@@ -779,7 +779,7 @@ So, what ended up being your first car?
 I drove the family's old brown Ford unlabeled station wagon. generic
 
 [00:19:32] Adam:  
-family station wagons always brown?
+Family station wagons always brown?
 
 [00:19:35] Will:  
 They don't like brown cars anymore.

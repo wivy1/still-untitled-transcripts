@@ -263,10 +263,10 @@ Yeah, how can you find the forum post where somebody who didn't know better copy
 Forum post is one of the sea changes my son Thing Two had when he was trying to find so he was like I can't make this piece of electronics work and I said okay what you're going to do is you're going to search how do I make the pause button stop doing the wrong thing and then add the word forum
 
 [00:09:33] Will:  
-yeah the game I like to play is what would my dad ask right like how do I phrase the question the way my dad would type it in the computer my thing doesn't work right and it's an Apple
+Yeah the game I like to play is what would my dad ask right like how do I phrase the question the way my dad would type it in the computer my thing doesn't work right and it's an Apple
 
 [00:09:42] Adam:  
-it's amazing how effective that can be
+It's amazing how effective that can be
 
 [00:09:44] Will:  
 Oh it's super effective
@@ -302,7 +302,7 @@ Attack it from the side.
 Let me, yeah. Let me go from the outside in, so I start searching glass bottles, and then I start searching glass antique glass bottles. Let's do that glass bottle taxonomy. Then, after searching some random glass bottle link that I was literally based on exhaustion, I see a bottle that doesn't look exactly like the one I want, but the lip looks the same, and moreover, it's called a specific thing. So I add that word, and I realize it took me that long to learn that glass bottles are classified by the lip by the by
 
 [00:11:35] Norm:  
-really
+Really
 
 [00:11:35] Adam:  
 Where the cork and the cap go. That that is one of the primary classification indices for bottles.
@@ -512,7 +512,7 @@ Who's putting in your bathtub?
 If you go far enough, Adam,
 
 [00:19:14] Adam:  
-do you know what it's called when you poop in the shower and then push it through the checkered shower drain?
+Do you know what it's called when you poop in the shower and then push it through the checkered shower drain?
 
 [00:19:20] Will:  
 Is this an Urban Dictionary official name?

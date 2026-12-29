@@ -89,7 +89,7 @@ So there's a lot of different forums. There's a lot of different places, and I'm
 That means police helicopters,
 
 [00:03:51] Adam:  
-yep,
+Yep,
 
 [00:03:51] Will:  
 fire helicopters. Stay away from places where helicopters are congregating. Stay away from disasters on the freeway. Don't go near there.
@@ -98,7 +98,7 @@ fire helicopters. Stay away from places where helicopters are congregating. Stay
 Yeah,
 
 [00:03:51] Will:  
-if you're not helping with the problem, just don't be there.
+If you're not helping with the problem, just don't be there.
 
 [00:04:02] Adam:  
 Right. It's I I get the impulse, but now this is to tell you that. Like drone operators, sorry, UAV operators, actively extended the fire on the LA freeway by 25 minutes because planes couldn't come in.
@@ -173,7 +173,7 @@ to make sure they couldn't. I mean, while technically they could, you know, slip
 What are the drone nationals in the
 
 [00:05:56] Norm:  
-public? It was the organized event where they brought in like 120 competitors from around the world to race around a course and do freestyle. It really felt like an X Games style competition. Oh,
+Public? It was the organized event where they brought in like 120 competitors from around the world to race around a course and do freestyle. It really felt like an X Games style competition. Oh,
 
 [00:06:06] Adam:  
 Cool.
@@ -218,7 +218,7 @@ I've said this before on the Matrix when I worked on the Matrix sequels out at A
 Fon's been on the site,
 
 [00:06:36] Adam:  
-yeah. Yeah, Fon Davis started this group of enthusiasts who bought cheap foam RC planes, and we'd go into one of the empty rooms, which is this is an empty room that was 80,000 square feet. Right, this is where they used to build P-51s during World War II, and everyone would fly their planes, and the goal is fly them into each other, which is actually really difficult. It's it's less a dogfight than a coordination exercise to try and smash your planes into others.
+Yeah. Yeah, Fon Davis started this group of enthusiasts who bought cheap foam RC planes, and we'd go into one of the empty rooms, which is this is an empty room that was 80,000 square feet. Right, this is where they used to build P-51s during World War II, and everyone would fly their planes, and the goal is fly them into each other, which is actually really difficult. It's it's less a dogfight than a coordination exercise to try and smash your planes into others.
 
 [00:07:03] Will:  
 We're not built for 3D space.
@@ -272,7 +272,7 @@ She hadn't watched it.
 You mainlined what like the last three seasons of the show in two weeks or something,
 
 [00:08:33] Adam:  
-yeah, something like that. And I just prepared the interview and have it all fresh in my head. I watched it all in a very compressed space of time, and then a few months ago, my wife got back got into it. Not back into it; she got into it. She watched the pilot and she was like, " Oh, this is good." And I was like, " Yeah." So she went through season one. She went through season two. I now have a whole new appreciation for season two, which is really sort of like the relationship-building season. Season three is a little unfocused. Season four, the showdown, chess match with Gus and Walt. One of the greatest seasons of television ever.
+Yeah, something like that. And I just prepared the interview and have it all fresh in my head. I watched it all in a very compressed space of time, and then a few months ago, my wife got back got into it. Not back into it; she got into it. She watched the pilot and she was like, " Oh, this is good." And I was like, " Yeah." So she went through season one. She went through season two. I now have a whole new appreciation for season two, which is really sort of like the relationship-building season. Season three is a little unfocused. Season four, the showdown, chess match with Gus and Walt. One of the greatest seasons of television ever.
 
 [00:09:08] Norm:  
 Could end it there.
@@ -809,10 +809,10 @@ I still haven't watched it.
 Oh my god! Easily 100,000 people must die,
 
 [00:23:25] Norm:  
-and that was the answer
+And that was the answer
 
 [00:23:26] Adam:  
-during this fist fight.
+During this fist fight.
 
 [00:23:27] Norm:  
 There's a. I think that this movie clearly is a response to the this the critical response to that.
@@ -1175,7 +1175,7 @@ They did.
 You were the only good answer. I mean, first off, the traditional question is Enterprise versus the Star Destroyer or the Executor or one of the other Star Destroyers. And
 
 [00:36:01] Adam:  
-really, what people are asking is Star Trek versus Star Wars,
+Really, what people are asking is Star Trek versus Star Wars,
 
 [00:36:04] Will:  
 right? Lightsaber versus blaster,

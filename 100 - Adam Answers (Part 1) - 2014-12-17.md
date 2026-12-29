@@ -80,10 +80,10 @@ What?
 However,
 
 [00:01:24] Adam:  
-however, so when I when when my boys were really young, my my their mom and I - that's the fine way to say that - had a oh sorry,
+However, so when I when when my boys were really young, my my their mom and I - that's the fine way to say that - had a oh sorry,
 
 [00:01:24] Will:  
-you're okay.
+You're okay.
 
 [00:01:24] Adam:  
 Their mom and I had an arrangement in which because the twins are just a nightmare.
@@ -110,13 +110,13 @@ No, I what kills you with babies is the focus. It's the you can't ever relax you
 Right? Constantly challenging the world,
 
 [00:02:22] Adam:  
-yeah, and also with your love and your empathy with them, right? But so I would work at ILM. Yeah, I got hired at ILM just just around the time the boys were born, and so I'd work from probably I'd leave the house at I guess eight 7:45, be back home by six 6:15, and then I would take the boys from then until the morning.
+Yeah, and also with your love and your empathy with them, right? But so I would work at ILM. Yeah, I got hired at ILM just just around the time the boys were born, and so I'd work from probably I'd leave the house at I guess eight 7:45, be back home by six 6:15, and then I would take the boys from then until the morning.
 
 [00:02:48] Will:  
 So
 
 [00:02:48] Adam:  
-that's so then I would do all the night feedings, night changings, and stuff like that. And there were a lot of nights when they were between, I think, three months and probably 14 months old when I would just take them out for a drive and drive around San Francisco for like three or four hours, which is a like a classic dad suburbia thing.
+That's so then I would do all the night feedings, night changings, and stuff like that. And there were a lot of nights when they were between, I think, three months and probably 14 months old when I would just take them out for a drive and drive around San Francisco for like three or four hours, which is a like a classic dad suburbia thing.
 
 [00:03:07] Will:  
 It’s a Mad About You episode.
@@ -125,7 +125,7 @@ It’s a Mad About You episode.
 It is totally
 
 [00:03:09] Will:  
-literally.
+Literally.
 
 [00:03:10] Adam:  
 I would just call my friend David in New York on the headphones and just we'd shoot the breeze late at night.
@@ -134,7 +134,7 @@ I would just call my friend David in New York on the headphones and just we'd sh
 While the kids in the back.
 
 [00:03:18] Adam:  
-while the kids slept in the back. Also, they were very good sleepers in restaurants. So I would go out with my friend Michael Gray like once a week for dinner and just take them and perch them with bottles on either side.
+While the kids slept in the back. Also, they were very good sleepers in restaurants. So I would go out with my friend Michael Gray like once a week for dinner and just take them and perch them with bottles on either side.
 
 [00:03:29] Will:  
 So that's one of the best pieces of advice I got from you and multiple other people was like anything you want to do in the first anything you want to do for the next five years, make sure you do in the first six months.
@@ -164,7 +164,7 @@ That's great.
 And it makes that part of our lives civilized. Still,
 
 [00:04:06] Adam:  
-it's important. It's like when you see the house where it's like, " Don't ring the doorbell." There's a baby in here. I think, oh, you're doing it. Like I recognize everybody's situation is different, and I don't want to say I'm judging you. I'm just saying
+It's important. It's like when you see the house where it's like, " Don't ring the doorbell." There's a baby in here. I think, oh, you're doing it. Like I recognize everybody's situation is different, and I don't want to say I'm judging you. I'm just saying
 
 [00:04:16] Will:  
 You're judging them.
@@ -191,7 +191,7 @@ Yes. The dog can be literally sitting outside of her bedroom window, barking her
 Yep.
 
 [00:04:57] Will:  
-and the baby doesn't move because she's accustomed to it.
+And the baby doesn't move because she's accustomed to it.
 
 [00:05:04] Adam:  
 I'll tell you that actually, the twins thing one and thing two never woke each other up. One would be howling and the other snoring right next to them. It was amazing. Do you listen to this with just eye rolling, Norm? Or are you planning to squeeze out a punk or two later on in your life?
@@ -221,13 +221,13 @@ What's really funny is, and I might have said this on the cast before, but what'
 bloody covered with gore,
 
 [00:05:33] Adam:  
-you have this. It's exactly like Trinity learning how to fly a helicopter. You go, oh, I understand 80% of my parents.
+You have this. It's exactly like Trinity learning how to fly a helicopter. You go, oh, I understand 80% of my parents.
 
 [00:05:33] Will:  
 Yeah,
 
 [00:05:33] Adam:  
-instantly.
+Instantly.
 
 [00:05:43] Will:  
 I told. I've said it before. When my daughter was four days old, I wrote a letter to my mom and I wrote a letter to my dad, and I was like, " I am so sorry for all of the shit that I did." This was after doing the 12 mile an hour drive home from the hospital.
@@ -236,7 +236,7 @@ I told. I've said it before. When my daughter was four days old, I wrote a lette
 Right,
 
 [00:05:43] Will:  
-you know, where we're like, we need to stay on surface roads. We need to keep single lane.
+You know, where we're like, we need to stay on surface roads. We need to keep single lane.
 
 [00:06:01] Adam:  
 Could you believe it that they actually gave you the baby to take home? You're like, what, what? They're like, yeah, it's time to see you. Don't let the door hit you in the ass on the way out.
@@ -341,10 +341,10 @@ Oh, that was no. That's actually just what time it is.
 Oh yeah. Speaking of
 
 [00:07:47] Adam:  
-what time it is?
+What time it is?
 
 [00:07:47] Will:  
-children and what time it is? Oh,
+Children and what time it is? Oh,
 
 [00:07:49] Adam:  
 Okay.
@@ -455,7 +455,7 @@ Well, yes, and again, people are so often hamstrung by the " I want to build thi
 The first time
 
 [00:12:01] Adam:  
-they think that means the first time. And I remember learning to cut with a single-edged razor blade. My dad used to make fun of me. It's like, stop trying to cut through all of the mat board on the first cut. You're wasting your time. Nobody does that. It takes three cuts to cut through a full piece of cardboard like that. You just got to go gently and let the cut guide the blade. And cardboard, really, the best way to get good at building is just to start. So don't hamstring yourself thinking I don't have the wood, I don't have the springs, I don't have the machinery. Just grab some cardboard and start prototyping. Those prototypes, frankly, well, a foghorn going by the building.
+They think that means the first time. And I remember learning to cut with a single-edged razor blade. My dad used to make fun of me. It's like, stop trying to cut through all of the mat board on the first cut. You're wasting your time. Nobody does that. It takes three cuts to cut through a full piece of cardboard like that. You just got to go gently and let the cut guide the blade. And cardboard, really, the best way to get good at building is just to start. So don't hamstring yourself thinking I don't have the wood, I don't have the springs, I don't have the machinery. Just grab some cardboard and start prototyping. Those prototypes, frankly, well, a foghorn going by the building.
 
 [00:12:39] Will:  
 It's a nice motorcycle.
@@ -626,7 +626,7 @@ Yeah, a Steadicam. Steadicam, for if you don't know, is a camera stabilization p
 It's the shot of him following the little boy on the big wheel. Yeah, is the one that I always think of as the first. Like that's the first one I think of as this is the Steadicam
 
 [00:19:22] Adam:  
-following the boy in the big wheel in the Shining. Yeah, and the fact is is that was that shot was done before the Steadicam was a product. Garrett Brown was using his first prototype to shoot that.
+Following the boy in the big wheel in the Shining. Yeah, and the fact is is that was that shot was done before the Steadicam was a product. Garrett Brown was using his first prototype to shoot that.
 
 [00:19:32] Will:  
 He shot that.
@@ -698,7 +698,7 @@ Yeah.
 So. Nobody's doing that yet, that I know of. But somebody could do a Kickstarter project with laser cut,
 
 [00:21:11] Will:  
-see y'all later.
+See y'all later.
 
 [00:21:13] Adam:  
 Laser cut wood on skateboard wheels, and all of a sudden you could do, frankly, 95% of the image quality that John Dykstra was getting with his first motion control platform in 1976. Now with you know a few hundred dollars worth of hardware.

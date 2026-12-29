@@ -332,7 +332,7 @@ It's not gratuitous.
 No,
 
 [00:09:19] Adam:  
-it is not gratuitous and without being spoiler, I will tell you: if you watch the trailers and you see the waifish females and you worry that, like a lot of action movies, you are going to have to witness their abuse in order to witness some redemption, you do not. And that might be at the top of the list of my favorite things about this goddamn movie is that they don't subject you to having to watch women be abused for fuck's sake.
+It is not gratuitous and without being spoiler, I will tell you: if you watch the trailers and you see the waifish females and you worry that, like a lot of action movies, you are going to have to witness their abuse in order to witness some redemption, you do not. And that might be at the top of the list of my favorite things about this goddamn movie is that they don't subject you to having to watch women be abused for fuck's sake.
 
 [00:09:47] Will:  
 There's no torture porn.
@@ -578,13 +578,13 @@ Survival.
 Yes,
 
 [00:15:16] Norm:  
-and then it's a car chase. Car chase, punk car chase, and to be fair, that first 10 minutes where he gets branded, and you get to find out that that citadel that they're all in with the war boys. The lens is on him.
+And then it's a car chase. Car chase, punk car chase, and to be fair, that first 10 minutes where he gets branded, and you get to find out that that citadel that they're all in with the war boys. The lens is on him.
 
 [00:15:30] Adam:  
 Yeah,
 
 [00:15:30] Norm:  
-you don't get Furiosa until the war part, until her caravan.
+You don't get Furiosa until the war part, until her caravan.
 
 [00:15:34] Adam:  
 Imperator Furiosa is the name of Charlize Theron's character.
@@ -638,7 +638,7 @@ Yeah.
 And she makes the call, and she you know she makes a decision to go off road, and then She's like, oh, I'm gonna go to the gas town, and she's like, oh -
 
 [00:16:24] Will:  
-well, and then everybody with her follows her unconditionally because that's the way it works.
+Well, and then everybody with her follows her unconditionally because that's the way it works.
 
 [00:16:27] Norm:  
 Yeah, yeah. So she already has you know she's not a slave in the traditional sense in that world. Like she has stature and standing, and they follow her. But then becomes a big change.
@@ -785,7 +785,7 @@ It was the things I read. it said a bunch of different times, so it was at least
 It was at least two weeks with the women within the harem of Immortan Joe to talk to them about. About how they would be responding to the trauma of their captivity, and Eve Ensler famously wrote the vagina monologues. And
 
 [00:21:51] Will:  
-but she also did research in African countries where people are ritually raped and stuff like that. And. And that was the specific brunt of that. That seemed like the reason she was there.
+But she also did research in African countries where people are ritually raped and stuff like that. And. And that was the specific brunt of that. That seemed like the reason she was there.
 
 [00:22:07] Adam:  
 And that is a terrific step in the right direction for a major director of an expensive, big blockbuster tentpole film to bring in a renowned feminist to talk to the cast about putting real depth into this story rather than the surface depth of oh I watched her get raped in Act One, therefore in Act Three I get to watch her kill the guy.
@@ -899,13 +899,13 @@ It’s his name on the movie or whatever. He’s the lens, right? And it takes a
 You're totally right. It feels very earned, especially when she shows him the special key sequence to run the. Car, so I think,
 
 [00:24:39] Will:  
-but that was a pragmatic choice too. She couldn't do the driving then. Right, he had to. He had to be able to drive, so she had no choice whether she trusted him or not. She had to tell him how to start the car, or else the cargo was going to die.
+But that was a pragmatic choice too. She couldn't do the driving then. Right, he had to. He had to be able to drive, so she had no choice whether she trusted him or not. She had to tell him how to start the car, or else the cargo was going to die.
 
 [00:24:49] Norm:  
 The earning part is when he goes off that one scene where you don't see it off camera when he kills the bullet guy, and it's not a you know now I trust you because you can kill people. It's because you're also surviving,
 
 [00:25:00] Adam:  
-right? Yeah. So when you ask about, let's say, feminists who feel like this film does not go far enough, a friend of mine is a philosophy professor and asked me if I'd seen Ex Machina, which I have not. Yet.
+Right? Yeah. So when you ask about, let's say, feminists who feel like this film does not go far enough, a friend of mine is a philosophy professor and asked me if I'd seen Ex Machina, which I have not. Yet.
 
 [00:25:12] Norm:  
 Oh, yeah, that's what I want to talk about exactly as a comparison.
@@ -995,7 +995,7 @@ Her complexity was both boring and inexplicable at times.
 You know, the very character of a warrior princess itself is a trope. You know that,
 
 [00:26:59] Will:  
-but she's trained by Thanos. She should be a an ultimate badass in the universe, right?
+But she's trained by Thanos. She should be a an ultimate badass in the universe, right?
 
 [00:27:03] Adam:  
 Right, right. She gives away her plan the moment she's in prison to people she met 15 minutes ago.
@@ -1094,10 +1094,10 @@ No, no, no, no, no. I don't think so either. But maybe he finds a nice little bi
 The John Wicketh version of Max,
 
 [00:29:41] Will:  
-old retired, two weeks from retirement. I
+Old retired, two weeks from retirement. I
 
 [00:29:45] Adam:  
-think we're unanimous, though, in go see.
+Think we're unanimous, though, in go see.
 
 [00:29:48] Will:  
 Please

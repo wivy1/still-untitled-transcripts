@@ -485,7 +485,7 @@ While what you're saying makes sense, I think that the I personally feel like co
 Agree,
 
 [00:17:57] Adam:  
-and I think that all bets are off when you're considering the investment of college. Like, yes, there may be some difficulties in matriculating socially. At the same time, there's a lot of people taking four or five years to finish their college degree because they have to work full time, and transferring between schools where some of your credits don't transfer. My wife started at state and then went to two other colleges to get her first bachelor's degree.
+And I think that all bets are off when you're considering the investment of college. Like, yes, there may be some difficulties in matriculating socially. At the same time, there's a lot of people taking four or five years to finish their college degree because they have to work full time, and transferring between schools where some of your credits don't transfer. My wife started at state and then went to two other colleges to get her first bachelor's degree.
 
 [00:18:22] Will:  
 Well, and I mean, our friend, we have a couple of friends who've done realized something that I didn't realize until it was too late for me, which is, I mean, I didn't, I I walked out of college with no debt, which was an accomplishment of the time, and it's basically impossible now.
@@ -644,7 +644,7 @@ Oh, how often do I wreck my glasses? I don't think I've wrecked them very much a
 I would consider that
 
 [00:25:38] Adam:  
-but that that happened on a Shark Week shoot with John Landis back in 2004, and then they had to repair them so that you couldn't see the break. It was very fun.
+But that that happened on a Shark Week shoot with John Landis back in 2004, and then they had to repair them so that you couldn't see the break. It was very fun.
 
 [00:25:49] Will:  
 Did you do a drill and put a pin?
@@ -692,7 +692,7 @@ Don't ever put anything. So currently, I'm actually down to I normally usually h
 Oh no,
 
 [00:26:36] Adam:  
-and I have a pair of progressives in this prescription, and it's time to go get my sun. Actually, what I usually destroy are my sunglasses. Those are the glasses that really get abused, and whenever I buy a pair, I usually buy two. Pairs of sunglasses. I recognize that that's a first world solution.
+And I have a pair of progressives in this prescription, and it's time to go get my sun. Actually, what I usually destroy are my sunglasses. Those are the glasses that really get abused, and whenever I buy a pair, I usually buy two. Pairs of sunglasses. I recognize that that's a first world solution.
 
 [00:27:05] Will:  
 Do you do prescription sunglasses?
@@ -869,7 +869,7 @@ Yeah, and they and they were like, hey, they talked to us, and then then I think
 the victim from the movie Jade,
 
 [00:30:21] Will:  
-right? So you were sitting directly to his left, so every time I had to look at you, there was a dong right over your right shoulder.
+Right? So you were sitting directly to his left, so every time I had to look at you, there was a dong right over your right shoulder.
 
 [00:30:30] Adam:  
 Oh yeah, so that was. There's a terrible movie called Jade with David Caruso and Linda Fiorentino.
@@ -1109,13 +1109,13 @@ Oh my god! Right, because they would line up and just shoot at each other.
 Yeah,
 
 [00:38:34] Adam:  
-and then spend time reloading, and then shoot each other. At the end of a battle like that, I am really positive that 99% of the people who engage in the battle who are still alive, their thought isn't, " Hey, we won the battle," or " Darn, we lost the battle." It's yes, I have both of my limbs, I have both of my arms left,
+And then spend time reloading, and then shoot each other. At the end of a battle like that, I am really positive that 99% of the people who engage in the battle who are still alive, their thought isn't, " Hey, we won the battle," or " Darn, we lost the battle." It's yes, I have both of my limbs, I have both of my arms left,
 
 [00:38:34] Will:  
 Yay.
 
 [00:38:56] Adam:  
-my head still attached. I am not going to die slowly over the next three weeks from gut sepsis,
+My head still attached. I am not going to die slowly over the next three weeks from gut sepsis,
 
 [00:39:01] Will:  
 gangrene.

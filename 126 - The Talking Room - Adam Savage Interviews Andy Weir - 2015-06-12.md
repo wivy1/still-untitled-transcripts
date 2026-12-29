@@ -428,7 +428,7 @@ For free.
 Yep. So I tried for a long time to give this thing away. So just going back in time a little bit further, when I was in my, so I've always wanted to be a writer. That's always been my dream since I was a kid. Everything. My dad had well, see this collection of books you have. My dad had a probably about like two of these shelves high bookshelf, two wide. Sorry, bookshelf packed with 1950s sci fi paperbacks. Well, '50s, '60s, '70s, and '80s. It was the '80s, so nothing beyond that. And I would just you know pull one out. I'd read it. When I was done with it, I'd pull another one out. And so I grew up loving classic like sci fi. My favorite authors are Clarke, Asimov, Heinlein, and then I don't know why I keep looking back at your books. I’m expecting to find Dad’s collection here.
 
 [00:16:57] Adam:  
-poetry on the left and plays and movie screenplays on the right.
+Poetry on the left and plays and movie screenplays on the right.
 
 [00:17:01] Andy Weir:  
 There we go. But so I always wanted to be a writer, and then but I also like eating regularly, and I like having a place to live that is not a cardboard box in an alley stuff like that. So I'm a computer programmer. I was a computer programmer by trade. I came into some money in my late 20s because I worked for AOL and they laid me off. And they laid me off at a time that forced me to sell my stock options when they were at their peak, so I assure you, I would not have made a wise financial decision if I hadn't been forced to.
@@ -491,7 +491,7 @@ If I come up with like, ooh, I have a cool plot point here, but I need to set up
 Right,
 
 [00:20:24] Andy Weir:  
-and I'm like, sure. So I figured out how to do that, and I made an EPUB and a MOBI version, and posted it on the site. And I'm like, okay, you can read it in the web pages, or you can read it on the e-reader. Knock yourself out. Then I got other emails from people saying, " Hey, I really like The Martian, and I'm glad that you made it into an e-reader format. But I'm not very technically savvy, and I don't know how to download a random file from the internet and put it on my e-reader. Can you just post it to Kindle, Amazon Kindle, so that I can just push a button on my Kindle and get it? " I'm like, okay. And so I worked out how to do that. That turns out it's really simple. They have this thing, Kindle Direct Publishing, KDP, where you just post it up there, you set what you want the price is, set what you want the price to be, set what you want your royalty to be, and then that's it. And so I'm like, oh, no problem. I want the price to be zero, and I want my royalty to be zero. There we go. Yeah. But it's like, no, no, no, you can't do that.
+And I'm like, sure. So I figured out how to do that, and I made an EPUB and a MOBI version, and posted it on the site. And I'm like, okay, you can read it in the web pages, or you can read it on the e-reader. Knock yourself out. Then I got other emails from people saying, " Hey, I really like The Martian, and I'm glad that you made it into an e-reader format. But I'm not very technically savvy, and I don't know how to download a random file from the internet and put it on my e-reader. Can you just post it to Kindle, Amazon Kindle, so that I can just push a button on my Kindle and get it? " I'm like, okay. And so I worked out how to do that. That turns out it's really simple. They have this thing, Kindle Direct Publishing, KDP, where you just post it up there, you set what you want the price is, set what you want the price to be, set what you want your royalty to be, and then that's it. And so I'm like, oh, no problem. I want the price to be zero, and I want my royalty to be zero. There we go. Yeah. But it's like, no, no, no, you can't do that.
 
 [00:21:15] Adam:  
 Really, they don't allow you to make it free.
@@ -536,7 +536,7 @@ Wow, that's significant.
 Yeah,
 
 [00:22:19] Adam:  
-there's a lot.
+There's a lot.
 
 [00:22:19] Andy Weir:  
 Well, I didn't even realize at the time how well it was selling. I was like, it's selling, but I don't know. They have the daily reports, and it's like, oh, here's how many copies you've sold. I'm like, but I don't know what that means. I don't know. What good sales are or bad sales, or what, and it's like, oh, I'm selling about 300 copies a day. I don't know what that means, and so I go. There's this forum that they had for all the KDP authors, where you're automatically a member and you can chat about it and stuff like that. And people are like, oh, today was a great day. I sold five copies of my book. I'm like, okay, I think then mine must be selling abnormally well. And then it made it into the like sci-fi top 10 and you know technical top 10 and stuff like that. Once it gets there, then it really spikes because
@@ -728,10 +728,10 @@ Right.
 Can we send a radio? Can we do anything to help this guy? And so
 
 [00:30:27] Adam:  
-even down to some of the institutional mechanics of managers making safe decisions versus. Dangerous decisions,
+Even down to some of the institutional mechanics of managers making safe decisions versus. Dangerous decisions,
 
 [00:30:35] Andy Weir:  
-right? They have to juggle the safety of the remaining of the five crew that are on their way back from Earth,
+Right? They have to juggle the safety of the remaining of the five crew that are on their way back from Earth,
 
 [00:30:40] Adam:  
 Right?
@@ -797,13 +797,13 @@ And it's like a high level meeting. It's not for the engineers. It's for the man
 Yes,
 
 [00:32:58] Andy Weir:  
-so like that. And that that I thought was awesome. Another thing was the in the book, there's a Watney invents a physical unit called a pirate ninja, which is
+So like that. And that that I thought was awesome. Another thing was the in the book, there's a Watney invents a physical unit called a pirate ninja, which is
 
 [00:33:08] Adam:  
 which is my son and I bonded over how much we loved pirate ninjas as a shorthand for kilowatts per use
 
 [00:33:18] Andy Weir:  
-kilowatt hours per sol
+Kilowatt hours per sol
 
 [00:33:20] Adam:  
 Kilowatt hours per
@@ -1217,7 +1217,7 @@ It'll be one of the Gemini astronauts. But they had basically one of their attit
 Oh.
 
 [00:46:42] Andy Weir:  
-and it's just like, and so the ship just started spinning and so they're in this wild spin, and it just keeps getting worse. It's like Armstrong was a pilot, and he couldn't zero it out because whenever he tried to fight it, he like you know this malfunctioning thruster would keep screwing with it. So it's not like he was in a bad spin and just had to zero it out. It was like it's actively fighting him,
+And it's just like, and so the ship just started spinning and so they're in this wild spin, and it just keeps getting worse. It's like Armstrong was a pilot, and he couldn't zero it out because whenever he tried to fight it, he like you know this malfunctioning thruster would keep screwing with it. So it's not like he was in a bad spin and just had to zero it out. It was like it's actively fighting him,
 
 [00:47:08] Adam:  
 Oh, man.

@@ -92,7 +92,7 @@ The airports are a nightmare.
 And if you have young children,
 
 [00:02:26] Will:  
-you shouldn't be on an airplane. You're a bad person.
+You shouldn't be on an airplane. You're a bad person.
 
 [00:02:28] Adam:  
 If you think that flying is a nightmare, fly with a baby, and then everything you've ever complained about is for naught. So I flew with eight-month-old twins alone.
@@ -290,13 +290,13 @@ Shorts on the plane. I just don't want to see man legs.
 It's a if there's a you know look if there's going to be a problem on the airplane you know it happens during landing or takeoff you're going to be surrounded by burning fuel you don't want sandals or exposed legs oh
 
 [00:05:52] Adam:  
-no I don't want to even see them even if there's not a danger of burning fuel Norm what are you doing for Thanksgiving
+No I don't want to even see them even if there's not a danger of burning fuel Norm what are you doing for Thanksgiving
 
 [00:05:58] Norm:  
 Thanksgiving for people in my I'm not gonna say generation my class in high school this is the right time last year this year and probably next year where Thanksgiving is where people are getting married
 
 [00:06:09] Adam:  
-ah really?
+Ah really?
 
 [00:06:10] Norm:  
 Because it's when all the people come home and so it's a convenient time
@@ -326,28 +326,28 @@ Right.
 Hold on, do you have something to announce
 
 [00:06:25] Norm:  
-no so I attend people's weddings around Thanksgiving right happened last year
+No so I attend people's weddings around Thanksgiving right happened last year
 
 [00:06:30] Adam:  
-so are you going to some weddings
+So are you going to some weddings
 
 [00:06:31] Norm:  
-uh not am I going not this year
+Uh not am I going not this year
 
 [00:06:34] Adam:  
-not this year?
+Not this year?
 
 [00:06:34] Norm:  
 I but I know people who are getting married.
 
 [00:06:35] Adam:  
-are you going you have a Thanksgiving dinner you're going to go to
+Are you going you have a Thanksgiving dinner you're going to go to
 
 [00:06:38] Norm:  
 Yeah, it's a family dinner my family are all local
 
 [00:06:40] Adam:  
-oh okay
+Oh okay
 
 [00:06:40] Norm:  
 And then there are also like friends who are transplants because apparently in San Francisco everyone's a transplant
@@ -596,7 +596,7 @@ They have made that joke.
 Okay, that's good. I'm working on 15 year old level now. Norm, do you guys? Does your family do anything unusual food wise? Is it just the straight turkey stuffing, mashed potatoes?
 
 [00:13:18] Norm:  
-honey baked ham? But I think the honey baked ham company went out of business.
+Honey baked ham? But I think the honey baked ham company went out of business.
 
 [00:13:21] Will:  
 No they're still around.
@@ -980,7 +980,7 @@ Yes, we recorded this before we left. I am now on tour.
 If people want to find out more about the tour and maybe go see you,
 
 [00:22:06] Adam:  
-absolutely,
+Absolutely,
 
 [00:22:07] Will:  
 They can go to behindthemyths.com.
@@ -1040,16 +1040,16 @@ Yeah, I do.
 Wah
 
 [00:23:18] Will:  
-wah wah wah wah. I like
+Wah wah wah wah. I like
 
 [00:23:21] Adam:  
-so. I'll tell you. Here's the thing. We watched that season as a family every single week. The kids and Julia and I pulled some of the contacts and connections I have in L.A. to get us tickets to the season finale.
+So. I'll tell you. Here's the thing. We watched that season as a family every single week. The kids and Julia and I pulled some of the contacts and connections I have in L.A. to get us tickets to the season finale.
 
 [00:23:37] Will:  
 Wow,
 
 [00:23:37] Adam:  
-and then we concocted a ruse with my boys, whereby the season finale was coming up. We were all excited to watch it at home. Nobody made any plans, and then I got a phone call. And in front of the boys at dinner, and I'm like, " What? Okay, I get. All right, I guess I can. All right, yeah, I can make that work." Hung up, and they're like, " What?" I'm like, " I've got to go on a business trip to L.A." And they're like, " When?" I'm like, " Tomorrow." And they're like, " No, no, no, the series finale." And they're like, " Yeah." Julie's like, " Well, we could all go. We could all go, and then we could watch it after your meeting." I'm like, " Okay, yeah, that's it." So we go, and we stayed at the Biltmore, which is downtown, around the corner, and we're like, one of the we even concocted getting mad about at one of them for having really worn out shoes. So like, fine, we'll go out and buy some shoes. So we're like walking out of the Biltmore at like 3 p.m. and we're da da da da da, and we get, we’re walking past the Nokia, and thing two goes, " Dad, what is the big? Oh my gosh, Dad, that's where the American Idol season finale is happening." And I he turns around to me, and I go. Wouldn't it be awesome if we had four tickets and I held them in my hand?
+And then we concocted a ruse with my boys, whereby the season finale was coming up. We were all excited to watch it at home. Nobody made any plans, and then I got a phone call. And in front of the boys at dinner, and I'm like, " What? Okay, I get. All right, I guess I can. All right, yeah, I can make that work." Hung up, and they're like, " What?" I'm like, " I've got to go on a business trip to L.A." And they're like, " When?" I'm like, " Tomorrow." And they're like, " No, no, no, the series finale." And they're like, " Yeah." Julie's like, " Well, we could all go. We could all go, and then we could watch it after your meeting." I'm like, " Okay, yeah, that's it." So we go, and we stayed at the Biltmore, which is downtown, around the corner, and we're like, one of the we even concocted getting mad about at one of them for having really worn out shoes. So like, fine, we'll go out and buy some shoes. So we're like walking out of the Biltmore at like 3 p.m. and we're da da da da da, and we get, we’re walking past the Nokia, and thing two goes, " Dad, what is the big? Oh my gosh, Dad, that's where the American Idol season finale is happening." And I he turns around to me, and I go. Wouldn't it be awesome if we had four tickets and I held them in my hand?
 
 [00:24:51] Will:  
 Wow! Did they just drop?

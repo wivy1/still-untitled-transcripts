@@ -107,7 +107,7 @@ Well, and they're ambiguous too.
 But it's not. yeah, it's weirdly ambiguous. At any rate, he finally passed it on the second run. And he Thing Two is is Quick with the physical, they're both actually very physically adept. And for the last few years, I think I've said this on the podcast before. I've taken them to the Infineon Raceway to do go kart racing on their birthdays. And last time I went, I had trouble keeping up with Thing Two. And it doesn't hurt that he's got 50 pounds. He's 50 pounds lighter than me,
 
 [00:03:16] Will:  
-and a complete lack of fear.
+And a complete lack of fear.
 
 [00:03:18] Adam:  
 Yeah, There's that too, right? He still thinks he's immortal.
@@ -128,7 +128,7 @@ No, I promise I will not do that.
 Just making sure
 
 [00:03:43] Adam:  
-he will. He will in fact be be driving my Fiat Abarth.
+He will. He will in fact be be driving my Fiat Abarth.
 
 [00:03:48] Will:  
 Okay, that's a pretty peppy car for a kid. Like I learned to drive on a. Brown, 1984 Ford, no label station wagon. It was a year between names.
@@ -254,7 +254,7 @@ Oh yeah, and you can sit in the back and
 Right. Wow. And she'll look at me and be like, " Oh, you
 
 [00:07:01] Norm:  
-this is yeah, I've heard this theory."
+This is yeah, I've heard this theory."
 
 [00:07:03] Will:  
 Back when I was a girl, back when oh you're so old, Dad that you just have to drive your own car, right?
@@ -560,7 +560,7 @@ And so situational awareness, like the glance, like you don't. Glance and linger
 Yeah,
 
 [00:14:11] Norm:  
-you glance quickly and then glance again.
+You glance quickly and then glance again.
 
 [00:14:14] Adam:  
 Nice with the situational awareness. We got corrected on the site in the comments for me saying proprioception. That they were like proprioception is your sense of your own body in space. Situational awareness is your sense of other bodies in space.
@@ -581,16 +581,16 @@ And that's again why it's so critical to be predictable, because as soon as some
 Yeah,
 
 [00:15:08] Norm:  
-yeah, and it might not be your fault because if someone else is going 120,
+Yeah, and it might not be your fault because if someone else is going 120,
 
 [00:15:11] Adam:  
-it doesn't matter. But you have to just. I mean, my parents. That was one of the things when my dad. The two things I remember my dad teaching me was get your foot up. Get off that clutch. Yeah, like I'd rest my foot on the clutch, but
+It doesn't matter. But you have to just. I mean, my parents. That was one of the things when my dad. The two things I remember my dad teaching me was get your foot up. Get off that clutch. Yeah, like I'd rest my foot on the clutch, but
 
 [00:15:22] Will:  
-oh yeah,
+Oh yeah,
 
 [00:15:23] Norm:  
-it's a great point. I think one of the things that we're all taught by you know family members or parents, but you that voice. It's one of the things that always sticks with you.
+It's a great point. I think one of the things that we're all taught by you know family members or parents, but you that voice. It's one of the things that always sticks with you.
 
 [00:15:30] Adam:  
 Yep,
@@ -626,7 +626,7 @@ And like that that kind of stuff.
 Yeah,
 
 [00:16:32] Will:  
-like how how do you do? It's the I, Robot problem, right? Do you swerve to avoid the car and maybe hit another car and have a less bad wreck than you would if you had a head-on collision, or do you slam on the brakes and hope that the head-on collision isn't as bad as you know? And how do you decide all that stuff in a the fractions of a second that you have? Her theory was always that you have to have that, like you have to be constantly thinking about that stuff,
+Like how how do you do? It's the I, Robot problem, right? Do you swerve to avoid the car and maybe hit another car and have a less bad wreck than you would if you had a head-on collision, or do you slam on the brakes and hope that the head-on collision isn't as bad as you know? And how do you decide all that stuff in a the fractions of a second that you have? Her theory was always that you have to have that, like you have to be constantly thinking about that stuff,
 
 [00:16:56] Adam:  
 Yeah,
@@ -740,10 +740,10 @@ Oldsmobile lots of
 Velour interior
 
 [00:19:54] Norm:  
-yep
+Yep
 
 [00:19:55] Will:  
-oh yeah my grandmother had one of those.
+Oh yeah my grandmother had one of those.
 
 [00:19:56] Unknown speaker:  
 Really?

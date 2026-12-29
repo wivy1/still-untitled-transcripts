@@ -161,7 +161,7 @@ Oh, they took that from you too.
 So then I start off the bit juggling three beanbags, and the first beanbag I threw, I dropped, and it's largely because and this sometimes happens a bank of lights right in my eyes, right at the apex of where my tosses were happening. So I said, " Could we maybe lower the lights?" And one of the Karamazov brothers yells out. They were there for our routine, and then I realized I'm being heckled. Oh,
 
 [00:06:58] Will:  
-that's the piece
+That's the piece
 
 [00:06:59] Adam:  
 by my childhood heroes. What could be better?
@@ -317,7 +317,7 @@ I had one day with my family, and I really, I spent that with my family. I am so
 Oh, oh,
 
 [00:11:23] Adam:  
-and I that was all he said, and I said. I know. I'm really sorry. I had one day to spend with my family, and it's the first year I haven't made it to Maker Faire. And he said, " I made a difference." And I said, " I'll be there next year." He said, " Fly safe." And that was the whole conversation we had.
+And I that was all he said, and I said. I know. I'm really sorry. I had one day to spend with my family, and it's the first year I haven't made it to Maker Faire. And he said, " I made a difference." And I said, " I'll be there next year." He said, " Fly safe." And that was the whole conversation we had.
 
 [00:12:10] Will:  
 That’s amazing. That’s great.
@@ -815,7 +815,7 @@ But like the quality of the work in those in that big room that you probably don
 It's a problem. I don't actually get to tour Maker Faire,
 
 [00:22:38] Will:  
-but we should put you in a stormtrooper costume so you can walk around one year. They have amazing. Like the quality in that room has gone up so much in the last 10 years, both because stuff's cheaper, like batteries, radios, motors, all that stuff is much less expensive. The internet has made a lot of stuff from China more readily available, and
+But we should put you in a stormtrooper costume so you can walk around one year. They have amazing. Like the quality in that room has gone up so much in the last 10 years, both because stuff's cheaper, like batteries, radios, motors, all that stuff is much less expensive. The internet has made a lot of stuff from China more readily available, and
 
 [00:23:01] Adam:  
 There are people putting up the front money to have stuff produced cheaply and in large numbers so that people can use.
@@ -1037,7 +1037,7 @@ So that they would stand at my desk and be at waist height, so that I didn't hav
 If you Google Adam Savage toolbox, you'll find pictures to see what we're talking about. But on the site right now, for premium members, if you sign up, you will get a screen printed copy of this drawing, this beautiful, beautiful poster. It's
 
 [00:29:36] Will:  
-it's all line art.
+It's all line art.
 
 [00:29:37] Norm:  
 That Adam drew of his toolboxes with the list of all the tools. It's not only a great piece of art, but also it's like it's useful.
@@ -1064,7 +1064,7 @@ We'll be doing that again soon.
 Yeah, we have a couple of those ready to go, and then a bunch ton of other good stuff. So if you like the site, we appreciate your support. I think I said in one of the letters we sent out, like one person buying a premium membership generates about the same amount of revenue for the site as 40,000 people watching one video on YouTube. So So
 
 [00:30:37] Adam:  
-sign up.
+Sign up.
 
 [00:30:37] Will:  
 Yeah, it helps. Everything helps, and we really appreciate it. So thank you guys for supporting Tested, and we'll see you next week.

@@ -335,7 +335,7 @@ So these are, there's a trend, and revenge flicks are not new because you had th
 Death Wish films,
 
 [00:06:10] Norm:  
-yeah, exactly, all that stuff and but there seems to be this trend now of the guy you know who used to be
+Yeah, exactly, all that stuff and but there seems to be this trend now of the guy you know who used to be
 
 [00:06:18] Will:  
 Right,
@@ -506,7 +506,7 @@ Equilibrium, where it's literally a mashup of martial arts and guns, right? Expl
 it's not gunfu,
 
 [00:10:05] Norm:  
-no, but it is. there's an elegance in the way a cold elegance, in the way it's executed.
+No, but it is. there's an elegance in the way a cold elegance, in the way it's executed.
 
 [00:10:10] Adam:  
 And it's an elegance that I haven't felt like I've seen before
@@ -521,7 +521,7 @@ Of his like he never loses focus. It's almost like I love this word over the las
 He always knows what's going on at every part of the ice,
 
 [00:10:34] Adam:  
-every player on the ice, and what their trajectories are. And it watching John Wick shoot through that movie, watching Keanu's character shoot through the movie, is like that. It's like everywhere he goes, he knows exactly where everyone is.
+Every player on the ice, and what their trajectories are. And it watching John Wick shoot through that movie, watching Keanu's character shoot through the movie, is like that. It's like everywhere he goes, he knows exactly where everyone is.
 
 [00:10:47] Will:  
 And so, part of the thing that appealed to me is that because they know that we're familiar with this form, this is a form that is well established, and we have expectations. They're toying with your expectations in ways that you aren't normally that that that wouldn't work if they didn't know you already know the form. So the chair scene is a good example of that, right? Like he's, he you know he's going to get caught, and he's going to have a bad time in Casino Royale when Bond get caught.
@@ -671,7 +671,7 @@ Which was Charlize Theron's first big movie. And Two Days in the Valley, which i
 They were it was all winks and nods,
 
 [00:13:59] Adam:  
-right? And John Wick, which is sort of gesturally, one entire wink and a nod at the same time, was just like, here's it's fight choreographers going, here's what we like about these scenes, and we're just going to take one and run it for like 15 minutes for your enjoyment.
+Right? And John Wick, which is sort of gesturally, one entire wink and a nod at the same time, was just like, here's it's fight choreographers going, here's what we like about these scenes, and we're just going to take one and run it for like 15 minutes for your enjoyment.
 
 [00:14:14] Norm:  
 No one's going to look at the camera. There's not going to be a quip, no quips,
@@ -869,7 +869,7 @@ Yeah,
 I didn't realize
 
 [00:20:04] Will:  
-they the kid misidentified the car. So he or maybe the maybe they got the wrong car for the movie. I don't know which one. But yeah, the kid, the when he speaks Russian back to the kid, I was like, oh wait, something else is happening here. Yeah. And then down the road we go.
+They the kid misidentified the car. So he or maybe the maybe they got the wrong car for the movie. I don't know which one. But yeah, the kid, the when he speaks Russian back to the kid, I was like, oh wait, something else is happening here. Yeah. And then down the road we go.
 
 [00:20:22] Adam:  
 So delicious. I mean, it just all of that. My really really good friend of mine submits that one of the most efficient bits of storytelling in movie history is when John Cusack's character from Grosse Pointe Blank goes back to Grosse Pointe, Michigan. Goes to the cemetery, visits his dad's grave, pulls out a bottle of scotch, unscrews the top, and pours it on the grave.
@@ -896,7 +896,7 @@ There you go.
 Yeah,
 
 [00:21:10] Adam:  
-and thanks, Dad." Wick is full of little efficiencies like that. That you are just like, " Okay, I'll buy this. Okay, I'll buy this. I'll buy that too."
+And thanks, Dad." Wick is full of little efficiencies like that. That you are just like, " Okay, I'll buy this. Okay, I'll buy this. I'll buy that too."
 
 [00:21:16] Will:  
 Oh yeah!
@@ -929,7 +929,7 @@ Yeah. Well, and but that's another playing with expectations, right? You see, Wi
 It's a born villain,
 
 [00:21:53] Will:  
-right? You expect him to be the heavy.
+Right? You expect him to be the heavy.
 
 [00:21:55] Adam:  
 Streets of Fire on yeah to live and die in L.A. on down.
@@ -1133,7 +1133,7 @@ Doorbell rings. There's a so he's in his house in the dark, and he's kind of lik
 He's like wearing sleeping clothes basically. Yeah,
 
 [00:27:51] Adam:  
-and he's just wreaking all of this havoc in the dark. And this is where you're like, holy crap, this guy is like the best thing I've ever seen. And then at like towards the end of this, there's a ding dong
+And he's just wreaking all of this havoc in the dark. And this is where you're like, holy crap, this guy is like the best thing I've ever seen. And then at like towards the end of this, there's a ding dong
 
 [00:28:01] Will:  
 right after the last guy is killed.

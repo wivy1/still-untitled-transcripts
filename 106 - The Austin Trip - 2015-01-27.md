@@ -95,7 +95,7 @@ So my favorite, you know, when you used to go in and they would have the towel m
 Those things were great. My grandmother had one of those in her kitchen,
 
 [00:03:49] Adam:  
-and it said specifically on it, " Do not place head." Inside towel loop, so of course that's what I did the first time I saw one.
+And it said specifically on it, " Do not place head." Inside towel loop, so of course that's what I did the first time I saw one.
 
 [00:04:00] Will:  
 What? Did anything bad happen?
@@ -482,7 +482,7 @@ Well it'll be a surprise for everyone in a few months
 Yeah
 
 [00:13:35] Adam:  
-and the car moves sideways and you turn into this into the skid drifting is very similar except that [unclear: But] because you are actually spinning the wheels you are getting a different kind of rolling traction and you can utilize that so. I was showing Tom how we do 360s. Now Tom wasn't drunk or anything, but I showed him how to do some drifting, and then I got back in the driver's seat, and I did some final 360s. And this is understand the car is doing these 360s; it's always pointed towards the center.
+And the car moves sideways and you turn into this into the skid drifting is very similar except that [unclear: But] because you are actually spinning the wheels you are getting a different kind of rolling traction and you can utilize that so. I was showing Tom how we do 360s. Now Tom wasn't drunk or anything, but I showed him how to do some drifting, and then I got back in the driver's seat, and I did some final 360s. And this is understand the car is doing these 360s; it's always pointed towards the center.
 
 [00:14:07] Will:  
 Oh yeah,
@@ -515,7 +515,7 @@ Uh-oh,
 the cops show up,
 
 [00:14:50] Will:  
-and just to be clear, Tom is doing this like Tom is into this because he's kind of into functional art.
+And just to be clear, Tom is doing this like Tom is into this because he's kind of into functional art.
 
 [00:14:55] Adam:  
 Yes,
@@ -653,7 +653,7 @@ Did you take Tom?
 Yeah,
 
 [00:19:06] Will:  
-yeah.
+Yeah.
 
 [00:19:06] Adam:  
 We went and we went over to Jack's room and hung out for about half an hour. He's got two kids, seven and nine years old. We talked about music and vinyl. He's one of the firm progenitors of pressing vinyl. His his

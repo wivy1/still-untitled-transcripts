@@ -461,7 +461,7 @@ There's two. The end of the first act, the scene where they're leaving Earth, th
 Wow,
 
 [00:09:46] Will:  
-really?
+Really?
 
 [00:09:46] Norm:  
 Just to shoot that sequence because it's dawn, like the sun's coming up.
@@ -536,10 +536,10 @@ Mm-hmm.
 But the salient point is that back in 2008, I had I bought a Land Cruiser. I had it restored, except for the engine. I had the body restored, and I drove it around a bunch, and I really enjoyed it. Then I moved here into the Mission, where parking was much more at a premium, and I had it stored for a while. And I pulled it out of storage a couple months ago. I had it mechanically fixed back up again with the idea that I was going to sell it because
 
 [00:12:36] Will:  
-you have said multiple times, " Hey, it doesn't make sense for me to have this car. I'm never going to drive it. It's not a good San Francisco car. Can't take it on the freeway. Yada yada
+You have said multiple times, " Hey, it doesn't make sense for me to have this car. I'm never going to drive it. It's not a good San Francisco car. Can't take it on the freeway. Yada yada
 
 [00:12:43] Adam:  
-yada yada yada." And I thought, I'll sell it. It's worth a bunch. You know, the dough would be great. I started driving it around and fell totally back in love.
+Yada yada yada." And I thought, I'll sell it. It's worth a bunch. You know, the dough would be great. I started driving it around and fell totally back in love.
 
 [00:12:52] Will:  
 I've never driven a right hand car in a right in a left hand car country.
@@ -638,7 +638,7 @@ I have a jerry can on the back. I have a beautiful powder coated rack on the top
 Okay,
 
 [00:15:32] Adam:  
-and it's just I drove this car up to Gold Country for a MythBusters shoot last week, and we're out where you know really you could use off road if you need it. And this it's it feels like your home when you're driving a car like this. The BJ42 diesel 3B engine is absolutely legendary engine for when you tuck it into four wheel drive in the low gear. This thing will climb a nearly vertical wall in the mud.
+And it's just I drove this car up to Gold Country for a MythBusters shoot last week, and we're out where you know really you could use off road if you need it. And this it's it feels like your home when you're driving a car like this. The BJ42 diesel 3B engine is absolutely legendary engine for when you tuck it into four wheel drive in the low gear. This thing will climb a nearly vertical wall in the mud.
 
 [00:15:32] Unknown speaker:  
 Wow.
@@ -797,7 +797,7 @@ when you're doing. Oh, when you're doing work on it, I mean, it's fun to work on
 Well, it is a diesel, so
 
 [00:20:29] Will:  
-oh
+Oh
 
 [00:20:29] Adam:  
 yeah, it's wonderful. It's wonderful to work on it. The two batteries are great because, like the other day, we were out here and I got out and I'd left my headlights on, so the battery was dead. Switched to the other battery, started right up.

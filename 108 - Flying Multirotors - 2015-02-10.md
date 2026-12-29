@@ -236,7 +236,7 @@ No, it's all kinds of comedy. It is storytelling. It is stand-up. It is you know
 Retrospective,
 
 [00:05:25] Adam:  
-retrospective tributes. So we did a tribute to Spinal Tap and Harry Shearer, Michael McKean, and Christopher Guest. Now I know Chris Christopher Guest a little bit. We have we are social and friendly. His son has watched a and he by default have watched a tremendous amount of MythBusters over the years, and that's how we met.
+Retrospective tributes. So we did a tribute to Spinal Tap and Harry Shearer, Michael McKean, and Christopher Guest. Now I know Chris Christopher Guest a little bit. We have we are social and friendly. His son has watched a and he by default have watched a tremendous amount of MythBusters over the years, and that's how we met.
 
 [00:05:48] Norm:  
 And you interviewed him.
@@ -332,7 +332,7 @@ To tell my wife all about it. It was fantastic. It was really lovely evening.
 Awesome. I have to imagine those guys are so sick of the eleven joke. At this point,
 
 [00:09:17] Adam:  
-yes, there was someone who named their daughter Eleven. That Eleven was her middle name.
+Yes, there was someone who named their daughter Eleven. That Eleven was her middle name.
 
 [00:09:24] Will:  
 I can see that. I mean, that's not middle names. Daughter middle names are throwaways, right? Like that's you can do whatever you want there.
@@ -386,7 +386,7 @@ It is a camera platform for you. Not you're not flying it like a lot of people d
 Yeah. So I want to show you a couple of things. So Norm and I, you couldn't come out on Saturday, Will, but Norm and I went out with my kids and
 
 [00:11:22] Will:  
-yeah,
+Yeah,
 
 [00:11:23] Adam:  
 I got to see. I got a little uptight. I will admit.
@@ -875,13 +875,13 @@ UAV
 UAV has some some shooting people connotations.
 
 [00:28:20] Adam:  
-but there's also I think the FAA refers to it UAS unmanned aerial system.
+But there's also I think the FAA refers to it UAS unmanned aerial system.
 
 [00:28:20] Will:  
 Yeah,
 
 [00:28:20] Adam:  
-right. The UAS is so much fun, and it's just - it's been occurring to me more and more. We should be talking about [unclear: keep safe].
+Right. The UAS is so much fun, and it's just - it's been occurring to me more and more. We should be talking about [unclear: keep safe].
 
 [00:28:35] Will:  
 Just out of curiosity, did you buy one of those micro nano quads to practice flying before you got the Inspire?

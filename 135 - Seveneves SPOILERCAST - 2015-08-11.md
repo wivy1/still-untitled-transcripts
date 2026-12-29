@@ -230,10 +230,10 @@ One of the chunks bangs into another and splits it, and this is when the penny d
 The Neil deGrasse Tyson character says, " Oh, wait,
 
 [00:08:19] Adam:  
-yeah,
+Yeah,
 
 [00:08:19] Will:  
-this isn't this. It's not because initially you think, oh, the moon explodes. It's just going to stay in the same orbit it's always been in. Everything's going to be cool,
+This isn't this. It's not because initially you think, oh, the moon explodes. It's just going to stay in the same orbit it's always been in. Everything's going to be cool,
 
 [00:08:25] Adam:  
 Right?
@@ -329,10 +329,10 @@ Either one
 Yeah
 
 [00:10:25] Will:  
-yeah either works
+Yeah either works
 
 [00:10:26] Adam:  
-and they start flying resources up so at one point the Neil deGrasse Tyson character's son and he go up to Oregon where they've got a space facility where they're firing rockets every single day getting resources up onto Izzy and the re the like they're calling them what do they call the What are they
+And they start flying resources up so at one point the Neil deGrasse Tyson character's son and he go up to Oregon where they've got a space facility where they're firing rockets every single day getting resources up onto Izzy and the re the like they're calling them what do they call the What are they
 
 [00:10:49] Will:  
 Pods?
@@ -707,7 +707,7 @@ the lottery
 the lottery is to bring the best and the brightest children of the world from each culture
 
 [00:21:45] Adam:  
-yeah
+Yeah
 
 [00:21:45] Will:  
 And train them and send up the best the people who pass onto the station presumably with a bit of a female skew
@@ -809,10 +809,10 @@ So you know this, but in the book, you I kept on wondering how are we going to g
 It's the nadir. It's diving toward the collapse, and
 
 [00:24:38] Adam:  
-and you realize that that it really is you are in danger of losing everybody. You're in danger of the politicking causing horrifying rift. And
+And you realize that that it really is you are in danger of losing everybody. You're in danger of the politicking causing horrifying rift. And
 
 [00:24:46] Will:  
-this is so. This is where I thought it was a parable for politics in America, because you have this one side that's seemingly trying to make the right decisions on both a short and a long term. And then another side that's completely willfully ignorant of your actual status and the where you are in the world that's making the decisions is right for them in the very short term.
+This is so. This is where I thought it was a parable for politics in America, because you have this one side that's seemingly trying to make the right decisions on both a short and a long term. And then another side that's completely willfully ignorant of your actual status and the where you are in the world that's making the decisions is right for them in the very short term.
 
 [00:25:07] Adam:  
 Right,
@@ -905,10 +905,10 @@ Basically, there becomes this point at which the last surviving members on Izzy 
 Right,
 
 [00:27:28] Adam:  
-and use the water in that asteroid as rocket fuel to get back. They don't make it back alive, but the asteroid does, and thus, the remainder of humanity now has enough water for, of
+And use the water in that asteroid as rocket fuel to get back. They don't make it back alive, but the asteroid does, and thus, the remainder of humanity now has enough water for, of
 
 [00:27:44] Will:  
-trips
+Trips
 
 [00:27:44] Adam:  
 for trips and for fuel, and they have choices. It's it is a resource that can't be replicated up there.
@@ -1097,7 +1097,7 @@ We could save part three for Norm. Let's do that.
 Okay,
 
 [00:31:58] Adam:  
-let's do that. Because Norm, it's time for finishing. It's time for finishing Seveneves.
+Let's do that. Because Norm, it's time for finishing. It's time for finishing Seveneves.
 
 [00:32:04] Will:  
 Screaming at their radios right now. The thing I will say about the book in general is that he left a lot of, not exactly loose ends, but kind of hanging ends that are

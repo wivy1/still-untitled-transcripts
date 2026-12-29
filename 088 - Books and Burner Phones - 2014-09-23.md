@@ -782,7 +782,7 @@ It is a sad situation.
 So, you have your burner phone, like a common drug dealer,
 
 [00:17:59] Adam:  
-and we come back to our rooms and use Wi Fi in the hotel
+And we come back to our rooms and use Wi Fi in the hotel
 
 [00:18:04] Will:  
 In the hotel
@@ -839,10 +839,10 @@ By every director. How is that possible? Now we have that.
 So the because we were because we have a concern about being digitally addicted
 
 [00:19:21] Will:  
-and being present when your family's around,
+And being present when your family's around,
 
 [00:19:23] Adam:  
-right? And it's like you're in the you're in a foreign country. Who cares how fast the Wi Fi in the hotel is? You're in another country. Get out and go do stuff. So I ended up. I read a ton of books on vacation. On vacation, okay, on the tour.
+Right? And it's like you're in the you're in a foreign country. Who cares how fast the Wi Fi in the hotel is? You're in another country. Get out and go do stuff. So I ended up. I read a ton of books on vacation. On vacation, okay, on the tour.
 
 [00:19:36] Will:  
 So you say you read a ton of books. Did you take paper copies of books with you?

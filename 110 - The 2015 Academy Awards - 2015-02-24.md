@@ -227,7 +227,7 @@ I think it's in IMAX still, even.
 All right,
 
 [00:05:54] Norm:  
-take your kids to see that. You're not planning on taking them to see * Kingsman*, are you?
+Take your kids to see that. You're not planning on taking them to see * Kingsman*, are you?
 
 [00:05:59] Adam:  
 I’ve heard Kingsman’s amazing.
@@ -446,7 +446,7 @@ Yeah.
 As there has a female black president,
 
 [00:10:57] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:10:57] Norm:  
 Runs organization, and they recruit new members. They offer invitations to new members every year.
@@ -509,7 +509,7 @@ Exactly.
 Wow. So diversity is one thing, just in terms of the people who make up the academy, and those are the people who vote. And there's always just like people voting in our democratic elections. The people who vote it tend to be the skier older. They do do some things for the short film and the animation. You have to go to special screenings for that,
 
 [00:12:22] Adam:  
-and they do that for sound mixing and sound editing. There's specific technical
+And they do that for sound mixing and sound editing. There's specific technical
 
 [00:12:27] Norm:  
 the technical people who vote.
@@ -527,7 +527,7 @@ Yes.
 Now, I was sad. I'm really happy that Patricia Arquette won. I also was really happy to see J.K. Simmons win. Julie and I have loved him since Law and Order, and he is just one of those amazing actors you can never get tired of watching. Because
 
 [00:12:53] Will:  
-he was in Burn After Reading, he had two minutes of just the best two minutes of the movie. 
+He was in Burn After Reading, he had two minutes of just the best two minutes of the movie. 
 
 [00:12:53] Adam:  
 Oh, really?
@@ -1064,10 +1064,10 @@ Especially, well, I have a secret that may make it even more awesome.
 But to come,
 
 [00:25:35] Norm:  
-yes, Feast the other Disney short won best animated short.
+Yes, Feast the other Disney short won best animated short.
 
 [00:25:39] Will:  
-is that from the Paperman? The same folks that made Paperman?
+Is that from the Paperman? The same folks that made Paperman?
 
 [00:25:43] Norm:  
 Well, everyone at Disney works on either. Okay, they work on both, and so small teams, small. It's they usually just like Pixar pet project.

@@ -44,7 +44,7 @@ As far as I know.
 Yeah,
 
 [00:00:25] Will:  
-it has two XLRs. We're gonna do a whole video on the site, and there'll be a post already on the site by the time you read this about our kind of early impressions with it.
+It has two XLRs. We're gonna do a whole video on the site, and there'll be a post already on the site by the time you read this about our kind of early impressions with it.
 
 [00:00:32] Adam:  
 Yeah.
@@ -275,7 +275,7 @@ What do the emeters do?
 Normally, it's like therapy. It's like
 
 [00:04:58] Adam:  
-they measure galvanic skin reactance. Yes, it's as they say in the film. It's one third of a lie detector. So if you're experiencing high stress, your skin react your galvanic skin reactance goes up lower. It's like a biofeedback machine.
+They measure galvanic skin reactance. Yes, it's as they say in the film. It's one third of a lie detector. So if you're experiencing high stress, your skin react your galvanic skin reactance goes up lower. It's like a biofeedback machine.
 
 [00:05:09] Will:  
 Because your skin gets clammy, etc.
@@ -401,7 +401,7 @@ I think one of the best things that P.T. Anderson does is show the charisma of a
 And it is so. Let's also to talk about a central point in the book. Going clear, there's a lot of good stuff in that material. It wouldn't be so saturated with it. It wouldn't have gone so far. It wouldn't. The book wouldn't be such a Dianetics wouldn't be such a bestseller if there wasn't actually some useful material within this stuff. Like there are tenets that you could call to meditation and Buddhism to mindfulness. There are tenets you could refer to therapy, analysis, group therapy. All of these things they have corollaries within Scientology. So it you know he was
 
 [00:09:34] Will:  
-there's something powerful there.
+There's something powerful there.
 
 [00:09:35] Adam:  
 There's something powerful there, and you'd be a you'd be mistaken to just say ah what an idiot and what a bunch of idiots like that's not how this works, and it's not like they're all charlatans either necessarily. Cults are full of people who are actually, well-meaning and really believe in the material. It's just when they get together, they form something that wants to eat more people and has perhaps different goals than the individuals within.
@@ -422,7 +422,7 @@ Right?
 And then go on camera.
 
 [00:10:15] Will:  
-physical abuses or mental abuses,
+Physical abuses or mental abuses,
 
 [00:10:17] Norm:  
 Physical abuses, like beating.
@@ -728,7 +728,7 @@ Yeah,
 Throughout the documentary.
 
 [00:19:51] Will:  
-oh, of the
+Oh, of the
 
 [00:19:52] Adam:  
 they shoot the celebrity center in Los Angeles, multiple angles at multiple points. With as soon as I saw the first shot, I said, " Julia, a drone shot."
@@ -770,7 +770,7 @@ Yeah, it's a go see it.
 Okay,
 
 [00:20:22] Adam:  
-go see it. Get shocked, but by all means, read the book because the book is is even more detail, even more chilling, even more intense. And I think people should know that this place effectively the Church of Scientology effectively blackmailed the IRS into declaring them a church.
+Go see it. Get shocked, but by all means, read the book because the book is is even more detail, even more chilling, even more intense. And I think people should know that this place effectively the Church of Scientology effectively blackmailed the IRS into declaring them a church.
 
 [00:20:40] Norm:  
 How did they blackmail the IRS?
@@ -839,7 +839,7 @@ But not a threat to say. Now that we start talking about Operation Snow White, I
 Yeah,
 
 [00:22:26] Will:  
-if the Russians were doing that, we would probably be at war right now.
+If the Russians were doing that, we would probably be at war right now.
 
 [00:22:26] Adam:  
 It’s true.

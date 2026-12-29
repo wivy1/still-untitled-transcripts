@@ -113,7 +113,7 @@ It's not exactly
 It used to be kind of
 
 [00:05:22] Adam:  
-well, but you can still get exactly what you. I am thinking of Radio Shack as the place you would go for the components to put stuff together. It's not the place you went to buy a computer. It's not the. I mean, I remember when Criminy. I remember deep into CD-ROMs when you could get DVD-Rs with your laptop. Radio Shack was still selling them for like $20 a piece.
+Well, but you can still get exactly what you. I am thinking of Radio Shack as the place you would go for the components to put stuff together. It's not the place you went to buy a computer. It's not the. I mean, I remember when Criminy. I remember deep into CD-ROMs when you could get DVD-Rs with your laptop. Radio Shack was still selling them for like $20 a piece.
 
 [00:05:45] Will:  
 Oh yeah,
@@ -161,7 +161,7 @@ Okay, it might have been the good guys.
 They all kind of fall in the same
 
 [00:07:36] Adam:  
-right. But so they have this nationwide network of electronic stores. They decide to sell all their expensive. They sell. They get rid of all their expensive employees and put entry level employees out on the floor. And within a very small amount of time, within a couple of years, the company is completely bankrupt and gone. Well, and I just have a point here, which is, it's this idea, this. This American corporate structure that really pisses me off, of like lowest common denominator, and you read this on the Radio Shack employee blogs constantly of like two people running an empty store for days on end and having to then run inventory from one to five in the morning after the store closes because it's like capriciously been decided by central. And the end result is it's no mystery to me why Radio Shack is closing. I've never, I haven't walked into a Radio Shack in 25 years and found someone who knew what they were talking about, well, or knew where anything was except nine volt batteries and remote control cars.
+Right. But so they have this nationwide network of electronic stores. They decide to sell all their expensive. They sell. They get rid of all their expensive employees and put entry level employees out on the floor. And within a very small amount of time, within a couple of years, the company is completely bankrupt and gone. Well, and I just have a point here, which is, it's this idea, this. This American corporate structure that really pisses me off, of like lowest common denominator, and you read this on the Radio Shack employee blogs constantly of like two people running an empty store for days on end and having to then run inventory from one to five in the morning after the store closes because it's like capriciously been decided by central. And the end result is it's no mystery to me why Radio Shack is closing. I've never, I haven't walked into a Radio Shack in 25 years and found someone who knew what they were talking about, well, or knew where anything was except nine volt batteries and remote control cars.
 
 [00:08:32] Will:  
 And the fundamental problem is.
@@ -170,7 +170,7 @@ And the fundamental problem is.
 By the way, I also don't place that blame on the employee. Like,
 
 [00:08:37] Will:  
-no, no. I mean, when you go to the Apple Store, the Apple employees know what they're talking about, or they can point you to someone who does. The problem with Radio Shack has always been that they don't. They never had the stuff that you need. If you just needed something, it was always way more expensive than you could get it literally anywhere else that sold that thing. And if you needed something in a hurry and you're willing to pay that premium, then they didn't have enough of it, or they didn't have the right thing, or they had something that was like one axis off or whatever. And I mean, like they couldn't. People always say, " Hey, people who make stuff should be supporting Radio Shack." But if you're making stuff and you're on any kind of budget, Radio Shack is not a good place to buy any of the stuff that they sell for makers, Arduinos, and components, whatever.
+No, no. I mean, when you go to the Apple Store, the Apple employees know what they're talking about, or they can point you to someone who does. The problem with Radio Shack has always been that they don't. They never had the stuff that you need. If you just needed something, it was always way more expensive than you could get it literally anywhere else that sold that thing. And if you needed something in a hurry and you're willing to pay that premium, then they didn't have enough of it, or they didn't have the right thing, or they had something that was like one axis off or whatever. And I mean, like they couldn't. People always say, " Hey, people who make stuff should be supporting Radio Shack." But if you're making stuff and you're on any kind of budget, Radio Shack is not a good place to buy any of the stuff that they sell for makers, Arduinos, and components, whatever.
 
 [00:09:18] Adam:  
 And they did make the attempt to pivot towards makers. They brought in Arduino. They repackaged and rebranded all of their electronics drawers to be much easier to sift to navigate through. I took note of that. I still noted that they were grossly understocked. That it really felt like a token kind of thing. Like, right? I know there's an LED in this drawer, but it's not the one that I need, and it's not a one that's useful.
@@ -185,7 +185,7 @@ Oh wow!
 Those guys have everything. It's really good. The people that work there are knowledgeable. They could answer questions. Super good experience. Like I hope that that store survives under some other. I think it will. Under some other title,
 
 [00:10:13] Norm:  
-it doesn't need to be a Radio Shack.
+It doesn't need to be a Radio Shack.
 
 [00:10:14] Will:  
 But the vast majority of them, when they pivoted to selling cell phones 10 years ago, have been. It's just been one disaster after the next.
@@ -287,7 +287,7 @@ Impossible to compete with.
 Yeah. So I mean it's a little scary because we're moving toward an Amazon-dominated mono retail,
 
 [00:13:57] Adam:  
-and that's I got a lot out of being a kid and wandering around hardware stores and looking at stuff. And hardware stores are one of those things that don't seem to be in I don't know I haven't looked into this, but I mean there's still plenty of little hardware stores around
+And that's I got a lot out of being a kid and wandering around hardware stores and looking at stuff. And hardware stores are one of those things that don't seem to be in I don't know I haven't looked into this, but I mean there's still plenty of little hardware stores around
 
 [00:14:11] Will:  
 Here. They seem okay. They I don't know if that's equivalent to restaurants. I don't know if
@@ -458,7 +458,7 @@ Well, I think they had bad design on their - it turns out, if the diapers don't 
 Picture frames.
 
 [00:20:56] Will:  
-people don't buy the diapers.
+People don't buy the diapers.
 
 [00:20:58] Norm:  
 Custom picture frames. Like there are areas, and that's areas where mom and pops, where there's businesses that can grow.

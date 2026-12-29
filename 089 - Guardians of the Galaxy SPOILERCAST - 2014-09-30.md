@@ -416,7 +416,7 @@ Yeah, but we were in Melbourne,
 Okay.
 
 [00:10:36] Adam:  
-and we want to go see it." I said, " I've looked it up. It's playing a block from here at this theater called blah at eight o'clock. So, book us tickets for the eight o'clock show." He comes back 10 minutes later and he says, " I bought some tickets. There were no theaters nearby, but there was a 9:30 showing, so I bought four tickets to that." And I said, " Okay, this is a problem because I am old and I want to go to sleep, and 9:30 is too late. So, let's get the money back for the tickets." Can't we've already bought them?
+And we want to go see it." I said, " I've looked it up. It's playing a block from here at this theater called blah at eight o'clock. So, book us tickets for the eight o'clock show." He comes back 10 minutes later and he says, " I bought some tickets. There were no theaters nearby, but there was a 9:30 showing, so I bought four tickets to that." And I said, " Okay, this is a problem because I am old and I want to go to sleep, and 9:30 is too late. So, let's get the money back for the tickets." Can't we've already bought them?
 
 [00:11:05] Will:  
 Yeah,
@@ -428,7 +428,7 @@ So then I say. Wait how does this work oh
 Well it's because you took his phone away so he didn't have Fandango
 
 [00:11:15] Adam:  
-no he had his phone he had a laptop I said look it's called this is the theater go I sent him the link here's the theater it's got an eight o'clock showing there's seats available book it so he comes back and he says I booked it for the eight o'clock show we're good so 7:30 no the theater's like two blocks away 7:30 rolls around I'm like so do we need to print those tickets out or we can just go to will call he goes let me check oh dad I've messed up I didn't buy the tickets to that theater I bought it to a theater that's 45 minutes away
+No he had his phone he had a laptop I said look it's called this is the theater go I sent him the link here's the theater it's got an eight o'clock showing there's seats available book it so he comes back and he says I booked it for the eight o'clock show we're good so 7:30 no the theater's like two blocks away 7:30 rolls around I'm like so do we need to print those tickets out or we can just go to will call he goes let me check oh dad I've messed up I didn't buy the tickets to that theater I bought it to a theater that's 45 minutes away
 
 [00:11:46] Will:  
 Oh no. So hold on so now we're two sets of tickets in and those I'm sure you are refundable as well
@@ -863,7 +863,7 @@ And then once Jon Favreau got in and got Robert Downey Jr. involved, then they s
 Yeah.
 
 [00:21:38] Norm:  
-and bring you know Robert Downey Jr.'s personality to this and hope that sells it.
+And bring you know Robert Downey Jr.'s personality to this and hope that sells it.
 
 [00:21:42] Will:  
 Funny enough.
@@ -947,7 +947,7 @@ Indiana Jones moment
 when he steals the orb
 
 [00:23:28] Norm:  
-immediately.
+Immediately.
 
 [00:23:28] Adam:  
 Yeah.
@@ -1427,7 +1427,7 @@ Very similar. Wow.
 Yeah. He's like the go-to guy for that thing. Apparently,
 
 [00:34:56] Will:  
-he's the one-line specialist.
+He's the one-line specialist.
 
 [00:34:58] Adam:  
 So, what I want there's already two runs of the of a dancing Groot, not dancing, but a static baby Groot from the RPF. In addition to a animated. GIF, which is very sweet, and there's a toy of a dancing Groot, but it's fat and it doesn't look that great. I want a good one.

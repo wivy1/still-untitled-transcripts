@@ -95,10 +95,10 @@ It was super fun.
 Are you flying like this, or are you flying like
 
 [00:02:17] Will:  
-no? We were flying the normal normal controller, and like I Norm went out a couple weeks ago with Eric Cheng and some some other folks to do some
+No? We were flying the normal normal controller, and like I Norm went out a couple weeks ago with Eric Cheng and some some other folks to do some
 
 [00:02:17] Adam:  
-that's a great
+That's a great
 
 [00:02:17] Will:  
 FPV racing. And I understand why he came back so stoked about it because I'm I am I finished the race and I went right back. I was like, I want to do this some more.
@@ -200,7 +200,7 @@ It’s not great with low light, but it’s great with the what’s that?
 You shoot in ProRes, so yeah, as long as the camera shoots in some type of raw video format,
 
 [00:06:09] Adam:  
-exactly.
+Exactly.
 
 [00:06:09] Norm:  
 Post processing does a lot of the work.
@@ -320,7 +320,7 @@ Right. So it's these things you didn't realize. You just think past water equals
 It goes,
 
 [00:09:22] Adam:  
-and I thought that for years, and then I.
+And I thought that for years, and then I.
 
 [00:09:24] Will:  
 It's in kids' books. It's like you, the poop goes down the pipes into the sewer, and then it's gone.
@@ -461,13 +461,13 @@ They are not toys, not at all.
 So Norm alluded to you. You guys, you've changed the way you're shooting the show. You're showing a
 
 [00:14:22] Adam:  
-oh right sorry so that's when we talked about the camera crew. One of the things that we went to them and said you know what kind of things could we do to get a different look, and understand if camera is your passion, you're reading and inculcating yourself with your favorite cameraman, your favorite movies. So they wanted and we wanted to give the show a different look, and the look was much more cinematic. And by that I mean specifically more bokeh, more depth of field, and that means where the foreground elements are in focus and the background isn't. Now that's anathema to standard reality television, where those Sony cameras those guys wear over their hold on their shoulders. The lens is more expensive than the camera. It's like a $50,000 lens, and it's that expensive because it's incredibly good in low light, fast focus, fast iris change, and you want that. You don't want something to happen in the background, and then you've got to zoom in, focus, and iris to get it right. It automates stuff like that for you. But on MythBusters, where we're setting up shots of the car driving by, we don't have to use infinite focus GoPros and those a cameras. We can use Blackmagics with primes. We can use much more.
+Oh right sorry so that's when we talked about the camera crew. One of the things that we went to them and said you know what kind of things could we do to get a different look, and understand if camera is your passion, you're reading and inculcating yourself with your favorite cameraman, your favorite movies. So they wanted and we wanted to give the show a different look, and the look was much more cinematic. And by that I mean specifically more bokeh, more depth of field, and that means where the foreground elements are in focus and the background isn't. Now that's anathema to standard reality television, where those Sony cameras those guys wear over their hold on their shoulders. The lens is more expensive than the camera. It's like a $50,000 lens, and it's that expensive because it's incredibly good in low light, fast focus, fast iris change, and you want that. You don't want something to happen in the background, and then you've got to zoom in, focus, and iris to get it right. It automates stuff like that for you. But on MythBusters, where we're setting up shots of the car driving by, we don't have to use infinite focus GoPros and those a cameras. We can use Blackmagics with primes. We can use much more.
 
 [00:15:32] Will:  
 FS700 or
 
 [00:15:34] Adam:  
-yeah, FS700 for even more high speeds.
+Yeah, FS700 for even more high speeds.
 
 [00:15:36] Norm:  
 You can shoot different shutters. You can show particles flying everywhere. Different frame rates to slow down at certain parts.
@@ -968,7 +968,7 @@ Yeah.
 Right. And
 
 [00:34:19] Adam:  
-well, you don't know either. I mean you, sometimes the footage comes back, and the experiment was so much fun and screwed up so many times in so many hilarious ways that the first rough cut comes in at like 60 minutes, and they got to cut it down to 42 and a half, and you're like, oh man. Well, it means a lot of new media for the web and stuff like that, but still, it's that again. Those mental calisthenics of how does the sequence fit? Where do we start it? Where do we end it? How do we talk about the stuff in the middle? We have lists of things that we want to get to touch upon. This is important. This is important. This is important. That's the mental work is has doubled to make the show for me.
+Well, you don't know either. I mean you, sometimes the footage comes back, and the experiment was so much fun and screwed up so many times in so many hilarious ways that the first rough cut comes in at like 60 minutes, and they got to cut it down to 42 and a half, and you're like, oh man. Well, it means a lot of new media for the web and stuff like that, but still, it's that again. Those mental calisthenics of how does the sequence fit? Where do we start it? Where do we end it? How do we talk about the stuff in the middle? We have lists of things that we want to get to touch upon. This is important. This is important. This is important. That's the mental work is has doubled to make the show for me.
 
 [00:35:02] Will:  
 I think that's about it. I think this is as good a place as any to wrap up.

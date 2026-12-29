@@ -215,7 +215,7 @@ Do you, everybody gets a Ferrari? I'm there, I'll fly.
 There's also a roller coaster, one of the world's fastest. My crew went to Ferrari World. I did not. But on the drive out to the Du Arena every day, I passed things like a giant office building that was in the shape of effectively like a military canteen. Right, like a giant disc,
 
 [00:06:55] Will:  
-like the old school World War One flat ones.
+Like the old school World War One flat ones.
 
 [00:06:57] Adam:  
 Yeah, just like a disc with flat sides. I passed these buildings, which we kept calling the pineapples. These two buildings in the shape of sort of cucumbers with this outer shell on them. Now, this outer shell is something you see a lot in the Middle East because you want light in your building, but you don't want direct sunlight. That's just it's hard to chill a place when direct sunlight is shining into it. So, this outer shell was sort of a lattice of triangles, except the triangles were moving ceramic louvers. That when the sun was in that direction, the louvers closed, and so these louvers changed which ones were open based on the sun's path through the course of the day. So,
@@ -482,7 +482,7 @@ Really, mom and dad and two brothers.
 No
 
 [00:16:36] Will:  
-girlfriend.
+Girlfriend.
 
 [00:16:38] Norm:  
 Just just mom and dad and girlfriend.
@@ -752,7 +752,7 @@ Well, I mean, I was astonished by Mount Shasta. We, when we went to Whistler, we
 Oh yeah,
 
 [00:21:05] Adam:  
-it's astonishing to me.
+It's astonishing to me.
 
 [00:21:06] Will:  
 It's the thing that that my wife said when we drove through Shasta the first time was like, man, it's California has some amazing stuff. If Shasta is not the thing that everybody comes to in California, right? Yosemite is pretty rad because everybody like Shasta's like, oh yeah, by the way, also up there, you can go to Mount Shasta.
@@ -824,7 +824,7 @@ Right.
 Is the other is you know it's because they're federal in large part. I think they're federally supported or supported by as well as by several massive trusts
 
 [00:23:47] Norm:  
-and Kickstarter.
+And Kickstarter.
 
 [00:23:48] Will:  
 And yeah, and there's a Kickstarter, and they charge for parking. So parking was $15. Yeah, which goes directly towards supporting the. Anyway,

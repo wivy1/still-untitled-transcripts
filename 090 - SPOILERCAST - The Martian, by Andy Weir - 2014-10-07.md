@@ -635,7 +635,7 @@ Few hundred thousand  calories.
 Martian soil, then like a little bit of earth soil, then his own you know bacteria
 
 [00:17:04] Will:  
-poop,
+Poop,
 
 [00:17:09] Adam:  
 his own poop, his night soil.
@@ -809,7 +809,7 @@ Those are real things. The water reclaimer is on the ISS right now.
 Yeah.
 
 [00:20:56] Will:  
-they drink their own pee every day.
+They drink their own pee every day.
 
 [00:21:01] Norm:  
 Wow. And then they detach it and They're big things, and
@@ -908,7 +908,7 @@ I got teary a whole  bunch of times in this book.
 Oh, I was. And the so then, okay, so then midway through, there's a success. There's a there's an attempt to send a probe with food to cover the gap because even with the potatoes, yes, even with successful potato growth, he's not going to have enough calories to last for the next Mars mission. At that point, they say, " Okay, we'll take a big booster. We're going to load it up as fast as we can with food and radios and stuff, and blast it off to him. And then it blows up 30 seconds after it takes off.
 
 [00:23:58] Norm:  
-contact  scenario.
+Contact  scenario.
 
 [00:23:58] Will:  
 And the way they just and they describe in great detail exactly why it blows.
@@ -1046,7 +1046,7 @@ It's a sentence. It's like one sentence.
 But he does that. He does that. He brings in that drama of showing you the characters in their private moments with their families. Yeah,
 
 [00:27:19] Will:  
-beautiful. The guy who has a two year old kid. And he said, "
+Beautiful. The guy who has a two year old kid. And he said, "
 
 [00:27:19] Adam:  
 His wife is pissed.
@@ -1067,7 +1067,7 @@ That I think would be better translated in movie form because we're talking abou
 And then they're going to have to blast bye-bye.
 
 [00:27:49] Norm:  
-then they go, " We have to come back." And then goodbye for another two years,
+Then they go, " We have to come back." And then goodbye for another two years,
 
 [00:27:52] Adam:  
 Right? And home again means that they can actually talk to their family with only like a six-second delay.
@@ -1559,7 +1559,7 @@ Yeah.
 Yeah, just because I love Allison Janney as the head of PR from,
 
 [00:40:39] Norm:  
-and her frustrated, like just like disgust just like I'm sick of this.
+And her frustrated, like just like disgust just like I'm sick of this.
 
 [00:40:44] Will:  
 Fuck you guys.
@@ -1643,7 +1643,7 @@ Sam something.
 I know everyone's yelling at your computer because we're old and we can't remember shit. I'm sorry. The lead guy in
 
 [00:41:57] Will:  
-space is dangerous.
+Space is dangerous.
 
 [00:41:59] Adam:  
 Space.

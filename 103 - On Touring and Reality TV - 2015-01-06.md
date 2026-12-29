@@ -86,7 +86,7 @@ Creepy. I was very gratified to see.
 You gotta turn this around.
 
 [00:03:02] Adam:  
-when I went to my high school reunion. That every woman that I had gone to high school with had grown into the most beautiful. Woman, I mean, my wife, my first wife, who came to that reunion with me, was like, " You serious about high school? All these these they're all gorgeous. They really like they had all blossomed into just beautiful women. It was very satisfying. I right, I mean,
+When I went to my high school reunion. That every woman that I had gone to high school with had grown into the most beautiful. Woman, I mean, my wife, my first wife, who came to that reunion with me, was like, " You serious about high school? All these these they're all gorgeous. They really like they had all blossomed into just beautiful women. It was very satisfying. I right, I mean,
 
 [00:03:22] Will:  
 It's a different future, right? If you decided to stay at home and open up a gas station, that's the one of the potential futures.
@@ -251,7 +251,7 @@ They're real people, as opposed to fake people.
 Well, when you're in school, the position of authority and wisdom.
 
 [00:06:34] Adam:  
-they're just a thing.
+They're just a thing.
 
 [00:06:35] Norm:  
 And I went to a friend's wedding a couple months back, and one of our high school teachers was there, and that's the best thing.
@@ -269,7 +269,7 @@ the teachers were actively mocking you?
 Like that track teacher tried to tape up kids' balls or something
 
 [00:06:56] Norm:  
-like that. I don't want to repeat some of this stuff on air. That happened
+Like that. I don't want to repeat some of this stuff on air. That happened
 
 [00:06:58] Adam:  
 In my high school,
@@ -470,7 +470,7 @@ One of my favorite people.
 So okay, so it seems like also the kind of that theater that you could do like some sort of enormous benefit concert with like 300 people appearing and all that kind of stuff too. And
 
 [00:09:42] Adam:  
-look, normally we were selling between 2,000 and 3,000 tickets out on the tour, and to be honest, our sales at the Nokia weren't close to filling the joint. But the I forget this every time I perform there. That is, it's a terrific hall because even when it's not full, it feels full. Like, and that's good theater design, and that's also good seating arrangement by the house itself. We stood there on stage, and it sounded and looked like we were playing to a full house.
+Look, normally we were selling between 2,000 and 3,000 tickets out on the tour, and to be honest, our sales at the Nokia weren't close to filling the joint. But the I forget this every time I perform there. That is, it's a terrific hall because even when it's not full, it feels full. Like, and that's good theater design, and that's also good seating arrangement by the house itself. We stood there on stage, and it sounded and looked like we were playing to a full house.
 
 [00:10:11] Will:  
 Well, we were sitting fairly back in the audience. It looked like a full house because they had spaced everybody out really, really nicely. They
@@ -536,13 +536,13 @@ Yeah, they got to share a party.
 But my sister and I did that. We had birthdays a month apart, and the non-birthday kid always got a present on the day. My
 
 [00:12:22] Will:  
-parents would just lock us in the box.
+Parents would just lock us in the box.
 
 [00:12:23] Norm:  
-very very generous parents. Yeah,
+Very very generous parents. Yeah,
 
 [00:12:25] Adam:  
-we were poor. Like, but that was the thing that you did to make sure that the kid wasn't.
+We were poor. Like, but that was the thing that you did to make sure that the kid wasn't.
 
 [00:12:31] Will:  
 If we complained, we just got locked in the basement.
@@ -1151,7 +1151,7 @@ The first season, right?
 On both seasons, they would say, " Oh, were you really mad at that person?" I'd say, " No, I wasn't mad. I wasn’t. Yeah." Like,
 
 [00:31:39] Norm:  
-can you fight back?
+Can you fight back?
 
 [00:31:41] Frank Ippolito:  
 Yeah, you can fight back because if you don't say it to them, they can't air it.

@@ -104,7 +104,7 @@ I mean, the antique thing is an interesting case because I spent my parents coll
 Yep,
 
 [00:04:17] Will:  
-like in the South and the Northeast as a kid, and just by osmosis, you get the feel, and it's stuff that you kind of don't notice as a whole all the time, but you'll notice that like oh these joints are too good, so these dovetails are too good. This is probably made by a machine in the maybe even like the late 1800s as a knockoff of the thing that would have been 100 years older that you actually want.
+Like in the South and the Northeast as a kid, and just by osmosis, you get the feel, and it's stuff that you kind of don't notice as a whole all the time, but you'll notice that like oh these joints are too good, so these dovetails are too good. This is probably made by a machine in the maybe even like the late 1800s as a knockoff of the thing that would have been 100 years older that you actually want.
 
 [00:04:41] Adam:  
 Yes,
@@ -323,7 +323,7 @@ I'm heading up to Gold Country tonight, and I'm going to bring the skateboard, t
 Oh yeah,
 
 [00:09:40] Adam:  
-right. So if I need to get some fuel, I jump on that. Woo, road! I don't have yeah. That's awesome.
+Right. So if I need to get some fuel, I jump on that. Woo, road! I don't have yeah. That's awesome.
 
 [00:09:46] Norm:  
 We’ll get you a boosted to test also.
@@ -701,7 +701,7 @@ And how effective and poisonous it is.
 And it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her manipulation of the willful ignorance. This we did talk about this a little bit. Like the rise of modern American conservatism,
 
 [00:18:00] Adam:  
-and it was fascinating to me as they went 5,000 years in the future that you had a culture built on a suspicious approach to that type of [unclear: well, some help./some healthy.]
+And it was fascinating to me as they went 5,000 years in the future that you had a culture built on a suspicious approach to that type of [unclear: well, some help./some healthy.]
 
 [00:18:14] Will:  
 [unclear: It/Well, it] was racism. Yeah, I mean, it was look, it was unabashed racism. Yeah, these people are opportunists. These people help everyone. These people. Yeah, and that's like I found that part. Well, first off, I loved the idea that they had spent a significant portion of the last 5,000 years blasting comets back onto the surface and doing things, reseeding it to make Earth habitable, making these doing these massive engineering projects on a multi generational scale.
@@ -758,7 +758,7 @@ That's all the fun part.
 It sets the stage for an even greater conflict. Because I think what I think. My thought at the end of this was that the differences in the seven Eves races, the races that spawned from the seven characters at the end of part two,
 
 [00:20:39] Norm:  
-right,
+Right,
 
 [00:20:39] Will:  
 was that the kind of fascist uprising of Dinah's father's clan that dug in under the mountains and had to take extreme measures when they ran out of you know things like birth control, right? Like they became essentially a fascist state. And at the same time, we know nothing about Ivy's husband's pingers who lived who [unclear: who/-] adapted to live under the ocean
@@ -800,7 +800,7 @@ And that is what's crazy.
 The endurance we will change the way we live, the way we will go to [unclear: the/these] extreme lengths, but we can make it. Which leads you to think, man, if that was going to happen now. I don't think we would like it was so optimistic. The two years it took in this in the first half of the book.
 
 [00:21:47] Adam:  
-right of throwing up
+Right of throwing up
 
 [00:21:48] Norm:  
 of throwing up the capsules and humanity basically uniting all the engineers and all the scientists, all the private companies, all these lucky things happening.
@@ -845,7 +845,7 @@ Oh, I think so too, especially when you read the interviews and see that, and we
 World building,
 
 [00:23:43] Adam:  
-world building, exciting passion went into, and it's sort of arbitrary how you where you stop that. So I really I found the set of reveals about the new world to be thrilling. I really liked the opening of the descendant of Dinah flying in the ultralight and riding the drafts [unclear sequence: Adam: again./Norm: Kath.] The deep dive into a technology that almost exists now that if given enough oxygen could burn more brightly. That is
+World building, exciting passion went into, and it's sort of arbitrary how you where you stop that. So I really I found the set of reveals about the new world to be thrilling. I really liked the opening of the descendant of Dinah flying in the ultralight and riding the drafts [unclear sequence: Adam: again./Norm: Kath.] The deep dive into a technology that almost exists now that if given enough oxygen could burn more brightly. That is
 
 [00:24:16] Norm:  
 or necessity
@@ -917,13 +917,13 @@ Oh, Reign of Fire
 Reign of Fire
 
 [00:27:24] Adam:  
-oh is it yeah
+Oh is it yeah
 
 [00:27:25] Will:  
 [unclear: You know,/-] it's great they act out Star Wars yeah for the kids
 
 [00:27:28] Norm:  
-yes
+Yes
 
 [00:27:29] Adam:  
 Pause just for a second
@@ -1049,7 +1049,7 @@ I want sequels. And I love the idea that it could potentially become a televisio
 Oh yes. I love the very X Men style of the third part of the book, but the doc Doc Hu in his wheelchair, and you have the beast like. Bards,
 
 [00:30:45] Adam:  
-yes, yes, right, and the ones who must fight [unclear: and the./-]
+Yes, yes, right, and the ones who must fight [unclear: and the./-]
 
 [00:30:48] Norm:  
 Yes, oh, it’s the way [unclear: the Thor’s hammer/the scry]. Yes,
@@ -1073,10 +1073,10 @@ It's all just mechanical based.
 Yeah, the I mean, and that so that that was my favorite part of the third part of the book is all of the what how if you have infinite mass in orbit and iron and nickel and you're very rich in those things that are going to be hard for say people under the sea to get to like how do you adjust your technology
 
 [00:31:24] Norm:  
-without rocket fuel
+Without rocket fuel
 
 [00:31:25] Will:  
-without using without having a lot of rocket fuel without having a lot of fossil fuels consumables [unclear: How,/-] yeah how does it work and it's fascinating
+Without using without having a lot of rocket fuel without having a lot of fossil fuels consumables [unclear: How,/-] yeah how does it work and it's fascinating
 
 [00:31:34] Adam:  
 I'm also there Am I right that there's a book of illustrations inspired by the book?

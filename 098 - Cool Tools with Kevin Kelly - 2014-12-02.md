@@ -1211,7 +1211,7 @@ One of the cool tool recommenders recommends a particular brand as infallible be
 But zip ties are just. Zip ties are
 
 [00:42:31] Kevin:  
-fantastic.
+Fantastic.
 
 [00:42:33] Adam:  
 Fantastic. Along with zip ties, I'm gonna suggest the little Ziploc baggies, glassine bags. Tap plastic sells them in every size imaginable. And having for a project, you're working on a project. It's dinner time. You got to put it away, and you can put the little tiny screws that you've got in these bags and label them. I do it constantly to store projects.
@@ -1286,7 +1286,7 @@ It doesn't work for me. Well, and also it's the what the six holes in a row
 Yeah
 
 [00:44:12] Norm:  
-yes yeah that works I'll
+Yes yeah that works I'll
 
 [00:44:13] Will:  
 I'll tell you the secret is to just never put anything anywhere that but above an outlet. So look for the wall ganging plate, and it's either gonna be the left or the right, and then go up. It's done.
@@ -1469,7 +1469,7 @@ You just put a lot of friction on a surface and
 Exactly
 
 [00:47:51] Adam:  
-vise grips are amazing.
+Vise grips are amazing.
 
 [00:47:52] Will:  
 So my father always used to say that the easiest way to destroy a piece of farm equipment is to give a farmhand some vise grips.
