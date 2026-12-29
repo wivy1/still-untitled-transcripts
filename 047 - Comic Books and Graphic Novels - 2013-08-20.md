@@ -269,7 +269,7 @@ So let's just talk about comic books.
 Okay.
 
 [00:07:13] Will:  
-I I'm a late. I was a late entry to comic books. Like we, my father had a big box of like '50s era Batman's Detective Comics, I guess, and stuff like that that were you know had been obviously much loved and read as a child. Yeah. But like I, I didn't. I grew up in the. I was living in a rural area, so I didn't have a like a corner store. I could go down and pick up the weekly comic books at. And they. I don't think they even sold them in the grocery store, which is weird, I guess. So I didn't really get into comics until I was an adult, fully like the Watchmen. Somebody loaned me a copy of Dark Knight Rises, and I was like, " This is amazing. Why have I not been - Returns. Sorry. See, I told you I'm terrible at this.
+I I'm a late. I was a late entry to comic books. Like we, my father had a big box of like '50s era Batman's Detective Comics, I guess, and stuff like that that were you know had been obviously much loved and read as a child. Yeah. But like I, I didn't. I grew up in the. I was living in a rural area, so I didn't have, like, a corner store. I could go down and pick up the weekly comic books at. And they. I don't think they even sold them in the grocery store, which is weird, I guess. So I didn't really get into comics until I was an adult, fully like the Watchmen. Somebody loaned me a copy of Dark Knight Rises, and I was like, " This is amazing. Why have I not been - Returns. Sorry. See, I told you I'm terrible at this.
 
 [00:07:51] Adam:  
 Well, Dark Knight Returns, Dark Knight Rises is the last.

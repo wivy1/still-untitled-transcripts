@@ -230,7 +230,7 @@ You know what I've been thinking about doing recently? I've been thinking about 
 Yeah.
 
 [00:10:03] Adam:  
-Which means that when you know when Idoru comes out, I can't remember anything that happened in All Tomorrow's Parties.
+Which means that, you know, when Idoru comes out, I can't remember anything that happened in All Tomorrow's Parties.
 
 [00:10:09] Will:  
 But they're not; they're only loosely connected. I mean, it's the secondary characters are kind of in the same universe.

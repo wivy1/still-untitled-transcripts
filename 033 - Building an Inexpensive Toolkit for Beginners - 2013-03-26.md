@@ -1331,7 +1331,7 @@ Yeah, yeah, yeah. Absolutely.
 Wow.
 
 [00:38:42] Adam:  
-And three in one oil is absolutely the thing to maintain your bicycle chain or to make sure that the you know the machine or bearing that you're working on stays good
+And three in one oil is absolutely the thing to maintain your bicycle chain or to make sure that, you know, the machine or bearing that you're working on stays good
 
 [00:38:51] Will:  
 For squeaky doors.
