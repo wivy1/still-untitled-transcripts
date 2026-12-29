@@ -830,7 +830,7 @@ One of the things that I did when I was a kid, that my mom did actually for me, 
 Yeah.
 
 [00:24:53] Will:  
-And put a old chopping board on it. It was a wood wood at the time. But that became the thing, the place where projects lived, because when I was done and needed to go away, you could just pick up the whole tray, go put in the garage, it was out of the way. But it had legs, so I could sit on the floor and work on it. Didn't have to be on the kitchen table, whatever. A tape measure, level, square?
+And put a old chopping board on it. It was a wood at the time. But that became the thing, the place where projects lived, because when I was done and needed to go away, you could just pick up the whole tray, go put in the garage, it was out of the way. But it had legs, so I could sit on the floor and work on it. Didn't have to be on the kitchen table, whatever. A tape measure, level, square?
 
 [00:25:11] Adam:  
 A square is fantastic. A level, you are not going to need that as a beginning maker.

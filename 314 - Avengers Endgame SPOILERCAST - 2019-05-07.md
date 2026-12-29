@@ -419,7 +419,7 @@ So okay,
 All right. Are we ready?
 
 [00:10:20] Will:  
-I got one more big takeaway, and then I'll then we can go. The thing that amazed me, going back and watching the first Iron Man 20 years, 10 years ago, a lifetime or two ago at this point, feels like. And then this movie is how the look and feel, with a few notable exceptions, has of those characters has remained really, really. It feels like part of a continuity, despite the fact that they've had you know five directors, seven directors doing Iron Man in different movies, and you know different costumers and different different set designers. It all feels contiguous in a way that I would when they started doing this. It was one of the things we talked about. Is it even possible for them to maintain a look and feel and style across a decade
+I got one more big takeaway, and then I'll then we can go. The thing that amazed me, going back and watching the first Iron Man 20 years, 10 years ago, a lifetime or two ago at this point, it feels like. And then this movie is how the look and feel, with a few notable exceptions, has of those characters has remained really, really. It feels like part of a continuity, despite the fact that they've had you know five directors, seven directors doing Iron Man in different movies, and you know different costumers and different different set designers. It all feels contiguous in a way that I would when they started doing this. It was one of the things we talked about. Is it even possible for them to maintain a look and feel and style across a decade
 
 [00:11:01] Adam:  
 And that's.

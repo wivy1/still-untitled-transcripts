@@ -968,7 +968,7 @@ He totally does.
 At the one of the final scenes, last scene with him in it, where they have their father to son moment at the rock club, it's so powerful, and
 
 [00:24:40] Adam:  
-And you know it's so powerful, and yet his character is still a little bit full of shit, and yet still saying all this great stuff. Like it's Hawke just plays it as it lays, right? I mean, his body's older; he's not trying to hide that it's older. In fact, he puts on this amazingly terrible haircut that's just fabulous for someone who I'm sure, if you met him, you'd be like, Jesus Christ, that dude is one handsome dude. I mean, he plays it down so nicely.
+And you know it's so powerful, and yet his character is still a little bit full of shit, and yet still saying all this great stuff. Like it's - Hawke just plays it as it lays, right? I mean, his body's older; he's not trying to hide that it's older. In fact, he puts on this amazingly terrible haircut that's just fabulous for someone who I'm sure, if you met him, you'd be like, Jesus Christ, that dude is one handsome dude. I mean, he plays it down so nicely.
 
 [00:25:07] Norm:  
 There are two things in the filmmaking I thought that was really smart. One is the music; we had to call that out, and that was probably, I mean, the music was done at the end,

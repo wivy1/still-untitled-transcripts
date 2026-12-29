@@ -389,7 +389,7 @@ And it's a garage that's you know it's not full full, but there's lots of shelve
 Try a blower.
 
 [00:17:37] Will:  
-I, that was my first thought, but she rightly suggested that that was probably just going to spoil it - spread the problem around rather than necessarily solve it. I have purchased a duster with a vacuum hose attachment to it.
+I, that was my first thought, but she rightly suggested that that was probably just going to spread the problem around rather than necessarily solve it. I have purchased a duster with a vacuum hose attachment to it.
 
 [00:17:48] Adam:  
 There you go.
@@ -449,7 +449,7 @@ Mm-hmm.
 I about once a year I head over to a beauty supply store and buy like 60 finger sanders of every grit that there is, and I also invest in really good sandpaper which lasts longer, doesn't give up its grit as quickly, and gives me a lot more bang for my buck over the time.
 
 [00:20:34] Will:  
-Fantastic. Anything else we should talk about? On I think we've covered high points pretty well here.
+Fantastic. Anything else we should talk about? I think we've covered high points pretty well here.
 
 [00:20:39] Adam:  
 I think the DIY world is replete with lots and lots of instruction. The main thing is that lots of people want to learn something, and lots of people have in their mind. Everyone has in their mind something they want to learn. The real trick is you've got to learn from a project. My kids are both at 13, quite accomplished musicians, and it's all from School of Rock.

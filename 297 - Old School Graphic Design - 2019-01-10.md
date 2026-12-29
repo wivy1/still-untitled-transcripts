@@ -961,10 +961,10 @@ Isn't it? Great,
 [00:28:59] Will:  
 It is. It is difficult to watch at times. It is very, very intense.
 
-[00:28:59] Adam:  
+[00:29:05] Adam:  
 Yes,
 
-[00:28:59] Will:  
+[00:29:05] Will:  
 It does. I don't want to spoil stuff. But the opening, it's like that entire story is told in the first like five minutes of the movie, and it's just up to you to get there with Tom Cruise by the end.
 
 [00:29:22] Adam:  

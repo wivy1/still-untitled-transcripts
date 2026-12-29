@@ -734,13 +734,13 @@ Joey's moving.
 Yeah, I am moving out of San Francisco down to the Los Angeles area.
 
 [00:25:19] Adam:  
-He's not. He's not leaving. Tested, not by any means.
+He's not - he's not leaving Tested, not by any means.
 
 [00:25:22] Norm:  
 Yeah.
 
 [00:25:22] Joey Fameli:  
-Um. No. Yeah. I'll be doing. You know. I'll be closer to Frank and some of our stuff that we do in L. A. It's basically just setting up another arm of tested, and I'll be up here quite a bit, and working with everybody as much as I can, just in a different area, different environment.
+Um. No. Yeah. I'll be doing - you know, I'll be closer to Frank and some of our stuff that we do in L. A. It's basically just setting up another arm of Tested, and I'll be up here quite a bit, and working with everybody as much as I can, just in a different area, different environment.
 
 [00:25:36] Norm:  
 Yeah. The food tour, the last food tour of S. F. You got to do a

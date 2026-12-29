@@ -188,7 +188,7 @@ Yeah. Like this is a generational thing, not necessarily.
 Right.
 
 [00:06:35] Will:  
-You, in another episode, you talked about having access to the charge account at the hardware store. So when you wanted to make something, you just went down. You, if you needed $15 worth of stuff, you bought $15 worth of stuff and loaded on the bike and took it home.
+You, in another episode, you talked about having access to the charge account at the hardware store. So when you wanted to make something, you just went down. If you needed $15 worth of stuff, you bought $15 worth of stuff and loaded on the bike and took it home.
 
 [00:06:45] Adam:  
 And it went even farther than that. By the time I was, I guess, 14, 15, I think. I was in art class in high school, and my art teacher, Mr. Benton, who I think might still be there, had a project. You have to build something completely out of corrugated cardboard. Now I'd worked with cardboard before, and I came home and I told my dad, "I get to build stuff out of cardboard." He's like, "Great, get in the car." And I got in the car, and he drove me all the way to his art supply store in Westchester County, and he bought me 10 sheets of 24 by 36 standard brown corrugated clean sheets, and I have to tell you the thrill that I got from-

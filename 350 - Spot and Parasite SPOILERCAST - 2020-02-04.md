@@ -857,7 +857,7 @@ I was gonna say like a '70s, like a '70s,
 Like an Alan Pakula film, or something like that.
 
 [00:24:45] Will:  
-Yeah, yeah, yeah. Whereas the other the expensive home is shot almost like The Island, like not like a Michael Bay film, but you know how The Island had that whole golden hour the whole thing felt like it was shot in the golden hour. It's a terrible.
+Yeah, yeah, yeah. Whereas the other the expensive home is shot almost like The Island, like not like a Michael Bay film, but you know how The Island had that whole golden hour - the whole thing felt like it was shot in the golden hour. It's a terrible.
 
 [00:24:59] Adam:  
 Ewan McGregor film?
