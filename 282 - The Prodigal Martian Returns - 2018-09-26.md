@@ -329,7 +329,7 @@ Was this your first time to New York Maker Faire?
 It was.
 
 [00:05:50] Will:  
-I so Norm and I have been. I've been in three, three or four times now. I think.
+So Norm and I have been. I've been in three, three or four times now. I think.
 
 [00:05:53] Adam:  
 Yeah.
@@ -410,7 +410,7 @@ That's what they're there for.
 [Adam] Yeah. [Will] They're there to write and file stories. [Adam] It's a professional thing.
 
 [00:08:59] Adam:  
-But this was, yeah, I think it was one of their. I think it was might be the first time they were all together in front of a crowd, wanting to hear about what they were really talking about, just extemporaneously.
+But this was, yeah, I think it was one of their. I think it might be the first time they were all together in front of a crowd, wanting to hear about what they were really talking about, just extemporaneously.
 
 [00:09:10] Will and Adam:  
 That's awesome. [unclear actor: Will / Adam] Yeah,

@@ -608,7 +608,7 @@ Yeah,
 And the materials, which was often one of the more difficult things to expense when I was making $11 an hour.
 
 [00:17:27] Will:  
-Well, when I built shell, I built shelves a few months ago, and the materials were $500, $600,
+Well, when I built shelves a few months ago, and the materials were $500, $600,
 
 [00:17:31] Adam:  
 Right?

@@ -406,7 +406,7 @@ Just so incredible.
 [00:11:45] Will:  
 Well, and the FBI agent across the street Noah yeah is is
 
-[00:11:45] Norm:  
+[00:11:48] Norm:  
 Yeah the sort of best friend from Truman Show
 
 [00:11:50] Will:  

@@ -314,7 +314,7 @@ Yeah, you were in New Mexico of all places.
 Beautiful Santa Fe, New Mexico. What an amazing and beautiful town! One of my favorite areas of the country. I have lots of friends in Albuquerque and Santa Fe, and we went down for NOMCON, Nation of Makers' first annual convention.
 
 [00:06:31] Norm:  
-So I know I've you know been to the website. I know about the organization, right? That you're on the board of, but what does the conference for Nation Makers mean?
+So I know I've you know been to the website. I know about the organization, right? That you're on the board of, but what does the conference for Nation of Makers mean?
 
 [00:06:41] Will:  
 I think you should explain what Nation of Makers is. In case people don't remember,
