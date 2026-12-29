@@ -752,7 +752,7 @@ I totally agree.
 No contest.
 
 [00:17:20] Adam:  
-Agree. I just felt like I felt narratively, the film did not leave me feeling like I watched a story as much as. Two hours of things happening,
+Agree. I just felt like I felt narratively, the film did not leave me feeling like I watched a story as much as two hours of things happening,
 
 [00:17:29] Will:  
 So I, I

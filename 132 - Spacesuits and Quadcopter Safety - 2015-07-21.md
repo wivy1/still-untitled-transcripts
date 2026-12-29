@@ -878,7 +878,7 @@ I actually thought this is a movie that has no plot. They haven't figured out an
 So I was looking at caricatures, and I liked all of them except for kind of ironically the Will Smith one.
 
 [00:24:45] Adam:  
-Yeah. I mean, and Viola Davis just amazing, right? Just wonderful characterization, and from what I've been reading, that's very faithful to the character that she's playing, but. We've become attuned to trailers and what they might be communicating, and such a lack of plot tells me that I feels like there might not be something there.
+Yeah. I mean, and Viola Davis just amazing, right? Just wonderful characterization, and from what I've been reading, that's very faithful to the character that she's playing. But we've become attuned to trailers and what they might be communicating, and such a lack of plot tells me that I feels like there might not be something there.
 
 [00:25:07] Will:  
 I thought it was more of a teaser than a trailer, and I was expecting glimpses of what's to come. Not here's what the plot of this film is.
