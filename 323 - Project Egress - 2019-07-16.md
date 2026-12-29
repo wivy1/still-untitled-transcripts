@@ -62,7 +62,7 @@ They have the things.
 They have incredible. Not only is it an incredible institution culturally, scientifically, but they also have incredible facilities for the preservation and restoration of America's history. Most famously, they've spent the last couple of years getting an endowment and getting donations to repair and restore Neil Armstrong's original moon suit, the A7L suit made by ILC Dover that he wore on the moon surface as the first man to step on an extraterrestrial body, and we're going to go film in that lab. We're going to go get some stories from around the Smithsonian. They have been super generous with us on Tested. So not only are we going there to participate in, what we haven't even talked about.
 
 [00:02:16] Norm:  
-I know. A little bit.
+I know. The big one.
 
 [00:02:18] Adam:  
 I'm over segueing, Norm.

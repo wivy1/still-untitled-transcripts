@@ -737,7 +737,7 @@ They learn it from the comic books.
 Yeah,
 
 [00:23:00] Norm:  
-It's the very same thing that happens, and I mean, a lot of what you're paying for is the convergence of, and it's a testament that you love Guardians for a different reason than you love Thor, and for a different reason than you love Winter Soldier, and the fact that they can share the same screen time, that is something that only like Marvel can do.
+It's the very same thing that happens. And I mean, a lot of what you're paying for is the convergence of... And it's a testament that you love Guardians for a different reason than you love Thor, and for a different reason than you love Winter Soldier. And the fact that they can share the same screen time, that is something that only like Marvel can do.
 
 [00:23:17] Will:  
 And that's the good, like that's a lot of what's good about these big mashup movies, right? Is when you see it started with The Incredibles for me, really, when the two kids realize that they can make the force field hamster ball in The Incredibles and like go super fast and get away, and like they're stronger together. It happened again in The Avengers when Thor and Captain America and Iron Man are fighting, and Thor whacks Captain America's shield and like the forest levels,

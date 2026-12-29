@@ -1706,7 +1706,7 @@ Oh really
 The moment I saw her
 
 [00:50:56] Adam:  
-Oh I was not and at the end of the movie when Deckard walks in and she turns and walks towards him and that's when you realize she looks just like Sean Young I was like oh
+Oh, I was not. And at the end of the movie when Deckard walks in and she turns and walks towards him and that's when you realize she looks just like Sean Young, I was like, oh.
 
 [00:50:56] Norm:  
 Yeah

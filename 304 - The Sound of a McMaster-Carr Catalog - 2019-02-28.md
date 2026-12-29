@@ -512,7 +512,7 @@ Are you not familiar with this catalog?
 No, I never. That is massive.
 
 [00:20:02] Adam:  
-This is one of the this is this object here is something that the web can't do, and that is you can flip through this and not only look at gloves or solenoids or angled barbs or whatever and see every variant of every kind of mechanical part, factory part, construction piece, adhesive, wheel, shackle, bracket there is, but also at the beginning of each section, there's explanations about how these are used and what industries they're used in. It is, I've learned so much about making stuff just from flipping through this catalog. And they do this. McMaster-Carr, to be clear, was one of the first people to go deeply online with a very searchable version of this. And yet, still, there's an aspect of flipping through this that's just like can't be equated digitally.
+This is one of the this is this object here is something that the web can't do, and that is you can flip through this and not only look at gloves or solenoids or angled barbs or whatever and see every variant of every kind of mechanical part, factory part, construction piece, adhesive, wheel, shackle, bracket there is, but also at the beginning of each section, there's explanations about how these are used and what industries they're used in. It is, I've learned so much about making stuff just from flipping through this catalog. And they do - this McMaster-Carr, to be clear, was one of the first people to go deeply online with a very searchable version of this. And yet, still, there's an aspect of flipping through this that's just like can't be equated digitally.
 
 [00:20:51] Joey:  
 Let me see that for a minute.

@@ -518,7 +518,7 @@ So, obviously, the internet's packed with people doing exactly this, but there i
 Yeah,
 
 [00:16:15] Adam:  
-And this is one of those ones where. That is a. It's a complicated issue. It's not complicated. Whoever's doing that with other people's IP is shitty, and like that's bad. But how much energy should you expend as an artist and someone who hopes to make a living from your work? How much is it worth your time to go deal with that? My thinking is, in most cases, probably not much.
+And this is one of those ones where that is a... It's a complicated issue. It's not complicated. Whoever's doing that with other people's IP is shitty, and like that's bad. But how much energy should you expend as an artist and someone who hopes to make a living from your work? How much is it worth your time to go deal with that? My thinking is, in most cases, probably not much.
 
 [00:16:39] Will:  
 I mean, that's the place that this conversation went is I just mostly say thanks and ignore those because it's not worth chasing those down, because the takedown process for all the different sites is involved enough that it's not worth the hassle to stop somebody from selling three T-shirts.

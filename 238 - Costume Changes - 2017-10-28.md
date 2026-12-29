@@ -704,7 +704,7 @@ Yeah, no, I'm just you have
 Trigger warning. I, I, I mean, the thing I love about Fincher is he kind of he has same he follows the same things, but he never really does the same thing twice. Like, like each of his movies stands alone and is a either shot in a completely unique way or is is a completely unique kind of story or is you know yeah
 
 [00:18:28] Adam:  
-Totally well so you know Tarantino is fond of saying that he writes movies so that if you came in anywhere in the movie you'd be like how did we get here
+Totally. Well, so you know Tarantino is fond of saying that he writes movies so that if you came in anywhere in the movie you'd be like, how did we get here?
 
 [00:18:28] Will:  
 Yeah

@@ -1102,11 +1102,11 @@ It's also like you know we were saying he doesn't take an easy way out. It's rig
 [00:28:57] Will:  
 Like so, I was listening to the Untitled Rothfuss podcast the other day, which just wrapped up. It's a wonderful wonderful show. If you haven't listened to it, they talked about what makes good science fiction, and part of it is that there's a logically consistent internal narrative.
 
-[00:28:57] Adam:  
+[00:29:12] Adam:  
 Yeah.
 
 [00:29:12] Will:  
-And part of the thing that appeals to a lot of people who read genre fiction is that figuring out that internal that that logical consistency consistent world is the fun of the book, right? Is a lot of the fun of the book. That's why a lot of genre fiction doesn't have to have lovely prose in order to be successful. It's you're kind of taking apart this puzzle.
+And part of the thing that appeals to a lot of people who read genre fiction is that figuring out that internal that that logical consistency consistent world is the fun of the book, right? It's a lot of the fun of the book. That's why a lot of genre fiction doesn't have to have lovely prose in order to be successful. It's you're kind of taking apart this puzzle.
 
 [00:29:30] Adam:  
 It's like a different part of your brain is activated.

@@ -719,7 +719,7 @@ And Brazil specifically, as just it's so important, and we've talked about it. W
 Right.
 
 [00:23:15] Will:  
-The thing that I found because I find myself talking to people who are in the creative fields a lot more often these days and it is almost a universal that if you need to give somebody like the other day I was talking about a visual reference that is a way to show a person is a person without doing a ton of work we were talking about putting a picture of a physical picture on top of an avatar in what I do
+The thing that I found because I find myself talking to people who are in the creative fields a lot more often these days, and it is almost a universal that if you need to give somebody like the other day I was talking about a visual reference that is a way to show a person is a person without doing a ton of work. We were talking about putting a picture of a physical picture on top of an avatar in what I do.
 
 [00:23:38] Adam:  
 Yeah

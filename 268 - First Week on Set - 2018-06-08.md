@@ -125,7 +125,7 @@ So it's funny, like you say that you kind of calmly guide him through that. Ther
 Oh, yeah.
 
 [00:03:27] Will:  
-And how do I tell the owner that they're wrong? And the answer is the same every time. Somebody comes in, is like, "Look, if this is what this person's serving, they know that they're serving this. This is what they want to serve. You know, this is what their customers want. You are the new guy here. You either get with the program or you leave." And but the point the larger point is, there's a million ways to make coffee, and then none of them are wrong. This is the same thing. There's a million ways to do a lot of this stuff, and it's all right if it gives you the right answer. It’s the result you want.
+And how do I tell the owner that they're wrong? And the answer is the same every time. Somebody comes in, is like, "Look, if this is what this person's serving, they know that they're serving this. This is what they want to serve. You know, this is what their customers want. You are the new guy here. You either get with the program or you leave." And, but the point... the larger point is, there's a million ways to make coffee, and then none of them are wrong. This is the same thing. There's a million ways to do a lot of this stuff, and it's all right if it gives you the right answer. It’s the result you want.
 
 [00:03:58] Kayte:  
 Totally.
