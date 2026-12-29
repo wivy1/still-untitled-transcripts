@@ -41,7 +41,7 @@ He was in the room where it happened.
 Yeah, he was in the room where it happened.
 
 [00:00:47] Norm:  
-And of all the people we know, and We spent a lot of time with people we know thinking about the future. He's been thinking about quote unquote what the future is for a very, very long time. He's still doing
+And of all the people we know, and we spent a lot of time with people we know thinking about the future. He's been thinking about quote unquote what the future is for a very, very long time. He's still doing
 
 [00:00:56] Adam:  
 [unclear: it today. I learned / also a guy who learned] when he was in high school. I want to make magazines. All I want to do is publish magazines. Like he's a born and bred, Adam Rogers is another one, right? Just like I want.

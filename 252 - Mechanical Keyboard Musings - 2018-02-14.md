@@ -860,7 +860,7 @@ Well, Slamhound is a William Gibson term, and it's the opening of either a short
 Yeah, and even that episode of Black Mirror, Metalhead, could not imagine what we have now, which are these robotic dogs that can open doors.
 
 [00:21:31] Will:  
-Yeah, It's from Count Zero, which is, I think, my favorite of those early William Gibson books.
+Yeah, it's from Count Zero, which is, I think, my favorite of those early William Gibson books.
 
 [00:21:35] Adam:  
 Is that the opening line of Count Zero?
@@ -878,7 +878,7 @@ And I'm messing it up, and it's brilliant. But nobody under the age of about 35 
 Neuromancers are so important. I should reread all three of those.
 
 [00:21:54] Will:  
-I would go back and reread those. With you.
+I would go back and reread those with you.
 
 [00:21:55] Adam:  
 Yeah, I, you know what? I almost want to work my because Gibson's a serial trilogist.

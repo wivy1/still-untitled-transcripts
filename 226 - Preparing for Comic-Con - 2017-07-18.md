@@ -1169,10 +1169,10 @@ Wow, how did that go? How did that go for you?
 So I have to say, four or five people, including my friend Casey, have said multiple times, " Hey, you should watch this. It's right up your alley. I like I like a good teen, uh, you know, uh, uh, like your Pretty Little Liars. It's schlocky, but self aware and well written."
 
 [00:29:59] Adam:  
-I bring bring it on. Is that the TV movie?
+Bring It On. Is that the TV movie?
 
 [00:30:01] Will:  
-Bring it on is a classic example of that. A masterpiece. Your easy A, your Mean Girls, Clueless.
+Bring It On is a classic example of that. A masterpiece. Your Easy A, your Mean Girls, Clueless.
 
 [00:30:01] Unknown speaker:  
 I think it’s more Twin Peaks then than those.

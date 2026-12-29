@@ -71,7 +71,7 @@ Well, it's called being a bum, Vince.
 You're going to put the Totoro suit and walk around the mission to see what happens, right?
 
 [00:01:01] Adam:  
-Exactly. Okay. But yeah, now that the book is out. And Savage Builds has premiered.
+Exactly. Okay. But yeah, now that the book is out and Savage Builds has premiered...
 
 [00:01:06] Will:  
 But that first episode, very good.
@@ -92,7 +92,7 @@ right behind you. There, multiple family members have called me to comment on th
 Oh, really?
 
 [00:01:12] Will:  
-They're like, Hey, this was really good.
+They're like, "Hey, this was really good."
 
 [00:01:17] Adam:  
 The response has been great. It's been really exciting to finally show this off.

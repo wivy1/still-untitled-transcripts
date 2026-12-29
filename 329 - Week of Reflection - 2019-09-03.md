@@ -26,7 +26,7 @@ Happy Tuesday.
 Happy welcome back from Labor Day.
 
 [00:00:59] Will:  
-Yeah, how was your Labor Day? Gentlemen,
+Yeah, how was your Labor Day, gentlemen?
 
 [00:01:01] Adam:  
 It was quiet.

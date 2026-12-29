@@ -485,7 +485,7 @@ Wow,
 That's your intersection. Do you know about the carpet?
 
 [00:14:33] Ryan Kiser:  
-I have no idea. Tell, tell."
+I have no idea. Tell, tell.
 
 [00:14:34] Norm:  
 Yeah, so DragonCon's been in downtown Atlanta, and it is like three or four different of their major hotels connected. It's the Hilton and the Marriott.

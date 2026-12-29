@@ -35,7 +35,7 @@ I do. I talk about science all the time. I don't understand this format where yo
 Sometimes 25.
 
 [00:00:52] Adam:  
-I was thinking as I passed you guys recording your podcast the other day, and made the joke for the millionth time, "Were you guys about to record that four-hour podcast?" And I thought you got to get rid of these jokes you say all the time. That's what I said to myself.
+I was thinking as I passed you guys recording your podcast the other day, and made the joke for the millionth time, "Were you guys about to record that four-hour podcast?" And I thought, "You got to get rid of these jokes you say all the time." That's what I said to myself.
 
 [00:01:04] Kishore:  
 You just got to get it out of your system.

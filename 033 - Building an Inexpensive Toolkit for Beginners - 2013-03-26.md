@@ -1139,7 +1139,7 @@ You're gonna need if you're only choosing a couple kinds, you're gonna need mask
 Okay,
 
 [00:34:09] Adam:  
-You're gonna need. Duct tape.
+You're gonna need duct tape.
 
 [00:34:11] Will:  
 Hmm.

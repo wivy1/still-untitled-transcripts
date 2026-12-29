@@ -509,7 +509,7 @@ Right?
 We're going to keep checking in with the detective on Ceres. We keep checking in with Holden.
 
 [00:16:59] Adam:  
-Well, and eventually, Tom Miller's. Case will somehow match up with the other
+Well, and eventually, Tom Miller's case will somehow match up with the other
 
 [00:17:06] Norm:  
 Convergence will happen. Yeah,

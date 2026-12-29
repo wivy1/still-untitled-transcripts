@@ -1175,7 +1175,7 @@ Set dressing and
 That's awesome.
 
 [00:28:03] Will:  
-They're except that that that one's interesting and the. The problem, the reason I haven't done it yet is because usually you can buy single tickets if you want, or you can buy out a whole room if like you're going with a friend for a birthday or something like that. You can always get four or five people, but getting eight people and getting schedules lined up is tough. But I know a friend. We have some friends of Tested who would definitely be into doing it..
+They're except that that that one's interesting and the. The problem, the reason I haven't done it yet is because usually you can buy single tickets if you want, or you can buy out a whole room if like you're going with a friend for a birthday or something like that. You can always get four or five people, but getting eight people and getting schedules lined up is tough. But I know a friend. We have some friends of Tested who would definitely be into doing it.
 
 [00:28:23] Adam:  
 Let's do it.

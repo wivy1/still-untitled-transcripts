@@ -47,7 +47,7 @@ Oh, totally. Well, and it's always great when it's a complete surprise. Basicall
 Did you have no rumblings at all?
 
 [00:01:01] Kayte Sabicer:  
-No, no. I thought. I just want to see who they covered. I had no expectations about myself.
+No, no. I thought, "I just want to see who they covered." I had no expectations about myself.
 
 [00:01:07] Norm:  
 I think you said you might know some people who work there

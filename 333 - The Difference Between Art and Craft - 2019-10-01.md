@@ -794,7 +794,7 @@ Cool
 And New York in October. What could be better?
 
 [00:26:41] Norm:  
-Last year I was the a lot in last year. Last week I was at the big Oculus. Convention.
+Last year I was the a lot in last year. Last week I was at the big Oculus convention.
 
 [00:26:46] Adam:  
 Oh yes,

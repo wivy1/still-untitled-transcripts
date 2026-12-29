@@ -1547,7 +1547,7 @@ That's awesome.
 My apologies.
 
 [00:36:56] Will:  
-And walking, you're doing costume walks.
+And walking, you're doing costume walks?
 
 [00:36:58] Adam:  
 I am doing costume walks. I'm doing more than one. I'm doing one with a friend early on the con, and then I'm doing an official one, which is actually 90% ready.
@@ -1556,7 +1556,7 @@ I am doing costume walks. I'm doing more than one. I'm doing one with a friend e
 It looks really good.
 
 [00:37:07] Adam:  
-Amazingly. I have only a Few hours of work left on this costume.
+Amazingly, I have only a few hours of work left on this costume.
 
 [00:37:11] Norm:  
 It's gonna be good.

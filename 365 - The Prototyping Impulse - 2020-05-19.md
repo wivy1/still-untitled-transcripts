@@ -785,7 +785,7 @@ Yeah, did you? Oh, right! You came over here to the office and saw how different
 Yeah.
 
 [00:35:08] Will:  
-The pool table's a billiards table now.
+The pool table's a billiards table now?
 
 [00:35:09] Adam:  
 No.

@@ -890,7 +890,7 @@ Apparently, there's like two guys full time just to keep that system going.
 In theory, it sounds good, but yeah,
 
 [00:31:10] Norm:  
-People in the walls. Pulling the doors open, right?
+People in the walls pulling the doors open, right?
 
 [00:31:13] Adam:  
 But now you buy a television, and as long as it's got internet, all that shit just works on each TV.

@@ -1121,10 +1121,10 @@ Watchmen is doing a wonderful job. Look, I was complaining last year about TV TV
 It's like plot? Right, you're just getting plot.
 
 [00:31:30] Adam:  
-Watchmen does not feel like that. The boys did not feel like that. I felt like I got big fat episodes every episode of the boys, and I'm feeling the same thing with Watchmen.
+Watchmen does not feel like that. The Boys did not feel like that. I felt like I got big fat episodes every episode of The Boys, and I'm feeling the same thing with Watchmen.
 
 [00:31:40] Will:  
-Well, Watchmen's, They're 45 minute episodes or something
+Well, Watchmen's, they're 45 minute episodes or something?
 
 [00:31:42] Norm:  
 About an hour long. Nine of them.

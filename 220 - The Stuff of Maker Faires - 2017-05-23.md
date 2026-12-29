@@ -122,7 +122,7 @@ At the end of the magazine every month, they have a random piece of culinary equ
 Amazing.
 
 [00:04:56] Will:  
-They put it in there because nobody in the office, full of these smart smart Cooking people with you know thousands and thousands of cooking books on hand, they don't know what it is. They post it, and then people figure it out. And it turns out you know three years later, you can buy it with Williams Sonoma. Yeah,
+They put it in there because nobody in the office, full of these smart smart cooking people with you know thousands and thousands of cooking books on hand, they don't know what it is. They post it, and then people figure it out. And it turns out you know three years later, you can buy it with Williams Sonoma. Yeah,
 
 [00:05:11] Ian:  
 There's a whole subreddit for taking pictures of things and saying what the hell is it?

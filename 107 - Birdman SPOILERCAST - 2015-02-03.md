@@ -719,7 +719,7 @@ So did you feel like you were able to get past the technical aspects to enjoy th
 Yeah, and you said something when we were talking about this earlier, how you thought the movie lacked a good character arc for him.
 
 [00:18:12] Adam:  
-I did. Yeah. Yeah. But I felt that that was emblematic of Iñárritu’s scripts in general. That I find that they lack an overall narrative arc that I desire. Clearly, he is clearly he has a point to make, and he has a trajectory that he is interested in. It happens to leave me feeling unsatisfied at the end of his movie.
+I did. Yeah. Yeah. But I felt that that was emblematic of Iñárritu’s scripts in general, that I find that they lack an overall narrative arc that I desire. Clearly, he is - clearly he has a point to make, and he has a trajectory that he is interested in. It happens to leave me feeling unsatisfied at the end of his movie.
 
 [00:18:34] Norm:  
 I agree that the end, the last half hour, his character makes a leap in a way that does not that I didn't feel comfortable with.

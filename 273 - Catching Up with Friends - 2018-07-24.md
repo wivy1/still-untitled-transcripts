@@ -74,7 +74,7 @@ You haven't been here before.
 I have.
 
 [00:01:06] Adam:  
-That's right, Of course you have. Of course you have. I'm an idiot.
+That's right, of course you have. Of course you have. I'm an idiot.
 
 [00:01:08] Simone:  
 And I wore your astronaut Apollo suit.

@@ -1340,7 +1340,7 @@ So awesome! And I tell you that when I make a BB-8, because it's I figure that's
 Oh yeah,
 
 [00:35:03] Will:  
-So the thing I love most about BB-8 is that he. Fixes the design problems with R2. R2 is clearly designed to walk around on metal smooth floors.
+So the thing I love most about BB-8 is that he fixes the design problems with R2. R2 is clearly designed to walk around on metal smooth floors.
 
 [00:35:14] Adam:  
 Yes, with no stairs.
@@ -1400,19 +1400,19 @@ Bill Hader did the voice. Basically, J J Abrams had an iPad app hitting buttons,
 That's amazing. I had no idea. I love that.
 
 [00:36:53] Will:  
-So did like Ben Ben Burtt wasn't involved at all in like the sound. and the Foley and all that stuff, or no?
+So did like Ben Ben Burtt wasn't involved at all in like the sound and the Foley and all that stuff, or no?
 
 [00:36:57] Norm:  
 I'm not sure who the sound engineers were.
 
 [00:37:00] Adam:  
-I noticed something about the way Abrams handles CG.
+I noticed something about the way Abrams handles CG...
 
 [00:37:00] Norm:  
 Okay.
 
 [00:37:00] Adam:  
-That I hadn't noticed before. So. Obviously, for this film, they're creating what you call set extensions. So the actors are on a set that extends to about two, three feet above their head, and then the digital CG artists are augmenting and putting the whole world in there. And they did a ton of practical sets and practical, you know, the Millennium Falcon they built full scale for real in England, etc. But there were some huge CG landscapes in the film, and one of the things I think I noticed was that Abrams, when he was giving you a full CG landscape, would often give you in forced perspective right up front a piece of that landscape in such high, beautiful detail with like light falling across it and a textural clarity that you were like, oh, that looks totally real. And then you bought the entire thing.
+...that I hadn't noticed before. So. Obviously, for this film, they're creating what you call set extensions. So the actors are on a set that extends to about two, three feet above their head, and then the digital CG artists are augmenting and putting the whole world in there. And they did a ton of practical sets and practical, you know, the Millennium Falcon they built full scale for real in England, etc. But there were some huge CG landscapes in the film, and one of the things I think I noticed was that Abrams, when he was giving you a full CG landscape, would often give you in forced perspective right up front a piece of that landscape in such high, beautiful detail with like light falling across it and a textural clarity that you were like, oh, that looks totally real. And then you bought the entire thing.
 
 [00:37:55] Will:  
 The shots of Jakku, specific like the AT-AT walker when it's laying on its side and she set up camp there. It drops down and you see the whole world behind it, but you have

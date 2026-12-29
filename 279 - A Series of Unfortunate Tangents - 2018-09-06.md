@@ -59,7 +59,7 @@ Thank you. No, no, no. I'm still gainfully employed. I'm already in pre-producti
 Tomorrow morning. Yes.
 
 [00:00:56] Adam:  
-Yes. So we're. I just got back from Los Angeles, where I was having a bunch of meetings and doing a bunch of work for the next show. What is the next show?
+Yes. So we're... I just got back from Los Angeles, where I was having a bunch of meetings and doing a bunch of work for the next show. What is the next show?
 
 [00:01:06] Will:  
 What is the next show?

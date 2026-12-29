@@ -17,7 +17,7 @@ I'm Kayte.
 Kayte Sabicer, Tested contributor, model maker extraordinaire. Kayte Sabicer is here.
 
 [00:00:54] Will:  
-I just know her as the person who's in the tested office when I come by, and she's always making cool stuff.
+I just know her as the person who's in the Tested office when I come by, and she's always making cool stuff.
 
 [00:00:58] Adam:  
 Exactly.

@@ -1235,7 +1235,7 @@ And also, I think that I thought that there were times, and it's hard to say wit
 You think so?
 
 [00:30:35] Adam:  
-Well, I just think that there were. I don't have specific examples. I’ll have to watch the film again. But at the same time, that kind of worked for his character, for his characterization, and the film's comic timing. Like the film is beautifully edited with the jokes and the payoffs delivered both visually and orally all over the place at just the most perfect timing. Yeah. It's hard. It's really extra impressive when the editors got that comic timing. That tight.
+Well, I just think that there were. I don't have specific examples. I’ll have to watch the film again. But at the same time, that kind of worked for his character, for his characterization, and the film's comic timing. Like the film is beautifully edited with the jokes and the payoffs delivered both visually and orally all over the place at just the most perfect timing. Yeah. It's hard. It's really extra impressive when the editors got that comic timing that tight.
 
 [00:31:04] Will:  
 The visual there, I feel like that's a movie that you can watch multiple times because there are going to be a lot of visual gags.

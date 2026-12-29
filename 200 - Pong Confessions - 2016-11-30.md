@@ -377,7 +377,7 @@ I certainly wasn't studying.
 Uh, no, I was. I was studying my butt off for no apparent reason. But yeah.
 
 [00:12:54] Norm:  
-Um, well, pong. I believe they have a machine at the Computer History Museum, which I want to give a shout out to.
+Um, well, Pong. I believe they have a machine at the Computer History Museum, which I want to give a shout out to.
 
 [00:13:00] Adam:  
 Oh, wonderful museum.
@@ -389,7 +389,7 @@ Great museum.
 I still haven't been there.
 
 [00:13:03] Norm:  
-It's in Sunnyvale, which actually is where it's in Santa Clara. But Sunnyvale is where the first pong machine debuted.
+It's in Sunnyvale, which actually is where it's in Santa Clara. But Sunnyvale is where the first Pong machine debuted.
 
 [00:13:10] Adam:  
 Didn't Woz? Woz had a part in the early part.

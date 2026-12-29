@@ -1112,7 +1112,7 @@ No,
 I feel like spoilers would have maybe affected my viewing of Fleabag.
 
 [00:32:43] Adam:  
-Uh, yeah, I've been very careful about Fleabag. However, I felt spoilers made me watch the good place, and I don't mind spoiling.
+Uh, yeah, I've been very careful about Fleabag. However, I felt spoilers made me watch The Good Place, and I don't mind spoiling.
 
 [00:32:50] Will:  
 That's absolutely true.
@@ -1424,7 +1424,7 @@ The performances, specifically the Homelander performance, is amazing.
 Who plays Homelander?
 
 [00:39:18] Norm:  
-Antony Starr, New Zealand actor Starlight is incredible.
+Antony Starr, New Zealand actor. Starlight is incredible.
 
 [00:39:23] Adam:  
 Starlight is great

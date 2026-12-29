@@ -473,7 +473,7 @@ I don't think it's a plum job. I think it's a stressful as heck job because.
 But he gets to.
 
 [00:13:42] Norm:  
-It's so subjective, and all I'm sure nothing, everything here is like. Why isn't this film in there?
+It's so subjective, and all I'm sure nothing, everything here is like, "Why isn't this film in there?"
 
 [00:13:47] Adam:  
 I mean, I'm sure that. But then when you look at the channel, you see all the different ways he's intersected different directors with other directors to talk about film and to really go into the depth of how this came to be, why this is important, what does it mean culturally, what it means. Plot-wise,
@@ -578,7 +578,7 @@ The curation process.
 Next time he's here, we totally have him on the podcast
 
 [00:17:23] Norm:  
-And ask him when is a movie like Parasite going to hit Criterion Collection?
+And ask him, "When is a movie like Parasite going to hit Criterion Collection?"
 
 [00:17:27] Adam:  
 Well, and Bong Joon Ho has is interviewed a bunch on in different things on this. Thanks for the

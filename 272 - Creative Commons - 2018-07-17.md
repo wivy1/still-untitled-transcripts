@@ -32,7 +32,7 @@ It has. Yeah. I'm glad we were able to squeeze in this podcast in the midst of a
 Oh my god. Yes. Oh, I was shocked when I got your text message last night. I'm like, you want to podcast tomorrow? I'm like, I was not planning for that.
 
 [00:01:02] Will:  
-Well, I woke up this morning. I went to bed early last night and like looked at my phone. And was like, oh, oh, yeah, okay, I can be there in an hour or two.
+Well, I woke up this morning. I went to bed early last night and like looked at my phone and was like, "Oh, oh, yeah, okay, I can be there in an hour or two."
 
 [00:01:08] Norm:  
 Yeah, that's awesome.

@@ -986,7 +986,7 @@ Apparently, the character was written for her.
 Oh.
 
 [00:23:41] Norm:  
-It was written for her, and whereas Guillermo in one of his filmmaking processes writes biographies for all of his characters, like full stats, like what people think of them, what their favorite thing is, here is their life story as dossiers to give to the actors, he didn't do it. For this character, for Sally Hawkins, because he knew that Sally, because it was her,
+It was written for her, and whereas Guillermo in one of his filmmaking processes writes biographies for all of his characters, like full stats, like what people think of them, what their favorite thing is, here is their life story as dossiers to give to the actors, he didn't do it for this character, for Sally Hawkins, because he knew that Sally, because it was her,
 
 [00:24:08] Will:  
 She would get the character,

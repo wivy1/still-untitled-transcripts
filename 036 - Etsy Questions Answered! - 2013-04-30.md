@@ -305,7 +305,7 @@ It turns out, yeah, we learned important lessons.
 Oh.
 
 [00:08:11] Will:  
-And thus you got to watch high-speed Chloe on the last episode of the second to last episode of the show. Anyway, I built a timer so that we won't have to do that in the future and that it just stops at 30 minutes. It says, "Hey, stop, stop talking."
+And thus you got to watch high-speed Chloe on the last episode of the - second to last episode of the show. Anyway, I built a timer so that we won't have to do that in the future and that it just stops at 30 minutes. It says, "Hey, stop, stop talking."
 
 [00:08:23] Norm:  
 But the Etsy questions,

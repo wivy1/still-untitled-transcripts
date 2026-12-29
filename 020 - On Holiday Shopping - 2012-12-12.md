@@ -449,7 +449,7 @@ Yeah.
 Well, and a bunch of fonts.
 
 [00:08:50] Norm:  
-Having and the typesetting, but. Having the actual indentation and the texture, the original letterpress did not want that. Was considered -
+Having and the typesetting, but having the actual indentation and the texture, the original letterpress did not want that. Was considered -
 
 [00:08:59] Will:  
 That was frowned upon.

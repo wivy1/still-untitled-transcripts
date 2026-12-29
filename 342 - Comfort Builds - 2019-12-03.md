@@ -74,7 +74,7 @@ My recommendation is the fake tree.
 So, yeah. Do you have one?
 
 [00:00:59] Norm:  
-I have a fake tree, and It is the tree for life. That is it. Get one, and here I do have a regret. If you're going to get the fake tree, and the Wirecutter has a great recommendation for the company that makes a really great fake tree, I say get the one with the built-in LED lights.
+I have a fake tree, and it is the tree for life. That is it. Get one, and here I do have a regret. If you're going to get the fake tree, and the Wirecutter has a great recommendation for the company that makes a really great fake tree, I say get the one with the built-in LED lights.
 
 [00:01:14] Jen Schachter:  
 Really,
@@ -596,7 +596,7 @@ Parasite is from director
 Bong Joon-ho.
 
 [00:17:46] Norm:  
-Yes, Bong Joon-ho, South Korean director who did The Host as well as Snowpiercer and the Netflix film Okja, and I'm not going to say give anything away. There's
+Yes, Bong Joon-ho, South Korean director who did The Host as well as Snowpiercer and the Netflix film Okja, and I'm not going to give anything away. There's
 
 [00:17:57] Jen Schachter:  
 Just watch it.

@@ -1118,7 +1118,7 @@ That was you know people talk about privilege, and I definitely have to own up t
 They probably ended up way on the good side of that.
 
 [00:28:42] Adam:  
-But you know I knew that I had an escape valve there, and that allowed me to feel like I didn't have to eat shit for these terrible people, terrible unhappy people. That was really the thing that defined a terrible job to me. Is everyone was unhappy, and you just it infects you. It totally infects you.
+But you know I knew that I had an escape valve there, and that allowed me to feel like I didn't have to eat shit for these terrible people, terrible unhappy people. That was really the thing that defined a terrible job to me - is everyone was unhappy, and you just it infects you. It totally infects you.
 
 [00:29:04] Norm:  
 So you didn't mind the laborious jobs.

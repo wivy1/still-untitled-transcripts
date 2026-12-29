@@ -26,7 +26,7 @@ All your cues.
 We're running at 0.25% speed this week, so people get through the podcast 25% faster.
 
 [00:00:44] Adam:  
-Actually, one of the high compliments I got for the audio book version of Every Tool's a Hammer is someone said I liked it so much I went back down to one speed.
+Actually, one of the high compliments I got for the audio book version of Every Tool's a Hammer is someone said, "I liked it so much I went back down to one speed."
 
 [00:00:54] Will:  
 What? Wow.

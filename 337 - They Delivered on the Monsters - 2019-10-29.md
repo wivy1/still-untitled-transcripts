@@ -674,7 +674,7 @@ This is, and when we finish this podcast, I'm going home to watch Watchmen.
 I've watched Watchmen. I think two times, maybe two and a half at this point, yeah,
 
 [00:22:49] Norm:  
-Really. First episode came out this past weekend, or by the time you're listening to this, the second episode will be out already.
+Really? First episode came out this past weekend, or by the time you're listening to this, the second episode will be out already.
 
 [00:22:55] Will:  
 Right, right, right.
@@ -713,13 +713,13 @@ Yeah,
 I majored in marketing, Jerry. I came to play. She's so amazing. So I can't wait to see her in this.
 
 [00:24:05] Will:  
-So her performance in this first episode was enough that I was like, man, I should go back and watch the leftovers because I never finished that.
+So her performance in this first episode was enough that I was like, man, I should go back and watch The Leftovers because I never finished that.
 
 [00:24:12] Norm:  
 Oh, yeah, worth watching.
 
 [00:24:12] Will:  
-The thing that I didn't expect. So watching this first episode made me. Wonder if this is what the Watchmen graphic novel made people feel like in 1984 or whatever it came out.
+The thing that I didn't expect. So watching this first episode made me wonder if this is what the Watchmen graphic novel made people feel like in 1984 or whatever it came out.
 
 [00:24:23] Norm:  
 They're 100% for that. Like, is not plot-wise, it is not connected to the graphic novel as much as some people would like. It's not a retelling of that.

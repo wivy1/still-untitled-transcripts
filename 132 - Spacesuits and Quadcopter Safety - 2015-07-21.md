@@ -1220,7 +1220,7 @@ And fast,
 Fastest hunk of junk in the galaxy.
 
 [00:36:59] Adam:  
-It is great. It is wonderful. It is. I look. If you ask me if I could have a magic wand and exist in a world where I could have a spaceship, it's the Falcon. On the extra materials for Firefly, or maybe it's for Serenity. They asked Joss Whedon. Joss Whedon, the origin story. They asked him the origin story for the Firefly universe.
+It is great. It is wonderful. It is. I look. If you ask me if I could have a magic wand and exist in a world where I could have a spaceship, it's the Falcon. On the extra materials for Firefly, or maybe it's for Serenity, they asked Joss Whedon - Joss Whedon, the origin story - they asked him the origin story for the Firefly universe.
 
 [00:36:59] Will:  
 Yeah.

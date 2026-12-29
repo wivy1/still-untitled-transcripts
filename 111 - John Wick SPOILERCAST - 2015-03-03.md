@@ -401,7 +401,7 @@ I'm always the last because I'm a two year old.
 Okay, right, right,
 
 [00:07:18] Will:  
-Right. That movie. So we watched it on. On we rented it a few nights ago. I'm gonna - I ordered the Blu-ray as soon as we finished watching because I'm like, I'm gonna watch this three or four times easily. It is. It is the like the thing that people are doing now.
+Right. That movie. So we watched it on - we rented it a few nights ago. I'm gonna - I ordered the Blu-ray as soon as we finished watching because I'm like, I'm gonna watch this three or four times easily. It is, like, the thing that people are doing now.
 
 [00:07:31] Adam:  
 Oh, spoiler cast.

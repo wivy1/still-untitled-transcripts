@@ -86,7 +86,7 @@ Yeah,
 You like have a different relationship with those characters and the way they connect to each other.
 
 [00:00:54] Will:  
-I don't. What was it I used to say at the beginning of this? Is only a test that I said 400 times.
+I don't. What was it I used to say at the beginning of This Is Only a Test that I said 400 times?
 
 [00:00:59] Norm:  
 I don't remember.

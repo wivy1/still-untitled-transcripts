@@ -116,7 +116,7 @@ Well, Marvel has shown like so. We recently had a spate of directors leaving pro
 And because they have so many characters, they can afford to do that. Not all their eggs are in one Thor basket. I mean, if the movie makes $1 billion, they're thrilled. If it doesn't, it's okay. Like Ant Man didn't do super great, but it was so great, and then they can still make a sequel because they have all the money, all the IP.
 
 [00:07:31] Will:  
-I mean, they're making genre films that just happen to have superheroes in them, right? That's the difference. Is that Ant Man is a heist movie, and Guardians of the Galaxy is a space opera, and what else? What a Spider Man is a teen, like a high school teen comedy that just happens to be about a guy that got bitten by a radioactive spider, and as a result of that, they're expanding the world of superheroes rather than just having it be about big muscly people punching the shit out of each other for two hours.
+I mean, they're making genre films that just happen to have superheroes in them, right? That's the difference is that Ant-Man is a heist movie, and Guardians of the Galaxy is a space opera, and what else? What a Spider Man is a teen, like a high school teen comedy that just happens to be about a guy that got bitten by a radioactive spider, and as a result of that, they're expanding the world of superheroes rather than just having it be about big muscly people punching the shit out of each other for two hours.
 
 [00:07:31] Adam:  
 I actually.
