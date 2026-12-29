@@ -155,7 +155,7 @@ No,
 I have never done the plastic bag,
 
 [00:05:35] Adam:  
-And this no, I never, I almost never do either. But this woman had a whole bunch of liquids toiletries in a nine by nine inch bag, and so no, this is I am not exaggerating. He made he got her an eight inch bag, and he handed it to her, and he stood there with his arms crossed, watching her while she put everything in, and he wouldn't let her go until the eight by eight inch bag could close all the way, and. I this brought me to such a point of rage for my culture.
+And this no, I never, I almost never do either. But this woman had a whole bunch of liquids toiletries in a nine by nine inch bag, and so no, this is I am not exaggerating. He made he got her an eight inch bag, and he handed it to her, and he stood there with his arms crossed, watching her while she put everything in, and he wouldn't let her go until the eight by eight inch bag could close all the way, and I - this brought me to such a point of rage for my culture.
 
 [00:06:11] Norm:  
 17 square inches. Right, by the way,

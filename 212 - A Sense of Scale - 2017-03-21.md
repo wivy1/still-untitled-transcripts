@@ -212,7 +212,7 @@ The Dan Brown movie and
 The yeah
 
 [00:09:29] Norm:  
-The book, but yeah, it's a multi billion dollar venture that took years, and its culmination, CERN itself as organization is over 50 years old, and it started with linear colliders, the smaller circular colliders, and the Large Hadron Collider, which opened in 2007, I believe, is a multi year, multi billion dollar effort, which you can't fathom today, an international effort for to do a to what boils down to science experiments.
+The book, but yeah, it's a multi billion dollar venture that took years, and its culmination, CERN itself as organization is over 50 years old, and it started with linear colliders, the smaller circular colliders, and the Large Hadron Collider, which opened in 2007, I believe, is a multi year, multi billion dollar effort, which you can't fathom today, an international effort to do what boils down to science experiments.
 
 [00:09:54] Will:  
 Well, it's particle physics too, which is you know

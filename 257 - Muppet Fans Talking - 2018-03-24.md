@@ -911,7 +911,7 @@ Powers of ten.
 Bit much. Yeah. I mean, I did say powers of ten, which I guess brings it on, but it's very good.
 
 [00:27:04] Adam:  
-I recently ran into someone who had never heard of this film, and I realize a lot of people haven't. Norm is referring to Charles and Ray Eames' film made, I believe, in conjunction with IBM a long time ago. But that's not important. Charles and Ray Eames, two important mid-century designers, made this incredible film that zooms from the from an atom.
+I recently ran into someone who had never heard of this film, and I realize a lot of people haven't. Norm is referring to Charles and Ray Eames' film made, I believe, in conjunction with IBM a long time ago. But that's not important. Charles and Ray Eames, two important mid-century designers, made this incredible film that zooms from an atom.
 
 [00:27:28] Norm:  
 Well, it starts off with a picnic, I believe, in Chicago.
