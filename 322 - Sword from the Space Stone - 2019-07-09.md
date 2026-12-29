@@ -407,7 +407,7 @@ didn't watch season two because people were like, "Yeah, season two is not so go
 Season two, I felt a little exhausted towards the beginning of season two. With there is an entire episode that seems to be devoted just to Hop yelling at Eleven, and that that tired me out dramatically. Later in season two, with Sean Astin's character and also the sorry, I'm now. It's been so long since I watched season two. I'm blanking on all the names, but with Sean Astin's character and the adventures they all go through,
 
 [00:09:52] Norm:  
-yes,
+Yes.
 
 [00:09:52] Adam:  
 it's very Goonies.
@@ -422,7 +422,7 @@ Season two shapes up and is terrific.
 Okay,
 
 [00:09:57] Adam:  
-and you could actually almost skip the whole episode where Hop and Eleven are yelling at each other.
+And you could actually almost skip the whole episode where Hop and Eleven are yelling at each other.
 
 [00:10:01] Norm:  
 Okay, yeah, yeah, it takes a while for them to bring her back into the fold, yeah. Season three is so much better.

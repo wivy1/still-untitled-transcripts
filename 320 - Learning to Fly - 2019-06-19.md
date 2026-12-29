@@ -341,7 +341,7 @@ Wow.
 Yeah,
 
 [00:09:09] Adam:  
-yeah, fiber everywhere. It's wonderful.
+Yeah, fiber everywhere. It's wonderful.
 
 [00:09:22] Will:  
 Yeah, our fiber is crap compared to their fiber.
@@ -1235,7 +1235,7 @@ Roy Choi.
 Roy Choi,
 
 [00:31:07] Adam:  
-yeah, Roy Choi. So Roy Choi, there's at the end of Chef, the movie, you get to see some behind the scenes footage of Roy Choi teaching Jon Favreau how to cook, and he's specifically teaching him for a sequence that's an amazing sequence where Favreau makes a grilled cheese sandwich for his son on an electric plancha.
+Yeah, Roy Choi. So Roy Choi, there's at the end of Chef, the movie, you get to see some behind the scenes footage of Roy Choi teaching Jon Favreau how to cook, and he's specifically teaching him for a sequence that's an amazing sequence where Favreau makes a grilled cheese sandwich for his son on an electric plancha.
 
 [00:31:26] Norm:  
 I'm getting hungry just thinking about it.
@@ -1253,7 +1253,7 @@ It's all like that.
 Well, it's revisiting. Like, Jon Favreau turns out after he made that film, he started cooking,
 
 [00:32:40] Adam:  
-yeah,
+Yeah.
 
 [00:32:40] Norm:  
 and he built out a great kitchen. It's filmed in his home kitchen, and so remember when we had Traci come over years ago and make the omelet.
@@ -1262,7 +1262,7 @@ and he built out a great kitchen. It's filmed in his home kitchen, and so rememb
 Yeah,
 
 [00:32:40] Norm:  
-it feels like that. But with Jon Favreau and Roy Choi, they do a whole episode where they celebrate Jonathan Gold, the food critic who passed away in L.A. Dave Chang pops up out of nowhere. It's like, what are you guys making? Oh, you guys making kimchi fried rice? Let me make some kimchi fried rice. But they revisit a lot of the foods they made for Chef. They go to Franklin Barbecue in Austin. They make the grilled cheese sandwich. They make beignets. They make a cubano, and it's real fun. But the best part of the show is Jon Favreau is so adorably earnest because it's been years since they made the film, and he goes, Roy, Roy, Roy, remember you taught me? I have this email. You texted. I have this email. You told me the recipe, and now I've made it like 10 times and taste it. And did I do it right? And so he's so earnest about his love and his passion for cooking, and eager and an open ear. And there's no egos. Anywhere, and that's the best kind of cooking show.
+It feels like that. But with Jon Favreau and Roy Choi, they do a whole episode where they celebrate Jonathan Gold, the food critic who passed away in L.A. Dave Chang pops up out of nowhere. It's like, what are you guys making? Oh, you guys making kimchi fried rice? Let me make some kimchi fried rice. But they revisit a lot of the foods they made for Chef. They go to Franklin Barbecue in Austin. They make the grilled cheese sandwich. They make beignets. They make a cubano, and it's real fun. But the best part of the show is Jon Favreau is so adorably earnest because it's been years since they made the film, and he goes, Roy, Roy, Roy, remember you taught me? I have this email. You texted. I have this email. You told me the recipe, and now I've made it like 10 times and taste it. And did I do it right? And so he's so earnest about his love and his passion for cooking, and eager and an open ear. And there's no egos. Anywhere, and that's the best kind of cooking show.
 
 [00:33:48] Adam:  
 I know Favreau a little bit. He came onto the set with his family, actually just just around the time Chef came out. I have a Chef Crew Challenge Coin in my Challenge Coin case, and my experience of him was exactly that: no ego at all, really, really earnest. And Hell's Bells, man, he's one of my favorite directors.
@@ -1319,7 +1319,7 @@ Yeah,
 but that last two episodes. Okay, first off, you guys did some spoilers. I think at the end of last week's episode,
 
 [00:35:10] Adam:  
-we did. Yep.
+We did. Yep.
 
 [00:35:10] Will:  
 I don't. If you are worried about list, like I think listening to those greatly enhanced my experience watching that show for the first time.
@@ -1559,7 +1559,7 @@ Yeah,
 you know,
 
 [00:41:22] Adam:  
-he's a wonderful look. Every performance in it. But again, I'm really curious about. I have yet to cough up a structure in my head about why some characters get names and others don't.
+He's a wonderful look. Every performance in it. But again, I'm really curious about. I have yet to cough up a structure in my head about why some characters get names and others don't.
 
 [00:41:32] Will:  
 I don't,
@@ -1637,10 +1637,10 @@ You love more than all of us, and that's why it hurts you so much. And she's lik
 Yeah,
 
 [00:43:11] Will:  
-yeah,
+Yeah.
 
 [00:43:11] Adam:  
-yeah.
+Yeah.
 
 [00:43:11] Will:  
 And then, yeah. Anyway,

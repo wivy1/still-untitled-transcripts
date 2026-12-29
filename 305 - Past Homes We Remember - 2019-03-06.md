@@ -410,7 +410,7 @@ So, so right, it's a spectacular amount of money. This is what Spielberg is talk
 Right,
 
 [00:11:00] Will:  
-he's not talking about like sending tapes to discs to movie theaters. He's talking about paying for marketing and advertising.
+He's not talking about like sending tapes to discs to movie theaters. He's talking about paying for marketing and advertising.
 
 [00:11:08] Adam:  
 Understood.

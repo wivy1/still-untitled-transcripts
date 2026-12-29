@@ -155,7 +155,7 @@ Yeah, yeah.
 I mean, I've done talks about this, but I think the fundamental difference video and text is the indexing problem. With video, you can't index, and that that problem, the idea that he has, would be so easy if there was a way to index to dump and to do Google type searches.
 
 [00:04:52] Adam:  
-Actually, he was talking about that, and what he was saying was there are now translation services for video that are still really terrible, but they're good enough to go find the things you need to find in the video, and it'll timestamp it. And that's
+Actually, he was talking about that, and what he was saying was there are now translation services for video that are still really terrible, but they're good enough to go find the things you need to find within the video, and it'll timestamp it. And that's
 
 [00:05:04] Norm:  
 One piece of it, totally. But you are also talking about like, visual elements too. Like, what if I wanted to say I would love because video is it's a thousand words in every frame.

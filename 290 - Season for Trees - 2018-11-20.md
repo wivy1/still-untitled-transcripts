@@ -250,7 +250,7 @@ I didn't know that.
 [00:07:16] Adam:  
 In fact, yeah, he one of those pick-your-own apples apple orchards, and he was often in charge of you know making sure everything was running smoothly. He would ride a horse all over the property.
 
-[00:07:16] Kayte:  
+[00:07:28] Kayte:  
 No, he didn’t.
 
 [00:07:29] Adam:  

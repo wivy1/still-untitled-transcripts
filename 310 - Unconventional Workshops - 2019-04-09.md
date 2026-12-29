@@ -272,10 +272,10 @@ Go ahead.
 I mean, especially since for a lot of your process seems like half of a significant portion of it is the digital, right? Where you get no physical tactile iteration; it's just at the computer screen, and that's frustrating. Anyone who works modeling -
 
 [00:09:10] Adam:  
-it's funny though. When I'm doing organizing and research, I find the computer aspect of researching and refining and coming up with plans of attack just as satisfying as the actual making of stuff. But it -
+It's funny though. When I'm doing organizing and research, I find the computer aspect of researching and refining and coming up with plans of attack just as satisfying as the actual making of stuff. But it -
 
 [00:09:23] Norm:  
-that's a different part of the digital. Yeah, that's.
+That's a different part of the digital. Yeah, that's.
 
 [00:09:25] Adam:  
 I will tell you, there's a dirty secret about creation, which is that those those moments of elation, they only get farther apart, specifically because the better you get, the more you demand of yourself, the more you pursue excellence, the more you have to confront all of your own spielkas, all of your own stuff, and it means that those Those high points are even more satisfying, and in the middle, you kind of develop the ability to muscle through all that shit. I mean, it's just there's no way around it. Like everyone, nobody escapes from that line. There's nobody who's just like every day is an unfettered joy. There's none of that. There's nobody who has time to just work in their shop all the time. You get a big shop, you've got to sudden somehow fund it, so you got to do work out of it. You got to bring people in. You don't have enough time to complete all the projects. You've got to collaborate. There's always something that feels less than perfect, but that's the nature of making anything.

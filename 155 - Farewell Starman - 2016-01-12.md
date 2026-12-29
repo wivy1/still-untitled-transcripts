@@ -574,10 +574,10 @@ But I know that slight spoiler. I saw that he is going to be paired with the nur
 [00:26:54] Adam:  
 Rosario Dawson. Right. Who was also in Daredevil, and she makes an appearance towards the end of this.
 
-[00:26:55] Rebecca:  
+[00:26:59] Rebecca:  
 Great.
 
-[00:26:55] Adam:  
+[00:26:59] Adam:  
 Isn't she amazing?
 
 [00:27:00] Rebecca:  

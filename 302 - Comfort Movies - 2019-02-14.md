@@ -701,7 +701,7 @@ Like it goes to other places. I was talking to Tested’s own [unclear: Kaylo / 
 Traditionally male. Yeah,
 
 [00:20:20] Adam:  
-yeah, in a traditional like drama comedy, because this is funny and it's really dark and it's really philosophical. It's fantastic. I'm really enjoying the spit out of it, and I still have three episodes to go.
+Yeah, in a traditional like drama comedy, because this is funny and it's really dark and it's really philosophical. It's fantastic. I'm really enjoying the spit out of it, and I still have three episodes to go.
 
 [00:20:34] Norm:  
 When Ben Acker was here a couple episodes ago, we talked about one of his recommendations, which was Sex Education on Netflix.
