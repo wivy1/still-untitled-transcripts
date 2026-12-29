@@ -566,7 +566,7 @@ He's just such a bastard.
 Can't have any sympathy for that character whatsoever. And the second season services that a little better, to a certain extent. I won't say why, but I love Ed Harris and watching him chew the scenery and that beautiful the costume design, his costume, all those dark corduroys and heavy fabrics is just gorgeous. I would cosplay as that, except I find his character so reprehensible. It turns out I don't like cosplaying as villains. I mean, yes, I did Kylo Ren, but Kylo is sort of emo.
 
 [00:28:30] Will:  
-There's a moment in the first season when Anthony Hopkins is. I don't want to do spoilers, but there there's some. It when it becomes clear that something is happening in the park that no one is aware of outside of the people that outside of the hosts and Anthony Hopkins interacts with one of the other employees, and it's just an astounding scene because it could have been like a lot of people, it would be just an absolute throwaway,
+There's a moment in the first season when Anthony Hopkins is. I don't want to do spoilers, but there there's some. It when it becomes clear that something is happening in the park that no one is aware of outside of the people that - outside of the hosts and Anthony Hopkins interacts with one of the other employees, and it's just an astounding scene because it could have been like a lot of people, it would be just an absolute throwaway,
 
 [00:28:57] Unknown speaker (Adam or Will):  
 Yeah,

@@ -673,22 +673,22 @@ So it gives us a glimpse into what you're thinking at that time.
 [00:19:47] Adam:  
 Well I also say something that I also want to say something that most people might not realize is I'm very late at doing the final versions of my talks. I think about them for weeks, but that gestation, and I've really grown to understand that this is my mo. I am a bit of a procrastinator, but at the same time I'll start thinking of the major themes, and then once I have like a major theme locked that I know I want to attack, then I start to use that to look at the other themes, and then I start to sometimes I outline a bit with the South by Talk. I wrote a bunch of placeholder slides about the beats, and I would literally write just picture of this, picture of that, picture, picture, picture, and I just you know started adding those, and then I started throwing in pictures. And actually, once I start throwing in pictures, the talk takes on a very different shape because the pictures really inform the way I'm thinking. They really help me. They really help me understand the thrust of what I'm thinking. This picture is saying this, and I'm saying this. Actually, I need a different picture, or I need four more in order to get this point across, so I can move on to the next thing.
 
-[00:19:47] Will:  
+[00:20:53] Will:  
 Yeah.
 
-[00:19:47] Adam:  
-And I love that form. I really like also the where the words come and join, so you get these picture jumps for a long periods of time, and then the text shows up, and it's matching what I'm saying, and gives you know. It gives us a sort of follow the bouncing ball sort of effect,
+[00:20:54] Adam:  
+And I love that form. I really like also the where the words come and join, so you get these picture jumps for a long periods of time, and then the text shows up, and it's matching what I'm saying, and gives, you know - it gives us a sort of follow the bouncing ball sort of effect,
 
 [00:21:08] Will:  
 But it's all about content. I mean, the important thing to note is this isn't PowerPoint tricks. This is all about content, right?
 
-[00:21:08] Adam:  
+[00:21:13] Adam:  
 Yeah. Oh, yeah.
 
-[00:21:08] Will:  
+[00:21:13] Will:  
 You're not doing all sorts of animated fly-ins and twirls and swizzles and sparkles and all that bullshit
 
-[00:21:08] Adam:  
+[00:21:17] Adam:  
 No, and I never put video in them because I hate that. It never works right.
 
 [00:21:19] Will:  
