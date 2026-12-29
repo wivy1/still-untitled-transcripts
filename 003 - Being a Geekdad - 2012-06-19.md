@@ -224,7 +224,7 @@ Or whatever.
 Look, it's- I ride that line also. It's quite difficult for me to ride. It's, what's interesting is that what, you know, that your profession is based on, as alighting on a subject, learning enough about it to communicate it, and then moving on to the next one.
 
 [00:08:41] Will:  
-Right? Yeah, it worked out pretty well. I mean, I think if I hadn't found this, I'd, I'd probably I don't know what I would be doing right now, actually. But, so I, yeah-
+Right? Yeah, it worked out pretty well. I mean, I think if I hadn't found this, I'd probably - I don't know what I would be doing right now, actually. But, so I, yeah-
 
 [00:08:49] Norm:  
 So when you're, you know, when you're enabling your kids-

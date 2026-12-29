@@ -17,7 +17,7 @@ Joining us as always. Today we're going to talk about something a little differe
 Skyfall.
 
 [00:00:16] Will:  
-And the interesting thing about James Bond movies, we're all different ages. Like we, between - ranging from Norm to Adam, we kind of span about 12, 15 years, something like that.
+And the interesting thing about James Bond movies, we're all different ages. Like we - between - ranging from Norm to Adam, we kind of span about 12, 15 years, something like that.
 
 [00:00:24] Adam:  
 Yeah.
