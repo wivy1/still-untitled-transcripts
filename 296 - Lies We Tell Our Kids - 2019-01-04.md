@@ -98,7 +98,7 @@ Yeah, no. That's the funny thing. Like I, I remember, like I sent my mom a note 
 Yeah,
 
 [00:03:25] Will:  
-and you don't realize that until you're doing it for somebody else, and it's just it's a it's it has to be surreal to have humans that are spawned of you that you can have grown up conversations with, especially for Norm. I mean, you can't even imagine that.
+And you don't realize that until you're doing it for somebody else, and it's just it's a it's it has to be surreal to have humans that are spawned of you that you can have grown up conversations with, especially for Norm. I mean, you can't even imagine that.
 
 [00:03:44] Norm:  
 No, I can't imagine it, but it's already surreal now to look at the face of my child, and. All babies kind of have the baby features, kind of look alike. But like even at two months now, to see some of the features develop that are a reflection of yourself.
@@ -107,16 +107,16 @@ No, I can't imagine it, but it's already surreal now to look at the face of my c
 Oh yeah,
 
 [00:04:00] Norm:  
-that is
+That is
 
 [00:04:00] Will:  
-well, and your dad.
+Well, and your dad.
 
 [00:04:02] Norm:  
 Yep, that too,
 
 [00:04:03] Will:  
-he makes a face that looks just like your dad.
+He makes a face that looks just like your dad.
 
 [00:04:05] Norm:  
 Yeah, and to see that, and it is very much like we spent New Year's Eve over Will's place, and Will's holding my baby, and there's a photo I have of the baby over Will's shoulder, and I shit you not, it was a Benjamin Button moment where it was like this is Will as old Cate Blanchett holding the child of me at the end of the movie.
@@ -134,7 +134,7 @@ That's not. I'm glad you didn't share that in the moment, Norm.
 We
 
 [00:04:35] Will:  
-he's a sweet baby. By the way,
+He's a sweet baby. By the way,
 
 [00:04:35] Adam:  
 we ended up not. We were going, so we were just on a long drive. If you follow me on Twitter, you saw a lot of pictures from it. My wife and the dogs and Thing Two and I spent about two and a half weeks driving from here to San Jose. Sorry. Santa Fe.
@@ -203,7 +203,7 @@ Tons of fireworks.
 Yeah. But it was slow. It was like
 
 [00:06:09] Norm:  
-surround sound.
+Surround sound.
 
 [00:06:10] Adam:  
 And then you say you start to hear the fireworks and the gunshots, and then I I was asleep by 12:05. It was a super super chill New Year's.
@@ -239,7 +239,7 @@ So the elf on the shelf, you had this elf. And you can buy it at Target, which m
 Yeah, yeah. This is a book, by the way. [unclear: Realize / Russ]
 
 [00:08:04] Unknown (Adam or Will):  
-the lies we tell our children.
+The lies we tell our children.
 
 [00:08:04] Will:  
 Probably, yeah.
@@ -329,7 +329,7 @@ Yeah,
 my parents because I have two brothers, so there were three of us. They would make two things into three, and we were just didn't didn't make sense
 
 [00:09:56] Will:  
-like KFC does with chicken breasts.
+Like KFC does with chicken breasts.
 
 [00:09:59] Norm:  
 Kinda, yeah. Like for example, like a fish cheek,
@@ -338,10 +338,10 @@ Kinda, yeah. Like for example, like a fish cheek,
 Okay
 
 [00:10:02] Norm:  
-the most the softest part of a fish, yeah, its cheek. And so my mom would pick out the fish cheek and give one to my brother, pick out the other fish cheek and give one to me, and then my other brother, oh, I found another fish cheek,
+The most the softest part of a fish, yeah, its cheek. And so my mom would pick out the fish cheek and give one to my brother, pick out the other fish cheek and give one to me, and then my other brother, oh, I found another fish cheek,
 
 [00:10:14] Adam:  
-but it wasn't a fish cheek.
+But it wasn't a fish cheek.
 
 [00:10:15] Norm:  
 No,
@@ -623,7 +623,7 @@ So I just I feel like there's a special kind of person that has to be a top leve
 Well, so I do think there's a universality to unpack here to me, which is. And you know what? I've talked about having played pool really seriously back in the day, and I studied hustlers for a long time and read a lot of books about hustling. And one of the things I learned is that a pool hustler is not someone who's always going to be better at pool than you. They just know how to set the stakes to the point where you're thinking about the stakes and they're only thinking about the shot. And it, to me, I think of that as a very universal attribute of excellence, which is to say, when you find the thing that you're really good at, it's I think that you'll find specifically that the thing that stresses most people out about that thing is something that makes you calmer, right? Like
 
 [00:18:12] Norm:  
-that's really funny. The same applies to like painting something. We have a lot of friends who's like that. They don't want to paint their toys because they're afraid the end result will look bad. But when you're in the moment, you're just caring about that one spot, and you break it down. It's all discrete. You're quantifying it all in the tiny, tiny steps along the way, and nothing about the end.
+That's really funny. The same applies to like painting something. We have a lot of friends who's like that. They don't want to paint their toys because they're afraid the end result will look bad. But when you're in the moment, you're just caring about that one spot, and you break it down. It's all discrete. You're quantifying it all in the tiny, tiny steps along the way, and nothing about the end.
 
 [00:18:31] Adam:  
 Well, and if you wanna look at I've seen film break a lot of excellent people because the stakes in film feel kind of crazy.
@@ -887,7 +887,7 @@ It is worth seeing in the big screen.
 Really,
 
 [00:28:11] Norm:  
-it is a bombastic combination of every blockbuster that's come out in the past 10 years.
+It is a bombastic combination of every blockbuster that's come out in the past 10 years.
 
 [00:28:16] Will:  
 On a scale of
@@ -989,7 +989,7 @@ We've got to be coming up on the 40th anniversary of people bitching about the M
 I guess you might be right
 
 [00:30:07] Will:  
-what was the first? Well,
+What was the first? Well,
 
 [00:30:09] Adam:  
 we tried to watch Rocky. I tried to show my kids Rocky, and Rocky like crawls along.
@@ -1058,10 +1058,10 @@ Michael Stevens
 from Vsauce. So I'm sitting there, like my wife is watching me watch these videos. I've got headphones on. She's watching people do math diagrams, and every now and then she hears me go,
 
 [00:31:49] Will:  
-and
+And
 
 [00:31:53] Adam:  
-she's like, " Are you like getting breathless about geometry?" And I'm like, " Yes, baby, I am."
+She's like, " Are you like getting breathless about geometry?" And I'm like, " Yes, baby, I am."
 
 [00:31:58] Norm:  
 That's so good. That's awesome. Netflix also has a new show about it's like their version of Hoarders. It's called Tidying Up.
@@ -1091,7 +1091,7 @@ Yeah, I don't think you could do it.
 I think I
 
 [00:32:17] Norm:  
-was thinking about the whole time.
+Was thinking about the whole time.
 
 [00:32:18] Adam:  
 This might break her.
@@ -1241,7 +1241,7 @@ I did a lot of This American Life.
 Okay,
 
 [00:34:20] Adam:  
-so one of the things that that when the kids are infants, you can sometimes get them to sleep for long periods of time by putting them in the car seat and driving them around at night.
+So one of the things that that when the kids are infants, you can sometimes get them to sleep for long periods of time by putting them in the car seat and driving them around at night.
 
 [00:34:31] Norm:  
 Yes,
@@ -1259,7 +1259,7 @@ So that my wife could get some sleep.
 Yeah,
 
 [00:34:39] Adam:  
-and so I would just i would call a buddy of mine in New York who like never slept, and we would just either chat for hours or I would listen to This American Life. While i remember talking to a dad who, in his neighborhood, he would pass other dads with newborns.
+And so I would just i would call a buddy of mine in New York who like never slept, and we would just either chat for hours or I would listen to This American Life. While i remember talking to a dad who, in his neighborhood, he would pass other dads with newborns.
 
 [00:34:55] Will:  
 You would see there was one other dad that would because I'd load up in the stroller because here it was cool enough; it wasn't problem. It was warm enough; it wasn't a problem.
@@ -1295,13 +1295,13 @@ Oh wow!
 While I was doing like late night feedings,
 
 [00:35:26] Adam:  
-yeah, yeah,
+Yeah, yeah,
 
 [00:35:26] Will:  
-and Archer, so it was not appropriate viewing for children, but you know,
+And Archer, so it was not appropriate viewing for children, but you know,
 
 [00:35:31] Norm:  
-get away with it.
+Get away with it.
 
 [00:35:31] Will:  
 She doesn't care.

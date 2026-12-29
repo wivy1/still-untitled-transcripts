@@ -47,7 +47,7 @@ Who's the other person?
 Our friend, a friend of the site, Phil Broughton, who is runs the blog Funranium Labs and makes The Black Blood of the Earth did a winter at the South Pole I think like thing style as a bartender slash staff member
 
 [00:01:13] Ariel:  
-that's pretty awesome.
+That's pretty awesome.
 
 [00:01:13] Will:  
 He had a lot of like he sounded kind of like he might have been a janitor. I think what you were doing was a little more sciencey. So I'm kind of I'm really curious. Like first off, like how did you—how does one get to go to Antarctica?
@@ -347,7 +347,7 @@ The area around the base, I imagine, is pretty well explored. And so, what are t
 Yeah, so usually there's set field camps for a lot of the people who do go off base. So most people stay in McMurdo, and a lot of science is done like in the sea ice area and surrounding area. And most of the support staff and everyone stays in McMurdo, but there are set field camps. So in the Dry Valleys, there's three main camps. There's Lake Bonney, which has Blood Falls, which is that like if you've ever seen a picture of red stuff coming out of a glacier. Yeah. There's Lake Hoare, which has
 
 [00:26:07] Will:  
-the algae, right?
+The algae, right?
 
 [00:26:39] Ariel:  
 It's not algae; it's actually iron oxide. They originally thought that it was algae, but it's iron oxide that hasn't hit oxygen for like millions of years, And then like is just hitting it.
@@ -410,7 +410,7 @@ Tall enough to be a scary ladder.
 Yeah, like it's yeah,
 
 [00:30:45] Norm:  
-like 20 feet deep or something.
+Like 20 feet deep or something.
 
 [00:30:46] Ariel:  
 Yeah, 20 plus feet deep, baby, and you crawl down this like little ladder into this pipe. It looks like from Mario, like you're going down one of the Mario pipes, and then you get down there, and there's a 360 windows surrounding you, and you get to actually be underneath the sea ice, looking at all the sea creatures and the sea floor and everything. So you get to have the same experience more or less as a diver in this little contained thing that you don't have to actually be a diver for, and it was fantastic because prior to Going in it, I was like, " Why would anyone ever be a diver in Antarctica? Like that sounds miserable and like oh, like who would dive in, you know, negative two degrees Celsius like water? Like and then I went into this tube and saw like a glimpse of what they get to see, and I was like, I get it now. Like this is incredible.

@@ -905,7 +905,7 @@ The high functioning, the adventures of the high-functioning hoarder continue.
 All right, thank you all so much for listening. I think we might have another episode next week. If not, happy holidays!
 
 [00:31:12] Norm:  
-and.
+And.
 
 [00:31:14] Adam:  
 Oh.

@@ -791,7 +791,7 @@ No, like it's.
 Where do these notes come from? As a writer, as a comic fan,
 
 [00:14:48] Ben:  
-as a guy, I guess, as a writer, I guess. As a guy who's more interested in characters interacting than stuff interacting with characters, I guess ultimately, like for me, the most satisfying stuff is I have a point of view, I have a point of view, and we are in a thing about it, right? And so it builds to this climax where the kingpin is punching people, and that's like for me, the kingpin is a character like Don Corleone who's good enough at his thing to not have to punch people. He's got Tombstone, Tombstone's invulnerable. Tombstone is a Wile E. Coyote ass guy who can take a licking and give it. So, like at the start, when Kingpin steps on Peter Parker Spider Man, Chris Pine Spider Man, it's like okay, I guess, but you've got your guy who does that. You've got your Button Man right there. Tell him to do it. Keep your suit clean and go have a nice. Dinner, and then in the end, have this invulnerable guy fighting all the Spider Men.
+As a guy, I guess, as a writer, I guess. As a guy who's more interested in characters interacting than stuff interacting with characters, I guess ultimately, like for me, the most satisfying stuff is I have a point of view, I have a point of view, and we are in a thing about it, right? And so it builds to this climax where the kingpin is punching people, and that's like for me, the kingpin is a character like Don Corleone who's good enough at his thing to not have to punch people. He's got Tombstone, Tombstone's invulnerable. Tombstone is a Wile E. Coyote ass guy who can take a licking and give it. So, like at the start, when Kingpin steps on Peter Parker Spider Man, Chris Pine Spider Man, it's like okay, I guess, but you've got your guy who does that. You've got your Button Man right there. Tell him to do it. Keep your suit clean and go have a nice. Dinner, and then in the end, have this invulnerable guy fighting all the Spider Men.
 
 [00:14:48] Norm:  
 He hates him so much.
@@ -935,7 +935,7 @@ Yeah, let's talk good about it before. Like, let's do all the good talk and then
 All right,
 
 [00:20:40] Ben:  
-pepper it in.
+Pepper it in.
 
 [00:20:46] Adam:  
 I was amazed. So we were talking. We talked about this last week on the podcast when you weren't here. I my son showed me Hasan Minhaj's talk show,
@@ -1166,7 +1166,7 @@ Yeah,
 To the point that they had like stippled and you know it looked like newsprint in some cases. It was unbelievable, and they pulled each of the individual character designs into that. So
 
 [00:26:32] Adam:  
-they also were playing around with. What felt like there were times I thought I was watching a 3D movie without glasses.
+They also were playing around with. What felt like there were times I thought I was watching a 3D movie without glasses.
 
 [00:26:40] Will:  
 Yes, especially that final fight.
@@ -1286,7 +1286,7 @@ And but it's the easiest way to go. What's the thing of this?
 Right,
 
 [00:28:47] Ben:  
-this is that guy bit by a spider. Uncle died. Great responsibility. And when last we left our hero,
+This is that guy bit by a spider. Uncle died. Great responsibility. And when last we left our hero,
 
 [00:28:47] Norm:  
 Yeah,
@@ -1391,7 +1391,7 @@ He's like, " Hey, go fuck yourself, Green Lantern. Shove it in your ass. Take th
 Glad you got that out of your system. Now
 
 [00:32:22] Ben:  
-it's a kids' movie. Oh, so you're not going to use any of that.
+It's a kids' movie. Oh, so you're not going to use any of that.
 
 [00:32:26] Norm:  
 I think the same with Nick Cage. They let a lot of the actors improv a bit, and then for him, he did some bits, and because he was doing like '20s talk, they didn't know if some of the slang was real slang or not. And one of the bits wasn't real slang; it was just like a sex act. But no, it didn't make it in the film. They caught it, but like in reviewing the daily,
@@ -1913,7 +1913,7 @@ It's about a marriage. It's a great partnership,
 Mm-hmm.
 
 [00:43:41] Norm:  
-but not a great marriage.
+But not a great marriage.
 
 [00:43:45] Adam:  
 It's a really amazing meditation on relationships. It's fantastic.
@@ -1973,7 +1973,7 @@ Oh, thank you for asking. If it's time for plugs, I'd like to point everyone to 
 Ooh.
 
 [00:45:14] Ben:  
-called Kid Midnight at kidmidnightcomic.com. And what it is, it's the autobiographical web comic of a teen sidekick.
+Called Kid Midnight at kidmidnightcomic.com. And what it is, it's the autobiographical web comic of a teen sidekick.
 
 [00:45:31] Will:  
 Okay.
@@ -2000,10 +2000,10 @@ And so finding out from my friend from person Robin what is the ideal version of
 Okay,
 
 [00:47:32] Ben:  
-you can go and see. But I was like, it's a autobiographical web comic of a teen sidekick, and she went superheroes and feels, and it's like, yeah, it's that and the thing that like the broader whatever the like lofty ambition of it is the idea that a comic with a superhero story tells you these points in the thing. This is what's relevant in the emotional life of the character as manifests in the villain fight,
+You can go and see. But I was like, it's a autobiographical web comic of a teen sidekick, and she went superheroes and feels, and it's like, yeah, it's that and the thing that like the broader whatever the like lofty ambition of it is the idea that a comic with a superhero story tells you these points in the thing. This is what's relevant in the emotional life of the character as manifests in the villain fight,
 
 [00:48:25] Adam:  
-right?
+Right?
 
 [00:48:25] Ben:  
 Like this is the to take that and go, but it's a web comic, so it's all the small moments, right? And so, what does heroism look like in your day to day? And it's setting aside your stuff to be in service to others, and so there's like a real warm connective thing between all these characters. There, they don't know because they're in it what necessarily their trauma is and looks like, but they know that they love their friends and their family. So it's this, it's so much fun to write.
@@ -2057,10 +2057,10 @@ Yeah,
 No.
 
 [00:49:56] Norm:  
-no, no, it's
+No, no, it's
 
 [00:49:58] Adam:  
-okay. It's it's. If a Kansas couple can't have a child, a child lands
+Okay. It's it's. If a Kansas couple can't have a child, a child lands
 
 [00:50:05] Will:  
 [unclear: What an amazing coincidence / in].

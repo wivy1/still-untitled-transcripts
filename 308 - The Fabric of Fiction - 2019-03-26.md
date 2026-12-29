@@ -56,7 +56,7 @@ Just work the hair."
 And that voice,
 
 [00:01:18] Will:  
-work the beard. He did. He did the first w00tstock. I went. He read from his children's book, the one that's like it seems like a normal, wholesome children's book, and then you get to the part where it's like, if you're reading with your child, you might not want to go past this point. And then I had what I would describe as the single most embarrassing celebrity interaction I've ever had with Pat at backstage at w00tstock, and he was very generous and kind, and I continued to be horrified by my behavior.
+Work the beard. He did. He did the first w00tstock. I went. He read from his children's book, the one that's like it seems like a normal, wholesome children's book, and then you get to the part where it's like, if you're reading with your child, you might not want to go past this point. And then I had what I would describe as the single most embarrassing celebrity interaction I've ever had with Pat at backstage at w00tstock, and he was very generous and kind, and I continued to be horrified by my behavior.
 
 [00:01:44] Adam:  
 What did you do?
@@ -245,10 +245,10 @@ You know the idea of kayfabe
 Olympic sport, no
 
 [00:08:20] Max:  
-kayfabe do you know this well
+Kayfabe do you know this well
 
 [00:08:22] Will:  
-oh yeah I know I listen to the giant bombcast I'm aware
+Oh yeah I know I listen to the giant bombcast I'm aware
 
 [00:08:24] Max:  
 so kayfabe you I mean I hope I don't get this wrong I'm sure I'll hear about it online if I do but I'm not a big wrestling fan but I love this idea so kayfabe is the fabric of fiction that sits over wrestling and if you're in professional wrestling you maintain kayfabe at all times meaning you never go into the media even in your your private life or whatever you never like go like ah it's all show it’s all fake. Right, right you're you're in it you're in the fiction.
@@ -290,7 +290,7 @@ Radio Lab.
 As long as we're saying our you know our cool masculine ways that we got into wrestling academic YouTube video on a Radio Lab episode, but politics has a kayfabe to it. There's a way that we all are pretend to behave in certain ways in this veneer of like civility over it, and part of when people behave according to that kayfabe is because they have they owe people things. There's powerful interests and lobbyists and money who gave people money, and now they want
 
 [00:09:44] Will:  
-a lot of money.
+A lot of money.
 
 [00:09:44] Max:  
 They want those questions asked. They don't want other things asked. What's cool about about Alexandria Ocasio-Cortez, Mayor Pete, all these sort of young people who are just like they're not beholden. They're not bought and sold already. Like they're not beholden to anyone. So she just legitimately goes in and. Asked what her constituents wanted her to ask,
@@ -1085,7 +1085,7 @@ Oh, interesting!
 And
 
 [00:31:37] Max:  
-the wall of shame.
+The wall of shame.
 
 [00:31:38] Adam:  
 The unfinished. The unfinished business is something I get questions about a lot, and as for the output, it's a really interesting question because my wife wonders when I'll slow down. Certainly.
@@ -1151,7 +1151,7 @@ There's a book I really like. I think it's called " 99 Things I Learned in Archi
 You know, when I was a graphic designer for a few years, and there was a point at which I decided to go take some classes in graphic design because I hadn't done that. I was I learned on a stat machine that was like ordering the [unclear: Sertronics / Sotronics] type. This is just before computers,
 
 [00:36:34] Max:  
-a linotype.
+A linotype.
 
 [00:36:35] Adam:  
 Yeah,

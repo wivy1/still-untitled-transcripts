@@ -140,7 +140,7 @@ And that, okay, that's fascinating.
 So one of the things I love about you, Sarah, is that you are such an unabashed nerd for this stuff. Like when we get together and we start talking about it, your eyes light up. And when I visited your house, I loved it. You said we're like in your living room, and your son's running around, and you said, " Would you like to come upstairs and see a real Egyptologist's library?" And it literally matched my mental image of what it should look like, right? Like books everywhere, scrolls sticking out of these shelves,
 
 [00:09:53] Will:  
-the Venetian library from the third Indiana Jones movie, you know, where X never marks the spot, but oh, maybe it does this time
+The Venetian library from the third Indiana Jones movie, you know, where X never marks the spot, but oh, maybe it does this time
 
 [00:10:00] Adam:  
 But so I'm curious, has there like I haven't asked you this question, but I'm curious if there's been an object you've held that you felt like did transport your consciousness back back in age. I don't know whether it feels like you've been transported, or whether you just have a clarity or an understanding, but I'm curious about that.
@@ -515,7 +515,7 @@ Oh my gosh, it's so like, it's so. I love reading about ancient history because 
 Yeah, I mean, yeah, walking around a site like Pompeii, it's just like walking around the old part of any any European city, and you sort of imagine the tavernas and the drunken, rowdy people. And
 
 [00:31:43] Adam:  
-there is a restaurant. There is a hotel. There is a dwelling.
+There is a restaurant. There is a hotel. There is a dwelling.
 
 [00:31:45] Sarah:  
 There are the brothels.
@@ -653,7 +653,7 @@ Wait is it appropriate for nerdy kids?
 Yes, I was gonna say it is. you told me probably my daughter, who's six, is maybe a little young and might be bored
 
 [00:36:05] Norm:  
-because there is some slow parts. Like they draw out the how, like how they try to build up the tension, and they do convey the tension of landing in the Sea of Tranquility way more even than First Man did. The First Man had the in the moment, but they do it in an intellectual level. From
+Because there is some slow parts. Like they draw out the how, like how they try to build up the tension, and they do convey the tension of landing in the Sea of Tranquility way more even than First Man did. The First Man had the in the moment, but they do it in an intellectual level. From
 
 [00:36:23] Adam:  
 So they laid the groundwork for how complicated and how wow.

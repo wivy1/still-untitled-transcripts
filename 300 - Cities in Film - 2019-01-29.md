@@ -83,7 +83,7 @@ They are. These days are long.
 Yep,
 
 [00:01:40] Adam:  
-we are running lean, but it is a phenomenal crew. We are getting tremendous amounts done, and there's so much I want to say, but I really can't say. We just have some amazing collaborators this week. Some extended members of the Tested family are on the show that I’m working on. All will be revealed soon. I turned in. I turned in the final corrected copy of my book yesterday.
+We are running lean, but it is a phenomenal crew. We are getting tremendous amounts done, and there's so much I want to say, but I really can't say. We just have some amazing collaborators this week. Some extended members of the Tested family are on the show that I’m working on. All will be revealed soon. I turned in. I turned in the final corrected copy of my book yesterday.
 
 [00:02:11] Norm:  
 I want to hear a little bit
@@ -248,7 +248,7 @@ Wow, guys. I think for Midge in Vertigo, I think that is just a fake.
 Yeah,
 
 [00:08:35] Norm:  
-they just photographed it and put it back. But that is a unbelievable view that does not exist.
+They just photographed it and put it back. But that is a unbelievable view that does not exist.
 
 [00:08:39] Adam:  
 Quicksilver, the Kevin Bacon bike messenger movie, includes a bike race in Manhattan. At one point, they turn left, and all of a sudden, they're bombing down Fillmore Street. They filmed part of the bike because Manhattan has no hills.
@@ -461,7 +461,7 @@ Well, I think that's the thing that surprised me the most because I really only 
 Yeah,
 
 [00:15:13] Norm:  
-right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the fancy, very French Canadian show thing, and yeah, it is that. But it's also like the biggest production company in the world.
+Right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the fancy, very French Canadian show thing, and yeah, it is that. But it's also like the biggest production company in the world.
 
 [00:15:26] Adam:  
 I saw back in the '90s, my then wife and I went and saw them fairly frequently. I think we saw them four or five times at that same location down by the old ball, down by the new ballpark. And I always found the shows transformative. I mean, I was always in tears by the end of the first act. For some reason, I think I always thought the first acts were more moving than the second acts. Maybe it's just because the visual spectacle was so surprising. So many things you don't expect to like. How is that possible?

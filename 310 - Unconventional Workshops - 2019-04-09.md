@@ -326,7 +326,7 @@ What is I? Kayte, I don't know what your home workshop space is like
 Actually, I was -
 
 [00:14:06] Adam:  
-or if it exists.
+Or if it exists.
 
 [00:14:07] Kayte:  
 I was just discussing this. So I used to have quite a large home workshop that is no more. I am currently in a probably about a 8 by 12 foot room that has a shop sink and a window. Phil Tippett was generous enough to give me his old drafting table. It's amazing, as his daughter Sam puts it, it's pre-stained with red wine and frustration. It's like my prized possession now, and that takes up most of the room.
@@ -794,7 +794,7 @@ I do. My book, Every Tool's a Hammer: Life is What You Make It, comes out on May
 I gotta get one of those. Yeah,
 
 [00:38:17] Adam:  
-we'll make sure we get a whole bunch here for various tested extended family. Yeah, and in once as soon as I am done with production on this show, which again we still have not settled on a title or an air date yet, but it's soon. Then I go out on the book tour, heading around the United States, and I. This is both the best and most difficult show I've ever made. I am really excited about it, and I also cannot wait to go out and just talk and take questions and talk about this book that I wrote. I am really excited.
+We'll make sure we get a whole bunch here for various tested extended family. Yeah, and in once as soon as I am done with production on this show, which again we still have not settled on a title or an air date yet, but it's soon. Then I go out on the book tour, heading around the United States, and I. This is both the best and most difficult show I've ever made. I am really excited about it, and I also cannot wait to go out and just talk and take questions and talk about this book that I wrote. I am really excited.
 
 [00:38:50] Norm:  
 Yeah, I think that's a good place for us to end.

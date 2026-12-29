@@ -197,7 +197,7 @@ Oh, that's great. I am on the final season of The Americans. We're five episodes
 Are you watching like one a day, or are you just kind of catching it as
 
 [00:07:57] Norm:  
-we're catching it as the baby sleeps? So roughly one a day.
+We're catching it as the baby sleeps? So roughly one a day.
 
 [00:08:00] Adam:  
 Okay, so if you are I feel like it's reasonable to just talk about the plot of. Or have you not watched?
@@ -344,7 +344,7 @@ Put it on. We put it on in the background, but we don't, I don't bet on it
 for the longest. We regularly get together with somebody to watch award shows. We like watching award shows with other people. We like watching the red carpets. We like dishing and talking about what people are wearing and saying. And when we have in the past hosted many award show parties where we have ballots that people fill out, actually, Julia, my wife was telling me that our friend Jessica made up a bingo card of all the things that happened at the Oscars,
 
 [00:12:40] Joey:  
-things that happened
+Things that happened
 
 [00:12:41] Adam:  
 That that always
@@ -356,7 +356,7 @@ Traditionally happened,
 Right? Like shot of the person who didn't win looking sour, right? Like those sort of
 
 [00:12:48] Norm:  
-a quick cut to the teleprompter in the background so you can track ahead.
+A quick cut to the teleprompter in the background so you can track ahead.
 
 [00:12:53] Adam:  
 And what Julia said was they didn't fill out nearly any of them because nothing interesting happened during this Oscar telecast.
@@ -395,7 +395,7 @@ Drill sergeant from Full Metal Jacket.
 Oh,
 
 [00:13:55] Adam:  
-was he died last year? Did not show up in the in memoriam. And I know every year there's like huge, what feel like huge omissions.
+Was he died last year? Did not show up in the in memoriam. And I know every year there's like huge, what feel like huge omissions.
 
 [00:14:07] Norm:  
 Yeah, it's yeah. That's always been a weird section.
@@ -413,7 +413,7 @@ This is he said. This is unique to cinema. Like this is not coming from theater,
 And he was there to present because he, the winners of the previous years present for the categories they won in the major ones. So he presented for best director, and he said he was sick, but he made it anyway because he wouldn't want to miss it. And of course, his good friend Cuarón won for best director, so he's able to give that
 
 [00:14:49] Joey:  
-and cinematographer, right?
+And cinematographer, right?
 
 [00:14:52] Adam:  
 Oh, really?
@@ -464,7 +464,7 @@ As and it's been long running, and it's been interesting to track it as media ha
 Absolutely,
 
 [00:16:36] Norm:  
-from you know their native format radio to television to internet and web journalism
+From you know their native format radio to television to internet and web journalism
 
 [00:16:41] Adam:  
 and one of the things that caught that that I cottoned onto early that I really liked about them was they were on NPR and they used to play they play on Sunday on NPR, but they'll take NPR to task for anything. Like there's no there's nothing you don't feel like they're playing for any specific side. They're really looking to kind of understand the whole issue. So when they ask questions, they ask them from such a genuine place of curiosity and interest. Even when they ask what might seem like aggressive questions of the people they're interviewing, they get real answers. And I've heard them interview some of the some people who I just think are detestable human beings, and the interviews are fantastic. And they get to the meat of what I have complicated difficulties with about that guest. I know I'm talking in abstractions, and that's difficult, but really it's a great dose of a of stuff that delves deeply into politics and the politics of how we deal with it. And how we receive and understand our politics from a standpoint of what feels like a very balanced a balanced place
@@ -485,7 +485,7 @@ It really does
 Right like
 
 [00:17:56] Adam:  
-they really they feel like mom and dad I also love Brooke Gladstone and Bob Garfield's voice they both have these very comforting radio voices
+They really they feel like mom and dad I also love Brooke Gladstone and Bob Garfield's voice they both have these very comforting radio voices
 
 [00:18:04] Norm:  
 If you're interested in like media and how it works, I also recommend reading or tracking the Nieman Lab for journalism Harvard's journalism lab. They have a blog and they pick apart and talk about trends in media

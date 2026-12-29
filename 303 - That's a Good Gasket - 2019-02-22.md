@@ -122,7 +122,7 @@ It's like the William Gibson.
 What happened? Right. So what it is, it's the natural extension of Guns, Germs, and Steel, right? Which was arguably Along with salt, one of the earliest books to kind of frame history through the lens of like these things, these trivial things were far more important than you thought. So now we project into the future, and you're like self-loading gasket technology that's slightly pre-loaded was advanced by this company who then owned the market, and freshness became totally theirs,
 
 [00:03:16] Will:  
-and thus was born Weyland-Yutani.
+And thus was born Weyland-Yutani.
 
 [00:03:18] Adam:  
 This is it's almost like show
@@ -242,13 +242,13 @@ Microwave grapes.
 I didn't know that you could microwave grapes and make plasma come out make them catch on fire
 
 [00:06:16] Kishore:  
-what did you do during your youth this is like the description about like I've actually destroyed microwaves accidentally as a child doing that
+What did you do during your youth this is like the description about like I've actually destroyed microwaves accidentally as a child doing that
 
 [00:06:24] Will:  
 I didn't know you could
 
 [00:06:25] Adam:  
-accidentally
+Accidentally
 
 [00:06:26] Will:  
 we were not allowed the microwave my parents had when I was a kid.
@@ -278,7 +278,7 @@ Amana?
 This was probably a Kenmore if I had to guess but it was a I think it was a wedding gift when my parents got married
 
 [00:06:44] Adam:  
-big chrome handle
+Big chrome handle
 
 [00:06:45] Will:  
 Yeah it had a like the lever that you push down made a really satisfying crunch.
@@ -365,7 +365,7 @@ It's Maillard reaction, not good with grapes. Okay, good to know. So, so the int
 . It's all dad. Yeah,
 
 [00:08:51] Will:  
-all dad. Well, it's always all dad.
+All dad. Well, it's always all dad.
 
 [00:08:52] Adam:  
 It is always all dad.
@@ -386,7 +386,7 @@ That's a problem.
 I have a theory about why dad jokes happen. As a, as an aside
 
 [00:09:06] Adam:  
-here, I'd love to hear it because the fact that that's what goes through my comedy scroll now is really kicking my ass.
+Here, I'd love to hear it because the fact that that's what goes through my comedy scroll now is really kicking my ass.
 
 [00:09:12] Will:  
 The problem is when you have a three to like seven or eight year old, you have a somebody who is your perfect audience. They laugh at anything that is the slightest bit funny.
@@ -488,10 +488,10 @@ And I got a couple of laughs, and I also told a couple of real stinkers. I came 
 I mean, like you have to imagine everybody, everybody. Like when you watch Comedians in Cars Getting Coffee, or I can't remember the name of the documentary on HBO with Jerry Seinfeld and Chris Rock, and
 
 [00:14:12] Adam:  
-yeah, the Ricky Gervais interview. Yeah,
+Yeah, the Ricky Gervais interview. Yeah,
 
 [00:14:15] Will:  
-yeah. They like they always talk. The ones that they talk about are the ones that they bombed, and that has to be like the shared. That has to be a shared thing for comedy.
+Yeah. They like they always talk. The ones that they talk about are the ones that they bombed, and that has to be like the shared. That has to be a shared thing for comedy.
 
 [00:14:24] Adam:  
 To be sure, to be able to get to be able to work your material again through that meat grinder. I think of it as a meat grinder against unfriendly audiences, and until you've really bombed and suffered and taken that on, and then gone through that, that to me is a gauntlet of fire, and it's one of the reasons I think comedians often make the best actors.
@@ -557,7 +557,7 @@ But so let me say that I am not positive that that question was a genuinely hone
 She may have also seen the thread on Reddit and was like, " Hey, is this a real thing? Let's ask somebody who would know." If your daughter
 
 [00:16:26] Adam:  
-is perusing threads on Reddit, you have bigger problems to deal with
+Is perusing threads on Reddit, you have bigger problems to deal with
 
 [00:16:30] Will:  
 . Daughters can be all ages, Adam. Like they aren't all five. They can. She could be 30. Dad, you know about this
@@ -1013,13 +1013,13 @@ I was going to say it's nice that somebody's finally making true crime podcasts 
 Nope,
 
 [00:32:34] Will:  
-but never mind.
+But never mind.
 
 [00:32:36] Kishore:  
 This is a harder one. I read the book Bad Blood, which is like sort of
 
 [00:32:39] Adam:  
-which is sort of the north star of this podcast.
+Which is sort of the north star of this podcast.
 
 [00:32:41] Kishore, possibly Adam:  
 And Carrey-
@@ -1217,7 +1217,7 @@ This ad on the back is pretty good. Some things are worth holding onto, and it's
 Yeah, I know. It's really well made I don't. I don't. I haven't done any research into who put together this amazing thing. It's a Star Wars parody magazine
 
 [00:37:53] Will:  
-of like '70s soft core porn.
+Of like '70s soft core porn.
 
 [00:37:55] Adam:  
 It's. It's really kind of bizarre.

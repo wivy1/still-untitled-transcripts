@@ -128,7 +128,7 @@ I was showing you guys my new drawing table, and it's a mechanical arm for maint
 Like your perspective line. I mean, so I've always seen that used for mechanical drafting and like CAD, like pre-CAD, CAD work. Yeah,
 
 [00:03:15] Adam:  
-a type of drawing I really excelled at in high school. I love to do still freehand, and I've had one of these arms for a long time. We should post a picture of it.
+A type of drawing I really excelled at in high school. I love to do still freehand, and I've had one of these arms for a long time. We should post a picture of it.
 
 [00:03:15] Unknown speaker (Will or Norm):  
 Yeah, yeah, yeah.
@@ -296,13 +296,13 @@ This reminds me of like there's the like these for investor meetings, like big c
 Yep.
 
 [00:08:37] Norm:  
-except the 1,000 people that were there for the shareholders meeting.
+Except the 1,000 people that were there for the shareholders meeting.
 
 [00:08:40] Will:  
 Oh, that’s what my wife used to do for a living. And
 
 [00:08:43] Norm:  
-these are like pieces of art, technically,
+These are like pieces of art, technically,
 
 [00:08:45] Adam:  
 Yeah,
@@ -818,7 +818,7 @@ Yes,
 Right, right. Because most climbing movies are reenactments, right? And this is you know
 
 [00:26:43] Adam:  
-well, and Touching the Void is a terrific example of a reenactment that is as good as the best mountain climbing narrative you've ever seen.
+Well, and Touching the Void is a terrific example of a reenactment that is as good as the best mountain climbing narrative you've ever seen.
 
 [00:26:51] Norm:  
 And then Gunther led me to another Netflix watch because Meru was on Netflix, but it's about it's called Valley Uprising. It's about the climbing culture in Yosemite from the '50s to today.
@@ -1031,7 +1031,7 @@ Oh, that's right. Okay, and I wanted to see the through line, and like it's ther
 The fights, and again, the fight choreography in Reacher. I've never looked up who the fight choreographer was, but it's some of the best fight choreography in recent movies. In in terms of its clarity, there's a later fight in Reacher where he's fighting with a bunch of idiots in a house, and he doesn't do incredibly well. The close confines mean he gets hit a few times,
 
 [00:31:45] Will:  
-but they're buffoons.
+But they're buffoons.
 
 [00:31:47] Adam:  
 They are buffoons, and the close quarters fighting is almost absurd, but feels very realistic.
@@ -1181,7 +1181,7 @@ Are you going to buy it for Danica?
 No. She just had a baby. There would be. I would. It would
 
 [00:36:27] Will:  
-not. You're going to get in trouble, Norm. Be careful.
+Not. You're going to get in trouble, Norm. Be careful.
 
 [00:36:29] Norm:  
 There's a geisha pieces and other costumes.

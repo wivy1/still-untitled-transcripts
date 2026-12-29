@@ -206,7 +206,7 @@ What? What does that mean?
 Well, so you're in your mid 30s, Norm. You're in your mid 50s, Adam. I'm in my mid 40s. It's unusual that I feel something like my sense of proprioception has a new stimulus at this point in my life, like
 
 [00:06:24] Norm:  
-physical sensation.
+Physical sensation.
 
 [00:06:25] Will:  
 I felt burning. I felt cold. I felt stabbing. I felt you know all the different all the normal stuff.
@@ -215,7 +215,7 @@ I felt burning. I felt cold. I felt stabbing. I felt you know all the different 
 The love of a child
 
 [00:06:32] Will:  
-got it covered. Yeah, the love of a human being. A cognitive neuroscientist taught me how to get dizzy in a new way. Yeah, so
+Got it covered. Yeah, the love of a human being. A cognitive neuroscientist taught me how to get dizzy in a new way. Yeah, so
 
 [00:06:45] Norm:  
 Is this something you can share?
@@ -266,7 +266,7 @@ Yeah. So this is the interesting thing. She said some people are way more sensit
 well, and so we were talking because we were talking about VR stuff for obvious reasons. And I was like, " Look, I've noticed that there is a real spectrum on the VR world of people who feel no motion sickness, like me, to people who feel a lot of motion sickness, like my wife. And you are pretty sensitive too, Norm. Somewhere in the middle, a little further in. So, but the thing I never, I felt both of those kinds of motion sickness before of spinning before. The third one was brand new. So you tilt it so your ear is perpendicular, is parallel to the floor,
 
 [00:08:05] Adam:  
-right,
+Right,
 
 [00:08:05] Will:  
 And then spin in the office chair and stop suddenly, and like you have no sense of forward and backwards. Like, do don't do this if you don't have somebody there to catch you when you get up out of the chair
@@ -290,7 +290,7 @@ Like off the chair, you are leaning.
 So I asked that, and she said no. She said all you are doing is getting this, getting the liquid sloshing out up on the sides, and then stopping suddenly,
 
 [00:08:50] Adam:  
-right, right, right.
+Right, right, right.
 
 [00:08:50] Will:  
 So you hit the hairs. It's it seems like you can maybe tolerate it more if you are on axis, but I think that that's my theory, not official science. So it's a fascinating weekend. It's like. It's a rad event. I highly recommend people look up unconferences. You can host them yourself. You just need a place and interesting people to invite. You don't need like you know you don't need big sponsors or anything like that. You need a room and some people and some maybe some food.
@@ -962,7 +962,7 @@ After you get past the first five episodes, it gets it they like I so far of the
 Older than that,
 
 [00:33:53] Will:  
-yeah, Run Silent, Run Deep. A little more tense, a little bit less. Let's send the new kid down into the bowels to die.
+Yeah, Run Silent, Run Deep. A little more tense, a little bit less. Let's send the new kid down into the bowels to die.
 
 [00:34:00] Adam:  
 Wow,

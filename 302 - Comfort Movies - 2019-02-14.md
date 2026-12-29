@@ -26,7 +26,7 @@ It's a lovely little. Is that a Hobbit sword?
 This is no. This is from Farewell to Arms. Our video we made with Weta Workshop,
 
 [00:00:14] Norm:  
-a short film,
+A short film,
 
 [00:00:14] Adam:  
 Absolutely.
@@ -338,10 +338,10 @@ When he says the thing, nothing sinister, and he like he's bleeding from the eye
 So good
 
 [00:10:49] Will:  
-that that and the scene where he gets where Bond gets poisoned while he's playing poker and has to go do the thing and has like eight minutes or something like there's a they don't explicitly come out and say hey the clock's ticking but the clock is ticking
+That that and the scene where he gets where Bond gets poisoned while he's playing poker and has to go do the thing and has like eight minutes or something like there's a they don't explicitly come out and say hey the clock's ticking but the clock is ticking
 
 [00:11:02] Adam:  
-the clock is ticking and then they use a coincidence to get him out
+The clock is ticking and then they use a coincidence to get him out
 
 [00:11:05] Will:  
 Yeah.
@@ -440,7 +440,7 @@ The hologram?
 No, no, no,
 
 [00:13:17] Will:  
-the android prostitute.
+The android prostitute.
 
 [00:13:19] Norm:  
 No, no, no, the villain.
@@ -470,10 +470,10 @@ Here is the thing about Silence of the Lambs, Jonathan Demme. Is so amazing. R.I
 rookie rookie FBI,
 
 [00:14:46] Adam:  
-right? And then she's there's a scene where she's standing there, kind of like the young female rookie, staring at all these cops that are you know sexist and don't care about. And
+Right? And then she's there's a scene where she's standing there, kind of like the young female rookie, staring at all these cops that are you know sexist and don't care about. And
 
 [00:14:53] Will:  
-this is like what like 1993, supposed to take place in the late '80s, I think.
+This is like what like 1993, supposed to take place in the late '80s, I think.
 
 [00:14:57] Adam:  
 But I mean, yeah, so it's a 25 year old film, right? And after that. They're in the car, and he says to her, " Look, you know I had to do that. I just had to get him out of our hair." And she goes, " Yeah, but they all watch what you do to see how to behave. It matters, just that." And then he hears that, and they move on. This is a deeply woke little movie about female empowerment and being present with your competence and knowing and trusting yourself. It's way more that than I remembered. Also, there's a I can't remember whether it's Tony Zhou or somebody else that did a breakdown of Demme’s technique of reverse angle conversations, where instead of over the shoulder angles for conversations, he went to direct characters staring directly into frame.
@@ -578,7 +578,7 @@ In that vein, it has it's a
 It's a dark comedy
 
 [00:18:15] Norm:  
-dark comedy Gone Girl.
+Dark comedy Gone Girl.
 
 [00:18:17] Will:  
 It's about a woman who is deeply self centered who asks her friend to pick up her kid after school and then just disappears.
@@ -866,7 +866,7 @@ One one Dakota Fanning screams a lot.
 Oh my gosh,
 
 [00:24:00] Will:  
-the one villain Tom Cruise couldn't defeat was family.
+The one villain Tom Cruise couldn't defeat was family.
 
 [00:24:04] Norm:  
 Someone asked us this question on Twitter, and I'll propose. I don't know if we've prepared for it, but what film that's not universally well received? I don't want to say bad films, but what film would you want to remake?
@@ -1247,7 +1247,7 @@ Oh, okay.
 He was the one that was going to direct the It film. He did the soldier child soldiers movie for Netflix, a Beast of something nation. But my point is, who was going to direct the Bond film was Danny Boyle,
 
 [00:33:05] Adam:  
-right?
+Right?
 
 [00:33:06] Norm:  
 Director of Slumdog Millionaire,
@@ -1544,7 +1544,7 @@ Here's a statue. Here's somebody we don't recognize. We don't know why they're h
 This is the. So this is the. I think this portrays this kind of central thing about, you know, the Academy let so much film history drift through its hands into private collections, and there's so many pieces of film history we don't know where they are anymore. And wonderful people, friends of Tested like Deborah Nadoolman Landis, have worked hard to bring that to the fore and explicate it and educate about it
 
 [00:40:44] Will:  
-and document it.
+And document it.
 
 [00:40:45] Adam:  
 And document it. And this feels like another case of the Academy not valuing what is actually special about what it is promoting.

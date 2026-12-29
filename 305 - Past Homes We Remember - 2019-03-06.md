@@ -116,7 +116,7 @@ It's very sweet.
 Yeah,
 
 [00:02:25] Will:  
-a little too real.
+A little too real.
 
 [00:02:30] Unknown speaker (Adam then Norm or Norm):  
 There’s some.
@@ -158,7 +158,7 @@ We don’t care about it.
 I like, but it turns out no host is good,
 
 [00:02:49] Adam:  
-and I didn't even watch them. I was sick.
+And I didn't even watch them. I was sick.
 
 [00:02:52] Will:  
 I just watched it on Twitter. So people post who wins, and then if it looked like it was an interesting speech, I watched the speech on YouTube.
@@ -1235,13 +1235,13 @@ I'm gonna say, yeah, I do have a plane to catch, but I want to know because this
 Yeah,
 
 [00:34:07] Norm:  
-and there are photos, share with us.
+And there are photos, share with us.
 
 [00:34:09] Adam:  
 I’ll just show you. So, in mid '90s, I moved in with my then girlfriend, the who became the mother of my children. We moved into a 2,100 square foot empty space in an old mattress factory down on Yosemite in the Bayshore, and because it had no plumbing at all, just had a water pipe sticking up out. I built a kitchen and hell's bells. I wanted my, I wanted the loft from Diva, so I put a Bathtub right in the middle of the living room,
 
 [00:34:09] Norm:  
-nice.
+Nice.
 
 [00:34:09] Adam:  
 And it was I had my diva loft for about two years. It was delightful.

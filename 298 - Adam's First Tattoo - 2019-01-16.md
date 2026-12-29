@@ -74,7 +74,7 @@ Yes,
 Last week it's a little messier now
 
 [00:01:49] Adam:  
-a little bit.
+A little bit.
 
 [00:01:49] Norm:  
 And you've had people. I didn't get to make it. How'd that sketch fest event go?
@@ -398,7 +398,7 @@ Well, it's a modernizing of the story without being aggressive about it, because
 Yeah,
 
 [00:13:06] Norm:  
-and I think that's been one of the strong points about Spider-Man as a character. It's a relatability. When Peter Parker, when when you know when Peter Parker was being written decades ago, it was because the kids reading it could relate to it.
+And I think that's been one of the strong points about Spider-Man as a character. It's a relatability. When Peter Parker, when when you know when Peter Parker was being written decades ago, it was because the kids reading it could relate to it.
 
 [00:13:20] Adam:  
 Right.
@@ -467,7 +467,7 @@ No,
 Oh, it’s a real album?
 
 [00:16:56] Adam:  
-that was Chance's album, absolutely. So we were watching behind this family with a young kid, and as the movie, just as the credits started to roll, this like five year old kid goes, " We didn't even spend any time with the roommate."
+That was Chance's album, absolutely. So we were watching behind this family with a young kid, and as the movie, just as the credits started to roll, this like five year old kid goes, " We didn't even spend any time with the roommate."
 
 [00:17:11] Norm:  
 And the roommate, yeah, and the roommate is who we, I guess, people know.
@@ -794,7 +794,7 @@ Yeah,
 And is confident about it. So I was really happy to see that Peter Parker, portrayed.
 
 [00:27:08] Adam:  
-a wonderful voice characterization of the character. You are immediately drawn to him, and then the other universe Peter Parker, who's voiced by that guy from the
+A wonderful voice characterization of the character. You are immediately drawn to him, and then the other universe Peter Parker, who's voiced by that guy from the
 
 [00:27:17] Norm:  
 New Girl, yes, and Jurassic World.

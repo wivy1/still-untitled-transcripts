@@ -176,7 +176,7 @@ Yeah, I like it. Like if you're trying to a lot the obstacle a lot of people hav
 No, this is what it's like when I watch my kids playing NBA basketball video games or any of the [unclear: Touch of the Wild / Battlefront 2] Yeah. So
 
 [00:08:06] Greg:  
-apparently, this stick makes you look up. Apparently, this button makes you jump. Apparently, this you
+Apparently, this stick makes you look up. Apparently, this button makes you jump. Apparently, this you
 
 [00:08:11] Adam:  
 Know. This is
@@ -233,7 +233,7 @@ No, it was really good.
 When, over Christmas, when I was doing my favorite things, I included the goggles because they blew me away. I talked about the whale outside the window of my house, but when I was playing Doctor Grordbort’s in my office upstairs. There's a couch, and there's a point which I turned around, and Dr. Grordbort was standing behind my couch,
 
 [00:11:42] Will:  
-yeah.
+Yeah.
 
 [00:11:42] Adam:  
 And I just kept on challenging him, and it kept on working that he was standing behind my couch.
@@ -242,7 +242,7 @@ And I just kept on challenging him, and it kept on working that he was standing 
 The important part there, though, right, is it’s, your couch,
 
 [00:12:08] Adam:  
-right?
+Right?
 
 [00:12:08] Greg:  
 It actually does change. I spent years making that game, but the day I took it home and played it, this is going to sound really egotistical, but Kate was on in the couch, the TV was on in the background, she's reading a book, and I'm just going to shoot robots that are climbing over her right in my own house, and then accidentally shoot her. Sorry, Kate. And then I'm, I'm yelling at her like, this game is really good. There's something about it happening in your own space that is like, it's different. It becomes more personal.
@@ -257,7 +257,7 @@ Yeah.
 And I assume you've done a fair number of demos at this point and test sessions and all that. What, what's I, I. The science on how young your children should be before you put them in VR is completely up in the air. It seems like right now
 
 [00:12:59] Greg:  
-we are the guinea pigs.
+We are the guinea pigs.
 
 [00:13:00] Will:  
 Yeah, I I have started letting my six year old try a little bit of VR.
@@ -299,7 +299,7 @@ It grows.
 Yeah,
 
 [00:13:21] Will:  
-and that was she was rapt like it was one of the most affecting demos to watch because she was just like Dad, Dad, there's there's trees growing over here. There's I don't know what this is called, but there's a thing growing over here. Look at this, [unclear: it’s done, you should take it off and end it / It’s a dummy. Just take it off and ending the thing / and I’m taking off and ending the thing]
+And that was she was rapt like it was one of the most affecting demos to watch because she was just like Dad, Dad, there's there's trees growing over here. There's I don't know what this is called, but there's a thing growing over here. Look at this, [unclear: it’s done, you should take it off and end it / It’s a dummy. Just take it off and ending the thing / and I’m taking off and ending the thing]
 
 [00:13:37] Greg:  
 Yeah, very tranquil. That's procedural as well. That's looking at your space
@@ -404,7 +404,7 @@ Because it probably should be a PR person off camera. That's something I should 
 Yeah,
 
 [00:15:53] Greg:  
-you know, this technology is brand new. So yeah,
+You know, this technology is brand new. So yeah,
 
 [00:15:56] Adam:  
 I love playing Doctor Grordbort in Magic Leap. But I also I'm fascinated with how much legs Doctor Grordbort has. Not that I'm surprised, but you guys keep doing these. Richard Taylor spelled it out for me. He said it's a British colonialist parody. Yeah. and it turns out that the Chinese love parodies of British colonialism.
@@ -599,7 +599,7 @@ Feels to me, it feels to me to have much more legs than even VR to me in terms o
 Yeah.
 
 [00:25:20] Adam:  
-which room does that giant beautiful fireplace go in?
+Which room does that giant beautiful fireplace go in?
 
 [00:25:22] Greg:  
 So the fireplace was made for Wuzhen, the city in Shanghai. So that was for that big giant boardroom. But that's in our All Hands area. So All Hands area has like this: we get together and we talk at the end of the week about what we're doing, and we can address everyone. And it's a fun place. It's like a little capsule of well, actually, it's quite a big capsule of the Doctor Grordbort’s universe with the heads on the wall and portraits and busts. It just makes you feel like you're in that universe. It's great fun. But that that fireplace was made yeah for Shanghai. And it's all custom designed as well. I actually drew it like on the back of a napkin, and then a bunch of very clever artists went away and actually sculpted it. But it's like so; it looks kind of Victorian, but actually all the filigree and everything is all Venusian. There are little rockets and robots and stuff like that. It's fun. It's excessive. I think yeah, Richard made two of them. In the end, we have one that went to China, and then one that is permanently in our studio.
@@ -650,7 +650,7 @@ It's no longer on the Embarcadero.
 I don't think it's on the Embarcadero anymore. It had like three stories, and it was this amazing, like clearly a labor of intense love. And I'm kind of curious where that came from for you, Greg? Did you grow up watching Buck Rogers and
 
 [00:27:30] Greg:  
-pretty much yeah? So the when I was a kid black and white television. Before I ever saw Star Wars, the first things I saw were the King Kong movie, Tarzan, the black and white serials, and Flash Gordon. And actually, I have this burning memory of like there was one episode where there was a bottomless pit. All right, and they're having a fight. Flash and someone were having a fight on the edge of a bottomless pit. And I would think about that bottomless pit all the time. Like, what happens if we fall in? Like, do it? You just fall forever, and then you die of old age at some point. Like, what happens? Well, and then when I got older, I realized, oh, would you hit the side, and then just grind on down the side?
+Pretty much yeah? So the when I was a kid black and white television. Before I ever saw Star Wars, the first things I saw were the King Kong movie, Tarzan, the black and white serials, and Flash Gordon. And actually, I have this burning memory of like there was one episode where there was a bottomless pit. All right, and they're having a fight. Flash and someone were having a fight on the edge of a bottomless pit. And I would think about that bottomless pit all the time. Like, what happens if we fall in? Like, do it? You just fall forever, and then you die of old age at some point. Like, what happens? Well, and then when I got older, I realized, oh, would you hit the side, and then just grind on down the side?
 
 [00:28:02] Will:  
 Oh, oh, that’s alright. You hope that you grind, and that's not starvation. Well,
@@ -665,7 +665,7 @@ Places, unknown places in the world.
 Yeah, yeah, yeah, which is much harder to imagine now. And so and really, the metaphor there was well, it can be our solar system, which is where the Flash Gordon side of things comes in. And I always loved that design style, and I really, I'd love that since I was a kid. But I'd just come off the back, especially of District Nine and this other futurism, and I love designing that look and that feel. But I started to really see that everywhere and I realized okay, that's now the popular default look. It
 
 [00:28:57] Will:  
-became very common in video games, right?
+Became very common in video games, right?
 
 [00:28:57] Greg:  
 That’s right. Yeah, yeah, and I still see most video games to me look like they have that design style, and it's amazing. People, the artistry is exceptional, but it's it starts to feel kind of homogenous. And so, one of the reasons for focusing on Doctor Grordbort was, well, I'll go back to this other style, and I'll also better reinvent it in my own way. I don't have to be a slave to it, as if it's a history. I can use it as a starting point and riff on that. So it feels like an open canvas from that point of view.
@@ -680,10 +680,10 @@ It's also where he knows how the restaurant's doing.
 Yeah,
 
 [00:29:50] Adam:  
-like if he comes back after a while, he sits down at the family meal, and the quality of the conversation and the meal itself tells him. How the crew of the restaurant is cohesive. Is coherent,
+Like if he comes back after a while, he sits down at the family meal, and the quality of the conversation and the meal itself tells him. How the crew of the restaurant is cohesive. Is coherent,
 
 [00:30:01] Will:  
-and if you don't know what family meal is, it's the end of service. Usually, people sit down and make a meal for themselves. They sit down, they you know either new dishes that people are working on, or they try different things or whatever. Anyway, so just for people at home. So what's what is is this the same? Is this a conceptual?
+And if you don't know what family meal is, it's the end of service. Usually, people sit down and make a meal for themselves. They sit down, they you know either new dishes that people are working on, or they try different things or whatever. Anyway, so just for people at home. So what's what is is this the same? Is this a conceptual?
 
 [00:30:18] Greg:  
 So our all hands, I end up we do them on a Friday. We actually knock off at about 4:30, and we get together and we talk with everyone. We drink a lot of beers and we eat a lot of chips, and it's a chance for us to share. We know what's happening with the studio because communication is everything, right? Like that's really what most companies ever studios cultures ever complain about is like the lack of communication. So it's a chance for us weekly to say, hey, these are the things that have been happening, and also a chance for everyone to come together and show something. So we have the awesomeness review where people can put in like a little video about the code that they've been developing, the tool that they've been building, the art, showing the animation, and we show it all off. And it's great. It's a really wonderful sharing thing. So it's not actually a normal thing to do at a workshop. at Weta Workshop, Richard will do like a address to a lot of the team a little bit less often. But Richard is actually the great thing with communication. There is that Richard is on the floor all the time, walking around, and it's a very communicative place. But for us, this is just as part of Weta Gameshop, and so our all hands is really like that chance to get together and share all the information. Because, like I say, you just want to create more opportunities for that. If you're a creative team, and we're about 50 odd in our team at the moment, you're just trying to create as many opportunities as possible for people to talk.
