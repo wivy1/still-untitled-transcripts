@@ -446,10 +446,10 @@ It’s Excalibur, and they my Twitter followers were very correct in pointing ou
 As the resident Hellboy fan here in the office, are you psyched about this reboot?
 
 [00:25:28] Adam:  
-I am psyched about this reboot. I am very psyched about it. I absolutely, obviously Hellboy one and two, Guillermo's films are super important to me. I think David Harbour is a fantastic choice for Hellboy. I met him a couple of years ago at Comic Con, and he was very, very sweet. He's a wonderful actor, and he's just perfect for that. And I really liked and appreciated when I read all about the panel with Mike Mignola and him and the ways in which they were looking at approaching the character a little differently than Ron Perlman's. And they, you know, they're doing this in a great way. They're so paying great respect to Guillermo's films and Ron Perlman's incredible characterization and calling it iconic and saying that they're really not looking to usurp it they want a universe in which you can love all of these movies you don't have to choose oh this reboot or that reboot it was very cool
+I am psyched about this reboot. I am very psyched about it. I absolutely, obviously Hellboy one and two, Guillermo's films are super important to me. I think David Harbour is a fantastic choice for Hellboy. I met him a couple of years ago at Comic Con, and he was very, very sweet. He's a wonderful actor, and he's just perfect for that. And I really liked and appreciated when I read all about the panel with Mike Mignola and him and the ways in which they were looking at approaching the character a little differently than Ron Perlman's. And they, you know, they're doing this in a great way. They're so paying great respect to Guillermo's films and Ron Perlman's incredible characterization and calling it iconic and saying that they're really not looking to usurp it they want a universe in which you can love all of these movies. You don't have to choose, oh, this reboot or that reboot. It was very cool.
 
 [00:26:22] Kishore:  
-For me it was I missed the panel but it was Jodie Whittaker coming out about Doctor Who which premiered yesterday and I watched it I'm a huge Jodie Whittaker fan from her work on Broadchurch and like
+For me it was... I missed the panel, but it was Jodie Whittaker coming out about Doctor Who, which premiered yesterday, and I watched it. I'm a huge Jodie Whittaker fan from her work on Broadchurch and like
 
 [00:26:34] Norm:  
 Attack the Block
