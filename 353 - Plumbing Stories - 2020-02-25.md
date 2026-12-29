@@ -203,7 +203,7 @@ And Richard,
 I've never seen you put a fire out. I'm really disappointed.
 
 [00:03:59] Adam:  
-It was great. We finished off with Friday drinks with the entire Weta workshop. And I mean, we just feel so welcome, and it's the third time we've used the office over there as a production office behind Richard's place and behind Richard's office. It just feels like family.
+It was great. We finished off with Friday drinks with the entire Weta Workshop. And I mean, we just feel so welcome, and it's the third time we've used the office over there as a production office behind Richard's place and behind Richard's office. It just feels like family.
 
 [00:04:15] Norm:  
 It does. It yeah.

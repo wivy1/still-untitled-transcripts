@@ -758,7 +758,7 @@ Albany,
 Ralph Bellamy. I've gotten it wrong three times now. So.
 
 [00:32:53] Norm:  
-And they end up exactly back where they start, where they're going to go on a honeymoon, but you know she falls in the same trap of not having a real honeymoon, and so it's like that in the way you know a Shakespearean play ends. It's a farce that ends exactly where it started. Right, Adam. Why does Philadelphia story get you?
+And they end up exactly back where they start, where they're going to go on a honeymoon, but you know she falls in the same trap of not having a real honeymoon, and so it's like that in the way you know a Shakespearean play ends. It's a farce that ends exactly where it started. Right, Adam. Why does Philadelphia Story get you?
 
 [00:33:12] Adam:  
 It's a good question. I've been wondering that because it's not like, yeah, I'm not sure. Except that there's a way in which Macaulay, the character played by Jimmy Stewart, the way he and Tracy Lord, the character played by Katharine Hepburn, the way they see each other, and thus we get to see them, the way they see each other's depth because they're the two main characters of that film.
@@ -812,7 +812,7 @@ Barry Lyndon. Yeah,
 Yeah, I know Barry Lyndon. It's so Barry Lyndon's such a brutal, brutal, brutal movie. All right, I think that's as good a place as any to wrap it up.
 
 [00:38:01] Norm:  
-Yes, we'll take suggestions for other movies and you know things that you think we should watch, things that might be in the Criterion collection, old movies.
+Yes, we'll take suggestions for other movies and you know things that you think we should watch, things that might be in the Criterion Collection, old movies.
 
 [00:38:12] Adam:  
 Let me tell you one to watch, and I don't know if we do a spoiler cast about this, but have you ever seen the original Cat People?

@@ -401,7 +401,7 @@ Tons of Mandalorian, and also
 baby the child as well.
 
 [00:12:18] Adam:  
-I got some baby Yoda gifts.
+I got some Baby Yoda gifts.
 
 [00:12:20] Will or Norm (speaker uncertain):  
 Cool.
@@ -1322,7 +1322,7 @@ Yeah.
 Not for a commercial retail client.
 
 [00:31:39] Adam:  
-Indeed. I also spent some time listening to a sub podcast of you must remember this called Make Me Over, or maybe it's their current run.
+Indeed. I also spent some time listening to a sub podcast of You Must Remember This called Make Me Over, or maybe it's their current run.
 
 [00:31:50] Will:  
 Is that Karina Longworth still?

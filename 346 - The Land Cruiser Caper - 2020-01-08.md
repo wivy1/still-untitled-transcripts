@@ -1889,7 +1889,7 @@ Ooh. Also, we are going to start putting up more videos about tips and tricks I 
 Yeah, awesome. Will, anything on your end?
 
 [00:49:23] Will:  
-Tech pod. I mean, we're doing tech pod at techpod.content.town. This week's episode was a Q and A. We talked a little bit about our trip to Valve to see Alyx. And people have still, despite the 40 minute video that we posted, 30 minute video that we posted, have lots of questions about which VR headset you want to play Alyx on. And then we answered we answer reader questions once a month. So previous episode was ray tracing, I think. So if you're curious about real time ray tracing as used in video games to make things reflective and make lighting behave the way it works in the real world,
+Tech Pod. I mean, we're doing Tech Pod at techpod.content.town. This week's episode was a Q and A. We talked a little bit about our trip to Valve to see Alyx. And people have still, despite the 40 minute video that we posted, 30 minute video that we posted, have lots of questions about which VR headset you want to play Alyx on. And then we answered we answer reader questions once a month. So previous episode was ray tracing, I think. So if you're curious about real time ray tracing as used in video games to make things reflective and make lighting behave the way it works in the real world,
 
 [00:49:48] Unknown speaker:  
 So cool.

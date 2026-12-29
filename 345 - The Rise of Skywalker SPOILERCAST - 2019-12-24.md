@@ -854,7 +854,7 @@ It's also interesting that
 Tingle. That's what it is.
 
 [00:20:13] Norm:  
-They, you know, how people were up in arms after the last Jedi because of the newfound force powers, right? Like, how can Luke force project himself across the galaxy on another planet? Like, it's fiction. It's fantasy, folks. It felt like Disney did this thing where they introduced, and we're gonna have minor Mandalorian spoilers here in the penultimate episode of the season of Mandalorian, episode seven, the most recent one, where Baby Yoda gives life force to revive Carl Weathers' character, and that was a way to ease new viewers into like
+They, you know, how people were up in arms after the Last Jedi because of the newfound force powers, right? Like, how can Luke force project himself across the galaxy on another planet? Like, it's fiction. It's fantasy, folks. It felt like Disney did this thing where they introduced, and we're gonna have minor Mandalorian spoilers here in the penultimate episode of the season of Mandalorian, episode seven, the most recent one, where Baby Yoda gives life force to revive Carl Weathers' character, and that was a way to ease new viewers into like
 
 [00:20:52] Will:  
 I was totally ready for that. I was like, oh, this is a new thing for the force.

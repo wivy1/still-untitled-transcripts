@@ -458,7 +458,7 @@ Sorry, I didn't mean to clip there.
 Hey, you've been recently. I saw you posted on Twitter, or maybe it was separate conversation. But you've been enjoying the Criterion Collection.
 
 [00:13:16] Adam:  
-Indeed, Peter Becker, who runs the Criterion channel organization, Criterion Collection, is a friend of mine, and I
+Indeed, Peter Becker, who runs the Criterion Channel organization, Criterion Collection, is a friend of mine, and I
 
 [00:13:29] Will:  
 What a plum job that must be.

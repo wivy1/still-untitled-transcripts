@@ -1364,7 +1364,7 @@ I guess that's a good place to wrap it up as any. What's on the site this week, 
 It's a lot of New York Comic Con stuff. The Incognito video should be going up soon, and those other videos, cosplay interviews, be rolling up after that.
 
 [00:38:25] Will:  
-We talked about on my other podcast, Brad and Will made a tech pod. We talked about kitchen tech this week. We talked about immersion circulators, sous vide machines. We talked about instant pots. I'm still skeptical about air fryers, which just sound like tiny convection ovens.
+We talked about on my other podcast, Brad and Will made a Tech Pod. We talked about kitchen tech this week. We talked about immersion circulators, sous vide machines. We talked about instant pots. I'm still skeptical about air fryers, which just sound like tiny convection ovens.
 
 [00:38:40] Adam:  
 Yeah,

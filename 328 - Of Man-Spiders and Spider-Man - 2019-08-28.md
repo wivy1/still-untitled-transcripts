@@ -1343,7 +1343,7 @@ Something like that. But when we do, whoo boy, are you going to be excited that 
 Incredibly mysterious. As soon as I leave, you guys start doing cool stuff. That's fine. New Zealand movie sets, whatever. I'm just, yeah, just if you need me, I'll be over here.
 
 [00:34:31] Norm:  
-And the project egress build is just about a week away, where it's being wrapped up. Smithsonian is doing some awesome stuff.
+And the Project Egress build is just about a week away, where it's being wrapped up. Smithsonian is doing some awesome stuff.
 
 [00:34:38] Adam:  
 We've been

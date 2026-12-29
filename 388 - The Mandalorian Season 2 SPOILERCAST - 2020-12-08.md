@@ -68,7 +68,7 @@ That's correct. We're through episode six or chapter 14, as it were, and we will
 It was a big one.
 
 [00:01:21] Norm:  
-So much to talk about. So the first, I guess, we should jump right in if we're going to go through every single one. The first episode of this season they literally called Chapter Nine, which indicates to us that they're thinking of this as the saga, episodic saga, and continues right off of the end of last season. Mando has the child. He's on his quest to find this race of sorcerers known as the Jedi, and he's been quested to return the child slash baby Yoda to the Jedi, and it takes him back to Tatooine.
+So much to talk about. So the first, I guess, we should jump right in if we're going to go through every single one. The first episode of this season they literally called Chapter Nine, which indicates to us that they're thinking of this as the saga, episodic saga, and continues right off of the end of last season. Mando has the child. He's on his quest to find this race of sorcerers known as the Jedi, and he's been quested to return the child slash Baby Yoda to the Jedi, and it takes him back to Tatooine.
 
 [00:01:54] Unknown speaker (Adam or Norm):  
 And it's a -
