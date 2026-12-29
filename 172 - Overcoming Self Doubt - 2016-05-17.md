@@ -446,13 +446,13 @@ But I was just thinking about people who might come to this podcast this week, l
 Yeah.
 
 [00:17:41] Adam:  
-That feeling happened on every build, and I just learned that that's part of the process, and so that's the way I dealt with it is I intellectually understood. This is part of the process. You've just got to push past this, and it'll be fine in a day or so.
+That feeling happened on every build, and I just learned that that's part of the process, and so that's the way I dealt with it is I intellectually understood: this is part of the process. You've just got to push past this, and it'll be fine in a day or so.
 
 [00:17:56] Will:  
 They didn't have a name for it back then.
 
 [00:17:58] Adam:  
-Imposter complex.
+Imposter complex?
 
 [00:17:58] Will:  
 I don't think so. Yeah.
@@ -461,7 +461,7 @@ I don't think so. Yeah.
 No, we didn't. I do believe the DSM did, but I didn't.
 
 [00:18:05] Will:  
-There was. If you want to know more about this, the first XOXO, all the talks are online. It was the topic. It was. It ended up. I don't know if they intended for it to be the topic, but it ended up being the topic
+There was. If you want to know more about this, the first XOXO, all the talks are online. It was the topic. It ended up. I don't know if they intended for it to be the topic, but it ended up being the topic
 
 [00:18:05] Adam:  
 Oh, really?

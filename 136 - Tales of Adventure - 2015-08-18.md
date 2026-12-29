@@ -181,11 +181,11 @@ Well, and it's amazing to me because you're talking about these cities that are 
 [00:05:39] Adam:  
 Space. And they're building so furiously that a not insignificant percentage - I think it's like 10 or 15% - of the world's cranes are in the UAE.
 
-[00:05:39] Will:  
+[00:05:48] Will:  
 Wow,
 
-[00:05:39] Adam:  
-And you see them everywhere. On our way to, so I was there doing a set of performances. The Tourism board brought me there as part of what's called the Abu Dhabi Summer Festival. I was performing at the Du Arena on Yas Island, right next to Ferrari World.
+[00:05:49] Adam:  
+And you see them everywhere. So I was there doing a set of performances. The Tourism board brought me there as part of what's called the Abu Dhabi Summer Festival. I was performing at the Du Arena on Yas Island, right next to Ferrari World.
 
 [00:06:06] Will:  
 Is Ferrari World like Disney World, but for Ferraris?

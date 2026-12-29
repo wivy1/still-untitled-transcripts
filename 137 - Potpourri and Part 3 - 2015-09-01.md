@@ -337,10 +337,10 @@ But wait, there's. But wait, we're not. There's no real podcast here this week. 
 [00:09:55] Adam:  
 How to do this quickly? Weird Al Yankovic was in town this weekend. He performed at the Masonic Hall, and since weird, weird,
 
-[00:09:55] Will:  
+[00:10:02] Will:  
 Weird,
 
-[00:09:55] Adam:  
+[00:10:03] Adam:  
 Weird, and I know each other a little bit.
 
 [00:10:05] Will:  
