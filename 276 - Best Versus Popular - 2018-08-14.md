@@ -803,7 +803,7 @@ But I was just also
 I don't know.
 
 [00:22:14] Adam:  
-Here that they were never going to ask James Franco to host it again. That would make me feel like they're on the right track.
+Hear that they were never going to ask James Franco to host it again. That would make me feel like they're on the right track.
 
 [00:22:20] Will:  
 Yeah, okay. I think Crystal's available. I like Fallon. Fallon was okay.

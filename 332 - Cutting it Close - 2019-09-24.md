@@ -1067,7 +1067,7 @@ Well, the thing that I realized about that movie is it's like I feel like they s
 Yeah,
 
 [00:28:07] Will:  
-Like if you look at like the buses are those kind of curved top '70s designs, the cars are all. '50s, '60s, and '70s cars.
+Like if you look at like the buses are those kind of curved top '70s designs, the cars are all '50s, '60s, and '70s cars.
 
 [00:28:14] Adam:  
 But I think five years ago in the mid '80s was what the coastal cities thought of the Midwest.

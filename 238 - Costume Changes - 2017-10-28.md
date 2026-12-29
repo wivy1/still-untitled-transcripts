@@ -881,10 +881,10 @@ It is so there's like 120 episodes, 120 hours of this now, and it's all about th
 Yeah.
 
 [00:22:36] Adam:  
-So she spends like 12 hours, 12 separate episodes, talking about the Blacklist. Another seven hours talking about Boris Karloff and Bela Lugosi. So she does seasons that are based nominally on different categories or portions of the film of film history, and then just does the deepest, deepest dives into it. And you can drop in anywhere.
+So she spends like 12 hours, 12 separate episodes, talking about the Blacklist. Another seven hours talking about Boris Karloff and Bela Lugosi. So she does seasons that are based nominally on different categories or portions of film history, and then just does the deepest, deepest dives into it. And you can drop in anywhere.
 
 [00:22:58] Will:  
-And it's very loving. It's very accessible. Before she did this. She was a writer, like she was a film reviewer, film critic, and writer.
+And it's very loving. It's very accessible. Before she did this, she was a writer, like she was a film reviewer, film critic, and writer.
 
 [00:23:10] Adam:  
 And her background is in film history.
@@ -902,7 +902,7 @@ I have something a little lighter to recommend. There's a game, a trivia game, r
 Yeah, yeah.
 
 [00:24:45] Will:  
-It's kind of like live. You don't know Jack. Do you play with 10,000 or 20,000 other people simultaneously at the same time?
+It's kind of like live You Don't Know Jack. Do you play with 10,000 or 20,000 other people simultaneously at the same time?
 
 [00:25:14] Adam:  
 So are you always getting the answer second?

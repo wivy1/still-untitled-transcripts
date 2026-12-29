@@ -1475,7 +1475,7 @@ It's Wikipedia's list of lists of lists page. So I'm not even joking. It's got t
 Yeah.
 
 [00:34:19] Will:  
-For example, in literature, there's a list of books, and then there's a list of 100 of 100 best books. There's a list of 100 banned books. There's a list of actors. There's a list of actors by television series.
+For example, in literature, there's a list of books, and then there's a list of 100 best books. There's a list of 100 banned books. There's a list of actors. There's a list of actors by television series.
 
 [00:34:29] Adam:  
 So this is a list of lists.

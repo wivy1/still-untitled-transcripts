@@ -215,7 +215,7 @@ Also, the I haven't read much about this, but the youngifying
 Yeah.
 
 [00:05:09] Adam:  
-Of older Hollywood actors for flashback scenes is getting so much better. It's like the young Michael Douglas shots were blew my mind to a certain extent.
+Of older Hollywood actors for flashback scenes is getting so much better. It's like the young Michael Douglas shots blew my mind to a certain extent.
 
 [00:05:24] Will:  
 There's still hints of Jeff Bridges in those young Michael Douglas shots. Like you can see that shiny Barbie face there.
