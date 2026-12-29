@@ -68,7 +68,7 @@ Wow, not a fun helmet either.
 Not a fun helmet. No, a helmet that makes my neck hurt. It's just terrible. I'm a little foggy.
 
 [00:02:37] Norm:  
-Something else that numbs your numb numb your brain. Watching Jupiter ascending.
+Something else that numbs your numb numb your brain. Watching Jupiter Ascending.
 
 [00:02:43] Will:  
 Wow, that was
@@ -86,7 +86,7 @@ That was good. That was good.
 Terrible.
 
 [00:02:47] Adam:  
-Jupiter ascending.
+Jupiter Ascending.
 
 [00:02:48] Norm:  
 This is not a spoiler cast.

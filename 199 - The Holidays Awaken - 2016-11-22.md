@@ -1229,7 +1229,7 @@ Yes, gift. Yes,
 Important stuff.
 
 [00:23:26] Norm:  
-Love would love to know where people find unique gifts because it's a point of pride, and we talk about every year of not only of finding the gifts that are going to be perfect for your friends or the specific person, but also finding things that aren't just widely available. You know,
+Yes, I would love to know where people find unique gifts because it's a point of pride, and we talk about every year of not only of finding the gifts that are going to be perfect for your friends or the specific person, but also finding things that aren't just widely available. You know,
 
 [00:23:26] Adam:  
 Right?

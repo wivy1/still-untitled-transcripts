@@ -1688,7 +1688,7 @@ I and you had the kind of the core elements of a Star Wars film. You had the kin
 Mm-hmm.
 
 [00:39:55] Norm:  
-The way they paced it, where Jyn ErsO, she's not a devoted rebellion fighter, right? She's kind of like ambivalent,
+The way they paced it, where Jyn Erso, she's not a devoted rebellion fighter, right? She's kind of like ambivalent,
 
 [00:40:08] Will:  
 In the same way Han Solo was in the beginning, yeah. The first movie.

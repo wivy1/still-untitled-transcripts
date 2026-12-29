@@ -731,7 +731,7 @@ Yeah, no, it's all definitely going to fit. It's just it's making sure that I'm 
 It's funny because like while you're I don't want to without saying what the costume is while you're working on one part of it and waiting for another part, it's like you're just spending more time on that one part when you're waiting for.
 
 [00:19:59] Adam:  
-Yep. Yeah. So I think I have what I have two days this week and three days next week. To wrap it all up. Oh
+Yep. Yeah. So I think I have what I have two days this week and three days next week to wrap it all up. Oh
 
 [00:20:05] Norm:  
 My gosh!
