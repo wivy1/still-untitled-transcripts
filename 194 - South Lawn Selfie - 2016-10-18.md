@@ -440,7 +440,7 @@ She's going to come and make something. Jen is an amazing find. I'm so glad to h
 Yeah.
 
 [00:15:40] Adam:  
-And she came up with a simple yet complicated way to build this sign that she managed and totally worked. And there was some always stuff to fix at the last minute, and we didn't quite have enough materials, and didn't quite have the right tools, and yet we totally made it work. She was completely perfect collaborator on this, and that's not the end of our collaboration.
+And she came up with a simple yet complicated way to build this sign that she managed and totally worked. And there was some always stuff to fix at the last minute, and we didn't quite have enough materials, and didn't quite have the right tools, and yet we totally made it work. She was a completely perfect collaborator on this, and that's not the end of our collaboration.
 
 [00:16:04] Norm:  
 Right, and she also has a project called We the Builders, which I want to give a shout out to. It's a 3D printing project where she designs and sculpts a model, and then they get people from all over the country to contribute a chunk of it to make it into a statue, 3D printed chunk. So this year it's Rosie the Riveter as the beautiful sculpture, and

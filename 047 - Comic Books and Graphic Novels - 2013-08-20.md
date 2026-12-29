@@ -1190,10 +1190,10 @@ Of course, two series.
 And V for Vendetta.
 
 [00:28:36] Will:  
-From hell,
+From Hell,
 
 [00:28:37] Adam:  
-From hell. So something I was reading. Was I reading it? No, no, no, no. This is a shitty segue. It was when I was interviewing Neil Gaiman on stage. He told me this story. There you go. Okay. What an asshole. Yeah. Neil told me that he and I were talking about taking time for your fans, and it is always a push pull when you're a public personality. And Neil said that he is incredibly, was incredibly inspired and early formed by Alan Moore, who we think of now as a kind of a crazy genius, right? A hermetic crazy genius.
+From Hell. So something I was reading. Was I reading it? No, no, no, no. This is a shitty segue. It was when I was interviewing Neil Gaiman on stage. He told me this story. There you go. Okay. What an asshole. Yeah. Neil told me that he and I were talking about taking time for your fans, and it is always a push pull when you're a public personality. And Neil said that he is incredibly, was incredibly inspired and early formed by Alan Moore, who we think of now as a kind of a crazy genius, right? A hermetic crazy genius.
 
 [00:29:18] Will:  
 Yeah.

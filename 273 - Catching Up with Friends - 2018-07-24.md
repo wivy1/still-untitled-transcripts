@@ -497,7 +497,7 @@ Really?
 Yeah. Yeah.
 
 [00:13:19] Simone:  
-I thought we were getting an exclusive. We're just going to see when everybody else sees it.
+I thought we were getting an exclusive. We're just going to see when everybody else sees it?
 
 [00:13:23] Adam:  
 No, I'm going to show it to you on my laptop right after this podcast. You'll see it several hours before anyone else sees it.

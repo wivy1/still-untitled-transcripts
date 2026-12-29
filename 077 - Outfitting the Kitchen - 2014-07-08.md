@@ -290,10 +290,10 @@ I wish there were other magazines that were written in this format. So, in every
 It's somewhere between 8 and like 16, depending on which episode, which issue it is.
 
 [00:07:52] Adam:  
-So for each recipe, there is two things going on. On one. There's just the recipe. Here's how to make this great brisket. But on the other is like, what, 2,000 words on how they came about understanding that this was the best brisket. They tried four different things along three different avenues and multiple tests. And I tried it with a sauce. I tried it without a sauce. And these are the things that how it tastes.
+So for each recipe, there is two things going on. On one, there's just the recipe. Here's how to make this great brisket. But on the other is like, what, 2,000 words on how they came about understanding that this was the best brisket. They tried four different things along three different avenues and multiple tests. And I tried it with a sauce. I tried it without a sauce. And these are the things that how it tastes.
 
 [00:08:13] Will:  
-We tried starting at a high temperature and coming down to a low to finish. We tried low the whole way through. They go through. They go through not just what they ended up with, but their whole testing process. So you understand, and they explain the science of what they found
+We tried starting at a high temperature and coming down to a low to finish. We tried low the whole way through. They go through not just what they ended up with, but their whole testing process. So you understand, and they explain the science of what they found
 
 [00:08:26] Adam:  
 In terms of both the technique, the texture, and the taste. So, look, cooking on one level can be quite easy. It can be like baking. You just follow a recipe and do what the recipes say. And different cookbooks are better and worse at writing a recipe that's easy to follow and delivers a result.

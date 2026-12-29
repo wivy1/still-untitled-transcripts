@@ -551,7 +551,7 @@ It's so - I watched after we started working with you last year, and we started 
 Yeah.
 
 [00:18:16] Will:  
-It has aged better than anything that happened between the mid-'80s and say, let's say. Post Jurassic Park, maybe -
+It has aged better than anything that happened between the mid-'80s and say, let's say, post Jurassic Park, maybe -
 
 [00:18:25] Adam:  
 It's shocking. It's shocking how beautiful the film is, and the - that to give you another example of in-camera effects versus composites, I will point out. I will point you to another movie that came out close to that time. I think in '85, '86, a pair of movies, Brazil and Batman.

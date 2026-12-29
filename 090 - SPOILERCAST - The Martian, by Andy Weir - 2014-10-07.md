@@ -1451,7 +1451,7 @@ So,
 Who would you cast? I mean, let's say outside of Matt Damon, let's say we all agree Matt Damon's a great choice. Supporting cast.
 
 [00:38:55] Adam:  
-Do you know who I think would make actually? I love Matt Damon, and actually, I think of him as one of the great actors in Hollywood right now because he's a character actor pretending to be a leading man because he can also be a leading man. But he is as good as any character actor. I would also make a deep pitch for Karl Urban as Mark Watney.
+Do you know who I think would make - actually, I love Matt Damon, and actually, I think of him as one of the great actors in Hollywood right now because he's a character actor pretending to be a leading man because he can also be a leading man. But he is as good as any character actor. I would also make a deep pitch for Karl Urban as Mark Watney.
 
 [00:39:14] Will:  
 Wow! Oh yeah! Well, because you think about it, he's on this. He's on Mars. You're not going to see his face. We know Karl Urban can do that.

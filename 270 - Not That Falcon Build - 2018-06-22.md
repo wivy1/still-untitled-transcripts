@@ -392,7 +392,7 @@ They've done sculptures in the past but I don't think anything of the scale
 No, this is definitely the biggest one.
 
 [00:09:15] Norm:  
-And I understand from a structural standpoint like it was a sculpture that Jen did of Rosie the Riveter the external shell of that it makes sense right you piece together it's a puzzle right but 2600 piece puzzle that's three dimensional I couldn't wrap my head around the logistics of piecing the internal pieces and how everything fit together
+And I understand from a structural standpoint, like it was a sculpture that Jen did of Rosie the Riveter. The external shell of that, it makes sense, right? You piece together, it's a puzzle, right? But 2600 piece puzzle that's three dimensional, I couldn't wrap my head around the logistics of piecing the internal pieces and how everything fit together.
 
 [00:09:36] Adam:  
 Well so it was in I think like 20 some odd layers
@@ -407,7 +407,7 @@ And so each layer had a full size printed out map
 Oh.
 
 [00:09:44] Adam:  
-And so everyone who got a piece put the number of the piece on it its orientation was something that I'm gonna I want to say we figured out but frankly I showed up on the second day of building and did a lot of the glory help the actual legwork was done by a whole team of people and under Jen and Todd's Incredible stewardship, and there was lots of. Wait, does this one go? There's eight positions for every,
+And so everyone who got a piece put the number of the piece on it. Its orientation was something that I'm gonna, I want to say we figured out, but frankly I showed up on the second day of building and did a lot of the glory help. The actual legwork was done by a whole team of people and under Jen and Todd's incredible stewardship, and there was lots of, "Wait, does this one go?" There's eight positions for every,
 
 [00:10:11] Will:  
 Yeah,

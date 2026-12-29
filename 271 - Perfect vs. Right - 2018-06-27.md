@@ -671,7 +671,7 @@ No, 100,
 Wow,
 
 [00:19:12] Adam:  
-Yeah, it's very small. It's it is. You're absolutely right. The show is a crucible, and it's a it's an autobiographical crucible that Derek Delgaudio walks through. It is also it's still very private. He still keeps a lot to himself as much as he reveals, and he does not tell a lie for the entirety of the show. I believe that's the case. I've seen it four or five times now. I saw it at the Geffen when it first opened, and I think two other times in L. A. , and I've seen it twice in New York.
+Yeah, it's very small. It's it is. You're absolutely right. The show is a crucible, and it's an autobiographical crucible that Derek Delgaudio walks through. It is also it's still very private. He still keeps a lot to himself as much as he reveals, and he does not tell a lie for the entirety of the show. I believe that's the case. I've seen it four or five times now. I saw it at the Geffen when it first opened, and I think two other times in L. A. , and I've seen it twice in New York.
 
 [00:19:47] Norm:  
 Yeah, it's closing in August, so

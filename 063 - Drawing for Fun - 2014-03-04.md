@@ -599,7 +599,7 @@ Just like looking at it from a perspective standpoint, like a three quarter view
 So stuff closer to you is bigger, and stuff further away is smaller. Yeah. Okay.
 
 [00:11:58] Adam:  
-And I drew this one drawing, and I was like, oh, I'm really happy with that. So I drew a second one. I'm like, I'm even happier with that one. And then I just I sat at the Kitchen, a dining room table for six hours and drew like seven or eight drawings. And I've been doing one about every two or three days since then. And it's going to end up. I'm not sure how I'm going to end up with the reveal and the packaging and all of the stuff. But I think we'll try and take a picture of a teaser of one of these sketches to post.
+And I drew this one drawing, and I was like, oh, I'm really happy with that. So I drew a second one. I'm like, I'm even happier with that one. And then I just I sat at the kitchen, a dining room table for six hours and drew like seven or eight drawings. And I've been doing one about every two or three days since then. And it's going to end up. I'm not sure how I'm going to end up with the reveal and the packaging and all of the stuff. But I think we'll try and take a picture of a teaser of one of these sketches to post.
 
 [00:12:25] Will:  
 Yes.

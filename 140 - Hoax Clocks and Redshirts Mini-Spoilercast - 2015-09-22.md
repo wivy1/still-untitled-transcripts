@@ -716,7 +716,7 @@ Gratifying on its own. Yeah.
 So Scalzi is a renowned science fiction author, New York Times bestseller. He's written books like Old Man's War and The Android's Dream.
 
 [00:18:12] Will:  
-Agent to the Stars. which is also great.
+Agent to the Stars, which is also great.
 
 [00:18:13] Adam:  
 Agent to the Stars, which I still haven't read, but I've been plowing through Scalzi this week, this last couple of weeks. I think I've polished off four, but Redshirts is about your classic Star Trek original series ensigns and yeomen.

@@ -749,7 +749,7 @@ Oh, it's amazing! It's like 14 discs in there.
 There are plenty of movies where you watch once and you love and appreciate the hell out of it. But that's the only time you want to see it.
 
 [00:22:48] Will:  
-I liked leaving Las Vegas. I saw it in the theaters. I bought the DVD, and it's still in the wrapper.
+I liked Leaving Las Vegas. I saw it in the theaters. I bought the DVD, and it's still in the wrapper.
 
 [00:22:52] Adam:  
 I'll tell you that The Master, which I love,

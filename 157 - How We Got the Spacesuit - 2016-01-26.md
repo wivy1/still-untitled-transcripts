@@ -749,7 +749,7 @@ And some other armor that I'm playing around with. As far as an incognito with t
 There we go.
 
 [00:28:38] Adam:  
-This is actually a problem we've run into before. Is that I sometimes my builds are incredibly labor intensive and suck up a lot of time, and we can't be covering them and posting the stuff to Tested because we're hiding it for.
+This is actually a problem we've run into before, is that I sometimes my builds are incredibly labor intensive and suck up a lot of time, and we can't be covering them and posting the stuff to Tested because we're hiding it for.
 
 [00:28:50] Will:  
 Yeah.

@@ -209,7 +209,7 @@ It parked all day yesterday between Bahama, like over the Bahamas and South Flor
 I know Jose Andres and his people are all out there.
 
 [00:05:58] Will:  
-They're there. I didn't realize he had served. 2 million meals, in Puerto Rico.
+They're there. I didn't realize he had served 2 million meals in Puerto Rico.
 
 [00:06:02] Adam:  
 Dude. The guy is
@@ -218,7 +218,7 @@ Dude. The guy is
 That's unbelievable.
 
 [00:06:04] Adam:  
-He's one of the like. Not only is he one of the nicest humans I've ever been lucky enough to spend time with. He's a bit of a pal, but holy hell, he is working every day to be part of the solution. It's delightful to watch.
+He's one of the, like... Not only is he one of the nicest humans I've ever been lucky enough to spend time with. He's a bit of a pal, but holy hell, he is working every day to be part of the solution. It's delightful to watch.
 
 [00:06:16] Norm:  
 He's more humanitarian now than he is celebrity chef, and people have said the institutional knowledge that he and his team have built in terms of relief efforts is more important than

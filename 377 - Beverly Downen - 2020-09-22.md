@@ -389,7 +389,7 @@ I totally have that experience where they use a tutorial and then they show me s
 Yeah, it's very neat. It's neat to feel like you're part of that process and that you are a little acorn of inspiration in their mind.
 
 [00:33:24] Adam:  
-You know, that spontaneous benefit of that sort of thing is exactly what at Silicon we kept talking or keep talking about about how do you bring that experience of the serendipitous meetings into a virtual space? And it, I don't think it's been worked out yet, but it is a key aspect. If I think there's going to be virtual cons going into the future, and some of what we're talking about is sort of like that. Posting tutorials and learning new things, new techniques for doing something you didn't realize, and then communicating back through that chain and saying that helped me.
+You know, that spontaneous benefit of that sort of thing is exactly what at SiliCon we kept talking or keep talking about about how do you bring that experience of the serendipitous meetings into a virtual space? And it, I don't think it's been worked out yet, but it is a key aspect. If I think there's going to be virtual cons going into the future, and some of what we're talking about is sort of like that. Posting tutorials and learning new things, new techniques for doing something you didn't realize, and then communicating back through that chain and saying that helped me.
 
 [00:34:05] Beverly:  
 Mm-hmm.

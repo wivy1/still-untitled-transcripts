@@ -122,10 +122,10 @@ It starts to go gray. It starts to go yeah.
 So I was worried that I was starting to get that, but once I don't know, I figured out a combination of like these parts need to be smooth, and this can be a gesture, and this can be more rendered, and I think it reads. I mean, I think it.
 
 [00:10:35] Norm:  
-It totally reads, and things like the flowers too, like those little accents. We filmed you at the tested studio with the full reveal for this, and those things like the accessories you made just like they pop and they hide any. I couldn't tell that you had made any mistakes or to go back at any point.
+It totally reads, and things like the flowers too, like those little accents. We filmed you at the Tested studio with the full reveal for this, and those things like the accessories you made just like they pop and they hide any. I couldn't tell that you had made any mistakes or to go back at any point.
 
 [00:10:55] Adam:  
-Well, there's this aspect of what you're talking about the gestures, which is the way I always think of these things. Is it never ceases to surprise me that I'll begin a build like that and think, well, there's all sorts of curls, so I add tons of curls, and then I look and like you said. There's way too many. It doesn't actually say curled to me when I look at it from a distance. And then you might end up pulling off a bunch and just adding one that is really clearly curly, and then your brain goes curls.
+Well, there's this aspect of what you're talking about the gestures, which is the way I always think of these things is it never ceases to surprise me that I'll begin a build like that and think, well, there's all sorts of curls, so I add tons of curls, and then I look and like you said. There's way too many. It doesn't actually say curled to me when I look at it from a distance. And then you might end up pulling off a bunch and just adding one that is really clearly curly, and then your brain goes curls.
 
 [00:11:24] Jen:  
 Yeah.

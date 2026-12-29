@@ -443,7 +443,7 @@ But that's and that's actually the thing. It's actually kind of something she sa
 Well, it sounds like you know when we talk about a thing like in and of itself, it's a not a magic show. It's a one man show.
 
 [00:12:17] Adam:  
-And many times, some of the most interesting explorations of an art form happened at its margins, and this is absolutely in that case. And she has it's a fascinating routine because she's a wonderful comedian. She really knows how to take a joke and set it up and deliver the punchline and nail it and move the audience around and all of that. But she also is an incredible storyteller with a really powerful and Upsetting story to tell, and it's an important story. And I found it. Some of the ways in which she tells that story involve repetitive, rhetorical phrases that feel quite mannerist, and yet they're super moving. So on an intellectual level, I'm like, I heard that already, and it's a little. And then just part of me, I'm just like, ugly crying.
+And many times, some of the most interesting explorations of an art form happened at its margins, and this is absolutely in that case. And she has it's a fascinating routine because she's a wonderful comedian. She really knows how to take a joke and set it up and deliver the punchline and nail it and move the audience around and all of that. But she also is an incredible storyteller with a really powerful and upsetting story to tell, and it's an important story. And I found it. Some of the ways in which she tells that story involve repetitive, rhetorical phrases that feel quite mannerist, and yet they're super moving. So on an intellectual level, I'm like, I heard that already, and it's a little. And then just part of me, I'm just like, ugly crying.
 
 [00:13:04] Will:  
 I'll have to watch this.
@@ -488,7 +488,7 @@ Like the character design of the avatars skeezes me out at an incredibly high le
 Yeah.
 
 [00:13:29] Will:  
-For like 90% of them, like just the stylistic choices they made about making them kind of gray-skinned and making their proportions intentionally dysmorphic. But there were a couple of bits in there that were profoundly awesome, including I don't want to spoil it because it was actually one of my favorite parts of the film, but. It was something that's close to I think everyone here.
+For like 90% of them, like just the stylistic choices they made about making them kind of gray-skinned and making their proportions intentionally dysmorphic. But there were a couple of bits in there that were profoundly awesome, including I don't want to spoil it because it was actually one of my favorite parts of the film, but it was something that's close to, I think, everyone here.
 
 [00:13:48] Adam:  
 All right, I will. Yeah, I'm looking forward to it.

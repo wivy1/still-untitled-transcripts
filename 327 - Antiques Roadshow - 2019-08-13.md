@@ -215,7 +215,7 @@ That's great.
 Very, it's fantastic.
 
 [00:04:49] Adam:  
-And is is Antiques Roadshow shooting nearby? Is that why you're here, or are you here on just a family vacation?
+And is Antiques Roadshow shooting nearby? Is that why you're here, or are you here on just a family vacation?
 
 [00:04:55] Sam Farrell:  
 This is a family vacation, but actually, we were here in May.

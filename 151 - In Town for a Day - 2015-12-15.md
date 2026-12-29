@@ -908,7 +908,7 @@ Right. Right. Right. Yeah, I totally agree. I wish. I have a little bit of probl
 Yeah. It's like a really really big iPhone.
 
 [00:29:11] Adam:  
-And the icons. Are the size of a really big iPhone, so the icons are like an inch square.
+And the icons are the size of a really big iPhone, so the icons are like an inch square.
 
 [00:29:17] Will:  
 Oh, it has the first iPad problem.

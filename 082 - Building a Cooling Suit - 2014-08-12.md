@@ -671,10 +671,10 @@ Yeah.
 Tchotchkes and -
 
 [00:25:30] Adam:  
-It's. I mean, it's still there's still a huge amount of saturation marketing, but I think the culture felt a little bit - the overall Comic Con felt a little bit less, "We are marketing at you," and a little more like, "This is our thing."
+It's - I mean, it's still - there's still a huge amount of saturation marketing, but I think the culture felt a little bit - the overall Comic Con felt a little bit less, "We are marketing at you," and a little more like, "This is our thing."
 
 [00:25:44] Will:  
-Well, and this year, I mean, I know Superman versus Batman's coming, but it seemed like when you walked around the big studio booths, it was less. Hey, here is what this year's movie is going to be amazing, and here is some stuff that we think you guys think will think is awesome that we pulled from the vaults.
+Well, and this year, I mean, I know Superman versus Batman's coming, but it seemed like when you walked around the big studio booths, it was less, "Hey, here is what - this year's movie is going to be amazing," and "Here is some stuff that we think you guys think will think is awesome that we pulled from the vaults."
 
 [00:25:59] Adam:  
 It was crazy.

@@ -623,7 +623,7 @@ I was driving. So there's a monologue of hers where she yells at her dad. That l
 Her eye-to-head ratio, yeah, is enormous. Yeah,
 
 [00:14:35] Adam:  
-It's like two to one to two. And I'm watching her go, and I actually had this thought: How do I not know who this actress is? Who is this actress that I have not heard of? That is this good? That is holding this frame, just in like a chokehold of great acting, and then she has all these scenes with Ed Norton, who's one of my favorite actors alive. Everything between them is just completely electric. Am I right?
+It's like two to one to two. And I'm watching her go, and I actually had this thought: How do I not know who this actress is? Who is this actress that I have not heard of, that is this good, that is holding this frame, just in like a chokehold of great acting? And then she has all these scenes with Ed Norton, who's one of my favorite actors alive. Everything between them is just completely electric. Am I right?
 
 [00:15:01] Norm:  
 Yes, yeah,
@@ -644,7 +644,7 @@ He was famous years ago.
 He was famous as the actor Michael Keaton. Yes. Okay.
 
 [00:15:21] Norm:  
-A version of himself, Riggan Thomson, and he was in you know a series of very successful superhero films. He stopped doing them just like Michael Keaton didn't do Batman three in real life and turned down a lot of money. This actor didn't, and then it acknowledges that superhero films are very popular now. Robert Downey Junior. has made millions, and he's trying to revitalize his career by going to theater and he directs and stars and wrote writes wrote a theatrical production of Raymond Carver's "What We Talk About When We Talk About Love."
+A version of himself, Riggan Thomson, and he was in you know a series of very successful superhero films. He stopped doing them just like Michael Keaton didn't do Batman three in real life and turned down a lot of money. This actor didn't, and then it acknowledges that superhero films are very popular now. Robert Downey Junior has made millions, and he's trying to revitalize his career by going to theater and he directs and stars and wrote - writes - wrote a theatrical production of Raymond Carver's "What We Talk About When We Talk About Love."
 
 [00:15:51] Will:  
 Okay.
@@ -653,7 +653,7 @@ Okay.
 And so it is about the previews for that Broadway show on Broadway and leading up to the opening night.
 
 [00:15:59] Adam:  
-And Zach Galifianakis plays his agent. Ed Norton and Naomi Watts are two of the actors, the third actress is her name escapes me.
+And Zach Galifianakis plays his agent. Ed Norton and Naomi Watts are two of the actors. The third actress is - her name escapes me.
 
 [00:16:08] Norm:  
 Andrea Gainsborough, who is in Oblivion, she is awesome.

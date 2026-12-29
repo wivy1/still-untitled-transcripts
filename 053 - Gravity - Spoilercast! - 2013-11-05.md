@@ -770,7 +770,7 @@ It's a character piece,
 Yeah.
 
 [00:19:12] Adam:  
-And so that was the thing that. So when I say it was almost all CG, Sandra Bullock's face and George Clooney's face were composited into CG astronaut suits. I don't know if they did motion capture for the suits or not.
+And so that was the thing that - so when I say it was almost all CG, Sandra Bullock's face and George Clooney's face were composited into CG astronaut suits. I don't know if they did motion capture for the suits or not.
 
 [00:19:24] Will:  
 So my understanding is that what they had was them in a suspension rig, and they moved cameras and lights around.

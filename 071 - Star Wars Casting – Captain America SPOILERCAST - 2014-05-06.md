@@ -926,7 +926,7 @@ No. No. No. No.
 Not at all.
 
 [00:23:22] Will:  
-But I mean I'm just saying we've walked the path: the casting, the hype, all of the building of the excitement culminating with me sitting in a line for 12 hours waiting to get into the movie on at midnight.
+But I mean I'm just saying we've walked the path: the casting, the hype, all of the building of the excitement culminating with me sitting in a line for 12 hours waiting to get into the movie at midnight.
 
 [00:23:35] Adam:  
 Yeah.
@@ -950,7 +950,7 @@ The new Transformers movie has the dinosaurs. It was in the Super Bowl trailer.
 Avoid all trailers.
 
 [00:24:09] Adam:  
-Actually, Speaking of not knowing anything before you go into a movie, can we segue here to Have you guys seen the Winter Soldier yet?
+Actually, speaking of not knowing anything before you go into a movie, can we segue here to - have you guys seen the Winter Soldier yet?
 
 [00:24:15] Will:  
 Yes.

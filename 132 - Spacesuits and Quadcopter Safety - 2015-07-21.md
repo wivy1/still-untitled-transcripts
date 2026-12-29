@@ -482,7 +482,7 @@ Yes, space people. But
 Oh yeah,
 
 [00:14:39] Adam:  
-He's he had a great time. It was so much fun playing with him there.
+He had a great time. It was so much fun playing with him there.
 
 [00:14:43] Will:  
 There was a moment

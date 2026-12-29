@@ -392,7 +392,7 @@ Yeah, I think that's all there to say about it. It's worth totally listening to 
 Cool. Also signed autographs for a couple of hours. Such great stories. People bring stuff to give me. They bring stuff to show me. A couple of young illustrators did drawings with beautiful. I mean, it's intense when some 13 year old kid brings their sketchbook for me to sign and said, " I started drawing because of watching your videos on Tested," and they're so much better at drawing than I will ever be, and that is like awesome.
 
 [00:13:08] Will:  
-But that's great. I mean, that like that that stuff like that's the thing that I love. I've said this before, I know, but the thing that I love about Maker Faire is walking around and looking at five year olds who are tired of looking at robots because I'm like, oh right, if there's a five year old that's They've seen more robots in the first five minutes walking around Maker Faire than I saw until I was 20, probably.
+But that's great. I mean, that like that that stuff like that's the thing that I love. I've said this before, I know, but the thing that I love about Maker Faire is walking around and looking at five year olds who are tired of looking at robots because I'm like, oh right, if there's a five year old that's... They've seen more robots in the first five minutes walking around Maker Faire than I saw until I was 20, probably.
 
 [00:13:27] Adam:  
 Yeah.

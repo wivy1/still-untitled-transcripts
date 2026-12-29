@@ -683,7 +683,7 @@ Ooh. I would put that movie up in contention for the upcoming Oscars because the
 This is dumb, right? I had to get it out up front. It's a dumb idea.
 
 [00:19:03] Adam:  
-This is a terrible idea. And by the way, and someone tweeted this, and I totally agree. You know, if you're going to add new categories, what about best performance in a comedy? Versus best performance in a drama.
+This is a terrible idea. And by the way, and someone tweeted this, and I totally agree. You know, if you're going to add new categories, what about best performance in a comedy versus best performance in a drama?
 
 [00:19:14] Norm:  
 Yeah,

@@ -719,7 +719,7 @@ How much does it cost to write something? Right, write a song.
 Yeah, yeah, exactly.
 
 [00:25:02] Adam:  
-So I will say that I've been doing lots of television lately and keeping current with the morning show, which is still uneven but really fun. The Mandalorian. You guys haven't seen the third episode. Yet.
+So I will say that I've been doing lots of television lately and keeping current with The Morning Show, which is still uneven but really fun. The Mandalorian. You guys haven't seen the third episode yet.
 
 [00:25:15] Zach:  
 Trying to catch up.

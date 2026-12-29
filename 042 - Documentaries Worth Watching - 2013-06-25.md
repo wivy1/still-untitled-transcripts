@@ -314,7 +314,7 @@ Oh my God.
 For that crowd scene.
 
 [00:05:29] Adam:  
-But, but the - wow, so many models, and yet, and all these pods crashing were practical effects, throwing them out there on the slab at ILM and filming them in high speed. And, you know, the big story when Episode I came out was the advances in digital technology, and we, the model makers from ILM, could tell you that. Just the majority of the time, you'd have news footage of shots from Episode I with George talking about the incredible advances of digital effects. Those shots would be practical -
+But, but the - wow, so many models, and yet, and all these pods crashing were practical effects, throwing them out there on the slab at ILM and filming them in high speed. And, you know, the big story when Episode I came out was the advances in digital technology, and we, the model makers from ILM, could tell you that just the majority of the time, you'd have news footage of shots from Episode I with George talking about the incredible advances of digital effects. Those shots would be practical -
 
 [00:05:58] Will:  
 So, okay.
