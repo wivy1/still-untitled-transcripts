@@ -350,7 +350,7 @@ Wow! Yeah,
 Four months until September.
 
 [00:10:16] Adam:  
-This is something. Watching Mad Men again, I was every time you watch a season finale and you just scroll up the next season and watch it, you remember like, oh my god, we spent a year. Every single time, sometimes
+This is something. Watching Mad Men again, every time you watch a season finale and you just scroll up the next season and watch it, you remember like, oh my god, we spent a year. Every single time, sometimes
 
 [00:10:27] Will:  
 More than that.

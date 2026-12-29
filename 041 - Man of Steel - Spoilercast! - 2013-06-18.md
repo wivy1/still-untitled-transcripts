@@ -812,7 +812,7 @@ From a character standpoint.
 The last couple of scenes felt like tack-ons to me.
 
 [00:17:00] Norm:  
-And those, the last scenes were the him being Clark Kent. They were, they felt like tack-ons because they built up to what you would expect a sequel to be about.
+And those, the last scenes were him being Clark Kent. They were - they felt like tack-ons because they built up to what you would expect a sequel to be about.
 
 [00:17:08] Adam:  
 I suspect that they were tacked on. Yeah, some people wanted more of that.

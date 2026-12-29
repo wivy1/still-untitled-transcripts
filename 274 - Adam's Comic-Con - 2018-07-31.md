@@ -263,7 +263,7 @@ Benedict Wong,
 Benedict Wong from Doctor Strange and The Martian, and he and I met and performed together at Michael Giacchino's birthday at the Royal Albert Hall last year. And I totally didn't recognize him. We ended up hanging out for a good portion of the night. That was very surreal, like info drop.
 
 [00:08:06] Norm:  
-He's like a patron saint of sci-fi, modern sci-fi movies. He's from in Sunshine, Arrival, The Martian, Prometheus.
+He's like a patron saint of sci-fi, modern sci-fi movies. He's in Sunshine, Arrival, The Martian, Prometheus.
 
 [00:08:15] Adam:  
 I will say this: in The Martian, he plays the most accurate depiction of a scientist I've yet seen in movies.

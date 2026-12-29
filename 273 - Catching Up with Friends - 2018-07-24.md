@@ -652,10 +652,10 @@ Wait, the filming miniature was 80 feet long?
 [00:18:39] Norm:  
 Yes. If you Google 2001 Discovery, I was skeptical. I'm like, are you sure this isn't one tenth like human scale? There's no way because yeah, yeah, yeah, it would be like one thirtieth. And I googled it, and you can see photos of the miniatures from 2001, and Discovery is a warehouse size,
 
-[00:18:39] Adam:  
+[00:18:54] Adam:  
 80 feet.
 
-[00:18:39] Norm:  
+[00:18:55] Norm:  
 Yeah, it's 60 to 80 feet. I did not know that.
 
 [00:18:57] Simone:  

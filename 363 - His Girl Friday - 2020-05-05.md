@@ -809,7 +809,7 @@ Yeah, totally, totally. Ryan O'Neal, Oh my God,
 Barry Lyndon. Yeah,
 
 [00:37:52] Adam:  
-Yeah, I know Barry Lyndon. It's so Barry Lyndon's such a brutal, brutal, brutal movie. All right, I think that's as good a place as any to wrap it up.
+Yeah, I know Barry Lyndon. Barry Lyndon's such a brutal, brutal, brutal movie. All right, I think that's as good a place as any to wrap it up.
 
 [00:38:01] Norm:  
 Yes, we'll take suggestions for other movies and you know things that you think we should watch, things that might be in the Criterion Collection, old movies.

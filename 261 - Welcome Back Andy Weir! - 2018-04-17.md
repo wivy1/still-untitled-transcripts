@@ -484,10 +484,10 @@ You get no. That was the most fun part is that we would get into these weeds, an
 [00:15:20] Norm:  
 Having gone through the process of having one of your books adapted into a film, and we're all very happy with the film. It's
 
-[00:15:20] Andy:  
+[00:15:27] Andy:  
 Very happy.
 
-[00:15:20] Norm:  
+[00:15:28] Norm:  
 Does it? Do you read books and watch the adapted films differently? And you think about that process as you're writing a book?
 
 [00:15:33] Andy:  

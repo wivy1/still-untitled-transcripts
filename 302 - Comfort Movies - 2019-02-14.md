@@ -398,7 +398,7 @@ I. But all that being said, speaking of coincidences, getting your hero out of t
 I've never read or I've never engaged with any of that.
 
 [00:12:05] Adam:  
-Oh, okay. So first of all, the books are very readable, and there's three written by the original author post mortem, sorry, published post mortem, and they're. I'm sorry to say this. They're terrible books. I mean, they're good. They're trashy, trashy pulpy books. Yeah, with like the number of coincidences that help Lisbeth Salander get out of trouble. It's so myriad and exhausting. It's
+Oh, okay. So first of all, the books are very readable, and there's three written by the original author post mortem, sorry, published post mortem, and they're—I'm sorry to say this—they're terrible books. I mean, they're good. They're trashy, trashy pulpy books. Yeah, with like the number of coincidences that help Lisbeth Salander get out of trouble. It's so myriad and exhausting. It's
 
 [00:12:29] Norm:  
 Ridiculous. It's written as a book where every chapter end is a cliffhanger.

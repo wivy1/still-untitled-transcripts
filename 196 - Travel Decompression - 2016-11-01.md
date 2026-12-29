@@ -209,7 +209,7 @@ So those moments I find quite difficult. So sometimes I've said, " Sit right her
 Why don't airports have, like, architectural models of the airport itself in a main hub, where you can stand around and spatially visualize down that quarter, that left there?
 
 [00:08:09] Adam:  
-Augmented reality would take all take care of all of this in five years.
+Augmented reality would take care of all of this in five years.
 
 [00:08:12] Norm:  
 Yeah, yeah. So, before having those traveled, like the airport adventures, what about Budapest itself?

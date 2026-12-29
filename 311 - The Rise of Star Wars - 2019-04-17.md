@@ -635,7 +635,7 @@ Yeah,
 You are.
 
 [00:12:00] Will:  
-Well, and JJ JJ usually cuts pretty good trailers like that. If you think about that Force Awakens trailer, with the it had that it had what I would consider an iconic shot of the Millennium Falcon doing that loop-de-loop and him doing the crazy camera spins to make it look like Millennium Falcon is doing much cooler stuff. It's very good.
+Well, and JJ JJ usually cuts pretty good trailers like that. If you think about that Force Awakens trailer, with the—it had what I would consider an iconic shot of the Millennium Falcon doing that loop-de-loop and him doing the crazy camera spins to make it look like Millennium Falcon is doing much cooler stuff. It's very good.
 
 [00:12:17] Jeremy:  
 I remember seeing the stabilized footage of that, and it was like actually it's not doing anything that complicated, but the camera work is.

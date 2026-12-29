@@ -844,10 +844,10 @@ Interpretation
 [00:20:52] Adam:  
 About the theme of 2001 being all about food.
 
-[00:20:52] Norm:  
-What
+[00:20:56] Norm:  
+What?
 
-[00:20:52] Adam:  
+[00:20:56] Adam:  
 Have you heard about this?
 
 [00:20:57] Norm:  

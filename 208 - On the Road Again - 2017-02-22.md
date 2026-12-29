@@ -398,7 +398,7 @@ Starsky. Yeah, he's. I think he's fantastic. I think he plays the character real
 Dude. That movie is a surrealist masterpiece. I mean, the last 40 minutes are indecipherable. There are shots where I feel like you are just cutting in stuff from other movies, and I feel like nothing makes any sense. And I felt so sorry for the actors in having to deliver some of the stuff they were doing. It was crazy, and every shot looked like it was from a trailer. It felt like a trailer that I watched for an hour.
 
 [00:25:18] Will:  
-So, I watched. Speaking of movies that you shouldn't watch, I watched Now You See Me two the other day.
+So, I watched - speaking of movies that you shouldn't watch, I watched Now You See Me two the other day.
 
 [00:25:24] Adam:  
 Oh God, what were you thinking?

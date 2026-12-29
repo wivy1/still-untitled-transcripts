@@ -680,7 +680,7 @@ I ate at a sorry, I ate at a restaurant in Denver last night called. Oh my god!
 Mile High Bar and Grill.
 
 [00:20:16] Adam:  
-Wait, wait, wait! What was it called? Hang on, just a sec. I know you're gonna. I know you're excited about watching me surf my phone.
+Wait, wait, wait! What was it called? Hang on, just a sec. I know you're gonna - I know you're excited about watching me surf my phone.
 
 [00:20:25] Will:  
 This is the best kind of podcast.

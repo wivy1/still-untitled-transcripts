@@ -1481,7 +1481,7 @@ Oh my God, I was just thinking about that.
 Which was visually, honestly, visually ludicrously sophisticated, and in fact, some of the best imitation of the Blade Runner universe I have yet seen on film.
 
 [00:41:42] Will:  
-Is that the one with the tunnel that went through the planet for commuters.
+Is that the one with the tunnel that went through the planet for commuters?
 
 [00:41:45] Norm:  
 Yes, it was.

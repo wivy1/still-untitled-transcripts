@@ -71,7 +71,7 @@ No, yes, precisely. Just don't order the ribs that are really big, because other
 That's very Reed Richards of you. Yeah.
 
 [00:01:41] Adam:  
-I've always, in the same way, I like calling this an engine. In the same way that stairs, if you think about it, are in fact a machine.
+I've always, in the same way, I like calling this an engine in the same way that stairs, if you think about it, are in fact a machine.
 
 [00:01:49] Will:  
 Oh yeah.
