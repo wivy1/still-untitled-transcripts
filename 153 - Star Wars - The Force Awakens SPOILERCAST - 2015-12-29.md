@@ -290,7 +290,7 @@ I don't. I don't care about. I'm the least spoilery caring person in the world
 Right.
 
 [00:05:52] Will:  
-Because I knew. With reasonable certainty that when they announced that Harrison Ford was coming back for another Star Wars movie,
+Because I knew with reasonable certainty that when they announced that Harrison Ford was coming back for another Star Wars movie,
 
 [00:05:57] Norm:  
 Yeah,
@@ -1046,7 +1046,7 @@ I saw the lightsaber going to Rey instead of Kylo Ren coming from.
 Oh, everybody in the theater knew that it was going to go to Rey.
 
 [00:28:33] Adam:  
-All of those beats, all those beats were clearly. I think sometimes we get like people see movies like that. I've been reading some comments, and people think, " Well, that's bad screenwriting if I saw it coming." And I understand sometimes surprises are good, but all you've got to do is watch strictly ballroom, which is to me this one of the great examples of a film in which every story beat is telegraphed about half an hour beforehand, and it does not matter. It is totally enjoyable all the way through because story has to do with a contract between the storyteller and the listener, and that contract includes beats that you know. That sometimes you know are totally going to happen, and yet that all they need to do is happen satisfyingly.
+All of those beats, all those beats were clearly. I think sometimes we get like people see movies like that. I've been reading some comments, and people think, " Well, that's bad screenwriting if I saw it coming." And I understand sometimes surprises are good, but all you've got to do is watch strictly ballroom, which is to me this one of the great examples of a film in which every story beat is telegraphed about half an hour beforehand, and it does not matter. It is totally enjoyable all the way through because story has to do with a contract between the storyteller and the listener, and that contract includes beats that you know, that sometimes, you know, are totally going to happen, and yet that all they need to do is happen satisfyingly.
 
 [00:29:17] Will:  
 It's really easy to do some gotchas and pull the pull you know say oh no you know make miracles happen from nothing.

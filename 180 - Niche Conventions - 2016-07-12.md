@@ -1103,7 +1103,7 @@ The release shots, and so it feels like you can complete everything that's avail
 But it's also there’s a deep pleasure to finding information in other like when we were doing research on. I mean, I remember on one of my props was only on a German DVD. A German release of the DVD had extra materials that showed the prop behind the scenes being fitted by an effects guy. So I bought the German DVD.
 
 [00:28:35] Rebecca:  
-Right. Well, yeah. In a way, it is about it's as much about paying an homage to this character you like or think you are going to like when the movie comes out as it is that hunt, and I think that what people do is kind of recreating what you went through. In the '90s, like when you would need to get this VHS or like a studio tour or something before the movie comes out. Like that's the world you're in, where you're hunting for every detail.
+Right. Well, yeah. In a way, it is about it's as much about paying an homage to this character you like or think you are going to like when the movie comes out as it is that hunt, and I think that what people do is kind of recreating what you went through in the '90s, like when you would need to get this VHS or like a studio tour or something before the movie comes out. Like that's the world you're in, where you're hunting for every detail.
 
 [00:29:01] Adam:  
 Well, and specifically that idea of putting yourself into this character you like, I'm going to give a plug. My TED talk goes public on Friday.
