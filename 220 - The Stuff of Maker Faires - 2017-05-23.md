@@ -107,7 +107,7 @@ And you left behind, like I think of some of the amazing salvage places I've bee
 The belt punches.
 
 [00:04:31] Adam:  
-Right. Yeah. Well, and I have, I actually have a collection here and there in these cases. I'm trying to see if I can see one right now. I love buying tools that have clearly they were used to do something, but what they were meant for is a mystery.
+Right. Yeah. Well, and I have, I actually have a collection here and there in these cases. I'm trying to see if I can see one right now. I love buying tools that have - clearly, they were used to do something, but what they were meant for is a mystery.
 
 [00:04:47] Will:  
 Well, that was always my favorite part of Cook's Illustrated.
@@ -170,7 +170,7 @@ And I just I think we should talk about Maker Faire because like
 Yeah,
 
 [00:05:45] Will:  
-We haven't talked about this stuff and. We don't talk about this enough, and it's important.
+We haven't talked about this stuff and we don't talk about this enough, and it's important.
 
 [00:05:59] Norm:  
 Yeah, and we're most familiar, of course, with the Bay Area Maker Faire.

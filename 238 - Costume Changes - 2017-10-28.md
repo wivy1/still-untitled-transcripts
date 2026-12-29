@@ -716,7 +716,7 @@ Right like you
 That makes sense
 
 [00:18:38] Adam:  
-And Fincher every time I hear about a new project of Fincher's I think how is that going to work I thought that when I heard he's going to make a Facebook movie
+And Fincher, every time I hear about a new project of Fincher's I think, "How is that going to work?" I thought that when I heard he's going to make a Facebook movie
 
 [00:18:46] Will:  
 Yeah.

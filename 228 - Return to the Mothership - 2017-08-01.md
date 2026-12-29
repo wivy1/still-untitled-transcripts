@@ -143,7 +143,7 @@ Which out of the costumes was the sweatiest one for you?
 Oh, that's a good question. It was definitely that one. It was definitely the spacesuit was the sweatiest by far because the suit of armor was fairly breathable. Chewie is also fairly breathable, yes, but the
 
 [00:03:16] Simone:  
-Really is that breathable?
+Really? Is that breathable?
 
 [00:03:18] Adam:  
 Yeah, it's lightweight. The whole thing weighs like 18 or 19 pounds. It's not that.
@@ -365,7 +365,7 @@ On camera? Pants ripping.
 You ripped your pants on camera.
 
 [00:11:02] Adam:  
-I probably yeah on MythBusters. Every possible humiliation was delivered unto me, so I'm positive I ripped my pants on camera. I can't remember exactly where. Oh, sorry. This is a separate thing, but on my last flight back to the U.S. on British Airways. I went to use some hand lotion in the airplane after washing my hands because the plane makes my hands really dry, and the hand lotion thing squirted hand lotion across right onto my shirt down here.
+I probably yeah on MythBusters. Every possible humiliation was delivered unto me, so I'm positive I ripped my pants on camera. I can't remember exactly where. Oh, sorry. This is a separate thing, but on my last flight back to the U.S. on British Airways, I went to use some hand lotion in the airplane after washing my hands because the plane makes my hands really dry, and the hand lotion thing squirted hand lotion across right onto my shirt down here.
 
 [00:11:29] Simone:  
 Oh gosh!

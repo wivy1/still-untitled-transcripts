@@ -230,7 +230,7 @@ Yeah, and we shot in Sacramento at the Crocker Art Museum, and we made some pret
 Is it part of how you decide where you go in a season, or
 
 [00:05:43] Sam Farrell:  
-Well, we like to spread ourselves across the country as much as possible, and so you know, if we've been somewhere, we have a rule that we'll never return to that city in less than five years. The stuff doesn't come in very different each time, and we know the people and so on and so forth. And if you go back too often, it loses its. Edge.
+Well, we like to spread ourselves across the country as much as possible, and so you know, if we've been somewhere, we have a rule that we'll never return to that city in less than five years. The stuff doesn't come in very different each time, and we know the people and so on and so forth. And if you go back too often, it loses its edge.
 
 [00:06:06] Adam:  
 So I know that you must field all sorts of superlative questions, like what's the weirdest thing. But what I'm curious about is: are there objects or categories of objects that are weirdly regional?
@@ -260,7 +260,7 @@ In Sacramento, I have a photo of it. I will show you.
 Oh my God! Please do.
 
 [00:07:36] Sam Farrell:  
-And so here we are in Sacramento. You have no right to believe it's going to show up in Sacramento or anywhere else. And this thing shows up and it looks a bit like a sort of and you're a class A sculptor and model maker. And the person who put this together had put some care in it, but since it was going to be burnt as the prototype to see how we're going to make this shot work and how we're going to do this, it had no back. It was black on the inside and it had some sort of Little ornament to it, but it doesn't really look exactly like the actual Ark in the movie.
+And so here we are in Sacramento. You have no right to believe it's going to show up in Sacramento or anywhere else. And this thing shows up and it looks a bit like a sort of and you're a class A sculptor and model maker. And the person who put this together had put some care in it, but since it was going to be burnt as the prototype to see how we're going to make this shot work and how we're going to do this, it had no back. It was black on the inside and it had some sort of little ornament to it, but it doesn't really look exactly like the actual Ark in the movie.
 
 [00:08:11] Adam:  
 Wow! But it was like a camera test version.
