@@ -164,7 +164,7 @@ And they're right. This is it's totally both feet. I was in the elevator in Las 
 How many boats does the LA County Sheriff's Department need painted?
 
 [00:08:55] Adam:  
-A lot. Oh, right. He said. He said. Right. He said. I love your show. I love the one-day builds. I love it when people say that. Oh, and he says, but there's not enough of them. And I said, that will be remedied next year, my good man.
+A lot. Oh, right. He said - he said - right. He said, "I love your show. I love the one-day builds." I love it when people say that. Oh, and he says, "But there's not enough of them." And I said, "That will be remedied next year, my good man."
 
 [00:09:06] Will:  
 We need first. We need to clone Joey.

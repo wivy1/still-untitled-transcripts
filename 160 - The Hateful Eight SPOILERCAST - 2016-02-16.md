@@ -734,7 +734,7 @@ Yeah. It just happens when he arrives.
 There's a whole you know. It almost seems like you wrote it for that. You have the people leaving the room, coming back in the room, people doing things on their own when you have other people interacting.
 
 [00:14:21] Adam:  
-Interesting. I, sorry. Now that you say that, it reminds me that he might have taken as his screenwriting axiom to go back to Reservoir Dogs, put most of this movie in a room, and see what happens among the people. It's also you know. The ensemble acting is phenomenal. Everyone in the movie is incredible.
+Interesting. I, sorry. Now that you say that, it reminds me that he might have taken as his screenwriting axiom to go back to Reservoir Dogs, put most of this movie in a room, and see what happens among the people. It's also, you know - the ensemble acting is phenomenal. Everyone in the movie is incredible.
 
 [00:14:42] Norm:  
 Yeah, but it's mostly like one-on-one interactions, as a lot of his movies are. You have an intense conversation between two actors, and then the pivots, and then two other actors get to have an intense conversation. And people are doing things on their own. The guy in the corner playing with his cards, the person playing the piano. All this ambiance adds up, which I think works for a play. Because then, and then you have mystery. You know, if you didn't watch closely, who point? You know, who who puts the poison in?
