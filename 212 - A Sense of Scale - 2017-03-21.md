@@ -658,7 +658,7 @@ Yeah, nothing captures it.
 [00:27:57] Norm:  
 And on the flip side, like you're talking about big scale, but same with small scale. When I got back, there's a new VR experience that NASA worked with to create called Mission ISS. It's a recreation of the International Space Station that you can actually fly through in VR, and I tried it and it convinced me how small those rooms are.
 
-[00:27:57] Adam:  
+[00:28:20] Adam:  
 Wow!
 
 [00:28:20] Norm:  
