@@ -530,19 +530,19 @@ Right,
 Right, and if you are looking, if you know that you need something in a category, I am going to go there and I am going to find the best. But these open my eyes up to possible things, whole categories that I didn’t know existed and doesn't need to be the best. It's just this is a good, good enough, and it's great.
 
 [00:22:38] Adam:  
-It also reminds me of the pleasure of being a kid and flipping through the sharper image catalog when it was a real catalog, not just all sharper image branded stuff. And then a couple years later, when I discovered American Science and Surplus.
+It also reminds me of the pleasure of being a kid and flipping through the Sharper Image catalog when it was a real catalog, not just all Sharper Image branded stuff. And then a couple years later, when I discovered American Science and Surplus.
 
-[00:22:38] Kevin:  
+[00:22:53] Kevin:  
 Yes.
 
-[00:22:38] Adam:  
+[00:22:53] Adam:  
 And then a couple years after that, when I discovered Archie McPhee,
 
 [00:22:56] Kevin:  
 Right,
 
 [00:22:57] Adam:  
-And just the. All of the possibilities.
+And just all of the possibilities.
 
 [00:22:58] Kevin:  
 So they'd have two foot Fresnel lens, and you think, what could I do

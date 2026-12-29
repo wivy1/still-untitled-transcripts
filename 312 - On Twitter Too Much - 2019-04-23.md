@@ -887,13 +887,10 @@ That has happened.
 That's got to be far out.
 
 [00:35:23] Michael Green:  
-It's a strange one. I can't look. My relationship with anything I've ever worked on is. Once it is out of my hands, whether that oh, I just noticed you have the fifth element, the elements. Oh, sorry. There's a lot to look at here, and it's very hard to maintain eye contact in this particular room.
+It's a strange one. I can't look. My relationship with anything I've ever worked on is, once it is out of my hands, whether that oh, I just noticed you have the fifth element, the elements. Oh, sorry. There's a lot to look at here, and it's very hard to maintain eye contact in this particular room.
 
 [00:35:39] Adam:  
-It's true,
-
-[00:35:40] Unknown speaker (Adam, Norm or Michael Green):  
-It’s true. It’s true.
+It's true.
 
 [00:35:40] Michael Green:  
 And talk about my the least interesting thing to me is me and my career. So now it's like, where were we? Yeah, when once it's out of my hand, whether it's a script, whether it's a cut, what, you know, after I finished a sound mix on an episode, I can't look at that anymore. My personal way of relaying it, and maybe this is inappropriate, and you can cut it as well. It's sort of like watching an ex on their like honeymoon. It's like you want them to be happy, all the best to you, I don't need to see it.

@@ -359,7 +359,7 @@ If we ever get that,
 And by the way, if anyone who works at Mount Vernon or lives there wants to get me some of these photos,
 
 [00:13:15] Will:  
-I was gonna say, "Adam, you can just say this out loud. You don't have to wait until." Yeah,
+I was gonna say, "Adam, you can just say this out loud. You don't have to wait until…" Yeah,
 
 [00:13:18] Sam Farrell:  
 But so to continue that thought about these locations, one of the things it offers is this visual richness and a great background and a better understanding of the places we are, and it feels great, and the crowd love it, and surprisingly, our appraisers mostly like it, although some are not fans of having to sit outside in the sun or the rain.

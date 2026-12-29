@@ -926,7 +926,7 @@ The mustache on that one kid is really astounding.
 The, we have footage of the audience response to the trailer, and unfortunately, the footage reveals the volume at about half of what it really was in the room.
 
 [00:24:16] Will:  
-The trailer was very good. You showed me. I got to see an early cut before you guys left for Comic Con.
+The trailer was very good. You showed me. I got to see an early cut before you guys went for Comic Con.
 
 [00:24:20] Adam:  
 Oh, it is even so much better than that one.
