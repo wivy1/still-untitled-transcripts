@@ -167,10 +167,10 @@ Are they comfortable?
 They're really comfortable. They are not. They're basically like the normal in ear, Bose earbuds but they've got this moon that hangs on your neck so that they get more battery time.
 
 [00:11:12] Will:  
-Oh, they're like their neck buds, right?
+Oh, they're like their neck buds,
 
 [00:11:14] Adam:  
-And they get 10 hours of play.
+Right. And they get 10 hours of play.
 
 [00:11:14] Unknown speaker:  
 Wow!

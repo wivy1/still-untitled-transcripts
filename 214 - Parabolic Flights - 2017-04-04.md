@@ -197,10 +197,10 @@ Right, right, right.
 Very, it's a very talented singer, and brought more to I think the role than I expected.
 
 [00:10:33] Adam:  
-So, did you cry toward the end?
+So, did you cry?
 
 [00:10:36] Norm:  
-So I had leading up to the watching of the show, I did not listen to the cast album for the past month, and before then, I we specifically not listened to the last like quarter and last third because that's the more emotional parts of it. Yeah. And yeah, yeah, there are definitely lines in the last few songs where it gets very, very emotional for me.
+Toward the end? So I had leading up to the watching of the show, I did not listen to the cast album for the past month, and before then, I we specifically not listened to the last like quarter and last third because that's the more emotional parts of it. Yeah. And yeah, yeah, there are definitely lines in the last few songs where it gets very, very emotional for me.
 
 [00:11:02] Adam:  
 Yeah. Did you? Can we talk a spoiler about Hamilton?
