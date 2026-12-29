@@ -254,7 +254,7 @@ And are they talking about why they made the moves that they made?
 Precisely, not only talking about why they make the moves that they make, but oh, while it would seem to you natural for so and so to take the queen to take the bishop in this case, only five moves of prognostication show that that's the wrong move, and here's how this will go. And then they'll rewind and say, and this is the other thing that he could have done, but this is also why he didn't do that. And then this is why this is considered the best move that anyone's ever made in chess,
 
 [00:06:06] Will:  
-it's fascinating because I played chess every weekend with my grandmother as a kid growing up. Like, we played Sunday mornings until we both got tired of playing, and I never got to a point that I was able to see more than like a move or two ahead.
+It's fascinating because I played chess every weekend with my grandmother as a kid growing up. Like, we played Sunday mornings until we both got tired of playing, and I never got to a point that I was able to see more than like a move or two ahead.
 
 [00:06:18] Unknown speaker:  
 Right, right.
@@ -272,7 +272,7 @@ Because he sees the return in five.
 Because what he sees is the opponent's queen is in such an inconvenient position that they will never have time to mobilize it before Fischer wins. But it's like so far in advance that the queen sacrifice looks to you like the worst move ever, and it's the best. It's an unbelievable move, what he's able to do by doing it. And each of these deep dives is really really thrilling. And having someone who is a high level chess player walk you through these choices and stratagems and alternate ways that it could have been done, and ways in which it's considered within the chess, is really enjoyable. And they're not too long. They're, none of these games are hugely like extensive games either. So it's a nice bulleted sort of an intellectual deep dive into something that's only 15 minutes long. So it's kind of a great like
 
 [00:07:56] Norm:  
-what's the best play by play?
+What's the best play by play?
 
 [00:07:58] Adam:  
 Right, just come home and kind of sit there and watch it. My. I had the volume on in bed the other night. My wife is walking in, and she's like, " Are you listening to stock quotes?" Because of the dry delivery of the guy who narrates the games, it doesn't sound like it's a thrilling video, but it's really fun.
@@ -455,10 +455,10 @@ And it's
 It's like flushes and straights, but
 
 [00:14:08] Adam:  
-and we were yeah yeah and we were having a lot of fun playing it with my boys and Julie and I played it a ton and then we played it with my niece who turns out to be I mean she's brilliant but she's like a savant at set and it's like she's so good at it I don't want to play anymore not because she's going to beat me every time because my brain literally cannot do what she can do she walks by the table we're all sitting there like staring at these cards and she's like set
+And we were yeah yeah and we were having a lot of fun playing it with my boys and Julie and I played it a ton and then we played it with my niece who turns out to be I mean she's brilliant but she's like a savant at set and it's like she's so good at it I don't want to play anymore not because she's going to beat me every time because my brain literally cannot do what she can do she walks by the table we're all sitting there like staring at these cards and she's like set
 
 [00:14:36] Will:  
-well that's I mean that's what happens with the German kind of board games I mean Gina and I have played some of those sometimes you play for 10 games and somebody figures out the core strategy that the other person hasn't sussed out yet and then or you figure out how to break the game and then it just becomes a race to see who breaks the game that's not very much fun
+Well that's I mean that's what happens with the German kind of board games I mean Gina and I have played some of those sometimes you play for 10 games and somebody figures out the core strategy that the other person hasn't sussed out yet and then or you figure out how to break the game and then it just becomes a race to see who breaks the game that's not very much fun
 
 [00:14:55] Adam:  
 Yeah
@@ -614,7 +614,7 @@ I wonder if they cut like if they were selected and what they showed.
 Oh, absolutely. I mean, so look, there's. I mean, one of these couples. I was watching it, and I was like, " He's crazy." And my wife points out, " Yeah, we're only seeing a little bit of each episode." one of the things that typifies almost all the couples on this show is a deep feeling of love between the two people, and that you don't see anybody being cruel to each other in session. You see very little being dismissive or yeah, none of that. You see people having genuine activation and real life difficulties and feeling like they're not seen or heard or dealing with past trauma that is coloring their current relationship. There's a lot of that. There's a lot of unpacking of that. Mostly, it's a show about you know helping people communicate,
 
 [00:19:45] Norm:  
-and they have a good foundation.
+And they have a good foundation.
 
 [00:19:46] Adam:  
 Yeah,
@@ -710,7 +710,7 @@ It's nice to know that your experience as a human is not unique.
 Yes, that's the other thing is that you hear these people talk about this stuff, and you know one of the other things that typifies the couples that come is they came to play. And from my wife, I understand that like some people show up and they're just not ready to talk, and the therapist has to spend all this time kind of getting them to feel safe enough to really talk. Some of these people, like at one point in couples therapy, one of the husband of one couple says something that I just find unforgivably weird and terrible. But I'm like so amazed that he just brought it. Like if that's what he thinks,
 
 [00:23:08] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:23:08] Adam:  
 Then it's fantastic that he brought it into the room.
@@ -731,7 +731,7 @@ You buy it on Amazon. I think it's a Showtime show.
 Okay,
 
 [00:23:35] Adam:  
-but the other show I finished this week was The Boys.
+But the other show I finished this week was The Boys.
 
 [00:23:40] Will:  
 Oh, it's about the kids. They're out having a good time. It's like a wholesome family. They start with the kid when he's
@@ -890,7 +890,7 @@ Why should I watch the boys, Adam and Norm?
 So the premise is there is a superhero team. It's all set in America, New York, and so there's a superhero team that's very much like the Justice League. So you have your stalwarts your Superman figure, your Batman figure, your Aquaman figure,
 
 [00:26:33] Adam:  
-and you also have a building they live in, which is like Stark Tower, exactly, middle of New York.
+And you also have a building they live in, which is like Stark Tower, exactly, middle of New York.
 
 [00:26:37] Norm:  
 And then, but the premise is the the boys. The name of the show is a reference to a covert team, in this case run by Billy Butcher, played by Karl Urban, that in the comic book was commissioned by the CIA to take the superheroes down a notch to. Put them in their place because they've been running reckless. And in the TV show, it's adapted where they have more of a vendetta with the superhero team. So they are working underground to try to break the system and show the world that these superheroes aren't as perfect because they're not.
@@ -1013,7 +1013,7 @@ Every character has depth. This every superhero
 Yep.
 
 [00:29:50] Norm:  
-character that's portrayed in the show has layers of depth to be peeled back. All of the team of the boys, new members that join them, have complexities in the relationships between each other, and also backstory that's revealed.
+Character that's portrayed in the show has layers of depth to be peeled back. All of the team of the boys, new members that join them, have complexities in the relationships between each other, and also backstory that's revealed.
 
 [00:30:02] Adam:  
 And lots of really, I could imagine that it is a really fun show to be an actor in. The actors are given some really complex, messed up, intense, wonderful things to do. And among the actors are Dennis Quaid's son.
@@ -1208,7 +1208,7 @@ This is the premise of Brightburn
 Oh is it really
 
 [00:34:40] Will:  
-what if baby Kal-El lands in Kansas.
+What if baby Kal-El lands in Kansas.
 
 [00:34:43] Adam:  
 Oh, okay, that show. That show, yeah.
@@ -1328,7 +1328,7 @@ Yeah, his girlfriend.
 His girlfriend. You meet him and his girlfriend, and this is one of those examples of terrific writing where they're funny together. You find them funny. You see the love they have for each other. You get why they're together, and you like them. And he's standing on the street corner, holding her hands when the equivalent of the Flash. Runs by and through her,
 
 [00:37:45] Norm:  
-and she pulverizes.
+And she pulverizes.
 
 [00:37:47] Adam:  
 She vaporizes, and he's left holding her hands.
@@ -1367,7 +1367,7 @@ Mesmer turned out to have been a kid on a cop show called Mesmer.
 I forget
 
 [00:38:25] Adam:  
-something like that. He was a kid in a cop show. It was like Doogie Howser, right?
+Something like that. He was a kid in a cop show. It was like Doogie Howser, right?
 
 [00:38:28] Norm:  
 Yeah.
@@ -1436,10 +1436,10 @@ Depth that she has, and the arc that she goes through. Everyone is super insecur
 She's super intelligent. That's the thing that's really lovely. Is she's really, really smart, and she's trying to navigate as a young person who wanted this dream, just how little the dream matches the reality. And what's she going to do about it? There's
 
 [00:39:43] Norm:  
-interesting
+Interesting
 
 [00:39:43] Adam:  
-in late in the season, she learns in a kind of a really important and vital way that her romantic interest, which is Dennis Quaid's son, has not been truthful to her at this very important and deep level. And there's this aspect of her that still she calls him up and says, " I need you to tell me why all this has gone the way that it has." And it's a level of like in a normal screenplay, the simplest, the simplistic version is, " You betrayed me. I'm not going to talk to you." But these are two really smart people who are also really emotionally conversant and present. And when she finds out that he hasn't been truthful to her, instead of simply feeling betrayal, she also wants answers and reaches out to him. And it's this kind of a great wrinkle on a standard relationship trope that I thought was really neat. Like she still does, she still knows that she trusts him in a key and abiding way, and wants to find out. More about what's been going on.
+In late in the season, she learns in a kind of a really important and vital way that her romantic interest, which is Dennis Quaid's son, has not been truthful to her at this very important and deep level. And there's this aspect of her that still she calls him up and says, " I need you to tell me why all this has gone the way that it has." And it's a level of like in a normal screenplay, the simplest, the simplistic version is, " You betrayed me. I'm not going to talk to you." But these are two really smart people who are also really emotionally conversant and present. And when she finds out that he hasn't been truthful to her, instead of simply feeling betrayal, she also wants answers and reaches out to him. And it's this kind of a great wrinkle on a standard relationship trope that I thought was really neat. Like she still does, she still knows that she trusts him in a key and abiding way, and wants to find out. More about what's been going on.
 
 [00:40:44] Will:  
 I don't remember any of this from the comic book.

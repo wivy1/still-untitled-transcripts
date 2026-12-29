@@ -476,7 +476,7 @@ And so Norm, it was sitting on Norm's desk.
 Yeah, and then I walked went to a video shoot, and when we came back,
 
 [00:13:16] Will:  
-did you try even like getting a pair pliers and oh oh yeah wrenching it like
+Did you try even like getting a pair pliers and oh oh yeah wrenching it like
 
 [00:13:21] Adam:  
 Yeah yeah yeah
@@ -785,7 +785,7 @@ There was one on Haight. Yeah, there's, there's.
 Yeah,
 
 [00:20:01] Adam:  
-wow!
+Wow!
 
 [00:20:01] Will:  
 They sell hipster cameras, so they still lots of business. They have those Russian the Lomas or whatever.
@@ -902,7 +902,7 @@ He’s on Community. He's been in a million things.
 Yeah,
 
 [00:22:28] Adam:  
-he's a fantastic comedian, a terrific rapper. My kids love him.
+He's a fantastic comedian, a terrific rapper. My kids love him.
 
 [00:22:33] Will:  
 Yeah.
@@ -941,7 +941,7 @@ Yeah, a burgeoning up and coming rapper, I guess is what you’d say
 Yeah,
 
 [00:24:49] Adam:  
-because they're not drawing attention to themselves, just doing the scene. And Glover, in his own show, he's a very interesting, conflicted character. He's a ne’er-do-well. He's trying to do right by his baby mama and his kid and his friends and his relatives and his parents, his relationship with his parents, totally fascinating.
+Because they're not drawing attention to themselves, just doing the scene. And Glover, in his own show, he's a very interesting, conflicted character. He's a ne’er-do-well. He's trying to do right by his baby mama and his kid and his friends and his relatives and his parents, his relationship with his parents, totally fascinating.
 
 [00:25:09] Will:  
 Oh yeah,

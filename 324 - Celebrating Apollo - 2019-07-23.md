@@ -227,7 +227,7 @@ They can't even precisely count them because there's just too damn many.
 And they've been getting them for 150 years at this point, and like it's just yeah. You when you I got to go on the backstage the back scenes tour once when I was a kid, and they just have rooms and rooms and rooms of these. They're not quite card catalog drawers, but they're like wide. They're just like wide drawers that are flat, and when you open. They'll open one. They'd be like, I have no idea what's going to be in here, and then it's just a million different butterflies from like Polynesia or something,
 
 [00:06:50] Adam:  
-or arrowheads or nails from a ship that got dug up. Yeah. I will say in getting to meet the Neil Armstrong suit before the museum opened. So the Neil Armstrong suit was revealed on Thursday, I believe, last week. And the public's appetite for seeing it was incredible. There was a line out the door every single day. Usually, like an hour to two hour wait to get in to see it. I got to see it before the museum opened, so I decided to put on Ryan Nagata's spacesuit to see it. Yes. And the best part was, is that Ryan is good friends with Lisa Young, and she's every bit as enthusiastic and dedicated as you would hope her to be. And when she saw me wearing Ryan's suit, she was like, " Oh, come over here! I want to see it. I haven't seen Ryan's work up close." It was like that kind of wonderful collaborative relationship. I wore Anthony Kovacs's checklist pocket on my leg and Tom Sachs's Mars Yard Moon boots.
+Or arrowheads or nails from a ship that got dug up. Yeah. I will say in getting to meet the Neil Armstrong suit before the museum opened. So the Neil Armstrong suit was revealed on Thursday, I believe, last week. And the public's appetite for seeing it was incredible. There was a line out the door every single day. Usually, like an hour to two hour wait to get in to see it. I got to see it before the museum opened, so I decided to put on Ryan Nagata's spacesuit to see it. Yes. And the best part was, is that Ryan is good friends with Lisa Young, and she's every bit as enthusiastic and dedicated as you would hope her to be. And when she saw me wearing Ryan's suit, she was like, " Oh, come over here! I want to see it. I haven't seen Ryan's work up close." It was like that kind of wonderful collaborative relationship. I wore Anthony Kovacs's checklist pocket on my leg and Tom Sachs's Mars Yard Moon boots.
 
 [00:07:45] Will:  
 You could tell the sneakerheads in the Twitter replies on that thread. Oh, really? Right? Because they're like, " Those are moon. Those are those are Mars Yard Moon boots. " It's very good.
@@ -950,7 +950,7 @@ He did a 36 inch model of the space station in I think six weeks.
 Yeah,
 
 [00:34:45] Adam:  
-and it's mind blowing. And I'll tell you a little bit of behind the scenes action is that of course because a lot of the hard parts, the actual shells, are self similar. He made a section and cast it only to have his resin fail. So he then scratch built all that he needed out of styrene. So he built the entire thing effectively twice in six weeks. I don't know many other people that could have done it. It did tax him, as you know. We were corresponding during the whole thing, but the model itself is gorgeous! It's lit. You can actually see the Pan Am jet coming into the lit. You know the poster. You get to see it there.
+And it's mind blowing. And I'll tell you a little bit of behind the scenes action is that of course because a lot of the hard parts, the actual shells, are self similar. He made a section and cast it only to have his resin fail. So he then scratch built all that he needed out of styrene. So he built the entire thing effectively twice in six weeks. I don't know many other people that could have done it. It did tax him, as you know. We were corresponding during the whole thing, but the model itself is gorgeous! It's lit. You can actually see the Pan Am jet coming into the lit. You know the poster. You get to see it there.
 
 [00:35:22] Norm:  
 I mean, one of my favorite things. We got a little preview of it. The things that really from my childhood from the NASA Ames collection were these commissions of what would be like for humans to live on like ring worlds and space stations.
@@ -1010,10 +1010,10 @@ Oh, I did learn one amazing thing.
 Oh,
 
 [00:36:42] Adam:  
-so I'm backstage when Neil Armstrong's son comes back to look at my spacesuit, and we're standing there talking about it. And he,
+So I'm backstage when Neil Armstrong's son comes back to look at my spacesuit, and we're standing there talking about it. And he,
 
 [00:36:48] Will:  
-do you have it on?
+Do you have it on?
 
 [00:36:49] Adam:  
 No, I was I had it hanging in the dressing room, and he said something about. I said, " Do you know what's in this chest, in this pocket, which is on the left thigh? Right, I have the checklist pocket that Anthony Kovacs built because I own a Apollo era real one,

@@ -950,7 +950,7 @@ played by Taika Waititi.
 So we had this whole thing as like
 
 [00:22:52] Will:  
-like played unbelievably by Taika Waititi.
+Like played unbelievably by Taika Waititi.
 
 [00:22:54] Adam:  
 No, I know, and this is the thing. I was like, we were going to go see it, and my wife was like, I don't know that I can take a slapstick comedy about Nazis.
@@ -959,7 +959,7 @@ No, I know, and this is the thing. I was like, we were going to go see it, and m
 It's not a slapstick,
 
 [00:23:02] Adam:  
-but that's definitely what the trailer implies. And I said, " Baby, I totally get you. I can't see how it could possibly work. I'm kind of curious to see how you thread that needle." And we ended up getting derailed by a sick dog at that point. Because it was over the holidays and we haven't gotten to see it, but now I got a screener. I'm going to watch it.
+But that's definitely what the trailer implies. And I said, " Baby, I totally get you. I can't see how it could possibly work. I'm kind of curious to see how you thread that needle." And we ended up getting derailed by a sick dog at that point. Because it was over the holidays and we haven't gotten to see it, but now I got a screener. I'm going to watch it.
 
 [00:23:24] Norm:  
 The supporting cast: so Sam Rockwell's in there. He’s great. Scarlett Johansson is going to get a nomination for. I think her role she plays his mother.
@@ -1145,7 +1145,7 @@ Florence Pugh is going to be a gigantic star. She's so good in this movie.
 She’s in Black Widow next. She was in Midsommar and also Fighting with My Family. Okay,
 
 [00:26:00] Will:  
-was she the lead in Midsommar?
+Was she the lead in Midsommar?
 
 [00:26:01] Norm:  
 She was the lead in Midsommar.
@@ -1220,7 +1220,7 @@ Structurally, it's, I think, part of the magic of this, but then also the way th
 Yeah. It's the ensemble work of the sisters, the scenes of them in every pairing that there could be
 
 [00:27:19] Norm:  
-when they're just performing a play together.
+When they're just performing a play together.
 
 [00:27:22] Adam:  
 Yeah, and the ways in which they talk specifically to the transactional nature of marriage and romance that has to be considered by women and can be conveniently forgotten by men, and the ways in which that can cause harm, wittingly and unwittingly, is it's a very very amazing meditation. I really am looking forward to seeing it again, and it's probably going to be one of those ones I go back to more than a few times.
@@ -1532,7 +1532,7 @@ I found it strange that the idea of the brutality of the Manson murders, which w
 Well, I mean, I look, I can see that as a kind of when you put it that way, it feels like commentary on Hollywood vapidness,
 
 [00:37:08] Adam:  
-certainly.
+Certainly.
 
 [00:37:08] Will:  
 But like it's commentary on Hollywood vapidness in the '70s, not Hollywood vapid vapidity with vapidity, yeah, vapidity in the 21st century. I. I just like it was really offputting to take something that was like to contrast with Inglourious Basterds at the end where you know she murders Hitler and all the leading generals. That's kind of a fantasy wish fulfillment thing that I think a lot of people would be like, man, it would be fucking awesome if somebody went through and murdered Hitler in like 1938.
@@ -1706,13 +1706,13 @@ Right, right, right.
 And then related to that,
 
 [00:42:36] Adam:  
-the number of films he made before he died is shockingly small.
+The number of films he made before he died is shockingly small.
 
 [00:42:38] Norm:  
 Yes,
 
 [00:42:38] Will:  
-like yeah, under a dozen, right?
+Like yeah, under a dozen, right?
 
 [00:42:40] Norm:  
 And then they took they found like old stuff he did when he was like doing opera stuff and after he died and like redubbed it and made movies out of that.

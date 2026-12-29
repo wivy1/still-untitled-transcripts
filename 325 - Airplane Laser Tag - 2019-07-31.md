@@ -176,7 +176,7 @@ Right.
 It's amazing
 
 [00:06:58] Adam:  
-that that filmmaker was walking around. He was making a movie about what they're doing now. We ended up having a really lovely discussion, which I think you guys would would have lots to say about about how organizations, when they form, they always want to be able to do projects in a single pass. But there is a level of complexity past which you have to accommodate for more than one pass at this. That no matter how much pre-planning they do, there's always going to be things they discover in flight testing that they could never have prognosticated in the early stages. And you know, the challenge for every large organization like JPL is how to accommodate those late stage changes. I talked to them about what Andy Stanton told me that I quoted him in my book of that Pixar. Like Andy says, you know, the thing here. So he told me that the idea that the Scream Was the currency of the world in Monsters Inc. Right? The central ethos of the film was way late in the process of making the movie, and once they came up with it, they realized it was so important they had to change all of this parts of the movie to accommodate that. But it was important enough that they did. And Andy's like, " Look, you you go to investors and you get a couple hundred million dollars and you tell them you're going to dig up a T Rex, and then after four years of a five year dig, it turns out you got a Stegosaurus. Do you have the balls to go back to your investors and say, 'You know what? We got we got a Stegosaurus instead of a T Rex'? " And Pixar has institutionalized that that model of being able to do that late stage understanding,
+That that filmmaker was walking around. He was making a movie about what they're doing now. We ended up having a really lovely discussion, which I think you guys would would have lots to say about about how organizations, when they form, they always want to be able to do projects in a single pass. But there is a level of complexity past which you have to accommodate for more than one pass at this. That no matter how much pre-planning they do, there's always going to be things they discover in flight testing that they could never have prognosticated in the early stages. And you know, the challenge for every large organization like JPL is how to accommodate those late stage changes. I talked to them about what Andy Stanton told me that I quoted him in my book of that Pixar. Like Andy says, you know, the thing here. So he told me that the idea that the Scream Was the currency of the world in Monsters Inc. Right? The central ethos of the film was way late in the process of making the movie, and once they came up with it, they realized it was so important they had to change all of this parts of the movie to accommodate that. But it was important enough that they did. And Andy's like, " Look, you you go to investors and you get a couple hundred million dollars and you tell them you're going to dig up a T Rex, and then after four years of a five year dig, it turns out you got a Stegosaurus. Do you have the balls to go back to your investors and say, 'You know what? We got we got a Stegosaurus instead of a T Rex'? " And Pixar has institutionalized that that model of being able to do that late stage understanding,
 
 [00:08:34] Norm:  
 which is tough. I mean, that's exactly a workflow that is you commit to things and you have to have months in advance because you you can't go down a path and change. But they they can
@@ -344,10 +344,10 @@ Oh, absolutely. I mean, everything is exposed.
 Yeah,
 
 [00:15:02] Zach:  
-so
+So
 
 [00:15:03] Adam:  
-one of my favorite, most messed up possible features of the plane is that from the gunner's position in the British R E eight, which was the plane I was in, I asked, " What is the contingency if the pilot dies and the gunner doesn't?" And they said, " Oh, then if you look down at the aileron cable, you'll notice it has a wooden handle bolted onto it. You can, if you need to, take this baton off the side, jam it in the floor, and that gives you throttle. And you can grab the cables for the ailerons and physically manipulate them to to land. It's basically
+One of my favorite, most messed up possible features of the plane is that from the gunner's position in the British R E eight, which was the plane I was in, I asked, " What is the contingency if the pilot dies and the gunner doesn't?" And they said, " Oh, then if you look down at the aileron cable, you'll notice it has a wooden handle bolted onto it. You can, if you need to, take this baton off the side, jam it in the floor, and that gives you throttle. And you can grab the cables for the ailerons and physically manipulate them to to land. It's basically
 
 [00:15:36] Zach:  
 [unclear: bat while facing / Fat while facing]
@@ -449,7 +449,7 @@ But you were saying how you know that the John came back as you know super giddy
 Yes, totally,
 
 [00:19:39] Zach:  
-and rightfully so. But then once we actually like got it all hooked up and they got to do it, they were just like little kids in a candy shop. I mean, and everybody was. I remember that first flight. It was late in the day. It was just literally like a test. It the first time, and it was you know golden hour.
+And rightfully so. But then once we actually like got it all hooked up and they got to do it, they were just like little kids in a candy shop. I mean, and everybody was. I remember that first flight. It was late in the day. It was just literally like a test. It the first time, and it was you know golden hour.
 
 [00:19:39] Adam:  
 Oh my god!
@@ -512,16 +512,16 @@ With a gas blowback, blowback, and. Four separate channels of reception because 
 Right
 
 [00:22:27] Norm:  
-right non lethal hit
+Right non lethal hit
 
 [00:22:28] Zach:  
-yeah we had non lethal and separate between pilot pilot and gunner and then you had a special one on your plane to detect whether you hit the tail
+Yeah we had non lethal and separate between pilot pilot and gunner and then you had a special one on your plane to detect whether you hit the tail
 
 [00:22:36] Adam:  
 yes because it's very plausible in my gunner's position to shoot off the tail of my own plane
 
 [00:22:36] Zach:  
-right
+Right
 
 [00:22:36] Adam:  
 especially since one of the Fokkers go to moves is to park underneath my tail so I infuriing infuriatingly can see him right there I can probably like toss a bottle of ale at his head but I can't hit him with my gun
@@ -569,7 +569,7 @@ And that got our sequence of testing. But you guys came back. You guys stayed th
 Exactly. So yeah, we had a board that we put out way out on the runway so that we actually got the full distance and then got them all aligned. And you know the idea is we wanted a spot that was large enough to kind of make up for the fact that there's individual sensors on the airplane because we can't cover the you know entire airplane with sensors. And but you know in reality, if you shoot a bullet, if you happen to be anywhere near the person, that isn't it's gonna probably do some damage. So so there's kind of this balance of like, okay, what's realistic as far as sort of a spot size versus the you know position of the sensors and all of that kind of has to feed in together,
 
 [00:25:14] Adam:  
-and we were able to do a sensor array where no tripping one sensor never triggered its neighbor, which was again mind blowing to me.
+And we were able to do a sensor array where no tripping one sensor never triggered its neighbor, which was again mind blowing to me.
 
 [00:25:21] Norm:  
 And the alignment of the sensors that that mechanical system, like they was, were room for failure where they could be misaligned in flight.
@@ -818,7 +818,7 @@ Thank you so. Oh wait, you got to show the hit flash.
 Oh yes. So I only I didn't take much from the shoot, but I thought this would just go in the trash, so I brought this back. Yeah, this was the
 
 [00:36:50] Adam:  
-that was our test rig.
+That was our test rig.
 
 [00:36:51] Zach:  
 This is our test rig. So just to show, because it was actually hard to know from a distance that you've hit something, so we needed something physical to actually happen. So yeah, so this was a little servo that we threw on one of their little jeep vehicles that when it hit, it popped up in kind of a fun way.
@@ -827,7 +827,7 @@ This is our test rig. So just to show, because it was actually hard to know from
 And so the jeep vehicle was driving laterally across my field while I was trying to shoot at it and trying to also come up with a sight picture. So that our guns were properly aimed, and it was hilarious seeing that little doink come up,
 
 [00:37:16] Norm:  
-and it felt accurate.
+And it felt accurate.
 
 [00:37:16] Adam:  
 What's that?

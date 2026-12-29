@@ -38,7 +38,7 @@ Oh wow.
 I went to visit my parents in D.C. over or outside D.C. over the holidays
 
 [00:00:21] Adam:  
-for Thanksgiving.
+For Thanksgiving.
 
 [00:00:22] Will:  
 For Thanksgiving,
@@ -281,13 +281,13 @@ She starred in a movie on Netflix, that’s on Netflix called The Babysitter. wh
 Okay,
 
 [00:06:02] Norm:  
-and this is very much in the same vein as well.
+And this is very much in the same vein as well.
 
 [00:06:05] Will:  
 Like the whoever wrote this was like, I'm gonna take an audience that's aware of the concept of Chekhov's gun,
 
 [00:06:10] Norm:  
-right,
+Right,
 
 [00:06:10] Will:  
 And just give them so much information that they can't do anything with it.
@@ -299,7 +299,7 @@ Oh, nice!
 And every time something that looks dangerous shows up, it's used for some dangerous purposes,
 
 [00:06:19] Norm:  
-but
+But
 
 [00:06:19] Will:  
 Never in the way you expect.
@@ -491,7 +491,7 @@ We have a new episode of Mandalorian that I haven't seen. We're just we
 Figured
 
 [00:10:56] Will:  
-out why there's two that we I haven't talked about.
+Out why there's two that we I haven't talked about.
 
 [00:10:58] Adam:  
 Okay, the last one I saw was the Magnificent Seven one where they taught the villagers how to fight.
@@ -842,7 +842,7 @@ Yes, there is a fake you know there is a stage that's the Victoria and Albert Mu
 Wow,
 
 [00:19:52] Norm:  
-wow, yeah, and it is a wonderful thing to attend.
+Wow, yeah, and it is a wonderful thing to attend.
 
 [00:19:56] Adam:  
 My son performed at it back when he was in performing arts school. Well, actually, like performing arts middle school.
@@ -1046,13 +1046,13 @@ Yeah.
 I was,
 
 [00:24:07] Adam:  
-but I didn't put anything together.
+But I didn't put anything together.
 
 [00:24:08] Will:  
 That episode with the flashback to her parents dying in Vietnam because of a bomber,
 
 [00:24:16] Adam:  
-yeah,
+Yeah,
 
 [00:24:16] Will:  
 Was intense.
@@ -1064,7 +1064,7 @@ Was intense.
 Then the turn with the grandmother, amped it up even more. And then you get to the end with the hammer, and
 
 [00:24:27] Adam:  
-the, I mean, where it turns out that Cal
+The, I mean, where it turns out that Cal
 
 [00:24:30] Will:  
 Cal is Doctor Manhattan, and I feel like this is a Douglas Adams bit. Also, isn't there a Douglas Adams story where God is like walking along with the people and he doesn't know that he's God?
@@ -1121,7 +1121,7 @@ Right?
 No, and then she goes, " No, I wear a mask to protect myself." I was right from the pain. And you see very clearly in that episode her Batman origin story, her parents dying at the hands, and so it is laid out in this episode that you guys haven't seen yet. And it's called"God Walks Into a Bar." A bar, and it is their relationship, and it is all explained. And go
 
 [00:26:24] Adam:  
-into that. Who's there?
+Into that. Who's there?
 
 [00:26:24] Norm:  
 Angela and Doctor Manhattan.

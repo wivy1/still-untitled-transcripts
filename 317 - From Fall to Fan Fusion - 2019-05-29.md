@@ -710,7 +710,7 @@ No,
 So that movie had rewrites. Gary Whitta, a friend of a friend of the site and Rogue One screenwriter, posted about yesterday. I'll dig out the link and send it to you, so you can put in the show notes, and you should absolutely read it because it goes through and it compares the original draft that somebody found, yeah, unearthed recently,
 
 [00:19:30] Adam:  
-right
+Right
 
 [00:19:30] Will:  
 to the shooting script to what was actually shot, and it goes through and explains the beats in a really interesting way, and the way they de escalate like the way that movie escalates over time, so the threat is constantly ramping up versus like originally, for example, in the original script that was written by the credited screenwriter, who I can't remember who it is off the top of my head, they when Indy goes to his dad's house, he finds his housekeeper dead in the house, which immediately sets a tone that this is a life or death peril versus hey, my dad's missing, right? He's gone. He's gone off. He's gone off on a walkabout. There is the brotherhood Brotherhood of the Cruciform Sword was originally. A minion of the Sultan, who's working with the Nazis, so he's just a garden variety bad guy, Nazi Nazi stooge.
@@ -1175,7 +1175,7 @@ Right,
 Right. And it's even easier,
 
 [00:32:38] Adam:  
-but I've heard that it’s a little more complex than that. Am I right?
+But I've heard that it’s a little more complex than that. Am I right?
 
 [00:32:39] Norm:  
 It's way more complex. Yeah, and one of the leads is Jonah Hill's sister, even so, like it's very easy to make that comparison as a way to get people in the theaters. I think it's a much better movie than Super Bad, and Super Bad, I think, has some great you know heartfelt moments. But this movie, and I can't relate to the kids in this right. These are 18 year olds in high school, and they're two girls. Like, I don't know what it is that makes it true, but it just felt true.

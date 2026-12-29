@@ -116,7 +116,7 @@ But it was the schmemies were really fun. Once again, we were almost the last ca
 Is that a record? Like,
 
 [00:02:33] Adam:  
-oh god, no, no, no, no, no, no! Antiques Roadshow. So my good friend Sam Farrell, who's one of the EPs on Antiques Roadshow, he and I have a yearly commiseration drink at the Governor's Ball, and Sam Antiques Roadshow itself has been nominated 14 times, and Sam has personally lost 10 times.
+Oh god, no, no, no, no, no, no! Antiques Roadshow. So my good friend Sam Farrell, who's one of the EPs on Antiques Roadshow, he and I have a yearly commiseration drink at the Governor's Ball, and Sam Antiques Roadshow itself has been nominated 14 times, and Sam has personally lost 10 times.
 
 [00:02:52] Will:  
 That means he's won four times, though.
@@ -161,10 +161,10 @@ as anything. I've ever seen.
 Look, I've met the hosts of Shark Tank. They're nice people. They shoot a whole season in 17 days. More power to them. But losing to them four times in a row, especially for our final season of MythBusters, we were sad. My crew was sad. I would have. That's mostly what I wanted to see. Like most of the producers, right? So they nominate all the producers for the episode who were credited, and the ones who I were in LA with me, most of them started out as excuse me, most of them started out as runners and interns on our show. So it was a real farm team. So I got to watch these guys grow from newbies into one of the best production teams in television, and that's what I wanted to see. I wanted to see those guys get rewarded. Wouldn't have minded a gold statue. So
 
 [00:04:55] Will:  
-anyway,
+Anyway,
 
 [00:04:56] Adam:  
-you know, the fact is, is eight times we've gotten really good at it. We went to the governor's ball and had a fantastic time.
+You know, the fact is, is eight times we've gotten really good at it. We went to the governor's ball and had a fantastic time.
 
 [00:05:01] Will:  
 That's good.
@@ -380,7 +380,7 @@ Yeah,
 You want to go do it.
 
 [00:09:09] Will:  
-if an astronaut calls, right, pick up the phone.
+If an astronaut calls, right, pick up the phone.
 
 [00:09:12] Norm:  
 Yeah. So Joey and I are not curing cancer or changing the world that way. But what he wanted to do for this particular trip, they called it Generator Arctic, is get videographers, photographers, and creative types on the ship to document this trip for in their way, in our own way.
@@ -812,13 +812,13 @@ So it wasn't just like eating sludge every day. There was a fancy,
 So
 
 [00:18:32] Norm:  
-fancy, fancy meals every day.
+Fancy, fancy meals every day.
 
 [00:18:33] Will:  
 So it's a decommissioned military icebreaker, not an active military icebreaker,
 
 [00:18:36] Norm:  
-not an active government icebreaker.
+Not an active government icebreaker.
 
 [00:18:38] Will:  
 Okay.

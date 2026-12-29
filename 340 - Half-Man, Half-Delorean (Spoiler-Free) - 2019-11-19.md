@@ -386,7 +386,7 @@ Now.
 Yeah,
 
 [00:09:25] Will:  
-because I I'm just this the richness of this world. It's every character in this world, even like the secondary and tertiary characters, like Angela's husband and the kids and these other people, like they all have. They each have their story,
+Because I I'm just this the richness of this world. It's every character in this world, even like the secondary and tertiary characters, like Angela's husband and the kids and these other people, like they all have. They each have their story,
 
 [00:09:42] Adam:  
 Yeah, and they're each of the actors is being given a lot of room to bring something real and what feels like very real and genuine to each of the roles. And by the way. Regina King's husband is such a ringer for playing a young Del Delroy Lindo.
@@ -542,7 +542,7 @@ Good God!
 And it was also a television series as well. And a
 
 [00:15:42] Norm:  
-manga. And yeah,
+Manga. And yeah,
 
 [00:15:43] Adam:  
 right. And it is about a samurai traveling with a baby, and it's half of it is paternal, lovely scenes of the samurai taking care of this baby, and the other half are blood curdling violence while he protects the baby. And also in Lone Wolf and Cub. The baby carriage is itself a secret weapon with tons of like shooting darts and arrows and all sorts of booby traps. Okay, it is actually a prop that Guillermo del Toro asked me to replicate at one point.
@@ -719,7 +719,7 @@ An assassin droid.
 An assassin droid. Delightful characterization for a droid. The brand, like three new things. Right, the way his eyes move,
 
 [00:22:14] Will:  
-the way his hands
+The way his hands
 
 [00:22:15] Adam:  
 move, the way he shoots, and his almost Asperger's way of talking is super enjoyable. Like terrific character.
@@ -917,7 +917,7 @@ But it's cut off.
 Right. So in but they're gonna they the fans have spoken. Yeah, they're going back. But there are a couple original shows, one of which I think is worth the subscription alone. It's called The Imagineering Story. It's a documentary series, six part. Two episodes are out right now, directed by Leslie Iwerks, who also directed the Pixar Story documentary. Oh, like
 
 [00:26:58] Will:  
-yeah, it's great. All right.
+Yeah, it's great. All right.
 
 [00:26:58] Norm:  
 And she comes from a family of Imagineers, and it is unprecedented access into Imagineering and the history. You see, there's footage, archival footage from the '50s of. Anaheim being orange groves and being bulldozed and them building the 20 foot mounds around the edge of the perimeter of Disneyland and then laying down the railroad track

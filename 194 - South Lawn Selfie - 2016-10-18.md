@@ -98,7 +98,7 @@ Pittsburgh, and did two days of videos there about makerspaces and Pittsburgh ma
 Wow.
 
 [00:03:13] Adam:  
-looking at colleges with my son and having some meetings.
+Looking at colleges with my son and having some meetings.
 
 [00:03:16] Will:  
 New York
@@ -179,7 +179,7 @@ All right,
 Grand Central. And no longer can you do that. Post 9/11, my ex-wife and I - that was one of the ways we would do stuff because you, if you take a red eye, anyway,
 
 [00:05:03] Will:  
-we've done that. Norm and I had to call a friend one morning at seven o'clock in the morning and say, " Hey, uh, we got into our red. We got here early on the red eye. Oh, you weren't there, Norm. It was Joey and me.
+We've done that. Norm and I had to call a friend one morning at seven o'clock in the morning and say, " Hey, uh, we got into our red. We got here early on the red eye. Oh, you weren't there, Norm. It was Joey and me.
 
 [00:05:13] Norm:  
 Yeah,
@@ -248,7 +248,7 @@ So when people hugged me, their face buries into the fur at the bottom of frame.
 Oh, That's so good
 
 [00:07:05] Adam:  
-because it's so people's response demographically. It was across the spectrum. I had like 60 year old guys like, oh, Totoro, and like five year old kids.
+Because it's so people's response demographically. It was across the spectrum. I had like 60 year old guys like, oh, Totoro, and like five year old kids.
 
 [00:07:14] Norm:  
 You know, your cosplay talk at TED was about culminated in a no face story.
@@ -278,7 +278,7 @@ Right? I want to put in some other functionality that I won't talk about just ye
 And be in that world
 
 [00:08:26] Adam:  
-and be in that world and let's just be there together. And I was doing a dance and I had no idea how it looked, but when I saw the tapes, I was like, oh, the dance looks great.
+And be in that world and let's just be there together. And I was doing a dance and I had no idea how it looked, but when I saw the tapes, I was like, oh, the dance looks great.
 
 [00:08:34] Will:  
 You need the music playing, like it needs to play. the-
@@ -308,7 +308,7 @@ I bet if you walk down to Japan Town,
 Japan Town, I absolutely
 
 [00:09:00] Adam:  
-and then I was thinking about Japan Town, and like we could do a shoot where I just walked up a street in Japan Town and waited at the bus station.
+And then I was thinking about Japan Town, and like we could do a shoot where I just walked up a street in Japan Town and waited at the bus station.
 
 [00:09:08] Norm:  
 Oh no! Photo shoots are perfect.
@@ -347,7 +347,7 @@ I can't quite remember.
 Yeah, but yeah, I expected some really horrible stuff to go down with this kid,
 
 [00:10:20] Adam:  
-and it never.
+And it never.
 
 [00:10:20] Will:  
 And then it never does because it's Japan, and the
@@ -386,7 +386,7 @@ very much with food trucks.
 Okay,
 
 [00:11:40] Adam:  
-and it was also a way of highlighting the last eight years of what the Obama administration has done and pushed out into the world, but also looking towards the future about what is the legacy of what this administration has already done. You know, this is an administration where some of the people who work at the White House were telling me. This is insane. Like eight years ago, if you'd suggested this, you'd be carried out of the White House in a straitjacket. And now here we are, where it's like your rich uncle has decided to throw the best, most informative block party ever.
+And it was also a way of highlighting the last eight years of what the Obama administration has done and pushed out into the world, but also looking towards the future about what is the legacy of what this administration has already done. You know, this is an administration where some of the people who work at the White House were telling me. This is insane. Like eight years ago, if you'd suggested this, you'd be carried out of the White House in a straitjacket. And now here we are, where it's like your rich uncle has decided to throw the best, most informative block party ever.
 
 [00:12:13] Will:  
 And like, I assume everything that would happen there was recorded and is either available or will be available.
@@ -398,7 +398,7 @@ Yes.
 So that people can see the talks.
 
 [00:12:21] Adam:  
-and we were there recording. We were filming. We interviewed a bunch of different folks. And but most importantly I had been talking to Andrew Coy, the director of making for the Obama administration about the sign. Right. There was going to be a SXSL South by South Lawn sign and with this wonderful maker out of Baltimore, Jen Schachter and the Digital Harbor Foundation I kind of did some of the first drawings and then Jen designed the mechanical sign and then we went to Digital Harbor in Baltimore on the Sunday before South by South Lawn. And built the sign out of plywood, seven and a half feet tall, with 50 kids.
+And we were there recording. We were filming. We interviewed a bunch of different folks. And but most importantly I had been talking to Andrew Coy, the director of making for the Obama administration about the sign. Right. There was going to be a SXSL South by South Lawn sign and with this wonderful maker out of Baltimore, Jen Schachter and the Digital Harbor Foundation I kind of did some of the first drawings and then Jen designed the mechanical sign and then we went to Digital Harbor in Baltimore on the Sunday before South by South Lawn. And built the sign out of plywood, seven and a half feet tall, with 50 kids.
 
 [00:13:05] Will:  
 Oh, that's awesome!
@@ -413,7 +413,7 @@ All it's a huge collaboration.
 Yeah,
 
 [00:14:01] Adam:  
-so the Kids being freaked out by me being there - that disappeared very quickly and just became this wonderful group effort of stapling and sanding and gluing and painting and eating pizza. I mean, it was incredible.
+So the Kids being freaked out by me being there - that disappeared very quickly and just became this wonderful group effort of stapling and sanding and gluing and painting and eating pizza. I mean, it was incredible.
 
 [00:14:13] Norm:  
 It was like a pop-up makerspace.
@@ -587,10 +587,10 @@ That I mean, look, I don't sew enough to need a sewing machine that I own.
 Yeah,
 
 [00:20:29] Will:  
-but I would totally check out a sewing machine twice a year,
+But I would totally check out a sewing machine twice a year,
 
 [00:20:32] Adam:  
-right?
+Right?
 
 [00:20:32] Will:  
 Because I could definitely use a sewing machine twice a year,
@@ -668,7 +668,7 @@ Yeah, good times in New York.
 When I was in New York, I went. I haven't had time to like sightsee in New York for like five years,
 
 [00:21:56] Adam:  
-right?
+Right?
 
 [00:21:56] Will:  
 And I left Sunday morning. I had a five o'clock flight. I had to check out my hotel at like eleven o'clock in the morning, and I had the day to kill.
@@ -866,7 +866,7 @@ Right.
 But like 28 states, you can still register to vote. So if you haven't registered to vote,
 
 [00:27:22] Norm:  
-please vote.
+Please vote.
 
 [00:27:23] Will:  
 Please register to vote.
@@ -887,7 +887,7 @@ You might not agree with our politics, and I know that some of you don't, which 
 Look, it takes. Well,
 
 [00:27:48] Norm:  
-if our infrastructure was set up to make it more easier then, then yes,
+If our infrastructure was set up to make it more easier then, then yes,
 
 [00:27:52] Will:  
 But in states like Ohio, where they intentionally obstruct and make it take six hours to vote, I would be against penalizing people for not.
@@ -980,4 +980,4 @@ Okay, see you guys next week.
 See ya. Bye.
 
 [00:29:48] Unknown sponsor reader:  
-and we'll see you next week.
+And we'll see you next week.

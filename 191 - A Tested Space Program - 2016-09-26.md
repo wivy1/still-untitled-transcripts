@@ -161,7 +161,7 @@ Wow.
 Yeah. Yeah. And there's a veracity to the home builtness of it. It's like a 10 year old kid with a 45 year old man's budget,
 
 [00:05:57] Norm:  
-right? And time and imagination. It's the logical conclusion of the cardboard spaceship.
+Right? And time and imagination. It's the logical conclusion of the cardboard spaceship.
 
 [00:05:57] Adam:  
 It is.
@@ -299,7 +299,7 @@ That’s awesome. Now in the lead up to this mission, you also visited Tom in hi
 Yes, yeah.
 
 [00:11:43] Norm:  
-about the building and planning about his work. How much does he live in this environment? You know during construction, like you know if a kid builds a playhouse or a treehouse, it is someplace they sleep in and [unclear: cocot / culke / colcate] themselves in, and embed themselves in.
+About the building and planning about his work. How much does he live in this environment? You know during construction, like you know if a kid builds a playhouse or a treehouse, it is someplace they sleep in and [unclear: cocot / culke / colcate] themselves in, and embed themselves in.
 
 [00:11:57] Adam:  
 He has slept in here. He has lived himself in here for you know here and there. This lem is again giant. It's over 25 feet tall. It is. Unique, except for the original lems, in that it is actually supported by its four landing pads. It has no cheater post in the middle, like most display lems around the world.
@@ -353,7 +353,7 @@ I know. Yeah, we entered in this capsule through a ladder up the side where the 
 Right, right behind me. Yeah,
 
 [00:13:36] Norm:  
-and then there's a hatch here for the lower stage.
+And then there's a hatch here for the lower stage.
 
 [00:13:39] Adam:  
 Yeah, and there's all these air tanks down there, and all the electricity, and also all sorts of camera switching equipment.

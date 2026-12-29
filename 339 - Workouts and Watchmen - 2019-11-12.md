@@ -299,13 +299,13 @@ I was told by a Beat Saber expert last week that a lot of people game it just by
 Ones that are fun to watch are constantly
 
 [00:06:35] Adam:  
-moving. Now. Yeah. No, me too. I move a lot.
+Moving. Now. Yeah. No, me too. I move a lot.
 
 [00:06:37] Will:  
 And so with this, you have 100 points for accuracy, 100 points for timing, and the closer you are to the beat, the more you get that little red circle above the guy when you shoot him, and then
 
 [00:06:49] Adam:  
-okay,
+Okay,
 
 [00:06:49] Will:  
 The accuracy is about center mass. Center mass or head, I think. But if you hit a limb or a hand or something like that, it doesn't count.
@@ -389,7 +389,7 @@ sometimes I do
 it is Jamie Hyneman's workout music
 
 [00:08:30] Will:  
-really
+Really
 
 [00:08:31] Adam:  
 Yep
@@ -446,7 +446,7 @@ Oh.
 Which involved. Less repetition and more like because he had a tricky knee for a little while and it's really hard to work out knees
 
 [00:10:00] Will:  
-yeah
+Yeah
 
 [00:10:00] Adam:  
 it's really difficult and if I remember correctly and forgive me medical medical listeners if I get this wrong
@@ -485,7 +485,7 @@ Like you’re just pushing that mower.
 Yeah,
 
 [00:11:38] Will:  
-a lot of time to think.
+A lot of time to think.
 
 [00:11:39] Norm:  
 Yeah, getting in that flow state. Speaking of Beat Saber, I'll do the tease now. There is a Beat Saber related one day build
@@ -695,7 +695,7 @@ Yep, yep, yep.
 Except she's the Joker,
 
 [00:17:49] Adam:  
-right?
+Right?
 
 [00:17:51] Norm:  
 And daughter of the comedian.
@@ -743,7 +743,7 @@ Where you fake mess something up and then you call it back.
 It's so good, and
 
 [00:19:04] Will:  
-but she's fucking with with Jon's omnipotence too, presumably. Like, does he see the he sees the entire joke at the same time? He knows that there's no joke. She knows that there's no point to telling him the joke, and she does it anyway purely for her own edification and because she wants to fuck with Jon.
+But she's fucking with with Jon's omnipotence too, presumably. Like, does he see the he sees the entire joke at the same time? He knows that there's no joke. She knows that there's no point to telling him the joke, and she does it anyway purely for her own edification and because she wants to fuck with Jon.
 
 [00:19:21] Adam:  
 And there's this point in the joke, I guess, at about the 70% mark of the joke, where she says, " And now the last hero steps up, and God cracks his knuckles." And again, she. My wife was walking by while I was watching this. She hasn't jumped into Watchmen with me yet, but she looked and she went, " Oh, Jean Smart," and I was like, " Yeah," and she was like, " How's she doing?" And I'm like. Oh man, she's really bringing every all the crap.
@@ -953,7 +953,7 @@ Is is spectacular.
 I haven't watched it, but yes,
 
 [00:27:33] Will:  
-it's really, really good.
+It's really, really good.
 
 [00:27:34] Adam:  
 My wife loves it.
@@ -1097,7 +1097,7 @@ Yeah, it's all the scratch track. Yeah, I've seen it.
 It has, yeah, and they're like
 
 [00:30:34] Adam:  
-that was released at the Castro in '93. Yeah, I saw it in the theater.
+That was released at the Castro in '93. Yeah, I saw it in the theater.
 
 [00:30:39] Will:  
 So it's like this, like the notes are this is this narration is terrible. You know the voiceover is terrible. Where's the Vangelis? The Vangelis was the only thing that made the first hour tolerable. There's two. There's not enough fighting, and then there's too much fighting. And it's I'll send you the Twitter. I'll send it. I'll send it to you so you can put it in the notes. It was good.

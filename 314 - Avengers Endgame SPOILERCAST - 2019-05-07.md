@@ -575,13 +575,13 @@ But already immediately, tonally, it's grounded.
 Right,
 
 [00:14:31] Norm:  
-it's in Missouri. It's on a farm. It's not in space. It's about the impact the snap had on the real world.
+It's in Missouri. It's on a farm. It's not in space. It's about the impact the snap had on the real world.
 
 [00:14:40] Adam:  
 Everybody else, but again, so right, so Clint's teaching his daughter. She goes to pick up the arrow. He turns around. His daughter's gone. His whole family's gone. And you see, you realize that you're watching the moment of the snap. And
 
 [00:14:49] Norm:  
-that's when the Marvel logo.
+That's when the Marvel logo.
 
 [00:14:51] Adam:  
 And that's when I got. I first up, just like,
@@ -590,7 +590,7 @@ And that's when I got. I first up, just like,
 I mean,
 
 [00:14:54] Adam:  
-so choked up.
+So choked up.
 
 [00:14:55] Will:  
 So, that at that moment, I was like, oh, right. The people who got snapped are the lucky ones here, because like the mental anguish on you as a normal human. Assuming you're not a superhero.
@@ -602,7 +602,7 @@ Yeah.
 Like you're in the you're in New York, and New York is exploding in fire all around you. That's something your brain knows how to understand. It's a disaster, right? Well, if you're out there with your family alone, and all of a sudden they're all gone, and you have no idea what the fuck's gone on,
 
 [00:15:17] Adam:  
-yeah,
+Yeah,
 
 [00:15:17] Will:  
 That that is a terrifying, heartbreaking.
@@ -620,7 +620,7 @@ and they really made that after all the fire and bombast of Infinity War with th
 That was
 
 [00:15:29] Adam:  
-much worse. This watching Clint's family disappear when he didn't, he wasn't looking in the right direction.
+Much worse. This watching Clint's family disappear when he didn't, he wasn't looking in the right direction.
 
 [00:15:34] Norm:  
 It's the most normal experience, and it really harkens to the leftovers. So the HBO show, which is about the quote unquote rapture, everyone disappears, and in that show, you have one of the characters whose entire family disappeared, and she's especially unlucky because not everyone, you know, if it's it's a random disappearance, to have your entire family and Hawkeye is especially unlucky if half the universe is gone at random and your entire four members of your family.
@@ -629,7 +629,7 @@ It's the most normal experience, and it really harkens to the leftovers. So the 
 Family, yeah,
 
 [00:16:02] Norm:  
-that's right.
+That's right.
 
 [00:16:02] Adam:  
 I also realized I. I always appreciate in sequels where the filmmakers take care to reset your expectations at the beginning of the film, right? Like that is a it's a hard thing to do. You're often you're picking up where someone else left off,
@@ -737,7 +737,7 @@ Right?
 And that at least Cap and Tony Stark, based on the meta commentary about who's coming back and all that, are something bad's going to happen to one or both,
 
 [00:18:47] Adam:  
-right?
+Right?
 
 [00:18:48] Will:  
 And you expect that they're going to do the early death like they did with Idris Elba and Loki and
@@ -749,7 +749,7 @@ I wasn't even thinking about that that it might be the early death. I kind of.
 I you want it to be the big death at the end, but like the not satisfying way to do it is to just
 
 [00:19:03] Adam:  
-right.
+Right.
 
 [00:19:03] Will:  
 Right. there anyway. So okay. So you go from there.
@@ -1046,7 +1046,7 @@ And then
 Because but I just watched the Hangover,
 
 [00:24:14] Will:  
-living your best life, Adam. Yeah.
+Living your best life, Adam. Yeah.
 
 [00:24:17] Norm:  
 First choke up moment, crying out moment for me when he finds his daughter
@@ -1076,7 +1076,7 @@ And yeah, like he came in late to the MCU too, and he's got he owns this charact
 It's totally true. And yeah,
 
 [00:25:09] Norm:  
-so he goes finds Cap, finds Scarlet, or finds a Nat, tells him about his idea stuck in his head. Time travel. They need to find someone smart. They go find Tony, and here's the other big twist and shock. Tony has moved on. He's the only one
+So he goes finds Cap, finds Scarlet, or finds a Nat, tells him about his idea stuck in his head. Time travel. They need to find someone smart. They go find Tony, and here's the other big twist and shock. Tony has moved on. He's the only one
 
 [00:25:22] Adam:  
 who's fully moved on. He and Pepper are together. They have a five-year-old daughter,
@@ -1247,10 +1247,10 @@ That's right. The beginning.
 I found that a shocking and,
 
 [00:29:54] Norm:  
-they're
+They're
 
 [00:29:55] Will:  
-the family have left.
+The family have left.
 
 [00:29:56] Adam:  
 Beautiful moment.
@@ -1790,7 +1790,7 @@ And then you have Tony Stark with the closure he needs with his father,
 Yep.
 
 [00:41:20] Norm:  
-which John Slattery playing Howard Stark.
+Which John Slattery playing Howard Stark.
 
 [00:41:22] Adam:  
 Lovely scene, a lovely scene, and the young of I mean, the digital aging and de aging has gotten so refined. I mean, Sam Jackson, literally in 20 years, when our kids' kids will start watching these films, they're going to be confused about when Captain Marvel came out.
@@ -1799,7 +1799,7 @@ Lovely scene, a lovely scene, and the young of I mean, the digital aging and de 
 It was made in 1996,
 
 [00:41:43] Adam:  
-right? Because of Sam Jackson's face, and this film, the de aging has been so amazing.
+Right? Because of Sam Jackson's face, and this film, the de aging has been so amazing.
 
 [00:41:49] Norm:  
 And also, as all fathers, all three of us are fathers, like that moment where a son is talking to his father. The father not knowing it before he's born.
@@ -1844,7 +1844,7 @@ And then Get Shorty and the Thomas Crown Affair. She's oh my god, no, she's an a
 So
 
 [00:42:46] Adam:  
-short changed.
+Short changed.
 
 [00:42:47] Norm:  
 They go back to the present. They snap. People come back. Hawkeye gets the phone call. Family's coming back. Huge emotional moment.
@@ -1976,13 +1976,13 @@ I just I was I expected that to be a point that somebody died
 Oh interesting yeah
 
 [00:45:37] Norm:  
-so big fight the big three walk up there's a great little montage which calls back to the first time they fought each other in the forest
+So big fight the big three walk up there's a great little montage which calls back to the first time they fought each other in the forest
 
 [00:45:44] Adam:  
 Yeah
 
 [00:45:44] Norm:  
-except it's them three fighting Thanos a huge moment. You have the trailer faked you out because if you guys watch the trailer, the shot where he's tightening the shield, it's a full shield.
+Except it's them three fighting Thanos a huge moment. You have the trailer faked you out because if you guys watch the trailer, the shot where he's tightening the shield, it's a full shield.
 
 [00:45:51] Adam:  
 Yeah.
@@ -2033,7 +2033,7 @@ I'm getting. I'm getting choked up.
 Sam Wilson say, " Cap, Steve, can you hear me?" And then he calls back to the beginning of Winter Soldier, where Cap runs around the in Washington D.C. He goes, " On your left, on your left," and Sam goes, " On your left," and then the circle opens, and I'm getting choked up. It's silhouettes, and it's not a strut. It's not like a hero's out. No, it's a slow walk. It's almost angelic,
 
 [00:46:47] Will:  
-and it's Cap when he walks up to the fight.
+And it's Cap when he walks up to the fight.
 
 [00:46:49] Norm:  
 No, no, no. It's Black Panther and Shuri.
@@ -2078,7 +2078,7 @@ Total. And again, the way Cap says it, I mean, Chris Evans is such a wonderful. 
 Okay,
 
 [00:47:46] Will:  
-we gotta get to so the relay is the next big thing, right? I mean, they fight for a while.
+We gotta get to so the relay is the next big thing, right? I mean, they fight for a while.
 
 [00:47:50] Norm:  
 They fight. There's great moments. Captain Marvel comes in. The women of Marvel, the superheroes of Marvel.

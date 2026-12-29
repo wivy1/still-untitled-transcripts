@@ -629,7 +629,7 @@ This is the idea that she can go to school and never not call for texts for thre
 Oh, yeah,
 
 [00:19:38] Will:  
-that sounds awful.
+That sounds awful.
 
 [00:19:39] Adam:  
 And then this weekend, my mom spent spent a couple of days in the hospital. She is fine.
@@ -764,7 +764,7 @@ Jason Statham movies are all one giant enjoyable film.
 Well, as I said he said this movie is all practical effects. Well, he had a lot of experience because Jason Statham is one big practical effect,
 
 [00:22:42] Adam:  
-right? Right? Right.
+Right? Right? Right.
 
 [00:22:42] Norm:  
 So, but he's apparently a big puppet guy and been working with Jim Henson Company, the Workshop, to develop this series with Jim Henson's daughter, and it is one all the fabrication stuff. I think there is a whole documentary that's coming out about the making of this series. I can't wait to watch that. But all the fabrication looks astounding. The fact that it's All then shot under you know modern cameras and modern lighting just elevates the whole thing. It doesn't hide the fact that people are you know puppeteers are working with it, and they give full credit in the credits. It's not only the voice actor; every character has two credits: voice actor and puppeteer. And the puppeting really shines.
@@ -791,10 +791,10 @@ It is it is intense and weird in the best way. It's sort of in the look. I'm thi
 Okay,
 
 [00:24:03] Adam:  
-like taking. The device of their institutional knowledge of puppeteering and creating separate worlds and creating one that was so different and weird that you like you went along
+Like taking. The device of their institutional knowledge of puppeteering and creating separate worlds and creating one that was so different and weird that you like you went along
 
 [00:24:13] Norm:  
-has its own rules. It's the pace is it's a slow movie for children, but perfectly paced for adults.
+Has its own rules. It's the pace is it's a slow movie for children, but perfectly paced for adults.
 
 [00:24:20] Will:  
 Can I watch it with the six year old?

@@ -245,7 +245,7 @@ Okay.
 My daughter recognized Josh Gad's voice as Olaf while she was sitting on her iPad doing something else while the Academy Awards were on. She's like. Dad, is that Olaf? I was like, "Yeah, that's Olaf."
 
 [00:04:06] Adam:  
-wow, wow. Hey, the Academy Awards were last night.
+Wow, wow. Hey, the Academy Awards were last night.
 
 [00:04:10] Will:  
 Yeah.
@@ -629,10 +629,10 @@ Yeah.
 You know,
 
 [00:13:40] Norm:  
-and then he did Fight Club, and everything was all right,
+And then he did Fight Club, and everything was all right,
 
 [00:13:42] Adam:  
-dude. I mean, look I'm a huge fan of Brad Pitts. I know a lot of people that have worked with him in LA over the years, and what I've heard from almost every one of them is, you may not love his acting in every film, but like Tom Cruise, you've rarely worked with anyone who busts their ass more to make a thing good. That he is a tremendous acting partner and super generous with his time and his energy, and I that that speaks a lot of good to a person for me,
+Dude. I mean, look I'm a huge fan of Brad Pitts. I know a lot of people that have worked with him in LA over the years, and what I've heard from almost every one of them is, you may not love his acting in every film, but like Tom Cruise, you've rarely worked with anyone who busts their ass more to make a thing good. That he is a tremendous acting partner and super generous with his time and his energy, and I that that speaks a lot of good to a person for me,
 
 [00:14:11] Will:  
 Especially somebody who's been working for that long.
@@ -887,7 +887,7 @@ It feels like maybe an Empire guy might display that.
 Oh, I know. I realize it's almost a trophy case, and that's again. I'm sorry, we're describing this in the abstract. We will do a show and tell video. We'll shoot it today of this case, so it goes up soon. But what I did over the weekend is I came in and made a case for a costume I'm wearing very soon, and this was a. So I'll do it like this. I'll have this costume. This was a commission that came in, and we'll release a few videos about this very soon. But the costume is beautiful, and it's not just beautiful, and it doesn't just look like the one from the film, but it feels substantively great. And so I kept on thinking it's a superhero costume, and I kept on thinking, well, what would the superhero store
 
 [00:22:55] Norm:  
-their costume in.
+Their costume in.
 
 [00:22:56] Adam:  
 Their costume in? Like that's a genuine question. You never see the case.
@@ -911,7 +911,7 @@ I think Scott Lang just wears it underneath his normal clothes because he's a do
 But
 
 [00:23:27] Norm:  
-that's a fun brief for any prop designer.
+That's a fun brief for any prop designer.
 
 [00:23:29] Adam:  
 Yeah. So this particular costume was the longest I've ever spent trying to figure out what the case should look like, and eventually I found an old a shipping case that that feel felt right. And then I had the costume in there for a while, and then I had a better idea about this case, so I modified it. And again, we'll shoot the show and tell about it. Go up at the end of the month, you'll get to see what I'm talking about. But this is a long way of saying that we realized in the tested morning, Monday morning meeting this morning that I come in and do a lot of stuff on the weekends just like if I have a few hours, and we rarely talk about it on the cast because or on the channel because I don't cover it. Well, lately I've been shooting more time lapses, and we'll do some more. I guess they're kind of they're not quite one day builds, but they're slightly more than show and tells, and you'll get to see what I do on a random Sunday.

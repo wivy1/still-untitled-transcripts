@@ -89,7 +89,7 @@ Really? What?
 Oh, yeah. No, no,
 
 [00:01:41] Will:  
-no. Unsubscribe.
+No. Unsubscribe.
 
 [00:01:42] Adam:  
 Really, they said it's important to put your mask on before your children, and if you have more than one child, choose your favorite.
@@ -260,7 +260,7 @@ Wow, really?
 Yeah,
 
 [00:06:16] Norm:  
-and people are in their own groups, and so everyone has their own little stories, and we're getting glimpses of each of them every time we're in a different room, a different part of the shop. It's like we're popping into, you know, a Harry Potter movie.
+And people are in their own groups, and so everyone has their own little stories, and we're getting glimpses of each of them every time we're in a different room, a different part of the shop. It's like we're popping into, you know, a Harry Potter movie.
 
 [00:06:28] Will:  
 Do they have like a family? One of the things I loved when we talked to David Chang years ago is I learned about the family dinner at restaurants where they sit down at the end of service and they talk about what went right and what did. I wonder do they have a family dinner kind of equivalent there?
@@ -431,10 +431,10 @@ More akin to like very bad things.
 It it was there's a very very much a very bad things it's I think it's less dark than very bad things it's more cartoony
 
 [00:10:18] Norm:  
-and she was also in a very similar movie called The Babysitter yeah where she - although she's one of the murderers but also very tongue in cheek horror comedy
+And she was also in a very similar movie called The Babysitter yeah where she - although she's one of the murderers but also very tongue in cheek horror comedy
 
 [00:10:26] Adam:  
-so I'll say that while I found the film entertaining it has a late third act turn in which somebody who's been unassailably good up till that moment turns immediately bad on a dime
+So I'll say that while I found the film entertaining it has a late third act turn in which somebody who's been unassailably good up till that moment turns immediately bad on a dime
 
 [00:10:41] Norm:  
 And you didn't like that
@@ -449,13 +449,13 @@ I know it's been a while since I saw the movie
 Here comes the spoiler her fiance turns on her she's in here he says when he realizes he's about to lose her
 
 [00:10:57] Will:  
-oh yeah
+Oh yeah
 
 [00:10:57] Adam:  
-he didn't tell her that his family has a deal with the devil and he knows now that that will make her go away and when she does he will die
+He didn't tell her that his family has a deal with the devil and he knows now that that will make her go away and when she does he will die
 
 [00:11:04] Will:  
-yeah
+Yeah
 
 [00:11:06] Adam:  
 And I, it just he didn't he like he was not set up in any way to be selfish or venal.
@@ -548,13 +548,13 @@ Always good.
 Andie MacDowell, yeah,
 
 [00:12:19] Norm:  
-as the mom.
+As the mom.
 
 [00:12:19] Will:  
 Yeah, the mom,
 
 [00:12:21] Adam:  
-the mom. Anyway, I enjoyed the movie. I found it light and fun. It didn't earn its turn. Yeah, it didn't earn that third act turn, which upset me.
+The mom. Anyway, I enjoyed the movie. I found it light and fun. It didn't earn its turn. Yeah, it didn't earn that third act turn, which upset me.
 
 [00:12:27] Norm:  
 And if you like horror comedy, what we just spoiled does not ruin the enjoyment of the horror comedy elements of that movie.
@@ -890,7 +890,7 @@ And it's all about having the right parts.
 Yes,
 
 [00:19:28] Adam:  
-and lining them up. So, but there is always something you don't expect. Like you'll turn off the water, and you think it's only going to be for 10 minutes. But as you are trying to undo the spigot that you are about to replace on the system, the nipple holding it on cracks, and all of a sudden you have to pull out the welder and weld the thing to that, and then spray some Kroil on there and let it soak for an hour, and then you can hit it with a mallet and slowly you start to like I've been there with all of that stuff, and that's what you pay an expert for. They can see those mistakes before you cause them, and they also go to the hardware store once, whereas every home plumber goes to the hardware store like seven times for any repair, no matter how small.
+And lining them up. So, but there is always something you don't expect. Like you'll turn off the water, and you think it's only going to be for 10 minutes. But as you are trying to undo the spigot that you are about to replace on the system, the nipple holding it on cracks, and all of a sudden you have to pull out the welder and weld the thing to that, and then spray some Kroil on there and let it soak for an hour, and then you can hit it with a mallet and slowly you start to like I've been there with all of that stuff, and that's what you pay an expert for. They can see those mistakes before you cause them, and they also go to the hardware store once, whereas every home plumber goes to the hardware store like seven times for any repair, no matter how small.
 
 [00:20:09] Will:  
 Well, so my all-time worst - I've made a bad mistake plumbing error was the night before Thanksgiving. We had, I think, 20 people coming that year, so we had a table set up in the backyard for a bazillion people, and we, an unnamed person in our family, ran a bunch of potato peels down the garbage disposal, and the potato.
@@ -1058,7 +1058,7 @@ And I think we went through 40 to pick up all the water.
 And running into the like, I'm shoving rags to keep it from running down the hole into the clothing. And they're banging on the door, and we're like, " We're sorry." Oh, that was
 
 [00:24:42] Will:  
-that's a bad day.
+That's a bad day.
 
 [00:24:43] Adam:  
 I still have a picture of me and my ex brother in law standing with like rags on our heads and shirtless in this terrible aftermath.
@@ -1187,7 +1187,7 @@ That was the coolest thing.
 I know. I know that was awesome.
 
 [00:27:17] Norm:  
-in there in the cabinet. There's a shot of it in the video. Like they have to remake the paper, right? And the guy's like, " We have specifically 65 sheets of the Reynolds pamphlet,
+In there in the cabinet. There's a shot of it in the video. Like they have to remake the paper, right? And the guy's like, " We have specifically 65 sheets of the Reynolds pamphlet,
 
 [00:27:26] Adam:  
 And they chose all these specific pieces of paper. Like the when she burns the letter,

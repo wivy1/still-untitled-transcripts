@@ -122,7 +122,7 @@ Yeah, totally. With all that humidity.
 Yeah,
 
 [00:02:27] Norm:  
-and of course you were there for BookCon, and the one thing I want to ask you about because I saw this on Twitter was that your mom was there.
+And of course you were there for BookCon, and the one thing I want to ask you about because I saw this on Twitter was that your mom was there.
 
 [00:02:33] Adam:  
 My mom was there.
@@ -203,7 +203,7 @@ Yes.
 And book con was great. After book con, we repaired to a hotel bar in Midtown, where I met up with my friend Derek Delgaudio, the magician who does in and of itself. Who did in and of itself, and Molly Jong Fast. Actually, she's an internet friend. I hadn't met her in real life, but we've been rage tweeting alongside each other, and so we'll send each other things that we've written or talked about. And so she came out and had a lovely dinner with Derek and my mom. It was a fine and weird, delightful triumvirate. Oh,
 
 [00:04:52] Will:  
-and then Derek, you had Derek and your mom at dinner together.
+And then Derek, you had Derek and your mom at dinner together.
 
 [00:04:55] Adam:  
 Derek and my mom are like new best friends. They were like texting each other on the way home.
@@ -224,7 +224,7 @@ My mom.
 No, no. I like
 
 [00:05:04] Adam:  
-my mom is a so my mom is throw her into the deep end of any social pool, and she will have everyone in the room's life story within five minutes.
+My mom is a so my mom is throw her into the deep end of any social pool, and she will have everyone in the room's life story within five minutes.
 
 [00:05:10] Will:  
 I mean, that's it. Your mom is a wonderful conversationalist, Gina. Talked to her, my wife Gina talked to her at a party one time, and she's like, " Adam's mom is awesome." I was like, " Oh, what did you guys talk about?" She's like, " I don't really remember, but it was kind of intense."
@@ -308,7 +308,7 @@ How did I tell you?
 I forgot that
 
 [00:07:27] Adam:  
-we didn't find out until Thing One was getting lectured one day. He was getting lectured about not being responsible, and we really, really, really worked hard to never compare them to each other. But in this case, he was being so recalcitrant about getting this thing that we were like, you know, your brother can do it.
+We didn't find out until Thing One was getting lectured one day. He was getting lectured about not being responsible, and we really, really, really worked hard to never compare them to each other. But in this case, he was being so recalcitrant about getting this thing that we were like, you know, your brother can do it.
 
 [00:07:45] Will:  
 Oh shit.
@@ -1295,7 +1295,7 @@ I really appreciate that, even if it's rough around the edges. I am glad we're g
 Like the title card at the beginning, where they list all the studios that worked on it, is like Avengers scale. It's like 30 studios chucked in here. It tells a really personal story set in a really bad big, you know the. I mean, I am not gonna. This isn't a spoiler because it happens in the first three minutes, but like the upshot is, the sun is going to explode, and they have to figure out how to solve the problem, and the solution is simultaneously ludicrous and. Very three body,
 
 [00:31:39] Norm:  
-wandering, wandering Earth.
+Wandering, wandering Earth.
 
 [00:31:40] Will:  
 Yeah, Wandering Earth is not a figurative statement. It is a literal, trans literal description of what happens in the thing. Wow. It's uh, yeah, it's messy, but it's neat. I enjoyed it. I would if you like science if you have an affinity for especially kind of maybe questionable science fiction, I would say go for it.

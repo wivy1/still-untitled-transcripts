@@ -203,7 +203,7 @@ I was surprised that you knew it.
 No, that's what I mean. Yeah, yeah. That was my. I grew up watching Monty Python with my parents and Julia Child, and
 
 [00:04:33] Norm:  
-a lot of good radio shows on there too.
+A lot of good radio shows on there too.
 
 [00:04:35] Sam Farrell:  
 We have a radio station. In fact, we have a classical radio station and a news station, and we now serve most of New England with, in some way or other, either in partnerships or directly.
@@ -287,7 +287,7 @@ and every object has those stories, right? Like when we hear about all the time 
 I mean, that's a great. That happens a lot. That's a great story. This guy, it was his dad's, and his dad had collected these pieces as he had been a, I guess, a model maker, and so on and so forth. And he brought them with him. And my decision, which was one of the hardest decisions, you have all these pieces of the Death Star that had some of which probably had been featured in the film,
 
 [00:08:50] Norm:  
-yeah,
+Yeah,
 
 [00:08:50] Sam Farrell:  
 And were worth a lot of money. And I said, but everybody's seen Star Wars. Everybody knows it so well. The Ark is everybody's seen that too. But they haven't it's not something you think of immediately when you think of star when you think of movies and so on. So it seemed to me like it was the best. The best thing to pull out of this, and it ended up being worth, I believe, I think, $80,000.
@@ -542,7 +542,7 @@ That's a thread, isn't it? I mean, so there are all these threads. There's, you 
 But like, as you know, if it's typically of a certain age group who inherited from their parents, like 20 years from now, is it still going to be the swords and the cabinets and the chests, or is it going to be
 
 [00:26:51] Will:  
-the Star Wars action series?
+The Star Wars action series?
 
 [00:26:51] Norm:  
 Right.
@@ -554,7 +554,7 @@ Yes, people are changing, and one of the sad things I think is sad, and I don't 
 Yeah,
 
 [00:27:27] Sam Farrell:  
-but it's that sort of thing, or what we call brown furniture, is no longer you know sought after because kids, a lot of people into their late 20s and 30s are living with their parents. They don't have spare space to put furniture or even collect stuff. So there's a big shift in that. But that being said, people like interesting looking things. People like beauty. People like things that relate to their childhood and relate to the history and the culture. And there'll always be stuff that people want. The values may go up and down, but everything will always remain collectible.
+But it's that sort of thing, or what we call brown furniture, is no longer you know sought after because kids, a lot of people into their late 20s and 30s are living with their parents. They don't have spare space to put furniture or even collect stuff. So there's a big shift in that. But that being said, people like interesting looking things. People like beauty. People like things that relate to their childhood and relate to the history and the culture. And there'll always be stuff that people want. The values may go up and down, but everything will always remain collectible.
 
 [00:28:07] Adam:  
 So how many weeks a year are you guys in production, pre-production, and production?
@@ -782,7 +782,7 @@ But this guy Perenyi had started out faking Dutch masters, and then he moved int
 Wow,
 
 [00:40:16] Norm:  
-they're running out of old masters.
+They're running out of old masters.
 
 [00:40:19] Adam:  
 Well, there's a museum in Texas devoted specifically to fakes of a couple of forgers. Yeah, and there's one whose goal was never to steal money; he would donate. The sketches he would do that looked like Chagall's and other other artists of the time.
@@ -851,7 +851,7 @@ Sold them on the experience,
 Which is why one of the criteria that we value perhaps most value in our appraisers is integrity. And it's a great business, and there's some fabulous stuff, and you learn a lot about culture and so on and so forth. But there's also not maybe an un a disproportionate number of people are out there who might want to make more money than they were properly allowed out of whatever it is they're selling
 
 [00:42:48] Adam:  
-within the ethos of the system itself.
+Within the ethos of the system itself.
 
 [00:42:49] Will:  
 The thing my mom says is you always have to be aware of a junk shop owner wearing a tie or an antique store. In the south, junk shops, antique stores, call same thing. Yeah, just the level of quality of goods inside. And she said if he's wearing a tie, you have to be really careful. That's always a worry. That's always a.

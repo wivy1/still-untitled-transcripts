@@ -263,7 +263,7 @@ Well known.
 I love that. Rian Johnson opened up that world, right? He opened up the Force to people who weren't Skywalkers and who weren't Palpatines. And you know he left you. The last shot of that movie is of a little kid who is presumably a slave on a bad planet, using the force to call up a broom, and that to me says, "Hey, look, the force is back out there. We're gonna we're gonna see some Jedis, and we're gonna see some people who aren't children of Anakin Skywalker,
 
 [00:04:33] Norm:  
-right? Right?
+Right? Right?
 
 [00:04:33] Will:  
 And you know that's not what this movie is, which is fine. I'm not. I'm not like. I'm not. I'm not gonna go out and make a bunch of angry YouTube videos about how J.J. Abrams has ruined Star Wars.
@@ -320,7 +320,7 @@ It's the coda, yeah.
 it's the reveals, and because the last film, Last Jedi, did not satisfy for some people in terms of the revelations. Going into this, I think there was an expectation that J.J. Abrams coming in and doing the writing with Chris Terrio would address some of that, and so I couldn't enjoy the film. I feel like in the first viewing as much as I would have wanted to because I was also just waiting for shoes to drop,
 
 [00:06:52] Adam:  
-right?
+Right?
 
 [00:06:52] Norm:  
 Reveal, reveal, impact, and then also the other thing is I was thinking back a lot to honestly End Game, which came out this year.
@@ -482,7 +482,7 @@ Every frame is like a painting.
 Yeah. In every
 
 [00:11:10] Adam:  
-that's a good name for a podcast.
+That's a good name for a podcast.
 
 [00:11:12] Will:  
 Somebody's making a podcast about that. In each of the two predecessors to this film, Force Awakens and Rise and Last Jedi, like I missed the spectacle. You know, the Return of the Jedi spectacle, the big space battle, the attack of the sorry, the Revenge of the Sith spectacle of the that that cold open in Revenge of the Sith. This is my favorite Star Wars space battle.
@@ -692,7 +692,7 @@ I want to come to see Baby Yoda.
 We Really, really, really would like to find out about his use of the force. We're going to build an egg pod. We're going to take care of all this. Please, if you worked on the Baby Yoda team,
 
 [00:16:05] Norm:  
-reach out.
+Reach out.
 
 [00:16:06] Adam:  
 Reach out. You know someone who knows how to get a hold of us.
@@ -767,7 +767,7 @@ That was a really funny smash cut, though. It was like, oh, you're not going to 
 Oh yeah,
 
 [00:17:37] Norm:  
-he's plugged in, and yeah.
+He's plugged in, and yeah.
 
 [00:17:39] Will:  
 I mean the big look if we want to get to the thing that is the unearned thing that made me like I was with the movie right up until about the last 10 minutes, and then we got to the bit where the Emperor - Rey does the business with the Force and the lightsabers, and I'm like, fuck yeah, kill the Emperor with his own. Bad force juice, and then she dies,

@@ -332,7 +332,7 @@ So if you see their faces unblurred, so in this one, I actually sent some of the
 So years ago there was an article. I can't remember where what publication it was in, but it was by someone whose job was to get appearance releases for cops for the show, right? And they said specifically never hard. It was really not a hard part of their job because everyone looked at it as a silver lining in a shit deal -
 
 [00:10:07] Norm:  
-situation, right, right, right.
+Situation, right, right, right.
 
 [00:10:08] Adam:  
 So it was like, oh well, at least I'll get on television, and maybe maybe something good will happen from that.
@@ -617,7 +617,7 @@ And it's like, for what? Like, what is your goal? If that's like really what you
 I'm currently doing all three of those things, but yes,
 
 [00:20:04] Mark Rober:  
-but I'm like, no, like unless it's like a hell yes, it's like a no for me, and I really just you know because I have a family and stuff.
+But I'm like, no, like unless it's like a hell yes, it's like a no for me, and I really just you know because I have a family and stuff.
 
 [00:20:12] Adam:  
 Yeah, well, that's so. The four years since I've been doing MythBusters has been a very slow accretion of our core team here, which has grown very slowly.
@@ -857,13 +857,13 @@ Very difficult
 To have something that can drive weighing 150 pounds and then drive weighing. 100 pounds less than that,
 
 [00:26:18] Mark Rober:  
-less than that, and the precision you need, and like loading it, like how do you load it? That's a huge problem in and of itself.
+Less than that, and the precision you need, and like loading it, like how do you load it? That's a huge problem in and of itself.
 
 [00:26:24] Adam:  
 Numberphile, Matt Parker was here, and he'll be back again in January. But he was talking about flipping a coin 10,000 times, which he did to his family's great consternation one week. But we were talking about building a machine that could flip a coin 100,000 times, and I spent several days diagramming it out, only to conclude this is a gigantic problem. This is really hard to solve. Something that could flip a coin and then read its value and then recirculate and flip that coin again. Just that, is a -
 
 [00:26:53] Mark Rober:  
-yeah, yeah, that's interesting. You'd almost want to do it. Like, is it cheating to have it like colored so like optically you could see? Hey, that's red or blue.
+Yeah, yeah, that's interesting. You'd almost want to do it. Like, is it cheating to have it like colored so like optically you could see? Hey, that's red or blue.
 
 [00:27:00] Adam:  
 That's not at all. But that's a great idea.
@@ -998,10 +998,10 @@ Conversational trees that grow out of just the admission.
 Yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I feel like they're obligated to ask me a follow up question if I say like oh I make YouTube videos, so I was like oh I just do like some science stuff and that was it, and then a couple of people came up and had seen me on the flight, are like hey, could I have a picture, and then after that he's like, uh, oh, hold up what do you do
 
 [00:31:06] Norm:  
-science communication
+Science communication
 
 [00:31:07] Mark Rober:  
-science communication baby
+Science communication baby
 
 [00:31:09] Adam:  
 I early in MythBusters I was asked to be Captain Nemo for the Coney Island Mermaid Parade, which is how they opened the beach at Far Rockaway every year in New York City, and Patti D'Arbanville of Sweet Lady D'Arbanville fame, Cat Stevens' song, and she was on what was the Denis Leary Firefighting Show. It's not burn me. It's rescue me. Rescue me. Rescue me. Anyway Patti D'Arbanville sitting in this rickshaw with me, being dragged through New York as part of the Mermaid Parade, and when people keep coming up to me at a certain point, and this was like that third season of MythBusters, she was like, "What the hell is that show again? You're on."
@@ -1400,7 +1400,7 @@ Right.
 So at one point, he gave out his phone number, and so my friend wrote it down. And a week later, the guy sat at like a Starbucks, and he tweets about being at Starbucks. And I'm like working on my screenplay. And my friend was like, " Fuck that guy." So he called that Starbucks,
 
 [00:42:45] Norm:  
-yeah.
+Yeah.
 
 [00:42:45] Adam:  
 And he was like, " Hey, is so and so there? I'm looking for a friend of mine. He's on the laptop. He's probably wearing this baseball cap." And they went and got him, and he came over to the phone. He was like, " Hello." And my friend went, " Is this so and so?" He's yeah. You're a douchebag. And hung up on me. So that's more extreme than I think we should get. But what if you could beam their own conversation back to them later?

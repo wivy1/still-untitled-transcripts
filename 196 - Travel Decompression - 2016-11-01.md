@@ -752,7 +752,7 @@ Yeah, I’ve been.
 You totally do
 
 [00:25:42] Joey Fameli:  
-right. Yeah, I've been putting together a list of everything I need to go see and do.
+Right. Yeah, I've been putting together a list of everything I need to go see and do.
 
 [00:25:45] Adam:  
 Oh, right, you are leaving in a wow

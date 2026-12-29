@@ -494,7 +494,7 @@ Tim Blake Nelson, Jeremy Irons, that wonderful actress that plays Lady Trieu,
 Oh Hong Chau,
 
 [00:10:00] Adam:  
-so wonderful and wow! This episode I enjoyed the spit out of this series. I think it's one of my favorite series I've seen from both a technical storytelling perspective. Like I loved all the characters. I loved how the world was built. I loved how much they didn't hold your hand because knowing early what knowing having read the Watchmen, so much is filled in for you. And if you haven't read the Watchmen, they don't fill a ton in, or there's some gaps. I felt like, or I wondered. Anyway, sorry, I'm getting ahead of myself. I love the spit out of it, and also I think as social commentary. A really, really powerful show.
+So wonderful and wow! This episode I enjoyed the spit out of this series. I think it's one of my favorite series I've seen from both a technical storytelling perspective. Like I loved all the characters. I loved how the world was built. I loved how much they didn't hold your hand because knowing early what knowing having read the Watchmen, so much is filled in for you. And if you haven't read the Watchmen, they don't fill a ton in, or there's some gaps. I felt like, or I wondered. Anyway, sorry, I'm getting ahead of myself. I love the spit out of it, and also I think as social commentary. A really, really powerful show.
 
 [00:10:50] Will:  
 It's one of the, it's not just one of the best series of TV I've watched in ever that I remember. Really, it is impactful in a way that a lot of this kind of TV isn't. Like you hear a superhero TV show, and you're like, oh well, I mean, there's there, like there's a bunch of superhero TV shows out there, but they're all pretty light. Or in the Netflix Marvel stuff, they were hyper violent, or they were there, the hook wasn't we're going to really make you think about a lot of things that aren't people in masks punching each other. Yeah, and that's I spent more time like this Damon Lindelof has been living in my head for the last nine weeks.
@@ -860,7 +860,7 @@ Oh, completely. No, no, no. It's amazing, and the slow reveal of his bizarro enc
 Thousands or tens of thousands of them to
 
 [00:24:24] Adam:  
-spell out that message to just an incredible and such a comic book plot, right?
+Spell out that message to just an incredible and such a comic book plot, right?
 
 [00:24:25] Will:  
 Yeah. The kind of comic book plot is like, well, I could draw anything I want, but like the thing, the most revealing part of that to me is that Doctor Manhattan thought he was doing him a favor by sending him there.
@@ -920,7 +920,7 @@ I don't
 Philosophical question.
 
 [00:25:55] Norm:  
-no, and from his perspective,
+No, and from his perspective,
 
 [00:25:57] Adam:  
 I'm not sure I agree. And I would point out that I think actually the one bit of free will Doctor Manhattan does, I think this entire series is predicated on Doctor Manhattan's first meeting with Angela Abar, and his understanding that in meeting her six months after they fall in love, she's going to say, " What are you risking?" and then he is literally going to risk everything. And that I think that the central message of the film is this beautiful description of love as leaving a part of yourself in the people that you. This actually choking me up as I say it. Him leaving the egg for her is both a leaving of his powers with the person most equipped to see the world for what it is and to actually do something good with those powers.
@@ -974,7 +974,7 @@ That like the turn on. Hey, there's squids that Adrian Veidt. Hey, there's squid
 Right,
 
 [00:27:45] Will:  
-and then switching to hey, we're going to weaponize the squids. Very good.
+And then switching to hey, we're going to weaponize the squids. Very good.
 
 [00:27:50] Norm:  
 And going back to her performance, the kind of the fit that she throws when they teleport every his her father away when they send Veidt to Karnak along with Looking Glass and Laurie. She is so. Angry because he's not there to witness her brilliance.
@@ -1019,7 +1019,7 @@ Yeah.
 From the
 
 [00:29:39] Norm:  
-we don't know when that is, but that's the return. That's his return five years ago, whenever it was.
+We don't know when that is, but that's the return. That's his return five years ago, whenever it was.
 
 [00:29:44] Will:  
 Doctor Manhattan?
@@ -1142,10 +1142,10 @@ Totally great. And I love that Will, I love that I believe that Will was on top 
 Will Reeves, yeah,
 
 [00:32:45] Adam:  
-that he and Doctor Manhattan always knew that the egg would be left there for Angela, and that she was the one, and that's what William is saying to Angela for all that
+That he and Doctor Manhattan always knew that the egg would be left there for Angela, and that she was the one, and that's what William is saying to Angela for all that
 
 [00:32:55] Will:  
-he could do, he didn't do enough. Yeah, yeah. I mean, so that's like that's why I asked, does plot matter in a story with Doctor Manhattan? Because You know the deus ex machina of the story is that Doctor Manhattan in Cal disguise before he lost his memory went to her grandfather and said, " Hey, you got to go do this in like 10 years," and gave him the whole rundown and told him exactly what to do and how to do it, and at that point you don't have. I mean I don't think plot matters in a story with an omnipotent omniscient being. Although the making him giving amnesia kind of gives you the out on that.
+He could do, he didn't do enough. Yeah, yeah. I mean, so that's like that's why I asked, does plot matter in a story with Doctor Manhattan? Because You know the deus ex machina of the story is that Doctor Manhattan in Cal disguise before he lost his memory went to her grandfather and said, " Hey, you got to go do this in like 10 years," and gave him the whole rundown and told him exactly what to do and how to do it, and at that point you don't have. I mean I don't think plot matters in a story with an omnipotent omniscient being. Although the making him giving amnesia kind of gives you the out on that.
 
 [00:33:36] Adam:  
 The tachyon field.
@@ -1163,7 +1163,7 @@ And therefore, the movie and the ending is is that's why I think he's gone. That
 Right, his greatest respect to Angela, to their love and romance, is to die, is to have an end to it,
 
 [00:34:03] Norm:  
-is to experience it.
+Is to experience it.
 
 [00:34:05] Adam:  
 Right, I feel like.
@@ -1292,16 +1292,16 @@ Even the kids, even Angela's kids.
 Oh God, the look that the older son gives at the end, right? Just all
 
 [00:38:36] Adam:  
-the look he gives as he realizes his mom is Sister Night,
+The look he gives as he realizes his mom is Sister Night,
 
 [00:38:40] Will:  
-and his dad was Doctor Manhattan. I don't know if he gets that yet, but yeah.
+And his dad was Doctor Manhattan. I don't know if he gets that yet, but yeah.
 
 [00:38:44] Adam:  
 So that kid.
 
 [00:38:45] Norm:  
-mystery there that they left lingering.
+Mystery there that they left lingering.
 
 [00:38:47] Adam:  
 Every now and then, I see a kid acting on screen, and I think, Oh my God, you guys all knew that you wrote this, hoping that a kid could carry this idea.
@@ -1337,7 +1337,7 @@ Zeddemore.
 I mean, the other thing, like the question of whether the costumed Avengers are good and bad, and watching Angela's path through that, as beginning with I'm not thinking about this at all, and ending with the thing that created the costumed the masked cops, which is the beginning of the it's why this whole thing starts, is the thing that that ends Doctor Manhattan is a fascinating turn to me, right? Because the White Night he he's unmasked because of the White Night because he instinctively reaches out he protects his family when they're attacked right because she's a cop
 
 [00:40:10] Adam:  
-right.
+Right.
 
 [00:40:10] Will:  
 And then, like that's the thing that ends Doctor Manhattan.
@@ -1376,7 +1376,7 @@ And Cal, a wonderful actor and a wonderful performance. And when he. Also, full 
 Yeah,
 
 [00:41:19] Adam:  
-and full marks to the show for showing us some real male nudity, which is rare on television.
+And full marks to the show for showing us some real male nudity, which is rare on television.
 
 [00:41:27] Will:  
 You can't make Watchmen without blue dong. That's why I think Doctor Manhattan has to be alive.
@@ -1466,7 +1466,7 @@ Wounds need air to heal.
 It wounds the
 
 [00:43:50] Norm:  
-it wound wounds need air to heal.
+It wound wounds need air to heal.
 
 [00:43:53] Adam:  
 Wounds need air. It's a beautiful line.
@@ -1475,7 +1475,7 @@ Wounds need air. It's a beautiful line.
 You know, you had said earlier that you thought Jean Smart got kind of sidelined on the last episode,
 
 [00:44:02] Adam:  
-and I didn't think so.
+And I didn't think so.
 
 [00:44:04] Will:  
 Oh, Norm Norm said that Norm did. I think that the line that she gets when the senator has the Doctor Manhattan pants on and is getting ready to go into what ends up being the mulching chamber
@@ -1487,7 +1487,7 @@ Sting's underwear from.
 It's kind of yeah. She's like those panties. You look really stupid in those panties. And it's just such a delightful burn on this shittiest character in the whole thing. I mean,
 
 [00:44:25] Adam:  
-and it's also he's wearing Doctor Manhattan's original shorts.
+And it's also he's wearing Doctor Manhattan's original shorts.
 
 [00:44:29] Will:  
 Yeah, that's what I'm saying.

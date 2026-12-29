@@ -89,7 +89,7 @@ I think Scott Glenn plays Carpenter, but I could be wrong.
 I can't remember. The problem with that movie is a lot of those guys look alike because they're all like middle aged white guys
 
 [00:02:28] Norm:  
-with buzz cuts.
+With buzz cuts.
 
 [00:02:29] Adam:  
 Well, they set the archetype. also, also, it's a murderer's row of great actors like Lance Henriksen is in there, like buried. You forget all these amazing people.
@@ -380,7 +380,7 @@ Yeah.
 But people, they see it on the street and immediately pull out their phones, like " Holy cow!" Like just watching it. But the best is children seeing it. Like it's not like children have a great scope of all the things that are going on in the world, but they see this thing on the street and like they can tell something really remarkable is happening in front of them, and their brains kind of like. It's a smile of
 
 [00:10:48] Will:  
-it's the thing. It's the look on kids' faces they got when they get went to Maker Faire. Like you're walking around Maker Faire and a kid sees R2-D2 rolling up toward them,
+It's the thing. It's the look on kids' faces they got when they get went to Maker Faire. Like you're walking around Maker Faire and a kid sees R2-D2 rolling up toward them,
 
 [00:10:54] Adam:  
 Right. Right.
@@ -530,7 +530,7 @@ Oh,
 They're collecting a ton of data about what you watch, what you play, what things you use your TV for, and I think even I. I mean, we still have an Apple TV plugged in,
 
 [00:16:07] Adam:  
-right? Right.
+Right? Right.
 
 [00:16:08] Will:  
 Like, and that's the thing we use because I kind of trust Apple with privacy stuff.
@@ -554,7 +554,7 @@ And Criterion had to spin up their own service because previously they were part
 It's been spectacularly successful for them, and
 
 [00:16:49] Will:  
-oh, good,
+Oh, good,
 
 [00:16:49] Adam:  
 Yeah, it has. It's been really, really stunning. And seriously, if you're wondering whether you should sign up for Criterion, you do. It's a stunning film education in a channel with beautiful prints. Really like it's just great. It's like I'm just cracking the surface of it now.
@@ -665,7 +665,7 @@ I cannot.
 a parasite. I've been dying to talk about this film because so Ben Acker, friend of the channel and good friend of mine, half of Acker and Blacker, the writers of Thrilling Adventure Hour, among many other things,
 
 [00:19:31] Will:  
-delightful human being.
+Delightful human being.
 
 [00:19:32] Adam:  
 One of the things I love, we all know how fun it is to talk to screenwriters about film, right? To hear what someone who is immersed in the mechanics of it thinks about various things. And one of the things I love about Ben and the way he talks about it is, it's always about character for him. Character, character, character. He doesn't give a shit about plots if it's not about the characters and what was actually happening because of the characters. And
@@ -692,7 +692,7 @@ But wait, wait, wait! Just before we even get to spoilers, even talking generall
 Yeah,
 
 [00:20:47] Adam:  
-because the less you know, the more thrilling the film is to be sure. And I can't wait to watch it a second time because I am sure it's a wholly different experience.
+Because the less you know, the more thrilling the film is to be sure. And I can't wait to watch it a second time because I am sure it's a wholly different experience.
 
 [00:20:54] Norm:  
 And it's in theaters in the states because of the Oscar campaign.
@@ -725,10 +725,10 @@ Snowpiercer.
 And Snowpiercer. and he plays with all of your expectations all the time you meet a new character and you think oh I think they're kind of like this and then you find out oh no they're totally the opposite of that actually they're also like that
 
 [00:21:53] Norm:  
-there are two families in the film let's talk about the main protagonist family the
+There are two families in the film let's talk about the main protagonist family the
 
 [00:22:01] Adam:  
-the main protagonist family is a husband and a wife and their son and their adult son and adult daughter, who are
+The main protagonist family is a husband and a wife and their son and their adult son and adult daughter, who are
 
 [00:22:06] Norm:  
 Yes.
@@ -743,7 +743,7 @@ Mm hmm.
 And the daughter is not
 
 [00:22:11] Norm:  
-yeah.
+Yeah.
 
 [00:22:12] Will:  
 It's unclear.
@@ -773,10 +773,10 @@ I submit that they might not be, and that the film.
 I see that point, but I think that the bond that they have,
 
 [00:22:39] Adam:  
-yeah,
+Yeah,
 
 [00:22:39] Norm:  
-and the maybe the cultural need for like the you know the father, the parental children relationship.
+And the maybe the cultural need for like the you know the father, the parental children relationship.
 
 [00:22:46] Adam:  
 Yeah.
@@ -797,10 +797,10 @@ And the other family is a very wealthy family.
 Yeah, so the Kim family is the poor family, and then the wealthy family is the Park family, and
 
 [00:23:10] Adam:  
-the Park family lives in this amazing architectural masterpiece of a house,
+The Park family lives in this amazing architectural masterpiece of a house,
 
 [00:23:14] Norm:  
-which was a completely constructed set.
+Which was a completely constructed set.
 
 [00:23:16] Adam:  
 What really? A completely constructed outdoor set.
@@ -932,16 +932,16 @@ The film has a momentum in the first
 The son.
 
 [00:26:37] Norm:  
-third. Yeah, the son. Yeah, yeah.
+Third. Yeah, the son. Yeah, yeah.
 
 [00:26:40] Will:  
 The Park son or
 
 [00:26:41] Norm:  
-the Kim son. The yeah,
+The Kim son. The yeah,
 
 [00:26:43] Adam:  
-no, the Park son.
+No, the Park son.
 
 [00:26:44] Norm:  
 No, not Park is the rich family, so the Kim.
@@ -989,13 +989,13 @@ But and the tension builds up to a point where. It like I am going to describe a
 Well, they're bringing the venue that they're in down to their level,
 
 [00:27:42] Norm:  
-and that is so stressful to watch.
+And that is so stressful to watch.
 
 [00:27:45] Adam:  
 Just a simple scene of a family eating dinner. You are like on the couch in contortions with tension. I was
 
 [00:27:52] Norm:  
-even before the moment happens where they telegraph that something's supposed to
+Even before the moment happens where they telegraph that something's supposed to
 
 [00:27:55] Adam:  
 And that scene lasts like 10 times longer than I could take.
@@ -1088,10 +1088,10 @@ There's that's. So I'm still unpacking that the way in which he leeches on to.
 He's told that there's already a plot, which is that his friend, who's a successful, handsome university student who's about to go abroad for a year, wants to eventually ask this 16 year old girl out, but he's Giving the job of tutoring her to his friend, who he trusts,
 
 [00:30:42] Will:  
-and he the friend also sets the stage with the family, which is the mother's in charge, but maybe not the brightest. Or
+And he the friend also sets the stage with the family, which is the mother's in charge, but maybe not the brightest. Or
 
 [00:30:50] Adam:  
-yeah, he said she's
+Yeah, he said she's
 
 [00:30:51] Will:  
 Simple. I think is what he says.
@@ -1100,7 +1100,7 @@ Simple. I think is what he says.
 Yeah,
 
 [00:30:52] Will:  
-is what the translation is at least.
+Is what the translation is at least.
 
 [00:30:54] Norm:  
 But the whole time, this Kim family is hustling. The folding of the pizza boxes is this whole thing. They're taking these jobs.
@@ -1109,7 +1109,7 @@ But the whole time, this Kim family is hustling. The folding of the pizza boxes 
 The Kim family lives in this dingy apartment that is literally below street level,
 
 [00:31:06] Norm:  
-where they're you know they're stealing Wi-Fi.
+Where they're you know they're stealing Wi-Fi.
 
 [00:31:10] Will:  
 There's a moment in the beginning when he says the street fumigator guys coming around, and they're like, " Hey, the fumigator guys coming. Should we shut the windows?" And the father says, " No, we'll get free fumigation if we leave the windows open." And they're folding pizza boxes and coughing and holding their breath, and it is it's horrifying.
@@ -1151,7 +1151,7 @@ Right?
 Right. I'm thinking, oh, this is gonna this is like a heist that's gonna wrap around itself, and some stuff's gonna happen, and it's gonna be a lovable romp through
 
 [00:32:38] Norm:  
-right? They're gonna somehow weasel away in and replace the family.
+Right? They're gonna somehow weasel away in and replace the family.
 
 [00:32:42] Adam:  
 Yeah, and so that goes on for a little while, and then they manage to get rid of the sister. Manages to get no, they get rid of the chauffeur.
@@ -1160,10 +1160,10 @@ Yeah, and so that goes on for a little while, and then they manage to get rid of
 Chauffeur first, yeah,
 
 [00:32:53] Adam:  
-and the sister manages to pull a little scam to have the suspicion thrown on the chauffeur, so that they can install the Kim's dad as the new chauffeur. Now there's three of the four family members working for the Parks family. When they then reveal that the most difficult to replace will be the housekeeper,
+And the sister manages to pull a little scam to have the suspicion thrown on the chauffeur, so that they can install the Kim's dad as the new chauffeur. Now there's three of the four family members working for the Parks family. When they then reveal that the most difficult to replace will be the housekeeper,
 
 [00:33:10] Norm:  
-right?
+Right?
 
 [00:33:10] Will:  
 Who came with the house?
@@ -1175,7 +1175,7 @@ Who came with the house? The house is built in the film. The house is built by a
 Yes,
 
 [00:33:23] Adam:  
-and the Kim family is talking about her as, Oh man, she's there before them. She's in.
+And the Kim family is talking about her as, Oh man, she's there before them. She's in.
 
 [00:33:27] Will:  
 They love her.
@@ -1187,7 +1187,7 @@ That's her house.
 Yeah,
 
 [00:33:28] Adam:  
-she is. She seems really. She seems a little flaky, but she's tenacious. Like they recognize she's a foe, and I remember thinking she's a foe. Wait a minute, what? She seemed just like a goofy.
+She is. She seems really. She seems a little flaky, but she's tenacious. Like they recognize she's a foe, and I remember thinking she's a foe. Wait a minute, what? She seemed just like a goofy.
 
 [00:33:40] Will:  
 Yeah, and just to be clear, there's nothing evil that happens in this film, really, up until the point that the daughter gets the chauffeur sacked.
@@ -1220,7 +1220,7 @@ So they get the housekeeper sacked.
 Yeah. They get the housekeeper sacked,
 
 [00:34:03] Norm:  
-and that's when it reaches the apex of their success.
+And that's when it reaches the apex of their success.
 
 [00:34:05] Will:  
 And then mom comes in.
@@ -1241,7 +1241,7 @@ The son does. This is one of my favorite bits of film.
 It's so good. How do you convey this on film? Where you,
 
 [00:34:22] Adam:  
-yeah, the son walks over to one of the Kims and like sniffs him. And then goes over to another Kim and sniffs them and says to his fam, his parents, the Parks, they smell the same and they smell like the sister. They smell like my art tutor as well.
+Yeah, the son walks over to one of the Kims and like sniffs him. And then goes over to another Kim and sniffs them and says to his fam, his parents, the Parks, they smell the same and they smell like the sister. They smell like my art tutor as well.
 
 [00:34:38] Norm:  
 And that is another hat on a hat because not only is he conveying that that he recognizes and he's telegraphing that you, he they are familiar to each other, but they are of a same people. They are
@@ -1271,10 +1271,10 @@ Of takeout in the middle of the living room,
 Making a mess,
 
 [00:35:29] Adam:  
-making a super big mess, yeah,
+Making a super big mess, yeah,
 
 [00:35:30] Will:  
-and breaking bottles, stealing booze, the whole thing,
+And breaking bottles, stealing booze, the whole thing,
 
 [00:35:33] Adam:  
 Yeah,
@@ -1424,7 +1424,7 @@ And that performance
 Of that guy,
 
 [00:38:01] Norm:  
-of that guy.
+Of that guy.
 
 [00:38:02] Adam:  
 So later on, it's revealed you hear that the young Park son, the brilliant one who's got ADD, that the sister is pretending to be an art therapist for. You've heard that he had a trauma at a birthday where he saw a ghost, and you hear about this, and then it slowly dawns on you that, of course, the ghost must be the husband who lives in the basement.
@@ -1493,7 +1493,7 @@ Oh, dude, there is a garden. So, do you remember Monty Python where they did the
 Yes,
 
 [00:39:53] Adam:  
-that actually happens in this movie. There we go. That's just look. I don't think we can even start to go into the plot lines of the third act of this film because it's so interwoven and so convoluted and bizarre. But people are murdered in the open at a party, and blood is spraying everywhere, and there are body counts and runs through the rain with houses sinking, and it's completely batshit.
+That actually happens in this movie. There we go. That's just look. I don't think we can even start to go into the plot lines of the third act of this film because it's so interwoven and so convoluted and bizarre. But people are murdered in the open at a party, and blood is spraying everywhere, and there are body counts and runs through the rain with houses sinking, and it's completely batshit.
 
 [00:40:21] Norm:  
 And as batshit it is, the what's important about this film. Is the subtext that slowly surfaces the relationship between the father the Kim father and the Park father? How those bonds, like that relationship, is you see what's beneath the surface,

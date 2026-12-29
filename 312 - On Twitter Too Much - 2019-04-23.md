@@ -20,7 +20,7 @@ Michael Green, welcome to the cave. Welcome to Still Untitled.
 Thank you. I am so thrilled to be here. The people who are watching this will not know that Adam just took my family around, and they got to come in and see all this and be awed and enjoy every minute of it. So,
 
 [00:00:20] Adam:  
-well, it was delightful that you're coming to town this week. We have a mutual admiration society. Michael and I met in line at the EW party at Comic Con. a few years back.
+Well, it was delightful that you're coming to town this week. We have a mutual admiration society. Michael and I met in line at the EW party at Comic Con. a few years back.
 
 [00:00:28] Michael Green:  
 We did this terrible, terrible. Well, not terrible. It's a fun party, but it's like when you're at Comic Con and you're selling your wares.
@@ -92,7 +92,7 @@ no no. When you pull that ejection seat, it shoots you out of the plane so fast 
 So you'd be unconscious, or
 
 [00:02:15] Adam:  
-you're not not unconscious, but you pull so many G's that if the seat was soft, you would actually take a damaging secondary impact to your spine from the chair itself.
+You're not not unconscious, but you pull so many G's that if the seat was soft, you would actually take a damaging secondary impact to your spine from the chair itself.
 
 [00:02:26] Michael Green:  
 So you're like a full inch and a half shorter if you survive.
@@ -194,7 +194,7 @@ I was just you know hanging out,
 but Peter Jackson has a World War One airplane factory, and I was flying in some of these planes. And the reason why will be announced later. But one of the things about the two seater plane I was in, which is the RE8, a British plane, is that the gunner. The gunner's position is behind the pilot, and if the pilot dies, what does the gunner do? How does what is he just meat until you land? It turns out that there's actually a like a little club in a holder next to the gunner,
 
 [00:05:29] Michael Green:  
-so he can like
+So he can like
 
 [00:05:29] Adam:  
 Well, no, and there's a slot at the floor where he can chuck in and actually operate the yoke of the plane. And there's a handle on one of the aileron cables on the tail fin, so the gunner can actually potentially fly the plane with a handle on a cable and a tiny little. It is again, it is better than death. Right, right, that's what this is.
@@ -338,7 +338,7 @@ Pretty great.
 But I remember watching watching the first scene unfold with the amazing Dave Bautista, and when he says something about killing your own kind, I thought, oh
 
 [00:12:16] Michael Green:  
-oh, we're taking a stand here.
+Oh, we're taking a stand here.
 
 [00:12:18] Adam:  
 We are planting that flag in the ground right now.
@@ -446,7 +446,7 @@ No, remind me.
 So it's not in the film. This
 
 [00:16:08] Michael Green:  
-oh no, that I have no idea.
+Oh no, that I have no idea.
 
 [00:16:09] Adam:  
 It's a famous part of the writing process. Is there's a scene in which Frances McDormand and Patrick Fugit. He wants to show his mom that rock music can have depth, and so he plays her stairway to heaven. It's in its entirety, and it's a scene written into the script, written as Cameron Crowe said, into all 50 drafts of the script, where they sit, right? The camera watches and plays all five minutes of the song. Unbroken, just with the looks on their faces, and he said, " If you'd asked me all the way through production till the end of post, what film, what scene would not get cut? I would say that scene, and in the end, he had to cut it. But in the DVD, because they didn't get rights to the song, so what he does in the DVD, he says, 'Go get yourself your copy of 'Stairway to Heaven' and start playing it
@@ -554,7 +554,7 @@ Yeah. So yeah,
 Bad word. We
 
 [00:22:33] Adam:  
-can take it.
+Can take it.
 
 [00:22:33] Michael Green:  
 My son is here. He's like, Daddy says what? So but yeah, it's it. So it did turn out great, and it turned out great for oh the because of the efforts of a lot of people. But the making of things was like, for the large part, I was done. I mean, they came to me a few times during it and said, " Hey, need some fixes here. We're trying this, doing this. Can you give us an alternate on that? We're worried about this. Can you give us a secondary scene so we can shoot that as a parachute for this? Like all that fun stuff." But my work was done.
@@ -593,7 +593,7 @@ It's a new thing that's just like crawling out from the muck and saying, and we 
 Yeah,
 
 [00:25:23] Michael Green:  
-like you used to have to think like, How do we smash it into that box? You know, if you had a genre idea, great. How do you turn it into two cops trying to solve magic crimes? Right, because that was what network television would say. It's well, it's either a soap or a procedural. Those are the genres.
+Like you used to have to think like, How do we smash it into that box? You know, if you had a genre idea, great. How do you turn it into two cops trying to solve magic crimes? Right, because that was what network television would say. It's well, it's either a soap or a procedural. Those are the genres.
 
 [00:25:36] Adam:  
 Right.
@@ -695,7 +695,7 @@ What are you enjoying right now?
 Oh goodness, we just finished PEN15, which just gave me endless joy. It's
 
 [00:29:02] Norm:  
-a Hulu. It's a
+A Hulu. It's a
 
 [00:29:03] Michael Green:  
 Hulu show, PEN15. If you write it out, it says the word penis.
@@ -722,22 +722,22 @@ It stuck the landing so beautifully. I was so touched by it, and I laughed my gu
 The second season really bothered me. The fight there was
 
 [00:29:23] Michael Green:  
-oh the fight yeah
+Oh the fight yeah
 
 [00:29:23] Adam:  
-the fighting
+The fighting
 
 [00:29:23] Michael Green:  
-divisive,
+Divisive,
 
 [00:29:24] Adam:  
-the fighting just it was too disturbing to me. So I I just I love the way that it went along
+The fighting just it was too disturbing to me. So I I just I love the way that it went along
 
 [00:29:30] Michael Green:  
-it's do you watch a show like that to escape or to represent you know Right, right and it's tough I
+It's do you watch a show like that to escape or to represent you know Right, right and it's tough I
 
 [00:29:36] Adam:  
-yeah I found it very stressful
+Yeah I found it very stressful
 
 [00:29:38] Michael Green:  
 I think I enjoyed it because my wife and I were just loving each other so much at the time. We're like, oh, look at these poor people. We, I know, always that makes sound like we're not in a good way. We're I'm lucky enough to be in a marriage where I can enjoy watching other couples fight. How's that? Broad City just ended beautifully. I was really touched by that. I don't know. I just there are a lot of half hours. I mean, there's some every time I watch half hour, I'm jealous because you know when you're breaking hour television, you're always like you get to the midpoint, you're like, oh, we could be done now. And it's funny enough, I did just start sketching out a single camera half hour that I would love to do. So, not that they're any easier, they're harder for many, many different reasons. But I haven't done one, and I'm always curious about like learning a new form. Like that's kind of the fun of what haven't I done? What's the what's how can I challenge? You know, what's the puzzle I haven't solved?
@@ -767,7 +767,7 @@ There and there are aspects to that, like the early Frank Miller collaborations 
 Well, and Neil Gaiman, I think, said, related by his wife, that comics as is the only medium that he can think of that you can have silence and force the reader to engage with silence in the way that you can't with audio with video because you look at an empty panel or it
 
 [00:31:36] Michael Green:  
-can still be interesting.
+Can still be interesting.
 
 [00:31:36] Unknown speaker (Norm or Michael Green):  
 Yeah.
@@ -836,7 +836,7 @@ I just saw that on Twitter, and that was fantastic.
 I saw Mark at a conference recently. He was at a conference recently, and in his stories about Star Wars. It's like he kept on referring. Yeah, you,
 
 [00:34:31] Norm:  
-you do, you
+You do, you
 
 [00:34:32] Adam:  
 kid.
@@ -896,7 +896,7 @@ It's true,
 It’s true. It’s true.
 
 [00:35:40] Michael Green:  
-and talk about my the least interesting thing to me is me and my career. So now it's like, where were we? Yeah, when once it's out of my hand, whether it's a script, whether it's a cut, what, you know, after I finished a sound mix on an episode, I can't look at that anymore. My personal way of relaying it, and maybe this is inappropriate, and you can cut it as well. It's sort of like watching an ex on their like honeymoon. It's like you want them to be happy, all the best to you, I don't need to see it.
+And talk about my the least interesting thing to me is me and my career. So now it's like, where were we? Yeah, when once it's out of my hand, whether it's a script, whether it's a cut, what, you know, after I finished a sound mix on an episode, I can't look at that anymore. My personal way of relaying it, and maybe this is inappropriate, and you can cut it as well. It's sort of like watching an ex on their like honeymoon. It's like you want them to be happy, all the best to you, I don't need to see it.
 
 [00:35:40] Unknown speaker (Adam or Michael Green):  
 That’s

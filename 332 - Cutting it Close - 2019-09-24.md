@@ -77,7 +77,7 @@ Wow!
 And he laughs, and he goes, " Ha ha! All right, well, that's cool." He goes, " Someday someone might call you bitch." And there's this pause, and she
 
 [00:02:17] Unknown speaker:  
-what?
+What?
 
 [00:02:17] Adam:  
 And he goes, and you might go, " I ain't gonna call me a bitch." And he'll say, " Come over here, baby." And he leans into the microphone. He goes, " Stop your crying." He says, " You know I love you." And again, pause, pause, pause, and he goes, " But you still my bitch." And she goes, " We'll be right back after this." It's crazy town.
@@ -110,7 +110,7 @@ Yeah,
 It was a fascinating interview. But like, just in the mechanics of interviewing someone, he's so gregarious and outgoing, and is is has a million stories and is ready to go. That they hit the wall, so Krasny got the hey, we got to cut in for the fundraiser,
 
 [00:03:33] Adam:  
-yeah.
+Yeah.
 
 [00:03:33] Will:  
 And like, apparently, somebody passed him a note or something that George could see, and George's like, " What?" He was in the middle of a story. He's on a roll. He's just dead stop. What? And Krasny's like, " I've I've got to go. We've got to throw to the fundraiser.
@@ -140,7 +140,7 @@ This is
 Forum on local KQED. Yeah,
 
 [00:04:04] Will:  
-but it's also available. I mean, you can get it as a podcast. You can get it everywhere.
+But it's also available. I mean, you can get it as a podcast. You can get it everywhere.
 
 [00:04:07] Adam:  
 So my wife actually came to that podcast because she had taken a class from him.
@@ -218,7 +218,7 @@ Super fun. I find them super fun.
 Yes,
 
 [00:06:37] Norm:  
-minute by minute, you are scheduled.
+Minute by minute, you are scheduled.
 
 [00:06:39] Adam:  
 Yep. But and it was fascinating that the shows that I had that I always have the most fun doing are the big morning zoo shows in markets all over the country because there is like six people in the room, they're all yelling and screaming. You barely have to do any heavy lifting because they have their whole machine.
@@ -284,7 +284,7 @@ Yeah.
 And sometimes they have angles. They're going for they the whole interview. They just want to ask that one question or the one thing. Yeah,
 
 [00:09:02] Adam:  
-there's that, and then there's the morning zoo shows. Do tend to redound to the Can you bust the myth about my ex-wife? You know, the humor humor hasn't changed for some of these shows in 30 or 40 years.
+There's that, and then there's the morning zoo shows. Do tend to redound to the Can you bust the myth about my ex-wife? You know, the humor humor hasn't changed for some of these shows in 30 or 40 years.
 
 [00:09:16] Will:  
 For That voice, Adam.
@@ -494,7 +494,7 @@ Yeah.
 It is a ticking clock. Look, I I work really hard on my mental state at that point because if you travel with me as my wife does, I can get really panicky because I'm a super obsessively on time guy. Hmm. So it means I'm can be very unpleasant to be in an airport with when things are confusing. So I work really hard to try and like let's remember the stakes. This is just an early flight home. If I miss it, there's like 40 flights today getting from Boston to San Francisco. It's not a tragedy if I don't make this. I'm not gonna die. No one's gonna. There's nothing's gonna happen. So I really,
 
 [00:14:03] Norm:  
-but I do play out all the like all the scenarios.
+But I do play out all the like all the scenarios.
 
 [00:14:05] Adam:  
 I do too.
@@ -686,7 +686,7 @@ Okay.
 Not sure. I was in Berkeley. I don't think it was recorded. Yeah but there are a lot of interviews he did publicly for this book, and it's wonderful. In fact, I'd say the deepest dive that I've yet heard is on, Ezra Klein's show,
 
 [00:18:31] Will:  
-okay,
+Okay,
 
 [00:18:31] Adam:  
 which actually terrific, terrific freaking podcast. Usually politics. Ezra Klein is crazy smart, and he's a super fan of Randall Munroe, so they get really into the weeds in a lovely way.
@@ -1052,7 +1052,7 @@ And everything from like I was watching even his delivery, he does like a '50s i
 Yeah,
 
 [00:27:29] Norm:  
-well, it's Hudsucker Proxy, yeah, it's his character. It
+Well, it's Hudsucker Proxy, yeah, it's his character. It
 
 [00:27:31] Will:  
 is, yeah. I mean, it's kind of the same character as Hudsucker Proxy. Yeah. But the Hudsucker Proxy guy had a vision, and I think that Nuke LaLoosh has is an empty vessel which Kevin Costner pours all of the knowledge into, and it's just a lovely story that everybody holds their own in that movie. The sexual politics of the mid '80s, yeah,
@@ -1175,7 +1175,7 @@ I have heard so many people talking about that that I need to go and watch it.
 It's worth watching. It's you got to be ready for some deep psychological damage because it is just about the most screwed up family the messed up toll that the horrifying patriarch played by Brian Cox has enacted upon his five kids in this show. Every one of them is just a complete train wreck. Kieran Culkin
 
 [00:30:41] Norm:  
-wow
+Wow
 
 [00:30:41] Adam:  
 Brings a level of charisma that is up there with Robert Downey Jr.
@@ -1214,7 +1214,7 @@ It's not like movie poker.
 Yeah, it's not like movie poker, right? It's not like a
 
 [00:31:43] Adam:  
-my plan is to get the best hand while you have the second best hand.
+My plan is to get the best hand while you have the second best hand.
 
 [00:31:45] Will:  
 Here's my four of a kind, your royal flush. No, but he like there's a moment there's a there's multiple moments where he's on the mound and it's the perfect time for him to just zing a fastball right down the middle, or for Kevin Costner to tee one up and knock it out of the park, and they don't do it.
@@ -1658,10 +1658,10 @@ Because it brings late stage capitalistic corporate venality into the mix with p
 And
 
 [00:38:35] Adam:  
-although the two things could be considered the same
+Although the two things could be considered the same
 
 [00:38:37] Norm:  
-in Brightburn, there is no illusion that the kid is good or evil. Right? He kid is evil. It's a horror film.
+In Brightburn, there is no illusion that the kid is good or evil. Right? He kid is evil. It's a horror film.
 
 [00:38:42] Will:  
 They presented as a kid is a [unclear: loss].
@@ -1772,7 +1772,7 @@ Yeah.
 And
 
 [00:40:41] Adam:  
-and she brings that the actress brings such a level of intelligent introspective presence to the role that it's really fascinating. I really liked. I said this last time, but I really liked that she also. I liked the arc between her and Dennis Quaid's son, Jack. Jack Quaid.
+And she brings that the actress brings such a level of intelligent introspective presence to the role that it's really fascinating. I really liked. I said this last time, but I really liked that she also. I liked the arc between her and Dennis Quaid's son, Jack. Jack Quaid.
 
 [00:41:00] Norm:  
 Jack Quaid. Yeah. Yeah.

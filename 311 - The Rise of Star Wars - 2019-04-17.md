@@ -143,10 +143,10 @@ Good question. Yes, Totoro belongs there. Totoro would belong there. The creatur
 Okay,
 
 [00:03:28] Norm:  
-but Totoro would probably be more embraced if he was covered in blood,
+But Totoro would probably be more embraced if he was covered in blood,
 
 [00:03:42] Will:  
-like if he was a murderous Totoro.
+Like if he was a murderous Totoro.
 
 [00:03:44] Norm:  
 Yeah, or just
@@ -251,13 +251,13 @@ Onesie. And so we are looking for a Jareth,
 What’s a Jareth?
 
 [00:04:56] Norm:  
-a Goblin King from Labyrinth, because our baby was dressed up as Toby, the baby.
+A Goblin King from Labyrinth, because our baby was dressed up as Toby, the baby.
 
 [00:05:24] Will:  
 Toby, the baby. from I've never seen Labyrinth. Norm,
 
 [00:05:26] Jeremy:  
-did anybody get that?
+Did anybody get that?
 
 [00:05:27] Norm:  
 Yes.
@@ -332,7 +332,7 @@ Look, we can keep going.
 Okay, yeah. So people are in costume. Lots of people in really fun, gory makeup. Everyone's having a really good time, and
 
 [00:06:03] Will:  
-totally appropriate for a baby.
+Totally appropriate for a baby.
 
 [00:06:04] Norm:  
 Yeah.
@@ -350,10 +350,10 @@ You can’t see more than four feet in front of him.
 If you raise a baby around monsters, the baby is completely comfortable with monsters. He
 
 [00:06:13] Will:  
-may even become a monster himself. Who knows? Well,
+May even become a monster himself. Who knows? Well,
 
 [00:06:15] Norm:  
-one of our friends, George, who's a co-owner of Immortal Masks, was talking to him, and he has a kid who grew up watching the creatures that he was creating at the company and the films. And now he said that his son, who's a little older now, feigns being afraid, like I don't want to watch that too scary. He's like, No, it's not scary for you. You grew up with this stuff, so I think the kids and you have you guys have kids.
+One of our friends, George, who's a co-owner of Immortal Masks, was talking to him, and he has a kid who grew up watching the creatures that he was creating at the company and the films. And now he said that his son, who's a little older now, feigns being afraid, like I don't want to watch that too scary. He's like, No, it's not scary for you. You grew up with this stuff, so I think the kids and you have you guys have kids.
 
 [00:06:37] Jeremy:  
 I think it's a good move. Yeah, yeah. Maker Faire Monsterpalooza.
@@ -377,7 +377,7 @@ Right, so there's a we have a bunch of videos coming out in the next two weeks o
 The workshops and stuff like that are always the most. It seemed like they'd be really interesting to me. Like if you want to learn how to get into resin casting or something like that, but are nervous about it for fear you'll you know do something dangerous or burn your house down or something. There are a lot of good sessions at something like Monster. Well,
 
 [00:07:26] Norm:  
-you've talked directly to the manufacturers of these products, so like a lot of the artists have put their names on and work with companies putting out different paints. So if you are looking for a paint for a project and you want something that will work with the material you're working with, whether that's a urethane silicone, whatever rubber, you can talk to the company and they have people there, reps. They give out samples. You can watch the demos, see how the paint works, or even casting materials like Smooth On has a big Booth there, you could talk with the reps and figure out what's right for you. A lot of people experimenting with different molding, mold making materials. I think Joey told me, chatted with a rep for a company that makes a what was it, a gelatin base, a mold making material. So you it will harden, but then when you're done with the mold, if you want to reuse material, you can actually heat it up.
+You've talked directly to the manufacturers of these products, so like a lot of the artists have put their names on and work with companies putting out different paints. So if you are looking for a paint for a project and you want something that will work with the material you're working with, whether that's a urethane silicone, whatever rubber, you can talk to the company and they have people there, reps. They give out samples. You can watch the demos, see how the paint works, or even casting materials like Smooth On has a big Booth there, you could talk with the reps and figure out what's right for you. A lot of people experimenting with different molding, mold making materials. I think Joey told me, chatted with a rep for a company that makes a what was it, a gelatin base, a mold making material. So you it will harden, but then when you're done with the mold, if you want to reuse material, you can actually heat it up.
 
 [00:08:15] Will:  
 Wow.
@@ -785,13 +785,13 @@ No.
 So on to the new stuff
 
 [00:14:51] Will:  
-yeah
+Yeah
 
 [00:14:51] Jeremy:  
-the new trailer the new teaser I went into it a little bit you know I guess optimistic because I I. Star Wars is a part of my childhood, and I'll always have that. And I want it to be good, but it didn't hit me like the first scene didn't grab me, whereas it did seem to grab everybody else. That scene in the desert.
+The new trailer the new teaser I went into it a little bit you know I guess optimistic because I I. Star Wars is a part of my childhood, and I'll always have that. And I want it to be good, but it didn't hit me like the first scene didn't grab me, whereas it did seem to grab everybody else. That scene in the desert.
 
 [00:15:09] Will:  
-first scene with her holding the lightsaber and standing facing down the TIE interceptor.
+First scene with her holding the lightsaber and standing facing down the TIE interceptor.
 
 [00:15:13] Jeremy:  
 That whole thing it didn't ring. It didn't work for me.
@@ -1226,7 +1226,7 @@ Yeah.
 Because that's a bummer to me. Like the movie, when he destroys the helmet in the last movie, and he's like, and the Snoke says, " Hey, you got to let go of childish things, yada yada yada, get rid of all this stuff, get rid of the ridiculous helmet." It is a clear turning point for that character, and if he goes back to putting the helmet together and rebuilding the helmet because he needs that crutch, but
 
 [00:22:39] Norm:  
-you never see him put on the helmet in the trailer. Yeah, in fact, when you see him on the ship, it's just Kylo Ren, without helmet.
+You never see him put on the helmet in the trailer. Yeah, in fact, when you see him on the ship, it's just Kylo Ren, without helmet.
 
 [00:22:45] Will:  
 That's true.
@@ -1325,7 +1325,7 @@ right? And Vader's redemption is only in is very narrowly focused. He is redeeme
 Yeah,
 
 [00:24:52] Norm:  
-but he still dies, and it's not like he's suddenly a good person. He chose to save his son.
+But he still dies, and it's not like he's suddenly a good person. He chose to save his son.
 
 [00:24:58] Will:  
 Gets the blue force ghost.
@@ -1592,7 +1592,7 @@ It is a lot of pressure.
 He’s just a kid.
 
 [00:31:07] Jeremy:  
-but that he's Luke Skywalker, and like his father, Anakin, is long gone. What? How is this a rise of Skywalker? I don't know what that means. I don't know what that means.
+But that he's Luke Skywalker, and like his father, Anakin, is long gone. What? How is this a rise of Skywalker? I don't know what that means. I don't know what that means.
 
 [00:31:19] Will:  
 Well, did you know what she did when she jumped over that Tie fighter?
@@ -1601,7 +1601,7 @@ Well, did you know what she did when she jumped over that Tie fighter?
 What? She skywalked,
 
 [00:31:23] Jeremy:  
-and she rose. Yeah, no, I saw that one online. That was good.
+And she rose. Yeah, no, I saw that one online. That was good.
 
 [00:31:26] Norm:  
 Also, remember the end of Last Jedi? You had this, the final shot of the film was a kid,
@@ -2084,7 +2084,7 @@ I believe it is IG11, but it is of that same class of robots. These bounty these
 Their sentry mode,
 
 [00:39:18] Norm:  
-their owners, and then start becoming bounty hunters.
+Their owners, and then start becoming bounty hunters.
 
 [00:39:20] Will:  
 So I didn't engage with a lot of the old extended universe in Star Wars, but one of the things I did read was Tales of the Bounty Hunters by Kevin J. Anderson, I think, and it tells the story of IG88 and his plan to take over to incite a droid revolution that kills all the organic. It's very good. It's one of the best pieces of short fiction related to Star Wars that I think I've read in a long time.

@@ -716,7 +716,7 @@ There'd be there'd also be a lot less blood.
 Yeah,
 
 [00:20:16] Adam:  
-they definitely cut blood way down on the PG-13 ratings, and I think that would be a disservice. It's actually,
+They definitely cut blood way down on the PG-13 ratings, and I think that would be a disservice. It's actually,
 
 [00:20:23] Will:  
 I'm not advocating,
@@ -764,7 +764,7 @@ Maybe pulling the hearts out of people on the live is, yeah, maybe that’s wron
 Yeah,
 
 [00:21:13] Adam:  
-so that was all before Comic Con.
+So that was all before Comic Con.
 
 [00:21:15] Norm:  
 I know. Yeah, it was funny. You mentioned the blood. We were sitting backstage because we did a lot of interview stuff on the actual stage. And the school was like in session, right? Like behind the curtain was closed, and there was like some class happening in the gym or in the auditorium.
@@ -788,10 +788,10 @@ It smells everything.
 Yes,
 
 [00:21:44] Adam:  
-those stress hormones everywhere
+Those stress hormones everywhere
 
 [00:21:46] Norm:  
-never goes away. Right, but on the wall, like but the side of the stage, they had the test blood splatters still on the wall.
+Never goes away. Right, but on the wall, like but the side of the stage, they had the test blood splatters still on the wall.
 
 [00:21:53] Will:  
 Oh wow!
@@ -989,7 +989,7 @@ We'll we'll we have pictures of all that stuff.
 Yes, yes,
 
 [00:26:19] Adam:  
-yeah. That'll cut into the video hopefully. Yes. Yes. Okay. And so we. Actually brought that stuff with us, and we were giving it to people to feed me on the floor, and so then I would eat it, and I'd pull it from behind, and then I'd poop it right back out. I didn't have a sack underneath, and we even tried to give some of the pieces of food to children to feed to me, and no child wanted anything to do with no face.
+Yeah. That'll cut into the video hopefully. Yes. Yes. Okay. And so we. Actually brought that stuff with us, and we were giving it to people to feed me on the floor, and so then I would eat it, and I'd pull it from behind, and then I'd poop it right back out. I didn't have a sack underneath, and we even tried to give some of the pieces of food to children to feed to me, and no child wanted anything to do with no face.
 
 [00:26:40] Will:  
 I can't imagine. Like honestly, when we tried to watch, we still haven't gotten all the way through Spirited Away with my daughter because she's scared of no face. Yeah, no face is a scary character. Did you head out? Did you do the coins?
@@ -1001,7 +1001,7 @@ No, I didn't do the coins because that wasn't that part of the movie.
 Yeah, yeah,
 
 [00:26:53] Adam:  
-yeah. I wanted to keep to it. It was very hilarious to scare children.
+Yeah. I wanted to keep to it. It was very hilarious to scare children.
 
 [00:26:59] Will:  
 It's the anti Baymax costume.
@@ -1295,7 +1295,7 @@ He showed you what somebody who's really spent time and devoted effort to learni
 Yeah,
 
 [00:36:26] Will:  
-and it's yeah, it's just another tool. It's all just another tool.
+And it's yeah, it's just another tool. It's all just another tool.
 
 [00:36:31] Adam:  
 And I, the generosity is something that just it seeps through every pore of the cosplay community, and especially since I'd spent the last weekend in San Diego at TwitchCon hosting the costume judging for that. And again, every one of these folks was super open. You'd hold a sword, and they would rapid fire download to you like, " I made this thing in MDF, and then I cut it in this, and then I put it in this, and I put it in rubber, and then this didn't act with that, so I had to redo this, and then I did this out of this kind of resin, and I found this kind of resin, and then the lights work, but the lights didn't go out." So then I'm never happier when I'm getting that like feverish download of all the pathways that got burned to get to the right solution.
@@ -1316,7 +1316,7 @@ We got to do a tested repair desk again.
 Yeah,
 
 [00:37:27] Adam:  
-yeah. That was really fun when we did that at Silicon Valley.
+Yeah. That was really fun when we did that at Silicon Valley.
 
 [00:37:31] Will:  
 You should get Twitch to sponsor that and just stream it.
@@ -1337,10 +1337,10 @@ What am I forgetting about New York Comic Con? I got to see Tom Sachs and I got 
 I don't think we're missing anything. That that was that was
 
 [00:37:57] Will:  
-a pretty big weekend,
+A pretty big weekend,
 
 [00:37:57] Norm:  
-pretty packed.
+Pretty packed.
 
 [00:37:58] Adam:  
 I got to see my mom. My mom was in San Francisco last weekend, and then I got to see her this weekend in New York. So super treat to see her on two different coasts, and also get to see Joey Fameli on two different coasts because he was here this morning.

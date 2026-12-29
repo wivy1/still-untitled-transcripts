@@ -38,7 +38,7 @@ Oh, wow.
 New York City Comic Con is this coming weekend, but I'm going ahead of time to do some meetings and to do some work, and also I'm actually going to see a couple shows. I'm going to see Derren Brown's magic show on Broadway. Okay. I'm going to go see Freestyle Love Supreme, a new show Lin Manuel is putting on with a bunch of friends. It's I'm very excited about that, and yeah, and then I come back for like 48 hours, and then my wife and I head out on a lovely trip. We're very excited about
 
 [00:01:45] Norm:  
-much deserved.
+Much deserved.
 
 [00:01:46] Will:  
 Yeah, a little time off.
@@ -188,7 +188,7 @@ Right?
 Yep.
 
 [00:06:39] Will:  
-for a long time. And the moment he said that, I was like, you know what? F that guy. That's not, the problem isn't the people. The problem is the like you said. It's the policy.
+For a long time. And the moment he said that, I was like, you know what? F that guy. That's not, the problem isn't the people. The problem is the like you said. It's the policy.
 
 [00:06:49] Adam:  
 So yeah. Anyway, I I attempt very hard to be very philosophical about it. Like I said, I did not lose anything unreplaceable. I did lose, as I tweeted, the whip that was built for the MythBusters Indiana Jones episode.
@@ -221,7 +221,7 @@ It's a right-hand drive car, but also because I loved doing the projects of putt
 Yeah,
 
 [00:09:08] Adam:  
-which to me is just like that's just dumb. I mean, look, I'll do it again. I'll build that stuff again. We'll do a nice one day build about it. But that, that was, that was unpleasant, an unpleasant morning, and then the day became fantastic because my mom and I got on a plane, went to San Diego, and went to TwitchCon. Let's talk about TwitchCon.
+Which to me is just like that's just dumb. I mean, look, I'll do it again. I'll build that stuff again. We'll do a nice one day build about it. But that, that was, that was unpleasant, an unpleasant morning, and then the day became fantastic because my mom and I got on a plane, went to San Diego, and went to TwitchCon. Let's talk about TwitchCon.
 
 [00:09:28] Will:  
 So I went to TwitchCon last year, San Jose, and I wasn't prepared. Like I have been to some cons, right? Yeah, I have seen a con or two. I feel like I have a pretty good understanding what a con was. I did not. I was not prepared.
@@ -539,7 +539,7 @@ Good policy.
 So, New York, you are going to see some shows, because some friends, your mom's going to be there, obviously. You are doing this thing at Anime Fest as well. I think that's Friday evening. I want to say
 
 [00:20:57] Will:  
-that's what you said last week. Yeah,
+That's what you said last week. Yeah,
 
 [00:20:57] Norm:  
 Yeah, and I know you are coming back and going on vacation, but we have shot a couple of builds that we have keyed up that we're going to go edit. You had a visitor in the shop last week, Anthony Kovacs.
@@ -593,7 +593,7 @@ Asian American whose family, grandmother's dying, and the family goes back to Ch
 a
 
 [00:22:24] Adam:  
-birthday party, but it's a
+Birthday party, but it's a
 
 [00:22:26] Norm:  
 wedding.
@@ -605,7 +605,7 @@ Wedding. That's it.
 And as an excuse to get the family together,
 
 [00:22:30] Will:  
-is this a thing that happens?
+Is this a thing that happens?
 
 [00:22:31] Norm:  
 It didn’t, it is, it was a real thing that not only did this specific story happen, it was the movie was based off of the director's telling of this story on this American Life episode.
@@ -836,10 +836,10 @@ Yeah.
 So I read Washington Square last year, and I hadn't read much Henry James in a long time. And the thing that's amazing about him, and it's similar to like Moby Dick, is how modern it feels, and how much that's Henry James. This feels similarly dense with the psychology of the people that he's writing about, but the conceit is that the Underground Railroad is an actual
 
 [00:28:18] Will:  
-railroad,
+Railroad,
 
 [00:28:18] Adam:  
-underground railroad that's secret and has been built by slaves to get each other out of the south.
+Underground railroad that's secret and has been built by slaves to get each other out of the south.
 
 [00:28:24] Will:  
 This is historical fiction set during the late [unclear: 19th / 18th] century,

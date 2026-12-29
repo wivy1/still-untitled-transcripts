@@ -380,7 +380,7 @@ I envy all the college students who go on their you know overseas summer trips n
 Yeah,
 
 [00:14:18] Norm:  
-and it must be completely.
+And it must be completely.
 
 [00:14:20] Adam:  
 Oh yeah, we haven't. I haven't mentioned it on the podcast, but my son who just started college this fall was in Europe over the summer, and he was leaving Berlin on his way to actually visit Laura Kampf.
@@ -533,7 +533,7 @@ I mean, it was a globe-trotting movie, right? You had Vera Farmiga and
 Vera Farmiga
 
 [00:19:27] Norm:  
-and Eleven from Stranger Things, daughter.
+And Eleven from Stranger Things, daughter.
 
 [00:19:30] Adam:  
 Yep.
@@ -563,7 +563,7 @@ Very slow. It was very slow.
 Build to Godzilla fighting the same monster essentially three times,
 
 [00:20:12] Adam:  
-and I. I really felt like I liked how quickly you got to see Godzilla. Oh, great! This is the movie that we're in. We're seeing monsters right away.
+And I. I really felt like I liked how quickly you got to see Godzilla. Oh, great! This is the movie that we're in. We're seeing monsters right away.
 
 [00:20:20] Will:  
 I don't show up to a Godzilla movie for intense character studies and self reflection on the meaning of life in a world filled with monsters.
@@ -704,7 +704,7 @@ It is. [unclear: a / the] sheriff is Don Johnson.
 Man, he's having kind of a renaissance right now,
 
 [00:23:33] Adam:  
-and deservedly so. He's a wonderful actor. Regina King, I met her at Comic Con last year, was one of my favorite sightings. She was talking to Aisha Tyler, who's a good friend and so I felt okay about sort of interspersing myself just to tell her how much I love her. I've loved her ever since Jerry Maguire. She played Jerry Maguire. She played Cuba Gooding Jr.'s wife.
+And deservedly so. He's a wonderful actor. Regina King, I met her at Comic Con last year, was one of my favorite sightings. She was talking to Aisha Tyler, who's a good friend and so I felt okay about sort of interspersing myself just to tell her how much I love her. I've loved her ever since Jerry Maguire. She played Jerry Maguire. She played Cuba Gooding Jr.'s wife.
 
 [00:23:57] Will:  
 Yeah,
@@ -1109,7 +1109,7 @@ And I have
 The City in the city
 
 [00:36:37] Adam:  
-given to me recently, recently a couple years ago, and I have not read that. Three moments from an explosion, something like that.
+Given to me recently, recently a couple years ago, and I have not read that. Three moments from an explosion, something like that.
 
 [00:36:44] Will:  
 Yeah, the city in the city is very much your business. It's like a it's very Yiddish Policeman's Union in ways that I don't want to get into

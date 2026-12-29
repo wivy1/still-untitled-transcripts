@@ -68,7 +68,7 @@ I have no idea.
 I'm going to go look that up while you guys continue talking.
 
 [00:01:50] Adam:  
-yes, I'm embarking on a couple of weeks of travel. I'll be back here for Tested Live, and then traveling again, and then back here again. We got a lot of things in the works. We're going to go shoot a ton of awesome. Really, ah, like we have so much sitting in the sidelines for tested that no one knows about yet. That we've been like logging for the past few months. That's I can't wait to start to roll it out.
+Yes, I'm embarking on a couple of weeks of travel. I'll be back here for Tested Live, and then traveling again, and then back here again. We got a lot of things in the works. We're going to go shoot a ton of awesome. Really, ah, like we have so much sitting in the sidelines for tested that no one knows about yet. That we've been like logging for the past few months. That's I can't wait to start to roll it out.
 
 [00:02:15] Norm:  
 Yeah, and I'm gonna get the promotional stuff out of the way first. Our live show is this Saturday.
@@ -803,7 +803,7 @@ And I don't mean to say that Halloween is amateur night. Actually, I tend not to
 Well, and there's a likelihood it's going to get vomited on. Also,
 
 [00:21:20] Adam:  
-no, that's not what I'm worried about. It just feels plus. So I have gone trick or treating with my kids in the Chewbacca costume, which was awesome.
+No, that's not what I'm worried about. It just feels plus. So I have gone trick or treating with my kids in the Chewbacca costume, which was awesome.
 
 [00:21:28] Will:  
 Oh, that would be good.
@@ -875,7 +875,7 @@ And be traveling detectives.
 I would
 
 [00:22:46] Adam:  
-so, so I will tell you, I haven't told this story publicly, but I know. I know Russell Crowe a little bit. He's a fan of MythBusters. His kids were fans, and at one point he was telling me a story, and he began the story thusly, and I can't do his accent, but he was like, " One day, Snoop Dogg and I," and I said, " Stop right there! That is already the best story I've ever heard."
+So, so I will tell you, I haven't told this story publicly, but I know. I know Russell Crowe a little bit. He's a fan of MythBusters. His kids were fans, and at one point he was telling me a story, and he began the story thusly, and I can't do his accent, but he was like, " One day, Snoop Dogg and I," and I said, " Stop right there! That is already the best story I've ever heard."
 
 [00:23:15] Norm:  
 That's all the visual you need.
@@ -1004,7 +1004,7 @@ Do they take you down to the river underneath?
 So no, this one
 
 [00:25:46] Adam:  
-because there's a secret river underneath the Armory.
+Because there's a secret river underneath the Armory.
 
 [00:25:48] Will:  
 Wait, really?
@@ -1283,7 +1283,7 @@ Right.
 Because they make these costumes. They look nothing like the character. Like the they made a mermaid princess dress. They call it the Ariel costume,
 
 [00:32:22] Adam:  
-but it doesn't have any semblance of what she's wearing.
+But it doesn't have any semblance of what she's wearing.
 
 [00:32:25] Will:  
 No, and they position it in the store in such a way that the kids see another $100 worth of accessories and nonsense that also have nothing to do with the film.
@@ -1322,7 +1322,7 @@ Yeah.
 But then the wand is just the metal front of the tiara belt bent around a piece of plastic resin with a light in it and a stick that wobbles and they can press a button and make the light like she loves it like I have
 
 [00:33:09] Adam:  
-kids have no taste
+Kids have no taste
 
 [00:33:10] Will:  
 I mean she's three years old and she's really excited about it she's dressing up like Ariel in her head she looks just like Ariel which is all that matters at the end of the day

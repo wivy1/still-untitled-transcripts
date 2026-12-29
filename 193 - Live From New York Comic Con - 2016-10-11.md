@@ -293,7 +293,7 @@ Yes,
 But for a really concentrated amount of time. Like it's not just like we're in, we're out a Vegas thing. It's literally like three days. Everyone's hanging out, and there's lots of dinners. There's lots of
 
 [00:07:31] John Scalzi:  
-right. Well, and that's the funny thing is, is that I tell people where I live because I live in rural Ohio in a town that has one hundredth of the population of the a number of people who are going to be here this weekend. Right. Right. I mean, it's literally, you know, a traffic jam is three cars behind an Amish buggy sort of town. [unclear reply: Yeah / Right] And people are like, " Don't you ever feel isolated?" Or and I'm like, " No, I go to conventions, and I will see I will see Wil Wheaton more often than I will see my literal next door neighbor."
+Right. Well, and that's the funny thing is, is that I tell people where I live because I live in rural Ohio in a town that has one hundredth of the population of the a number of people who are going to be here this weekend. Right. Right. I mean, it's literally, you know, a traffic jam is three cars behind an Amish buggy sort of town. [unclear reply: Yeah / Right] And people are like, " Don't you ever feel isolated?" Or and I'm like, " No, I go to conventions, and I will see I will see Wil Wheaton more often than I will see my literal next door neighbor."
 
 [00:08:02] Adam:  
 Yep.
@@ -383,7 +383,7 @@ Well, there's no they get it.
 And here's actually the thing that I said on the podcast, and I love saying, pointing this out to people, is like Redshirts is an exploration into what it's like for the ensigns of the Star Trek Enterprise to go down to the planet and die,
 
 [00:10:24] John Scalzi:  
-right?
+Right?
 
 [00:10:24] Adam:  
 But then that's just like the very beginning.

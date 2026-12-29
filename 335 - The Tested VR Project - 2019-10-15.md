@@ -119,7 +119,7 @@ But it's at a much slower periodicity than a normal,
 Right? Yeah,
 
 [00:08:59] Adam:  
-than a normal video.
+Than a normal video.
 
 [00:08:59] Joey Fameli:  
 But I kind of had to fight myself almost.
@@ -590,7 +590,7 @@ From that, you get 180 degrees on each eye, and it works really well. So you see
 Oh. That
 
 [00:40:00] Adam:  
-was a sexy.
+Was a sexy.
 
 [00:40:02] Eric Cheng:  
 Let's do it again. Ready?

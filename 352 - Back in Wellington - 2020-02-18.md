@@ -50,7 +50,7 @@ I mean, it was great that he was so caring, but the thing he didn't realize it w
 And we pulled it around the corner into the parking lot of
 
 [00:02:15] Richard Taylor:  
-a brake specialist. We didn't even realise, did we, when we pulled in? But after we'd solved the calamity with the fire extinguisher, this gentleman unceremoniously gave to me as I was trying to get my own one out of the car. And you, I've got Adam down. He's on his knees looking under the trailer, and I chuck him a fire extinguisher.
+A brake specialist. We didn't even realise, did we, when we pulled in? But after we'd solved the calamity with the fire extinguisher, this gentleman unceremoniously gave to me as I was trying to get my own one out of the car. And you, I've got Adam down. He's on his knees looking under the trailer, and I chuck him a fire extinguisher.
 
 [00:02:36] Adam:  
 Wait, this is the best part: is that the fire extinguisher actually came from your wife, who happened to be driving by at that instant?
@@ -146,13 +146,13 @@ Yes, but today, many directors have not got that depth of understanding of physi
 Right.
 
 [00:06:53] Richard Taylor:  
-because they've grown up in recent years as a young filmmaker, primarily, if not exclusively, working in digital effects, they can. In many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and " I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
+Because they've grown up in recent years as a young filmmaker, primarily, if not exclusively, working in digital effects, they can. In many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and " I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
 
 [00:07:38] Adam:  
 And this is a film about a robot that's raising a child on a space station or on a
 
 [00:07:44] Richard Taylor:  
-yeah
+Yeah
 
 [00:07:44] Adam:  
 In a alone.
@@ -215,7 +215,7 @@ Lon Chaney Jr.
 Of course, yeah, most significantly,
 
 [00:10:22] Adam:  
-yeah. It gives them an intimacy with the suit and an ability to push it to its limit that an actor might not be able to find necessarily.
+Yeah. It gives them an intimacy with the suit and an ability to push it to its limit that an actor might not be able to find necessarily.
 
 [00:10:32] Richard Taylor:  
 Yeah, even my wife Tania was. In fact, I think I was telling Adam recently on a discussion we were having that Tania built the suit of Uncle Les in Braindead, and then had to wear it, which is the one where the spine has been ripped out of the back of Les's body and the head's bobbing around. So. Tania spent the whole day gripping her ankles, bent double at the stomach, waddling around in her suit. Ultimately, became very unwell. But you know you do what you got to do.
@@ -356,7 +356,7 @@ I learned how to sculpt from remaking Hoggle, and I chose Hoggle because I knew 
 Yeah, I want to say is in terms of encouraging people to work, it was really lovely on Saturday when you picked me up. We came by here and we did a sweep through the shop to just say hi to whoever was here, and there was about 10 or 12 people in various parts of the shop, and many of them were working on their own projects. Many of them were working on their own cosplays,
 
 [00:29:01] Richard Taylor:  
-cosplays, art projects, helmets, yeah, art projects. I know it's lovely. I feel very fortunate that we can actually offer people that environment, and then there's people such as David Tremont, of course, who you've kindly supported so significantly with your comments on his books and so on. Who is always in here because that is literally the lifeblood that flows through him. If he's not touching the tools and he's at the materials building something, then he's not feeling fulfilled. And I am here at pretty extreme hours, as you can imagine. And David is never not at his desk. Come New Year's Day, Christmas Day, his birthday, he'll be there at the desk building, and that that's neat.
+Cosplays, art projects, helmets, yeah, art projects. I know it's lovely. I feel very fortunate that we can actually offer people that environment, and then there's people such as David Tremont, of course, who you've kindly supported so significantly with your comments on his books and so on. Who is always in here because that is literally the lifeblood that flows through him. If he's not touching the tools and he's at the materials building something, then he's not feeling fulfilled. And I am here at pretty extreme hours, as you can imagine. And David is never not at his desk. Come New Year's Day, Christmas Day, his birthday, he'll be there at the desk building, and that that's neat.
 
 [00:29:48] Johnny Fraser-Allen:  
 Yeah, I trick myself into that. I'm taking a break because. Saturdays is my break day, and I use Saturday to build a Star Wars spaceport in my garage. But that still work, and I'm still like I'm, and I probably stress over that more than the stuff I should be doing because it needs to be perfect or whatever. But that's my weekend treat to myself. But I'm still going to be doing something.
@@ -488,7 +488,7 @@ We're also feeling for that that tiny little. It's like those of us who work and
 Of course,
 
 [00:37:33] Adam:  
-we're looking for that tiny little thread, that little thing that tells us, " Oh, something's happened here." And again, it's pulling on those threads until they're ropes, and pulling on those until something.
+We're looking for that tiny little thread, that little thing that tells us, " Oh, something's happened here." And again, it's pulling on those threads until they're ropes, and pulling on those until something.
 
 [00:37:43] Richard Taylor:  
 When I was a child we didn't have cotton sheets on our beds. We had these horrible synthetic sheets that had been handed down and. And that was one of the worst sensations. And you get into bed, and every little nick that you got off your craft knife and your would catch on these synthetic sheets and say the same thing.

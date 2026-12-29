@@ -317,10 +317,10 @@ Wow.
 When you think about how much of time I was starting to do the math, and I just stopped because it became
 
 [00:08:32] Will:  
-a lot of hours, years, yeah,
+A lot of hours, years, yeah,
 
 [00:08:33] Adam:  
-a lot of years. So he's listening to make sure I'm hitting every word. There's a couple of times when I might not use a contraction that's written because the flow is better, but for the most part, it is word for word, and he's helping make sure of that. It's also I've noticed some things about the way I write. Boy, do I like clause-heavy sentences.
+A lot of years. So he's listening to make sure I'm hitting every word. There's a couple of times when I might not use a contraction that's written because the flow is better, but for the most part, it is word for word, and he's helping make sure of that. It's also I've noticed some things about the way I write. Boy, do I like clause-heavy sentences.
 
 [00:08:52] Will:  
 Oh,
@@ -452,7 +452,7 @@ June 14th through 16th. Yeah, it's coming up.
 Yeah,
 
 [00:13:29] Steph:  
-in between your book tour appearances,
+In between your book tour appearances,
 
 [00:13:34] Adam:  
 we're actually just after that is when I leave for vacation with my wife.
@@ -638,7 +638,7 @@ Mhm.
 My gateway was sewing. As a kid growing up, and then I realized, oh, e-textiles are really cool. I know the sewing part. I know very little about the programming part and the electronics part, But why don't I give it a try? I know part of it, but not all of it. Okay. And then that led me to doing stuff with 3D printing. So I mean, it's I think it's also about sort of just taking the risk and to your point
 
 [00:20:10] Adam:  
-encouraging people to take that risk to take that leap.
+Encouraging people to take that risk to take that leap.
 
 [00:20:12] Will:  
 Well, I mean, it's one of the things we talked about really early on when we first started working with you on Tested is that like really learn this, the core skill is learning how to turn a 2D surf object into a 3D object, right? And whether that's sewing or joinery or welding or whatever, once you know how to change flat shapes into three dimensional objects, then it's just a matter of figuring out how to attach the pieces to each other.
@@ -755,7 +755,7 @@ Now, Stephanie, you also have the distinction of being the you were the first. W
 Officially, first senior advisor for making at the White House during the Obama administration. Yeah,
 
 [00:28:29] Adam:  
-a position that has since been eliminated.
+A position that has since been eliminated.
 
 [00:28:33] Steph:  
 Well, or at least maybe it's temporarily not occupied.
@@ -779,7 +779,7 @@ I don't think it is.
 But it really did feel a bit like a dream that I had this opportunity to come and serve for a president that cared so deeply and continues to care very deeply about the maker movement and the maker community and the ways that you know this community of creative individuals has the potential to change education, to change and foster entrepreneurship, to solve some really big and important problems in our world. Whether we're talking about you know social justice or environmental conservation, these are all you know those those things are all priorities for President Obama, and I think he really saw and he really still believes that makers are. Are going to really contribute to those areas and to make society better. So, I mean, for me, it was a great opportunity. I mean, it's great to work in an office where you don't even have to describe what the maker movement is. Everybody already knows what it is. I mean, I was working in the office of science and tech policy on the tech and innovation team, and
 
 [00:30:04] Adam:  
-which was such. I mean, I spent a lot of time in that building in the Eisenhower Building.
+Which was such. I mean, I spent a lot of time in that building in the Eisenhower Building.
 
 [00:30:08] Steph:  
 Yeah.

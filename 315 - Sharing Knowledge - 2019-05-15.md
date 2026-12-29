@@ -140,7 +140,7 @@ And if.
 privacy is as much as you can afford, basically,
 
 [00:05:15] Adam:  
-right. And on the flip side, frankly, I wish YouTube was a little more assiduous in giving me on the right side videos that I've already been watching. I'll find I watched four or five machining videos in a row, and someone was saying this is probably because a lot of the amateur building videos aren't tagged as deeply as many professional videos. But I will look to the right, and it'll still be the same murderous row of videos I've been watching.
+Right. And on the flip side, frankly, I wish YouTube was a little more assiduous in giving me on the right side videos that I've already been watching. I'll find I watched four or five machining videos in a row, and someone was saying this is probably because a lot of the amateur building videos aren't tagged as deeply as many professional videos. But I will look to the right, and it'll still be the same murderous row of videos I've been watching.
 
 [00:05:40] Norm:  
 Right. So you want something new?
@@ -263,7 +263,7 @@ It fills that hole between the abstract and the paper.
 This is the advanced version of something I remember teaching my son. Thing Two, he was trying to figure out how to fix maybe our router or some aspect of technology in our house, and I said, " Do a search for the problem and then add the word forum,
 
 [00:09:49] Kevin:  
-right?
+Right?
 
 [00:09:49] Adam:  
 Because then you'll find somebody saying this is a solution, but someone else going, 'Now that didn't work for me,' or 'Yes, that did.'
@@ -554,7 +554,7 @@ So they'd have two foot Fresnel lens, and you think, what could I do
 Right.
 
 [00:22:58] Kevin:  
-with a two foot Fresnel? If I had, if only I had, like$20, and you were a kid. But what could I do with a two foot Fresnel lens? And that is the beginning of creativity, of art, of science.
+With a two foot Fresnel? If I had, if only I had, like$20, and you were a kid. But what could I do with a two foot Fresnel lens? And that is the beginning of creativity, of art, of science.
 
 [00:23:15] Adam:  
 Exactly.
@@ -740,7 +740,7 @@ Yeah, yeah, Soft goods are -
 Felting,
 
 [00:32:01] Kevin:  
-felting. Yeah, somehow I don't know. I don't see enough of that. I guess.
+Felting. Yeah, somehow I don't know. I don't see enough of that. I guess.
 
 [00:32:03] Norm:  
 Yeah, and that's the place where they do a lot of where kids can go and just sit there and play and kind of do workshop.
@@ -803,7 +803,7 @@ Because Richard is Richard Taylor who runs Weta Workshop is Always looking for b
 Well, look forward to the
 
 [00:34:35] Norm:  
-yeah, yeah, it's all in service of a finished piece of creative process, a film, a art exhibit.
+Yeah, yeah, it's all in service of a finished piece of creative process, a film, a art exhibit.
 
 [00:34:42] Adam:  
 It was really so much fun to work on, even up to and including Richard Taylor operating the blood and gore effects and messing with us on set, actually inhibiting the filmmaking process just to screw around and have fun.

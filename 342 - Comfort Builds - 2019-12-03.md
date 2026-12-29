@@ -206,16 +206,16 @@ It's interesting because I've been coming here for a long time. Like I visited f
 Yeah, yeah, yeah. Oh
 
 [00:06:39] Jen Schachter:  
-yeah, yeah.
+Yeah, yeah.
 
 [00:06:40] Norm:  
 It's fun to kind of like happen upon it sometimes too. Like you're just going to go get a burrito on Mission, and suddenly there's a big parade. Oh, it's the Day of the Dead festival, and it's just wonderful just to stand around and watch. Adam, what are your big recommendations? I know we promised people some picks for people who may be traveling the Bay Area,
 
 [00:06:54] Adam:  
-yeah,
+Yeah,
 
 [00:06:55] Norm:  
-over the holidays.
+Over the holidays.
 
 [00:06:57] Adam:  
 Twin Peaks is great. Someone asked recently on Twitter, and I said, do a Google search for secret staircases of San Francisco. Oh, San Francisco has dozens of staircases. So if you have any kind of high hill where driving up is, you know, an adventure, and there's tons of because of the terrain here, there's tons of places like that. There will also be staircases for pedestrians that might not even go through the normal streets. Huh? And they're often these wonderful little jewels of small enclaves you didn't know about, where you walk up through a neighborhood on the south side of Twin Peaks or over near Lyon Street, and get to see views of the city you wouldn't normally get to see. And so they're fun hikes. The last time I did it, my mom was in town, and we actually ended up running into the flock of parrots that live in San Francisco, the noisy buggers. I'm a big fan of the secret staircases. I obviously I love Alcatraz. You know, a day spent hiking the Marin Headlands, hiking Mount Tam, hiking Angel Island are all three wonderful days you can spend that you really won't forget. They're all three remarkable views, beautiful landscapes, all very different, all very San Francisco.
@@ -251,7 +251,7 @@ How? Where did you travel for Thanksgiving?
 I went to Indianapolis. Okay. Took the baby. Dan and I took the baby to back to her home, which is Midwest. Long flight, I think six hours with the layover. You know,
 
 [00:09:07] Adam:  
-how did the kid do?
+How did the kid do?
 
 [00:09:09] Norm:  
 Okay.
@@ -1070,7 +1070,7 @@ Well, we were talking about earlier about like Eastern promises - that's a huge 
 and Viggo’s tattoos, right? Viggo Mortensen has that great story he tells of going to a restaurant after shooting before removing. His visible tattoos, and he goes to eat in a Russian restaurant in London, and everyone gets quiet. And he realizes, " Oh, I'm such an asshole." They think I'm some big gangster because they can see the
 
 [00:39:03] Jen Schachter:  
-what I did here on my neck. Yeah.
+What I did here on my neck. Yeah.
 
 [00:39:07] Adam:  
 So yeah, like Eastern Promises is a great movie that plays with that iconography a lot. I still need some. I have some work to do to get this box.

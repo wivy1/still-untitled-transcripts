@@ -158,7 +158,7 @@ And he chose the Buddha
 Concrete lawn art
 
 [00:03:55] Norm:  
-because the Buddha is neutral.
+Because the Buddha is neutral.
 
 [00:03:57] Adam:  
 The Buddha is neutral. And you can't like he put a chain on it so you can't steal it. Right?
@@ -395,7 +395,7 @@ So that was, and it's also. I'm doing a bunch more cons this year of this type, 
 Wow! I saw some pictures you posted on Twitter, and the costumes look great. There are a lot of Mandalorian,
 
 [00:12:15] Adam:  
-tons of Mandalorian, and also
+Tons of Mandalorian, and also
 
 [00:12:16] Norm:  
 baby the child as well.

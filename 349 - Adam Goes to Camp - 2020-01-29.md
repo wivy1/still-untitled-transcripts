@@ -1082,7 +1082,7 @@ Which is amazing.
 Oh,
 
 [00:31:48] Will:  
-people were there cleaning at seven o'clock in the morning, so we left the place hopefully as at least as good as we found it.
+People were there cleaning at seven o'clock in the morning, so we left the place hopefully as at least as good as we found it.
 
 [00:31:54] Adam:  
 I will say, so one of my sons, Thing Two, lives in Chicago now, and so I got to see him both the first night I arrived and had dinner with him and two of my best friends on Sunday night before leaving Monday morning, and. There's a thing about parenting. When you are a new parent,

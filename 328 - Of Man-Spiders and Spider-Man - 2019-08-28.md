@@ -650,7 +650,7 @@ Where she says
 I went back to my apartment. She
 
 [00:13:14] Norm:  
-popped in apartment and the new family living there thought she was like
+Popped in apartment and the new family living there thought she was like
 
 [00:13:19] Will:  
 grandmother thought I was a mistress. The kids thought I was a home invader or something.
@@ -674,7 +674,7 @@ And also the production value of that daily school news thing, where they pull f
 Oh, yeah.
 
 [00:13:54] Norm:  
-and like promo art from the Avengers was perfect. Low res art, very highly pixelated.
+And like promo art from the Avengers was perfect. Low res art, very highly pixelated.
 
 [00:13:58] Will:  
 Yeah,
@@ -857,7 +857,7 @@ And I think that's the success of the film because it's hard to go into this fil
 Well, and
 
 [00:19:19] Norm:  
-and so. They do a good job of trying to subvert at least that expectation initially.
+And so. They do a good job of trying to subvert at least that expectation initially.
 
 [00:19:24] Adam:  
 And to be honest, that scene where they're talking on the roof is one of those. Here's what Marvel gets so right is here's a kid in a superhero suit sitting on the corner of a roof, and a guy named Mysterio is landing next to him, and all you're paying attention to is the character dialogue.
@@ -1424,7 +1424,7 @@ And everyone there is having so they are as excited as you want them to be about
 So when I went to the Garber facility 25 years ago, probably which is up in Maryland, which is where they do like the big, it's where they like restored the Enola Gay and that kind of stuff. The people that were working there was were a mix of like young people that were employees and like retirees that were volunteering time,
 
 [00:36:57] Adam:  
-yeah,
+Yeah,
 
 [00:36:57] Will:  
 and just doing the kind of like the kind of the grunt work, like the small brushing and the Taking stuff off and putting it back on, and all that, and a lot of more ones that that had been at that time were had repaired those. What was it? A B-19, B-25. I can't remember. Anyway, World War Two era bombers because they served and were the mechanics for World War Two era bombers. It was so cool. So cool.
