@@ -734,7 +734,7 @@ Yeah.
 Hey, so oh, go ahead, Norm.
 
 [00:32:28] Norm:  
-No, I was gonna say if there is a movie you want us to watch and talk about, and it's available on like a Netflix or an Amazon Prime, that's the easiest way. We'll also rent it, no problem. It's something new, but we'll announce it on Twitter and on our Discord. What movie we're going to watch, so you guys can watch it too, and then we'll talk about it.
+No, I was gonna say if there is a movie you want us to watch and talk about, and it's available on like a Netflix or an Amazon Prime, that's the easiest way. We'll also rent it, no problem. It's something new, but we'll announce it on Twitter and on our Discord what movie we're going to watch, so you guys can watch it too, and then we'll talk about it.
 
 [00:32:47] Adam:  
 Excellent.
