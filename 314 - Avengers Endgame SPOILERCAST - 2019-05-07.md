@@ -914,7 +914,7 @@ What does it open with that cap support session?
 Yeah,
 
 [00:21:59] Adam:  
-Yeah, and it the way they laid it out too. There's a meta. There's a meta commentary going on when you do the jump to five years later because it cuts to black, and then the word five, and then the word years, and then the word later, and it's really slow. That is the Russos playing on your second guessing expectations,
+Yeah, and the way they laid it out too. There's a meta commentary going on when you do the jump to five years later because it cuts to black, and then the word five, and then the word years, and then the word later, and it's really slow. That is the Russos playing on your second guessing expectations,
 
 [00:22:21] Norm:  
 And they reconcile

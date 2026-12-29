@@ -713,7 +713,7 @@ I, one of the big differences I did last week was I had put in a Garmin-based GP
 Little outdated now, probably
 
 [00:18:49] Adam:  
-Way outdated. Considering I now have a phone,
+Way outdated, considering I now have a phone,
 
 [00:18:52] Will:  
 Yeah.

@@ -389,7 +389,7 @@ Roy Kent. And so clearly. Lasso knows that this night is about conflict. He is e
 Yeah.
 
 [00:29:22] Adam:  
-And. Ted's reaction to it is really interesting to me. It hurts his soul to be around someone like that, and he immediately needs a big stiff drink.
+And Ted's reaction to it is really interesting to me. It hurts his soul to be around someone like that, and he immediately needs a big stiff drink.
 
 [00:29:32] Norm:  
 Yeah, yeah, and it rocks him. And he's not a saint either, right? He takes the joy and pleasure in giving Rupert his comeuppance later on the season. To White Knight Rebecca, as he says himself, in a wonderful dart scene.

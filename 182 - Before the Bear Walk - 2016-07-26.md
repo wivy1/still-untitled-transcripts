@@ -275,7 +275,7 @@ Yes, yes, right. The Kill Bill monologue.
 Yes,
 
 [00:11:09] Simone:  
-But it is - it's interesting how clothes and costumes and things like that affect you. I mean, I just feel I just have something like I can't work if I don't put on pants. Like if I'm in my pajamas all day, I'm not going to get any work done. Like I have to actually put a bra and a pant or pair of pants on, and then it's like, okay, now I'm like work, Simone. Yeah,
+But it's interesting how clothes and costumes and things like that affect you. I mean, I just feel I just have something like I can't work if I don't put on pants. Like if I'm in my pajamas all day, I'm not going to get any work done. Like I have to actually put a bra and a pant or pair of pants on, and then it's like, okay, now I'm like work, Simone. Yeah,
 
 [00:11:28] Adam:  
 Yeah, absolutely.
