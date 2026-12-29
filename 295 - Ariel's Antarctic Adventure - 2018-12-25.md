@@ -95,7 +95,7 @@ Yeah, that's what I'm. I'm curious about, like, yeah, this. I want the space shu
 As I said, it's both you know weird and not. I you know I did really relate it a lot to the recent movie that we reviewed on Offworld, First Man. Because it's about Neil Armstrong and it's about like you know he's got this whole personal life, and then like towards the end of the film he goes to the moon, and in the entire lead up to that, he's just a guy and so he lands on the moon and he looks around and I don't know. I feel like that movie gave like a sense of being like, well, this is weird, but I've got work to do, and you just get on with it. And so that was sort of my experience is like going to Antarctica, and I was like, this is weird. It looks surreal. Everyone's going to think it looks surreal, but I have to go do some microscope work.
 
 [00:06:03] Norm:  
-And there are hundreds of people alongside on the base doing the work. Like for them, it's day to day, even though it's in a remote place. Just like. You know the astronauts on ISS, on station. It's also just their job as well.
+And there are hundreds of people alongside on the base doing the work. Like for them, it's day to day, even though it's in a remote place. Just like, you know, the astronauts on ISS, on station. It's also just their job as well.
 
 [00:06:16] Ariel:  
 Yeah. So life actually at McMurdo Station. So McMurdo Station is the United States base. It's the largest base on all of Antarctica. And in the summer, which is when I went, it can host up to 1,000 people, like a whole lot of people. Yeah.

@@ -743,13 +743,13 @@ It’s a weird bulge.
 Can we come out on the record as saying that battery cases are dumb?
 
 [00:24:07] Adam:  
-Well. I don't like them because I keep my phone in my pocket, and they make it too thick.
+Well, I don't like them because I keep my phone in my pocket, and they make it too thick.
 
 [00:24:11] Will:  
 Well, and every time you get a new phone, you have to buy a new case.
 
 [00:24:15] Adam:  
-And cases look. The competition is good because those cases are cheap enough that it's not really necessarily a huge killer.
+And cases, look, the competition is good because those cases are cheap enough that it's not really necessarily a huge killer.
 
 [00:24:21] Will:  
 I don’t know, man, $100 is a lot for a case.

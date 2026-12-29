@@ -509,7 +509,7 @@ Just Like Heaven. You gave us all the keywords too. You gave us San Francisco gh
 It's not a terrible rom-com. It's enjoyable,
 
 [00:29:18] Will:  
-Norm. You won't get this, but there was a brief moment in the mid '90s when the real world was a real cultural zeitgeist. And oh yeah, when we have visitors of a certain age come to town, we'll often get the after we've done like the driving tour, the walking tour, something they'll be like, hey this is weird to ask, but do you know where the real world house is?
+Norm, you won't get this, but there was a brief moment in the mid '90s when the real world was a real cultural zeitgeist. And oh yeah, when we have visitors of a certain age come to town, we'll often get the - after we've done like the driving tour, the walking tour, something they'll be like, hey this is weird to ask, but do you know where the real world house is?
 
 [00:29:41] Adam:  
 Was it on Lombard Street?
