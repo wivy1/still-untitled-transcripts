@@ -458,7 +458,7 @@ Yeah, it was just a really even playing field for conversation and for learning 
 Safe space.
 
 [00:13:16] Adam:  
-I mean, a friend of mine who was an astrophysicist was saying, " You know, I love getting questions from experts in other fields using the wrong words to ask me questions, which makes me think about my work in this whole other way. And so I'm learning about my discipline, talking about it to explain it to someone else.
+I mean, a friend of mine who was an astrophysicist was saying, " You know, I love getting questions from experts in other fields using the wrong words to ask me questions, which makes me think about my work in this whole other way. And so I'm learning about my discipline, talking about it to explain it to someone else."
 
 [00:13:33] Will:  
 Well, I mean, it's one of the things that Norm and I have talked about over the years. Is like the mere act of being able to talk to somebody, a layperson, about what you do, makes you better at understand. Like reshaping the language that you use to discuss something makes you better at understanding the thing yourself.

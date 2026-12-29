@@ -1979,7 +1979,7 @@ We tried to book him for the Talking Room during the first live show.
 I remember that, and he responded quite like, " I wish I could do it, but I can't."
 
 [00:49:44] Will:  
-Oh, he was really, yeah, he was really into it. And then they announced that he was the director for Star Wars Eight, and Lucasfilm was like, " Nope. So yeah, here we are. But yeah,
+Oh, he was really, yeah, he was really into it. And then they announced that he was the director for Star Wars Eight, and Lucasfilm was like, " Nope." So yeah, here we are. But yeah,
 
 [00:49:54] Norm:  
 I can't wait.

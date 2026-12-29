@@ -425,7 +425,7 @@ Lava tubes. There you go.
 Okay, so
 
 [00:12:27] Adam:  
-And then you pointed, and I was like, " Do I have a lava tube on my shirt?
+And then you pointed, and I was like, " Do I have a lava tube on my shirt?"
 
 [00:12:29] Andy:  
 Yes. So lava tubes. A lot of people talk about that. The idea of both Mars and the Moon have lava tubes, and the idea

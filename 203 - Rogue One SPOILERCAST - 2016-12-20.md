@@ -830,7 +830,7 @@ An antagonist to the antagonist, which is as a conceptual, like you had the vill
 So,
 
 [00:20:28] Adam:  
-So I will say I sat and watched this with my friend Stephen at the Alamo Drafthouse on Friday, and every time Grand Moff Tarkin was on screen, Stephen turned to me and went. Polar Express.
+So I will say I sat and watched this with my friend Stephen at the Alamo Drafthouse on Friday, and every time Grand Moff Tarkin was on screen, Stephen turned to me and went, "Polar Express."
 
 [00:20:42] Norm:  
 Oh, come on! It wasn't that bad. It wasn't Beowulf. Here's, I mean, we've gone a long way with Jeff Bridges and Paul Walker.
