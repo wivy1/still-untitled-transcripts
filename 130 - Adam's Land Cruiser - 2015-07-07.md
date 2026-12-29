@@ -503,7 +503,7 @@ Like it could have made it. The reason I compare it to the Matrix is because for
 All right, [unclear: Yeah], I, I should watch it again I I don't have a segue but I wanted to talk a little bit about this week about a rekindling of an old love for me
 
 [00:11:07] Will:  
-Was this the thing that ended up with me laying on the ground in the mission last week
+Was this the thing that ended up with me laying on the ground in the mission last week?
 
 [00:11:07] Adam:  
 Yes

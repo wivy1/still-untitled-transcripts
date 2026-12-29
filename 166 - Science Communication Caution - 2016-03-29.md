@@ -434,7 +434,7 @@ Yeah. The list is ever because they take things out, they put things back in,
 Right?
 
 [00:08:56] Norm:  
-But and by not surfacing the list, then You have to trust Netflix to show you what they
+But - and by not surfacing the list, then you have to trust Netflix to show you what they -
 
 [00:09:06] Adam:  
 Think you want. Now, here is the problem I have with that: is on Netflix, it doesn't take me very much searching to feel like I've reached the end of what you've got to show me.

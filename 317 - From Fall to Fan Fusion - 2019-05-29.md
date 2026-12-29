@@ -425,10 +425,10 @@ Yeah.
 Because frankly and look we're now going to talk some spoilers like when Rocket and Nebula hold hands in Endgame it affected me that might be one of the most affecting bits and Gunn was saying that Rocket is him that the misfit that Rocket is is the character Gunn most identifies with
 
 [00:11:21] Will:  
-He's he he's a misanthrope who becomes a whatever an anthrop I don't know what the opposite misanthrope is
+He's he he's a misanthrope who becomes a - whatever, an anthrop. I don't know what the opposite misanthrope is.
 
 [00:11:29] Norm:  
-But in terms of escalation right if there if we spent 10 years in 22 films building up to this
+But in terms of escalation, right? If there - if we spent 10 years in 22 films building up to this -
 
 [00:11:34] Adam:  
 With Thanos. Is it Galacticus?

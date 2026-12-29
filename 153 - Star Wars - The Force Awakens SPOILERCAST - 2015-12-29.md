@@ -1241,7 +1241,7 @@ Because it was instantaneous.
 Yeah,
 
 [00:32:53] Norm:  
-There was no we're going to be in light speed for an hour and have a conversation
+There was no, "We're going to be in light speed for an hour and have a conversation."
 
 [00:32:56] Will:  
 Or three days like to get from Tatooine to Alderaan.

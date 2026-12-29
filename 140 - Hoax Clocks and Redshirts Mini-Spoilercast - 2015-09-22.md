@@ -929,7 +929,7 @@ Right?
 And the characters, the main characters, at least, don't realize that they're being influenced by some writer in the past writing their television show.
 
 [00:24:17] Will:  
-It's interesting because the universe, when it's not under control of the narrative, which is the
+It's interesting because the universe, when it's not under control of the narrative, which is the -
 
 [00:24:17] Unknown speaker:  
 Right.

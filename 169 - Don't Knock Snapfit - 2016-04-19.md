@@ -236,7 +236,7 @@ That's right, and I want to get recommendations. I'm now subscribed to the Reddi
 Yeah,
 
 [00:04:47] Norm:  
-where people and a lot of those first posts are posts where people it's their first time building
+Where people - and a lot of those first posts are posts where people - it's their first time building.
 
 [00:04:52] Adam:  
 Gunpla doesn't not roll off.

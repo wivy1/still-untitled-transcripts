@@ -245,7 +245,7 @@ And there's a beautiful Camperdown Cemetery. I wrote about that in a blog post. 
 Like more respectful. They don't know when to cheer or how loud to cheer.
 
 [00:06:50] Adam:  
-It's not. Respectful, and not to say that they were disrespectful. It's just I think it's less of a thing to ah yell at a concert. It's like oh here at a concert, and so we're going to watch it. There's a notable thing in the U.S. You get a lot on stage by talking about the city you're in. People love it in the U.S. when you talk about their city.
+It's not respectful, and not to say that they were disrespectful. It's just I think it's less of a thing to ah yell at a concert. It's like oh here at a concert, and so we're going to watch it. There's a notable thing in the U.S. You get a lot on stage by talking about the city you're in. People love it in the U.S. when you talk about their city.
 
 [00:07:16] Will:  
 Hello, San Francisco.
