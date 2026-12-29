@@ -734,10 +734,10 @@ Yeah.
 Wow. There's. I mean, I think the romantic comedy has more evolved to the romantic dramedy. Drama is more an important part of that story than just the romance and the comedy.
 
 [00:15:34] Adam:  
-Yeah, and I'm not sure that's the right. I'm not sure that's a good thing. I like a good bridesmaids.
+Yeah, and I'm not sure that's the right. I'm not sure that's a good thing. I like a good Bridesmaids.
 
 [00:15:41] Will:  
-I think bridesmaids is a gross out comedy.
+I think Bridesmaids is a gross out comedy.
 
 [00:15:42] Adam:  
 You're right. Bridesmaids is much more dramatic than it leads you to believe it will be. Yeah,

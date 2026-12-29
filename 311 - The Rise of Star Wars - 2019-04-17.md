@@ -113,7 +113,7 @@ And then I went over to Pasadena for the Monsterpalooza, the spring Monsterpaloo
 Whoa.
 
 [00:02:02] Norm:  
-Which is more in time for halloween it's a little smaller this is a if you haven't heard of it it's a massive creature effects and makeup conference for fans which you have a lot of luminaries in that in the special effects world who attend who do panels and talk about their past work
+Which is more in time for Halloween. It's a little smaller. This is a... if you haven't heard of it, it's a massive creature effects and makeup conference for fans, which you have a lot of luminaries in that, in the special effects world, who attend, who do panels and talk about their past work.
 
 [00:02:20] Jeremy:  
 Yep

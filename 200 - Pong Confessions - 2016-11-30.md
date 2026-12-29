@@ -251,7 +251,7 @@ No, I don't think so.
 I'm not. I'm not mentioning any names, but people I know.
 
 [00:09:33] Adam:  
-Look, when we talk about fake, there's two kinds of fake. There's is it CG, and my answer to that is I think steadfastly no. And the other question is, is it fake because they took 1,000 tries and only showed a successful one. That's not fake.
+Look, when we talk about fake, there's two kinds of fake. There's is it CG, and my answer to that is I think steadfastly no. And the other question is, is it fake because they took 1,000 tries and only showed a successful one? That's not fake.
 
 [00:09:45] Unknown speaker:  
 That's something else.

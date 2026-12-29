@@ -461,7 +461,7 @@ Welcome to my world.
 It's also it's about journalism, and it's about the perception of the media, and it's funny when you when they're in the Hall of Justice, and all those other journalists are riffing with each other, and then the farce that becomes how they want to tell their angles for the story, right? Like that's something that even. 20 years ago would be difficult to understand, like how important it was for those newspaper writers, like how they the story they told about a crime was how the entire city would understand it, and they were still writing clickbait.
 
 [00:19:14] Adam:  
-They totally were writing clickbait, and the film does not think much of journalists. In fact, it's opening salvo is that text that says, " Oh, this shouldn't." It literally is like wink, wink, wacka, wacka, telling you this has no resemblance to modern day reporters. Wink, wink.
+They totally were writing clickbait, and the film does not think much of journalists. In fact, its opening salvo is that text that says, " Oh, this shouldn't." It literally is like wink, wink, wacka, wacka, telling you this has no resemblance to modern day reporters. Wink, wink.
 
 [00:19:32] Will:  
 Well, but I mean, when but did was the movie supposed to take place in the '20s or '30s? Like that's the thing I don't get.

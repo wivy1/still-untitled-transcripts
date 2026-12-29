@@ -1112,7 +1112,7 @@ All right,
 Okay.
 
 [00:27:50] Adam:  
-I think we have spent as much time as we ought to on passengers.
+I think we have spent as much time as we ought to on Passengers.
 
 [00:27:55] Will:  
 Like I just I was so bummed out watching the movie because the script was so interesting and challenging. Like it was hard, and it's a it's so gorgeous. The ship is so gorgeous.

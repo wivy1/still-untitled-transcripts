@@ -551,7 +551,7 @@ Still haven't seen the movie.
 Oh, what movie? I deny that there's a movie. I haven't seen it. I'm not interested.
 
 [00:12:40] Will:  
-Norm, you were talking about * Rick and Morty* before we sat down.
+Norm, you were talking about Rick and Morty before we sat down.
 
 [00:12:42] Norm:  
 Yeah, talking about recommendations.

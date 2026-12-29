@@ -41,7 +41,7 @@ Who is it? I think somebody last night tweeted something hilarious, mixing and m
 Those are my favorite kind of harmless baiting of Twitter trolls. But I did actually go back and watch the first couple of episodes of Voyager the other night because I realized I was talking to a friend about Star Trek and we talked about DS9, which I never watched. I think I'm going to embark on a full rewatch of that because people seem to love it. And they were like, " Look, Voyager is way better than it got credit for at the time," and. The first episode is a kind of a banger. The first couple episodes, but it is showing its age in a way a lot of '90s TV is in that it's really low resolution. It's really really grainy and kind of crappy. The transfer that they use on, I guess Netflix or Hulu or wherever I was watching it was is awful. Hmm. But yeah, I mean, it seemed and the effects are like early CG bad.
 
 [00:01:26] Norm:  
-The '90s are going to be a really interesting place. 50 Years down from now, when we look back at the history of television and film, because up from film to the late '80s, everything was shot on film. TV, right? TV Star Trek Next Generation was maybe edited on video, but shot on film.
+The '90s are going to be a really interesting place. 50 years down from now, when we look back at the history of television and film, because up from film to the late '80s, everything was shot on film. TV, right? TV Star Trek Next Generation was maybe edited on video, but shot on film.
 
 [00:01:43] Adam:  
 Right.

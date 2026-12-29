@@ -467,7 +467,7 @@ Yeah, but you wanted it in a different material.
 Yeah, yeah. But I can also once I've designed the files, I can make as many as I want on my own.
 
 [00:19:00] Adam:  
-Yeah, I guess. But I mean, as long as you're not providing those files to other people and taking up their market share. To me, again, I still think you're within a reasonable moral ground. Again, that's arguable, but I feel pretty good.
+Yeah, I guess. But I mean, as long as you're not providing those files to other people and taking up their market share, to me, again, I still think you're within a reasonable moral ground. Again, that's arguable, but I feel pretty good.
 
 [00:19:15] Simone:  
 Yeah, no, gosh,

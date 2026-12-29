@@ -776,7 +776,7 @@ And Bourne too. Bourne had a big impact too, because Bourne was a Bond movie tha
 I agree.
 
 [00:25:24] Will:  
-But I thought this movie, like I liked the amount of camp. It appealed to me on a level that, like I like the Roger Moore movies. I've watched all of them. But I felt like the best part about this movie is are the rules. The rules of this world are awesome.
+But I thought this movie, like I liked the amount of camp. It appealed to me on a level that, like I like the Roger Moore movies. I've watched all of them. But I felt like the best part about this movie are the rules. The rules of this world are awesome.
 
 [00:25:39] Unknown:  
 The rules.

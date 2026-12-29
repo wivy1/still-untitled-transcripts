@@ -89,7 +89,7 @@ I think you're correct about that. Structured is like someone did get around to 
 Boss that
 
 [00:01:51] Adam:  
-Undercover boss, my Life on the D-List.
+Undercover Boss, My Life on the D-List.
 
 [00:01:53] Sam Farrell:  
 Diners, Drive-Ins and Dives. Yeah.

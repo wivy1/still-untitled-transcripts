@@ -998,7 +998,7 @@ We will be filming this as well.
 I assume it's one of those things that you build one set of legs, and then you just replicate that seven or eight times, right?
 
 [00:19:13] Adam:  
-It is a lot of repetition. There are some critical mechanical things going on that. Oh, so the second part is that Theo came here for lunch a couple of days later. We spent a couple of hours here talking story and talking about stuff, and I showed him my design. I showed him my drawings. I showed him what I am building it out of, and. He gave me a couple of really critical pieces of information about how the feet work that is really cool.
+It is a lot of repetition. There are some critical mechanical things going on that. Oh, so the second part is that Theo came here for lunch a couple of days later. We spent a couple of hours here talking story and talking about stuff, and I showed him my design. I showed him my drawings. I showed him what I am building it out of, and he gave me a couple of really critical pieces of information about how the feet work that is really cool.
 
 [00:19:13] Will:  
 Oh,

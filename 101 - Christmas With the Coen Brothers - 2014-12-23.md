@@ -662,7 +662,7 @@ So, what do you guys want for Christmas? I mean, we're adults now, so it's like
 I buy stuff if I want.
 
 [00:11:43] Norm:  
-We are. I think the people at this table are probably the worst people to get Christmas presents for. I specifically have things that I telegraph, and I know I will not buy, even though I want, because I know they are will be they are easy Christmas presents for people to buy me, and they falls between the stuff that's too easy for me to buy, like I was mentioning books earlier.
+We are. I think the people at this table are probably the worst people to get Christmas presents for. I specifically have things that I telegraph, and I know I will not buy, even though I want, because I know they are - will be - they are easy Christmas presents for people to buy me, and they falls between the stuff that's too easy for me to buy, like I was mentioning books earlier.
 
 [00:12:01] Adam:  
 That is both awesome and a little weird.

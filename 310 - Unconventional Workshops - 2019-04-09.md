@@ -95,7 +95,7 @@ You only saw the preview.
 Oh my gosh!
 
 [00:01:53] Melissa:  
-Yeah. So not not everyone sees has seen any of this yet. They saw little snippets, but also like remember last. Podcast, we talked about the gorget.
+Yeah. So not not everyone sees has seen any of this yet. They saw little snippets, but also like remember last podcast, we talked about the gorget.
 
 [00:02:00] Adam:  
 Mm-hmm. You've got some of those.

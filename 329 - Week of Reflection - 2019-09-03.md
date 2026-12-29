@@ -62,7 +62,7 @@ Oh, nice.
 And I was just like, that is surprisingly chill. That that like I was expecting them to be like, no, under no circumstances is this car to go on Black Rock Mesa. Yada yada yada.
 
 [00:01:40] Adam:  
-There's A certain amount of like you just can't stop it.
+There's a certain amount of like you just can't stop it.
 
 [00:01:43] Will:  
 Yeah,

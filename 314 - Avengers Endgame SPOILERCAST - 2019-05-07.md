@@ -137,7 +137,7 @@ And for that one, it made $250 million.
 Yeah.
 
 [00:01:52] Norm:  
-An opening weekend, which is astounding. Infinity War made just about the same. This movie made $350 million. There were $100 million. On the table still,
+An opening weekend, which is astounding. Infinity War made just about the same. This movie made $350 million. There were $100 million on the table still.
 
 [00:02:03] Will:  
 Yeah,

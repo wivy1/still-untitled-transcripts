@@ -863,7 +863,7 @@ Wow. December in San Francisco. It's been raining a lot. That's perfect reason t
 It's been so great with the rain. I love the rain so much. I we didn't have a lot for years here, so every time we get it, it's a real special occasion.
 
 [00:28:19] Norm:  
-They finished the Kubrick exhibit this yesterday. At the Jewish Contemporary Museum, so the maze. I think they're moving that somewhere else.
+They finished the Kubrick exhibit this yesterday at the Jewish Contemporary Museum, so the maze. I think they're moving that somewhere else.
 
 [00:28:28] Adam:  
 It goes back into its box, and I believe it goes to Mexico City.

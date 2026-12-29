@@ -968,7 +968,7 @@ And all of these movies adapted from Elmore Leonard novels. So his great thing a
 Well, the his characters have cadence, like their voices have a kind of boom, boom, boom.
 
 [00:29:09] Adam:  
-Nobody writes better dialogue. Nobody writes better dialogue, and even with missing words and a patois, like criminal underclass, and all of that. I mean, Elmore Leonard is one of the was he's RIP. I really, I'm sad that he passed away this year. One of the great voices of American speech, totally, and really frequently gets made into terrific adaptations. There is a really abysmal one, which is called The Big Bounce, starring Luke Wilson and Morgan Freeman.
+Nobody writes better dialogue. Nobody writes better dialogue, and even with missing words and a patois, like criminal underclass, and all of that. I mean, Elmore Leonard is one of the - was - he's RIP. I really - I'm sad that he passed away this year. One of the great voices of American speech, totally, and really frequently gets made into terrific adaptations. There is a really abysmal one, which is called The Big Bounce, starring Luke Wilson and Morgan Freeman.
 
 [00:29:46] Will:  
 Oh,

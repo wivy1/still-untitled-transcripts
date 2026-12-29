@@ -263,7 +263,7 @@ No kelsey grammers.
 Entertainment.
 
 [00:09:11] Adam:  
-And so, a bunch of their Karamazovs and other friends do a Chautauqua in the summers on the west north in the northwest, and they do it every summer for a month. And so there was a whole group of them there, and all of them are jugglers. And they kept on coming up saying all of us as jugglers realize that the skills learning to juggle are the same. They're analogous. And they said we've all actually talked about writing a piece like that. So it was really lovely to see how you weaved that into being a serial skill collector and how that informed how that helped create you. And we made all sorts of plans to meet up at other points in the future to actually juggle together.
+And so, a bunch of their Karamazovs and other friends do a Chautauqua in the summers on the west, north - in the northwest, and they do it every summer for a month. And so there was a whole group of them there, and all of them are jugglers. And they kept on coming up saying all of us as jugglers realize that the skills learning to juggle are the same. They're analogous. And they said we've all actually talked about writing a piece like that. So it was really lovely to see how you weaved that into being a serial skill collector and how that informed - how that helped create you. And we made all sorts of plans to meet up at other points in the future to actually juggle together.
 
 [00:09:53] Norm:  
 So cool!

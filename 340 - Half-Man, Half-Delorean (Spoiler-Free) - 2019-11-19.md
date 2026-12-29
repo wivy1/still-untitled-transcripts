@@ -527,7 +527,7 @@ So we're going to talk about it in a spoiler-free. We may talk about some broad 
 Yes, more about the way that their approach to making this serialized television, Star Wars.
 
 [00:15:04] Adam:  
-But the first thing you need to know is that it's really clear that this series seems to be going in a lone wolf and cub direction. Now, famously, Lucas based a lot of the plot of the original Star Wars films on Japanese samurai films,
+But the first thing you need to know is that it's really clear that this series seems to be going in a Lone Wolf and Cub direction. Now, famously, Lucas based a lot of the plot of the original Star Wars films on Japanese samurai films,
 
 [00:15:18] Will:  
 Hidden Fortress.

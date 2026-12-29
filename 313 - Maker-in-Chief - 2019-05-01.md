@@ -134,7 +134,7 @@ There has been a lot going on. There are a lot of projects to alert people to. I
 There's a copy.
 
 [00:01:33] Adam:  
-Here is a copy. So, a couple of things when you write a book, which is harder than I. Everyone says writing a book is hard.
+Here is a copy. So, a couple of things when you write a book, which is harder than I... Everyone says writing a book is hard.
 
 [00:01:40] Will:  
 It's hard.

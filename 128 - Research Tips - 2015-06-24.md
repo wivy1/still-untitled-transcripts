@@ -185,7 +185,7 @@ It's a problem of indexing. It's how the internet and you know search engines, e
 Totally different paradigm, and we tend to think culturally of the internet as a sort of a neutral repository, but it is so not. And when you're trying to find information on something, I mean one of the first sort of sea changes in my doing research was I realized, oh wow, the internet doesn't have everything on it. In fact, it's only got the top layer of everything on it. There are many places it goes very deep, but for the most part, we're talking about a surface layer, and it's a great place to start looking, but it's not where you're going to necessarily find everything.
 
 [00:06:11] Will:  
-Well, the thing that you find is that the thing that I found is that in the old days, in the early days of the internet, pre Google, which to me the shift on the internet was when Google came, all of a sudden search was good, and before that, it was something you kind of muddled through to maybe get to something that would lead to three links down the thing that you actually wanted.
+Well, the thing that you find is that - the thing that I found is that in the old days, in the early days of the internet, pre Google, which to me the shift on the internet was when Google came, all of a sudden search was good, and before that, it was something you kind of muddled through to maybe get to something that would lead to three links down the thing that you actually wanted.
 
 [00:06:28] Adam:  
 Right.

@@ -572,7 +572,7 @@ But you end up you do end up using it somewhere. I mean, it goes into your brain
 Intangibles, externalities, all the human aspect.
 
 [00:17:51] Adam:  
-Yes, and the amount that I brought to jobs where, when I was allowed to breathe a little bit and go out and learn stuff, what I brought back to those jobs was a hundredfold. And actually, this is I didn't think we were going to go here, but I didn't think forward about going here, but I realized that one of the best jobs I had for the for a while was working for Jamie Hyneman.
+Yes, and the amount that I brought to jobs where, when I was allowed to breathe a little bit and go out and learn stuff, what I brought back to those jobs was a hundredfold. And actually, this is - I didn't think we were going to go here, but I didn't think forward about going here, but I realized that one of the best jobs I had for a while was working for Jamie Hyneman.
 
 [00:18:16] Will:  
 This is pre MythBusters.

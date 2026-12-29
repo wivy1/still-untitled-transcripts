@@ -458,7 +458,7 @@ Are you guys only watching old stuff? Is that why? Where you find the most comfo
 Ah, no, actually, we saw that. Let's see what went up last night. Insecure. New season of Insecure premiered last night, and so did a new season of Killing Eve, and also Run, which is Phoebe Waller-Bridge's new project, also had its first episode premiere. HBO released all the things last night.
 
 [00:22:18] Will:  
-Apple TV opened up Apple TV Plus to everyone last week, and if you haven't had a chance, for all mankind is on there, and it's not perfect, but it's really neat, and the costumes and props are really well done. It's absolutely lovely work.
+Apple TV opened up Apple TV Plus to everyone last week, and if you haven't had a chance, For All Mankind is on there, and it's not perfect, but it's really neat, and the costumes and props are really well done. It's absolutely lovely work.
 
 [00:22:33] Adam:  
 I gotta get on that.

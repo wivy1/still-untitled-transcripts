@@ -89,10 +89,10 @@ But Endgame. Okay, you went to see it. Did you see it in like IMAX or a regular 
 I just saw it in a regular theater twice.
 
 [00:01:36] Norm:  
-Was it packed? Still,
+Was it packed still?
 
 [00:01:37] Adam:  
-Yeah, both times. In fact, yeah, we had to. We saw it at the Alamo Drafthouse the second time, and yeah, we were off to the side.
+Yeah, both times. In fact, yeah, we had to... We saw it at the Alamo Drafthouse the second time, and yeah, we were off to the side.
 
 [00:01:45] Norm:  
 Wow, I'm glad to hear that. People who are watching the box office are nervous now because the drop off. It's closed its run in some places overseas. I think it's wrapped up its run in China, and so it might not beat Avatar as the highest-grossing film ever, even though everyone thought it was a foregone conclusion,

@@ -338,7 +338,7 @@ They're all like six and a half feet tall. They're there, and you know their eye
 The wrong decade for platform shoes.
 
 [00:08:03] Adam:  
-Yes, exactly. And while we're there, we are like hanging out, and we're like trying to fit in, and we totally don't fit in. The three of us. It is a John Hughes movie to film us against the background of this party. And a dude walks up to us and says, "Are you guys nerds?" And I was like, "Yeah, it's time for me to go."
+Yes, exactly. And while we're there, we are like hanging out, and we're like trying to fit in, and we totally don't fit in, the three of us. It is a John Hughes movie to film us against the background of this party. And a dude walks up to us and says, "Are you guys nerds?" And I was like, "Yeah, it's time for me to go."
 
 [00:08:28] Will:  
 That's when the forced perspective zoom comes in. Somebody screams, “Nerds!”
@@ -1217,7 +1217,7 @@ The second unit director was also the fight coordinator, which is I can't rememb
 Yeah,
 
 [00:30:48] Adam:  
-He was both directing them and choreographing them. They really had. I mean, I like to point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
+He was both directing them and choreographing them. They really had - I mean, I like to point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
 
 [00:31:01] Will:  
 It’s like MTV.

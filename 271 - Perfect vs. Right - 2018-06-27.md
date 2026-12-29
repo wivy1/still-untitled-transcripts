@@ -158,7 +158,7 @@ Arthur. Wow.
 Yeah. Oh, the Beyond. What a messed up movie that is. Dinner with Andre. The only movie that Roger Ebert ever said was a genreless film. That's all 1981.
 
 [00:06:21] Norm:  
-The even the first six of those you could say are like seminal films in
+Even the first six of those you could say are like seminal films in
 
 [00:06:25] Adam:  
 Completely.

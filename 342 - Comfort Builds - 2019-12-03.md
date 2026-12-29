@@ -938,7 +938,7 @@ So satisfying
 Place for it, and drawers and the mats hang on the side. But yeah, I'll draw something up now that it's been made with measurements and all that.
 
 [00:31:31] Adam:  
-It's just a fabulous addition to the shop, and I think we it's a trick. The question is, do you put a plex cover on it? Because if you do, well, if you put a cover on it. Then you're gonna put stuff on the cover,
+It's just a fabulous addition to the shop, and I think we it's a trick. The question is, do you put a plex cover on it? Because if you do, well, if you put a cover on it, then you're gonna put stuff on the cover,
 
 [00:31:46] Jen Schachter:  
 Right?

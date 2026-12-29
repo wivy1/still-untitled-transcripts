@@ -821,7 +821,7 @@ Oh, you didn't get what the dialogue was.
 No,
 
 [00:30:40] Norm:  
-So we just saw two polyglots. Having conversations with each other.
+So we just saw two polyglots having conversations with each other.
 
 [00:30:45] Adam:  
 That would so. And whenever I'm asked what a superpower would I choose, flight or invisibility, I always think I'd rather speak every language. To me, that would be the most amazing.

@@ -221,7 +221,7 @@ Yeah. It gives them an intimacy with the suit and an ability to push it to its l
 Yeah, even my wife Tania was. In fact, I think I was telling Adam recently on a discussion we were having that Tania built the suit of Uncle Les in Braindead, and then had to wear it, which is the one where the spine has been ripped out of the back of Les's body and the head's bobbing around. So. Tania spent the whole day gripping her ankles, bent double at the stomach, waddling around in her suit. Ultimately, became very unwell. But you know you do what you got to do.
 
 [00:11:06] Adam:  
-One of the things I love that you do, Richard, is you don't just you aren't just a service provider here. You very much take it as your personal mission to uplift and push out front New Zealand artists and craftspeople. And Johnny here is a beneficiary of that and also an incredible talent. And we've done a bunch of tested videos about your stuff.
+One of the things I love that you do, Richard, is you don't just you aren't just a service provider here. You very much take it as your personal mission to uplift and push out front New Zealand artists and craftspeople. And Johnny here is a beneficiary of that and also an incredible talent. And we've done a bunch of Tested videos about your stuff.
 
 [00:11:30] Norm:  
 Do you remember that first time we covered your labyrinth?

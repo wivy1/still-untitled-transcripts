@@ -323,7 +323,7 @@ I think you should explain what Nation of Makers is. In case people don't rememb
 So Nation of Makers is a nonprofit that grew out of work that the Obama White House Office of Science and Technology Policy was doing to equalize access to making for kids and people all across the country in all different socioeconomic strata.
 
 [00:07:00] Will:  
-So you did a series of videos. In different makerspaces and schools and stuff like that.
+So you did a series of videos in different makerspaces and schools and stuff like that.
 
 [00:07:04] Adam:  
 That was sponsored by Chevron. Yeah twenty 2016 and 2017.

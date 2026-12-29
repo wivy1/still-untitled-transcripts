@@ -431,7 +431,7 @@ The invention of the smart, self-aware action movie over the last say 15 years, 
 Yes.
 
 [00:08:10] Will:  
-And I'm trying... I've been looking for a while to try to figure out what the starting point for this was. I kind of want to think it was Mission Impossible three, somewhere around there. But the self-aware script for an action movie that that culminated with like the Avengers and Guardians of the Galaxy, where the whole thing is kind of a wink and a nod to the audience,
+And I'm trying... I've been looking for a while to try to figure out what the starting point for this was. I kind of want to think it was Mission Impossible three, somewhere around there. But the self-aware script for an action movie that culminated with like the Avengers and Guardians of the Galaxy, where the whole thing is kind of a wink and a nod to the audience,
 
 [00:08:28] Adam:  
 Right,

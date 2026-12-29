@@ -632,7 +632,7 @@ And chaos cannot rule over the goodness of man. Way too heavy-handed, and we get
 And I also thought that the whole Harvey Dent line was was was felt like overkill because the Joker is the center of that movie.
 
 [00:16:02] Norm:  
-And where the only two movies, the big two movies he's done after the Batman movies, Inception and Interstellar. And Inception, while I think much better movie than Interstellar, ended ambiguously, and I love that the spinning top at the end and wondering and making you look back at the movie. I think a lot of people didn't like that, and this movie has three extra endings that it doesn't need.
+And where the only two movies, the big two movies he's done after the Batman movies, Inception and Interstellar. And Inception, while I think much better movie than Interstellar, ended ambiguously, and I love that - the spinning top at the end and wondering and making you look back at the movie. I think a lot of people didn't like that, and this movie has three extra endings that it doesn't need.
 
 [00:16:23] Adam:  
 No.
@@ -1121,7 +1121,7 @@ Wow. Last year, Gravity was nominated for Best Picture, and Gravity. I mean, a l
 No.
 
 [00:25:37] Norm:  
-And this year, if you look at the pantheon of movies, that have come this year, nothing. There's no contenders. It's a really bleak year in terms of mass market movies that are both commercially successful and have emotional resonance, and I think. This was the movie that people had their hopes on, and it was his to lose. And I don't think it's worthy.
+And this year, if you look at the pantheon of movies, that have come this year, nothing. There's no contenders. It's a really bleak year in terms of mass market movies that are both commercially successful and have emotional resonance, and I think this was the movie that people had their hopes on, and it was his to lose. And I don't think it's worthy.
 
 [00:25:56] Adam:  
 Yeah. Interesting.
