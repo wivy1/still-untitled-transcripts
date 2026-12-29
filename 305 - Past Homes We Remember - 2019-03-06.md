@@ -493,7 +493,7 @@ His career comes out at this perfect moment in time when everything's a little b
 [00:14:21] Will:  
 Yeah,
 
-[00:14:21] Adam:  
+[00:14:25] Adam:  
 And all those guys can kind of cut loose and do, but
 
 [00:14:27] Will:  

@@ -247,7 +247,7 @@ And that's simply information that's been gated journals and through paywalls.
 [00:09:04] Kevin:  
 Yes,
 
-[00:09:04] Norm:  
+[00:09:08] Norm:  
 And very difficult to be democratized.
 
 [00:09:10] Adam:  

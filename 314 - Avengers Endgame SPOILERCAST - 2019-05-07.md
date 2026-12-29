@@ -346,7 +346,7 @@ Than in Captain Marvel, and they talked about that. It was really fascinating. I
 [00:08:17] Norm:  
 Right?
 
-[00:08:17] Will:  
+[00:08:21] Will:  
 So things like how they're styled and
 
 [00:08:24] Adam:  
