@@ -650,7 +650,7 @@ The way this, I so again, if you are listening to this and you haven't watched t
 Too late,
 
 [00:24:13] Adam:  
-But that central thread of the conflict between Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not. A ex an exclusive order, but that the force was something that anybody could access.
+But that central thread of the conflict between Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not an exclusive order, but that the force was something that anybody could access.
 
 [00:24:42] Will:  
 Ben says that in the first Obi Wan Kenobi says in the first movie it flows through all of us. It's between the rock and the stone, and Yoda says in the second movie. Like

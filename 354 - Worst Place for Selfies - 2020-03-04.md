@@ -713,7 +713,7 @@ A Japanese restaurant called Uchi. Oh, okay. Really, really stunning, delicious.
 Omakase is where the chef just keeps bringing you food, and you don't get to choose.
 
 [00:21:35] Adam:  
-Exactly. We just. I don't like uni. That's the only thing.
+Exactly. We just - I don't like uni. That's the only thing.
 
 [00:21:38] Will:  
 Sometimes you got to just suck it up and eat the uni, Adam.

@@ -173,7 +173,7 @@ I guess that's the difference. Maybe we're the same. You just have made so much 
 Well, I am also a very profligate collector. This is also true.
 
 [00:04:38] Norm:  
-Wall Street Journal had that story. I felt most seen when you have a box of cords that you will never use, right? Like a everyone has a bin of USB cords.
+Wall Street Journal had that story. I felt most seen when you have a box of cords that you will never use, right? Like everyone has a bin of USB cords.
 
 [00:04:46] Adam:  
 Yes.
@@ -191,7 +191,7 @@ Yeah. You know it's funny. I like talk to crowds and I'll do appearances, like I
 Yeah, sure.
 
 [00:04:55] Adam:  
-And people ask you questions about your process and about how you store and move things around the cabin. And one of the ones that this is a joke I've been working on, which is to explain to a crowd that every one of us has a drawer in the kitchen that you haven't seen the bottom of in a decade.
+And people ask you questions about your process and about how you store and move things around the cabin. And one of the ones that - this is a joke I've been working on, which is to explain to a crowd that every one of us has a drawer in the kitchen that you haven't seen the bottom of in a decade.
 
 [00:05:11] Mark Rober:  
 That's right,

@@ -830,7 +830,7 @@ They felt like studio notes to me.
 Oh.
 
 [00:17:19] Adam:  
-We need this, this, and this in the last three minutes of the movie.
+"We need this, this, and this in the last three minutes of the movie."
 
 [00:17:22] Will:  
 Oh. It's important that we hint at the next villain
@@ -1073,7 +1073,7 @@ I love Donner Superman One and Two. They're incredibly dated. They're really che
 I like that movie too.
 
 [00:22:14] Adam:  
-I went and saw it twice in the theater. My review of it was Superman loves you. I mean, that like the movie itself has respect for you and like
+I went and saw it twice in the theater. My review of it was, "Superman loves you." I mean, that like the movie itself has respect for you and like
 
 [00:22:22] Norm:  
 Loves Donner. Superman loves Donner more than you.

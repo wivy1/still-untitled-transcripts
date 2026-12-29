@@ -821,7 +821,7 @@ Yeah.
 Every day up there on the space station, to take those ingredients and put together something maybe more awesome.
 
 [00:17:18] Will:  
-So, but the pitch that we gave to NASA was basically, " Hey, or to the CSA actually, because we were working with them through Commander Hadfield, was that we wanted to do the Apollo 13 thing for space food. This is what you have,
+So, but the pitch that we gave to NASA was basically, hey, or to the CSA actually, because we were working with them through Commander Hadfield, was that we wanted to do the Apollo 13 thing for space food. This is what you have,
 
 [00:17:36] Adam:  
 Right? Yes,

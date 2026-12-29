@@ -146,7 +146,7 @@ It's about freelance stringers who go out and get local news stories.
 Yes, yes,
 
 [00:05:04] Will:  
-Yes. You know the traditional: if it bleeds, it's it leads.
+Yes. You know the traditional: if it bleeds, it leads.
 
 [00:05:07] Norm:  
 For UAVs, it's a technology that we've said it before. It's so easily accessible, the because the barrier entry is so low,
@@ -350,7 +350,7 @@ Yeah.
 And congratulations.
 
 [00:10:48] Adam:  
-Ah, thank you very much. Mythbusters nominated for best structured reality.
+Ah, thank you very much. MythBusters nominated for best structured reality.
 
 [00:10:52] Will:  
 Is that structured means that you don't have scripts?
@@ -398,7 +398,7 @@ Value on the bottom.
 I'm voting for Antiques Roadshow this year. Okay. Look, they have 12 nominations.
 
 [00:12:27] Will:  
-So is this is Emmys operate on TV seasons, right? So this is the season that started in 2014 and ended in 2015.
+So Emmys operate on TV seasons, right? So this is the season that started in 2014 and ended in 2015.
 
 [00:12:33] Adam:  
 Yeah, and I think it's May to. I can't remember when

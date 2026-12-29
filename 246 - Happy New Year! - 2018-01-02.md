@@ -956,7 +956,7 @@ Wow, do you have to down crank its resolution to watch older movies? Because I f
 They oh the upscaling's been okay. I mean, because the graininess I you sometimes see, but it's fine.
 
 [00:23:33] Adam:  
-A friend of mine was teaching a film class at SF State, and he knows Walter Murch and brought Walter Murch in to give a lecture to the students. If you don't know who Walter Murch is, look him up. He's an absolute legend and a genius. And Walter Murch came in, and they the college's video projector. Walter Murch looked at it and was like, "No, we can't show my movie on this." He's like, it's upscaled and it's making my movie look like a soap opera. It's over sharpening it, and unless we can down crank it, there's no reason to watch an old movie on this this terrible upscaling projector.
+A friend of mine was teaching a film class at SF State, and he knows Walter Murch and brought Walter Murch in to give a lecture to the students. If you don't know who Walter Murch is, look him up. He's an absolute legend and a genius. And Walter Murch came in, and they the college's video projector. Walter Murch looked at it and was like, "No, we can't show my movie on this." He's like, "It's upscaled and it's making my movie look like a soap opera. It's over sharpening it, and unless we can down crank it, there's no reason to watch an old movie on this this terrible upscaling projector."
 
 [00:24:07] Norm:  
 Yeah, you don't. You only need to tweak and tune, and that's part of the joy of like buying. It's part of the frustration and joy. Like people are spending money on these TVs these days. I'm sure a significant portion of those people don't even have the HDR enabled or something, right?

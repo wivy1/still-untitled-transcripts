@@ -71,10 +71,10 @@ Yeah, I mean, this was the thing that I found so fascinating about actually goin
 And they're in Star Trek.
 
 [00:04:09] Ariel:  
-Yeah, and they’re in Star Trek Discovery. Yeah they've blown up in popularity. You can find tardigrades in on the top of a glacier that I went, and in a bunch of different locations in Antarctica. But you can also find them in your own backyard, or in sidewalks, or anywhere on Earth. And so this is what I sort of really found about being in Antarctica: is on one hand, yes, it's this like foreign place, and it is very different. But there's also so much about it that's very familiar.
+Yeah, and they’re in Star Trek Discovery. Yeah they've blown up in popularity. You can find tardigrades on the top of a glacier that I went, and in a bunch of different locations in Antarctica. But you can also find them in your own backyard, or in sidewalks, or anywhere on Earth. And so this is what I sort of really found about being in Antarctica: is on one hand, yes, it's this like foreign place, and it is very different. But there's also so much about it that's very familiar.
 
 [00:04:37] Norm:  
-And I think a lot of people associate Antarctica with the remoteness of it, at least with its how it's presented in popular culture. Obviously, like the base is like the thing.
+And I think a lot of people associate Antarctica with the remoteness of it, at least with how it's presented in popular culture. Obviously, like the base is like The Thing.
 
 [00:04:49] Ariel:  
 That's what everyone has told me to watch, and I haven't yet.
@@ -104,7 +104,7 @@ Yeah. So life actually at McMurdo Station. So McMurdo Station is the United Stat
 But I mean, that's still a tiny town by like North American standards.
 
 [00:06:35] Norm:  
-It's way more than the thing, though. The thing you have like
+It's way more than The Thing, though. The Thing you have like
 
 [00:06:37] Will:  
 Well, that's a dozen,

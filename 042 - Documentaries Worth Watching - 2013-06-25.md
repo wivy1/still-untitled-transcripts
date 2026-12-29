@@ -881,7 +881,7 @@ Yes
 Excellent documentaries because apparently you can just scoop them up by the thousand.
 
 [00:21:01] Norm:  
-Oh yeah they're cheap for HBO or for Netflix to get rights to as opposed to a blockbuster film and distribution for documentary films because they don't make prints they don't make 4,000 prints that they do for movies you have to either wait you know be aware of these documentaries or see them when they're in your town or likely find them on HBO or Netflix.
+Oh yeah they're cheap for HBO or for Netflix to get rights to as opposed to a blockbuster film and distribution for documentary films because they don't make prints they don't make 4,000 prints that they do for movies. You have to either wait, you know, be aware of these documentaries or see them when they're in your town or likely find them on HBO or Netflix.
 
 [00:21:20] Adam:  
 It is worth noting here that when talking HBO, HBO is one of the great producers of documentary films over the past 30 years. Yeah. Sheila Nevins over there is like an incredible

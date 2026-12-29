@@ -1043,7 +1043,7 @@ Yeah,
 Like.
 
 [00:26:39] Norm:  
-I think that I mean we can talk about it goes back to fandom and why people get so passionate about these things, especially when it comes to speculation and teasers for movies. It's because they, everyone, part of being a fan is having a vision in your head of how something you passion, something you're passionate about, can be realized.
+I think that I mean we can talk about it goes back to fandom and why people get so passionate about these things, especially when it comes to speculation and teasers for movies. It's because they, everyone, part of being a fan is having a vision in your head of how something you're passionate about can be realized.
 
 [00:26:57] Adam:  
 Right.

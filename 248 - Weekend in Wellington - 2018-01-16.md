@@ -365,7 +365,7 @@ That was great. Richard said, yeah, he's like he views it not how much profit or
 It's something that barely exists anymore, at least in the states where I'm, Los Angeles, California.
 
 [00:14:05] Norm:  
-And they're also one of the few shops that document. Everything meticulously. If you follow their YouTube channel they have these special effects pieces. It's great fun to watch the ones they've done on the work on Blade Runner, the bigatures for that,
+And they're also one of the few shops that document everything meticulously. If you follow their YouTube channel they have these special effects pieces. It's great fun to watch the ones they've done on the work on Blade Runner, the bigatures for that,
 
 [00:14:05] Unknown speaker:  
 Mm hmm.

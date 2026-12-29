@@ -701,7 +701,7 @@ What Norm? What's coming up on the site this week?
 We got two builds from you, Adam. You've been cranking out builds. You build. I'll tease them out you got a an upgrade to your lathe that you do, as well as to I think it's table saw. So
 
 [00:35:13] Adam:  
-Can I tell you, Norm, that just today before we did this, I shot two tooltips and three. Four show and tells, and two tool tips today.
+Can I tell you, Norm, that just today before we did this, I shot two tooltips and three - four show and tells, and two tool tips today.
 
 [00:35:22] Norm:  
 Good God, man!
