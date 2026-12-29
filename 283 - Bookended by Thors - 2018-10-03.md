@@ -548,7 +548,7 @@ Oh, right.
 For Michael Keaton, so he could turn his head when he was fighting. And like the conversation, I mean, that was in like 1992, I think. So we're literally talking about 20 25 years.
 
 [00:15:13] Adam:  
-It's really hard to make suits that can move with the actors, especially when they're you know have all this armoring and all these these different coatings. So yeah, that that that has initiated a whole wave of costume, like you see with these not just specular highlighting, but dimensional highlighting. Superman's suit has multiple you know tiny little beautiful layered details of both dimensionality and color, and it's like I love superhero suits now. I just think it's we're in this golden age of movie superheroes.
+It's really hard to make suits that can move with the actors, especially when they're you know have all this armoring and all these these different coatings. So yeah, that has initiated a whole wave of costume, like you see with these not just specular highlighting, but dimensional highlighting. Superman's suit has multiple you know tiny little beautiful layered details of both dimensionality and color, and it's like I love superhero suits now. I just think it's we're in this golden age of movie superheroes.
 
 [00:15:45] Norm:  
 I also notice like two classes of two different types of approaches designing superhero suits. There's like the Superman, Spider Man, and maybe even Batman's, where it looks like one consistent type of fabric. Yeah, there's like going to be seamlines and patterning, but there's screen printing of like this is the pattern.
@@ -842,7 +842,7 @@ Were shady practice. Oh,
 Nice.
 
 [00:25:11] Will:  
-Yeah, I mean, like it's a fine line between hey, your work inspired me. You know, if you look at the people that followed, say Olly Moss, right? Olly started releasing movie posters, but about 10 years ago now, almost, and he informed an entire generation of designers with this kind of minimalist, hidden silhouette stuff that that he started out doing. But if you look at what Olly's doing now versus what he was doing eight years ago, he's continued to evolve and continue to grow. So the people who are knocking off the posters that are on Norm's living room wall are very much like they're eight years behind.
+Yeah, I mean, like it's a fine line between hey, your work inspired me. You know, if you look at the people that followed, say Olly Moss, right? Olly started releasing movie posters, but about 10 years ago now, almost, and he informed an entire generation of designers with this kind of minimalist, hidden silhouette stuff that he started out doing. But if you look at what Olly's doing now versus what he was doing eight years ago, he's continued to evolve and continue to grow. So the people who are knocking off the posters that are on Norm's living room wall are very much like they're eight years behind.
 
 [00:25:45] Adam:  
 Yeah,

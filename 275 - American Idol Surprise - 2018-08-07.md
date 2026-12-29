@@ -146,7 +146,7 @@ Yeah,
 Because it would be much harder to make it look the way it did before.
 
 [00:03:05] Adam:  
-That that tiny little drawing would have saved him a half a day on the other end.
+That tiny little drawing would have saved him a half a day on the other end.
 
 [00:03:09] Norm:  
 Oh no.
@@ -1577,13 +1577,13 @@ Oh wow!
 And the director told me that when Jon Hamm and Elisabeth Moss are in a room, just things happen.
 
 [00:35:42] Norm:  
-And that that whole episode is just putting them in the room.
+And that whole episode is just putting them in the room.
 
 [00:35:44] Will:  
 It's a capsule episode again. It's like it's and it's the essence of what that show is: is this relationship between these two people?
 
 [00:35:51] Adam:  
-And the two of them are so amazing. I mean, the two of them are so incredible, and also getting to watch there is like three different scenes throughout the series between Don and Joan, like the two alpha sharks just talking to each other, and it's just. But that that episode of Suitcases,
+And the two of them are so amazing. I mean, the two of them are so incredible, and also getting to watch there is like three different scenes throughout the series between Don and Joan, like the two alpha sharks just talking to each other, and it's just. But that episode of Suitcases,
 
 [00:36:11] Will:  
 The episode when she's negotiating the transaction with was it the car dealer when he's like don't when he tells her not to sleep with the car dealer, and he she already has. That's

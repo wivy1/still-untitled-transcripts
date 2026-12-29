@@ -1169,7 +1169,7 @@ Like it's never not wonderful.
 No, every episode, like the first few episodes, are a little like they kind of found a rhythm, and then it got Michael Schur-y after that, and it gets real good. Started the second season, picks up in never stops so far.
 
 [00:35:30] Adam:  
-That is a show that that deeply loves even its worst humans.
+That is a show that deeply loves even its worst humans.
 
 [00:35:35] Will:  
 Yeah, everyone is represented accurately for the like the character portrayals are true and the characters are deeply internalized and it's really good.

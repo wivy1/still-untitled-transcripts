@@ -800,7 +800,7 @@ And the amount of disposable income.
 And [unclear: yeah, yeah / and yeah],
 
 [00:26:03] Adam:  
-We have you before the podcast. We were looking at a beautiful object that Kayte Sabicer has been working on for several months with me, and I hope I want to do a. We're going to do a Tested video where we interview Kayte about the work and this final object because it's a pretty amazing object.
+We have you before the podcast. We were looking at a beautiful object that Kayte Sabicer has been working on for several months with me, and I hope I want to do a... We're going to do a Tested video where we interview Kayte about the work and this final object because it's a pretty amazing object.
 
 [00:26:19] Jeremy:  
 This is one not to miss. I'm telling you, like I mean that from the heart. This is amazing.

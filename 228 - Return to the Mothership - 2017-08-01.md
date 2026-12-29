@@ -659,7 +659,7 @@ I think so.
 Yeah,
 
 [00:20:25] Adam:  
-I think so. Because I've worn a cap and sort of barreled towards going to see Brandon and Stephen at the prop store booth or the Weta guys. I did get to see Richard Taylor very briefly, but only at the Blade Runner event. He wasn't at. He wasn't at the Weta booth when I stopped by there.
+I think so. Because I've worn a cap and sort of barreled towards going to see Brandon and Stephen at the prop store booth or the Weta guys. I did get to see Richard Taylor very briefly, but only at the Blade Runner event. He wasn't at the Weta booth when I stopped by there.
 
 [00:20:43] Norm:  
 Yeah, no, and that's the Blade Runner event is one I didn't get to see.
