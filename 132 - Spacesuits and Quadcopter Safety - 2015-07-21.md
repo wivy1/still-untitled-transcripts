@@ -932,7 +932,7 @@ Right?
 So we couldn't get it done before with you being on tour and all the stuff that was going on and all the stuff that we were doing at the same time. There was literally not a day that we could get everybody here long enough once they were done to show them off in video. So we'll do a video where we explain all of that stuff.
 
 [00:26:24] Adam:  
-And we have a we'll have a photo gallery up of some pictures of the internals because people want to see the internals of my cooling pack. It's actually a very simple rig, and because I built it in clear acrylic its mechanics and its fun its layout is totally self evident. But the costume itself was mostly built by a model maker named Mike Mike Scott. Mike Scott has a website predicta.com. The helmets. Are really really lovely.
+And we have a we'll have a photo gallery up of some pictures of the internals because people want to see the internals of my cooling pack. It's actually a very simple rig, and because I built it in clear acrylic its mechanics and its fun its layout is totally self evident. But the costume itself was mostly built by a model maker named Mike Scott. Mike Scott has a website predicta.com. The helmets are really really lovely.
 
 [00:26:57] Will:  
 P r e d i c t a.

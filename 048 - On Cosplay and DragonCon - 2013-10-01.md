@@ -557,7 +557,7 @@ Wow!
 And talking about like, well, you want it to be stretchy, you want it to wear right. There's all these different considerations. It's got to be cool. It's got to be warm, etc.
 
 [00:21:03] Norm:  
-Now, this podcast is coming out beginning of October, okay? And we know at the end of the month. It's Halloween.
+Now, this podcast is coming out beginning of October, okay? And we know at the end of the month, it's Halloween.
 
 [00:21:08] Adam:  
 Yes,

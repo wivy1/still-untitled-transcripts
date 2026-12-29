@@ -611,7 +611,7 @@ Well, and last year, a couple of years ago, a friend of mine took me to the real
 It's like chasing Amy. Like you walk in and there's all the big spectacle stuff, and then there's at the end there's rows and rows of tables, and there's like one person sitting at each four foot area, and they'll sit there and sign and draw and sketch a book.
 
 [00:17:43] Norm:  
-Right. I mean, you buy a book, and the guy will say, " Hey, you like this? It's like, Yeah, I love the series." And the guy who wrote it and drew it's right down there.
+Right. I mean, you buy a book, and the guy will say, "Hey, you like this?" It's like, "Yeah, I love the series." And the guy who wrote it and drew it's right down there.
 
 [00:17:50] Will:  
 Yeah, yeah.
@@ -698,7 +698,7 @@ Anyway, that's all I was saying. Transmetropolitan is rad. You should totally re
 I will totally.
 
 [00:19:08] Will:  
-The other one that I know falls in for me fell in the there'll be water if God wills it kind of way. They come when they come. Was Planetary.
+The other one that I know falls in for me fell in the there'll be water if God wills it kind of way (they come when they come), was Planetary.
 
 [00:19:18] Norm:  
 Same writer. So Warren Ellis, 26 issues, and that's the one that came out. A year like it took five years for

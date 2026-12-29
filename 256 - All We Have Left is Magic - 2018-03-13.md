@@ -134,7 +134,7 @@ It’s lovely.
 And when I got it's all resin, right? Or sorry when Phil gave it to me, it was almost all just resin, and it didn't stand on its own because the resin's just not strong enough. This is a puppet in which it's a stop motion puppet in which every joint is pretty much visible, but there is over 200 parts in this. So when I first got it, I actually paid one of the machinists from Tippett's studio to build parts of the legs so it could stand on its own, and that got it about 80% there. And then over the last couple of weeks, I brought in Brett Foxwell, a wonderful machinist who also works at Tippett.
 
 [00:02:48] Norm:  
-He made the armatures for the Force Awakens. Puppets, Dejarik
+He made the armatures for the Force Awakens puppets, Dejarik
 
 [00:02:53] Adam:  
 Table for the Dejarik
@@ -254,7 +254,7 @@ I mean, look, perfect old tunage is the name of my grateful dead cover band. Yea
 What a project.
 
 [00:05:46] Will:  
-I mean, the thing that I was amazed by when we first started talking about stop motion years ago, I think at Fon Davis's studio, was how each the further you get from the anchor point. The more relaxed each joint gets, so that you can adjust a finger without also moving the arm
+I mean, the thing that I was amazed by when we first started talking about stop motion years ago, I think at Fon Davis's studio, was how each the further you get from the anchor point, the more relaxed each joint gets, so that you can adjust a finger without also moving the arm
 
 [00:05:46] Adam:  
 Right, right.

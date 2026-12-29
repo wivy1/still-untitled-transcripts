@@ -791,7 +791,7 @@ Yeah,
 Because it's super involved. But the light, those lights have been completely critical for this work.
 
 [00:24:23] Will:  
-One of the things I did a few years ago that was incredibly good was I got a bus USB bus powered LED light strip that's exactly the length that I could cut to be the length of underneath my monitor.
+One of the things I did a few years ago that was incredibly good was I got a USB bus powered LED light strip that's exactly the length that I could cut to be the length of underneath my monitor.
 
 [00:24:34] Adam:  
 Right,

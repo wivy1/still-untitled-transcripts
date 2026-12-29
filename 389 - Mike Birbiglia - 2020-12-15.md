@@ -599,7 +599,7 @@ Football. But you were on the Amber Ruffin episode. You were asking for what she
 Yep. I've now watched it all the way through three times because I love it so much, and it gets better with every successive viewing.
 
 [00:46:29] Mike Birbiglia:  
-So I posted about it on Instagram the other day, and the thing that you're saying is precisely what people have said to me, which is people have watched it three, four, or five times, and they just say they learn more and more and more and more every time. I mean, it's just an interesting testament to great. If you're telling a great story, it gets better with more viewing versus worse with more viewing.
+So I posted about it on Instagram the other day, and the thing that you're saying is precisely what people have said to me, which is people have watched it three, four, or five times, and they just say they learn more and more and more and more every time. I mean, it's just an interesting testament to great - if you're telling a great story, it gets better with more viewing versus worse with more viewing.
 
 [00:46:55] Adam:  
 Like Thank God for Jokes, which I've watched three times.
