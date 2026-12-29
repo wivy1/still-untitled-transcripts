@@ -458,7 +458,7 @@ And.
 And you actually started practicing shots, not just hitting the balls around.
 
 [00:12:37] Adam:  
-I started running through practice drills, and in fact, until I so I then played. I think I was 17 when that happened, so that would have been 1984. I played. I started playing and then played probably between one and two hours a day through 1990 when I moved out here to San Francisco. And by the by, the end, I was a I was in really, really good shape. I was going, I was going to New York. I was living in New York, so I was going between Society Billiards and Chelsea Billiards every single day. I had friends at both. I would sit and hang out with the hustlers and watch them play one pocket and one arm pool and crazy nine ball variants
+I started running through practice drills, and in fact, until I so I then played. I think I was 17 when that happened, so that would have been 1984. I played. I started playing and then played probably between one and two hours a day through 1990 when I moved out here to San Francisco. And by the end, I was in really, really good shape. I was going to New York. I was living in New York, so I was going between Society Billiards and Chelsea Billiards every single day. I had friends at both. I would sit and hang out with the hustlers and watch them play one pocket and one arm pool and crazy nine ball variants
 
 [00:13:16] Unknown speaker:  
 And trick shots,
@@ -485,7 +485,7 @@ Oh, that seems so. This one pocket is too. Each of you chooses one pocket, and y
 My picture of my grandfather is changing a little bit based on the pool hall stories we're getting now because I never really thought about it, but like growing up playing billiards when you were in the '30s, a little bit of a rough thing.
 
 [00:13:48] Adam:  
-Oh no, no, no, always. Yeah, like if you go hang out in pool halls, you are going to meet some interesting characters, and you’re going to learn some really cool stuff. There’s there’s. Pool played an incredibly important role in my life. It is one of those skills that helped me learn how to learn other skills. And the best, I have a huge library of billiard books going back to the 1800s. I think my favorite book I ever read on pool is Tim Gallwey's " The Inner Game of Tennis." It is a fantastic diatribe on getting yourself into the headspace of playing the sport that you're concentrating on and physicalizing it rather than mentalizing it. And I'm teaching thing one and thing two how to be darn good pool players.
+Oh no, no, no, always. Yeah, like if you go hang out in pool halls, you are going to meet some interesting characters, and you’re going to learn some really cool stuff. Pool played an incredibly important role in my life. It is one of those skills that helped me learn how to learn other skills. And the best, I have a huge library of billiard books going back to the 1800s. I think my favorite book I ever read on pool is Tim Gallwey's " The Inner Game of Tennis." It is a fantastic diatribe on getting yourself into the headspace of playing the sport that you're concentrating on and physicalizing it rather than mentalizing it. And I'm teaching thing one and thing two how to be darn good pool players.
 
 [00:14:33] Will:  
 Oh, that's awesome!

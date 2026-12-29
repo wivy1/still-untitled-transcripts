@@ -848,7 +848,7 @@ And it's about directors who are maybe they're more humanist directors, like the
 Steven Spielberg, Lawrence Kasdan, and Francis Ford Coppola.
 
 [00:28:51] Adam:  
-Your memory Norm is really something to marvel at.
+Your memory, Norm, is really something to marvel at.
 
 [00:28:54] Jeremy:  
 He's lost 10%.

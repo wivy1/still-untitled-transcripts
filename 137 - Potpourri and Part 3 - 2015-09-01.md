@@ -445,11 +445,11 @@ I love it. They feel it. It feels almost like I imagine riding the conveyor belt
 [00:11:53] Adam:  
 And being, I'm a very experienced unicycle rider. [unclear: Uh,/-] I can go up and down stairs and juggle on it and everything. And I love the SBU. [unclear: I pre./Um, I perf,] I think the Onewheel gives me even more of that. I'm looking at a place, and I am heading over there now.
 
-[00:11:53] Will:  
+[00:12:07] Will:  
 Yeah.
 
-[00:11:53] Adam:  
-The. The like you said, thought-driven movement, which is uncanny. [unclear: Um,/-] One of the other advantages. The last thing I'll say about this is when you ride it, you automatically go into a skateboard slouch, which for me is sort of like the ultimate in cool. And I never thought, close to fifty, that I'd ever get to enjoy a skateboard slouch.
+[00:12:08] Adam:  
+The, like you said, thought-driven movement, which is uncanny. [unclear: Um,/-] One of the other advantages. The last thing I'll say about this is when you ride it, you automatically go into a skateboard slouch, which for me is sort of like the ultimate in cool. And I never thought, close to fifty, that I'd ever get to enjoy a skateboard slouch.
 
 [00:12:27] Will:  
 I mean, who would think that you would ever be cool, Adam?

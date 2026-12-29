@@ -398,7 +398,7 @@ So, you know, that sort of stuff. The other thing to recognize is that - and the
 Yeah.
 
 [00:19:01] Adam:  
-You want to cast in a high-tensile-strength rubber, well, hot glue actually in a plaster mold works beautifully for making props. It's a little hard to paint, I grant you that. But again, you can actually experiment with some fairly complicated things with some really inexpensive and easy-to-find materials like that.
+You want to cast in a high-tensile-strength rubber? Well, hot glue actually in a plaster mold works beautifully for making props. It's a little hard to paint, I grant you that. But again, you can actually experiment with some fairly complicated things with some really inexpensive and easy-to-find materials like that.
 
 [00:19:21] Will:  
 Interesting.

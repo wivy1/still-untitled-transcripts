@@ -83,10 +83,10 @@ I'm not sure about that.
 Okay,
 
 [00:01:21] Adam:  
-I'm not sure I can speak from a mathematician's standpoint about this formula, but apparently that's true. 0.99 infinite. Series of nines equals one.
+I'm not sure I can speak from a mathematician's standpoint about this formula, but apparently that's true. 0.99 infinite series of nines equals one.
 
 [00:01:33] Norm:  
-And I think it says more. Maybe it says more about a way we do math than it does what the definitive, what those numbers mean, or something about infinity. I don't know.
+And I think it says more. Maybe that says more about a way we do math than it does what the definitive, what those numbers mean, or something about infinity. I don't know.
 
 [00:01:43] Will:  
 This reminds me a lot of those conversations you have, is like when you take freshman physics.

@@ -380,7 +380,7 @@ Well, what they're doing is, I think they're using a similar kind of transmitter
 Right?
 
 [00:12:05] Adam:  
-But from my understanding, it's a thing like, well, if you're smiling, then there's all these other muscles, like the eyes go up, so that's a second pair of servos. So that when a puppeteer goes to a smile movement, these like other six servos are going rather than six different people each controlling a servo, hoping they're getting it right.
+But from my understanding, it's a thing like, well, if you're smiling, then there's all these other muscles, like the eyes go up, so that's a second pair of servos, so that when a puppeteer goes to a smile movement, these like other six servos are going rather than six different people each controlling a servo, hoping they're getting it right.
 
 [00:12:24] Norm:  
 Right, right, right. Yeah, and a lot of that's translated over to CG, and so that's why you see a lot of creatures. I mean, not to knock the CG because Davy Jones' CG face, and that's the animation on that was fantastic,

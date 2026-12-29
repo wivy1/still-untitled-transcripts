@@ -554,7 +554,7 @@ And then it was so cool.
 Yeah, it was super, super cool.
 
 [00:19:40] Adam:  
-It was so. It was. It's a beautiful piece of work. We covered this on the video. It's a gorgeous piece of work. FBFX, who are friends of mine out of England, who did all the suits for Prometheus and the suits for The Martian, among many other things they've done. Thor's armor. They're in constant. They're constantly busy because they do great stuff. The closer you get, the better it looks. It's like the level of detail is great. So I'm actually going to interview a couple of guys from there. We're going to post that up on the site.
+It was so. It was. It's a beautiful piece of work. We covered this on the video. It's a gorgeous piece of work. FBFX, who are friends of mine out of England, who did all the suits for Prometheus and the suits for The Martian, among many other things they've done. Thor's armor. They're constantly busy because they do great stuff. The closer you get, the better it looks. It's like the level of detail is great. So I'm actually going to interview a couple of guys from there. We're going to post that up on the site.
 
 [00:20:09] Norm:  
 And A lot of people.

@@ -335,7 +335,7 @@ Yeah
 She's been amazing since Once and Again. Yeah, she's been amazing since she was 12.
 
 [00:18:45] Norm:  
-I don't want to spoil this because you know both those seasons and now in the third season it builds up to the last two episodes having a lot of things coming together and reveals that make you reevaluate the what you've seen so far. But performance in the second season, I'm really curious. When you get to the end, are you like close to the end?
+I don't want to spoil this because you know both those seasons and now in the third season it builds up to the last two episodes having a lot of things coming together and reveals that make you reevaluate what you've seen so far. But performance in the second season, I'm really curious. When you get to the end, are you like close to the end?
 
 [00:19:05] Adam:  
 I'm exactly halfway through.

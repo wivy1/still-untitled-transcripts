@@ -914,7 +914,7 @@ I have not yet seen it.
 That movie's. I thoroughly enjoyed it.
 
 [00:33:36] Adam:  
-Awesome! I cannot wait. I cannot wait. Oh, also, four of my spacesuits for the San Francisco listeners. Four of my spacesuits are on display at the San Francisco Museum of Modern Art as part of Joseph Becker's, the curator there, a wonderful art installation called Far Out about space habitats and the future thinking, the ways in which we posited how to live in space. It's a beautiful exhibit, and they custom dressed my brand new EVA, which we haven't even done a tested video on my 2001 my Mercury and. Which the fourth one?
+Awesome! I cannot wait. I cannot wait. Oh, also, four of my spacesuits—for the San Francisco listeners—four of my spacesuits are on display at the San Francisco Museum of Modern Art as part of Joseph Becker's, the curator there, a wonderful art installation called Far Out about space habitats and the future thinking, the ways in which we posited how to live in space. It's a beautiful exhibit, and they custom dressed my brand new EVA (which we haven't even done a Tested video on), my 2001, my Mercury, and— Which the fourth one?
 
 [00:34:13] Norm:  
 Aces,

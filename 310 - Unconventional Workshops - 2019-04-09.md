@@ -130,10 +130,10 @@ Uncommon and rare.
 [00:02:30] Melissa:  
 And yeah, so tier three is rare. Four is legendary. Two is like masterwork. One is basic. Sorry. But what I think is important it's not less than the other tiers. I want them to stand on their own.
 
-[00:02:30] Adam:  
+[00:02:44] Adam:  
 Yeah.
 
-[00:02:30] Melissa:  
+[00:02:44] Melissa:  
 But I also was very aware of like the response. I know that people have very different tastes and interests and purposes, and I want I wanted to see how you know I could contribute to those different needs.
 
 [00:02:57] Adam:  
@@ -143,7 +143,7 @@ Yeah.
 And in a way that doesn't you know kill me.
 
 [00:02:59] Adam:  
-I love that you're diving into a whole taxonomy, and your fidelity to the mechanical functioning is really neat because that's a challenge. It's really really difficult thing. It's like easy to the aesthetic is arguably easier to throw in, but getting aesthetics to work mechanically is is is a real challenge.
+I love that you're diving into a whole taxonomy, and your fidelity to the mechanical functioning is really neat because that's a challenge. It's a really, really difficult thing. It's like easy to—the aesthetic is arguably easier to throw in, but getting aesthetics to work mechanically is is is a real challenge.
 
 [00:03:18] Melissa:  
 Yeah, thank you. I mean, it's interesting just because like some people won't usually go for the harder part. Not like the tier three, they might start the tier one, but tier three is a lot more interesting.

@@ -98,7 +98,7 @@ Okay.
 And this is not the only. You said this just before we started recording.
 
 [00:00:47] Will:  
-This seems like a thing that we're going to spend a fair amount of time talking about because I'm going to. I expect to see this movie at least once more and probably twice.
+This seems like a thing that we're going to spend a fair amount of time talking about because I'm going to—I expect to see this movie at least once more and probably twice.
 
 [00:00:54] Adam:  
 I just saw it two nights ago with Kishore and I'm definitely going again. Maybe even next week when I'm in New York.
