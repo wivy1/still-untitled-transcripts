@@ -643,10 +643,10 @@ Did you incognito?
 [00:14:24] Adam:  
 I did not incognito. We brought down. I did an appearance at the booth and I signed autographs for about almost two hours.
 
-[00:14:24] Norm:  
+[00:14:30] Norm:  
 Yeah, yeah.
 
-[00:14:24] Adam:  
+[00:14:31] Adam:  
 And I brought down the suit of armor and Totoro.
 
 [00:14:34] Will:  

@@ -1349,7 +1349,7 @@ Yeah. Uh.
 First of all, so Caesar's an old man. He's an old ape. It's generations have come by. Yeah.
 
 [00:30:49] Adam:  
-He's beautiful. He's a beautiful characterization, and I love the way he stands. I love the way - yeah, there is this beautiful way in which each of the apes has its own lope and its own carriage, and they really, really hold to it. So you just forget that you are - you forget that you are watching a tremendous amount of effort in special effects, and
+He's beautiful. He's a beautiful characterization, and I love the way he stands. I love the way - yeah, there is this beautiful way in which each of the apes has its own lope and its own carriage, and they really, really hold to it. So you just forget that you are watching a tremendous amount of effort in special effects, and
 
 [00:31:10] Will:  
 That's the best thing you can say about effects. Yeah,

@@ -1102,10 +1102,10 @@ Oh, I haven't seen that one.
 [00:34:31] Will:  
 So they probably 15 years ago now they changed the font on all of the green highway signs around the country.
 
-[00:34:31] Adam:  
+[00:34:38] Adam:  
 Yeah,
 
-[00:34:31] Will:  
+[00:34:38] Will:  
 And it was really controversial because the font that was in place before was designed specifically to be readable at like 600 meters or something like that when you're going 70 miles an hour in the dark with just headlights reflecting off of it. And it was an infinitesimal font change, but yeah, you know, a huge undertaking, and like that design was all done 60, 70 years, 75 years ago now.
 
 [00:35:03] Adam:  

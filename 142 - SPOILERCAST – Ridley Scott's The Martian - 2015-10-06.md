@@ -245,7 +245,7 @@ The determination, which ends up being the theme of the movie. We'll get to that
 The book is all data entry,
 
 [00:09:03] Norm:  
-Data entries, and verbalization. What you get from film is the visual aspect, and so you have just you know five seconds of quiet, quiet determination in his eyes, which then can you don't need to expound you know a full chapter of the problem solving. You can just see it, which is a testament to the acting.
+Data entries, and verbalization. What you get from film is the visual aspect, and so you have just you know five seconds of quiet, quiet determination in his eyes, which then can - you don't need to expound you know a full chapter of the problem solving. You can just see it, which is a testament to the acting.
 
 [00:09:21] Adam:  
 It's something I really, really liked. I was five minutes into the movie, I was like, " We're not watching any of his data entries, or they're very truncated." Of course, it's film show, don't tell.

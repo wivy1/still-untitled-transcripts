@@ -715,22 +715,22 @@ And we had been there like a day already in Houston. Houston actually is a hotbe
 [00:28:17] Will:  
 But where Johnson Space Center is, it's a little bit of a food desert because it's way on the south end of town,
 
-[00:28:17] Norm:  
+[00:28:22] Norm:  
 Yeah,
 
-[00:28:17] Will:  
+[00:28:22] Will:  
 Away from.
 
 [00:28:22] Norm:  
-And I'm not sure if it was Yelp or if it was recommendation from one of our friends, but we were looking for a barbecue place. It's like, what's a great barbecue place? We have to.
+And I'm not sure if it was Yelp or if it was a recommendation from one of our friends, but we were looking for a barbecue place. It's like, what's a great barbecue place? We have to.
 
 [00:28:28] Will:  
 I said, let's go to barbecue or Tex Mex. What's really good? And the guy was like, Oh, this place out on Route 73 or whatever was. And I looked at Yelp. We looked at Yelp.
 
-[00:28:28] Norm:  
+[00:28:36] Norm:  
 Yeah.
 
-[00:28:28] Will:  
+[00:28:36] Will:  
 And Yelp looked good. Like it was like 5,000 positive reviews, four and a half stars. We were like, yes.
 
 [00:28:43] Norm:  

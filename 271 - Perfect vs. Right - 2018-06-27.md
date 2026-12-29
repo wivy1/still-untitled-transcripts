@@ -692,7 +692,7 @@ I will absolutely. The fact that you know these type of shows are you know when 
 You'll see because I think the core of the show is that it's not a magic show. And like that's the beauty of it; it is a stage show.
 
 [00:20:41] Adam:  
-And the thing about Frank Oz is that Frank Oz has always performed. The beginning, the first half of his career was formed in a space where the suspension of disbelief didn't matter. He was he created magical things where the suspension of belief did not matter. It was all about story and character, and this is no different.
+And the thing about Frank Oz is that Frank Oz has always performed. The beginning, the first half of his career was formed in a space where the suspension of disbelief didn't matter. He created magical things where the suspension of belief did not matter. It was all about story and character, and this is no different.
 
 [00:21:05] Norm:  
 And that's also an interesting thing because unrelated to that show, last night I watched another magic show. This is a

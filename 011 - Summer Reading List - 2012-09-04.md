@@ -242,7 +242,7 @@ Yeah, sort of. Except that I remember I read Neuromancer, I read
 And Count Zero.
 
 [00:10:19] Adam:  
-Count Zero, and Mona Lisa Overdrive all back to back, and that felt really important to me. And I wanted to see if well, I mean, I love Spook Country so much, and there's a new one, right?
+Count Zero, and Mona Lisa Overdrive all back to back, and that felt really important to me. And I wanted to see if - well, I mean, I love Spook Country so much, and there's a new one, right?
 
 [00:10:28] Will:  
 All three of those are out, so it's Pattern Recognition, Spook Country, and then I can't remember the last one.
