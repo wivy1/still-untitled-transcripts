@@ -1214,7 +1214,7 @@ Oh hell, there was something else I wanted to talk about.
 Gold coins.
 
 [00:29:26] Will:  
-Completely forgot. Gold coins. It's just it doesn't matter.
+I completely forgot. Gold coins. It's just it doesn't matter.
 
 [00:29:29] Norm:  
 No, gold coins are one of the best parts.

@@ -418,10 +418,10 @@ Or F. Lieutenant Miller. Zip thinks he's so great.
 [00:07:37] Adam:  
 Also, Tom Sachs was in town this weekend. Tom's great. Not part of Sketchfest. He and I did a talk with Joseph Becker, the associate curator of architecture at the San Francisco Museum of Modern Art. We did a fog talk down at Fort Mason.
 
-[00:07:37] Will:  
+[00:07:51] Will:  
 Oh wow.
 
-[00:07:37] Adam:  
+[00:07:52] Adam:  
 Yeah.
 
 [00:07:53] Will:  

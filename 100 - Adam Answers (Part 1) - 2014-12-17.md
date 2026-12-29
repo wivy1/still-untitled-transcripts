@@ -929,7 +929,7 @@ It's going back to recasting.
 I think it was when we were talking about recasting and things that maybe you've made and you cast a version of yours for yourself before it goes out or whatever.
 
 [00:33:42] Adam:  
-So. Oh yeah, yeah. No, we're just guessing here because this is in the context of a larger conversation that I can't quite recall.
+So. Oh yeah, yeah. No, we're just guessing here because this is in the context of a larger conversation that I can't quite -
 
 [00:33:50] Will:  
 Some of these questions were a while ago. Yeah. I mean, we can cut it if you don't think it's.

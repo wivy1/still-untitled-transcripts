@@ -332,7 +332,7 @@ You’ve seen it.
 Oh yeah,
 
 [00:08:21] Adam:  
-I am dying to see it. They just keeps on being sold out when I checked it. Alamo or the Kabuki.
+I am dying to see it. It just keeps on being sold out when I checked it. Alamo or the Kabuki.
 
 [00:08:21] Norm:  
 Wow.

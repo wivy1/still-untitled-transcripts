@@ -134,7 +134,7 @@ I love Django.
 And just to give background, you read the script beforehand.
 
 [00:02:26] Adam:  
-I read the script about about a year ago.
+I read the script about a year ago.
 
 [00:02:28] Will:  
 You read the script beforehand.

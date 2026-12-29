@@ -125,7 +125,7 @@ Oh, so let's. So, here is the thing about Raiders. I am always referring to Raid
 Okay, I've heard you say that.
 
 [00:02:13] Adam:  
-And I have a very specific definition for that. So, I am a big film buff. We're all film buffs, and we often talk as film buffs do. What's your top 10? What's your top five? And one of the things I've discovered about film buffs is any film buff worth their salt has at least 30 movies in their top five.
+And I have a very specific definition for that. So, I am a big film buff. We're all film buffs, and we often talk as film buffs do: "What's your top 10? What's your top five?" And one of the things I've discovered about film buffs is any film buff worth their salt has at least 30 movies in their top five.
 
 [00:02:31] Norm:  
 And you also asked the question: is it - you are talking about your favorite movies or the best movies?

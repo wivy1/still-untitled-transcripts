@@ -83,7 +83,7 @@ Didact. And tend to pick stuff up on your own. We've touched a little bit on thi
 Dovetail joints and things like that.
 
 [00:01:23] Will:  
-Exactly. But it's fresh in my mind because I've been learning a bunch of woodworking stuff. Hey guys woodworking stuff lately, and I learned it basically you know by doing some reading and watching some YouTube videos and talking to people at stores and then just kind of going out and making some mistakes and building.
+Exactly. But it's fresh in my mind because I've been learning a bunch of woodworking stuff - hey, guys - woodworking stuff lately, and I learned it basically you know by doing some reading and watching some YouTube videos and talking to people at stores and then just kind of going out and making some mistakes and building.
 
 [00:01:42] Adam:  
 Right.
