@@ -332,7 +332,7 @@ Of gear.
 How long is their load in?
 
 [00:10:44] Norm:  
-Two two weeks. No, no, they build up. They can pack it up in two days.
+Two weeks. No, no, they build up. They can pack it up in two days.
 
 [00:10:44] Jen:  
 What?

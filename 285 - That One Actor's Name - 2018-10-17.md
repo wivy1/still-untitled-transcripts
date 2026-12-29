@@ -911,7 +911,7 @@ Claire Foy as Janet Armstrong,
 An amazing, amazing supporting cast.
 
 [00:21:02] Norm:  
-Yeah, I mean, as we've seen with a lot of space films, and there aren't a lot of films. There are a lot of films, but aren't a lot of them stand out. Apollo 13, of course, is probably the high bar still. I would say
+Yeah, I mean, as we've seen with a lot of space films, and there aren't a lot of films... There are a lot of films, but aren't a lot of them stand out. Apollo 13, of course, is probably the high bar still. I would say
 
 [00:21:13] Adam:  
 I totally agree. Yeah,

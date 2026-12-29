@@ -302,7 +302,7 @@ I heard it on the radio this morning.
 We've been talking about ping pong for five minutes, and you dropped that.
 
 [00:11:02] Adam:  
-No, incredible. So I had a version of pong. I played pong when it first came out. I bought a version of Pong at a garage sale, and you know, Pong is one of the few early games that it is impossible to properly emulate.
+No, incredible. So I had a version of Pong. I played Pong when it first came out. I bought a version of Pong at a garage sale, and you know, Pong is one of the few early games that it is impossible to properly emulate.
 
 [00:11:18] Norm:  
 Yes, because it's so tied to the hardware that it runs on.

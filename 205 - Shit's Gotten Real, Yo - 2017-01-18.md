@@ -449,7 +449,7 @@ I used to like that guy, but I mean, once he got political? It's just been all d
 Also, I just want to say, Will, that I understand that seems crazy. That book was written in '85, but we were very focused in '85. Like I remember, I felt I needed to wear two swatches in '85 because my time was so precious that I needed to see it twice.
 
 [00:22:46] Will:  
-Did you have the swatch internet time watch though? Did you know how many beats it was? Do you not know about? Have we talked about this?
+Did you have the Swatch Internet Time watch though? Did you know how many beats it was? Do you not know about? Have we talked about this?
 
 [00:22:52] Janet Varney:  
 Listen, I was very young in '85.

@@ -584,7 +584,7 @@ No, it's set for around 64 millimeters average human IPD. These are very wide an
 Right.
 
 [00:39:34] Eric Cheng:  
-From that, you get 180 degrees on each eye, and it works really well. So you see the quality that comes from here. The output is somewhere around 5K, five to 5.7K at 30 frames a second. These are consumer cameras. This is on a rail because I typically have these on a rail, extended out forward. This is these are hybrid cameras. The Vuze XR.
+From that, you get 180 degrees on each eye, and it works really well. So you see the quality that comes from here. The output is somewhere around 5K, five to 5.7K at 30 frames a second. These are consumer cameras. This is on a rail because I typically have these on a rail, extended out forward. These are hybrid cameras. The Vuze XR.
 
 [00:39:56] Joey Fameli:  
 Oh. That
@@ -749,7 +749,7 @@ You try to handhold it; it can work, but it might not.
 Interesting.
 
 [00:46:49] Joey Fameli:  
-I was just talking to a professional snowboarder. We're at a YouTube event, and she was like, I want to do 180 3D video, but I want to like hold it while I'm snowboarding. I'm like, I don't know if that's the best idea. Like, but it was like it's like you're right there with me. I'm like, well, you should try it first.
+I was just talking to a professional snowboarder. We're at a YouTube event, and she was like, "I want to do 180 3D video, but I want to like hold it while I'm snowboarding." I'm like, "I don't know if that's the best idea." Like, but it was like it's like you're right there with me. I'm like, well, you should try it first.
 
 [00:47:07] Adam:  
 Try.

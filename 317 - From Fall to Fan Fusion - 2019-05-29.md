@@ -374,7 +374,7 @@ Bill Gibson said writing a science fiction story set in the present is the harde
 Yeah.
 
 [00:10:06] Will:  
-Right. Like yeah, with pattern recognition in that trilogy, the what the blue ant trilogy or whatever I don't know what people call it.
+Right. Like yeah, with Pattern Recognition in that trilogy, the... what, the Blue Ant trilogy or whatever I don't know what people call it.
 
 [00:10:15] Adam:  
 All tomorrow's

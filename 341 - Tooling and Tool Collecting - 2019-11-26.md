@@ -68,7 +68,7 @@ It was something I got to experience on MythBusters a whole bunch, and I would g
 It's it's yeah, you have to prove your competence. I mean, every time you walk in a room, there's a little bit of just moments of like, oh, okay, this person knows what they're doing, and we all do it. Yeah, just we listen to the way people answer questions and talk and whatever. Yeah, no, absolutely.
 
 [00:01:53] Adam:  
-Well, you are here because we're talking about some exciting future tested projects.
+Well, you are here because we're talking about some exciting future Tested projects.
 
 [00:01:58] Zach:  
 Yeah,

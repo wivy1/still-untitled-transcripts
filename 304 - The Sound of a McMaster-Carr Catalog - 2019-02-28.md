@@ -347,7 +347,7 @@ for the longest. We regularly get together with somebody to watch award shows. W
 Things that happened
 
 [00:12:41] Adam:  
-That that always
+That always...
 
 [00:12:42] Norm:  
 Traditionally happened,

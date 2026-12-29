@@ -692,7 +692,7 @@ No,
 Like that's a completely different
 
 [00:17:49] Norm:  
-Because that's an unconventional problem solving that you're doing. You're thinking as you're doing. it.
+Because that's an unconventional problem solving that you're doing. You're thinking as you're doing it.
 
 [00:17:54] Will:  
 Now the thing I'm looking forward to is the people in the comments that do camera repair who've undoubtedly encountered this problem before. Like, oh yeah, you just got to get the 9 by 12 [unclear: Rasmuskiator / Rasmus skeeter / RAS mosquito] to whip that bad boy out, and it'll pop right [speaker unclear: Norm / Will] out.
@@ -965,7 +965,7 @@ I think it's the seventh episode where he has a kind of a showdown with some kid
 I mean, it feels. Honest, like his performance is really honest, right? You see this very multifaceted character. He has a complex relationship with the mom of his his daughter. He has a conflicted relationship with his daughter. You kind of anticipate him doing some sort of horrible. If it was a film, he would have made a horrible mistake already,
 
 [00:26:24] Adam:  
-Right, yeah. totally. Well, because you got to get to the point in 20 minutes.
+Right, yeah. Totally. Well, because you got to get to the point in 20 minutes.
 
 [00:26:27] Will:  
 Yeah, but in this, it's just kind of here's the story of this guy

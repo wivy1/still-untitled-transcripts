@@ -245,7 +245,7 @@ Yes. Just in case there are some of you out there who have not seen it, and very
 Yep.
 
 [00:03:33] Norm:  
-So we'll get the five minute impressions. Of course, people may already have read like some reviews and the Rotten Tomatoes score, whatever. Fresh out of the movie theaters, both of you Will, let's go.
+So we'll get the five minute impressions. Of course, people may already have read like some reviews and the Rotten Tomatoes score, whatever. Fresh out of the movie theaters, both of you. Will, let's go.
 
 [00:03:45] Will:  
 Yeah, it was fine. There were so.

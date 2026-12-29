@@ -509,7 +509,7 @@ Right and
 Max Brooks talking about zombies because you know right World War Z and all that stuff yeah yeah yeah it's
 
 [00:25:02] Adam:  
-Aren't they there's a sequel coming out right
+Aren't they... there's a sequel coming out, right?
 
 [00:25:04] Norm:  
 David Fincher is making that sequel

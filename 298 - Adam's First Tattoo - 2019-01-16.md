@@ -380,7 +380,7 @@ And I think the fact that it was an animated film actually, in the public percep
 I think you might be right.
 
 [00:11:46] Norm:  
-I think that there's a lot of people, fans, superhero fans, comic book fans, who when they think Animation in theaters, they think either direct to DVD because there was a whole phase where DC and Marvel put out animated features. We've seen animated Spider-Man on TV,
+I think that there's a lot of people, fans, superhero fans, comic book fans, who when they think animation in theaters, they think either direct to DVD because there was a whole phase where DC and Marvel put out animated features. We've seen animated Spider-Man on TV,
 
 [00:12:04] Adam:  
 Yeah,

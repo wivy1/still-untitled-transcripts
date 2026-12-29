@@ -431,7 +431,7 @@ Yes. Well, because I hadn't recorded a single one this year, and people were lik
 You gotta pay the bills.
 
 [00:12:50] Adam:  
-Well, look, if Being Savage gets picked up for a second season, we will adjust. I think the production schedule a little bit to make sure that I can still take care of Tested while I'm doing that.
+Well, look, if Being Savage gets picked up for a second season, we will adjust, I think, the production schedule a little bit to make sure that I can still take care of Tested while I'm doing that.
 
 [00:13:01] Steph:  
 Keeping the fans happy.

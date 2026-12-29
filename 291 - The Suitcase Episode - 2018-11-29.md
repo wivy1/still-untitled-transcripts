@@ -428,7 +428,7 @@ Oh. Well, that's still cool, I guess.
 Yeah, yeah.
 
 [00:10:50] Adam:  
-So tested, bracketed this.
+So Tested bracketed this.
 
 [00:10:55] Will:  
 Wait, it was they. It went to Mars in four months. Oh, right. It's the short window.

@@ -317,7 +317,7 @@ Yes.
 Yeah.
 
 [00:16:34] Adam:  
-Yeah. It's a whole experience. It's coming home. It's gonna. This one gets curated into my home office. It's so beautiful, and also, I mean, honestly, if it was here in the cave, it would get torn to shreds. It is such a delicate model. I'm not even sure how I'm going to transfer it the few blocks from here to home.
+Yeah. It's a whole experience. It's coming home. It's gonna... This one gets curated into my home office. It's so beautiful, and also, I mean, honestly, if it was here in the cave, it would get torn to shreds. It is such a delicate model. I'm not even sure how I'm going to transfer it the few blocks from here to home.
 
 [00:16:52] Kayte:  
 Not on your Onewheel, right?

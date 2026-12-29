@@ -290,7 +290,7 @@ Right right oh
 Yeah. Um,
 
 [00:08:07] Adam:  
-And by the way Peter Fonda has been in many westerns including 310 to Yuma, oh with Russell Crowe who has acted with all of the Fondas he was with Bridget Fonda in a movie called Rough Magic. Early early Russell Crowe film and then he was with Jane Fonda in something more recently in the last like 10 years but I can't remember what.
+And by the way, Peter Fonda has been in many westerns, including 3:10 to Yuma, oh, with Russell Crowe, who has acted with all of the Fondas. He was with Bridget Fonda in a movie called Rough Magic. Early, early Russell Crowe film, and then he was with Jane Fonda in something more recently, in the last like 10 years, but I can't remember what.
 
 [00:08:32] Norm:  
 Well you mentioned John Knoll and I wanted to segue quickly the Mandalorian gallery behind the scenes Disney gallery behind the scenes series wrapped up this past weekend the eighth

@@ -233,7 +233,7 @@ The worst ones are the ones in which you are pre-recorded and the person asking 
 Oh, with you?
 
 [00:07:05] Adam:  
-Yeah, so it'll be like you'll be like some soundbite news story on a show. So there's this one guy in the Midwest who every time I do that show, and it's been years, but every time I did that show, it was the same one. He'd get in and he'd go, " Oh, all right, well, okay, if you're ready to start recording, " and you go, " Yeah," and he goes, " All right, so, yeah, tell me about the show. "
+Yeah, so it'll be like you'll be like some soundbite news story on a show. So there's this one guy in the Midwest who every time I do that show, and it's been years, but every time I did that show, it was the same one. He'd get in and he'd go, "Oh, all right, well, okay, if you're ready to start recording," and you go, "Yeah," and he goes, "All right, so, yeah, tell me about the show."
 
 [00:07:27] Norm:  
 You keep giving you nothing.
@@ -287,7 +287,7 @@ And sometimes they have angles. They're going for they the whole interview. They
 There's that, and then there's the morning zoo shows. Do tend to redound to the Can you bust the myth about my ex-wife? You know, the humor humor hasn't changed for some of these shows in 30 or 40 years.
 
 [00:09:16] Will:  
-For That voice, Adam.
+For that voice, Adam.
 
 [00:09:16] Adam:  
 What's that?

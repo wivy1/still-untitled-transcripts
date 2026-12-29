@@ -449,7 +449,7 @@ Yeah.
 Every time, really?
 
 [00:13:40] Adam:  
-You say Siri, erase all of my alarms.
+You say, "Siri, erase all of my alarms."
 
 [00:13:42] Will:  
 No, I don't want to do that.

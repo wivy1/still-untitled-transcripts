@@ -332,7 +332,7 @@ And I think I've said this before, but New York Comic Con in particular is very 
 Totally,
 
 [00:18:33] Norm:  
-And it's something that I wasn’t, I mean, I've seen it before in past years, but every time I'm there, I'm caught a little off guard because I think from San Francisco and San Diego, they were fairly progressive cities, but it's in New York. It's not only types of people, but also interests. It really is something that you. It's so different.
+And it's something that I wasn’t, I mean, I've seen it before in past years, but every time I'm there, I'm caught a little off guard because I think from San Francisco and San Diego, they were fairly progressive cities, but it's in New York. It's not only types of people, but also interests. It really is something that you... It's so different.
 
 [00:18:52] Kishore:  
 The walk up is fun when you're like walking up to the entrance, especially at the beginning of the day. You're with those people because you're all walking in the New York cadence of walking, as appropriate for New York. But then you're at Constantly at the same stages of light, so I would start talking to people that were in costume walking up. It was so fascinating because they would just spill out all the stories, and like some people like had traveled a long way. Some people had. When you say New York, all the people that are coming from New York Comic Con are coming from all parts of New York. Yeah, I met people from like way out in Long Island to, you know deep. Like I took three or four trains to get here, New Jersey. You know,

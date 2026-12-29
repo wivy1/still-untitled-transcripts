@@ -878,7 +878,7 @@ Bob, the TIE interceptor pilot.
 The gloves. [unclear: They’re red, she’s coming in / They’re coming in]. She is bracing for it.
 
 [00:16:49] Jeremy:  
-Well, she the trailer opens with her breathing very heavily, and then she. Centers herself, and I like that part. Like she, you can see her transition from almost from the beginning of her arc in this whole series as a, you know, an she's very unsure of herself to someone who's maybe in touch with the Force and
+Well, she the trailer opens with her breathing very heavily, and then she centers herself, and I like that part. Like she, you can see her transition from almost from the beginning of her arc in this whole series as a, you know, an she's very unsure of herself to someone who's maybe in touch with the Force and
 
 [00:17:07] Norm:  
 The confidence is there

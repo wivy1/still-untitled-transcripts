@@ -737,7 +737,7 @@ The other thing that got me was even though it was very unreal, it was gripping.
 I wasn't bored, but I was not moved, and that's the one. Philadelphia Story always moves me when I watch it.
 
 [00:32:25] Will:  
-I was going to say the thing about this is, if anything, I felt like the ending. At some point, they're just like, " Well, we're not going to get a satisfactory conclusion, so let's just wrap this one up real quick and move on to the credits."
+I was going to say the thing about this is, if anything, I felt like the ending. At some point, they're just like, "Well, we're not going to get a satisfactory conclusion, so let's just wrap this one up real quick and move on to the credits."
 
 [00:32:36] Adam:  
 That's exactly what it felt like. All right, everyone, we're out of money. Clock out.

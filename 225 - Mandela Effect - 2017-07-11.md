@@ -89,10 +89,7 @@ Which, by the way, one of the plugs, one of the there's a lead wrong on it.
 No.
 
 [00:01:33] Adam:  
-Yeah. No, we just got it.
-
-[00:01:33] Adam:  
-It's on the left panel here.
+Yeah. No, we just got it. It's on the left panel here.
 
 [00:01:41] Jeremy:  
 Yeah.

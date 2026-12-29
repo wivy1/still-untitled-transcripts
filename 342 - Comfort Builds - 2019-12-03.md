@@ -704,7 +704,7 @@ Oh, not only do they augment it. There's only one reflective material hood on th
 Tracking markers.
 
 [00:20:49] Adam:  
-I might have figured out a way. To cosplay looking glass,
+I might have figured out a way to cosplay Looking Glass,
 
 [00:20:53] Jen Schachter:  
 Ooh,

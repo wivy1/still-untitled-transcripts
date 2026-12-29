@@ -398,7 +398,7 @@ Yeah, they don't need to.
 They can’t. Yeah.
 
 [00:11:05] Norm:  
-did you feel like this year, lessons from last year had evolved or bore fruit, or
+Did you feel like this year, lessons from last year had evolved or bore fruit, or...?
 
 [00:11:14] Adam:  
 that's a really good question. I'm not sure I have a direct. I was so on the ground. I mean, I spent three hours on Saturday just talking to attendees out in the hallway, which was super awesome. Everyone brings different. Everyone brings their experience, and the great thing about NomCon is there's space for everyone to learn from each other's experience.

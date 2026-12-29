@@ -374,7 +374,7 @@ Yeah, yeah, and then behind me in the talking room, because I always sit on the 
 Yeah.
 
 [00:13:34] Adam:  
-Is the fiction section, which is sorted alphabetically by author, and the two hardest sections to scan the ISBNs of. Our poetry section and our fiction section, and it's because a lot of the poetry books and the fiction books are old, and they don't have either UPC symbols that Delicious just scans in, which means you have to do it manually. And this is where, you know, this is where this project ground to a complete halt. So, people who think that I'm just constantly productive, please know that for everything I finish, there's a bloody body of an unfinished project lying by the side of the road, and those books all spine up is like basically half my fiction section, which I have not yet gotten the energy to manually type in the ISBN.
+Is the fiction section, which is sorted alphabetically by author, and the two hardest sections to scan the ISBNs of are our poetry section and our fiction section, and it's because a lot of the poetry books and the fiction books are old, and they don't have either UPC symbols that Delicious just scans in, which means you have to do it manually. And this is where, you know, this is where this project ground to a complete halt. So, people who think that I'm just constantly productive, please know that for everything I finish, there's a bloody body of an unfinished project lying by the side of the road, and those books all spine up is like basically half my fiction section, which I have not yet gotten the energy to manually type in the ISBN.
 
 [00:14:21] Will:  
 Now, Delicious, you can just take a picture of the cover, and if Amazon has that edition anywhere in there, if it's not more than 40 years old,
@@ -413,13 +413,13 @@ That's true.
 I'm sure now someone's going to take it on themselves to subvert that.
 
 [00:14:53] Will:  
-Well, the YouTube comments. I have to say, the YouTube comments have gotten.
+Well, the YouTube comments. I have to say, the YouTube comments have gotten...
 
 [00:14:56] Adam:  
 I don't read those.
 
 [00:14:57] Will:  
-More civil, recently.
+...more civil, recently.
 
 [00:14:58] Adam:  
 Well, that's a pretty low bar.

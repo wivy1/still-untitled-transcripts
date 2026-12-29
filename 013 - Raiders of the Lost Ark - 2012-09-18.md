@@ -398,7 +398,7 @@ Go look at my talk this year at Maker Faire which is I think on Fora TV.
 It's on we have it.
 
 [00:12:02] Adam:  
-Oh, it's on. It's on Tested. Right. Um, yeah. The hat is a very is a beautiful object. I was just cleaning. I cleaned mine this weekend.
+Oh, it's on. It's on Tested. Right. Um, yeah. The hat is a very - is a beautiful object. I was just cleaning - I cleaned mine this weekend.
 
 [00:12:10] Will:  
 How do you clean a beaver felt hat?

@@ -416,7 +416,7 @@ How come?
 Because I think it was shot at 30 fps, but we wanted we discussed this and we wanted the soap opera effect because we wanted to feel more like
 
 [00:20:36] Adam:  
-Oh like it was more like live oh fascinating
+Oh, like it was more like live. Oh, fascinating.
 
 [00:20:39] Norm:  
 As opposed to a film the filmic look.

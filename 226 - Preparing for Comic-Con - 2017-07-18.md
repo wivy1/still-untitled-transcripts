@@ -878,7 +878,7 @@ Oh, I mean, let's talk about you know a film like Kubo is probably happening on 
 But I rarely find this. The standard, I think, for these behind the scenes is the Lord of the Rings films and the behind the scenes documentaries, and I've rarely seen a film reach a behind the scenes documentary and pieces reach that level of detail and comprehensiveness.
 
 [00:22:48] Adam:  
-It's problematic. I mean, if the studio is doing it, they're sending somebody in, and they don't want to send them in multiple times. It's exp- as we know, it's expensive to move a crew around.
+It's problematic. I mean, if the studio is doing it, they're sending somebody in, and they don't want to send them in multiple times. It's, as we know, it's expensive to move a crew around.
 
 [00:22:48] Norm:  
 It turns out.

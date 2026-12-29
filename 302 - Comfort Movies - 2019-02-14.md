@@ -572,7 +572,7 @@ They sold it as Paul Feig's dark movie, and he did Bridesmaids. He did the Ghost
 I want to say. I want to say it's based on a book, maybe. I don't know, but
 
 [00:18:12] Norm:  
-In that vein, it has it's a
+In that vein, it has... it's a...
 
 [00:18:14] Will:  
 It's a dark comedy

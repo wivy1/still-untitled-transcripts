@@ -185,7 +185,7 @@ I really want to talk about that.
 Yeah, yeah, it's going to be amazing.
 
 [00:03:02] Will:  
-Okay, sorry, I just did the thing that we try not to do. But okay, so Guardians of Galaxy, you and I went and saw it on Monday, I think.
+Okay, sorry, I just did the thing that we try not to do. But okay, so Guardians of the Galaxy, you and I went and saw it on Monday, I think.
 
 [00:03:02] Adam:  
 Yes, Monday morning.

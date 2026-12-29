@@ -773,10 +773,7 @@ I can't wait for the next, not the next podcast, but when next we speak about Bl
 Can't wait.
 
 [00:39:10] Norm:  
-Awesome. All right.
-
-[00:39:10] Norm:  
-Thank you so much, Mark, for joining us.
+Awesome. All right. Thank you so much, Mark, for joining us.
 
 [00:39:12] Mark:  
 Thank you. Thanks for having me. I appreciate it.
