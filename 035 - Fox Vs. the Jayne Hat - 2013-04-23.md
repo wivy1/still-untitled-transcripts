@@ -470,7 +470,7 @@ Yeah, actively work to destroy, quash.
 Hey, they funded a movie. They we got a movie.
 
 [00:14:39] Adam:  
-Wow, and there's a lot that actually begrudgingly and kicking and screaming because of the fan outreach. I mean, that the idea that the that Serenity got made is one of my favorite. Things in the world until this Veronica Mars thing. I think those are both great examples of the fans really getting companies to wake up and see what's possible that they haven't thought of. But anyway, sorry, the internet rumor mill.
+Wow, and there's a lot that actually begrudgingly and kicking and screaming because of the fan outreach. I mean, that the idea that the that Serenity got made is one of my favorite things in the world until this Veronica Mars thing. I think those are both great examples of the fans really getting companies to wake up and see what's possible that they haven't thought of. But anyway, sorry, the internet rumor mill.
 
 [00:15:05] Will:  
 No, no, no. And then the other theory is that just some lawyer needed more work and wanted to justify his existence at Fox. The third theory that I mean we don't know we know that pretty much every seller on Etsy has gotten that was selling these has gotten takedowns

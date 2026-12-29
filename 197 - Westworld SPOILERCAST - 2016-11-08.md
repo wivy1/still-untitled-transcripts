@@ -254,7 +254,7 @@ Yeah.
 If you don't want to hear spoilers.
 
 [00:06:04] Will:  
-I think that's a good. Good strategy overall.
+I think that's a good strategy overall.
 
 [00:06:06] Adam:  
 So, I am now the sixth episode of Westworld aired last night.
@@ -356,7 +356,7 @@ Fully immersive.
 It actually feels like a like one of the open world video games that are very popular now, like GTA or Skyrim or something like that.
 
 [00:08:46] Adam:  
-So, go ahead. Aside from the time travel aspect of Terminator, any film in which you have a human acting robot is a chance to play with all levels of allegory in terms of what it means to be conscious, what it means to be a person, and how we view the other. Blade Runner is, I think, one of the more sophisticated. Explorations of that, in terms of it being, I think it can be viewed as a racial allegory. It can be viewed as a Christian allegory, religious allegory. It can be viewed as a Buddhist allegory about what is consciousness. And I am actually thrilled because Westworld seems to be rolling up its sleeves and diving about as deep into this iconography as I can possibly imagine.
+So, go ahead. Aside from the time travel aspect of Terminator, any film in which you have a human acting robot is a chance to play with all levels of allegory in terms of what it means to be conscious, what it means to be a person, and how we view the other. Blade Runner is, I think, one of the more sophisticated explorations of that, in terms of it being, I think it can be viewed as a racial allegory. It can be viewed as a Christian allegory, religious allegory. It can be viewed as a Buddhist allegory about what is consciousness. And I am actually thrilled because Westworld seems to be rolling up its sleeves and diving about as deep into this iconography as I can possibly imagine.
 
 [00:09:28] Norm:  
 So the show, the modern show, HBO's show, created by Jonathan Nolan and Lisa Joy, who writing partners, I believe also they're married. Jonathan

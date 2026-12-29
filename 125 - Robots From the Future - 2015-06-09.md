@@ -119,7 +119,7 @@ I know that you. I also kind of felt like that for the longest time, but I was o
 Julianne Moore.
 
 [00:02:48] Adam:  
-Julianne Moore is incredible, and I love she's often playing. She often plays to it. She often gets cast to play a kind of a flighty, slightly unmoored type of character. I just think of her in like Magnolia, and this is her playing a hard. Edged, totally kick-ass, insurgent, wanted by the police, protester, and she's badass
+Julianne Moore is incredible, and I love she's often playing. She often plays to it. She often gets cast to play a kind of a flighty, slightly unmoored type of character. I just think of her in like Magnolia, and this is her playing a hard-edged, totally kick-ass, insurgent, wanted by the police, protester, and she's badass
 
 [00:03:14] Norm:  
 with conviction.

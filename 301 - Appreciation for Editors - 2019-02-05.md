@@ -260,7 +260,7 @@ So do it with your eyes open.
 Yeah. So this is the interesting thing. She said some people are way more sensitive to one than others, to the point that like she said, she can only do one of them like a half a turn before she's like, " I don't want to do this anymore. This is bad."
 
 [00:08:01] Adam:  
-[unclear: ∅ / Right], Because I mean, you're gone if you get nauseous. That's the next. Two hours,
+[unclear: ∅ / Right], Because I mean, you're gone if you get nauseous. That's the next two hours,
 
 [00:08:05] Will:  
 well, and so we were talking because we were talking about VR stuff for obvious reasons. And I was like, " Look, I've noticed that there is a real spectrum on the VR world of people who feel no motion sickness, like me, to people who feel a lot of motion sickness, like my wife. And you are pretty sensitive too, Norm. Somewhere in the middle, a little further in. So, but the thing I never, I felt both of those kinds of motion sickness before of spinning before. The third one was brand new. So you tilt it so your ear is perpendicular, is parallel to the floor,

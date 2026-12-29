@@ -131,7 +131,7 @@ Oh my god, they're just regular camping tents like you would use anywhere else. 
 Oh my god, What a night. Like, Oh, that sounds horrible. So okay, but are you laying on like an air mattress or something?
 
 [00:08:08] Ariel:  
-Yeah, so you do have like a little. Thin layer of air between you and the ground to like also insulate you, which is really important. So, but it's only you know that thick. So.
+Yeah, so you do have like a little thin layer of air between you and the ground to like also insulate you, which is really important. So, but it's only you know that thick. So.
 
 [00:08:18] Norm:  
 It's tents; you're not digging holes in the ground like caves to hunker in too for warmth.

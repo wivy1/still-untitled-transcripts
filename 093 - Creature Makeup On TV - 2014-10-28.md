@@ -752,7 +752,7 @@ Mold. Technically, you should hire Frank, but if for some reason you have a prob
 Come on,
 
 [00:19:00] Adam:  
-You can't resculpt the Calamarians. Phil Tippett's original sculpt of Ackbar is the best. Ever and every attempt to resculpt it is terrible.
+You can't resculpt the Calamarians. Phil Tippett's original sculpt of Ackbar is the best ever, and every attempt to resculpt it is terrible.
 
 [00:19:07] Will:  
 It ends up with these weird jowls.

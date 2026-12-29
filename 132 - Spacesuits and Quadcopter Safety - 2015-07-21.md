@@ -422,7 +422,7 @@ Yeah, yeah.
 That's going to win a lot.
 
 [00:12:42] Adam:  
-So anyway, thank you for the congratulations. We will enjoy going to LA and losing. Hopefully we will lose to Antiques Roadshow, so they don't have to commiserate with Sam Farrell, their EP, who's become a friend as we commiserate every year. But really, the Governor's Ball, where you get to meet a lot of your favorite. Famous people and heroes is super thrilling.
+So anyway, thank you for the congratulations. We will enjoy going to LA and losing. Hopefully we will lose to Antiques Roadshow, so they don't have to commiserate with Sam Farrell, their EP, who's become a friend as we commiserate every year. But really, the Governor's Ball, where you get to meet a lot of your favorite famous people and heroes is super thrilling.
 
 [00:13:01] Will:  
 Well, last year you missed it because you were in Australia. So

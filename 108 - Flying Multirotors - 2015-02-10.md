@@ -509,7 +509,7 @@ Yeah.
 Logging your hours.
 
 [00:13:45] Adam:  
-I'm logging my hours now. I'm logging my hours also because I want to use this thing professionally. I figure that at a certain point, when the FAA get, gets its head out of its butt and realizes that having only licensed airplane pilots or helicopter pilots be allowed to fly these things commercially is so ludicrous that they're actually going to turn towards hobbyists, and they're going to want to know some. They're going to want to have some documentation of what level of flyer are you if you are going to apply for certification. So I'm logging every single hour, every single battery, and I'm. I started a real. Flight log in one of the field notes books.
+I'm logging my hours now. I'm logging my hours also because I want to use this thing professionally. I figure that at a certain point, when the FAA get, gets its head out of its butt and realizes that having only licensed airplane pilots or helicopter pilots be allowed to fly these things commercially is so ludicrous that they're actually going to turn towards hobbyists, and they're going to want to know some. They're going to want to have some documentation of what level of flyer are you if you are going to apply for certification. So I'm logging every single hour, every single battery, and I'm. I started a real flight log in one of the field notes books.
 
 [00:13:45] Will:  
 Okay.
