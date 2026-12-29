@@ -1070,7 +1070,7 @@ And that he and he tested. We tested there. And then I hung out for like half an
 Oh wow! There you go. So I know what you're doing next month.
 
 [00:30:58] Will:  
-So yeah, I was gonna say this is the other thing about Maker Faire is if you're into something weird and you have a heart, like you don't have the time to go drill down through 3,000 forum posts to figure out how you meet other people who are into this weird thing. Yeah. I was talking to some tiny houses people at Maker Faire, and I'm not super into tiny houses, but like it's an interesting topic. And I was like, "How did you get into this?" Well, actually, we came to Maker Faire last year. There were some tiny houses people here, and you’re like that's the power of getting all these people in the same place. That's super cool. Yeah.
+So yeah, I was gonna say this is the other thing about Maker Faire is if you're into something weird and you have a heart, like you don't have the time to go drill down through 3,000 forum posts to figure out how you meet other people who are into this weird thing. Yeah. I was talking to some tiny houses people at Maker Faire, and I'm not super into tiny houses, but like it's an interesting topic. And I was like, "How did you get into this?" "Well, actually, we came to Maker Faire last year. There were some tiny houses people here," and you’re like, that's the power of getting all these people in the same place. That's super cool. Yeah.
 
 [00:31:28] Norm:  
 I was blown away.

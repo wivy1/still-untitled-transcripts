@@ -662,7 +662,7 @@ Yeah.
 It's amazing. They really run an incredibly tight ship.
 
 [00:19:46] Will:  
-And it's a small team. I mean, yeah. Make make it's basically they it's all hands at Maker Media when they do this. The people from the magazine, from the website, from the labs, all the stuff they're all there helping. They are doing a really good job with video now. So they like we go and pick. I think we shot 10 videos there this year. They had.
+And it's a small team. I mean, yeah. Make make - it's basically they - it's all hands at Maker Media when they do this. The people from the magazine, from the website, from the labs, all the stuff - they're all there helping. They are doing a really good job with video now. So they like we go and pick. I think we shot 10 videos there this year. They had.
 
 [00:20:06] Adam:  
 Sorry about that. Sound is my compressor in the background.

@@ -65,7 +65,7 @@ Mister Adam? Yeah, a couple people have called me Mr. Adam.
 That's interesting. I like it. It's a little different.
 
 [00:01:40] Adam:  
-These These young MythBusters are so inspiring. Can I just stop and just like we're in week four, we're shooting away. It is so much fun. These young MythBusters are so inspiring and so delightful to spend time around.
+These young MythBusters are so inspiring. Can I just stop and just like we're in week four, we're shooting away. It is so much fun. These young MythBusters are so inspiring and so delightful to spend time around.
 
 [00:01:56] Norm:  
 Awesome! Yeah, that's great to hear.

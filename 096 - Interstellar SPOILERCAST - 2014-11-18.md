@@ -644,7 +644,7 @@ So here's the thing. Well, they set up a sequel too, which.
 No, I don't think they set up a sequel.
 
 [00:16:28] Norm:  
-I think they gave they wanted to give you closure.
+I think they gave - they wanted to give you closure.
 
 [00:16:31] Adam:  
 Totally set up.

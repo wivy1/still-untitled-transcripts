@@ -248,7 +248,7 @@ Even the H.R. Giger, Giger, Giger, H.R. Yeah, I had one of his books based off o
 There's a and the last note of that scene, which is Brett screaming, and then his scream sort of descends into this kind of moan like no, as you hear him sort of disappearing up the conning shaft. I find that so like deliciously chilling.
 
 [00:16:39] Norm:  
-Well, and also Jonesy, right? It keeps on cutting back to Jonesy's, like you're reading off the emotion of the witness of the emotion of the cat, and you can. It's like there's a. It's perfect that it's a cat because. There's that like you can't read the face, but also you does the cat just not care? Also, right? There's like no reaction. It's just like staring.
+Well, and also Jonesy, right? It keeps on cutting back to Jonesy's, like you're reading off the emotion of the witness of the emotion of the cat, and you can. It's like there's a. It's perfect that it's a cat because there's that like you can't read the face, but also you does the cat just not care? Also, right? There's like no reaction. It's just like staring.
 
 [00:16:59] Adam:  
 Also, it occurs to me, you know, the famous thing about like in a romantic comedy when you want someone to like the main character, you have them save the cat. This is turning that completely on its head. How about you guys? Like, what are the have there been scenes or movies that you guys return to for succor?

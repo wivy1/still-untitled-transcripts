@@ -632,10 +632,10 @@ We were going to have Scalzi on here, but I screwed up the schedule.
 Yes,
 
 [00:20:38] Adam:  
-We got to have some more authors on this podcast
+We got to have some more authors on this podcast.
 
 [00:20:41] Will:  
-. And then I think that's it for questions.
+And then I think that's it for questions.
 
 [00:20:45] Adam:  
 That's it for questions.

@@ -668,7 +668,7 @@ Yeah, yeah, oh yeah. I think it's earlier. I think later.
 Gattaca was late '90s, but this was this wasn't too far off of like peak Ethan Hawke,
 
 [00:15:03] Norm:  
-Right? And they would say, "Oh, we're we're making a movie. You know, once a year, my buddies and I, we make a short film." Is how they would describe it.
+Right? And they would say, "Oh, we're making a movie. You know, once a year, my buddies and I, we make a short film," is how they would describe it.
 
 [00:15:11] Adam:  
 Is it?

@@ -1064,7 +1064,7 @@ Yes, that's how old the book is. He would write his chapter, send it to Terry Pr
 Amazing.
 
 [00:27:02] Will:  
-Like it was like a there's a Reddit thing where they do that. The
+Like it was like a there's a Reddit thing where they do that. The...
 
 [00:27:09] Adam:  
 Exquisite corpse,

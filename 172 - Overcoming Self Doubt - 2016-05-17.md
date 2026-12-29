@@ -245,7 +245,7 @@ And you are in a kind of unique situation for that because like if you for a lot
 Yeah,
 
 [00:05:06] Will:  
-Right, and that doesn't necessarily apply to you, but in a lot of ways, your time that you are spending in that shop is is much more valuable to you. Than say the material the raw material cost of something that goes kind of sideways
+Right, and that doesn't necessarily apply to you, but in a lot of ways, your time that you are spending in that shop is is much more valuable to you than say the material the raw material cost of something that goes kind of sideways
 
 [00:05:17] Adam:  
 Yeah and I've said this before when you're first starting out it's materials that are expensive and your time that's cheap and later it's materials that get cheap and your time that gets expensive and you have to find that balance

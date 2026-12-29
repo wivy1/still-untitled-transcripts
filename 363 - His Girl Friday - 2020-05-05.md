@@ -92,7 +92,7 @@ Well, and I've got this. It's funny that you say that because I've been doing so
 It's always interesting when something, your understanding of something that you're really familiar with, that fundamentally changes, which is doesn't happen that often.
 
 [00:04:26] Adam:  
-Well, so I mean, I used to talk about the. I've talked at length about the research process on MythBusters, where I would engage with some canon of material I had no idea about, and I would investigate it until I had a point of view. And the moment I had a point of view about it, then I had something to contribute, right? And that was that realizing that that's what was happening. Realizing that I was going through the investigation until I had a point of view. Was a great feeling that moment at which a little flag pops up in the mailbox of your head and says, " There's a new message here." But I have rarely experienced a new point of view for something I have so much history with, and yet new usage, new way of looking at it, and all of a sudden, it's like I went from digital calipers to dial calipers because I wanted to know which side of the line I was on. I wanted a more physical approach to the numbers that I was using.
+Well, so I mean, I used to talk about the. I've talked at length about the research process on MythBusters, where I would engage with some canon of material I had no idea about, and I would investigate it until I had a point of view. And the moment I had a point of view about it, then I had something to contribute, right? And that was that realizing that that's what was happening. Realizing that I was going through the investigation until I had a point of view was a great feeling that moment at which a little flag pops up in the mailbox of your head and says, " There's a new message here." But I have rarely experienced a new point of view for something I have so much history with, and yet new usage, new way of looking at it, and all of a sudden, it's like I went from digital calipers to dial calipers because I wanted to know which side of the line I was on. I wanted a more physical approach to the numbers that I was using.
 
 [00:05:26] Norm:  
 It's really easy to get stuck in a workflow and take a process for granted because there's so many. Yeah, and once you're happy with something, you know, why bother changing it? But yeah, taking a step back is hard to do.
@@ -707,7 +707,7 @@ Also, when the girl who eventually commits suicide is asking for their sympathy,
 Yeah,
 
 [00:30:29] Will:  
-I mean that that gives a really good contrast to the way they treat Hildy, right? Like that that shows you, hey, these these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I don't know what they respect, but -
+I mean that that gives a really good contrast to the way they treat Hildy, right? Like that that shows you, hey, these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I don't know what they respect, but -
 
 [00:30:45] Karen (Adam's mother):  
 She's pretty.

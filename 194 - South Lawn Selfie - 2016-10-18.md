@@ -521,7 +521,7 @@ They can seem less relevant.
 Yeah.
 
 [00:18:47] Will:  
-And so they were talking about how to get virtual reality and how to get you know home CNC type devices and how to build a makerspace. In one case. We were talking about how to use a space that was about four feet by six feet. I think it was
+And so they were talking about how to get virtual reality and how to get you know home CNC type devices and how to build a makerspace. In one case, we were talking about how to use a space that was about four feet by six feet. I think it was
 
 [00:19:01] Adam:  
 Right, right,

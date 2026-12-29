@@ -80,7 +80,7 @@ Exactly. Like as a magazine guy, I want to be part of the team that puts the thi
 Yeah, no, his job is curation.
 
 [00:02:00] Will:  
-Yeah, it's funny because there was a big conversation about fact checking a few weeks ago happening on the internet because of. I think stuff related to Elon Musk, but I can't remember. And one of the things that came out of that was Erin Biba was writing about was posted on Twitter about how you know if you work at if you see something in a magazine and it's a magazine that has an actual fact checking department because it's a month long process and because those fact or sometimes multi month process, you know if you've ever written anything for Wired, you know what it's like to get a call from their fact checking desk.
+Yeah, it's funny because there was a big conversation about fact checking a few weeks ago happening on the internet because of, I think, stuff related to Elon Musk, but I can't remember. And one of the things that came out of that was Erin Biba was writing about was posted on Twitter about how you know if you work at if you see something in a magazine and it's a magazine that has an actual fact checking department because it's a month long process and because those fact or sometimes multi month process, you know if you've ever written anything for Wired, you know what it's like to get a call from their fact checking desk.
 
 [00:02:31] Adam:  
 I've done it a bunch of times.

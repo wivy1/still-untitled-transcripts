@@ -1043,7 +1043,7 @@ the raid? Yeah.
 Oh, okay. Sorry about that,
 
 [00:27:40] Norm:  
-it's a little bit of homework that I. I will get you a copy somehow.
+It's a little bit of homework that I... I will get you a copy somehow.
 
 [00:27:40] Adam:  
 Okay.

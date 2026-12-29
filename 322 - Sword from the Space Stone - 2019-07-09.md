@@ -992,7 +992,7 @@ anniversary. We're like a week and a half.
 50th anniversary of Apollo. Have you been following the Apollo 50th Twitter feed?
 
 [00:24:17] Will:  
-It is my favorite, Twitter right now,
+It is my favorite Twitter right now.
 
 [00:24:19] Adam:  
 dude. It is so intense. Like realizing how much these guys are training for hours and hours every single day, right up to the launch,

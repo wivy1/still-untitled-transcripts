@@ -1976,10 +1976,10 @@ Go, go ahead.
 I was just going to say, let's be clear. Like filmmakers and writers, they put, they start with a framework. They write it from you can try and invest it with all of these allegorical, metaphorical themes, but you're not even going to be as smart as your internal emotional mind is, right? Tarantino says, I write the script, and only later do I start to understand how it references itself and all of the chains and links that tie pieces of it together into other films that I've made, and this is no different. I mean, there are aspects to what we're talking about that I'm sure Fancher and Green thought about when they were writing this with Ridley and Denis, but I'm also just as sure that there's aspects of this that they would go, " Oh yeah, I never thought of that."
 
 [00:58:02] Will:  
-I mean, and that's I think that's the way all film works, right? That's
+I mean, and that's I think that's the way all film works, right?
 
 [00:58:05] Adam:  
-The way all art works.
+That's the way all art works.
 
 [00:58:06] Will:  
 Oh yeah,

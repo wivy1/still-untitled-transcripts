@@ -518,7 +518,7 @@ No,
 Yes,
 
 [00:21:59] Adam:  
-I'm into it. Yeah, I'm sad that Radio Shack is going, but I've been sad about. Here's my Radio Shack apocryphal tale. Now, this isn't a story about Radio Shack. It's about one employee who didn't know what he was doing. 1993, 1993, '94. I go into the Radio Shack right, actually, over here on Mission Street, and the counter guy is occupied because there's this old couple there, and they've brought in their Polaroid Instamatic camera.
+I'm into it. Yeah, I'm sad that Radio Shack is going, but I've been sad about - here's my Radio Shack apocryphal tale. Now, this isn't a story about Radio Shack. It's about one employee who didn't know what he was doing. 1993, 1993, '94. I go into the Radio Shack right, actually, over here on Mission Street, and the counter guy is occupied because there's this old couple there, and they've brought in their Polaroid Instamatic camera.
 
 [00:22:29] Will:  
 Oh, great!

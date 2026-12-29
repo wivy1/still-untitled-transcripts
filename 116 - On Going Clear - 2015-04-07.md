@@ -350,7 +350,7 @@ Okay,
 Viewings.
 
 [00:06:40] Adam:  
-Philip Seymour, the Master. I - lots of people. The Master was a very polarizing. film.
+Philip Seymour, the Master. I - lots of people. The Master was a very polarizing film.
 
 [00:06:45] Will:  
 It was Amy Adams and Philip Seymour Hoffman, right?

@@ -149,7 +149,7 @@ Oh, that's a good
 Stick shift.
 
 [00:04:05] Will:  
-Well, that's I learned to drive manual transmission in a Land Cruiser, and then my first car that I bought was a Ford Ranger, 1985 Ford Ranger, and it was a five speed manual, and it was real bouncy.
+Well, that's - I learned to drive manual transmission in a Land Cruiser, and then my first car that I bought was a Ford Ranger, 1985 Ford Ranger, and it was a five speed manual, and it was real bouncy.
 
 [00:04:17] Adam:  
 I kind of love the fact that the boys will not have a car while they're living in San Francisco. It's just not feasible.

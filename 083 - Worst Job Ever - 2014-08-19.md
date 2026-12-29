@@ -1214,7 +1214,7 @@ I was working out of the house those in here in the mission for those three year
 Yeah, it's. I mean, it's time you don't ever get back.
 
 [00:33:07] Adam:  
-Yeah, and I mean, look it's funny now that we're talking about terrible jobs. I mean, everyone has them. Everyone's had them, and some people have to keep them, and that's a really difficult thing because we get to talk about like I everyone says, "Oh, Mythbusters, you have the greatest job ever," and I really, I feel we've we're incredibly lucky to be able to do the.
+Yeah, and I mean, look it's funny now that we're talking about terrible jobs. I mean, everyone has them. Everyone's had them, and some people have to keep them, and that's a really difficult thing because we get to talk about like I - everyone says, "Oh, Mythbusters, you have the greatest job ever," and I really - I feel we've - we're incredibly lucky to be able to do the.
 
 [00:33:29] Will:  
 You've ridden in a supersonic jet before. Yeah, just to just be, haven't been to space yet, but you know,

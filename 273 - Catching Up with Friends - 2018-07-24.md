@@ -104,7 +104,7 @@ We were talking about sweat.
 That's how Comic Con is. I was up until 1:30. Yeah.
 
 [00:01:46] Norm:  
-Well, it's perfect because Comic Con is an annual get together with friends. Like, yes, there are 100,000 to 200,000 people out there beyond the scope of this hotel room exploring Comic Con, but for us, yeah, we want to see some cool stuff. But for us, it's Really, seeing old friends.
+Well, it's perfect because Comic Con is an annual get together with friends. Like, yes, there are 100,000 to 200,000 people out there beyond the scope of this hotel room exploring Comic Con, but for us, yeah, we want to see some cool stuff. But for us, it's really seeing old friends.
 
 [00:02:03] Simone:  
 Just saying, we're only talking to people we already know.

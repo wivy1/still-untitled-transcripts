@@ -506,7 +506,7 @@ You guys spent a long time walking up and down. You were.
 I took her behind the velvet ropes.
 
 [00:14:18] Will:  
-You took her behind the ropes, and yeah, it was good. Guillermo totally Norm's so right. He was so excited.
+You took her behind the ropes, and yeah, it was good. Guillermo totally - Norm's so right. He was so excited.
 
 [00:14:27] Adam:  
 Yeah. Yeah. I mean, we are very similar. I mean, if Guillermo wasn't making movies, he'd be making stuff in a shop just like I am.

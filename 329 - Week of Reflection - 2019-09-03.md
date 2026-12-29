@@ -1013,7 +1013,7 @@ Yeah.
 He's a wonderful filmmaker.
 
 [00:27:38] Will:  
-So I had to make a single night trip to L. A. This week, which but spent a lot of time driving on the five. It turns out, which is nice because I got to listen to about 12 hours of fall.
+So I had to make a single night trip to L.A. this week, which... but spent a lot of time driving on the five. It turns out, which is nice because I got to listen to about 12 hours of fall.
 
 [00:27:49] Adam:  
 Yeah.
