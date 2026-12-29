@@ -362,7 +362,7 @@ Absolutely. I met her when we did the RiffTrax together with Bill Corbett, Kevin
 Impressions, and her mother.
 
 [00:28:01] Adam:  
-She's got an ear for a voice that's. I gasped! I gasped the first time I heard it, and as David Mamet says, you can blackmail an audience into a standing ovation, but you cannot blackmail them into a gasp. There we go. That's a fine way to finish.
+She's got an ear for a voice that's. I gasped! I gasped the first time I heard it, and as David Mamet says, "You can blackmail an audience into a standing ovation, but you cannot blackmail them into a gasp." There we go. That's a fine way to finish.
 
 [00:28:18] Norm:  
 That's perfect. We'll see you guys next week on Still Untitled: The Adam Savage Project.

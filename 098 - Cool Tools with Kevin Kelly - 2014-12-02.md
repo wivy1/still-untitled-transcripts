@@ -1214,7 +1214,7 @@ But zip ties are just. Zip ties are
 Fantastic.
 
 [00:42:33] Adam:  
-Fantastic. Along with zip ties, I'm gonna suggest the little Ziploc baggies, glassine bags. Tap plastic sells them in every size imaginable. And having for a project, you're working on a project. It's dinner time. You got to put it away, and you can put the little tiny screws that you've got in these bags and label them. I do it constantly to store projects.
+Fantastic. Along with zip ties, I'm gonna suggest the little Ziploc baggies, glassine bags. TAP Plastics sells them in every size imaginable. And having for a project, you're working on a project. It's dinner time. You got to put it away, and you can put the little tiny screws that you've got in these bags and label them. I do it constantly to store projects.
 
 [00:42:55] Kevin:  
 That's a great idea. Yeah, can't have too many plastic bags.

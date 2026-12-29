@@ -626,10 +626,10 @@ But I would also say because I want to, I do want to take it to the logical extr
 So what are you advocating for?
 
 [00:22:32] Norm:  
-Well, that's what I want to discuss. Like, what is where do we draw a line to say, and that line is always changing.
+Well, that's what I want to discuss. Like, where do we draw a line to say, and that line is always changing.
 
 [00:22:39] Will:  
-Before we go on, I want to make sure that we know it's it wasn't HBO that chose that, like the studio hands the streaming service the version that they want them to display. So presumably, somebody at HBO could have said, "Hey, this isn't the right version of this film."
+Before we go on, I want to make sure that we know it wasn't HBO that chose that, like the studio hands the streaming service the version that they want them to display. So presumably, somebody at HBO could have said, "Hey, this isn't the right version of this film."
 
 [00:22:53] Norm:  
 But I'm advocating going to theaters.
