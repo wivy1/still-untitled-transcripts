@@ -2482,13 +2482,13 @@ There's another.
 [01:11:46] Adam:  
 Sicario is such a masterpiece. I watched it twice, and the first time I saw it, I loved it, and then I was like, immediately sat my wife down. I'm like, we're gonna watch this movie right away.
 
-[01:11:53] Will:  
+[01:11:54] Will:  
 I watched it on a plane ride home on my iPad, and I got home. I was like, " Gina, we got to watch a movie."
 
-[01:11:53] Adam:  
+[01:11:58] Adam:  
 Yep,
 
-[01:11:53] Will:  
+[01:11:59] Will:  
 And like it is the first 15 minutes are one of the most intense opening scenes I've ever seen in a film, and it is shot just oh, it's lovely. Oh,
 
 [01:12:08] Norm:  

@@ -164,7 +164,7 @@ Yeah, yeah, it was the thing where I definitely read some reviews, so I get see 
 Wow!
 
 [00:09:28] Norm:  
-And the staging - I mean, you've seen it. The staging is just incredible. The blocking,
+And the staging - I mean, you've seen - the staging is just incredible. The blocking,
 
 [00:09:31] Adam:  
 Hurricane. I don't ever want to spoil it for anyone, but the staging and you know I've also said this on the podcast. I listened to the album so much before I saw it. I'd worked out most of the blocking in my head,

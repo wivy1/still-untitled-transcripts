@@ -284,7 +284,7 @@ Yeah,
 And many of them don't even realize that. I mean, there are parts that do, but that the misunderstanding there’s a whole like if you can let it get out of hand. I mean, if you search LHC and CERN in YouTube or even in Google, you know, a significant portion of the results are conspiracy theorists. Like
 
 [00:12:52] Will:  
-The black hole is going to destroy. They're going to destroy the earth. There, man.
+The black hole is going to destroy. They're going to destroy the earth there, man.
 
 [00:12:55] Norm:  
 And even popular media, they're controlling the conversation about this work, and it's important that it's an exchange, and it's not just a one-sided conversation.
