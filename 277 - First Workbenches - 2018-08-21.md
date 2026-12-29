@@ -392,7 +392,7 @@ And it's beautiful to watch that happen.
 Hmm.
 
 [00:15:23] Adam:  
-And it's whole band. I mean, everyone's I I wrote this morning and said my crew had hearts coming out of their eyes after you guys left. And he said mine too. Um, yeah, that's It's lovely. I love cross disciplining and talking to people who are good at what they do in ways that are very different than mine because I feel like there's always commonalities when you've gone down the path of trying to be excellent at something.
+And it's whole band. I mean, everyone's I I wrote this morning and said my crew had hearts coming out of their eyes after you guys left. And he said, "Mine too." Um, yeah, that's It's lovely. I love cross disciplining and talking to people who are good at what they do in ways that are very different than mine because I feel like there's always commonalities when you've gone down the path of trying to be excellent at something.
 
 [00:15:46] Kayte Sabicer:  
 Totally.

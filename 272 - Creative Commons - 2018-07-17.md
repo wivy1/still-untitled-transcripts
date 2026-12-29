@@ -629,7 +629,7 @@ Well, so one of my friends was into what at the time I think people called we di
 Like you got to see this animated film; it'll blow your freaking mind.
 
 [00:17:59] Will:  
-And they this he was like you got to come to this thing, and he was the guy who later would be like, hey, you should come watch this movie, and it turned out to be Pulp Fiction. So, like
+And they this he was like, "You got to come to this thing," and he was the guy who later would be like, "Hey, you should come watch this movie," and it turned out to be Pulp Fiction. So, like
 
 [00:18:09] Adam:  
 Ahead of the curve, guy.
