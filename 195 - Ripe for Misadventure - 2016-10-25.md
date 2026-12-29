@@ -266,7 +266,7 @@ Or more actually, almost two years ago. I was. I'm a completist, so. I started t
 Like pamphlets,
 
 [00:06:47] Adam:  
-Pamphlets and other stuff. And so I started to think, I started to realize when I was looking at the references and influences of the Shining maze that Kubrick sent his people. To like Colorado and to places like that around the United States to look at lodges and what they're what they would have, so they all brought back tremendous volumes of reference material, and I started to think about that, and I was like, you know what, I see this, I see, I think it's this that I saw. So right, I could make out that it was clearly a map of something. So I started to think, I wonder if I could find that map.
+Pamphlets and other stuff. And so I started to think, I started to realize when I was looking at the references and influences of the Shining maze that Kubrick sent his people to like Colorado and to places like that around the United States to look at lodges and what they're what they would have, so they all brought back tremendous volumes of reference material, and I started to think about that, and I was like, you know what, I see this, I see, I think it's this that I saw. So right, I could make out that it was clearly a map of something. So I started to think, I wonder if I could find that map.
 
 [00:07:26] Norm:  
 How big on the frame was that?

@@ -452,7 +452,7 @@ Right.
 They. They. Yeah.
 
 [00:15:40] Simone:  
-I mean, I feel that that just would like I mean I've done I haven't done electronics or hardware for that long, but I still I really forgotten what it was like in the beginning, and I found some of my notes from the projects that I did in the start and some of the questions I had, and it just I'm like, oh my god, I was so clueless, and it's such a great feeling because you feel that you've done some sort of progress. Because I feel in some part of me feels I haven't learned anything, and then when you're looking back, you're like, " Wow."
+I mean, I feel that that just would like I mean I've done I haven't done electronics or hardware for that long, but I still I really forgotten what it was like in the beginning, and I found some of my notes from the projects that I did in the start and some of the questions I had, and it just I'm like, oh my god, I was so clueless, and it's such a great feeling because you feel that you've done some sort of progress. Because some part of me feels I haven't learned anything, and then when you're looking back, you're like, " Wow."
 
 [00:16:05] Adam:  
 Well, and it's I think this comes down to one of these things I think about a lot, which is expertise isn't about knowledge; it's knowledge of what are the proper questions to ask,

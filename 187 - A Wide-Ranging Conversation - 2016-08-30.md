@@ -389,7 +389,7 @@ I did it because I love punk culture, and like I was introduced to ska and new w
 It's early 2000s,
 
 [00:23:01] Tom:  
-Yeah, it's awful, and it's and also those things were better made then, so it was. So I didn't really view it as art or creativity. It was just something that I did that had an honest connection with my life, and I think all we're looking for is authenticity. And I would argue that you are an artist because if you're making a shitty robot that addresses issues of femininity and like lipstick
+Yeah, it's awful, and also those things were better made then, so it was. So I didn't really view it as art or creativity. It was just something that I did that had an honest connection with my life, and I think all we're looking for is authenticity. And I would argue that you are an artist because if you're making a shitty robot that addresses issues of femininity and like lipstick
 
 [00:23:30] Will:  
 Makeup application?

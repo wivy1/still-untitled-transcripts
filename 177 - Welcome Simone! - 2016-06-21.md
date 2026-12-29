@@ -731,7 +731,7 @@ Well, and I found it the first time I did David Letterman. I it felt in the end 
 But is it slowing down for you now? Like when you're on stage,
 
 [00:21:40] Adam:  
-It does. It is slow. It does, and yet there are still times when I lose my train of thought. That happens in the middle of a question. I tend to I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go. I may be rambling, and that's like one of the mechanisms in which I you know transparency is my.
+It does. It is slow. It does, and yet there are still times when I lose my train of thought. That happens in the middle of a question. I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go, "I may be rambling," and that's like one of the mechanisms in which I you know transparency is my.
 
 [00:22:00] Norm:  
 Your brain is very malleable, and I think it trains itself over time. I don't know if I've mentioned this, but when chatting with people on camera, I found that I have no track of time. You know how long things have gone, but at around exactly the six-minute mark, the person's name comes back to me, and I know that's the six-minute mark. And I know I have two more questions, and that's it to get to around eight minutes.

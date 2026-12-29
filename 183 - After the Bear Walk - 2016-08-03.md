@@ -68,10 +68,10 @@ Piled it all in the truck, and then Norm set off for San Diego. And when we left
 And last year, it wasn't until October that I had the shop back to really clean.
 
 [00:01:47] Will:  
-Well, you had other stuff going on. I
+Well, you had other stuff going on.
 
 [00:01:48] Adam:  
-Did. I did. No, to be sure, it's just been really nice because the last week I've spent doing a lot of shop infrastructure. I found these great LED lights. These like LED, they basically replace a 40-inch fluorescent. And they're as bright. They're $30 at the local place, Discount Builders, and I bought, I think, eight of them.
+I did. I did. No, to be sure, it's just been really nice because the last week I've spent doing a lot of shop infrastructure. I found these great LED lights. These like LED, they basically replace a 40-inch fluorescent. And they're as bright. They're $30 at the local place, Discount Builders, and I bought, I think, eight of them.
 
 [00:02:08] Will:  
 They don't hum or flicker.
