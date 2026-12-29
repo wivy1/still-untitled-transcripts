@@ -1457,7 +1457,7 @@ Yeah, really?
 Yes. So, for instance, After Earth, I want to go to the running coach and learn to run like Tom Cruise.
 
 [00:28:47] Norm:  
-That that sounds brilliant.
+That sounds brilliant.
 
 [00:28:47] Unknown speaker:  
 Hilarious.

@@ -323,7 +323,7 @@ Amazing.
 Yeah.
 
 [00:07:45] Adam:  
-But when it first came out, I went and saw it, and I called up my best friend David, and I said, "What'd you think?" And he was like, "Ah, yeah, everyone should hide their head in the sands. No one's made a movie that looks as good as Blade Runner, and it's been 20 years." And I was like, "Wow, he's totally right. He's actually completely right." and I just wanted to talk a little bit about some of those factors because it's hard to, you know, a film is - a film can go right or wrong for a million reasons, and it's not necessarily true that any one person or any group of people can control whether it goes north or south.
+But when it first came out, I went and saw it, and I called up my best friend David, and I said, "What'd you think?" And he was like, "Ah, yeah, everyone should hide their head in the sands. No one's made a movie that looks as good as Blade Runner, and it's been 20 years." And I was like, "Wow, he's totally right. He's actually completely right." and I just wanted to talk a little bit about some of those factors because it's hard to, you know, a film can go right or wrong for a million reasons, and it's not necessarily true that any one person or any group of people can control whether it goes north or south.
 
 [00:08:19] Will:  
 It's like unlike music and novels and anything else other than video games, really. Like nobody sets out to make a bad movie. Nobody sets out to make a bad video.

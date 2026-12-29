@@ -590,7 +590,7 @@ What about? I guess that's it. I guess we covered the whole thing.
 Roach.
 
 [00:17:31] Adam:  
-Yeah it's funny. So it's I actually I will tell you about vacationing also without the children. Yeah. Is that we like? I mean, my wife and I both like to go places and eat. So mornings is usually spent sleeping in, then figuring out where to have lunch, then coming back and napping, and then figuring out where to have dinner, and that's the whole vacation. And that to me is a great vacation.
+Yeah it's funny. Actually, I will tell you about vacationing also without the children. Yeah. Is that we like? I mean, my wife and I both like to go places and eat. So mornings is usually spent sleeping in, then figuring out where to have lunch, then coming back and napping, and then figuring out where to have dinner, and that's the whole vacation. And that to me is a great vacation.
 
 [00:17:52] Will:  
 That's what we do now, too.
