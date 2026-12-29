@@ -662,7 +662,7 @@ And you could be as horrible to your friends. Like the thing that is, I've been 
 Yeah.
 
 [00:14:17] Will:  
-Because she's she loves platformers, Mario, and stuff like that, and it's fun to watch her make a level and figure out why it works or doesn't. But the thing that happens is all of your bad friends who are adults and like to are either sadists or masochists. Upload the levels that they create that are exercises. Yeah. I don't know if you ever saw one of those old videos of like the ROM hacked Super Mario Brothers, where like the guy had to make the exact perfect jump and make the one pixel to the other pixel and then jump off of the squid.
+Because she's she loves platformers, Mario, and stuff like that, and it's fun to watch her make a level and figure out why it works or doesn't. But the thing that happens is all of your bad friends who are adults and like to are either sadists or masochists upload the levels that they create that are exercises. Yeah. I don't know if you ever saw one of those old videos of like the ROM hacked Super Mario Brothers, where like the guy had to make the exact perfect jump and make the one pixel to the other pixel and then jump off of the squid.
 
 [00:14:42] Adam:  
 The one that I saw that I watched in its entirety, and it's like 40 minutes long, is the guy going through an impossible level and actually learning it because there's all these invisible coins and obstacles.

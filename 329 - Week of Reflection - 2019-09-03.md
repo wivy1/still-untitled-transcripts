@@ -548,7 +548,7 @@ And that's the thing that it does too, as it progresses through the tracks on on
 Yeah.
 
 [00:14:52] Will:  
-So like if you get to the last few songs on hard, those are probably comparable to an expert level on the. Earlier songs.
+So like if you get to the last few songs on hard, those are probably comparable to an expert level on the earlier songs.
 
 [00:14:59] Adam:  
 Oh, you think they're like the New York Times, where the first ones?

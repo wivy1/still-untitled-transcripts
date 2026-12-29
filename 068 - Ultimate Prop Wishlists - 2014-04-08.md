@@ -284,7 +284,7 @@ Yeah,
 And make it clear and understandable is what he's phenomenal at,
 
 [00:06:38] Adam:  
-And also to bring humor and yeah, clarity and his wonderful avuncular attitude to it and make you comfortable. I mean, I just I can't get enough of facts are true whether you believe them or not. There's so he has so many of those.
+And also to bring humor and yeah, clarity and his wonderful avuncular attitude to it and make you comfortable. I mean, I just I can't get enough of "Facts are true whether you believe them or not." There's so he has so many of those.
 
 [00:06:53] Will:  
 Okay, so our homework, you and me,

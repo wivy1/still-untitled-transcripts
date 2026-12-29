@@ -152,13 +152,13 @@ Oh yeah.
 Oh no.
 
 [00:06:09] Adam:  
-So I got up and I opened with this. Michael neglected to tell me that my childhood hero jugglers would be in the audience. I said so. Let me be clear, the bit about juggling I'm about to do is about how shitty a juggler I am. And one of them yelled out, " That's our routine too.” So
+So I got up and I opened with this. Michael neglected to tell me that my childhood hero jugglers would be in the audience. I said, "So let me be clear, the bit about juggling I'm about to do is about how shitty a juggler I am." And one of them yelled out, " That's our routine too.” So
 
 [00:06:28] Will:  
 Oh, they took that from you too.
 
 [00:06:31] Adam:  
-So then I start off the bit juggling three beanbags, and the first beanbag I threw, I dropped, and it's largely because and this sometimes happens a bank of lights right in my eyes, right at the apex of where my tosses were happening. So I said, " Could we maybe lower the lights?" And one of the Karamazov brothers yells out. They were there for our routine, and then I realized I'm being heckled. Oh,
+So then I start off the bit juggling three beanbags, and the first beanbag I threw, I dropped, and it's largely because and this sometimes happens a bank of lights right in my eyes, right at the apex of where my tosses were happening. So I said, " Could we maybe lower the lights?" And one of the Karamazov brothers yells out, "They were there for our routine," and then I realized I'm being heckled. Oh,
 
 [00:06:58] Will:  
 That's the piece

@@ -314,7 +314,7 @@ Heist. With Gene Hackman, Sam Rockwell, Rebecca Pidgeon, Ricky Jay, Delroy Lindo
 Wow!
 
 [00:22:08] Adam:  
-Heist is one of the great. It is a quadruple cross movie, man. It is. You got to pay close attention. It's a delightful and amazing film. And then the next night we watched. Last night we watched Spartan with Val Kilmer, Derek Luke, and Kristen Bell, and just both stunning, intense, wonderful action movies.
+Heist is one of the great. It is a quadruple cross movie, man. It is. You got to pay close attention. It's a delightful and amazing film. And then the next night we watched - last night we watched Spartan with Val Kilmer, Derek Luke, and Kristen Bell, and just both stunning, intense, wonderful action movies.
 
 [00:22:32] Will:  
 I remember absolutely loving Spartan when I saw it. I don't think I sadly I don't remember a whole lot about it right now.

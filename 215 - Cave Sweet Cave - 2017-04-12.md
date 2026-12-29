@@ -623,7 +623,7 @@ Well, when Frank came up and did we did a week of build with the sculpts. I thin
 Yeah, exactly. Yeah,
 
 [00:17:39] Will:  
-Like it was. It is. I was skeptical when you said, " Hey, this is a thing we should do," and we did it, and it was the one of the most fun things that we did.
+Like it was. It is. I was skeptical when you said, " Hey, this is a thing we should do," and we did it, and it was one of the most fun things that we did.
 
 [00:17:39] Adam:  
 Yeah,

@@ -374,13 +374,13 @@ Yes. Well, when hundreds and hundreds of emails a day, Adam?
 I'm just giving you shit. Go ahead.
 
 [00:08:24] Will:  
-Uncooked meatloaf says, "
+Uncooked meatloaf says,
 
 [00:08:28] Adam:  
-I love usernames."
+I love usernames.
 
 [00:08:30] Will:  
-How do you figure out how to make something? I have all these ideas for things to create, but can never seem to find the right way to move something or put something together in a way that it forms what I want. Going from a flat plan to a 3D object is hard.
+"How do you figure out how to make something? I have all these ideas for things to create, but can never seem to find the right way to move something or put something together in a way that it forms what I want. Going from a flat plan to a 3D object is hard."
 
 [00:08:42] Adam:  
 Yes.

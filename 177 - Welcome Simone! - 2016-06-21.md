@@ -308,7 +308,7 @@ And it brings a different amount of delight for everyone, like the internet comm
 Yeah, I would. Yeah, so whenever somebody's trolling on my YouTube channel or on Twitter, I just like drag my hand over the keyboard, and I'm just like, " Yeah, here's the commenting robot coming in."
 
 [00:09:06] Adam:  
-Wow, that's awesome. That's like getting a cat. To do your responding for you.
+Wow, that's awesome. That's like getting a cat to do your responding for you.
 
 [00:09:09] Simone:  
 Right, yeah, yeah, yeah. Maybe you should get a cat assistant

@@ -647,7 +647,7 @@ I'm gonna rewatch on Sunday, I think. So I'm fresh because it's been a little bi
 Absolutely.
 
 [00:31:25] Norm:  
-In addition to Westworld, I've been watching a lot of the Criterion Collection and going back to the old '40s and late '30s movies, and I watched both Philadelphia Story. And His Girl Friday.
+In addition to Westworld, I've been watching a lot of the Criterion Collection and going back to the old '40s and late '30s movies, and I watched both Philadelphia Story and His Girl Friday.
 
 [00:31:38] Adam:  
 Perfect movies.
@@ -683,7 +683,7 @@ Oh my God, I'm so excited.
 I did watch Philadelphia Story first, but His Girl Friday, which itself is a remake, and I don't want to go too far into it if we're gonna do a spoiler cast about it. But it is - it's perfect for right now.
 
 [00:32:25] Will:  
-Excellent. Have you on the weird Cary Grant made a boatload of movies, but one of my favorite obscure weird ones is called Walk, Don't Run, which is like a pure. It's a Kind of farcical comedy where he plays a speed walker who's in the I think 1960 Tokyo Olympics.
+Excellent. Have you on the weird Cary Grant made a boatload of movies, but one of my favorite obscure weird ones is called Walk, Don't Run, which is like a pure - it's a kind of farcical comedy where he plays a speed walker who's in the I think 1960 Tokyo Olympics.
 
 [00:32:45] Norm:  
 Weird.
