@@ -416,7 +416,7 @@ And a keyboard hanging underneath.
 I haven't spoken to her since she did that. How did she find her first experience of doing a cosplay walk?
 
 [00:21:42] Norm:  
-Great. It was like it wasn't intentionally in incognito, but it ended up being so because the computer blocks the sides of her face, and so people can't recognize her from the peripheral, even looking straight on, because she's wearing makeup. There were many occasions she's not hiding. Many people. Cases where people walked up, took a photo, and then realized who she was,
+Great. It was like it wasn't intentionally in incognito, but it ended up being so because the computer blocks the sides of her face, and so people can't recognize her from the peripheral and even looking straight on, because she's wearing makeup. There were many occasions she's not hiding. Many people. Cases where people walked up, took a photo, and then realized who she was,
 
 [00:21:42] Adam:  
 Yeah,

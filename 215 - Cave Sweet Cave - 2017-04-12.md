@@ -644,7 +644,7 @@ Totally, totally. And then also watching the makeup demos,
 Oh, cool.
 
 [00:18:08] Norm:  
-Like Different artist companies. There are, I think, at least a dozen more than probably two dozen makeup demos happening the whole weekend, where artists would spend three hours putting on appliances and doing a custom creature on an actor, and then they would walk around.
+Like Different artist companies. There are, I think, at least a dozen, more than that, probably two dozen makeup demos happening the whole weekend, where artists would spend three hours putting on appliances and doing a custom creature on an actor, and then they would walk around.
 
 [00:18:26] Will:  
 Wow.

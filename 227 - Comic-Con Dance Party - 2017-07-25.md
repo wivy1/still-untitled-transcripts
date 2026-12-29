@@ -1192,7 +1192,7 @@ And super intense character, and the actor. I was like looking. He came to a lit
 [00:33:51] Norm:  
 Yeah.
 
-[00:33:51] Adam:  
+[00:34:05] Adam:  
 Oh, oh, oh! And then he said, " It's not." He said, " He said performance-wise, it's all it's anchored by Andy, and it's a really a craftsman atmosphere. You know, they're really working to craft these excellent performances." And he said, " It's not like they're painting over my face. It's just a thin film of CG. It's like every nuance makes it onto the camera. Every nuance of performance. And you've seen the pictures of the actors with the black dots tracking their skin movement. This is the movie in which it's been. It feels like it's been perfected.
 
 [00:34:41] Danica:  
