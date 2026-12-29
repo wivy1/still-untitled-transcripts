@@ -61,10 +61,10 @@ Our long national nightmare is over.
 [00:02:26] Adam:  
 We got to see a preview screening here in San Francisco of the 20th Century Fox film.
 
-[00:02:26] Will:  
+[00:02:32] Will:  
 Yes,
 
-[00:02:26] Adam:  
+[00:02:32] Adam:  
 The Martian. Ridley Scott directed, starring Matt Damon, Donald Glover, Jessica Chastain, Chiwetel Ejiofor, Kate Mara. Oh my God, the cast is fantastic. Kristen Wiig. The cast is phenomenal. The script is from a book that we are completely besotted with, The Martian by Andy Weir,
 
 [00:02:55] Norm:  

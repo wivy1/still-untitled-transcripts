@@ -856,10 +856,10 @@ I want to give them freedom, and I want to see what their response is. I'm not g
 [00:30:43] Will:  
 I've both. I've been an intern, and then I supervised tons of interns over the 10 years I was in magazine publishing. And the thing, including some mutual friends, the thing that we did was we had a set of assigned tasks. Here are the things that you have to do. Like you're required to do these as part of the job,
 
-[00:30:43] Adam:  
+[00:31:03] Adam:  
 Right?
 
-[00:30:43] Will:  
+[00:31:04] Will:  
 But they were designed to not be, not take the entire day. And this was based, this was modeled off of the internship that I had as a 19 year old on Capitol Hill working for a congressman.
 
 [00:31:14] Adam:  

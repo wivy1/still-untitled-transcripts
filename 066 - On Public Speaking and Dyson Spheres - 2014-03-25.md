@@ -317,7 +317,7 @@ Uh, not that I so no, not that I can remember. I started doing public speaking. 
 So, what are those? Are those talks like? Are those like sharing expertise and techniques and stuff like that, or is it?
 
 [00:05:38] Adam:  
-Uh, well, it's kind of whatever you'd want to do. So that was fascinating to me because I got to go into the archives, pick out a carousel full of archival slides. Some of them labeled " Revenge of the Jedi," right? And I got to build a talk with a slide carousel, and more than.
+Uh, well, it's kind of whatever you'd want to do. So that was fascinating to me because I got to go into the archives, pick out a carousel full of archival slides. Some of them labeled " Revenge of the Jedi," right? And I got to build a talk with a slide carousel, and more than -
 
 [00:05:38] Will:  
 It’s like PowerPoint, but static, right?

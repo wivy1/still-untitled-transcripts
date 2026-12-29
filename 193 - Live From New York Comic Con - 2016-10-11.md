@@ -406,10 +406,10 @@ Yeah.
 [00:10:52] John Scalzi:  
 Well, and that was why for me it was fun to write. I mean, the thing about Redshirts. And I think one of the reasons why no one actually wrote a novel about it before is because the surface is really easy. The expendable person dies and is expendable,
 
-[00:10:52] Norm:  
+[00:11:08] Norm:  
 Right, right.
 
-[00:10:52] John Scalzi:  
+[00:11:08] John Scalzi:  
 And we all get that - that's a five-minute joke. But you know, the thing about it is, and I think this is a testament to my nerddom, is you want to go deeper than that. It's like, well, why has it been this way? Why, you know, how would this affect people if they found out? You know, how would they try to solve that problem? Because everybody has been that person who, whether or not it's been like you're in a group of friends and you are the last friend picked, almost sort of thing. It's like, all right, you can come along too. Right.
 
 [00:11:38] Adam:  

@@ -337,10 +337,10 @@ I am close to finishing. I am close to finishing a whole bunch of long term proj
 [00:10:22] Will:  
 Yeah, it's like well, one of the things we've noticed after what two years of coming into your shop here is that there are periods of thinking, and then there are periods of massive amount of work happening where you'll come in, where I can come in three days in a row, and something has dramatically changed each day.
 
-[00:10:22] Adam:  
+[00:10:40] Adam:  
 Yeah, yeah
 
-[00:10:22] Will:  
+[00:10:42] Will:  
 And it seems like we're in the latter right now.
 
 [00:10:43] Adam:  

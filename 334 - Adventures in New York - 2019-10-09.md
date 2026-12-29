@@ -1175,7 +1175,7 @@ I'm a reasonable person.
 Casual Hela,
 
 [00:31:50] Adam:  
-Yes, casual Hela, and perfect costume with silicone appliques over the cloth costume. But then she had this extra layer of like a pill pattern, like a screen pattern on the fabric, and I'm not used to seeing this. And I said, "Is this a fabric you bought with this texture on?" She said, "No, she used a Cricut machine to cut out the pattern out of a semi-gloss iron-on applique."
+Yes, casual Hela, and perfect costume with silicone appliques over the cloth costume. But then she had this extra layer of like a pill pattern, like a screen pattern on the fabric, and I'm not used to seeing this. And I said, "Is this a fabric you bought with this texture on?" She said, "No," she used a Cricut machine to cut out the pattern out of a semi-gloss iron-on applique.
 
 [00:32:20] Will:  
 Wow, and then she lined it up,
