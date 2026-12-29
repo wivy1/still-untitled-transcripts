@@ -671,7 +671,7 @@ I think we should do a Google Hangout where we ask questions.
 We need to do a Google Hangout, absolutely.
 
 [00:20:22] Will:  
-We have we. I think we have that technology nailed now, so we can make that happen.
+I think we have that technology nailed now, so we can make that happen.
 
 [00:20:26] Adam:  
 We tried to do it while I was in Utah, but I was just too.

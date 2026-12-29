@@ -1025,7 +1025,7 @@ Or over their shoulder
 Behind them. Yeah.
 
 [00:26:59] Norm:  
-Or between two actors in a mirror because they're in a dressing room and you see them. And the way they do this, when you think about it, it's not that simple. Is they there is no mirror there? There's actually just another camera, and they green screen it. And they actually, it's not. It's a synchronized performance. Those are two separate performances in the mirror
+Or between two actors in a mirror because they're in a dressing room and you see them. And the way they do this, when you think about it, it's not that simple. Is they... there is no mirror there. There's actually just another camera, and they green screen it. And they actually, it's not. It's a synchronized performance. Those are two separate performances in the mirror
 
 [00:27:18] Will:  
 That they're just repeating and they're repeating.

@@ -1427,7 +1427,7 @@ Spider
 Man. Spider Man. Spider Man does whatever a spider can.
 
 [00:36:30] Adam:  
-Black Panther. I was on a long haul flight from England a few months ago, and for some reason, I watched Black Panther three times in four days, and I will tell you that that is a movie that not only is super enjoyable to watch from any point at which you pick it up, but it gets better and better. And by better, I mean it gets more more emotional. It hits you deeper. Those characters and their triumphs and failures are more have more pathos to them. That might be my favorite of all the MCU
+Black Panther. I was on a long haul flight from England a few months ago, and for some reason, I watched Black Panther three times in four days, and I will tell you that that is a movie that not only is super enjoyable to watch from any point at which you pick it up, but it gets better and better. And by better, I mean it gets more more emotional. It hits you deeper. Those characters and their triumphs and failures have more pathos to them. That might be my favorite of all the MCU
 
 [00:37:09] Norm:  
 Only one that I've choked up at. Yeah, really,

@@ -1148,7 +1148,7 @@ Well, thank you so much, Jen, for joining us this week. We hope you all out ther
 Oh, wait, no,
 
 [00:45:36] Norm:  
-One. We'll be we'll have another episode of Watchmen to digest in next week's episode.
+One. We'll be - we'll have another episode of Watchmen to digest in next week's episode.
 
 [00:45:40] Adam:  
 Yes,

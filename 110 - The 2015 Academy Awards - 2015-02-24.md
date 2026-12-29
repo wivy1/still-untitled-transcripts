@@ -995,7 +995,7 @@ This is the thing that it was either David Lynch or the Pecker guy John. Oh God,
 John Waters, right?
 
 [00:24:19] Will:  
-Said in an interview a few months ago look. I can get a movie made for $2 million, or I can get a movie made for $10 million. In between, basically impossible to get funding for right now.
+Said in an interview a few months ago, "Look, I can get a movie made for $2 million, or I can get a movie made for $10 million. In between, basically impossible to get funding for right now."
 
 [00:24:19] Adam:  
 No,
@@ -1202,7 +1202,7 @@ Yeah,
 We should. Yeah, I retweet. I give you a boost. Good.
 
 [00:27:32] Adam:  
-Yeah, I don't know if that. Probably won't happen.
+Yeah, I don't know if that... probably won't happen.
 
 [00:27:35] Will:  
 But I mean, you could do a song and dance number.

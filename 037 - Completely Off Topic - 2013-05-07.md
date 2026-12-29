@@ -683,7 +683,7 @@ I don't want to spoil it.
 Okay, we'll talk about it after this.
 
 [00:14:24] Norm:  
-The best description I read was that it was a - this is either a great Shane Black movie masquerading as a superhero movie, or a superhero movie masquerading as a Shane Black movie. I don't know which one it is, but I'm happy with either way.
+The best description I read was that it was a - "This is either a great Shane Black movie masquerading as a superhero movie, or a superhero movie masquerading as a Shane Black movie." I don't know which one it is, but I'm happy with either way.
 
 [00:14:35] Will:  
 Oh, that's so good!

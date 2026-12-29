@@ -545,7 +545,7 @@ Well, so yeah, you have to, but you have to speak the language enough to let the
 Touristy
 
 [00:15:43] Will:  
-You don't want the Starbucks, and you can't just say I don't want the tourist thing because everybody always says it. You have to say, oh, I really like this.
+You don't want the Starbucks, and you can't just say, "I don't want the tourist thing," because everybody always says it. You have to say, oh, I really like this.
 
 [00:15:49] Adam:  
 Right.
