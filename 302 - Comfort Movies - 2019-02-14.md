@@ -998,7 +998,7 @@ It's Kingpin.
 Oh yeah,
 
 [00:28:52] Adam:  
-Yeah. The first look. So much of the first one is great, but I think that I'm talking about it as like I feel like the first one misses on a bunch of levels that would be great to remake. And I’m excited. I’m excited about the Tessa Thompson,
+Yeah. The first look. So much of the first one is great, but I think that I'm talking about it as like I feel like the first one misses on a bunch of levels that would be great to remake. And I’m excited about the Tessa Thompson,
 
 [00:29:05] Will:  
 Chris Hemsworth.

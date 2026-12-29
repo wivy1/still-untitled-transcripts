@@ -500,10 +500,10 @@ No no no no.
 Oh, but my mom asked had a request for me and you go ahead. What did she also said, and
 
 [00:10:37] Will:  
-And hold you? She said, " I really love the podcast and I watch it every week." And I was like, " Oh God,
+And hold you? She said, " I really love the podcast and I watch it every week." And I was like, "Oh God."
 
 [00:10:42] Norm:  
-Yeah, that’s, I mean doesn't matter who says that, but whenever someone says that, I know people watch it." I still go, oh god!
+Yeah, that’s, I mean doesn't matter who says that, but whenever someone says that, I know people watch it. I still go, oh god!
 
 [00:10:49] Will:  
 It's like an instant replay. It's like, what have I said, dumb, in the last six months?

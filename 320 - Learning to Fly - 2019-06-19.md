@@ -334,13 +334,13 @@ There's something magical happening in those small city. We were talking about t
 [00:09:09] Adam:  
 Well, and with a Chattanooga lobbied to bring NomCon there, they were very they're super wired, 10 gigabit internet for everybody.
 
-[00:09:09] Norm:  
+[00:09:19] Norm:  
 Wow.
 
-[00:09:09] Will:  
+[00:09:19] Will:  
 Yeah,
 
-[00:09:09] Adam:  
+[00:09:20] Adam:  
 Yeah, fiber everywhere. It's wonderful.
 
 [00:09:22] Will:  

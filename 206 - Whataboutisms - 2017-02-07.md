@@ -704,7 +704,7 @@ I'll look into it.
 Yeah, I okay. So I got really disappointed and sad because I have a very active bucket list, and I always looking for new things to put in there because I always do stuff, and I'm like, fuck it, I forgot to put that on my bucket list, and now I can't cross it off and feel accomplished. But one of the things was I'd really want to do a voiceover for Adventure Time, which is one of my favorite cartoons of all time. And then I realized they're discontinuing the show. They just recorded, yeah, they just recorded the last episode, so I totally missed that one.
 
 [00:27:34] Adam:  
-You could take an old episode and redub your voice on top.
+You could take an old episode and redub your voice on top of it.
 
 [00:27:38] Simone:  
 Yeah, so I've done that with my friend. We actually, this is a fun game. I can recommend it. We, my friend Daniel Beauchamp and I, used to watch Adventure Time episodes that we hadn't watched before without the audio, and we'd do our own voiceovers and improvise on top of it. It's trippy because even watching it with the voice, you have no idea what's going on. So without the audio, it's even more confusing, and it's really fun to. Yeah.
