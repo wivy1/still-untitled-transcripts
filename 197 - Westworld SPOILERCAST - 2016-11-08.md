@@ -1355,7 +1355,7 @@ Who’s Arnold?
 You will find out in episode four. Look,
 
 [00:36:46] Adam:  
-Among the other things that are going on is I think at the end of towards the end of episode four, there's a lovely conversation between Robert Ford, Anthony Hopkins' character, and the woman whose name is
+Among the other things that are going on is I think at the end of - towards the end of episode four, there's a lovely conversation between Robert Ford, Anthony Hopkins' character, and the woman whose name is -
 
 [00:36:58] Will:  
 The QA woman.

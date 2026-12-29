@@ -251,7 +251,7 @@ Absolutely, and the book does a couple of things I really, really enjoyed. Again
 We're probably close to time.
 
 [00:10:41] Adam:  
-Just to flip over, but I love - the book sets up some things in the beginning that you are like, I have no idea why that's how that would be possible,
+Just to flip over, but I love - the book sets up some things in the beginning that you are like, "I have no idea why that's - how that would be possible."
 
 [00:10:48] Will:  
 And you know what, the framework story I got it wrong. The framework story is in the '80s or modern current day.

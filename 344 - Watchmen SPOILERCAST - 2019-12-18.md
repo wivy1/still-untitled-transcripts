@@ -131,7 +131,7 @@ But I mean,
 But yes,
 
 [00:02:00] Will:  
-If you haven't, one of the first things we talked about when we talked about the Muppets here in the early early days of Still Untitled was you explained how that Caroll Spinney Big Bird puppet works,
+If you haven't - one of the first things we talked about when we talked about the Muppets here in the early early days of Still Untitled was you explained how that Caroll Spinney Big Bird puppet works,
 
 [00:02:10] Adam:  
 Right?

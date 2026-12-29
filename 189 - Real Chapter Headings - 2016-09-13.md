@@ -926,7 +926,7 @@ Yeah
 It isn't a great experience it freezes for like five minutes
 
 [00:21:22] Norm:  
-And the reason I ask if you documented it is because that trip across country that 10 day trip or however long it usually takes that is the right amount of time you see enough different things that when people used to do it in the 20th century and they shot it with film you get this amazing story
+And the reason I ask if you documented it is because that trip across country, that 10 day trip or however long it usually takes, that is the right amount of time. You see enough different things that when people used to do it in the 20th century and they shot it with film, you get this amazing story -
 
 [00:21:36] Adam:  
 Right right

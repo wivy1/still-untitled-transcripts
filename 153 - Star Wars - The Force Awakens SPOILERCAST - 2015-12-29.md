@@ -1355,7 +1355,7 @@ In the Star Wars universe, there's no paper and no steps,
 No guardrails.
 
 [00:35:20] Norm:  
-I think this goes to the puppetry, and you have to appreciate the way BB-8 was designed, an elegant form, two circles, which is when an artist draws a figure, any figure, you have basically two circles, a body and a head,
+I think this goes to the puppetry, and you have to appreciate the way BB-8 was designed, an elegant form, two circles, which is when an artist draws a figure, any figure, you have basically two circles, a body and a head.
 
 [00:35:33] Adam:  
 Right?
@@ -1817,7 +1817,7 @@ Do you think Alec Guinness's family got points for that?
 Sure, somebody got a check. At any rate, still think it's shitty.
 
 [00:47:00] Adam:  
-The one thing I know is that there'll be, the next film is all going to be, as far as I'm concerned, about Rey and Kylo Ren coming into their full powers,
+The one thing I know is that there'll be - the next film is all going to be, as far as I'm concerned, about Rey and Kylo Ren coming into their full powers,
 
 [00:47:11] Will:  
 And maybe something with Finn.

@@ -299,10 +299,10 @@ Well and it is sort of one of the things about the EG conference that I've loved
 I mean that's
 
 [00:07:28] Adam:  
-Yeah you know I'm going to TED and I'm really looking forward to it they're very insistent when you go to ted that you stay the whole week so I am but it is sort of like a conference without a conference
+Yeah, you know, I'm going to TED and I'm really looking forward to it. They're very insistent when you go to TED that you stay the whole week, so I am. But it is sort of like a conference without a conference.
 
 [00:07:39] Will:  
-That I mean that's exactly it so the structure of the foo camp and ord camp I don't know how different foo camp and ord camp are but the way ord camp works is you show up
+That - I mean, that's exactly it. So the structure of the Foo Camp and Ord Camp - I don't know how different Foo Camp and Ord Camp are, but the way Ord Camp works is you show up.
 
 [00:07:48] Adam:  
 are they going to fight someday in a rumble

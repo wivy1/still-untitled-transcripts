@@ -662,7 +662,7 @@ Yeah, and it's a really powerful thing, and it's neat to see it done when it wor
 I haven't actively been exploring other people's doing of that. But I particularly like that's sort of how I think, and I think I just want to support this with these ideas and these pieces. And
 
 [00:19:34] Will:  
-But it's also really personal because what it's you saying, hey, this is what's in my head when I'm saying this, as opposed to me filling in that that information with your words,
+But it's also really personal because what - it's you saying, "Hey, this is what's in my head when I'm saying this," as opposed to me filling in that that information with your words,
 
 [00:19:44] Adam:  
 Right?

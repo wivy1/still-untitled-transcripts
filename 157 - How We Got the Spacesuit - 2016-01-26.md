@@ -605,7 +605,7 @@ It's incredible because those companies, the people who run those companies, the
 When you're an actor and you're playing someone who's married, someone comes over to you with a box of like 40 wedding rings in it and says, " Which one feels like your character would wear it?"
 
 [00:22:42] Norm:  
-And especially method actors who want to completely embody the character, even things that never make it on screen, what will be in their pockets, they'll pick out things just to put in their pockets,
+And especially method actors who want to completely embody the character, even things that never make it on screen - what will be in their pockets? They'll pick out things just to put in their pockets.
 
 [00:22:50] Adam:  
 And Tarantino's prop masters are all very much about that. I talked to Samm Levine from Freaks and Geeks. I talked to him about this because he was in *Inglourious Basterds*, and he was like, " All of our pockets were full of all this ancient money and matchbooks and stuff you never saw."

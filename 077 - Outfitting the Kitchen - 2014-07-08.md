@@ -335,7 +335,7 @@ Two things.
 And does that apply also to the kitchen where you can do most with the essential tools that you have? You do mostly exactly the same thing, but. All the fancy gadgets that you buy, all they do is maybe reduce the time it takes or the amount of how careful you have to be.
 
 [00:10:10] Adam:  
-It's um yeah it's about time management because you really could do almost anything you wanted with a set of measuring spoons, a measuring cup, a few bowls, and some basic utensils
+It's, um, yeah, it's about time management, because you really could do almost anything you wanted with a set of measuring spoons, a measuring cup, a few bowls, and some basic utensils -
 
 [00:10:19] Will:  
 Like and like a skillet and a frying pan, and a pot. Yeah, you can do

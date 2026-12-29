@@ -389,7 +389,7 @@ Okay,
 Hey, there’s been a lot of movies that came out. We did the Star Wars spoiler cast.
 
 [00:10:39] Norm:  
-Yeah, so last episode we did a big spoiler cast, and we ended the year without a ton of because we watched a lot of movies, a lot of television, read a lot of books, but we didn't really give our recommendations for any of the favorite media - 
+Yeah, so last episode we did a big spoiler cast, and we ended the year without a ton of - because we watched a lot of movies, a lot of television, read a lot of books, but we didn't really give our recommendations for any of the favorite media - 
 
 [00:10:49] Adam:  
 Yes.

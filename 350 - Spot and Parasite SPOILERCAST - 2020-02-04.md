@@ -809,7 +809,7 @@ What really? A completely constructed outdoor set.
 Yeah.
 
 [00:23:19] Adam:  
-Because where light falls in eye lines, like Bong Joon Ho had diagrams in the script as he was writing about eye lines from the staircase to the kitchen to the thing, and there was they looked for a house and very quickly realized they weren't going to find it, and then they went to the lot where they built the house and spent days tracking where the sun was going and built the orientation of the house to accommodate for the sun based on the plot.
+Because where light falls in eye lines, like Bong Joon Ho had diagrams in the script as he was writing about eye lines from the staircase to the kitchen to the thing, and there was - they looked for a house and very quickly realized they weren't going to find it, and then they went to the lot where they built the house and spent days tracking where the sun was going and built the orientation of the house to accommodate for the sun based on the plot.
 
 [00:23:45] Norm:  
 Wow.

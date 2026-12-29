@@ -230,7 +230,7 @@ Working on an upcoming video series we have coming in a few weeks now but you kn
 Right
 
 [00:05:41] Will:  
-And we talked about it a little bit while we were in here and I think at some point you were like we should this we should talk about this on the podcast
+And we talked about it a little bit while we were in here and I think at some point you were like, "We should - this - we should talk about this on the podcast."
 
 [00:05:48] Adam:  
 Yeah
