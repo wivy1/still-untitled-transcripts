@@ -361,7 +361,7 @@ Did you watch the first one again before going to see this?
 [00:07:09] Adam:  
 I did Not.
 
-[00:07:09] Will:  
+[00:07:12] Will:  
 I don't remember anything about the first one.
 
 [00:07:14] Adam:  

@@ -412,7 +412,7 @@ Exactly, exactly. The order of operations is almost everything. It is really the
 [00:13:14] Will:  
 Right.
 
-[00:13:14] Adam:  
+[00:13:39] Adam:  
 I hate making things twice. It Drives me crazy.
 
 [00:13:41] Will:  

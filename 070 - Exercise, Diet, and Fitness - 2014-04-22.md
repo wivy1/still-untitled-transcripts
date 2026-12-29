@@ -163,7 +163,7 @@ They talked like the one thing that I remember is when he got sent to the prison
 [00:02:28] Adam:  
 Right,
 
-[00:02:28] Will:  
+[00:02:37] Will:  
 That's the one I remember.
 
 [00:02:38] Adam:  

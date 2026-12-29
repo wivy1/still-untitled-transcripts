@@ -568,7 +568,7 @@ Yeah, exactly. Talk about a great video podcast, the annual what gets inducted i
 [00:12:59] Adam:  
 Oh my gosh, Norm, I love this idea.
 
-[00:12:59] Will:  
+[00:13:09] Will:  
 This is a good idea.
 
 [00:13:10] Adam:  

@@ -484,7 +484,7 @@ Okay, I'm gonna ask to ask a questionnaire.
 [00:10:37] Adam:  
 Yeah.
 
-[00:10:37] Will:  
+[00:10:41] Will:  
 Did you ever work fast food?
 
 [00:10:42] Adam:  

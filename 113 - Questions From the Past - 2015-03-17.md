@@ -88,7 +88,7 @@ Any time you are doing something that will be recorded or in front of a live aud
 [00:04:42] Will:  
 Totally.
 
-[00:04:42] Norm:  
+[00:04:50] Norm:  
 Well, in addition to an out of body experience, sometimes.
 
 [00:04:53] Will:  

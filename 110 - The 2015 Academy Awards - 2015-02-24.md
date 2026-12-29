@@ -118,7 +118,7 @@ Yeah, the Emma Stone she was nominated for Birdman, right?
 [00:03:12] Adam:  
 Yeah,
 
-[00:03:12] Will:  
+[00:03:15] Will:  
 I watched this weekend and that was astounding.
 
 [00:03:17] Adam:  

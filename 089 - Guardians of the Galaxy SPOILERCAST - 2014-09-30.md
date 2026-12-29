@@ -562,7 +562,7 @@ Yeah, or like she's putting on clothes or something.
 [00:14:45] Will:  
 Yeah.
 
-[00:14:45] Norm:  
+[00:14:49] Norm:  
 I thought she was the weakest.
 
 [00:14:50] Will:  
