@@ -986,7 +986,7 @@ I'm going to see it again. I'm going to take my kids to see it. I got to take my
 I think it's amazing to me because the last cycle with the leading up to the Avengers with the first Captain America, the first Thor, and the second Iron Man, I thought Captain America and Thor were both better than the Iron - I mean, obviously they're better than the Iron Man. This time it's happened again. Both the Thor movie and the Captain America movie are both better than Iron Man three.
 
 [00:24:59] Adam:  
-See, I thought the first Thor, even though I've seen it a couple times, I think it's real. I think it's really trashy.
+See, I thought the first Thor, even though I've seen it a couple times, I think it's real - I think it's really trashy.
 
 [00:25:04] Will:  
 It's a little low budge.

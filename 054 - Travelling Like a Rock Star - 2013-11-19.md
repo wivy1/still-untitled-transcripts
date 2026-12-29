@@ -575,7 +575,7 @@ Oh yeah.
 We are not them.
 
 [00:12:07] Will:  
-So when you when people are driving along the interstate over the next few months, and they will they be able to see a pair of buses running in tandem, one with Jamie's face painted 12 feet tall on the side, one with your face. No, because that would be kind of rad.
+So when you when people are driving along the interstate over the next few months, and they will they be able to see a pair of buses running in tandem, one with Jamie's face painted 12 feet tall on the side, one with your face? No, because that would be kind of rad.
 
 [00:12:20] Adam:  
 It's not. Yeah, it would be rad, but it's not. That's

@@ -1121,7 +1121,7 @@ For example, classic Star Wars Raiders. There's a famous the first Raiders poste
 Like the one that looks like a watercolor almost or chalk or whatever.
 
 [00:23:43] Adam:  
-Harrison Ford's turning, and he's - look, I mean, it's just his pictures are almost weirdly.
+Harrison Ford's turning, and he's - look, I mean, it's just - his pictures are almost weirdly -
 
 [00:23:48] Will:  
 It's like the montage, right? The ones like they take four or five key moments from the film and put them all in
@@ -1145,7 +1145,7 @@ And that's the one with the glowing face?
 Right? Yeah, yeah. And he just did that in a weekend and sent to the studio, and that is one of the most iconic movie posters.
 
 [00:24:14] Adam:  
-He's amazing. Yeah, it's really, really - I'm just - I'm in awe of his line,
+He's amazing. Yeah, it's really, really - I'm just - I'm in awe of his line.
 
 [00:24:18] Norm:  
 And he's still working. I mean, he's relatively young.
