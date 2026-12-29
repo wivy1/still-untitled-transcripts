@@ -479,7 +479,7 @@ And it's no different than a musical instrument. It's my saxophone teacher - I u
 Wow.
 
 [00:22:30] Adam:  
-But he was a proponent of like, when you find, they're so - everyone is different and every human is different, and there's a bazillion of them out there. And he was advocating the same kind of investment.
+But he was a proponent of like, when you find - they're so - everyone is different and every human is different, and there's a bazillion of them out there. And he was advocating the same kind of investment.
 
 [00:22:43] Will:  
 It sounds good. Well, I guess that'll do it for us on this episode of the as yet untitled Adam Savage Project. For Adam and Norm, we'll see you guys next week.

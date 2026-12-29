@@ -1328,10 +1328,10 @@ Robert Kirkman. Gotta give a shout out to his stuff. He writes without ends. Lik
 Oh, okay, yeah.
 
 [00:32:43] Norm:  
-Yeah. So Walking Dead has been going on forever, and he's he has basically his own label of comic books.
+Yeah. So Walking Dead has been going on forever, and he's - he has basically his own label of comic books.
 
 [00:32:49] Will:  
-I think people know who. I think we're good. I think people Walking Dead is a safe thing to recommend. Yeah,
+I think people know who - I think we're good. I think people - Walking Dead is a safe thing to recommend. Yeah,
 
 [00:32:53] Norm:  
 But not the Walking Dead. All his other stuff is excellent.
@@ -1379,7 +1379,7 @@ Was just slightly
 Before my time. So not slightly, Petticoat Junction was definitely before my time. Okay. I grew up on Happy Days, Mary Tyler Moore. Bob Newhart was a little bit old for me when I was a young kid.
 
 [00:34:22] Will:  
-The '70s, Bob Newhart, not the not Newhart.
+The '70s, Bob Newhart, not Newhart.
 
 [00:34:24] Adam:  
 Yeah, no, the original Bob Newhart.

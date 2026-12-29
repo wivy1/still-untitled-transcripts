@@ -626,7 +626,7 @@ So we got to go on the high-liability tour of the shuttle trainer.
 What's the high-liability tour?
 
 [00:12:53] Will:  
-Well, you know how when you go in a submarine and you're getting the tour of the submarine, and you get to the ladder that goes up to the conning tower, and they say. Oh no! I'm sorry. We can't let you go up there. It's too dangerous. We got to go up there.
+Well, you know how when you go in a submarine and you're getting the tour of the submarine, and you get to the ladder that goes up to the conning tower, and they say, "Oh no! I'm sorry. We can't let you go up there. It's too dangerous." We got to go up there.
 
 [00:13:01] Adam:  
 Nice!

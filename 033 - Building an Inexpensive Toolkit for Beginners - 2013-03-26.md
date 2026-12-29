@@ -659,7 +659,7 @@ In my experience, the difference between the cheap and the expensive on calipers
 Yeah.
 
 [00:18:58] Will:  
-If you just use it occasionally. We should, we talked about, Norm, you asked about the expensive tools versus the cheap tools, and this is an important thing. I firmly believe in buying cheap tools when you start out, whether they're used or going out, because you don't know what you what
+If you just use it occasionally. We should - we talked about - Norm, you asked about the expensive tools versus the cheap tools, and this is an important thing. I firmly believe in buying cheap tools when you start out, whether they're used or going out, because you don't know what you what
 
 [00:19:11] Adam:  
 You don't know what you don't know yet.

@@ -505,7 +505,7 @@ Wasn't that incredible?
 [00:28:25] Adam:  
 Mind bending. Oh my god! I cannot believe
 
-[00:28:27] Will:  
+[00:28:30] Will:  
 You would know each other so well at the end of seven days or 14 days. They were there for two weeks sometimes.
 
 [00:28:39] Adam:  
