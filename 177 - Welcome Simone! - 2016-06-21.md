@@ -104,7 +104,7 @@ That escalated quickly.
 Wow.
 
 [00:02:16] Simone:  
-I just laughed So hard when I read that, I was like, " Yeah, it's a pretty accurate description."
+I just laughed So hard when I read that, I was like, " Yeah, it's a pretty accurate..."
 
 [00:02:18] Norm:  
 Thanks for setting the tone for this podcast.

@@ -35,7 +35,7 @@ Yeah, we're here on the Friday, which is already at around 1:00 p.m. We started 
 I did my costume walk first thing this morning, and thank goodness I did because I wouldn't make it two feet. Now, I was yeah. We can say what was. Yeah,
 
 [00:02:00] Norm:  
-Yes, oh absolutely. Yeah, but now we tweeted pictures.
+Yes, oh absolutely. Yeah, but now we tweet pictures.
 
 [00:02:02] John Scalzi:  
 Oh wow.

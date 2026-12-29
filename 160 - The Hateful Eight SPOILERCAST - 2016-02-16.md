@@ -917,7 +917,7 @@ And she's just aghast.
 And so that could be that she's not making an actor choice. She's literally. Oh my God! They just broke the absolutely priceless guitar.
 
 [00:20:32] Will:  
-Martin is no longer loaning guitars from their museum to films ever again.
+Martin is no longer loaning guitars from their museum to films.
 
 [00:20:36] Norm:  
 Who in the set knew at that moment?
