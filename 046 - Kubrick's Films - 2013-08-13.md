@@ -1178,7 +1178,7 @@ About Kubrick came out in around 2001. Jan Harlan, but then they spent eight mon
 His stuff,
 
 [00:28:52] Norm:  
-Tons and tons of material. But his Kubrick's wife one day went up to him and handed him the Star Child. Like a child, and he cradled it, and then carefully wrapped it, and then and packaged it for shipment.
+Tons and tons of material. But Kubrick's wife one day went up to him and handed him the Star Child. Like a child, and he cradled it, and then carefully wrapped it, and then and packaged it for shipment.
 
 [00:29:07] Adam:  
 So,
@@ -1481,7 +1481,7 @@ So he'll put his camera there, and he has. I mean, you can get composition, you 
 Yeah.
 
 [00:37:29] Norm:  
-So there's a great shot that was at exhibit of the his first photo he sold was after FDR died, the day after FDR died, and it's a photo of a newsstand, and you have the all these newspapers, FDR dead, and you have this newsstand looking owner looking really somber and staring off in distance, kind of like that famous what's her name photo, but you want you mean she's it looks very somber, captures the moment, yeah, completely staged. He went up to newsstand owner, look look sad in that way, and then took the photo.
+So there's a great shot that was at exhibit of the his first photo he sold was after FDR died, the day after FDR died, and it's a photo of a newsstand, and you have the all these newspapers, FDR dead, and you have this newsstand owner looking really somber and staring off in the distance, kind of like that famous what's her name photo, but you want you mean she's it looks very somber, captures the moment, yeah, completely staged. He went up to newsstand owner, look look sad in that way, and then took the photo.
 
 [00:38:01] Will:  
 No, up and to the left.
