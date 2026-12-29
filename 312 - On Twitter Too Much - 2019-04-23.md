@@ -59,7 +59,7 @@ Okay,
 From a long time ago, and so welcome to San Francisco.
 
 [00:01:28] Michael Green:  
-Thank you. I haven't been here in a while. I love it. I went to college up in the Bay Area, and I never i it's a city that I always have a fondness for, but don't feel I get well enough. And every time I'm here, I'm like, why don't we come here more often?
+Thank you. I haven't been here in a while. I love it. I went to college up in the Bay Area, and I never I it's a city that I always have a fondness for, but don't feel I get well enough. And every time I'm here, I'm like, why don't we come here more often?
 
 [00:01:40] Adam:  
 Yeah,

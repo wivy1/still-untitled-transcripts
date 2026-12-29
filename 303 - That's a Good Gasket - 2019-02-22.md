@@ -932,7 +932,7 @@ But then when you get down to like that final 10, final five, you're playing lik
 It's frenetic at a level that I've never experienced with Tetris before.
 
 [00:30:02] Adam:  
-I have. that's, it sounds really fun.
+I have. That's, it sounds really fun.
 
 [00:30:04] Will:  
 It's only out on the Switch. I'll bring the Switch in next time I come over. I it is like it's intoxicating in the way that it stimulates your brain to do like six different things at one time.

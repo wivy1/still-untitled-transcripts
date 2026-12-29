@@ -1124,7 +1124,7 @@ Oh, it's a significantly good excuse, and also. Your question drifts into this o
 And people tell me they work in like a kitchen on the line, and they run that stuff in the background because it's great to listen to, and they can kind of glance up occasionally when they want to see something.
 
 [00:34:24] Adam:  
-And I really appreciate the different. it didn’t occur to me for the longest time that we were telling fundamentally different stories that way. That Joey and I learned together how to kind of cut silence into the videos because so much of building involves this kind of like half an hour of you going.
+And I really appreciate the different. It didn’t occur to me for the longest time that we were telling fundamentally different stories that way. That Joey and I learned together how to kind of cut silence into the videos because so much of building involves this kind of like half an hour of you going.
 
 [00:34:44] Will:  
 I remember when we started, we used to have conversations about, hey, is it okay to show? Like, do we have to record voiceover for all of the stuff that you are doing so that we can show it, or can we? And like, we couldn't decide what to do.

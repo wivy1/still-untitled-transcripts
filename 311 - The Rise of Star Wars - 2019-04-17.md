@@ -125,7 +125,7 @@ You have makeup companies do demos transforming actors into creatures and you ha
 So is it a lot of classic monsters or is it
 
 [00:02:46] Norm:  
-Yeah it's a mix yeah so traditionally a lot of classic monsters i think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that Stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
+Yeah it's a mix yeah so traditionally a lot of classic monsters I think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that Stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
 
 [00:03:23] Will:  
 Does Totoro belong there?
