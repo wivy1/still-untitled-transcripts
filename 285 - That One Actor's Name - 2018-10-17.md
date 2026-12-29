@@ -1432,14 +1432,14 @@ And were asking the same question.
 [00:38:17] Adam:  
 Look, I didn't think that that moment was necessary. I understood why in Hollywood's desire for a script that ties up and neatly creates circles, because Hollywood loves scripts that call back to themselves. That that was a satisfying moment for the film to have, but I didn't think it was necessary.
 
-[00:38:17] Will:  
+[00:38:39] Will:  
 Yeah,
 
-[00:38:17] Adam:  
+[00:38:40] Adam:  
 It wasn't necessary for me to emotionally connect with the film across the full arc of Armstrong's.
 
 [00:38:44] Norm:  
-It just felt in for a film that has so much attention to detail on the technical aspects, and who knows about the emotional truths of the film because that's for Neil Armstrong and his family, right? It was. I also felt it was unnecessary. I felt it was. If true, it would have been amazing.
+It just felt, for a film that has so much attention to detail on the technical aspects, and who knows about the emotional truths of the film because that's for Neil Armstrong and his family, right? It was. I also felt it was unnecessary. I felt it was. If true, it would have been amazing.
 
 [00:38:44] Adam:  
 Yeah,

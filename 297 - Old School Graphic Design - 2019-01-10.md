@@ -638,12 +638,18 @@ Yes, there's a great episode on Paula Scher, who did as a graphic designer in Ne
 Oh, that's fantastic.
 
 [00:21:30] Adam:  
-I saw Vice this weekend. My mom was in town. Hi, mom. She's an avid podcast listener. Mom, she was in town this weekend, and we had a ton of fun. And we went and saw we saw two movies. Maybe we even saw three movies. We did. We went and saw the Spider Verse. No, we didn't see Spider Verse. I'm sorry. We went and saw Vice, which is so good. We came home and watched The Big Short, which is just a master. Yeah. If you haven't seen Big Short since it came out,
+I saw Vice this weekend. My mom was in town. Hi, mom. She's an avid podcast listener. Mom, she was in town this weekend, and we had a ton of fun. And we went and saw we saw two movies. Maybe we even saw three movies. We did. We went and saw the Spider Verse. No, we didn't see Spider Verse. I'm sorry. We went and saw Vice, which is so good. We came home and watched The Big Short.
 
-[00:21:30] Will:  
+[00:21:57] Will:  
+Also very good.
+
+[00:21:58] Adam:  
+Which is just a master. Yeah. If you haven't seen Big Short since it came out,
+
+[00:22:01] Will:  
 I haven't.
 
-[00:21:30] Adam:  
+[00:22:02] Adam:  
 I was shocked by how much better it was than I remembered. The Big Short is nothing short of a masterpiece, and I feel like Adam McKay is. Like someone said to him at a party.
 
 [00:22:13] Will:  

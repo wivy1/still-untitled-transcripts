@@ -797,7 +797,7 @@ I wonder if that's one of the things that doesn't come across on the home video.
 Could be.
 
 [00:22:26] Adam:  
-That's curious
+That's curious.
 
 [00:22:26] Will:  
 Because there's one of the things that always struck me because I saw that in theaters before they released Last Crusade. They ran both the old movies in my theater when I was a kid, and I remember thinking, " Oh man, the lightning looks really good here," like the because it's like matte painting lightning. It's yeah, it's just hand animated, and then you go back and watch on the DVD and Blu-ray releases, and it looks bad. And I think some of that stuff is it's the thing we talked about with Pacific Rim. Like that movie does not look as good. It has a completely different impact at home than it does when you watch it on like a giant IMAX screen or something.

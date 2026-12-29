@@ -839,13 +839,13 @@ Is there anything else?
 That's -
 
 [00:24:33] Adam:  
-So I wanted to mention. I watched a movie in the hotel this week.
+So I wanted to mention I watched a movie in the hotel this week.
 
 [00:24:38] Will:  
 Okay.
 
 [00:24:38] Adam:  
-I watched. I watched the Alicia Vikander Tomb Raider.
+I watched the Alicia Vikander Tomb Raider.
 
 [00:24:43] Will:  
 Oh, is that the one that just came out?
