@@ -590,7 +590,7 @@ Love to.
 It was really really neat. I was also honestly, I just love to point out a lot of women in Mission Control at JPL. That was delightful to see. The folks there. I know a few people at JPL. Obviously Bobak is a friend of the a friend of Tested. Adam Steltzner, Kevin Hand, and they just, they all. So, again, I love saying this like every scientist I know loves their jobs and the folks that I know at JPL man they love their jobs so hard. It's just great and we got to see them walking around talking to people at the launch at the landing sorry
 
 [00:16:03] Will:  
-It has to be a little like I mean there's a I have to imagine there's a lot of tension that is then followed up by a like a minor celebration which is then followed up by okay time to get to work kind of
+It has to be a little like, I mean, there's a... I have to imagine there's a lot of tension that is then followed up by a, like, a minor celebration, which is then followed up by, okay, time to get to work, kind of.
 
 [00:16:15] Adam:  
 I think you're exactly right and then I mean as a gentleman engineer I guess I woke up that morning stressed stressed on behalf of all the engineers because as one of them said, 10,000 separate things have to go right for this to work, and only one of them has to go wrong.
@@ -617,7 +617,7 @@ Spirits were very good. It was a very light atmosphere, and it's beautiful Pasad
 We're on, as a species, a pretty hot streak with Mars, yeah, we are compared to like the early late '90s, early 2000s.
 
 [00:17:34] Adam:  
-So that, frankly, talking about that hot streak, the thing about the landing that was the most emotional to me was touchdown was great, and then there was a lot of celebrating, and then there was the waiting for the amount of data to come through for the photo
+So that, frankly, talking about that hot streak, the thing about the landing that was the most emotional to me was... Touchdown was great. And then there was a lot of celebrating. And then there was the waiting for the amount of data to come through for the photo.
 
 [00:17:51] Will:  
 For the first photo

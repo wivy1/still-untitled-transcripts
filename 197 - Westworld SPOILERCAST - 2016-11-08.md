@@ -1070,7 +1070,7 @@ And at the end he tells her to erase all memory of that conversation
 Mm-hmm.
 
 [00:31:24] Will:  
-And I don't remember where I was going with this now but the point is I want to go back and watch that bit again that's what I was going with I want to go back and watch that again because I feel like there's something important there
+And I don't remember where I was going with this now, but the point is I want to go back and watch that bit again. That's what I was going with. I want to go back and watch that again because I feel like there's something important there.
 
 [00:31:38] Adam:  
 So would you like to hear this prevailing fantasy?

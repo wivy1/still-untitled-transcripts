@@ -695,7 +695,7 @@ Be in that swing back to Jamie.
 Or zoom in and zoom out and
 
 [00:24:44] Adam:  
-Yeah so that's all choices made on the set depending on what the day looks like and you know Scott Sorensen our A camera is super super deeply obsessed with film and with photography so he'll have his own ideas he'll often storyboard the he'll storyboard key shots he wants that day oh and then there's second camera what we call second camera which is second through 16th camera
+Yeah, so that's all choices made on the set depending on what the day looks like. And, you know, Scott Sorensen, our A camera, is super super deeply obsessed with film and with photography, so he'll have his own ideas. He'll often storyboard the - he'll storyboard key shots he wants that day. Oh, and then there's second camera, what we call second camera, which is second through 16th camera.
 
 [00:25:09] Will:  
 Is this like it's not like second location filming it's not like a

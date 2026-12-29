@@ -722,7 +722,7 @@ And just the world they live in is really cool
 We I'm I was working on something this morning when you arrived Norm
 
 [00:18:48] Norm:  
-This is so funny because I know you're on set so to give people a little bit of context you're on, Adam, you're on set like multiple days a week now it very much is like when Will and I were working with you when you were filming MythBusters and even back then you know we would come in to the cave here and you would have projects new projects that you had done very early in the morning very very early in the morning or very very late at night
+This is so funny because I know you're on set. So to give people a little bit of context, you're on, Adam, you're on set like multiple days a week now. It very much is like when Will and I were working with you when you were filming MythBusters. And even back then, you know, we would come in to the cave here and you would have projects, new projects that you had done very early in the morning, very, very early in the morning, or very, very late at night.
 
 [00:19:10] Adam:  
 Yeah.

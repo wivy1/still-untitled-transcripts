@@ -779,7 +779,7 @@ You know, for all the Comedy Central roasts. Yeah. Dave Attell, legendary comedi
 Yeah, yeah.
 
 [00:25:30] Norm:  
-But they're best friends, and they've been touring, and this is a three-episode mini-series in which they end their tour in New York City, go to the Comedy Cellar, and play Friday night, Saturday night, and Sunday, and every episode is different one of their nights, and you have it's a little bit like Comedians of Comedy documentary style the relationship, how they approach comedy, and then their 30-minute set filled with a lot of guest stars in the audience.
+But they're best friends, and they've been touring, and this is a three-episode mini-series in which they end their tour in New York City, go to the Comedy Cellar, and play Friday night, Saturday night, and Sunday. And every episode is different, one of their nights. And you have... It's a little bit like Comedians of Comedy documentary style, the relationship, how they approach comedy, and then their 30-minute set filled with a lot of guest stars in the audience.
 
 [00:25:30] Unknown speaker:  
 Fascinating.

@@ -503,7 +503,7 @@ Well, one of when I was at Maker Faire, I hung out at the Glowforge booth for a 
 Yeah.
 
 [00:18:31] Will:  
-Like central library, but they were talking about adding makerspaces to the library because one of the challenges of being a librarian in a world where you can just go to Amazon and buy whatever book you want
+Like central library, but they were talking about adding makerspaces to the library because one of the challenges of being a librarian in a world where you can just go to Amazon and buy whatever book you want -
 
 [00:18:40] Adam:  
 Right.

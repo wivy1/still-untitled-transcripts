@@ -107,7 +107,7 @@ I totally agree.
 I could see something here, and I was trying to like direct my mind around like what it was about it that we really kind of latched onto. But then when we got back, we just went through. I think it just like two nights. We just did two big chunks and got through it all. And then there was that little bit of sadness at the end of like oh now what? Because I think there is a lot of there's a lot of great television on, but like the thing I'm always struggling for is I'm always looking for that half hour light hearted thing to watch that comedy. Like I just get really burnt out on hour long dramas and everything on television is hour long. It's heavy, and I always look for something that just kind of makes me feel a little good, like half hour get through it.
 
 [00:05:46] Adam:  
-Well, and more than that, like the hour long shows, I find a lot of I find there's been a lot of shows which are just fine to watch and just great narratively, except that, like, maybe 20% of the season feels like a bunch of bottle episodes that I don't need for the plot, and I get exhausted at the grind of like and I look it's great that directors are getting money and time to like hey let's drag this scene out for 10 minutes that's got to be amazing for a director but like for us sometimes it can be tiring and so you kind of want something that kind of moves along at a little bit more of a clip
+Well, and more than that, like the hour long shows, I find a lot of - I find there's been a lot of shows which are just fine to watch and just great narratively, except that, like, maybe 20% of the season feels like a bunch of bottle episodes that I don't need for the plot, and I get exhausted at the grind of like - and I - look, it's great that directors are getting money and time to like, "Hey, let's drag this scene out for 10 minutes." That's got to be amazing for a director but like for us sometimes it can be tiring and so you kind of want something that kind of moves along at a little bit more of a clip
 
 [00:06:22] Joey:  
 That's like mostly Netflix shows, right?
@@ -359,7 +359,7 @@ You can easily.
 Go ahead. Yeah.
 
 [00:26:37] Joey:  
-Well, you can easily see in any like a show doing the next episode where it shows like a flashback of them too when they come to that that thing where they work together and like
+Well, you can easily see in any like a show doing the next episode where it shows like a flashback of them too when they come to that that thing where they work together and like -
 
 [00:26:47] Adam:  
 Totally. The show really like trusts your intelligence to pick up this kind of these historical things and understand that there's a lot of layering underneath what's going on.

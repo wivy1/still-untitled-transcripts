@@ -536,7 +536,7 @@ And then you gotta make sure you gotta do some good claps.
 Yes.
 
 [00:18:54] Will:  
-So the thing that's interesting to me about that is you guys are doing the same thing that we do on a much larger scale because when we the reason we can produce as much video as we do is that when we're walking around shooting stuff, Joey is editing it in his head as he's shooting it, so he's he is shooting it in a way that it is easy to edit and fast, and you guys are doing that to a different end to tell stories across continents and
+So the thing that's interesting to me about that is you guys are doing the same thing that we do on a much larger scale. Because when we - the reason we can produce as much video as we do is that when we're walking around shooting stuff, Joey is editing it in his head as he's shooting it. So he's he is shooting it in a way that it is easy to edit and fast. And you guys are doing that to a different end to tell stories across continents and
 
 [00:19:16] Adam:  
 Well, and let's talk that that editing is interesting because

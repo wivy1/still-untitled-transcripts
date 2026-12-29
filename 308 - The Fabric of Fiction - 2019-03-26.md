@@ -1436,7 +1436,7 @@ Yes. Now on the other side, I am slowly going through the process of archiving e
 Wow.
 
 [00:46:11] Adam:  
-So over the last couple of years, we archived all the costumes to a degree where there is a Google spreadsheet of all 78 completed costumes with all of their component parts, pictures of every single one, where I got it, who made it, how accurate I think it is, whether I want another one, and that I can access on my phone at any time,
+So over the last couple of years, we archived all the costumes to a degree where there is a Google spreadsheet of all 78 completed costumes with all of their component parts, pictures of every single one, where I got it, who made it, how accurate I think it is, whether I want another one, and that I can access on my phone at any time.
 
 [00:46:32] Max:  
 And where does that live?

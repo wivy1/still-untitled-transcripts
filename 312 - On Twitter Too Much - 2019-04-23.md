@@ -905,7 +905,7 @@ You know when something moves on without you.
 Totally get that,
 
 [00:36:09] Michael Green:  
-But no and if it's a movie I've worked on, and you watch it, you have that relationship, and then at some point you say goodbye, and maybe in a couple decades I will go back and be able to watch 2049 and like actually experience it,
+But no and if it's a movie I've worked on, and you watch it, you have that relationship, and then at some point you say goodbye, and maybe in a couple decades I will go back and be able to watch 2049 and like actually experience it.
 
 [00:36:23] Adam:  
 Yeah. Yeah.

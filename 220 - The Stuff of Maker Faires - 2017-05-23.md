@@ -290,7 +290,7 @@ Right
 Yeah
 
 [00:09:14] Adam:  
-And my drawing is very similar to their construction I mean it's you know obviously there's like you're there's not a lot of ways to skin this cat but I showed Francois the guy one of the two guys who founded La Machine my sketch and he laughed because it’s like oh yeah no no this is exactly what we're doing all day long every day and it's like I can't wait to sink my teeth into more of their work
+And my drawing is very similar to their construction. I mean, it's, you know, obviously there's like you're there's not a lot of ways to skin this cat. But I showed Francois, the guy, one of the two guys who founded La Machine, my sketch, and he laughed because it’s like, oh yeah, no, no, this is exactly what we're doing all day long, every day. And it's like, I can't wait to sink my teeth into more of their work.
 
 [00:09:36] Will:  
 Oh that's so cool so Norm I I well I'd say you guys I and you and Norm probably spent more time walking around. So like chasing four year olds talking to people and then not being able to walk around the crowd so much what was the kind of what was the best what got you the most excited and what like my favorite thing is walking around and kind of getting inspiration from other people and seeing the projects that they're doing and putting [unclear: out / out there] how they're putting that stuff together I'm curious what you guys liked.

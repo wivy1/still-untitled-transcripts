@@ -1520,7 +1520,7 @@ Well, also when we talk about adaptations,
 It's a huge bummer.
 
 [00:42:35] Norm:  
-Adaptations, even reboots, what like the thinking is that they the movie will find success, the machine will find success because of the recognizability, the fandom, and without understanding of
+Adaptations, even reboots, what like the thinking is that they the movie will find success, the machine will find success because of the recognizability, the fandom, and without an understanding of
 
 [00:42:48] Adam:  
 Right

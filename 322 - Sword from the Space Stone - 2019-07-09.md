@@ -1226,13 +1226,13 @@ Right, right.
 Have to be in both places at once.
 
 [00:34:14] Will:  
-Well, but and then there's also I think that the case to be made is that there should be the equivalent of like a '90s era Kinkos because remember if you think about '90s when I was in college if you I didn't have a printer
+Well, but and then there's also I think that the case to be made is that there should be the equivalent of like a '90s era Kinkos. Because remember, if you think about '90s, when I was in college, if you - I didn't have a printer.
 
 [00:34:26] Adam:  
 Yeah
 
 [00:34:26] Will:  
-And anytime I needed a printer I needed a specialized computer or a plotter something I could go to a Kinkos or the equivalent which was like the print shop was the one
+And anytime I needed a printer, I needed a specialized computer or a plotter, something, I could go to a Kinkos or the equivalent which was like the print shop was the one.
 
 [00:34:35] Adam:  
 Yeah there was a bunch of them before Kinkos ate them all

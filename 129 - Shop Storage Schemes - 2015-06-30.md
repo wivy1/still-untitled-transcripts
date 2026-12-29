@@ -623,7 +623,7 @@ Yes,
 [unclear: are you good / A hell of] drawers.
 
 [00:24:24] Will:  
-Are you going to redo the - are you like, do you feel like this is the final design, or you can take another pass on it when you spend more time with it
+Are you going to redo the - are you like, do you feel like this is the final design, or you can take another pass on it when you spend more time with it?
 
 [00:24:31] Adam:  
 On the rolling stack?

@@ -533,7 +533,7 @@ Hey Apple, how come iTunes is still a piece of bloated garbage?
 I haven't used it in years.
 
 [00:23:04] Adam:  
-Oh no, and I pointed out that I can open my stupid I could open my stupid solitaire game, which I only ever play on airplanes when nothing else is going on,
+Oh no, and I pointed out that I can open my stupid - I could open my stupid solitaire game, which I only ever play on airplanes when nothing else is going on.
 
 [00:23:04] Will:  
 Yeah.

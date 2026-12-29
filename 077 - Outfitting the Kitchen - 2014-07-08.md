@@ -1055,7 +1055,7 @@ The cookbook. It's a vegetarian cookbook, which honestly, I would give up meat i
 Wow!
 
 [00:29:25] Adam:  
-Not just good, but the taste juxtapositions are like a restaurant quality where you are like there’s a little nut and then a little tang on the top of it instead of like what I make, which is all like it's purple and mushy
+Not just good, but the taste juxtapositions are like a restaurant quality, where you are like, "There's a little nut and then a little tang on the top of it," instead of like what I make, which is all like, "It's purple and mushy."
 
 [00:29:39] Will:  
 Salt. Yeah, I can taste salt. Cookbooks are tough, like especially if you are starting out. I think everybody's parents gave them the Better Homes and Gardens, the Red Checkerboard.

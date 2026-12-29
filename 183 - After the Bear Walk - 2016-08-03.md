@@ -632,7 +632,7 @@ He seems like just the nicest guy. I’ve -
 And a better interviewer I have not met. He's incredible.
 
 [00:14:47] Will:  
-So I mean, I started listening to podcasts like many people with this podcast years and years ago, and like watching him turn that from a show that was just two dudes in the den in his office,
+So, I mean, I started listening to podcasts like many people with this podcast years and years ago, and like watching him turn that from a show that was just two dudes in the den in his office -
 
 [00:15:01] Adam:  
 Yeah,

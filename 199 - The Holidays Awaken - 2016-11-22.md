@@ -1415,7 +1415,7 @@ Yeah, the catalogues
 Are
 
 [00:28:15] Adam:  
-Absolutely books are one of my favorite gifts to give when I can find a book that matches the person I'm thinking about that like you know that it's a book they wouldn't go buy like the MoMA did a beautiful retrospective of Diane Arbus about 10 years ago that is one of the most beautiful exhibits I've ever seen and the book is amazing from it and if you know someone photography that's a great gift
+Absolutely. Books are one of my favorite gifts to give when I can find a book that matches the person I'm thinking about, that like you know that it's a book they wouldn't go buy. Like the MoMA did a beautiful retrospective of Diane Arbus about 10 years ago. That is one of the most beautiful exhibits I've ever seen, and the book is amazing from it. And if you know someone photography, that's a great gift.
 
 [00:28:35] Norm:  
 Yeah

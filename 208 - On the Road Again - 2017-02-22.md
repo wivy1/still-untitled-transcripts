@@ -293,7 +293,7 @@ So this is the first time you're coming onto this having not been working on the
 Yeah, that's a really good question. I was thinking about that. Yeah, MythBusters was such a constant constant brain suck of all of my faculties that I would find pockets of time to deal with upcoming tours while filming, but it was always sort of robbing from Peter to pay Paul in terms of my creative output, and you know it was trying to find the right spaces to be able to do those shifts.
 
 [00:17:37] Will:  
-Yeah, so I mean I'm thinking like I think the first time you went on tour you kind of did some paper craft and like you rode a bicycle or like you kind of treated it almost like a vacation where you were on a cruise that just happened to be on land and you had to work right
+Yeah, so, I mean, I'm thinking like I think the first time you went on tour you kind of did some paper craft and like you rode a bicycle or like you kind of treated it almost like a vacation where you were on a cruise that just happened to be on land and you had to work, right?
 
 [00:17:50] Adam:  
 Yeah exactly and this time yeah I have I've had a lot more mental space Michael Weber Michael Stevens and I started collaborating on this God 8 or 10 months ago and we've been meeting fairly regularly either in Los Angeles where they live or San Francisco to refine but there has been a lot more space to deal with the tour which means that once I'm out on tour it's not like I just want to veg on the bus all day long

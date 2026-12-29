@@ -995,7 +995,7 @@ Whole bunch of
 Conversational trees that grow out of just the admission.
 
 [00:30:41] Mark Rober:  
-Yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I feel like they're obligated to ask me a follow up question if I say like oh I make YouTube videos, so I was like oh I just do like some science stuff and that was it, and then a couple of people came up and had seen me on the flight, are like hey, could I have a picture, and then after that he's like, uh, oh, hold up what do you do
+Yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I feel like they're obligated to ask me a follow up question if I say like, "Oh, I make YouTube videos." So I was like, "Oh, I just do like some science stuff," and that was it. And then a couple of people came up and had seen me on the flight, are like, "Hey, could I have a picture?" And then after that he's like, "Uh, oh, hold up, what do you do?"
 
 [00:31:06] Norm:  
 Science communication

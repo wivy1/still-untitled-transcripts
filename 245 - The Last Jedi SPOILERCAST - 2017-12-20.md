@@ -353,7 +353,7 @@ Ah, okay.
 And so I would actually of those three movies, Brothers Bloom is the one that best projects what The Last Jedi ends up being.
 
 [00:15:35] Adam:  
-I would like to say you know I can't stand it when I read some random commentary where they're like oh you know Meryl Streep really brought her A game and you're like oh you understand what you're talking about and so like again I'm not a film director and so it sounds like I'm an asshole to say Rian Johnson's earlier work didn't make me prepared for how amazingly competent this was because that's not what I'm saying I guess I'm a it is just it's a beautifully made jewel of a film
+I would like to say, you know, I can't stand it when I read some random commentary where they're like, oh, you know, Meryl Streep really brought her A game, and you're like, oh, you understand what you're talking about? And so, like, again, I'm not a film director, and so it sounds like I'm an asshole to say Rian Johnson's earlier work didn't make me prepared for how amazingly competent this was, because that's not what I'm saying. I guess I'm a... It is just, it's a beautifully made jewel of a film.
 
 [00:16:03] Norm:  
 It's more than competent; it's confident.

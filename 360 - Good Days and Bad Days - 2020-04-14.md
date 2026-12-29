@@ -221,7 +221,7 @@ Yes yes
 Yeah yeah he went from that onto Men in Black right
 
 [00:14:38] Norm:  
-He did and the reason I want to bring that up there was an interesting Twitter thread that I was reading over the weekend of filmmakers in the '80s and '90s had unbelievable streaks in their run you know when you think of John Carpenter right Ridley Scott and
+He did. And the reason I want to bring that up - there was an interesting Twitter thread that I was reading over the weekend of filmmakers in the '80s and '90s had unbelievable streaks in their run. You know, when you think of John Carpenter, right, Ridley Scott and -
 
 [00:14:54] Will:  
 Tony Scott

@@ -683,7 +683,7 @@ Yeah. Well, I mean, so all the Liquid Television stuff is on archive.org now, an
 Oh wow! I did not realize that.
 
 [00:20:10] Will:  
-So and all of it, like because the thing we always remember like Æon Flux and Beavis and Butthead coming out of that, but also, there was a lot of like hand-drawn pencil animation that just
+So and all of it, like, because the thing we always remember, like Æon Flux and Beavis and Butthead coming out of that. But also, there was a lot of like hand-drawn pencil animation that just
 
 [00:20:20] Adam:  
 A good portion of that was done here in San Francisco at Colossal Pictures.
@@ -1229,13 +1229,13 @@ Yeah
 I would squeeze.
 
 [00:37:10] Adam:  
-We're not walking the floor at Comic Con a dozen Totoros is not what anyone needs on the crowded floor of the San Diego Convention Center but Comic Con takes over all of the Gaslamp District of San Diego and the Totoros will be do we tell them where we're meeting
+We're not walking the floor at Comic Con. A dozen Totoros is not what anyone needs on the crowded floor of the San Diego Convention Center. But Comic Con takes over all of the Gaslamp District of San Diego, and the Totoros will be... Do we tell them where we're meeting?
 
 [00:37:27] Norm:  
 No, no we will
 
 [00:37:28] Will:  
-The herd of Totoros the herding of the Totoros is the new remember Norm do you remember the year we were at Comic Con it was one of the first years I went and we got stuck in that zombie mob the zombie flash mob
+The herd of Totoros, the herding of the Totoros is the new... Remember, Norm, do you remember the year we were at Comic Con? It was one of the first years I went and we got stuck in that zombie mob, the zombie flash mob?
 
 [00:37:37] Norm:  
 Yeah

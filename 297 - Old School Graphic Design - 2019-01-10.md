@@ -554,7 +554,7 @@ We’ve helped connect him with the Pixar folks for WALL-E.
 Love it.
 
 [00:16:32] Norm:  
-There are discussions and interviews he does in the book about you know why serif fonts are you know why there are no serif fonts in science fiction essentially right like right when you think
+There are discussions and interviews he does in the book about, you know, why serif fonts are... You know, why there are no serif fonts in science fiction, essentially, right? Like, right when you think
 
 [00:16:44] Adam:  
 Oh wow he talks about that

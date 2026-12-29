@@ -374,7 +374,7 @@ Or they'll yeah they'll recolor time it because like the color timing the colori
 As we've established yeah
 
 [00:09:47] Norm:  
-So the funny thing is we've talked about movies a lot on this podcast and we're all big movie buffs but there's a huge parallel in the way you ingest movies and comics and also the way those industries have like tier you know different genres and highbrow lowbrow
+So the funny thing is, we've talked about movies a lot on this podcast, and we're all big movie buffs. But there's a huge parallel in the way you ingest movies and comics and also the way those industries have like tier you know different genres and highbrow lowbrow
 
 [00:10:04] Adam:  
 And these are genres that get translated between each other a lot and between, and we're all readers as well between books and they're all incredibly different mediums. I know that's like tautologically, almost stupid to say, but like there are things that you could tolerate from a comic book, from the layout of a comic book, ridiculous bits of dialogue that don't that you couldn't hear anyone say.

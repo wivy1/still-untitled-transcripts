@@ -731,7 +731,7 @@ Like the face shields in Brazil
 Right
 
 [00:23:42] Will:  
-And like it was a concept I spent six minutes trying to describe and I was just like no it's like the things in Brazil with the lenticular and he was like oh yeah totally yeah I know exactly what you're talking about I'm like oh Jesus everybody yeah so it's a universal that's where I would
+And like it was a concept I spent six minutes trying to describe. And I was just like, no, it's like the things in Brazil with the lenticular. And he was like, oh yeah, totally, yeah, I know exactly what you're talking about. I'm like, oh Jesus everybody yeah, so it's a universal that's where I would
 
 [00:23:56] Adam:  
 Say and then time bandits

@@ -329,10 +329,10 @@ Well, they had the five foot model for
 The five foot model was for Star Wars, and that is full stop one of the most beautiful models ever built for effects. But for Empire, where they needed much more acrobatics out of the Falcon, they built a 32 inch, which they could motion control more easily. That's I mean I that's been a holy grail forever and it's sitting on my bench right now waiting to get full fully repainted
 
 [00:13:54] Norm:  
-And that's not to say because viewers have to know that Will and I started our own DeAgostini almost a year and a half now we're gonna continue working on that we have the boxes but Adam I mean these are this is one of your like projects that you just when you find yourself in the shop you're just working on
+And that's not to say because viewers have to know that Will and I started our own DeAgostini almost a year and a half now. We're gonna continue working on that. We have the boxes, but Adam, I mean, these are this is one of your like projects that you just when you find yourself in the shop you're just working on.
 
 [00:14:08] Adam:  
-Yeah I actually built a large foam core drawer that sits up in my loft that houses it in whatever state it was in and so I would pull it down every probably five or six months four or five months and knock out 20 issues of instructions it's a beautiful kit it's got a metal superstructure on the inside so it's hollow I was able to actually machine a better mount for it so I could put it upright for painting I'm not sure how I'm going to display it but that mount will help me immensely
+Yeah, I actually built a large foam core drawer that sits up in my loft that houses it in whatever state it was in. And so I would pull it down every probably five or six months, four or five months, and knock out 20 issues of instructions. It's a beautiful kit. It's got a metal superstructure on the inside, so it's hollow. I was able to actually machine a better mount for it so I could put it upright for painting. I'm not sure how I'm going to display it, but that mount will help me immensely.
 
 [00:14:39] Norm:  
 Your customizations are awesome and yeah we'll document this I know like we're on a streak of talking about projects we haven't shown on camera yet, but it's trust me, it's amazing. You found some

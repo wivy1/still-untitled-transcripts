@@ -248,7 +248,7 @@ Yeah. Like you know, a lot of you hear about a lot of these effects shops, wheth
 Yes.
 
 [00:06:22] Norm:  
-And I think what's smart about what Richard's philosophy is that they're they have their fingers in every all sorts of projects from board games to public displays and museum exhibits, and they encourage because they have the space encourage the artists there because they're all most of them New Zealanders -
+And I think what's smart about what Richard's philosophy is that they're - they have their fingers in every - all sorts of projects from board games to public displays and museum exhibits. And they encourage, because they have the space, encourage the artists there because they're all - most of them New Zealanders -
 
 [00:06:38] Adam:  
 Yes.

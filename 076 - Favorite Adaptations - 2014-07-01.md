@@ -530,7 +530,7 @@ Right
 And I'm of course blanking on any kind of example of something like this.
 
 [00:17:23] Adam:  
-Well so we could also talk about adaptations of a different sort which is for instance like Kurosawa paying homage to the American Western and then getting copied by Sergio Leone yeah and then Sam Peckinpah you know to all of that sort of movement across and when we get to that zone we get to my favorite awful adaptation which is the remake of Wim Wenders's Angels city sorry
+Well, so we could also talk about adaptations of a different sort, which is, for instance, like Kurosawa paying homage to the American Western and then getting copied by Sergio Leone, yeah, and then Sam Peckinpah, you know, to all of that sort of movement across. And when we get to that zone, we get to my favorite awful adaptation, which is the remake of Wim Wenders's Angels - city, sorry.
 
 [00:17:51] Will:  
 Angel not the movie from Home Alone.

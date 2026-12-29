@@ -617,7 +617,7 @@ Right. And the neat thing about the stuff that happened, especially a lot of the
 Absolutely, and things that would you'd have to hire custom programmers to do back in the '90s, you can now do with Arduino for only a few dozen dollars. It's a tremendous record. It is like I said. I recorded so full disclosure. I recorded a video for their Kickstarter saying that this is a it's a record of an American craft through its maturity and its adulthood, and actually almost through you know a period when there's not a lot of work happening on the practical effects side. And Cinefex still covers in great detail the digital side, the innovations, the animations, the physics simulations, interviews with the CG teams, and you know the difficulties and the compromises and the challenges that they have. It's a fantastic magazine. So yeah,
 
 [00:21:46] Norm:  
-I mean, it's one of those things when you like browse Wikipedia and you go to a movie that you like you go to Ghostbusters and you read the production part of like the subcategory, which is typically the most interesting part,
+I mean, it's one of those things when you like browse Wikipedia and you go to a movie that you like, you go to Ghostbusters and you read the production part of like the subcategory, which is typically the most interesting part,
 
 [00:21:55] Adam:  
 Yep.

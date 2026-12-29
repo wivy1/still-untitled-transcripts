@@ -365,7 +365,7 @@ Which is a whole thing. Just to be clear, like there's a big mermaid cosplay sce
 And she had made the rock she lay upon, and she had armor on, and Harrison pointed out that she had armor made in some places out of silicone, in some places it was made out of urethane, and in some places it was 3D printed, and the color matched on all three of them. And he's like, that's really hard. And the thing is, is that before cosplay, only a very small subset of people in the film industry and perhaps some other industries knew no weird esoteric things like that. Like multiple different textures and materials are hard to color match to each other, but you end up with this community that's beautifully supporting each other by transferring and trading this kind of information.
 
 [00:16:08] Will:  
-Well, and the thing that makes me happy, and the thing that we always said when we were when you were doing cosplay photos at Maximum PC in 2009, 2000 and earlier, is that like the cosplay we said this before here, it has to hold up to a much higher level of scrutiny than a lot of film props because you're looking at it from two feet away with your eyes instead of looking at it with a 50 millimeter lens from 30 feet away.
+Well, and the thing that makes me happy, and the thing that we always said when we were when you were doing cosplay photos at Maximum PC in 2009, 2000 and earlier, is that like the cosplay - we said this before here - it has to hold up to a much higher level of scrutiny than a lot of film props because you're looking at it from two feet away with your eyes instead of looking at it with a 50 millimeter lens from 30 feet away.
 
 [00:16:29] Norm:  
 And you have zero control of the lighting.

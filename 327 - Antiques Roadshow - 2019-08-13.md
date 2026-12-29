@@ -440,7 +440,7 @@ There was a fabulous piece which I happened to pick, and it gives you goosebumps
 Right.
 
 [00:19:20] Sam Farrell:  
-And it was actually only worth $800 as an item you know that you could buy and put in your collection and so on so forth, but as a human story and it wasn't even so the guy had got it I can't remember exactly how it wasn't some hugely personal object to him, but it was hugely personal to all of us and this is what I like to say about Antiques Roadshow, is it is the story of American identity everybody can identify, with some aspect of each appraisal,
+And it was actually only worth $800 as an item you know that you could buy and put in your collection and so on so forth. But as a human story and it wasn't even so the guy had got it I can't remember exactly how it wasn't some hugely personal object to him, but it was hugely personal to all of us. And this is what I like to say about Antiques Roadshow, is it is the story of American identity. Everybody can identify with some aspect of each appraisal.
 
 [00:19:50] Adam:  
 Right?

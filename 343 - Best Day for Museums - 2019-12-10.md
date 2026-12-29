@@ -563,7 +563,7 @@ I would love. There's a turn and there's a moment. And when you go back and watc
 No
 
 [00:12:03] Will:  
-I turned around and just watched the whole thing I fast forwarded a little bit but I watched most of that whole episode two times in a row and was just like oh right they told you this is all it's all
+I turned around and just watched the whole thing. I fast forwarded a little bit but I watched most of that whole episode two times in a row and was just like, oh, right, they told you this is all - it's all -
 
 [00:12:12] Norm:  
 There
@@ -575,7 +575,7 @@ Yeah it's all there
 Amazing
 
 [00:12:14] Norm:  
-I mean I think they've said it before and again I recommend the official Watchmen podcast where Lindelof and Craig Mazin discuss the decisions that go into writing the show and the writers room and all the stuff and they say there's this balance between confusion and mystery where you want there to be mystery but you don't want necessarily it is a fine line to walk because if the clues aren't there for people to find out then you will feel cheated when the reveals happen
+I mean, I think they've said it before. And again, I recommend the official Watchmen podcast where Lindelof and Craig Mazin discuss the decisions that go into writing the show and the writers room and all the stuff. And they say there's this balance between confusion and mystery where you want there to be mystery but you don't want necessarily - it is a fine line to walk because if the clues aren't there for people to find out then you will feel cheated when the reveals happen
 
 [00:12:42] Will:  
 That's what makes the reveal cheap
