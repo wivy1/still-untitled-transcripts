@@ -68,7 +68,7 @@ And this was a year ago. This is like last spring.
 It was last spring.
 
 [00:03:34] Norm:  
-It was like a year ago. And in terms of the VR space, because we're talking about video and VR people have had desktop headsets for a couple of years now, and there's kind of this big boom, from my perspective, of people making you know cameras to film video for viewing in headsets. Now they were all different because I know like Samsung had some off the shelf 360 cameras, and people started building their own GoPro rigs way back, but really around last year there was this sea change in terms of like the Go being really accessible, the image quality being good, and then also the cameras being 3D and 3D 180 being where a lot of people ended up making their hardware.
+It was like a year ago. And in terms of the VR space, because we're talking about video and VR, people have had desktop headsets for a couple of years now, and there's kind of this big boom, from my perspective, of people making you know cameras to film video for viewing in headsets. Now they were all different because I know like Samsung had some off the shelf 360 cameras, and people started building their own GoPro rigs way back, but really around last year there was this sea change in terms of like the Go being really accessible, the image quality being good, and then also the cameras being 3D and 3D 180 being where a lot of people ended up making their hardware.
 
 [00:04:13] Adam:  
 Well, and we were playing around with some of the cameras and doing small things with them, and then I think just one afternoon, Norm and I shot just five minutes of me messing around on a workbench in 3D in stereo VR.
