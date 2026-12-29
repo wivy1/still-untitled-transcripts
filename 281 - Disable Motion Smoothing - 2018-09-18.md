@@ -773,7 +773,7 @@ It’s a weird world.
 Ownership is dead. You hear about the see that thread that guy who
 
 [00:28:09] Adam:  
-Yeah, but it turns out it might have been a region coding. Issue that he was having.
+Yeah, but it turns out it might have been a region coding issue that he was having.
 
 [00:28:15] Norm:  
 Oh, this I did

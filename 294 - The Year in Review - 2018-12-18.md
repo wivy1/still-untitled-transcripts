@@ -518,7 +518,7 @@ Yeah we're recording this a week before you're actually listening to this, but a
 Can't wait to see what Darrell builds. It's going to be so awesome.
 
 [00:25:00] Kayte:  
-I haven't seen him since Comic Con either. I'm, I love that guy.
+I haven't seen him since Comic Con either. I love that guy.
 
 [00:25:05] Norm:  
 And so that's like that's kind of how things go every year to year, right? Every year, meeting new people, expanding the family going to new cons and having new experiences, and

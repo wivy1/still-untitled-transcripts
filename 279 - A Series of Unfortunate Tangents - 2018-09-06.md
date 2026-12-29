@@ -803,7 +803,7 @@ I love the fact that she. I'm a big Anne Hathaway apologist. I find her. I find 
 For multiple reasons.
 
 [00:17:49] Adam:  
-I do find her somewhat actorly and annoying in the ways that some people find her annoying. But I think that as an actress, she's phenomenal. I think that you. Give her a role; she's gonna kill it.
+I do find her somewhat actorly and annoying in the ways that some people find her annoying. But I think that as an actress, she's phenomenal. I think that you give her a role; she's gonna kill it.
 
 [00:17:58] Will:  
 I never have not liked an Anne Hathaway movie.

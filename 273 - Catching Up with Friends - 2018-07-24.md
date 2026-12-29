@@ -608,7 +608,7 @@ Yes.
 That's why Richard Taylor is the moderator because he was he made this all he helped us really put this all together and made it happen. Yeah.
 
 [00:17:34] Simone:  
-That's Exciting.
+That's exciting.
 
 [00:17:35] Adam:  
 Those are the things we're talking about.
