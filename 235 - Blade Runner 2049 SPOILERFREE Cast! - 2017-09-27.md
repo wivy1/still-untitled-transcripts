@@ -343,11 +343,11 @@ Like it was fascinating because I knew the film even in 1992. I knew the film so
 [00:14:08] Mark:  
 And a lot of that actually made it into the European cut. There's one shot that I know that I'm watching the European cut is when they're in the noodle shop and you see the plate of food hit the table.
 
-[00:14:08] Adam:  
+[00:14:19] Adam:  
 Oh yeah,
 
-[00:14:08] Mark:  
-And then oh my God. Like, oh okay, this one is taken from the European.
+[00:14:20] Mark:  
+And then you know, like, oh okay, this one is taken from the European.
 
 [00:14:23] Norm:  
 It's like being in different dimensions, multiverses. Now I know which dimension I'm in because the plate landing on the table.

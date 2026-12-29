@@ -47,10 +47,10 @@ Gotcha
 Two camera people that I've worked with before on this on this project, and it's just it's never not thrilling to watch kids and how they're changed by being exposed to making and problem-solving based learning. It's really exciting.
 
 [00:03:12] Will:  
-It's one of those things you kind of get little glimpses of it when you watch like a kid play a video game not not not like a clicky just a you know a skinner box type game but something that has real problem solving or playing a board game even where they have to kind of put pieces together and you see how they learn and it's absolutely fascinating I think
+It's one of those things you kind of get little glimpses of it when you watch like a kid play a video game not not not like a clicky just a you know a skinner box type game but something that has real problem solving or playing a board game even where they have to kind of put pieces together and you see how they learn. It's absolutely fascinating, I think.
 
 [00:03:30] Adam:  
-I totally agree yeah and Austin man what so I stayed at the same hotel this time that I did a few years ago the Driskill downtown which is right on Sixth and College and it really is it feels like you're in the middle of Mardi Gras it's a what I called it hipster Disneyland it was amazing just millions of people there millions I don't think there were millions but It was a really a fun scene. I saw my friends from Onewheel, the makers of my favorite bit of travel hardware. And let's see, I saw Alexis Ohanian there. We had a late night drink. That was awesome. I had dinner with some of my friends who are Muppeteers because Frank Oz was premiering a documentary with some footage he'd shot way back in the day,
+I totally agree. Yeah. And Austin, man, what - so I stayed at the same hotel this time that I did a few years ago the Driskill downtown which is right on Sixth and College and it really is - it feels like you're in the middle of Mardi Gras. It's a - what I called it hipster Disneyland. It was amazing. Just millions of people there. Millions - I don't think there were millions but It was a really a fun scene. I saw my friends from Onewheel, the makers of my favorite bit of travel hardware. And let's see, I saw Alexis Ohanian there. We had a late night drink. That was awesome. I had dinner with some of my friends who are Muppeteers because Frank Oz was premiering a documentary with some footage he'd shot way back in the day,
 
 [00:03:30] Unknown speaker:  
 Yeah.

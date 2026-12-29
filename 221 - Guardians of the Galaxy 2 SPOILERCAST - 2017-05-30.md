@@ -253,10 +253,10 @@ Well, they're character pieces.
 [00:05:01] Norm:  
 Yeah, I think in many ways it's a really small story. I think some of the complaints, if there are any, that I've read, is that there is it plods and that there's not big things happening. But I'm totally fine with it. They exist in such a fantastical universe, even for they go to a place, they leave a place. That is essentially the plot of the story,
 
-[00:05:01] Adam:  
+[00:05:20] Adam:  
 Right?
 
-[00:05:01] Norm:  
+[00:05:21] Norm:  
 And so there's so much creativity and so much artistry to see and so many fantastical characters that they get to bring just in that simple plot that it can take its time.
 
 [00:05:31] Adam:  
