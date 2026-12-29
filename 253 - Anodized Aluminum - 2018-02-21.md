@@ -1265,7 +1265,7 @@ I can’t wait.
 This week.
 
 [00:32:25] Will:  
-That's an incredibly large norm in a very small boat.
+That's an incredibly large Norm in a very small boat.
 
 [00:32:28] Norm:  
 Smiles. So many smiles everywhere, and we have our last few videos from Aardman Animation.

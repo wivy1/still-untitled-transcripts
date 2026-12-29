@@ -287,7 +287,7 @@ Very precise, submillimeter. Yes, but no variability.
 No, and to give you an idea, like I think a highly skilled person can pick up 600 objects an hour, and the best robot in the world is like 200.
 
 [00:07:12] Will:  
-Can but robots? But turns out, you know what, Adam? You don't have to pay the robots. So let me tell you,
+Can, but robots - but turns out, you know what, Adam? You don't have to pay the robots. So let me tell you,
 
 [00:07:19] Adam:  
 There was also a couple of amazing talks about gravitational wave detection, both using LIGO and also using pulsars,

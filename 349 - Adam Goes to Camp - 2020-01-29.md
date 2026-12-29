@@ -149,7 +149,7 @@ There are bean bags. There are pianos. There are quiet corners everywhere, and I
 So yeah, I mean, the tracks are the main thing. The whole idea of the unconference is to recreate the interesting hallway conversations that you have at a good conference with like interesting people,
 
 [00:03:48] Adam:  
-Which are the only truly interesting parts of most conferences. Is the hallway conversations? Yeah,
+Which are the only truly interesting parts of most conferences, is the hallway conversations. Yeah,
 
 [00:03:53] Norm:  
 It's why Pixar has the bathrooms designed the way they are.
@@ -872,7 +872,7 @@ Wow, that's awesome.
 It is like so I got to play with a bunch of journalists and pedants and writers. A pedant, and it was delightful.
 
 [00:25:41] Norm:  
-Best People play games with
+Best people play games with
 
 [00:25:43] Will:  
 Well to play this like this game is all about precision and language. And we had some fascinating conversations based on the things people chose because sometimes you're like people start talking like you give the clue and people start talking like fuck yeah I got this one.
@@ -881,7 +881,7 @@ Well to play this like this game is all about precision and language. And we had
 Well, the same way that Codenames works.
 
 [00:25:57] Will:  
-It's very like Monikers actually. Is or it's kind of Codenames-y, kind of Monikers-y. I think it's from the people who made Monikers. Actually, sometimes, sometimes people start talking like, " Oh, well, I made a horrible miscalculation on what people were going to think I meant by this." Dan Shapiro won't mind me telling this, but he had soft and hard, and he touched his nose, starting at the tip, and ran up to the bridge where the bone is, and said, " This part of your nose, right here." And he was trying to be clever and give us a range, set his range for this conversation as nose nose on the scope of your nose.
+It's very like Monikers actually. Is or it's kind of Codenames-y, kind of Monikers-y. I think it's from the people who made Monikers. Actually, sometimes, sometimes people start talking like, "Oh, well, I made a horrible miscalculation on what people were going to think I meant by this." Dan Shapiro won't mind me telling this, but he had soft and hard, and he touched his nose, starting at the tip, and ran up to the bridge where the bone is, and said, "This part of your nose, right here." And he was trying to be clever and give us a range, set his range for this conversation as nose nose on the scope of your nose.
 
 [00:26:30] Adam:  
 Right.

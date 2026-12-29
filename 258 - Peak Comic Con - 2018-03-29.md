@@ -746,7 +746,7 @@ Jupiter Ascending was also like that. Like I was like, ah, wow. There's a lot ab
 That's the thing. It's more props on the investors and the sales team of whatever studio were able to get the funding.
 
 [00:18:27] Adam:  
-Well, apparently that's one of the things where Valerian is quite brilliant at how Besson assembled the funding, and I the details are not. At the top of my brain right now, but I remember reading an article back when it came out that he had done it in a particularly clever clever way that limited the exposure of all the parties.
+Well, apparently that's one of the things where Valerian is quite brilliant at how Besson assembled the funding, and I the details are not at the top of my brain right now, but I remember reading an article back when it came out that he had done it in a particularly clever clever way that limited the exposure of all the parties.
 
 [00:18:45] Will:  
 Oh, that's interesting.

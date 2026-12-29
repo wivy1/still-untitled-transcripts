@@ -665,7 +665,7 @@ In good company.
 Ah,
 
 [00:18:30] Adam:  
-In good company, right? Oh my God, somebody thought that was a great title.
+In Good Company, right? Oh my God, somebody thought that was a great title.
 
 [00:18:33] Norm:  
 In like, oh wow, yeah.

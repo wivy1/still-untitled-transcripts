@@ -257,7 +257,7 @@ It was a, it was wonderful.
 That sounds like an art project.
 
 [00:06:36] Adam:  
-Yes, it is almost. So I, I, I've, that's one of the things that I did, and the new way I use the iPhone. I haven't tried that before. Doing the scrolling, you actually really have to get it right. If you miss laterally, it really starts to have to show it.
+Yes, it is almost. So I've - that's one of the things that I did, and the new way I use the iPhone. I haven't tried that before. Doing the scrolling, you actually really have to get it right. If you miss laterally, it really starts to have to show it.
 
 [00:06:49] Norm:  
 It crops off where you don't want. Yeah.

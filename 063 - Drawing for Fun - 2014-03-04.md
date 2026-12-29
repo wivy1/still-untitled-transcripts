@@ -695,7 +695,7 @@ What's that?
 Are you using graph paper? Are you using other tools to help you with your guiding?
 
 [00:16:03] Adam:  
-No, I'm actually not, and that's sort of on purpose. I kind of want the It's not going to ever be a perfect illustration because I am not that kind of drawer. So I want the kind of the hand of the maker on it, the sort of wrong line.
+No, I'm actually not, and that's sort of on purpose. I kind of want the - it's not going to ever be a perfect illustration because I am not that kind of drawer. So I want the kind of the hand of the maker on it, the sort of wrong line.
 
 [00:16:03] Will:  
 It's the intent,

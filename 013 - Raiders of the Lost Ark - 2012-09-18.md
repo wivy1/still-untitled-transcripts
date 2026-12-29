@@ -260,7 +260,7 @@ Yeah, Raiders is. I just I and so they're about to release it on Blu-ray.
 Yes. Right? So he but he shows weakness, he shows strength. He's clearly a kind of broken, a flawed hero, right?
 
 [00:07:37] Adam:  
-Well, and in that, I think Harrison Ford brings a very - well, sorry, Spielberg and Lucas and Ford bring a very Chandleresque hero’s hero’s journey to the movie where he is the only guy you want in that pocket, in that zone, in this movie. He is the, as Chandler would say, he's the best man in his world, and he's a good enough man for any world. But he knows his flaws. He's not tarnished. He's not afraid. I mean, he's like a perfect hero, and I love that. It's amazing to me when you really think about it. Harrison Ford's has played three of the most important heroes in film history, from Deckard in Blade Runner -
+Well, and in that, I think Harrison Ford brings a very - well, sorry, Spielberg and Lucas and Ford bring a very Chandleresque hero’s hero’s journey to the movie where he is the only guy you want in that pocket, in that zone, in this movie. He is the, as Chandler would say, he's the best man in his world, and he's a good enough man for any world. But he knows his flaws. He's not tarnished. He's not afraid. I mean, he's like a perfect hero, and I love that. It's amazing to me when you really think about it. Harrison Ford has played three of the most important heroes in film history, from Deckard in Blade Runner -
 
 [00:08:17] Unknown speaker:  
 Right.

@@ -356,7 +356,7 @@ So I've always wanted a studio in a Quonset hut or like a greenhouse.
 Yes, exactly.
 
 [00:15:52] Adam:  
-I came across something that may be of interest to you and. I sometimes just go down YouTube rabbit holes of interesting woodwork or machine work, and I found a guy who had a closet that he wanted to make maximal use of, but he knew that in his house the function of closets may change over time. So he built what's called a French cleat system, and this is strips of wood cut at a 45 mounted to the wall, and shelves that have a corresponding 45 mate with gussets that keep them hold held upright, so that you can re. And he puts the cleats two-inch-wide strips every five inches, all the way up all three walls. Very strong.
+I came across something that may be of interest to you, and I sometimes just go down YouTube rabbit holes of interesting woodwork or machine work, and I found a guy who had a closet that he wanted to make maximal use of, but he knew that in his house the function of closets may change over time. So he built what's called a French cleat system, and this is strips of wood cut at a 45 mounted to the wall, and shelves that have a corresponding 45 mate with gussets that keep them hold held upright, so that you can re. And he puts the cleats two-inch-wide strips every five inches, all the way up all three walls. Very strong.
 
 [00:16:33] Norm:  
 I love that.

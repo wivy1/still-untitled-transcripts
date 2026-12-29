@@ -170,7 +170,7 @@ As Sofia Coppola demonstrated, I think they're closer than most people realize.
 Yeah, I actually watched that movie as reference for this to kind of see another look. Yeah, totally.
 
 [00:15:02] Adam:  
-I will tell you, Jen, in the storage space, in the similar bins that all my Legos are stored in, I have two. Full containers of costume jewelry. If you need anything,
+I will tell you, Jen, in the storage space, in the similar bins that all my Legos are stored in, I have two full containers of costume jewelry. If you need anything,
 
 [00:15:14] Jen:  
 Oh, okay,

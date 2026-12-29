@@ -482,7 +482,7 @@ But I mean, yeah, so it's a 25 year old film, right? And after that. They're in 
 Yeah,
 
 [00:15:52] Adam:  
-Correct me if I'm wrong, podcast listeners, but I seem to remember a video explicating that Demme. Really explored this technique more than most other directors have had in the past of putting the audience. So there's this point at which the conversations go from side conversations where the characters are looking off camera to being shunk, and that the important parts of the conversation happen while the characters
+Correct me if I'm wrong, podcast listeners, but I seem to remember a video explicating that Demme really explored this technique more than most other directors have had in the past of putting the audience. So there's this point at which the conversations go from side conversations where the characters are looking off camera to being shunk, and that the important parts of the conversation happen while the characters
 
 [00:16:17] Will:  
 Are. And are they spiking the camera? Are they like looking just to the left or just to the right?

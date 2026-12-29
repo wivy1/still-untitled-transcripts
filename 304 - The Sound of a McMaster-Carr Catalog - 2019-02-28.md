@@ -470,10 +470,10 @@ From you know their native format radio to television to internet and web journa
 and one of the things that caught that that I cottoned onto early that I really liked about them was they were on NPR and they used to play they play on Sunday on NPR, but they'll take NPR to task for anything. Like there's no there's nothing you don't feel like they're playing for any specific side. They're really looking to kind of understand the whole issue. So when they ask questions, they ask them from such a genuine place of curiosity and interest. Even when they ask what might seem like aggressive questions of the people they're interviewing, they get real answers. And I've heard them interview some of the some people who I just think are detestable human beings, and the interviews are fantastic. And they get to the meat of what I have complicated difficulties with about that guest. I know I'm talking in abstractions, and that's difficult, but really it's a great dose of a of stuff that delves deeply into politics and the politics of how we deal with it. And how we receive and understand our politics from a standpoint of what feels like a very balanced a balanced place
 
 [00:17:48] Joey:  
-on the media
+On the Media?
 
 [00:17:49] Adam:  
-On the media yeah
+On the Media, yeah.
 
 [00:17:50] Norm:  
 I think also it feels like the ombudsman for mainstream media

@@ -842,7 +842,7 @@ Daisy Ridley, I think, right?
 I can barely, I don't even care about anybody else. I can barely contain my excitement that Han Solo is in this movie.
 
 [00:20:07] Will:  
-Yeah, Thank God he said yes. Because he could have said no.
+Yeah, thank God he said yes, because he could have said no.
 
 [00:20:10] Adam:  
 I know, but I mean, it's hard to overestimate Harrison Ford's importance as a screen star within the latter 20th century history of cinema. I mean, it's just it's you can't overstate it. And the fact is, he's played very different characters with very different personalities, and beautifully in ways that you really feel like you know them. And Han Solo is without a doubt one of my favorite both characters and conventions in that in a movie that really could be look Star Wars could have been as plodding and silly as Episode One, except for the fact that Han Solo is making fun of the movie while he's in it. He's making fun of all the conventions of the film while he's in it.

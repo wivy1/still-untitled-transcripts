@@ -515,10 +515,10 @@ Ooh.
 Yeah, no, it's this is it's you're watching something really special, and you see so many movies have borrowed from this since then, from the bank job with Jason Statham to Ocean's, the Ocean's films.
 
 [00:15:38] Will:  
-I so I haven't before we go on about criterion. I have real concerns about the apps built into TVs, especially on like low end models that are priced at an incredibly low low price range.
+I so I haven't before we go on about Criterion, I have real concerns about the apps built into TVs, especially on like low end models that are priced at an incredibly low low price range.
 
 [00:15:52] Adam:  
-Yeah, You think it's a way that people are going to end up paying more for cable and all that?
+Yeah, you think it's a way that people are going to end up paying more for cable and all that?
 
 [00:15:56] Will:  
 No, they're collecting data.
@@ -548,7 +548,7 @@ Don't know if it's justified or not.
 Yeah, don't know. I'd be interested to hear what people think. That's why I'm bringing it up because I don't know anything about it. I haven't done the research yet. We were working on an episode of Tech Pod about that, and I would love to get feedback from people who maybe know more. And you can hit me on Twitter or comments. I'll read comments.
 
 [00:16:28] Norm:  
-And Criterion had to spin up their own service because previously they were part of Filmstruck. We've championed that for it. Unfortunately, went away, and this was the response for that to take that collection, the licenses they have to allow you to watch, you know, the selection of film otherwise you would not be able to find anywhere.
+And Criterion had to spin up their own service because previously they were part of FilmStruck. We've championed that for it. Unfortunately, went away, and this was the response for that to take that collection, the licenses they have to allow you to watch, you know, the selection of film otherwise you would not be able to find anywhere.
 
 [00:16:46] Adam:  
 It's been spectacularly successful for them, and

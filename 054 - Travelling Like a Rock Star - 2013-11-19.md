@@ -629,7 +629,7 @@ Awesome. That life for a month, for just one month.
 Yeah. Like one. So this is the second year you've done this now, right?
 
 [00:14:32] Adam:  
-This is the Second time I've done this. The first time we did it in two three week legs. This is the longest thing we've ever done. We're doing it in one five week leg.
+This is the second time I've done this. The first time we did it in two three week legs. This is the longest thing we've ever done. We're doing it in one five week leg.
 
 [00:14:38] Will:  
 So okay. So that's the day. You wake up the next morning. You do it all over again.

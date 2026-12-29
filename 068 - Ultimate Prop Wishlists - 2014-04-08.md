@@ -338,7 +338,7 @@ I did too. Here's the thing about the finale: it doesn't explain huge chunks of 
 They didn't know. No,
 
 [00:07:57] Adam:  
-It's clear that it wasn't their point. Yeah, no, I understand. I understand that. From I understand that because I know Damon, and I no, I know that. But at the same time, what they decided to do and what they achieved was an incredibly emotionally satisfying ending. If you were invested in the series,
+It's clear that it wasn't their point. Yeah, no, I understand. I understand that from - I understand that because I know Damon, and I no, I know that. But at the same time, what they decided to do and what they achieved was an incredibly emotionally satisfying ending if you were invested in the series,
 
 [00:08:12] Will:  
 Yep.

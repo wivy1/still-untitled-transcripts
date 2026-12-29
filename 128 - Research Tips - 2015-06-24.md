@@ -221,7 +221,7 @@ Yeah, just even where to use quotes,
 Right?
 
 [00:06:58] Will:  
-Literally, you can find almost anything you want on the internet just knowing where to put double quotes. And how to rule out the things that you don't want to see.
+Literally, you can find almost anything you want on the internet just knowing where to put double quotes and how to rule out the things that you don't want to see.
 
 [00:07:05] Adam:  
 But again, because of the way Google prioritizes the search results, you're still looking for things the way other people are thinking about them. Yes.

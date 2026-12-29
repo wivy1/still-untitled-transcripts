@@ -77,10 +77,10 @@ We're doing 30 cities. So it gets crazy again.
 30 additional. Well, I think we're going back to some cities we already went to, but yeah, we're doing 30 cities in five weeks.
 
 [00:02:03] Norm:  
-Amazing, you said you had something to show me.
+Amazing. You said you had something to show me.
 
 [00:02:05] Adam:  
-I do. So every now and then on eBay, I have my things. I go search for. I might look for Ackbar. I might search Jason Bourne. I might search Colonel Kurtz. Things that I am interested in,
+I do. So every now and then on eBay, I have my things I go search for. I might look for Ackbar. I might search Jason Bourne. I might search Colonel Kurtz. Things that I am interested in,
 
 [00:02:16] Norm:  
 And these are just saved searches on eBay.

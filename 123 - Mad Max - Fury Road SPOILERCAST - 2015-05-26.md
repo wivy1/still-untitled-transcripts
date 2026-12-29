@@ -482,7 +482,7 @@ Yeah.
 Can we put some graphics?
 
 [00:13:19] Will:  
-I'll put like a boom, boom, boom or something in there. Yeah. Spoiler cast. There we go, Norm. Just I don't. I don't have to do it. Norm got just got it for me.
+I'll put like a boom, boom, boom or something in there. Yeah. Spoiler cast. There we go, Norm. Just I don't. I don't have to do it. Norm just got it for me.
 
 [00:13:25] Adam:  
 Just animate to his fingers. Yeah.
@@ -506,7 +506,7 @@ I want to start with the fact that it's totally blew me away that Charlize Thero
 But you should have known that because Max is never the main character of the movie.
 
 [00:13:47] Adam:  
-I it didn't occur to me. Again, it's a sort of you’re right. You're right. When you look back at the other movies, Max isn't necessarily Max is your camera. He is your protagonist. He is our eyes. He is our ethos. Actually,
+It didn't occur to me. Again, it's a sort of you’re right. You're right. When you look back at the other movies, Max isn't necessarily - Max is your camera. He is your protagonist. He is our eyes. He is our ethos. Actually,
 
 [00:14:03] Norm:  
 Even it's just he's just a point of view. Star Wars is Princess Leia's story,

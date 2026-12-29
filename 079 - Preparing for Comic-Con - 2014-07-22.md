@@ -176,7 +176,7 @@ I don’t know. I don’t think that Ian McKellen looks like a Sherlock Holmes. 
 Whatever the fuck he wants.
 
 [00:02:57] Will:  
-We're down with the Holmes. So. You're up here working on some special projects for us and other people, which will come to light later.
+We're down with the Holmes. So, you're up here working on some special projects for us and other people, which will come to light later.
 
 [00:02:57] Adam:  
 Yes.

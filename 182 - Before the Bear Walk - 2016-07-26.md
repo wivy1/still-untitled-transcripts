@@ -806,10 +806,10 @@ I'm not sure, but I really want to see your incognito, so I'm again gonna hide. 
 Excellent.
 
 [00:31:08] Simone:  
-Yeah, And look at you, yeah, I’ll keep my distance.
+Yeah, and look at you, yeah, I’ll keep my distance.
 
 [00:31:09] Norm:  
-That is a essential part of the tested Comic Con experience. How to follow Adam without being conspicuous.
+That is a essential part of the Tested Comic Con experience. How to follow Adam without being conspicuous.
 
 [00:31:18] Adam:  
 I will be seven feet tall, so that's gonna be

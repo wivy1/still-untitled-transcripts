@@ -185,7 +185,7 @@ I can't believe I've never been there before because it is like I literally rode
 Yeah.
 
 [00:04:55] Will:  
-I looked at Google. And it said same 25 minutes quicker to get from O'Hare to downtown
+I looked at Google and it said same 25 minutes quicker to get from O'Hare to downtown
 
 [00:05:01] Adam:  
 Yeah.

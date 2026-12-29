@@ -1202,7 +1202,7 @@ Thanks for yeah. So yeah highly recommended. There was an episode on Ruth Carter
 All of Spike Lee's movies.
 
 [00:38:49] Norm:  
-All of his movies. And a look at her work, how she became a costume designer. That's probably my favorite episode so far. Dave Chang friend of Tested, has a new Netflix show as well, Breakfast, Lunch, and Dinner. It's just like it's not ugly, delicious. It's a little bit more like the chef show where him and celebrity friends kind of go around, eat a lot of food, talk about cooking.
+All of his movies. And a look at her work, how she became a costume designer. That's probably my favorite episode so far. Dave Chang friend of Tested, has a new Netflix show as well, Breakfast, Lunch, and Dinner. It's just like it's not Ugly Delicious. It's a little bit more like The Chef Show where him and celebrity friends kind of go around, eat a lot of food, talk about cooking.
 
 [00:39:09] Will:  
 Nothing I like more than watching famous people eat.

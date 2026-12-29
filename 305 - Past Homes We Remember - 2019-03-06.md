@@ -677,7 +677,7 @@ I think you’re probably right.
 Me feeling unfulfilled in certain ways. I think that was 100% their intention. It's just that I would have wanted more, and that's you know being a fan of the show. I think I can say I want more.
 
 [00:19:34] Will:  
-It's one of those situations where I would give a lot of money to have like recordings of the writers' room. For honestly, the entire run of Breaking Bad, I know that putting recording devices in the writers' room is probably going to mess up the writers' room.
+It's one of those situations where I would give a lot of money to have like recordings of the writers' room for, honestly, the entire run of Breaking Bad. I know that putting recording devices in the writers' room is probably going to mess up the writers' room.
 
 [00:19:47] Adam:  
 Well, I just I have a hard time imagining how Vince Gilligan, who talks like this and is super sweet, would say the most horrible. Well, then I think he should take a knife and cut through his neck slowly, and we'll hold the shot so the audience gets to watch the blood spurt out.

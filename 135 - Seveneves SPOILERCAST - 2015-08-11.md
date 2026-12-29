@@ -56,7 +56,7 @@ Sure,
 And then we'll give you guys a warning if you haven't finished it yet when there's going to be spoilers.
 
 [00:02:44] Adam:  
-Yeah, and the spoilers are significant, so like, don't listen to the spoiler portion of this podcast if you're planning on reading the book because I think that I think it's pretty important to go into it without much foreknowledge,
+Yeah, and the spoilers are significant, so like, don't listen to the spoiler portion of this podcast if you're planning on reading the book because I think it's pretty important to go into it without much foreknowledge,
 
 [00:03:00] Will:  
 As cold as possible.

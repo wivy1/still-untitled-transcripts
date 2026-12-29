@@ -266,13 +266,13 @@ And there is a documentary about this. It's on. It's been on my list of things t
 Chandler is on the other hand, his movies, his books also adapted.
 
 [00:06:55] Adam:  
-It has. Oh, I was going to bring up the other. So there is another movie where I consider. It's a Hammett adaptation where I think the movie is so much better than the source material, and it's one of my favorite Coen Brothers movie, Miller's Crossing.
+It has. Oh, I was going to bring up the other. So there is another movie where I consider - it's a Hammett adaptation where I think the movie is so much better than the source material, and it's one of my favorite Coen Brothers movie, Miller's Crossing.
 
 [00:07:09] Will:  
 Ooh, Miller's Crossing? I didn't know was based on a book, but it's wonderful.
 
 [00:07:12] Adam:  
-Well, it's based on the Glass Key by Dashiell Hammett, and it's again, there are a lot of key there are a lot of differences, but whatever is interesting about the Glass Key is in Miller's Crossing, and a lot more. And it's beautiful. I mean, I just love Miller's Crossing. I love that dialogue. I think that's perfect movie.
+Well, it's based on The Glass Key by Dashiell Hammett, and it's again, there are a lot of key - there are a lot of differences, but whatever is interesting about The Glass Key is in Miller's Crossing, and a lot more. And it's beautiful. I mean, I just love Miller's Crossing. I love that dialogue. I think that's perfect movie.
 
 [00:07:31] Norm:  
 It's it happens. It seems to happen all the time in Hollywood that good ideas come out of either books, comic books, short stories, short films, and then they are adapted for big screen, and the studios buy the rights, and there is no pretense. They can say to tell the narrative of the production that it was taken from the source, but it is really the screenwriter and director's work. On the other
