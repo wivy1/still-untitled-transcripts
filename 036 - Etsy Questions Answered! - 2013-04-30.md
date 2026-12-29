@@ -68,7 +68,7 @@ And I was like,
 Like a camera in a car.
 
 [00:00:58] Adam:  
-He was like, what? I can't. Why can't I take pictures of every building in New York and assemble it into a map where you can like location scout a city without going there?
+He was like, "What? I can't - why can't I take pictures of every building in New York and assemble it into a map where you can like location scout a city without going there?"
 
 [00:01:07] Will:  
 This was right after playing Quake,
@@ -104,7 +104,7 @@ Oh, yeah.
 But how you can also watch it predict their trajectory based on their movement.
 
 [00:02:03] Will:  
-Well, so yeah, the feedback from the sensor, it looks like a something from a science fiction movie, basically.
+Well, so yeah, the feedback from the sensor, it looks like something from a science fiction movie, basically.
 
 [00:02:10] Norm:  
 Yeah, point graph.

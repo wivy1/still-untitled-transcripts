@@ -23,7 +23,7 @@ Oh, no segue,
 No starting discussion. Start on the beginning, at the very, very beginning.
 
 [00:00:14] Adam:  
-Somewhere there's someone who's like, ah, freaking finally,
+Somewhere there's someone who's like, "Ah, freaking finally."
 
 [00:00:18] Will:  
 Yeah.

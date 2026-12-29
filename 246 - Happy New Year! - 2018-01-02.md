@@ -758,7 +758,7 @@ Yeah,
 Through the whole thing,
 
 [00:18:26] Adam:  
-It's true. It's totally true, and it's not quite as. It's funny, like when you realize, like I made the joke that Niander Wallace in Blade Runner seems to spend all of his dialogue in that movie explaining that he is the bad guy and why, right? Like all of his dialogue, I am the bad guy, and here is why.
+It's true. It's totally true, and it's not quite as. It's funny, like when you realize, like I made the joke that Niander Wallace in Blade Runner seems to spend all of his dialogue in that movie explaining that he is the bad guy and why, right? Like all of his dialogue is, I am the bad guy, and here is why.
 
 [00:18:48] Norm:  
 But I can't.

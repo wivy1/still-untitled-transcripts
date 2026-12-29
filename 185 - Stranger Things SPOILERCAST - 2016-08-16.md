@@ -209,7 +209,7 @@ Hooray!
 That is, I’m going to City Hall.
 
 [00:03:57] Adam:  
-I thought you wear a suit just because it makes you look good. Damn good.
+I thought you'd wear a suit just because it makes you look good. Damn good.
 
 [00:04:01] Rebecca:  
 I did not know this. I miss out on a lot of the traditions of like things like marriages. Like I I I was once married. I did it in Vegas.

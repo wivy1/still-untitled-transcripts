@@ -653,7 +653,7 @@ Yeah, you here. You take the look. Okay, I'll just cut here.
 We don't have to cut here. Everyone can watch this happening in real time.
 
 [00:20:55] Will:  
-Nothing people love more. We talk about the price of housing in San Francisco, which is bonkers.
+Nothing people love more. You talk about the price of housing in San Francisco, which is bonkers.
 
 [00:21:01] Adam:  
 Median price of one bedroom in San Francisco is now what do you say

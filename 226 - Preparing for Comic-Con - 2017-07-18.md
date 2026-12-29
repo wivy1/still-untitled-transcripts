@@ -872,7 +872,7 @@ Yeah,
 And not to, I mean, not to say that their videos are bad, right? any of their work because it's not easy to try to catch these moments of creativity and spontaneity and not get in the way of the filmmaking process.
 
 [00:22:14] Adam:  
-Oh, I mean, let's talk about you know a film like Kubo is probably happening on 20 to 40 stages. Yeah, that means 20 to 40 separate animators animating on specific sets, animating single shots that maybe two or three seconds, and it's taking them weeks sometimes to achieve these shots.
+Oh, I mean, let's talk about you know a film like Kubo is probably happening on 20 to 40 stages. Yeah, that means 20 to 40 separate animators animating on specific sets, animating single shots that may be two or three seconds, and it's taking them weeks sometimes to achieve these shots.
 
 [00:22:32] Norm:  
 But I rarely find this. The standard, I think, for these behind the scenes is the Lord of the Rings films and the behind the scenes documentaries, and I've rarely seen a film reach a behind the scenes documentary and pieces reach that level of detail and comprehensiveness.

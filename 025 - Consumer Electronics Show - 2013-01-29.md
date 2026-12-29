@@ -191,7 +191,7 @@ Probably. Yeah, that's his marketing expense for the year.
 Right, right, right.
 
 [00:03:19] Will:  
-So it's a weird show, and it's interesting because it's been become a little less relevant over the last -
+So it's a weird show, and it's interesting because it's become a little less relevant over the last -
 
 [00:03:24] Adam:  
 That's what I was reading, that because of the iPhone and because of the way the different schedules that other companies have for releasing their products, they're not holding to the CES schedule.

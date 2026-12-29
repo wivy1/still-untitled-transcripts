@@ -659,7 +659,7 @@ Yeah.
 Which speaking of, that's coming on display in San Francisco this week, too.
 
 [00:18:49] Norm:  
-Yesterday, we, these past two days we visited the Contemporary Jewish Museum. Also, which now has by the time you are watching this and viewing, listening this on display the Stanley Kubrick exhibition,
+Yesterday, we, these past two days we visited the Contemporary Jewish Museum. Also, which now has by the time you are watching this and viewing, listening to this, on display the Stanley Kubrick exhibition,
 
 [00:19:02] Adam:  
 which is amazing, and you should go see it. Like seriously, go see it. It's really worth witnessing his camera. I mean, they have all aspects of his brilliance from his cameras to his equipment to his research to his pre-production drawings to unproduced films to produced films that you know and love, but deep behind the scenes stuff behind them that you've never seen.

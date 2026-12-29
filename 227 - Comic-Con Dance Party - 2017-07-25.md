@@ -1178,7 +1178,7 @@ Thoroughly enjoyed.
 Yeah, and the first one it's anchored by Andy Serkis's performance as Caesar. As Caesar becomes self aware, the second film much more about the apes. I think the apes are like 65% of the screen time, and you don't care. And the performances again, Judy Greer, Andy Serkis, a host of really great actors only playing apes, not appearing as themselves in the movie at all. This movie, it's official. I we have left the uncanny valley,
 
 [00:33:05] Norm:  
-At least for these animals. There are scenes, and without going into the plotty, there are scenes and close-ups of the faces of Andy Serkis and Maurice, the orangutan, and the emotion that you get out of them. Just camera held onto a face for 10 seconds. It's unbelievable.
+At least for these animals. There are scenes, and without going into the plotty, there are scenes and close-ups of the faces of Andy Serkis and Maurice, the orangutan, and the emotion that you get out of them. Just a camera held onto a face for 10 seconds. It's unbelievable.
 
 [00:33:23] Adam:  
 Totally. You see the little hair and the sweat and the bokeh. And there's nothing wrong with these shots. There's nothing I can spot that's not this is a real entity being in front of me. Steve Zahn has an incredible turn in the Planet of the Apes movie as one of the apes, and it's an amazing performance. It really is incredible, and I met one of the other actors who played Winter, the white ape.

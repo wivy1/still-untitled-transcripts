@@ -710,7 +710,7 @@ Oh,
 Which is so watchable and so incredible - an incredible deep dive. The interview it is really anchored by this incredible interview with Dylan himself, who is so forthcoming. I could only imagine it's just him and Marty in the room alone together because it feels that intimate the way he's talking. But then supported by everyone who was around at the time, and just really a remarkable view on an important time in history from a really important artist who is still really pretty incredibly articulate about exactly how important they were. Like Dylan really got it back then. Why? What he was doing was important, and still is right there. Really a lovely mind.
 
 [00:31:06] Norm:  
-Is Martin Scorsese? He put himself in the documentaries.
+Is Martin Scorsese... he put himself in the documentary?
 
 [00:31:08] Adam:  
 He doesn't.

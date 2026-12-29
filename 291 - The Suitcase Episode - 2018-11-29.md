@@ -967,8 +967,8 @@ Tendon and ligament popping sounds,
 [00:28:19] Adam:  
 Microphones, and my wife ran into the bathroom and turned on the shower so that she couldn't hear it. And meanwhile, I'm in the other room going, "Oh no way!"
 
-[00:28:27] Will:  
-Is this when you turned around and watched again immediately following, or yeah?
+[00:28:31] Will:  
+Is this one you turned around and watched again immediately following, or yeah?
 
 [00:28:35] Adam:  
 No, I was just, I was really impressed. Number one. The way they shoot it is excellent, and it is all sound design. There's no blood at all in this scene.

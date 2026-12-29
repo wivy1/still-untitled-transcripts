@@ -176,7 +176,7 @@ Questions from the viewers.
 From the listeners. From the viewers.
 
 [00:03:44] Will:  
-I'm just going to jump right into it. The first one is Ben wants to know. My question is, where do you draw the line on outsourcing projects? Specifically, how do you make a distinction between skills that you want to learn and skills that are better left to other professionals?
+I'm just going to jump right into it. The first one is - Ben wants to know, "My question is, where do you draw the line on outsourcing projects? Specifically, how do you make a distinction between skills that you want to learn and skills that are better left to other professionals?"
 
 [00:03:59] Adam:  
 Ah.

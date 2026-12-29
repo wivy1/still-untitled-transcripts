@@ -764,7 +764,7 @@ Exactly. It's going to be huge, and actually, I saw Pacific Rim too, and much of
 That's cool.
 
 [00:19:18] Norm:  
-I can joke and say yes, this represents the Chinese money interests, and but I would, I love the fact that they're making films not necessarily for the tastes of the American audience, because then we're talking about films that are essentially we would think about film.
+I can joke and say yes, this represents the Chinese money interests, and but I would, I love the fact that they're making films not necessarily for the tastes of the American audience, because then we're talking about films that are essentially what we would think about film.
 
 [00:19:31] Adam:  
 There's cultural expansion in it.
