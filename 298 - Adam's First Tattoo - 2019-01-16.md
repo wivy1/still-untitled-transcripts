@@ -398,7 +398,7 @@ Well, it's a modernizing of the story without being aggressive about it, because
 Yeah,
 
 [00:13:06] Norm:  
-And I think that's been one of the strong points about Spider-Man as a character. It's a relatability. When Peter Parker, when when you know when Peter Parker was being written decades ago, it was because the kids reading it could relate to it.
+And I think that's been one of the strong points about Spider-Man as a character. It's a relatability. When Peter Parker was being written decades ago, it was because the kids reading it could relate to it.
 
 [00:13:20] Adam:  
 Right.

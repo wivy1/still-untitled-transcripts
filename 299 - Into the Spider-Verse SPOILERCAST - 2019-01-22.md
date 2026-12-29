@@ -938,12 +938,12 @@ All right,
 Pepper it in.
 
 [00:20:46] Adam:  
-I was amazed. So we were talking. We talked about this last week on the podcast when you weren't here. I my son showed me Hasan Minhaj's talk show,
+I was amazed. So we were talking. We talked about this last week on the podcast when you weren't here. My son showed me Hasan Minhaj's talk show, which...
 
-[00:20:46] Norm:  
+[00:20:56] Norm:  
 Patriot Act.
 
-[00:20:46] Adam:  
+[00:20:57] Adam:  
 What's that?
 
 [00:20:57] Norm:  

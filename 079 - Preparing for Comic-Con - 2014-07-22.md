@@ -809,7 +809,7 @@ Happy birthday!
 Thanks for the visual, Jamie.
 
 [00:21:49] Adam:  
-Somewhere, John Cleese went. Oh, should have been mine.
+Somewhere, John Cleese went, "Oh, should have been mine."
 
 [00:21:55] Norm:  
 Oh, okay.
@@ -1433,13 +1433,13 @@ Take multiple pairs of shoes and wear different pairs of shoes every day. And I 
 Why is that?
 
 [00:32:55] Will:  
-If you wear the same pair of shoes two days in a row, then and you're walking 20,000 steps, you're going to hurt yourself. Yeah.
+If you wear the same pair of shoes two days in a row, and you're walking 20,000 steps, you're going to hurt yourself. Yeah.
 
 [00:33:00] Adam:  
 Yeah, and pace yourself. I mean, really, you kind of try and pace yourself. So you get back to the hotel room around four or five to chill for an hour before the afternoon festivities.
 
 [00:33:10] Will:  
-Don’t don't try to do everything.
+Don't try to do everything.
 
 [00:33:12] Adam:  
 Don't try and do everything, but go ahead and approach people who are wearing awesome costumes. They're wearing them for you.
