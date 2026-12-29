@@ -236,7 +236,7 @@ Yeah, I guess. So I've seen her do it to waitresses on their way past the table.
 Yeah, so yeah, and Derek, I don't know Derek at all, but I assume he's a similar kind of force.
 
 [00:05:31] Adam:  
-Given Derek is in and of himself. Well, yeah, within within five minutes, she had him telling his childhood upbringing story, and that lasted about 45 minutes, and it's a riveting and amazing story.
+Given Derek is in and of himself. Well, yeah, within five minutes, she had him telling his childhood upbringing story, and that lasted about 45 minutes, and it's a riveting and amazing story.
 
 [00:05:41] Will:  
 That's awesome.
@@ -953,7 +953,7 @@ Fleabag.
 That sounds great.
 
 [00:23:58] Adam:  
-Fleabag, it's already completed its second season. It's a BBC BBC show showrun starring and written by Phoebe Waller Bridge.
+Fleabag, it's already completed its second season. It's a BBC show showrun starring and written by Phoebe Waller Bridge.
 
 [00:24:09] Norm:  
 Oh,

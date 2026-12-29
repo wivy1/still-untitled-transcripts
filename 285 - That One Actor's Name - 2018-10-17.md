@@ -203,7 +203,7 @@ Well, he
 Twisting a kitten’s neck.
 
 [00:04:36] Norm:  
-Which you have in the first one because it's Corey Stoll playing just the mirror image. You know, the very classic the origin story. Well, the villain is just the mirror of the hero. Ant Man or Iron Man was the same. Iron Monger was just a mirror of Iron Iron Man, and God, Yellow Jacket was the villain's name in the first Ant Man. Yeah, I see. No one remembers because that's a very forgettable part of that movie.
+Which you have in the first one because it's Corey Stoll playing just the mirror image. You know, the very classic the origin story. Well, the villain is just the mirror of the hero. Ant Man or Iron Man was the same. Iron Monger was just a mirror of Iron Man, and God, Yellow Jacket was the villain's name in the first Ant Man. Yeah, I see. No one remembers because that's a very forgettable part of that movie.
 
 [00:04:58] Will:  
 Well, I mean, it sets up the whole thing because it's then, I mean, you need that for Michael Douglas and Paul Rudd to have a common enemy.
@@ -1235,7 +1235,7 @@ This is far out.
 Yeah, and it that felt again every one of the emotional beats in the film felt so infused and had such roots through the plot and through the movie and through its characters.
 
 [00:29:31] Will:  
-Well, so I was like, one of the things that struck me not not to skip around, but I mean that moment, the moment after they land on the moon, they're the first two men on the moon. They've survived this incredible journey. They're at the head of 100,000 people, and they kind of look at each other, smile, and shake hands, and then go go back to work.
+Well, so I was like, one of the things that struck me not not to skip around, but I mean that moment, the moment after they land on the moon, they're the first two men on the moon. They've survived this incredible journey. They're at the head of 100,000 people, and they kind of look at each other, smile, and shake hands, and then go back to work.
 
 [00:29:46] Adam:  
 And the way in which again Chazelle makes you realize that these we were recently working on some pieces of Mercury hardware here in the shop, and one of the things that's shocking when you lay that out, and you guys both had this experience, is oh my god, this thing was a tin can. Oh

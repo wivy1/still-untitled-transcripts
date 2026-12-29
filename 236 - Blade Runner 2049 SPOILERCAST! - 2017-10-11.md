@@ -512,7 +512,7 @@ Yes. In fact, I had an incredible meal with a bunch of friends of mine at Mario 
 Ooh.
 
 [00:14:29] Adam:  
-Batali is Batali. His restaurants, every one that I've eaten in, I think I've eaten in five of them now, are mind blowing, incredible, all different, beautiful, incredible service. So it was a absolutely memorable, incredible meal, and the staff at Esca was just. Stunning.
+Batali is Batali. His restaurants, every one that I've eaten in, I think I've eaten in five of them now, are mind blowing, incredible, all different, beautiful, incredible service. So it was a absolutely memorable, incredible meal, and the staff at Esca was just stunning.
 
 [00:14:50] Will:  
 Excellent, excellent.

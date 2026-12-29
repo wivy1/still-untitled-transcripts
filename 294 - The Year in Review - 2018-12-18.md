@@ -299,7 +299,7 @@ And that's what's great too is because there are so many angles to it. It would 
 That's where you find a high voltage slip ring.
 
 [00:15:40] Adam:  
-Yeah, yeah, you have to make your own. I keep these these Rockler makes some beautiful heavy duty bearings every every size from like six inches up to 24 inches. One of them's in the neck of my R2D2, but they're very very rigid. And as long as you engineer them correctly, they can be a really really robust Lazy Susan with a big fat hole in the middle, so this thing doesn't rock or rattle or anything. Yeah, no, it's always an ongoing process to figure out how to. Once it's done, you want to see it, and I was surprised how much how disappointing it was for us when it was first completed on the table that it was hard to turn it around,
+Yeah, yeah, you have to make your own. I keep these these Rockler makes some beautiful heavy duty bearings every size from like six inches up to 24 inches. One of them's in the neck of my R2D2, but they're very very rigid. And as long as you engineer them correctly, they can be a really really robust Lazy Susan with a big fat hole in the middle, so this thing doesn't rock or rattle or anything. Yeah, no, it's always an ongoing process to figure out how to. Once it's done, you want to see it, and I was surprised how much how disappointing it was for us when it was first completed on the table that it was hard to turn it around,
 
 [00:16:22] Kayte:  
 Right?

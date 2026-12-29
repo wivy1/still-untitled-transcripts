@@ -299,7 +299,7 @@ Right. Yeah,
 Not the Bourne thing.
 
 [00:08:08] Norm:  
-Jack Jack Ryan.
+Jack Ryan.
 
 [00:08:09] Jeremy:  
 Sorry, Jack Ryan thing.

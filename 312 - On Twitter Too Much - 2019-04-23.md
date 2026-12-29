@@ -290,7 +290,7 @@ Get it out of the way. Because he has
 No interest in it.
 
 [00:09:43] Michael Green:  
-I'll even say one of the many lovely things about Ridley is like when you sit and you meet with him in his beautiful offices and the coffee comes, he'll pour you a cup of coffee. He's like, I want a cup. He will pour it for you. And I think it's nothing he does on purpose, but the effect of it is like I am going to now. Can we be done? Like get it over with. It's like we're now going to have a conversation where I need someone to write for me. Are you someone who who I can talk with? And hey, we got on very well and hashed out a story for Blade Runner.
+I'll even say one of the many lovely things about Ridley is like when you sit and you meet with him in his beautiful offices and the coffee comes, he'll pour you a cup of coffee. He's like, I want a cup. He will pour it for you. And I think it's nothing he does on purpose, but the effect of it is like I am going to now. Can we be done? Like get it over with. It's like we're now going to have a conversation where I need someone to write for me. Are you someone who I can talk with? And hey, we got on very well and hashed out a story for Blade Runner.
 
 [00:10:11] Adam:  
 I have a question. I'm curious if in the process of working with Ridley on the script for 2049, if there were aspects of Blade Runner, the original, that became illuminated for you in ways you didn't expect.
@@ -302,7 +302,7 @@ Illuminated ruined all those things. Well, one thing you get to ask a lot about 
 Sure.
 
 [00:10:40] Michael Green:  
-So because I'm one of the people in very strange position where I've heard the same story from Harrison Ford's perspective too, and they don't line up. But I it's just one of those truth is subjectivity. Like they're all true. Every every story is true from one angle or another. But yeah, what you realize, like you really start getting back to that sophomore seminar stuff about authorial intent and doesn't mean anything because there are things he Ridley believes about that movie to be true or not true that you cannot convince him otherwise, but you can't say for certain,
+So because I'm one of the people in very strange position where I've heard the same story from Harrison Ford's perspective too, and they don't line up. But I it's just one of those truth is subjectivity. Like they're all true. Every story is true from one angle or another. But yeah, what you realize, like you really start getting back to that sophomore seminar stuff about authorial intent and doesn't mean anything because there are things he Ridley believes about that movie to be true or not true that you cannot convince him otherwise, but you can't say for certain,
 
 [00:11:13] Adam:  
 Right?
@@ -599,7 +599,7 @@ Like you used to have to think like, How do we smash it into that box? You know,
 Right.
 
 [00:25:36] Michael Green:  
-And so you had to. You know, machine it down into into fitting those things, and now it's kind of like you know - is this a joke? Is it a Saturday Night Live sketch? Is it an epic poem? Is it a web series? Well, I’m fine. Is it a movie? Is it a mini? Is it who knows what it is?
+And so you had to. You know, machine it down into fitting those things, and now it's kind of like you know - is this a joke? Is it a Saturday Night Live sketch? Is it an epic poem? Is it a web series? Well, I’m fine. Is it a movie? Is it a mini? Is it who knows what it is?
 
 [00:25:50] Adam:  
 I find myself wondering if you might write a scene and then go, "Oh, I wrote a scene for the feature version, but I - have more time."

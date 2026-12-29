@@ -1070,7 +1070,7 @@ This is a big shout out to the Bissell Spot Remover Little Vacuum Cleaner Man.
 No, no, unsubscribe.
 
 [00:26:39] Norm:  
-Wow! Did you have to put on some some black light?
+Wow! Did you have to put on some black light?
 
 [00:26:43] Adam:  
 No, no, it wasn't that bad. But driving back from the airport, so I like did I did a double duty. I put the dogs in the car so I could take them to the dog park on my way back from the airport, and like I drop him off, give him a big hug. He's a big, strapping young lad. He's like two inches taller than me, and give him this big hug and put him on the plane. And I'm driving back, and like Guardians is on, and I'm. How can I try to explain? Yeah, totally. I might have gotten a little weepy.
@@ -1121,7 +1121,7 @@ It’s password,
 Right? Yeah,
 
 [00:28:24] Will:  
-Yeah. But like Favreau Favreau is it's amazing because it's all of this is this thing that Favreau started 12 years ago. Yeah, like all of this spun out of one movie basically.
+Yeah. But like Favreau is it's amazing because it's all of this is this thing that Favreau started 12 years ago. Yeah, like all of this spun out of one movie basically.
 
 [00:28:38] Adam:  
 Right. Let's see how this goes.
@@ -1379,7 +1379,7 @@ You should send them in if you're working on that.
 Yeah, absolutely. If you do. If you are working on your own hatch, whatever scale, send us some pictures.
 
 [00:35:23] Will:  
-So more more live builds in the future, though.
+So more live builds in the future, though.
 
 [00:35:25] Adam:  
 Oh God, yeah. No, this is a whole new kind of theater. It turns out that I have this one piece of institutional knowledge above most others I got from MythBusters is the ability to design a project that I can really probably get done in front of a crowd by the end of that day.

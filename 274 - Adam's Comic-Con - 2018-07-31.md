@@ -848,7 +848,7 @@ I cannot wait to make that kit.
 A resin kit is just like molds and some resin, and you pour it in, then do the painting and all that.
 
 [00:22:30] Norm:  
-So not making you know metal injection molded tooling. These are going to be limited, limited as many as the molds will will run. Wow! Made to put together with decals, you paint it yourself, and they want an army of these out there so people can share in the model making.
+So not making you know metal injection molded tooling. These are going to be limited, limited as many as the molds will run. Wow! Made to put together with decals, you paint it yourself, and they want an army of these out there so people can share in the model making.
 
 [00:22:46] Will:  
 Oh, that's so cool!

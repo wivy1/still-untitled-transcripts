@@ -383,7 +383,7 @@ It's too bad you won't live.
 And a lot of the people who don't go home, they just get together and it becomes a potluck.
 
 [00:07:05] Will:  
-Well, I mean, that's the thing we've always done. Like we did that the first year we were here. A friend of a woman I worked with said, " Hey, what are you guys doing for Thanksgiving?" We're like, " I don't know." She said, " Come over to our house," and that was the beginning of like what is now a 15 year tradition.
+Well, I mean, that's the thing we've always done. Like we did that the first year we were here. A friend of a woman I worked with said, "Hey, what are you guys doing for Thanksgiving?" We're like, "I don't know." She said, "Come over to our house," and that was the beginning of like what is now a 15 year tradition.
 
 [00:07:19] Adam:  
 It's so nice. It is so nice because, look, the older you get, although you, even though you love your family, going home is not a vacation. Spending a lot of time with your extended family is not a vacation. It's there's all sorts of stuff that goes on, and as a therapist, one of my old therapists told me, they don't push your buttons; they installed them.
@@ -674,7 +674,7 @@ No, no, no. But candle salad. So yeah, that's called candle salad.
 Sir, I think you are joshing us.
 
 [00:15:33] Adam:  
-No, no, it is a real thing. Please comment on this. Ellen DeGeneres did this great bit on it that showed up on Reddit a couple weeks ago, where she goes, " This is candle salad." She goes, " I tried it once. It's not my thing."
+No, no, it is a real thing. Please comment on this. Ellen DeGeneres did this great bit on it that showed up on Reddit a couple weeks ago, where she goes, "This is candle salad." She goes, "I tried it once. It's not my thing."
 
 [00:15:48] Norm:  
 What type of ice cream? What flavor?

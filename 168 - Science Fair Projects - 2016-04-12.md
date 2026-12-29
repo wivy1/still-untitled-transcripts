@@ -581,7 +581,7 @@ Yeah. So I heard something recently that I appreciated. We've talked before abou
 And it was probably incredibly expensive, right?
 
 [00:16:37] Adam:  
-Oh yeah, yeah, and on multiple levels, right? There was a system in place before I bought the house, and I've added to it. And it's one of these things of like you know the Chamberlain that that that opens a garage door can work 99 times out of 100, but that still means once a month you can't get into your goddamn house.
+Oh yeah, yeah, and on multiple levels, right? There was a system in place before I bought the house, and I've added to it. And it's one of these things of like you know the Chamberlain that opens a garage door can work 99 times out of 100, but that still means once a month you can't get into your goddamn house.
 
 [00:16:37] Will:  
 Yeah,

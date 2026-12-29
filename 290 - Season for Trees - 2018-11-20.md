@@ -512,7 +512,7 @@ I worked really hard on set to not say kids as much as possible, just to say Myt
 Right, but it's funny to step back and be like. Oh right, they're 14. Yes, I can't even believe. Like, I'm not sure what I was doing at 14, but it definitely wasn't as advanced as what they’re doing.
 
 [00:15:31] Adam:  
-No, not at all. So that's been really fun. The show involves a lot of collaboration between me and some wonderful folks, and we're just reaching out on those collaborations, and we're receiving pretty much unalloyed cooperation and excitement from people I want to play with. So that's really exciting. More more details about this show will be coming very soon, but for right now, we've just started rolling up our sleeves.
+No, not at all. So that's been really fun. The show involves a lot of collaboration between me and some wonderful folks, and we're just reaching out on those collaborations, and we're receiving pretty much unalloyed cooperation and excitement from people I want to play with. So that's really exciting. More details about this show will be coming very soon, but for right now, we've just started rolling up our sleeves.
 
 [00:15:56] Will:  
 You guys last week recorded podcast with Norm, so you talked about the new addition to the Tested family.

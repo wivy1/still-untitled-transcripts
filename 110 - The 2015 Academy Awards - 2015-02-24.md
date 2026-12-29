@@ -278,7 +278,7 @@ I wanted to know.
 Billy Crystal has done very similar things. Where and it's tradition almost that the host, the presenter, which is a thankless job, integrates themselves into the celebration of film, whether it's the films are actually nominated or just films that came out in the past year. Whoopi Goldberg, Billy Crystal, all did these things, and the seamless transition between the live choreographed dancing on stage. There was movie magic happening.
 
 [00:07:49] Adam:  
-Yeah, in our house, we kind of went, " Ooh, wow!"
+Yeah, in our house, we kind of went, "Ooh, wow!"
 
 [00:07:53] Will:  
 The spotlight thing, the shadow.

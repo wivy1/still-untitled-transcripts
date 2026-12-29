@@ -233,7 +233,7 @@ So it's Superman standing there getting healed by the sun, but you haven't been 
 The melee, yeah.
 
 [00:07:12] Adam:  
-You are. It's like Taika Taika showing this is how you do it. This is what it's.
+You are. It's like Taika showing this is how you do it. This is what it's.
 
 [00:07:17] Norm:  
 I also love that someone like Taika Waititi didn't need to immediately jump into the next Thor. Like he's directing Akira as his next movie, and what a wonderful decision to do that and not be locked into. Even though, of course, having huge ownership into the Thor that we now know in this version of Thor,

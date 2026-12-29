@@ -32,7 +32,7 @@ Oh my god!
 How do you take good care of your voice? Do you just prioritize what conversations you have?
 
 [00:01:02] Adam:  
-I try and just stay. Mindful of the fact that I'm yelling during all the evening parties because it's so loud. You're meeting people. You're really excited. You're having vigorous conversations, and it's really loud. So last night, how I maintained my voice was, I went home at 11:30.
+I try and just stay mindful of the fact that I'm yelling during all the evening parties because it's so loud. You're meeting people. You're really excited. You're having vigorous conversations, and it's really loud. So last night, how I maintained my voice was, I went home at 11:30.
 
 [00:01:18] Norm:  
 Okay, right. It wasn't any elixir or nothing.

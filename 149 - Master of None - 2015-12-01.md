@@ -644,7 +644,7 @@ It's spotty.
 Spotty.
 
 [00:18:20] Adam:  
-But I really like. I really dig that that second episode, which involves dinner with the parents. I found incredibly moving.
+But I really like. I really dig that second episode, which involves dinner with the parents. I found incredibly moving.
 
 [00:18:28] Will:  
 That was the one that was like, I'll watch the rest of this because

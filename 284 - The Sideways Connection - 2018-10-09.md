@@ -674,7 +674,7 @@ All right.
 Anything special on the site coming up? I mean, we've got a lot of New York Comic Con stuff.
 
 [00:33:15] Norm:  
-A ton of New York Comic Con stuff I'll be rolling out and look forward on Thursday for the incognito video. Oh, one last thing. I wish I brought this up before the voting, clearly more important. But our friends over at Weta Workshop, Jason or Johnny Johnny Fraser Allen,
+A ton of New York Comic Con stuff I'll be rolling out and look forward on Thursday for the incognito video. Oh, one last thing. I wish I brought this up before the voting, clearly more important. But our friends over at Weta Workshop, Jason or Johnny Fraser Allen,
 
 [00:33:28] Adam:  
 Yeah.

@@ -743,7 +743,7 @@ I guess when I say diverse, yes, yeah. Well, and we all know that reality has a 
 The internet is, yeah, definitely has a liberal bias.
 
 [00:19:19] Adam:  
-But I, I guess I think of you know I know that there are some really vicious trolls out there on Reddit.
+But I guess I think of you know I know that there are some really vicious trolls out there on Reddit.
 
 [00:19:24] Will:  
 Yeah.

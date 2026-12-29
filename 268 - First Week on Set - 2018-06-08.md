@@ -341,7 +341,7 @@ No, not the old routine. There's a lot about that that's familiar but it's a tot
 Do you sit down with the kids for that stuff too?
 
 [00:09:48] Adam:  
-We talk openly to them about about the pieces to camera and about getting a natural conversation. That's tricky to do for anybody.
+We talk openly to them about the pieces to camera and about getting a natural conversation. That's tricky to do for anybody.
 
 [00:09:56] Will:  
 Yeah,
@@ -353,7 +353,7 @@ They're amazing. Like they're amazing communicators.
 When Norm and I started tested, you can go back and watch the old videos. Like the first three months, we were making videos every day, and they were all bad for like three or four months. Like it took us three or four months before we got to the point that we could have a conversation that felt normal on camera. That that you know seems sincere and like it's a hard thing to do, and the fact that the kids are picking it up fast is really exciting.
 
 [00:10:23] Adam:  
-Well, and you know they trust us, and that's really the most important part is to build that that environment. One one kid was doing a piece to camera yesterday or a couple days ago, and at the end the language was perfect, but he had to think through the language, so there were pauses between the beats. And at the end, I said that was absolutely great. He said, " Really?" I said, " Did you think the pauses were too long?" He said, " Yeah, I did." I said, " Okay, number one, the pauses feel long to you. They didn't sound long, but even more than that, we're not just going to be cutting the whole piece that you're saying into the show. There'll be overlay. You're talking about the build. We'll be cutting to that build while you're talking. We'll be pulling those pauses out if they do feel strange. So we're going to make this work to make you seem even better.
+Well, and you know they trust us, and that's really the most important part is to build that that environment. One kid was doing a piece to camera yesterday or a couple days ago, and at the end the language was perfect, but he had to think through the language, so there were pauses between the beats. And at the end, I said that was absolutely great. He said, " Really?" I said, " Did you think the pauses were too long?" He said, " Yeah, I did." I said, " Okay, number one, the pauses feel long to you. They didn't sound long, but even more than that, we're not just going to be cutting the whole piece that you're saying into the show. There'll be overlay. You're talking about the build. We'll be cutting to that build while you're talking. We'll be pulling those pauses out if they do feel strange. So we're going to make this work to make you seem even better.
 
 [00:11:11] Kayte:  
 Yeah,
@@ -632,7 +632,7 @@ Why are you here? I don't know why everyone's responding so poorly.
 I'm Adam Savage. Who the hell are you?
 
 [00:18:33] Adam:  
-I'm only ever going to say that in a stress dream, where where I feel awful as it's coming out of my mouth.
+I'm only ever going to say that in a stress dream, where I feel awful as it's coming out of my mouth.
 
 [00:18:40] Will:  
 The list of things that I cannot imagine you saying. I'm Adam Savage. Who the hell are you? Pretty pretty high up.

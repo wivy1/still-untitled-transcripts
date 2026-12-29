@@ -374,7 +374,7 @@ Well, I was—so those are two separate operations.
 Okay.
 
 [00:11:53] Adam:  
-So you know a dog might run through frame. Behind Fred, well, that dog needs to be mixed to be the correct color to be one shade behind Fred. So you mix the dog color, and all the animators get that color so they can paint.
+So you know a dog might run through frame behind Fred. Well, that dog needs to be mixed to be the correct color to be one shade behind Fred. So you mix the dog color, and all the animators get that color so they can paint.
 
 [00:12:07] Norm:  
 And That's the dog color for the fifth
@@ -623,7 +623,7 @@ And there's also a wonderful time when you're in your early 20s, you don't have 
 I did. I would stay late all the time.
 
 [00:20:06] Norm:  
-Is there a difference because when you work for Jamie and You know the mindset you ended up being there five years, so he invested in you. That paid back because you were there and worked on many projects.
+Is there a difference because when you work for Jamie and you know the mindset you ended up being there five years, so he invested in you. That paid back because you were there and worked on many projects.
 
 [00:20:06] Adam:  
 Oh yeah,
@@ -989,7 +989,7 @@ But one of the particular things I like is crazy bosses who you realize later we
 Oh, that's all. That's a good - That's a - It sounds like a TV cliche, but it's actually a good thing.
 
 [00:31:19] Adam:  
-It's really true. You work. You'll work for some absolute nut jobs, but later on, you'll be like, " Wow, that was great."
+It's really true. You work. You'll work for some absolute nut jobs, but later on, you'll be like, "Wow, that was great."
 
 [00:31:26] Will:  
 Yeah, good

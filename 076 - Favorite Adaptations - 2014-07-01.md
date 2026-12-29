@@ -746,7 +746,7 @@ Right, he starts to characterize multiple personality types who are showing up t
 Yeah.
 
 [00:23:48] Adam:  
-Yeah, I said, " Robin, I have to go back to work now."
+Yeah, I said, "Robin, I have to go back to work now."
 
 [00:23:57] Will:  
 And then you have a sad, hairy man.

@@ -698,7 +698,7 @@ Well, so it's funny because that that that series has now become two trilogies, 
 That's my favorite.
 
 [00:24:22] Will:  
-Chris McQuarrie ones are great, but the fourth one is is magic for me in a way that the previous ones hadn't been.
+Chris McQuarrie ones are great, but the fourth one is magic for me in a way that the previous ones hadn't been.
 
 [00:24:27] Adam:  
 Interesting. The last two have been my two favorite, and the last one was absolutely my favorite.

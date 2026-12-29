@@ -1556,7 +1556,7 @@ Oh, good.
 Yeah.
 
 [00:43:06] Adam:  
-Can we get on that set? Let's. Hey, hey, the boys producers tested. Would love to come and embed on your set and cover the amazing storytelling happening with all the artisans on that show. Karl Urban will vouch for me. Yes,
+Can we get on that set? Let's. Hey, hey, The Boys producers, Tested would love to come and embed on your set and cover the amazing storytelling happening with all the artisans on that show. Karl Urban will vouch for me. Yes,
 
 [00:43:22] Will:  
 He's good.

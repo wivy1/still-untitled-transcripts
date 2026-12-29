@@ -152,7 +152,7 @@ We love them too.
 And but you also have stuff that's lower cost. You have stuff that so it's the line is accessible.
 
 [00:05:47] Tom Spina:  
-Exactly. And what we're trying to do now, actually we launched loud, so we launched with a Han Carbonite desk and the Millennium Falcon asteroid table and all this big crazy over the top. You know what we call our custom studio stuff. That's the premium stuff. But yeah, there's a lot of stuff we have in the works that's a little more down earth. And there's plenty of stuff in the art section like those Mandalorian skulls and all this cool stuff.
+Exactly. And what we're trying to do now, actually we launched loud, so we launched with a Han Carbonite desk and the Millennium Falcon asteroid table and all this big crazy over the top, you know, what we call our custom studio stuff. That's the premium stuff. But yeah, there's a lot of stuff we have in the works that's a little more down earth. And there's plenty of stuff in the art section like those Mandalorian skulls and all this cool stuff.
 
 [00:06:07] Adam:  
 Got to order one of those.

@@ -626,7 +626,7 @@ So we both, as passengers, were like
 Gnashing
 
 [00:16:45] Adam:  
-Our teeth and freaking out. There was a lot of that, and then the second hike we did was in Auckland. We took the ferry over to Waiheke Island, which is a beautiful, beautiful island about a 30-minute ferry ride and with a gorgeous hike. We set a bunch of gorgeous hikes. It's a really big island. We only got this one like four-mile loop done. But we were, how does this work? We were three quarters of the way done with the loop, and we were thinking, well, we can go to the town, which will be another hour and a half before we get back to the ferry, or we could just head back overland. And Lincoln head back overland, and it's one hour back to the ferry. And then Julia looks at her watch and she says, " When will the ferry get here?" And I said, " It leaves in exactly 31 minutes." And she's like, " I think we can make it." I'm like, " Back to the ferry, so we get back early." And she's like, " Come on, let's." And by the time we decided, it was 28 minutes.
+Our teeth and freaking out. There was a lot of that, and then the second hike we did was in Auckland. We took the ferry over to Waiheke Island, which is a beautiful, beautiful island about a 30-minute ferry ride and with a gorgeous hike. We set a bunch of gorgeous hikes. It's a really big island. We only got this one like four-mile loop done. But we were, how does this work? We were three quarters of the way done with the loop, and we were thinking, well, we can go to the town, which will be another hour and a half before we get back to the ferry, or we could just head back overland. And Lincoln head back overland, and it's one hour back to the ferry. And then Julia looks at her watch and she says, "When will the ferry get here?" And I said, "It leaves in exactly 31 minutes." And she's like, "I think we can make it." I'm like, "Back to the ferry, so we get back early." And she's like, "Come on, let's." And by the time we decided, it was 28 minutes.
 
 [00:17:44] Will:  
 So you made a one-hour walk in 28 minutes.
@@ -713,7 +713,7 @@ Jackets and they have their video games and stuff. And Greg is an amazing design
 Yes,
 
 [00:19:23] Adam:  
-I'm a big fan, and he's become a good friend over the years. And I wrote him and said, " I'm coming can Can I come see Weta?" And he said, " Absolutely or absolutely." That was a terrible.
+I'm a big fan, and he's become a good friend over the years. And I wrote him and said, "I'm coming can Can I come see Weta?" And he said, "Absolutely or absolutely." That was a terrible.
 
 [00:19:35] Will:  
 I’ve never been more jealous and ashamed simultaneously.

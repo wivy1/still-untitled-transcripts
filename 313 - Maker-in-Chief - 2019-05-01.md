@@ -188,7 +188,7 @@ Everyone needs to know how to make a good rillette.
 Exactly.
 
 [00:03:05] Norm:  
-When you look back, you think you'll think of 2019 as your book year.
+When you look back, you think you'll think of 2019 as your book year?
 
 [00:03:09] Adam:  
 I -
@@ -413,7 +413,7 @@ So those are the yeah. That's but
 So June
 
 [00:12:24] Adam:  
-So June June 12 for that May 7 for the release of Every Tool's a Hammer.
+So June 12 for that May 7 for the release of Every Tool's a Hammer.
 
 [00:12:28] Will:  
 You got a busy couple of months.
@@ -785,7 +785,7 @@ Which was such. I mean, I spent a lot of time in that building in the Eisenhower
 Yeah.
 
 [00:30:08] Adam:  
-Tom Tom Kalil. Yeah. Yeah. Yeah. Tom Kalil, who's
+Tom Kalil. Yeah. Yeah. Yeah. Tom Kalil, who's
 
 [00:30:11] Steph:  
 My boss,
@@ -845,13 +845,13 @@ Yeah, I mean, I think if you identify as a maker and you are actively part of th
 N O M C O N.
 
 [00:33:23] Steph:  
-Yep, N-O-M-C-O-N dot org. Yes, I can spell. And then the other thing that we're doing this year, which I'm really excited about, is... Actually, this started when we had a little gathering at. At Adams Cave last May, where we got to talk about
+Yep, N-O-M-C-O-N dot org. Yes, I can spell. And then the other thing that we're doing this year, which I'm really excited about, is... Actually, this started when we had a little gathering at Adam's Cave last May, where we got to talk about
 
 [00:33:41] Adam:  
 Maker Faire. Yeah,
 
 [00:33:42] Steph:  
-Yeah, it was. We started talking about what does it take to actually make the maker movement more inclusive and broaden access to maker education, particularly for students. And so, a number of organizations got together to create an initiative called the Make for All Initiative. And what we did was we launched a national call for commitments earlier this year to ask organizations whether you're a maker space or you're a community college or you're a company or a foundation. Tell us what is your goal in the next year? What's your goal in the next two years around broadening access to maker centered learning? How do you want to help your community broaden broaden access and enable more more of the youth in your community to have access to the makerspaces or just Just engage in making in some way. So we're actually going to announce those new initiatives at NOMCon. So also, that's another reason why you might want to come out to Chattanooga to hear about those initiatives.
+Yeah, it was. We started talking about what does it take to actually make the maker movement more inclusive and broaden access to maker education, particularly for students. And so, a number of organizations got together to create an initiative called the Make for All Initiative. And what we did was we launched a national call for commitments earlier this year to ask organizations whether you're a maker space or you're a community college or you're a company or a foundation. Tell us what is your goal in the next year? What's your goal in the next two years around broadening access to maker centered learning? How do you want to help your community broaden broaden access and enable more more of the youth in your community to have access to the makerspaces or just engage in making in some way. So we're actually going to announce those new initiatives at NOMCon. So also, that's another reason why you might want to come out to Chattanooga to hear about those initiatives.
 
 [00:34:46] Will:  
 And so, I mean, one of the other questions we get a lot is teachers, librarians, school administrators want to know what they can do if there are grants available, how they can like where they should start because it's kind of daunting, right? Like you think about a makerspace and you think, oh, it should have a lathe and a mill and a laser cutter and a Cricut and a sewing machine and all these other different things. And it's like you look you add it up and all of a sudden you spend $100,000. And there's other easier ways to get started, right?

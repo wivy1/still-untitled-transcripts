@@ -140,7 +140,7 @@ I'm ready to sing an ABBA cover song right away.
 Right. Well, he always is.
 
 [00:02:52] Adam:  
-That's you know I love the 10 minute nap and in fact I love. The coffee nap. Have you ever tried the coffee nap?
+That's you know I love the 10 minute nap and in fact I love the coffee nap. Have you ever tried the coffee nap?
 
 [00:02:58] Rebecca:  
 No.

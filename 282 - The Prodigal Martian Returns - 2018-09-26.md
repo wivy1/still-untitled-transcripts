@@ -119,7 +119,7 @@ Plus time.
 Yeah, you're
 
 [00:01:28] Norm:  
-Getting getting home at 2 a.m. was pretty not good.
+Getting home at 2 a.m. was pretty not good.
 
 [00:01:32] Adam:  
 But I tweeted the picture.
@@ -311,7 +311,7 @@ Yeah, yeah.
 What did I say?
 
 [00:05:40] Norm:  
-Comic Con. You're there for Maker Maker Faire.
+Comic Con. You're there for Maker Faire.
 
 [00:05:42] Adam:  
 Maker Faire, yeah.
@@ -467,7 +467,7 @@ Yeah, it's actually pretty cool and pretty amazing, the setup that that she has,
 We'll have a chance to go back to New York to check it out maybe in like a week and a half.
 
 [00:10:57] Will:  
-I was going to say one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and you know we
+I was going to say one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and you know we
 
 [00:11:15] Adam:  
 Yeah

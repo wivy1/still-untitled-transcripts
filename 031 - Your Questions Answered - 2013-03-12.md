@@ -776,7 +776,7 @@ And here is, and here this is, and once again, the caveat is that I'm giving adv
 Well, it's the thing you go to college, and you always want to go. You wish you could have gone later in life.
 
 [00:25:25] Adam:  
-Well I, yeah. To me, I, I just, I'm a little bit shamefaced at what an arrogant little sod I was back then.
+Well I, yeah. To me, I just, I'm a little bit shamefaced at what an arrogant little sod I was back then.
 
 [00:25:32] Will:  
 Well, we didn't know you back then.

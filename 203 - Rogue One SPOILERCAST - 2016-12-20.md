@@ -23,7 +23,7 @@ Good morning. We're back in the morning again.
 We're back in the morning. We're very close to the holidays.
 
 [00:00:56] Will:  
-It's freezing cold in here. By California standards,
+It's freezing cold in here by California standards,
 
 [00:00:58] Norm:  
 This is actually it may be our final new episode of this year.
@@ -203,7 +203,7 @@ For TV,
 Cable TV.
 
 [00:04:48] Adam:  
-And let me also say this: I have never been on a set, and I've been on a lot of sets. I've never been on a set of people. More unified in their love for what they were making. Everybody from the carpenters and the painters all the way up to the showrunners, all having the same amount of fun. Actors included. That's just the best.
+And let me also say this: I have never been on a set, and I've been on a lot of sets. I've never been on a set of people more unified in their love for what they were making. Everybody from the carpenters and the painters all the way up to the showrunners, all having the same amount of fun. Actors included. That's just the best.
 
 [00:05:08] Norm:  
 You're going to see a lot of that fun on Tested as well because we shot a bunch of pieces and they're going to be slowly rolling out over the next couple of weeks as we lead up to season two.

@@ -1211,7 +1211,7 @@ Every now and then,
 This is me and my buddy Rian watching this movie.
 
 [00:32:03] Adam:  
-Every now and then. You should lean into your binaural ear, and Rian will go. This guy was an asshole.
+Every now and then, you should lean into your binaural ear, and Rian will go. This guy was an asshole.
 
 [00:32:10] Will:  
 Well, yeah,

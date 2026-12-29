@@ -686,7 +686,7 @@ We were in the room together, Norm. That was very.
 We didn't talk about on this.
 
 [00:20:09] Will:  
-We were sitting together watching it, and it was on a little tiny phone. Don't be a killjoy. Joey called middle of the thing, and you were like, " No, I can't talk to Joey." Boom.
+We were sitting together watching it, and it was on a little tiny phone. Don't be a killjoy. Joey called middle of the thing, and you were like, "No, I can't talk to Joey." Boom.
 
 [00:20:18] Adam:  
 Yes, I did watch Batman vs Superman trailer. I'm very excited about Batman's armor.

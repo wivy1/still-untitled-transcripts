@@ -614,7 +614,7 @@ I had a great one from my grandfather. Same thing where he was like, " You do ar
 Like a 150 watt bulb in a metal box.
 
 [00:27:30] Kayte Sabicer:  
-Oh yeah, like any any piece of paper or whatever you put in there, like you had to make sure it wasn't going to like catch on fire. It would start to.
+Oh yeah, like any piece of paper or whatever you put in there, like you had to make sure it wasn't going to like catch on fire. It would start to.
 
 [00:27:36] Adam:  
 Well, it's an Easy-Bake Oven.

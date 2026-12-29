@@ -401,7 +401,7 @@ Well, I think this is
 To me, yeah, it's getting back into the shop and continuing to make, despite the fact that it doesn't feel like I know what I am doing.
 
 [00:15:04] Will:  
-I think that's a lot of the Yeah, yeah. like when I look when you look at novelists who are really successful. I mean, there, there’s two opposite ends of that spectrum. Like there are many things, right? There is people that sit on one end that that write when they feel like writing and they produce some unbelievable work and it's good, but it's a it's not at a workman like pace. On the other end, You have people like Scalzi who sits down and writes 3,000 or 4,000 words every day or something insane, and cranks out two awesome books a year on a bad year.
+I think that's a lot of the Yeah, yeah. like when I look when you look at novelists who are really successful. I mean, there, there’s two opposite ends of that spectrum. Like there are many things, right? There is people that sit on one end that write when they feel like writing and they produce some unbelievable work and it's good, but it's a it's not at a workman like pace. On the other end, You have people like Scalzi who sits down and writes 3,000 or 4,000 words every day or something insane, and cranks out two awesome books a year on a bad year.
 
 [00:15:04] Adam:  
 Yeah.
@@ -485,7 +485,7 @@ He didn't come across as like he. It was he. He really he put himself. He is fea
 He really does that.
 
 [00:18:36] Will:  
-But yeah, it's it was super good and highly recommend you check out Dan's and there were several other talks as well that that would be relevant to the conversation. So I guess that'll do it for us this week.
+But yeah, it's it was super good and highly recommend you check out Dan's and there were several other talks as well that would be relevant to the conversation. So I guess that'll do it for us this week.
 
 [00:18:47] Adam:  
 I think this.

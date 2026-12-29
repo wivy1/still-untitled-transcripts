@@ -386,7 +386,7 @@ They're cool,
 Right? And be efficient with the money
 
 [00:10:22] Will:  
-And where they can get the biggest impact. So, so did you get to spend time with Bill and Melinda?
+And where they can get the biggest impact. So did you get to spend time with Bill and Melinda?
 
 [00:10:27] Adam:  
 A little bit of time. They are obviously they are incredibly busy in a way that I don't think any of us will ever.

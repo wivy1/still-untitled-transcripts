@@ -500,7 +500,7 @@ It was it's just a really nice.
 Yeah,
 
 [00:14:47] Will:  
-I met some good folks from YouTube. Talked about how that weird. Place works. It was. It's a. It's a really. It's. It's just neat to meet a bunch of interesting people that are outside of your normal sphere.
+I met some good folks from YouTube. Talked about how that weird place works. It was. It's a. It's a really. It's. It's just neat to meet a bunch of interesting people that are outside of your normal sphere.
 
 [00:15:04] Adam:  
 Yeah, yeah.

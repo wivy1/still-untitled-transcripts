@@ -653,7 +653,7 @@ There's no such thing as clean coal, Norm.
 I know. I know the cleanest you could have it. The most sanctioned. coal.
 
 [00:21:15] Will:  
-There you go. The pieces of coal that they use are about this big. They're about about a half an inch square.
+There you go. The pieces of coal that they use are about this big. They're about a half an inch square.
 
 [00:21:20] Norm:  
 The engineers are scooping the coal into the burners and explaining how at that small scale they have to run. They have to tune their engine, make sure the cooling's there, the they self lubricate, and they run around the track. And because there's no engineer on the train. They have to make sure it all works because if you run a train, you got to change the power for elevation and braking.
@@ -956,7 +956,7 @@ Exactly how that's never been really recognized as a separate as a like for a lo
 Right. Right. Right.
 
 [00:28:04] Will:  
-And I mean, I think that's starting to change with what Andy Andy Serkis and Josh Brolin have done.
+And I mean, I think that's starting to change with what Andy Serkis and Josh Brolin have done.
 
 [00:28:18] Norm:  
 Terry Notary and yeah,

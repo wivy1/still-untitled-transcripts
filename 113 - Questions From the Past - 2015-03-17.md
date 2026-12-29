@@ -977,7 +977,7 @@ You get that feeling.
 You get that feeling, and that's so for me. The making and the completion - it's a very social act, and it's a - it's an act of commutation of story and interest and passion and origins about our fascinations. So I love it when someone comes to the shop and says, " Oh, I love that prop. That's one of my favorite things." And I'm able to because I've got two or three of them. Go here, take this one home, and they're like, " No way."
 
 [00:35:30] Will:  
-Well, for me, it's often like, " A, do I have time to actually?" Like, I don't have the big space to just leave stuff kind of partially done. So if I'm going to start something, I have let's say six weeks before,
+Well, for me, it's often like, "A, do I have time to actually?" Like, I don't have the big space to just leave stuff kind of partially done. So if I'm going to start something, I have let's say six weeks before,
 
 [00:35:44] Adam:  
 Right?

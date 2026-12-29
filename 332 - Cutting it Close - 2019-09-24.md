@@ -173,7 +173,7 @@ Yeah, he doesn't equivocate.
 He doesn't equivocate.
 
 [00:04:45] Adam:  
-He also, I'll tell you, having been interviewed by him a couple of times, and I've gotten to see. Look, I'm very aware that people like. Krasny sometimes don't have a high level of familiarity with the people that they're interviewing.
+He also, I'll tell you, having been interviewed by him a couple of times, and I've gotten to see. Look, I'm very aware that people like Krasny sometimes don't have a high level of familiarity with the people that they're interviewing.
 
 [00:04:58] Will:  
 How could they? Well, they interview so many people; it's not like they can. Exactly, they don't have a 20-person research staff.

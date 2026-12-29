@@ -191,7 +191,7 @@ Um.
 It might just be called Spacesuit.
 
 [00:04:58] Will:  
-I'll, I'll, well, I know we always say this, but I'll put it in the links at the bottom of the article.
+I'll, well, I know we always say this, but I'll put it in the links at the bottom of the article.
 
 [00:05:04] Adam:  
 Excellent.
@@ -356,7 +356,7 @@ Yes, crates.
 So a pair of wire strippers a pair of like adjustable wire strippers, which are now there. There are some that come with like little notches for every gauge of wire that there are. I have a couple of those. They're not that awesome.
 
 [00:08:56] Will:  
-It's much better. Like I, I, wire snips are one of those things that I spend a fair amount of money on. I just bought a new pair because I did something dumb and broke the tip off my old one last week.
+It's much better. Like I, wire snips are one of those things that I spend a fair amount of money on. I just bought a new pair because I did something dumb and broke the tip off my old one last week.
 
 [00:09:00] Adam:  
 Right.

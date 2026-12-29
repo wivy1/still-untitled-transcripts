@@ -1262,7 +1262,7 @@ Amazing.
 But imagine the herding of the Totoros right down the middle of the running of the Totoros.
 
 [00:38:01] Adam:  
-I can't wait to see your photos and the documentation from this. Also, at my panel, I'll be showing some some teaser footage from MythBusters Junior.
+I can't wait to see your photos and the documentation from this. Also, at my panel, I'll be showing some teaser footage from MythBusters Junior.
 
 [00:38:12] Norm:  
 Oh, yes!

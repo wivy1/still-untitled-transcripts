@@ -377,7 +377,7 @@ And yeah, so I guess I put it out to the audience. If you know, there was an in-
 Oh, interesting.
 
 [00:18:33] Will:  
-Yeah, because it's like a. I think he said I think it was a five or six frame lag. From when the tracking catches up, so they can't do like there. There has to be parallax on the background if they're going to do fast motion on front of the volume.
+Yeah, because it's like a. I think he said I think it was a five or six frame lag from when the tracking catches up, so they can't do like there. There has to be parallax on the background if they're going to do fast motion on front of the volume.
 
 [00:18:46] Adam:  
 Wow, wow,
@@ -527,7 +527,7 @@ And I mean, I have all those commands in my head from snap, circle, radius, etc.
 Yeah,
 
 [00:28:26] Norm:  
-That's the hardest part of a new digital tool is relearning and remapping the shortcuts, and it's oftentimes it's just like it's painful. It's painful mentally to get to the point. But once you like unlock the rumpelstiltskin of it, of like the three commands you need.
+That's the hardest part of a new digital tool is relearning and remapping the shortcuts, and it's oftentimes it's just like it's painful. It's painful mentally to get to the point. But once you like unlock the Rumpelstiltskin of it, of like the three commands you need.
 
 [00:28:44] Adam:  
 Can't Wolfram work on this? Can't I just say, hey, hey,

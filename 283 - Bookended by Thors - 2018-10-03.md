@@ -359,7 +359,7 @@ The other thing is that for all the parts that I did, and I did a huge amount of
 Well, I mean, because you because that that saves you the anxiety of oh, I have to get this exactly right on the first try.
 
 [00:08:26] Adam:  
-Exactly, exactly. And so I have a couple that are not necessarily as perfect as I personally needed them to be, but they're absolutely good enough for you know good enough for. The problem I end up having is is that it's not enough for me for the parts to be visually perfect. I want them to feel right to me, and so that means I usually, for my own personal costume, add this level of veracity and feel and weight to things that there's no difference visually between mine and the other one. It's just a difference between how it feels, how it how you know whether it's made of actual metal or resin.
+Exactly, exactly. And so I have a couple that are not necessarily as perfect as I personally needed them to be, but they're absolutely good enough for you know good enough for. The problem I end up having is that it's not enough for me for the parts to be visually perfect. I want them to feel right to me, and so that means I usually, for my own personal costume, add this level of veracity and feel and weight to things that there's no difference visually between mine and the other one. It's just a difference between how it feels, how it how you know whether it's made of actual metal or resin.
 
 [00:09:05] Will:  
 So, I mean, what's the most difficult part of a suit like the Martian suit? I like you look at and you first saw is the dome, but there's also all these unusual, novel textiles that are underneath that suit.

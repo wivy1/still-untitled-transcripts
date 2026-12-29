@@ -176,7 +176,7 @@ This is so awesome.
 Did you? So okay.
 
 [00:07:06] Adam:  
-So I did the piece, and it is effectively a piece about how juggling. I learned to juggle because someone gave me " Juggling for the Complete Klutz." This is the days...
+So I did the piece, and it is effectively a piece about how juggling. I learned to juggle because someone gave me "Juggling for the Complete Klutz." This is the days...
 
 [00:07:15] Will:  
 That's how I learned to juggle too.

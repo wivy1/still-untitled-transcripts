@@ -512,7 +512,7 @@ It was rent control. Right.
 Oh my gosh, it's so like, it's so. I love reading about ancient history because one of the things I feel like is if I was suddenly zapped to a Roman market 2,000 years ago, the thing that would surprise me the most is how unsurprising it would be. How much I would feel familiarly like I am in a city.
 
 [00:31:31] Sarah:  
-Yeah, I mean, yeah, walking around a site like Pompeii, it's just like walking around the old part of any any European city, and you sort of imagine the tavernas and the drunken, rowdy people. And
+Yeah, I mean, yeah, walking around a site like Pompeii, it's just like walking around the old part of any European city, and you sort of imagine the tavernas and the drunken, rowdy people. And
 
 [00:31:43] Adam:  
 There is a restaurant. There is a hotel. There is a dwelling.
@@ -575,7 +575,7 @@ I would do that.
 I will just say I liked it so much that we immediately came home and watched Guardians of the Galaxy to spend more time in that loving Marvel.
 
 [00:33:37] Will:  
-Well, it's funny because that to me it took me a while to get there, but when we left, I couldn't figure out where I slotted it, and it's very much in the Guardians of the Galaxy vein. Yes, right, like it's telling a mostly standalone story that's kind of tangentially tied in, if you care, to the larger MCU storyline. But it's just a really nice character story about about this person who has extraordinary things happen to her.
+Well, it's funny because that to me it took me a while to get there, but when we left, I couldn't figure out where I slotted it, and it's very much in the Guardians of the Galaxy vein. Yes, right, like it's telling a mostly standalone story that's kind of tangentially tied in, if you care, to the larger MCU storyline. But it's just a really nice character story about this person who has extraordinary things happen to her.
 
 [00:34:00] Adam:  
 Yeah, and it's

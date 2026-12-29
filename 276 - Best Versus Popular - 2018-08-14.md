@@ -1325,7 +1325,7 @@ I'm a cranky old man when I watch Deadpool. I don't get this humor. These kids.
 So maybe this is the Star Wars movie year. All right.
 
 [00:31:40] Will:  
-I real I still I really think Zootopia is the best film that Disney Disney Animation Studios put out.
+I real I still I really think Zootopia is the best film that Disney Animation Studios put out.
 
 [00:31:46] Adam:  
 I met the directors of that film at one of Giacchino's recording sessions.

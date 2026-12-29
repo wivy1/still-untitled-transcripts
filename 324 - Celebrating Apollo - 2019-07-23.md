@@ -239,7 +239,7 @@ I got. I wore Tom's regular Mars Yard shoes the whole week, and the two times pe
 One of the things from the build was I heard somebody on like in the crowd on mic going, "Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
 
 [00:08:23] Adam:  
-And this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
+And this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I helped host a NASA TV one hour program, which aired on the Science Channel as well about all aspects of the 50th anniversary.
 
 [00:08:50] Norm:  
 In which you wore a tux and the A7L, is that right?
@@ -368,7 +368,7 @@ When last night I've been following this Apollo 50th account, which on Twitter, 
 Hasn't it?
 
 [00:13:46] Will:  
-Like they've - they so basically what they've been doing is is posting mostly just transcripts of the communication back and forth between Capcom and the command module and the LM, yeah, and over the entire run of like in the weeks leading up, it was about training. Once the launch happened, it started being transcripts. And last night they got to the point where they you know shot theLEM back into the moon,
+Like they've - they so basically what they've been doing is posting mostly just transcripts of the communication back and forth between Capcom and the command module and the LM, yeah, and over the entire run of like in the weeks leading up, it was about training. Once the launch happened, it started being transcripts. And last night they got to the point where they you know shot theLEM back into the moon,
 
 [00:14:08] Adam:  
 Right.
@@ -431,7 +431,7 @@ You were busy on Friday. I got to watch a little bit of the live stream. Was it 
 Egress. It was. It was. Thursday.
 
 [00:17:07] Adam:  
-Was it Friday or Thursday? That was Thursday. We did Project Egress. We assembled with a good team of some tested favorites: Kayte Sabicer, Sophie Wong, Mel Mel Ho, Jen Schachter, and Andrew Barth. All of us on stage assembling the 45 pieces of the command module hatch, and it was exactly the calico exquisite corpse construction that we were hoping it would be.
+Was it Friday or Thursday? That was Thursday. We did Project Egress. We assembled with a good team of some tested favorites: Kayte Sabicer, Sophie Wong, Mel Ho, Jen Schachter, and Andrew Barth. All of us on stage assembling the 45 pieces of the command module hatch, and it was exactly the calico exquisite corpse construction that we were hoping it would be.
 
 [00:17:34] Will:  
 It was fascinating. Like I was sitting and watching.

@@ -1619,7 +1619,7 @@ With his broom.
 Presumably, yeah. Presumably, when Luke dies, a lot of the midi-chlorians are released, and they can go back out and get into other people. Then, so you know,
 
 [00:31:49] Norm:  
-I took it more to mean that there was an awakening, even before before Luke died, awareness and of the old ways.
+I took it more to mean that there was an awakening, even before Luke died, awareness and of the old ways.
 
 [00:31:57] Jeremy:  
 Yeah, some people suggest that JJ is a little more in touch with the magical, you know. The magic that is the force, less about the technicalities.

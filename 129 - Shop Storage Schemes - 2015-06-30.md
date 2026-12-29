@@ -173,7 +173,7 @@ Look, the moon blows up.
 Yeah, it opens with the moon blowing up. Like that's the first paragraph of the book.
 
 [00:05:13] Adam:  
-The first sentence: the moon blew up without warning. I believe is the first five words.
+The first sentence: "The moon blew up without warning," I believe, is the first five words.
 
 [00:05:18] Will:  
 And the thing about Neal Stephenson books that I've that I love, and this is the reason I love Anathem as well, is that he just leaves these super interesting concepts there, and he's okay just saying, look, we don't know why the moon blew up. That turns out to not be the important part of the moon blowing up.

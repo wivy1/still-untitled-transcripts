@@ -302,10 +302,10 @@ And this is not even something that appeared on camera.
 Yeah, no, that doesn't sound unreasonable. Given that props from Raiders command a really high price on the prop market, and something like that, if it had a unbroken provenance, then absolutely, it would be a amazing piece to have collected.
 
 [00:09:34] Will:  
-How? What? I mean, one of the things always amazes me about about Roadshow is that you all always have like the breadth of knowledge of the experts that you have evaluating pieces is just astounding. Like, do you bring different? I mean, since you can get anything anywhere, I guess you have to bring just a general group of folks everywhere you go, right?
+How? What? I mean, one of the things always amazes me about Roadshow is that you all always have like the breadth of knowledge of the experts that you have evaluating pieces is just astounding. Like, do you bring different? I mean, since you can get anything anywhere, I guess you have to bring just a general group of folks everywhere you go, right?
 
 [00:09:54] Sam Farrell:  
-Right. Murderers' row. That's a brilliant expression. We should keep that. We have a pool of about 150 current appraisers, and I won't say they're the only experts in the country. There are certainly other people, and they have to be involved in the market because we're Talking about price, so they aren't museum experts. They aren't academics, most of them. Although a lot of them are academically trained, the one thing that they seem to have in common a lot is that they're steeped in this what they deal with in their families. It just comes down generation to generation. Half the time, these are people with you know grandparents who are in the business and so on and so forth. But it's one of the most enjoyable parts of my job is when we sit down at the beginning of the year trying to you know we've asked everybody when can they come and we sit down at the beginning of the year and we have to figure out how do we get 70 appraisers in each location and cover
+Right. Murderers' row. That's a brilliant expression. We should keep that. We have a pool of about 150 current appraisers, and I won't say they're the only experts in the country. There are certainly other people, and they have to be involved in the market because we're talking about price, so they aren't museum experts. They aren't academics, most of them. Although a lot of them are academically trained, the one thing that they seem to have in common a lot is that they're steeped in this what they deal with in their families. It just comes down generation to generation. Half the time, these are people with you know grandparents who are in the business and so on and so forth. But it's one of the most enjoyable parts of my job is when we sit down at the beginning of the year trying to you know we've asked everybody when can they come and we sit down at the beginning of the year and we have to figure out how do we get 70 appraisers in each location and cover
 
 [00:10:45] Will:  
 70 70. Well, that explains a lot,
@@ -785,7 +785,7 @@ Wow,
 They're running out of old masters.
 
 [00:40:19] Adam:  
-Well, there's a museum in Texas devoted specifically to fakes of a couple of forgers. Yeah, and there's one whose goal was never to steal money; he would donate. The sketches he would do that looked like Chagall's and other other artists of the time.
+Well, there's a museum in Texas devoted specifically to fakes of a couple of forgers. Yeah, and there's one whose goal was never to steal money; he would donate. The sketches he would do that looked like Chagall's and other artists of the time.
 
 [00:40:35] Norm:  
 So the act is the art.

@@ -521,7 +521,7 @@ Yeah.
 I also didn’t want - look, I built this thing out in front of a crowd. Nobody likes to work while other people are watching you, and I'm hearing people comment on what I'm doing, and I'm trying to filter it out because I just want to problem solve. And if I'm flailing, that's part of the brand too. That's part of what's happening. But I go home and I'm thinking, could he be right? Could he be right? Could there be something to the way this geometry works? And I went to sleep at four in the morning. Of course, I wake up and I'm like, all I need to do is check the original drawing, and I checked the original Strandbeest drawing, and sure enough, I've missed this one little measurement that changed the whole spine geometry of the base. I showed up on Thursday morning. We talked about what I had to do. I was able to change the geometry of the central spine. Right.
 
 [00:12:37] Norm:  
-That's the difficult part. Acknowledging and recognizing that missing measurement is one thing, but if there was no way to change it, at least not in a day's time, I mean, one possibility would have been to take. A lot of it apart,
+That's the difficult part. Acknowledging and recognizing that missing measurement is one thing, but if there was no way to change it, at least not in a day's time, I mean, one possibility would have been to take a lot of it apart,
 
 [00:12:49] Adam:  
 And I was prepared to do that. So I was up from four a.m. to six a.m. that morning, running through various ways to change the geometry, and they got, as usually happens in my head, they went from very complicated and elegant, very complicated and fancy, to simple and dumb, and simple and dumb won the day,

@@ -953,7 +953,7 @@ isn't it gorgeous?
 Yeah,
 
 [00:23:25] Adam:  
-Norm Norm does all the photography.
+Norm does all the photography.
 
 [00:23:25] Norm:  
 Oh yeah.
@@ -1190,7 +1190,7 @@ Yes, all electronics.
 Yeah,
 
 [00:32:49] Adam:  
-and but this is the sad thing about about retail. It's really it's getting harder and harder for traditional retail to be able to cover its expenses, especially when everything's available online by tomorrow. And they're finding that's a real difficult needle to thread.
+and but this is the sad thing about retail. It's really it's getting harder and harder for traditional retail to be able to cover its expenses, especially when everything's available online by tomorrow. And they're finding that's a real difficult needle to thread.
 
 [00:33:08] Will:  
 But at the same time, like one of the first things that norm one of the first challenges Norm and I had when we started tested almost 10 years ago now was we were building the first MakerBot, the cupcake.
@@ -1199,7 +1199,7 @@ But at the same time, like one of the first things that norm one of the first ch
 Yeah,
 
 [00:33:18] Will:  
-and I stripped the. The EL wire that used for the heating element because I didn't follow the instructions very well, and turns out when you strip that wire, it's not going to work super well. And we had to go find a PC EL wire
+and I stripped the EL wire that used for the heating element because I didn't follow the instructions very well, and turns out when you strip that wire, it's not going to work super well. And we had to go find a PC EL wire
 
 [00:33:29] Norm:  
 and Kapton tape.
@@ -1250,7 +1250,7 @@ God it was the only place you'd buy small to medium rattle cans
 yes
 
 [00:35:08] Norm:  
-every every month
+every month
 
 [00:35:10] Will:  
 yeah well and stuff like that's hard to ship you like you can't get spray paint the next day because it’s against the law to put it on airplanes or something I don't know you have to get it by via ground that's all I know.

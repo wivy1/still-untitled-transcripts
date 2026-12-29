@@ -521,7 +521,7 @@ So,
 Well, so she came. This is one of those situations where we're driving in the car, and my mom goes, " um, is it possible to do your podcast with those those microphones right in front of your face?" And it's one of those things where someone asks you a question, you realize is they're not actually asking you the root question; they're asking you a question that's halfway to the solution they've come up with in their heads. Yes, and it's I am always flummoxed by that kind of question because I can hear the problem halfway being solved, but I also am aware that I haven't heard the original problem.
 
 [00:11:10] Will:  
-Yeah. So this is one of those things that took me a really really long time to realize when I was working with people who are I am going to say creatives, but. Like people who do creative work for a living, right? When I was working at the magazine, it took me two or three years to realize you don't say, " Hey, I think we should change this typeface to be a little bit bigger, or the lettering needs to change on this headline."
+Yeah. So this is one of those things that took me a really really long time to realize when I was working with people who are I am going to say creatives, but like people who do creative work for a living, right? When I was working at the magazine, it took me two or three years to realize you don't say, " Hey, I think we should change this typeface to be a little bit bigger, or the lettering needs to change on this headline."
 
 [00:12:03] Norm:  
 What do you think about that typeface?

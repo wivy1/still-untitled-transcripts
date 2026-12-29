@@ -1007,7 +1007,7 @@ I wrote a thing about not binging because I think binging. I think binging it.
 Like I wish I had Will's self-control.
 
 [00:30:06] Will:  
-I took. So I watched the first two episodes, one after the other. I just I haven't had time to watch TV in the last couple weeks because we had other stuff going. But I am gonna. I am. I am in a position now where I can go back and watch, and I'd like to have a day or two.
+I took. So I watched the first two episodes, one after the other. I just I haven't had time to watch TV in the last couple weeks because we had other stuff going. But I am gonna. I am in a position now where I can go back and watch, and I'd like to have a day or two.
 
 [00:30:19] Norm:  
 To digest,

@@ -410,7 +410,7 @@ Yeah,
 They don't exist.
 
 [00:08:27] Will:  
-I mean, and that's the thing. You guys had what felt like a very personal. I mean, kind of situation where somebody sits and reads questions from Twitter to the other person.
+I mean, and that's the thing. You guys had what felt like a very personal, I mean, kind of situation where somebody sits and reads questions from Twitter to the other person.
 
 [00:08:34] Adam:  
 I am really glad that some of the stuff we covered on in that Q and A stuff we hadn't covered before, but because you know me very well, we got to go over some stuff that most people don't usually get to.

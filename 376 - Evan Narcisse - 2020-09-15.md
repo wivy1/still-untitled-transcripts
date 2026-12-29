@@ -170,7 +170,7 @@ Find some commonality.
 Right, right, and so it's like, okay, well, how does, you know how does she interact with the character who Jack Kirby created? Right like in 1970, whatever. Like, and what are the frictions? What are the tensions there? So and does it give you something bigger about the idea of Wakanda in the fiction? And for me, it did. So that was pretty cool. Anyway,
 
 [00:24:07] Norm:  
-One of my favorite parts of reading Rise of the Black Panther, and maybe this is unique to comics as well, is that you can in one panel spark so much world building in the reader as well. You can like describe a location with four words, right? Like some vibranium mine, right? And then the reader automatically populates it with what they think, and It makes me wonder. You talk about writing for comics and animation, and also contributing to interactive storytelling in games. You know, those are different relationships with the audience.
+One of my favorite parts of reading Rise of the Black Panther, and maybe this is unique to comics as well, is that you can in one panel spark so much world building in the reader as well. You can like describe a location with four words, right? Like some vibranium mine, right? And then the reader automatically populates it with what they think. And it makes me wonder. You talk about writing for comics and animation, and also contributing to interactive storytelling in games. You know, those are different relationships with the audience.
 
 [00:24:39] Evan Narcisse:  
 Yeah.

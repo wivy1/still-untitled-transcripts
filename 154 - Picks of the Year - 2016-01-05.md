@@ -278,7 +278,7 @@ Always goes through NASA.
 Yep.
 
 [00:07:52] Will:  
-And then also the Orion, so that's the Moon and Mars applications. So presumably. You could go to the USA job site and be the first person that puts foot on Mars.
+And then also the Orion, so that's the Moon and Mars applications. So presumably you could go to the USA job site and be the first person that puts foot on Mars.
 
 [00:08:06] Adam:  
 I don't want to go to Mars.

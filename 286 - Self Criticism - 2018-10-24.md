@@ -500,7 +500,7 @@ No, I just won't watch the film.
 Um,
 
 [00:24:40] Norm:  
-but it like he chats with you know I think the first episode is about zombies and there's just a great from you know George George Romero's zombies all the way to you know what Greg Nicotero is doing right now on Walking Dead and social implications and why that's the talk of why people like zombies
+but it like he chats with you know I think the first episode is about zombies and there's just a great from you know George Romero's zombies all the way to you know what Greg Nicotero is doing right now on Walking Dead and social implications and why that's the talk of why people like zombies
 
 [00:24:40] Adam:  
 Right and

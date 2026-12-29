@@ -605,7 +605,7 @@ Is he afraid of death?
 I'm not sure that's an accurate boiling down. I think it's more that he wants to be concerned only with the climb, and on a difficult spot where he starts to realize my friends might watch me die, his mind is not on the climb. So it's not that one is more valuable to him than the other. It's about maintaining a perfect concentration. I think. I think I haven't done. I haven't free soloed El Cap.
 
 [00:16:26] Will:  
-Thinking about the kind of focus and concentration and intensity you would have to do something like this. I mean, I'm sure I'm not a good climber, but I'm sure that if you spend 10,000 hours climbing, then you get to the point that climbing up the side of a normal mountain is is like walking down the street for one of us, right? Yeah, you just do it, and then you like you said, Norm, you know when you get to the hard part, and you know you need to focus. But I think that there's a level of complexity to this that that that doesn't account for in that you know most of what we do is you know semi evolved primates doesn't involve putting your finger in the wrong place and then dying because of that,
+Thinking about the kind of focus and concentration and intensity you would have to do something like this. I mean, I'm sure I'm not a good climber, but I'm sure that if you spend 10,000 hours climbing, then you get to the point that climbing up the side of a normal mountain is like walking down the street for one of us, right? Yeah, you just do it, and then you like you said, Norm, you know when you get to the hard part, and you know you need to focus. But I think that there's a level of complexity to this that that that doesn't account for in that you know most of what we do is you know semi evolved primates doesn't involve putting your finger in the wrong place and then dying because of that,
 
 [00:17:07] Adam:  
 right? Yes, it's true. The stakes are not 100%
@@ -737,10 +737,10 @@ Just, you know, when you ask people if they've ever taken a helicopter ride befo
 That's true.
 
 [00:23:42] Will:  
-No, it was fascinating watching the both both you guys. You kind of guided the kids a little bit. It seemed like, but then like they knew they tackled the problems and knew what to do. And I love the division of labor. I love that you have somebody who's really good at engineering math and somebody who's good at electronic stuff to build sensor packages. And like it's it was so cool watching them work together. And I would bet it was probably the first time they were presented with a group of people that are actually their peers in terms of what they're capable of across different fields. For a lot of them, you know, if you're from South Dakota, there probably aren't a lot of kids that can operate at the same level as you that are your age.
+No, it was fascinating watching the both you guys. You kind of guided the kids a little bit. It seemed like, but then like they knew they tackled the problems and knew what to do. And I love the division of labor. I love that you have somebody who's really good at engineering math and somebody who's good at electronic stuff to build sensor packages. And like it's it was so cool watching them work together. And I would bet it was probably the first time they were presented with a group of people that are actually their peers in terms of what they're capable of across different fields. For a lot of them, you know, if you're from South Dakota, there probably aren't a lot of kids that can operate at the same level as you that are your age.
 
 [00:24:25] Adam:  
-And yeah, yeah, I agree. And it's been. It's just been so exciting to see. Also, my new myth-busting colleagues getting to cut loose on Twitter and share photos and videos from behind the scenes that they've been holding on to for six months.
+And yeah, yeah, I agree. And it's been. It's just been so exciting to see also my new myth-busting colleagues getting to cut loose on Twitter and share photos and videos from behind the scenes that they've been holding on to for six months.
 
 [00:24:41] Will:  
 Oh my god!
@@ -1199,7 +1199,7 @@ We've got to film it though.
 Yeah, yeah. By all means,
 
 [00:33:59] Norm:  
-We know the. I think the EP Gail Gail Berman produced it.
+We know the. I think the EP Gail Berman produced it.
 
 [00:34:02] Will:  
 Oh, really?

@@ -1193,7 +1193,7 @@ The thing that makes me crazy about competition reality.
 Did I just say the same thing twice in a row?
 
 [00:33:11] Will:  
-That’s okay. That's okay. That's what people. It's You have to say the same thing twice in a row for people to really understand it, or else they don't understand it because you didn't say it twice in a row. Yes. The thing that makes me crazy is the sentence transition between the first and second sentence with a piece of coverage over it, and then a second sentence that clearly wasn't part of that initial statement. So someone will say something like, " Oh, you know, I think I'm the best at this." Frank did a really bad job this week. Those two things could have been part of conversations that happened hours apart,
+That’s okay. That's okay. That's what people. It's You have to say the same thing twice in a row for people to really understand it, or else they don't understand it because you didn't say it twice in a row. Yes. The thing that makes me crazy is the sentence transition between the first and second sentence with a piece of coverage over it, and then a second sentence that clearly wasn't part of that initial statement. So someone will say something like, "Oh, you know, I think I'm the best at this." Frank did a really bad job this week. Those two things could have been part of conversations that happened hours apart,
 
 [00:33:40] Adam:  
 Right, yeah.
@@ -1205,7 +1205,7 @@ And they're chopped together with a piece of footage, so it looks like you're sa
 And you know what? Reaction shots and coverage shots, documentaries, nothing, nothing. You look at the hair. Look at what they're wearing. It's not the same.
 
 [00:33:52] Frank Ippolito:  
-Well, on for Face Off when we had to do our interview days, they had us wear the exact same clothes. They said, " This is your interview day clothes," so that way they could cut
+Well, on for Face Off when we had to do our interview days, they had us wear the exact same clothes. They said, "This is your interview day clothes," so that way they could cut
 
 [00:34:00] Norm:  
 Yep.

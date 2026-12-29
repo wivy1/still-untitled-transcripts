@@ -710,16 +710,16 @@ Oh, wow.
 And then, and I was thinking like, oh, how much science is it? Like after like the time travel and all that, there is a crazy amount of accurate science in the movie.
 
 [00:22:53] Adam:  
-How so? How so
+How so? How so?
 
 [00:22:53] Kishore:  
-? The groundhog happens to be one of the most studied animals in all of biology. There's been a study running since the late '60s about its behavior, about emerging in Colorado. It's really about its social effects, but because of it, it's become, become one of the bellwethers of understanding climate change effects
+The groundhog happens to be one of the most studied animals in all of biology. There's been a study running since the late '60s about its behavior, about emerging in Colorado. It's really about its social effects, but because of it, it's become, become one of the bellwethers of understanding climate change effects
 
 [00:23:12] Adam:  
 What?
 
 [00:23:12] Kishore:  
-Over times. And it's just like some some guy was like, I'm going to start studying this yellow bellied marmot in Colorado and just doing a continuous study on it, and it has been running since like 1962.
+Over times. And it's just like some guy was like, I'm going to start studying this yellow bellied marmot in Colorado and just doing a continuous study on it, and it has been running since like 1962.
 
 [00:23:26] Adam:  
 Holy cow!

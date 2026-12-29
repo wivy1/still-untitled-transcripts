@@ -83,7 +83,7 @@ That I visited, I think nine states in 12 days.
 That's it. What a slackass!
 
 [00:02:27] Norm:  
-Were any of those road trips, or was all by by plane?
+Were any of those road trips, or was all by plane?
 
 [00:02:30] Adam:  
 Let's see. Just to do this as fast as possible, I flew to Portland to have a birthday party with my some family I have up there. Then I went to Baltimore to build a sign for South by South Lawn. Drove from Baltimore Monday morning to South by South Lawn. Did that that night. Flew to Orlando for a corporate appearance. The night that the night of the corporate appearance, I flew to

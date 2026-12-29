@@ -1175,7 +1175,7 @@ Wow, we're making all sorts of friends today, guys.
 Oh boy. Oh boy. Yes.
 
 [00:26:54] Adam:  
-That’s one of my favorite lines in Big Bang Theory, is when Koothrappali meets Summer Glau on the train, and his opening line is, " It's hot in here. It must be summer." Oh boy! Jesus, that is a hell of a line. How do you?
+That’s one of my favorite lines in Big Bang Theory, is when Koothrappali meets Summer Glau on the train, and his opening line is, "It's hot in here. It must be summer." Oh boy! Jesus, that is a hell of a line. How do you?
 
 [00:27:16] Norm:  
 The actress you’re talking about -

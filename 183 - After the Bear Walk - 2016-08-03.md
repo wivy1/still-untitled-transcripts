@@ -773,7 +773,7 @@ No, they're up in Toronto, right?
 Yeah, Canada.
 
 [00:18:00] Adam:  
-So the other thing about the Expanse. Interview panel is that the cast is not only terrific, and again, over the 10 episodes, they get better and better. The writing gets better, like the characters really develop.
+So the other thing about the Expanse interview panel is that the cast is not only terrific, and again, over the 10 episodes, they get better and better. The writing gets better, like the characters really develop.
 
 [00:18:16] Will:  
 The characters don't kind of meet up every each other until the end of the fourth or fifth episode.

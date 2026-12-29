@@ -770,7 +770,7 @@ or shooting video for someone or cutting something for them.
 Yeah.
 
 [00:24:14] Bill:  
-Figuring out what your day rate should be - that was something it took me forever to learn. Was that any project takes at least one day, even the simplest thing, and you might say this prop is like a $100 prop, but it's going to take me a day, and I can't survive on $100 a day. No. I can't pay for my shop. I can't pay for the supplies, so I have to charge at least X amount.
+Figuring out what your day rate should be - that was something it took me forever to learn, was that any project takes at least one day, even the simplest thing, and you might say this prop is like a $100 prop, but it's going to take me a day, and I can't survive on $100 a day. No. I can't pay for my shop. I can't pay for the supplies, so I have to charge at least X amount.
 
 [00:24:41] Adam:  
 Yeah.
@@ -788,7 +788,7 @@ To do this project for someone,
 And the only way it works is at scale.
 
 [00:24:55] Adam:  
-Back when I was freelancing, I took on both Jamie Hyneman and Industrial Light and Magic used the same number to bid a person day, and it was $500. And that covered the person, the space, the insurance, the workman's comp, and all of that. And I, my freelancing years, which was about 15 years freelancing, I always bid stuff out at that all in that increment one one and a half days, $1,000.
+Back when I was freelancing, I took on both Jamie Hyneman and Industrial Light and Magic used the same number to bid a person day, and it was $500. And that covered the person, the space, the insurance, the workman's comp, and all of that. And I, my freelancing years, which was about 15 years freelancing, I always bid stuff out at that all in that increment one and a half days, $1,000.
 
 [00:25:22] Bill:  
 Yep.

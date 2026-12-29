@@ -827,7 +827,7 @@ It's very clear that the weight of hey, we met like actually they're all carryin
 Yeah,
 
 [00:20:39] Will:  
-Tony Stark has has gone full on mad.
+Tony Stark has gone full on mad.
 
 [00:20:42] Norm:  
 Well, you're jumping ahead.

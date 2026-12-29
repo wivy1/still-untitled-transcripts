@@ -866,7 +866,7 @@ Are incredibly high.
 They get wet and wild in a hurry.
 
 [00:19:12] Will:  
-Well, and like your minimum. Cost of a expert emergency repair for a plumber in the Bay Area is between $500 and $1,000, in my experience. Yeah,
+Well, and like your minimum cost of a expert emergency repair for a plumber in the Bay Area is between $500 and $1,000, in my experience. Yeah,
 
 [00:19:21] Adam:  
 It's real. Yeah,

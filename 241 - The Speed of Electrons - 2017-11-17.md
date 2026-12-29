@@ -257,7 +257,7 @@ Yep, they can bite me. I can't stand that. Drives me absolutely insane.
 Pits.
 
 [00:15:06] Norm:  
-Well, specifically with Justice League and speaking about aggregates obviously Rotten Tomatoes. Is the aggregate that most people go to look at reviews, and they did something different this year for Justice League. They held their page, they held their tomato meter score because they want to announce and unveil the score because it's so important now. I guess
+Well, specifically with Justice League and speaking about aggregates obviously Rotten Tomatoes is the aggregate that most people go to look at reviews, and they did something different this year for Justice League. They held their page, they held their tomato meter score because they want to announce and unveil the score because it's so important now. I guess
 
 [00:15:29] Will:  
 Oh boy

@@ -200,7 +200,7 @@ That's right. I think the Galaxy's Edge stuff opened in Florida,
 Florida. This week. That's right. Oh, and with the hurricanes too. So there’s a big hurricane, of course coming off the coast.
 
 [00:05:46] Adam:  
-Did Kissimmee County get get battered?
+Did Kissimmee County get battered?
 
 [00:05:49] Will:  
 It parked all day yesterday between Bahama, like over the Bahamas and South Florida.

@@ -308,7 +308,7 @@ Lifetime.
 When we were kids, if somebody called you a nerd or a geek or a dork, it usually was preceded by getting your underwear pulled up over your head.
 
 [00:07:08] Adam:  
-Let me just describe to you a specific night. I'm in New York. I'm 19. I'm hanging out with my friend Davey, and our friend Ari calls, and Ari says, " Dudes, it's like one in the morning."
+Let me just describe to you a specific night. I'm in New York. I'm 19. I'm hanging out with my friend Davey, and our friend Ari calls, and Ari says, "Dudes, it's like one in the morning."
 
 [00:07:08] Will:  
 Yeah.

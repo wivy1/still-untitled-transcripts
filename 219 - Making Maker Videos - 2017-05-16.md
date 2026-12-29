@@ -23,7 +23,7 @@ Hi.
 I'm Simone,
 
 [00:00:12] Norm:  
-And we have Simone floating. I think over there.
+And we have Simone floating, I think, over there.
 
 [00:00:14] Adam:  
 There she is. She's wait, where is she floating in our frame?

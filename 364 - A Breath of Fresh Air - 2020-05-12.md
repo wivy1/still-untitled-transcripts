@@ -248,7 +248,7 @@ And that's the hard part of making any type of purchasing recommendation. You ha
 Right?
 
 [00:14:52] Will:  
-Yeah. The what they're really asking for is the hard part, right? Because like you see this. It's funny. We get this on TechPod emails a lot, and somebody's like, hey I have this thing, and it does exactly what I need, and you get that from the first three sentences. But they're like, but there's this other one out there that's a little bit better, and I should should I spend $3,000 and get rid of this old thing that's been perfect? For it? It happens in cameras too, Norm. Like this happens in all all all of the places where there’s product density. You can go crazy,
+Yeah. The what they're really asking for is the hard part, right? Because like you see this. It's funny. We get this on TechPod emails a lot, and somebody's like, hey I have this thing, and it does exactly what I need, and you get that from the first three sentences. But they're like, but there's this other one out there that's a little bit better, and I should should I spend $3,000 and get rid of this old thing that's been perfect for it? It happens in cameras too, Norm. Like this happens in all all all of the places where there’s product density. You can go crazy,
 
 [00:15:23] Adam:  
 Yeah. And it's what are the and the increments? You spend more time on the last 1% of accuracy than on the first 98%, right?

@@ -1001,7 +1001,7 @@ Worth putting a GPS tracker on that. Maybe.
 Well, that's yeah. I have been known to do that in the past. Anything else to talk about on the side?
 
 [00:38:59] Norm:  
-I think that's it. One one thing we're announcing is that at San Diego Comic Con, we're looking for Totoros.
+I think that's it. One thing we're announcing is that at San Diego Comic Con, we're looking for Totoros.
 
 [00:39:06] Adam:  
 We are!

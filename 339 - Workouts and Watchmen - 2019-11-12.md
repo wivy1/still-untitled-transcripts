@@ -1319,7 +1319,7 @@ Yeah,
 Of the things that we're recommending because I think there's some good stories in there for the locals. Twin Peaks. Everyone should go to the top. I go to Twin Peaks actually probably once a month
 
 [00:36:43] Will:  
-If it's cloudy. Don't go to the top of Twin Peaks.
+If it's cloudy, don't go to the top of Twin Peaks.
 
 [00:36:46] Norm:  
 You get to embrace the fog.

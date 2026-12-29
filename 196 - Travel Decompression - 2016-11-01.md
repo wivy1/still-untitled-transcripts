@@ -119,7 +119,7 @@ The dystopic part.
 Okay, yeah.
 
 [00:03:46] Adam:  
-Look, it's not as bad as it used to be. I mean, you really used to be there like you'd you'd be allowed to enter the United States with two bags, but while switching, we went to Africa through Heathrow while switching to the African plane. Heathrow was like one bag, and they literally it was like one bag, and if you are going to join your two bags, you've got like. 30 seconds to do it, and you have to get it on your first try. Otherwise, they send you back out of the airport to come back through security. This was years ago, but the other day when I was coming through Heathrow, my bag got flagged because I had a thing of hair product. That's all. Hmm.
+Look, it's not as bad as it used to be. I mean, you really used to be there like you'd be allowed to enter the United States with two bags, but while switching, we went to Africa through Heathrow while switching to the African plane. Heathrow was like one bag, and they literally it was like one bag, and if you are going to join your two bags, you've got like. 30 seconds to do it, and you have to get it on your first try. Otherwise, they send you back out of the airport to come back through security. This was years ago, but the other day when I was coming through Heathrow, my bag got flagged because I had a thing of hair product. That's all. Hmm.
 
 [00:04:26] Norm:  
 Why? What is it? Because liquid?

@@ -398,7 +398,7 @@ Oscar Isaac. Yeah.
 Oscar Isaac fulfills that kind of Han Solo slot within this film.  I think.
 
 [00:17:18] Will:  
-So it's interesting you say that because after I watched it the first time, I came out and I took some notes, and one of the things. I said, " Was look, the thing that's becoming clear in this trilogy is that what we thought were the Luke Leia and Han archetypes
+So it's interesting you say that because after I watched it the first time, I came out and I took some notes, and one of the things I said was, "Look, the thing that's becoming clear in this trilogy is that what we thought were the Luke Leia and Han archetypes
 
 [00:17:29] Adam:  
 Yep.

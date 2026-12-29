@@ -1886,7 +1886,7 @@ Is a literally dozens of hours of oogling and drooling and making plans to purch
 It is.
 
 [00:59:41] Will:  
-When we talked to you, when we talked the other day about you coming on, Kevin, I walked over to the shelf, grabbed my copy, and I sat down, and then I looked up and was like, " Wow, that was an hour."
+When we talked to you, when we talked the other day about you coming on, Kevin, I walked over to the shelf, grabbed my copy, and I sat down, and then I looked up and was like, "Wow, that was an hour."
 
 [00:59:50] Adam:  
 Yeah. So

@@ -800,7 +800,7 @@ Oh, cool!
 And it was lovely to show him the piece. And he was like, " You crazy bastard!" Like he's one of the few people who really understood what went into the Mecha Glove.
 
 [00:27:56] Will:  
-Our next question is from Ed Bizdy. He says, " You guys have talked a lot about how to make the most of being a new job, uh, being new to a job, or being an intern. But when you've got an apprentice or intern working for you, how can you make the best use of their time to both balance their learning needs and still get the job done well that you need done under tight, stressful deadlines? I assume you guys don't really have an internship program on Mythbusters.
+Our next question is from Ed Bizdy. He says, "You guys have talked a lot about how to make the most of being a new job, uh, being new to a job, or being an intern. But when you've got an apprentice or intern working for you, how can you make the best use of their time to both balance their learning needs and still get the job done well that you need done under tight, stressful deadlines? I assume you guys don't really have an internship program on Mythbusters."
 
 [00:28:18] Adam:  
 We don't anymore. Well, yeah, California law interns can't actually do substantive work.
@@ -845,7 +845,7 @@ And also the employer has to see your approach to your work ethic. I mean, frank
 Don't send resumes.
 
 [00:29:51] Adam:  
-But if I had an internship program here. I would mostly look towards the projects I was giving the intern to provide them with information and knowledge about how this business works. Beyond that, frankly, I consider that they're on their own.
+But if I had an internship program here, I would mostly look towards the projects I was giving the intern to provide them with information and knowledge about how this business works. Beyond that, frankly, I consider that they're on their own.
 
 [00:30:08] Norm:  
 You want to give them freedom.

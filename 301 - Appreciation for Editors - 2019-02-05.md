@@ -1199,7 +1199,7 @@ Yeah,
 To fake heat..
 
 [00:39:11] Will:  
-And so, it just to be clear, it was cold when I was there. It's really, really cold now. It's throw some water, boiling water, up in the air, and it turns into into snow.
+And so, it just to be clear, it was cold when I was there. It's really, really cold now. It's throw some water, boiling water, up in the air, and it turns into snow.
 
 [00:39:19] Adam:  
 Also, let's please stop throwing boiling water at each other. Apparently, every year, like dozens of people are harmed and burnt by boiling water being thrown at each other in cold climates trying to get YouTube videos.
