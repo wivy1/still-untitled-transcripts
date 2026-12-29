@@ -1429,7 +1429,7 @@ So, what planet are they on, or what
 [00:26:39] Will:  
 Endor.
 
-[00:26:39] Norm:  
+[00:26:44] Norm:  
 Are they actually on? And Endor is a gas giant.
 
 [00:26:46] Will:  

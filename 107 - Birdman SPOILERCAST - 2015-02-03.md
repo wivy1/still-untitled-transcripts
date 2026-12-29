@@ -112,7 +112,7 @@ We will give you a clear delineation when the spoilers start. We're going to tal
 [00:02:39] Adam:  
 I have.
 
-[00:02:39] Will:  
+[00:02:45] Will:  
 You guys have both seen. You told me, like Boyhood, it's a movie that spoilers don't matter because the act of watching the movie is satisfying in and of itself.
 
 [00:02:51] Adam:  

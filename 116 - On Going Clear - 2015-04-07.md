@@ -1024,7 +1024,7 @@ Knowing how much hood space you have in your car, and you know, that's the most 
 [00:26:19] Adam:  
 Yes.
 
-[00:26:19] Norm:  
+[00:26:24] Norm:  
 Some cars have really long hoods.
 
 [00:26:26] Adam:  

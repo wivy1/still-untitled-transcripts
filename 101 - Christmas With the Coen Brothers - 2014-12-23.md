@@ -679,7 +679,7 @@ So I will buy that, and I don't want people to buy me that for a gift because I 
 [00:12:05] Adam:  
 Right,
 
-[00:12:05] Norm:  
+[00:12:17] Norm:  
 It'd be great to have, and they're within the price range of a gift.
 
 [00:12:20] Adam:  

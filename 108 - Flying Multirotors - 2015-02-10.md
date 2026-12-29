@@ -70,7 +70,7 @@ The run is. I forgot to put my garbage out last night.
 [00:01:51] Will:  
 Yeah.
 
-[00:01:51] Adam:  
+[00:01:54] Adam:  
 Tonight is garbage night in my neighborhood.
 
 [00:01:56] Norm:  

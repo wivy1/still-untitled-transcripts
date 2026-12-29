@@ -916,10 +916,10 @@ The Alamo Drafthouse is nice.
 [00:19:58] Norm:  
 The movie I did get to see that I want to talk about, kind of actually relevant to what you're wearing, is a movie that Sony just picked up from South by. It's an indie film with some stars. So sometimes you like the big stars will do indie films.
 
-[00:19:58] Will:  
+[00:20:10] Will:  
 Yeah.
 
-[00:19:58] Norm:  
+[00:20:11] Norm:  
 It's called Space Station 76, and it stars Patrick Wilson from Watchmen. He played everyman, Hard Candy.
 
 [00:20:18] Will:  

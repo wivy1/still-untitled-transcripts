@@ -187,7 +187,7 @@ It's really interesting for radio shows how the behind the scenes because I know
 [00:04:24] Adam:  
 Right?
 
-[00:04:24] Norm:  
+[00:04:37] Norm:  
 And sometimes you know everyone does a different style. The you record the picking up the phone. Does it make? Is it like dialing a person, or is it supposed to be like the in studio formal interview? And this is more that
 
 [00:04:49] Adam:  

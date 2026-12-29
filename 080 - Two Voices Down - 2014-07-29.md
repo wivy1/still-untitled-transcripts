@@ -688,10 +688,10 @@ It was mind blowing. Actually, standing there in front of the Joker's, I'm gonna
 [00:21:02] Will:  
 Those looking at the Catwoman mask from Dark Knight Rises,
 
-[00:21:02] Adam:  
+[00:21:06] Adam:  
 Where you can see that it's 3D printed.
 
-[00:21:02] Will:  
+[00:21:07] Will:  
 Oh, dude, you can totally see the lines. It's amazing. The I didn't realize Bane's head was so small. Was the other thing
 
 [00:21:14] Adam:  

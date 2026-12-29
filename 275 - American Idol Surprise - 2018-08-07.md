@@ -919,13 +919,13 @@ People who write constantly about this. Somebody from Deadline or something like
 [00:23:14] Will:  
 Or somebody who has like. Karina Longworth would be great for film if you're doing film stuff.
 
-[00:23:20] Adam:  
+[00:23:19] Adam:  
 Oh my god! Yeah, totally.
 
 [00:23:20] Will:  
 Yeah, or Ryan would be amazing for film stuff too.
 
-[00:23:20] Adam:  
+[00:23:23] Adam:  
 Right? Yeah.
 
 [00:23:24] Norm:  

@@ -82,10 +82,10 @@ That was a lovely opening up for me in terms of a whole new way of looking at th
 [00:03:25] Will:  
 So you spoke at XO earlier this year.
 
-[00:03:25] Kevin:  
+[00:03:27] Kevin:  
 That's right.
 
-[00:03:25] Will:  
+[00:03:28] Will:  
 And talked kind of about the future. I think is the if I had to guess. Yeah. If I had to encompass everything into one gap, you talked a little bit about travels, and then you talked about cool tools a lot, which we've had on the site before. I think everybody here is a fan of what you've done with this book.
 
 [00:03:45] Adam:  

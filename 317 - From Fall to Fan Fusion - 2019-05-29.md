@@ -778,7 +778,7 @@ And it just happens that because he has a great eye, every shot that he shot was
 [00:22:10] Adam:  
 Right.
 
-[00:22:10] Norm:  
+[00:22:16] Norm:  
 And that's why the cream of the crop is that good.
 
 [00:22:18] Will:  

@@ -154,7 +154,7 @@ Is swole, for which I think the best Twitter response was, " This is how Superma
 [00:05:39] Adam:  
 Right?
 
-[00:05:39] Norm:  
+[00:05:47] Norm:  
 No one else can complain about people not recognizing Clark Kent as Superman because
 
 [00:05:52] Adam:  

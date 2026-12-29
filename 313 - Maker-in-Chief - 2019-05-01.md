@@ -313,7 +313,7 @@ Oh, okay. So they give me a producer who's on a Skype on a computer. So he's wat
 [00:08:19] Unknown speaker:  
 Wow.
 
-[00:08:19] Adam:  
+[00:08:28] Adam:  
 When you think about how much of time I was starting to do the math, and I just stopped because it became
 
 [00:08:32] Will:  

@@ -1132,7 +1132,7 @@ Yeah, and you can tell when he talks about it on interviews and when he does a c
 [00:28:39] Adam:  
 Yes,
 
-[00:28:39] Norm:  
+[00:28:47] Norm:  
 He doesn't need to be an architect. He doesn't need to be you know directing Iron Man.
 
 [00:28:51] Adam:  

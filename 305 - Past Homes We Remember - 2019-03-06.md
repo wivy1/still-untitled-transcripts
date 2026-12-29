@@ -760,7 +760,7 @@ Harry Hamlin is the head of Ted Chaough’s agency.
 [00:21:57] Will:  
 Wait.
 
-[00:21:57] Adam:  
+[00:22:03] Adam:  
 The one who talks with a beautiful, sonorous voice. Are you too young to remember Harry Hamlin from Clash of the Titans and L. A. Law?
 
 [00:22:11] Will:  
@@ -1153,7 +1153,7 @@ And like, how many lakeside properties are there?
 [00:32:31] Will:  
 Oh,
 
-[00:32:31] Norm:  
+[00:32:39] Norm:  
 I did not realize
 
 [00:32:40] Will:  

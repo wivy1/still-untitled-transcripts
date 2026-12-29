@@ -826,7 +826,7 @@ Well, did you hear about the six stages of fandom? Right, it's like I love this 
 [00:26:24] Adam:  
 Mm-hmm.
 
-[00:26:24] Norm:  
+[00:26:34] Norm:  
 I control this, I can't control this, I hate this, I must destroy this.
 
 [00:26:43] Adam:  

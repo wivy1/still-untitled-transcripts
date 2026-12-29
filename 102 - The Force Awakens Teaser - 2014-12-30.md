@@ -385,7 +385,7 @@ I am going to take Star Wars to a place you didn't expect.
 [00:06:01] Will:  
 Yeah.
 
-[00:06:01] Adam:  
+[00:06:06] Adam:  
 And then almost that next shot of the girl on the
 
 [00:06:08] Will:  

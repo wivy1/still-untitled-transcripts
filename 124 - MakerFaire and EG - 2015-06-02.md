@@ -832,7 +832,7 @@ Well, and the rise of like Sparkfun and Adafruit and all those like those guys h
 [00:23:08] Adam:  
 Yeah.
 
-[00:23:08] Will:  
+[00:23:21] Will:  
 On a large scale , which is awesome.
 
 [00:23:22] Norm:  

@@ -802,7 +802,7 @@ And he was like, " No way, no way."
 [00:20:22] Will:  
 Yeah,
 
-[00:20:22] Adam:  
+[00:20:24] Adam:  
 I don't want that kind of. And this is coming from someone who had suffered from 20th Century Fox with significant studio interference with Alien Three, which of course is what happens when you're a brand new director brought into a franchise. They bring in a new director so that they have some measure of control.
 
 [00:20:42] Norm:  

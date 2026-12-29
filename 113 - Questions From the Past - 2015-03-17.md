@@ -271,7 +271,7 @@ Hmm. Yeah. I no. I that's a that's always been my rule.
 [00:11:19] Adam:  
 Yeah.
 
-[00:11:19] Will:  
+[00:11:23] Will:  
 I feel like my feelings on that rule probably should change.
 
 [00:11:26] Norm:  
