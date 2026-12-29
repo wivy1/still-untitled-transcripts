@@ -119,7 +119,7 @@ Yeah, that's wonderful.
 So, if you are in like these two places, two major places, right? It was Italy and Spain.
 
 [00:03:43] Adam:  
-Well, so this is the thing: is we spent four days in Barcelona, two days in Granada, then we drove from Granada to Seville, which is about a two and a half hour drive. We stopped at a wonderful little city called Antequera, which has like a 5,000 year old burial ground on the outskirts of town, and then we so we spent 12. Let's see. 10 days in Spain, and then three days in Rome.
+Well, so this is the thing: is we spent four days in Barcelona, two days in Granada, then we drove from Granada to Seville, which is about a two and a half hour drive. We stopped at a wonderful little city called Antequera, which has like a 5,000 year old burial ground on the outskirts of town, and then we - so we spent 12 - let's see, 10 days in Spain, and then three days in Rome.
 
 [00:04:11] Norm:  
 What is your vacation strategy when you are like blocking? Like, how is four days? Is it a very impacted four days? Is it peaks and valleys?
