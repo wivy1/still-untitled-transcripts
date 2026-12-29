@@ -1100,7 +1100,7 @@ It likes itself a lot.
 Christian Bale's never not amazing.
 
 [00:27:48] Norm:  
-Yeah, and it's one of those that because it's based on a true story. If you know the true story, it has less of an maybe a little less of an impact. It's one of those that once you watch it, and you're like, oh, all the these beats are dropping. It's very formula.
+Yeah, and it's one of those that because it's based on a true story. If you know the true story, it has less of an - maybe a little less of an impact. It's one of those that once you watch it, and you're like, oh, all the these beats are dropping. It's very formula.
 
 [00:28:01] Adam:  
 Yeah,

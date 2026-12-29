@@ -1880,7 +1880,7 @@ I'm interested to see what it feels like on this. You've seen it twice.
 Yeah. It goes by. It goes by real fast.
 
 [00:43:19] Adam:  
-I, when Thanos showed up for that, what turns out to be the final battle. I was like, well, there's got to be another battle after this.
+I, when Thanos showed up for that, what turns out to be the final battle, I was like, well, there's got to be another battle after this.
 
 [00:43:26] Norm:  
 I haven't seen enough movie yet.

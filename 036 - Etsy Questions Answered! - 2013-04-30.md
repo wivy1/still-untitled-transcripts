@@ -251,7 +251,7 @@ Yeah,
 And came up with some questions. 10 questions,
 
 [00:07:28] Will:  
-I believe. 10, although I don't know that we'll get to all of them.
+I believe 10, although I don't know that we'll get to all of them.
 
 [00:07:31] Adam:  
 Well, we go a little long today.

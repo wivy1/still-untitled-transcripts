@@ -1550,7 +1550,7 @@ And document it. And this feels like another case of the Academy not valuing wha
 I think that's exactly right.
 
 [00:40:45] Adam:  
-And that’s the thing that Feels so sad.
+And that’s the thing that feels so sad.
 
 [00:40:55] Will:  
 Yeah,
@@ -1586,7 +1586,7 @@ It's where they drop that End Game trailer in Super Bowl. It’s the very first 
 What End Game trailer?
 
 [00:41:28] Norm:  
-Avengers Endgame..
+Avengers Endgame.
 
 [00:41:35] Will:  
 I don’t.

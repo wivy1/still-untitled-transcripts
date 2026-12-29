@@ -320,7 +320,7 @@ They're incredibly inexpensive.
 Well, so before we go any further, we should say a lot of this stuff, if you do some garage sale hunting, you can or watch Craigslist for like estate sales.
 
 [00:07:37] Adam:  
-Craigslist is fantastic. You can often buy toolboxes with tools already in them. I have and you'll get a probably about a 20% hit ratio with that. 20% of the tools in those all-inclusive toolboxes will actually be good tools. The rest will be a lot of crap.
+Craigslist is fantastic. You can often buy toolboxes with tools already in them. I have. And you'll get a probably about a 20% hit ratio with that. 20% of the tools in those all-inclusive toolboxes will actually be good tools. The rest will be a lot of crap.
 
 [00:07:51] Will:  
 But that's, I mean, you're probably looking at, if you're at a garage sale, you're looking at probably $4 for a toolbox full of tools.

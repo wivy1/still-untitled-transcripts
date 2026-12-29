@@ -314,7 +314,7 @@ No, not that. I don't have no philosophical problem. It's a direct, visceral pro
 The lines. The lines agree.
 
 [00:08:49] Adam:  
-I don't like. Being outside in general, me and the sun have an agreement to disagree.
+I don't like being outside in general. Me and the sun have an agreement to disagree.
 
 [00:08:53] Unknown speaker:  
 With you.

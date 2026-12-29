@@ -125,7 +125,7 @@ I actually.
 With the world being in peril, the same world being in peril.
 
 [00:08:05] Adam:  
-Yeah. Well, and I realized after leaving Ragnarok that the plot is almost is is. Almost just icing on the cake, right? Like so many movies are like plot, plot, plot, plot, plot, and you didn't feel like you got any character. Ragnarok's almost the reverse; like it's all character-driven, and the plot just happens to be there, so you can watch the characters be great.
+Yeah. Well, and I realized after leaving Ragnarok that the plot is almost just icing on the cake, right? Like so many movies are like plot, plot, plot, plot, plot, and you didn't feel like you got any character. Ragnarok's almost the reverse; like it's all character-driven, and the plot just happens to be there, so you can watch the characters be great.
 
 [00:08:26] Norm:  
 If you look about what happens at the beginning of Ragnarok to what happens then, it is like a road trip. They're just one big detour.

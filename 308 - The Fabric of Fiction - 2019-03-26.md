@@ -1487,7 +1487,7 @@ Yeah.
 Do you have a to do? Do you have like a project manager, a to do list, or any sort of software that like tells you what to do next?
 
 [00:47:29] Adam:  
-It's Pencil written, it's lists written in pencil with check boxes on the left.
+It's pencil written, it's lists written in pencil with check boxes on the left.
 
 [00:47:34] Max:  
 How do you know what to...? So, leaving aside maybe any specific build, just you don't have a to-do list in general.
@@ -1682,7 +1682,7 @@ Absolutely.
 This is so. This I mean I’m barely paying attention. I haven’t listened to a word anyone said. I’m just looking at this cool place.
 
 [00:53:31] Will:  
-There’s great stuff on tested this week, as always. We'll see you all next week. I think Norm's probably back for that one.
+There’s great stuff on Tested this week, as always. We'll see you all next week. I think Norm's probably back for that one.
 
 [00:53:36] Max:  
 I believe he will be.

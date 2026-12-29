@@ -347,7 +347,7 @@ Yep. Exactly.
 So good.
 
 [00:18:51] Adam:  
-Here is the thing: I also really loved is that the movie sets up some premises, and you think they're going to lead in a certain direction, and you are like, " Oh, I think I figured this movie out," and then it confounds most of your expectations and gives you something so much better.
+Here is the thing I also really loved is that the movie sets up some premises, and you think they're going to lead in a certain direction, and you are like, " Oh, I think I figured this movie out," and then it confounds most of your expectations and gives you something so much better.
 
 [00:19:09] Will:  
 Oh, that's so good. That's kind of my. Oh, go ahead. Sorry,

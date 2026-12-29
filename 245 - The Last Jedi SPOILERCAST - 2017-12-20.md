@@ -350,13 +350,13 @@ Because Brothers Bloom, I feel like is the one both tonally and in terms of the 
 Ah, okay.
 
 [00:15:29] Norm:  
-And so I would actually of those three movies, Brothers Bloom is the one that is best projects what The Last Jedi ends up being.
+And so I would actually of those three movies, Brothers Bloom is the one that best projects what The Last Jedi ends up being.
 
 [00:15:35] Adam:  
 I would like to say you know I can't stand it when I read some random commentary where they're like oh you know Meryl Streep really brought her A game and you're like oh you understand what you're talking about and so like again I'm not a film director and so it sounds like I'm an asshole to say Rian Johnson's earlier work didn't make me prepared for how amazingly competent this was because that's not what I'm saying I guess I'm a it is just it's a beautifully made jewel of a film
 
 [00:16:03] Norm:  
-It's more than competent it's confident
+It's more than competent; it's confident.
 
 [00:16:05] Adam:  
 It is it's really confident and deservedly it's yeah it's fabulous.

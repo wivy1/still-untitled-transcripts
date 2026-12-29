@@ -515,7 +515,7 @@ That's what it says it's coming from.
 So I have to imagine at some point some network engineer was like, "Why the hell would anybody ever want to text themselves? You don't need to do this. There's no need for a loopback on this system."
 
 [00:22:45] Adam:  
-Oh, by the way, so sorry. Do you remember a couple of weeks ago I said I went on a an iTunes rant on Twitter? Have we talked about this?
+Oh, by the way, so sorry. Do you remember a couple of weeks ago I said I went on an iTunes rant on Twitter? Have we talked about this?
 
 [00:22:45] Will:  
 No,
