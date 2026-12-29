@@ -182,7 +182,7 @@ Through the deserted part, you actually have to bring extra fuel.
 We should go do that. Wow, I keep turning Norm up, thinking it's me. Was that you?
 
 [00:03:55] Adam:  
-Let me say from the get go that. And I told the Australians I would keep their secret, but I'm blowing it right now. Australia is a beautiful country.
+Let me say from the get go that - and I told the Australians I would keep their secret, but I'm blowing it right now - Australia is a beautiful country.
 
 [00:04:03] Will:  
 Of course. It has to be, right?

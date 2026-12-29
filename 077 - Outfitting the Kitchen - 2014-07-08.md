@@ -569,7 +569,7 @@ I'll tell you something else. If you're trying to buy a gift for someone who lik
 Cutting boards are great.
 
 [00:17:24] Adam:  
-No cook will ever feel like they've got too many cutting boards. I'm sure we're going to have some write in and say I have too many cutting boards. But frankly, like when we are rolling in our kitchen, and we've seen video of a kitchen on Tested. I've got a bunch of counter spaces, and being able to like give every single person a task. I and Etsy is an amazing resource for some homemade, home laminated chopping blocks that are gorgeous. I bought one recently for not that much with a stainless steel tub in the end, so you can chop, chop, chop, and put it in.
+No cook will ever feel like they've got too many cutting boards. I'm sure we're going to have some write in and say I have too many cutting boards. But frankly, like when we are rolling in our kitchen, and we've seen video of a kitchen on Tested. I've got a bunch of counter spaces, and being able to like give every single person a task. And Etsy is an amazing resource for some homemade, home laminated chopping blocks that are gorgeous. I bought one recently for not that much with a stainless steel tub in the end, so you can chop, chop, chop, and put it in.
 
 [00:17:54] Will:  
 That's great.
@@ -1310,7 +1310,7 @@ A whisk is good too. But you can use a fork in a pinch.
 I yeah yeah yeah yeah. But I mean, you can't. I wouldn't try and make whipped cream with a fork.
 
 [00:36:05] Will:  
-Uh yeah, I would just get a siphon and use the that to make whipped cream. It's way easier.
+Uh yeah, I would just get a siphon and use that to make whipped cream. It's way easier.
 
 [00:36:05] Adam:  
 A siphon.

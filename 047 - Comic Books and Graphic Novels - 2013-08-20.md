@@ -26,7 +26,7 @@ Somebody knows,
 But I'm sure the internet knows. Yeah, it feels like something's real. We were just talking about stuff.
 
 [00:00:23] Norm:  
-Yes, all our Comic Con videos. I want to tell people are on the site now. So if they're by the time they watch this,
+Yes, all our Comic Con videos, I want to tell people, are on the site now. So if they're by the time they watch this,
 
 [00:00:29] Will:  
 They'll be there.
@@ -488,7 +488,7 @@ In terms of the tone of comics.
 Right. Um.
 
 [00:12:05] Will:  
-There was it was more adult. I mean, there was violence. There was language.
+It was more adult. I mean, there was violence. There was language.
 
 [00:12:09] Adam:  
 The highbrow. It was highbrow comics. Went highbrow.
@@ -500,7 +500,7 @@ Well, but Watchmen predates that by a few years, right?
 A few years, yeah. And Watchmen was the sea change. I think.
 
 [00:12:18] Norm:  
-Yeah, We in terms of popular culture, people weren't aware of that at all.
+Yeah. In terms of popular culture, people weren't aware of that at all.
 
 [00:12:22] Adam:  
 Right, right.
@@ -548,7 +548,7 @@ So, is it Geof Darrow? It is Geof Darrow.
 They'll let you know if you're wrong. Don't worry.
 
 [00:13:40] Adam:  
-The illustrator of Hard Boiled. Hard Boiled's a fantastic three issue motherfucker of a comic. It's totally amazing and super dense visually. The illustrator ended up being one of the key illustrators for the Matrix, and it's totally clear that that visual style is all there. It's layered in pieces of detritus and all sorts of stuff going on. But the there was this massive delay between issues two and three because you thought, we thought it was going to be four issues, and then you know it was like almost a year had elapsed, and you were going and finding out. No, it's delayed another month. And the cover of the third one is a picture of the lead character, I believe, with his foot crushing a car, holding a gun, saying, " Sorry, I am late." It was this great conversation between the author and the man.
+The illustrator of Hard Boiled. Hard Boiled's a fantastic three issue motherfucker of a comic. It's totally amazing and super dense visually. The illustrator ended up being one of the key illustrators for the Matrix, and it's totally clear that that visual style is all there. It's layered in pieces of detritus and all sorts of stuff going on. But there was this massive delay between issues two and three because you thought, we thought it was going to be four issues, and then you know it was like almost a year had elapsed, and you were going and finding out. No, it's delayed another month. And the cover of the third one is a picture of the lead character, I believe, with his foot crushing a car, holding a gun, saying, " Sorry, I am late." It was this great conversation between the author and the man.
 
 [00:14:35] Will:  
 Oh, that's fantastic.

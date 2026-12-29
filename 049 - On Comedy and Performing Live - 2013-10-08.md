@@ -341,10 +341,10 @@ And if you guys have favorite comedians that maybe you think we haven't heard of
 Yes,
 
 [00:26:14] Norm:  
-Please post them in the comments. We'd love to discover more comedians. Podcasts, MP three s, and anything.
+Please post them in the comments. We'd love to discover more comedians. Podcasts, MP3s, and anything.
 
 [00:26:21] Adam:  
-Absolutely, I am going to do one more. Since we ended up talking about comedy, I am going to do one more shout out for two women who I think are geniuses. One is Jenny Slate, who does Marcel the Shell. Okay, so everyone has homework. Go watch Marcel the Shell. It's fantastic, and then listen to this story of that I am going to tell about Jamie, and go and think about it in terms of Marcel the Shell is something that my wife and I discovered a while back, and we like we watched it like 20 times over a couple of weeks because we just loved it. And then after like two and a half months, I am in the blueprint room. We're about to shoot blueprints, and Jamie comes in with his laptop, and he goes, " Adam, do you know about Marcel the Shell?" And that was maybe one of the top five phrases I never would have imagined I would have heard from Jamie. But I was like, " Are you kidding?" Marcel the Shell. I fucking love Marcel the Shell, and he was like, "This kind of thing that everyone should just start their day with."
+Absolutely, I am going to do one more. Since we ended up talking about comedy, I am going to do one more shout out for two women who I think are geniuses. One is Jenny Slate, who does Marcel the Shell. Okay, so everyone has homework. Go watch Marcel the Shell. It's fantastic, and then listen to this story that I am going to tell about Jamie, and go and think about it in terms of Marcel the Shell is something that my wife and I discovered a while back, and we like we watched it like 20 times over a couple of weeks because we just loved it. And then after like two and a half months, I am in the blueprint room. We're about to shoot blueprints, and Jamie comes in with his laptop, and he goes, " Adam, do you know about Marcel the Shell?" And that was maybe one of the top five phrases I never would have imagined I would have heard from Jamie. But I was like, " Are you kidding?" Marcel the Shell. I fucking love Marcel the Shell, and he was like, "This kind of thing that everyone should just start their day with."
 
 [00:27:20] Norm:  
 Wow!
