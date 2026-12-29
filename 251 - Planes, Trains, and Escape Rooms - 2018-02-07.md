@@ -1250,7 +1250,7 @@ We had they had those concerns, and past they don't do it very frequently becaus
 You were very lucky to get to go in there. I'm really like I can't wait to go watch those.
 
 [00:30:01] Norm:  
-And so when Adam says 40 stages, that's really it's a giant building where they have 40 rooms split up and of various sizes, where they have these at scale sets, sometimes as big as this room itself, or a giant set. The opening sequence of the film is like this: this camera movement that goes through animation. So, like the camera, motion control camera systems. It's not just static.
+And so when Adam says 40 stages, that's really it's a giant building where they have 40 rooms split up and of various sizes, where they have these at scale sets, sometimes as big as this room itself, or a giant set. The opening sequence of the film is like this: this camera movement that goes through animation. So, like the cameras, motion control camera systems. It's not just static.
 
 [00:30:25] Will:  
 Yeah, yeah, that's amazing. Well, I mean, look if you look at the rise of like microcontrollers and inexpensive robotics and all that stuff, those guys have to be thrilled.

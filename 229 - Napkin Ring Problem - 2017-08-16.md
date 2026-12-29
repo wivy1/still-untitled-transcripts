@@ -962,7 +962,7 @@ Okay.
 If they're both the same height, they are the same volume, and this continues no matter how big the sphere is.
 
 [00:23:00] Will:  
-But what volume are you talking about? You're talking about the volume of the space inside that ring.
+But what volume are you talking about? Are you talking about the volume of the space inside that ring?
 
 [00:23:00] Norm:  
 No, no, no.

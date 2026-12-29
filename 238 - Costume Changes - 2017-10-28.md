@@ -398,7 +398,7 @@ That's really good.
 Wow,
 
 [00:09:14] Adam:  
-That was incredible. And London is beautiful. It was a little bit rainy, but it was warm. There was sort of an October warm rush, and it was you know London one of my favorite cities. What's that?
+That was incredible. And London is beautiful. It was a little bit rainy, but it was warm. There was sort of an October warm rush, and it was you know London's one of my favorite cities. What's that?
 
 [00:09:27] Will:  
 Were you there for the hurricane?

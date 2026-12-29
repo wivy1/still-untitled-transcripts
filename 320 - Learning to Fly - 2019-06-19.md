@@ -1246,22 +1246,22 @@ Now, I loved this sequence so much, I bought that electric plancha. It's like a 
 [00:32:40] Norm:  
 And that behind the scenes is what this Netflix series it's is.
 
-[00:32:40] Adam:  
+[00:32:42] Adam:  
 It's all like that.
 
-[00:32:40] Norm:  
+[00:32:43] Norm:  
 Well, it's revisiting. Like, Jon Favreau turns out after he made that film, he started cooking,
 
-[00:32:40] Adam:  
+[00:32:49] Adam:  
 Yeah.
 
-[00:32:40] Norm:  
+[00:32:49] Norm:  
 and he built out a great kitchen. It's filmed in his home kitchen, and so remember when we had Traci come over years ago and make the omelet.
 
-[00:32:40] Adam:  
+[00:32:56] Adam:  
 Yeah,
 
-[00:32:40] Norm:  
+[00:32:56] Norm:  
 It feels like that. But with Jon Favreau and Roy Choi, they do a whole episode where they celebrate Jonathan Gold, the food critic who passed away in L.A. Dave Chang pops up out of nowhere. It's like, what are you guys making? Oh, you guys making kimchi fried rice? Let me make some kimchi fried rice. But they revisit a lot of the foods they made for Chef. They go to Franklin Barbecue in Austin. They make the grilled cheese sandwich. They make beignets. They make a cubano, and it's real fun. But the best part of the show is Jon Favreau is so adorably earnest because it's been years since they made the film, and he goes, Roy, Roy, Roy, remember you taught me? I have this email. You texted. I have this email. You told me the recipe, and now I've made it like 10 times and taste it. And did I do it right? And so he's so earnest about his love and his passion for cooking, and eager and an open ear. And there's no egos. Anywhere, and that's the best kind of cooking show.
 
 [00:33:48] Adam:  
@@ -1432,10 +1432,10 @@ in the two spaces he shows up in the show, and what a weird and wonderful charac
 [00:38:51] Will:  
 the kindness of Fleabag, in the end when she's kind of when she comes in and is trying to settle things with her soon to be stepmom, and gets it like oh the stepmom is such a wonderful character
 
-[00:38:51] Adam:  
+[00:39:03] Adam:  
 Olivia Colman. Oh my god.
 
-[00:38:51] Will:  
+[00:39:05] Will:  
 She's so terrible.
 
 [00:39:06] Adam:  

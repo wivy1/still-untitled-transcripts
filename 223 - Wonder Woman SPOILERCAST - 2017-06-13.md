@@ -305,7 +305,7 @@ So it exceeded their expectations by 25%,
 25%, which is incredible. And for us, we were in Amsterdam. The movie didn't come out for two weeks.
 
 [00:12:18] Danica:  
-Yeah. And this is what we've been looking forward to. I mean,
+Yeah. And this is something we've been looking forward to. I mean,
 
 [00:12:23] Adam:  
 Yeah,

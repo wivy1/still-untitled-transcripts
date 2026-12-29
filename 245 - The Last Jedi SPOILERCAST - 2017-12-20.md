@@ -164,7 +164,7 @@ And within the two years since Force Awakens, it's two years,
 Yeah,
 
 [00:04:59] Adam:  
-Since Force Awakens came out. In the intervening time, it has been really sort of, I think, culturally accepted that JJ made a very original trilogy continuation, as opposed to the direction Lucas goes in the prequels. Right, he stays within both the narrative confines and the aesthetic confines and even the special effects confines. It feels like a very authentic film to the first three films, and that was, I think, for me, a terrific bit of fan service. And that's exactly right the way he did that.
+Since Force Awakens came out. In the intervening time, it has been really sort of, I think, culturally accepted that JJ made a very original trilogy continuation, as opposed to the direction Lucas goes in the prequels. Right, he stays within both the narrative confines and the aesthetic confines and even the special effects confines. It feels like a very authentic film to the first three films, and that was, I think, for me, a terrific bit of fan service. I think that's exactly right the way he did that.
 
 [00:05:35] Norm:  
 And not easy to achieve. You can call it a fresh coat of paint, but painting something the way we remember it in our head, the thing that most people love more than many things in the world, was difficult. So for all its criticisms of being very similar to a New Hope, maybe structurally, even plot point wise, it felt fresh and it was exciting and reassuring.
