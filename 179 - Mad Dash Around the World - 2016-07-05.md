@@ -209,7 +209,7 @@ Oh, easily,
 Without ever crossing over the same material. Weta is this like Rabbit Warren of shops, filled with some of the most vibrant, awesome, funny, dedicated craftspeople in the world.
 
 [00:04:51] Norm:  
-Right, and we have to clarify: this is Weta workshop. Because that's where we were embedded.
+Right, and we have to clarify: this is Weta workshop, because that's where we were embedded.
 
 [00:04:56] Adam:  
 Right.

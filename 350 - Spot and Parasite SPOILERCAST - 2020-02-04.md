@@ -110,7 +110,7 @@ You know, I.
 It is riveting.
 
 [00:02:50] Adam:  
-I didn't read it until Jen Schachter told me to read it. And by the way, in the movie, when they're walking down that long hallway. You know where that was shot?
+I didn't read it until Jen Schachter told me to read it. And by the way, in the movie, when they're walking down that long hallway, you know where that was shot?
 
 [00:02:57] Unknown speaker:  
 No.

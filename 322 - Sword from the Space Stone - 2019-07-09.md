@@ -17,7 +17,7 @@ and I'm Norm.
 Good morning, everybody.
 
 [00:00:05] Will:  
-Good Morning, gentlemen.
+Good morning, gentlemen.
 
 [00:00:05] Norm:  
 Oh, good morning.

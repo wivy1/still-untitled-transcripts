@@ -302,7 +302,7 @@ That seems right. Yeah,
 Yeah, they went all okay. Isn't that awesome?
 
 [00:05:48] Will:  
-John Cleese is awesome in general. I like. I think that Cleese hasn't touched anything except for maybe that last James Bond movie he was in. That wasn't awesome.
+John Cleese is awesome in general. I like. I think that Cleese hasn't touched anything except for maybe that last James Bond movie he was in that wasn't awesome.
 
 [00:05:53] Adam:  
 When he played Q.
@@ -398,7 +398,7 @@ Who knew? What was I saying? Oh, wait. Ministry of Silly Walks. John Cleese. I w
 What?
 
 [00:06:59] Adam:  
-All the way through? I've seen many parts of them, but I haven't sat through a single one.
+All the way through. I've seen many parts of them, but I haven't sat through a single one.
 
 [00:07:03] Norm:  
 What? GoldenEye is great,

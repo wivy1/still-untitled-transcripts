@@ -443,7 +443,7 @@ And the Academy is about celebrating that form.
 So there is a really interesting article I came across that talked about that. The very last time the studios, did I already talk about this on the podcast?, that the studios had a hostless Oscars was 1968, 69. At the very moment, the studio system was dying, and young, brash filmmakers like John Cassavetes and were bringing up films that were super cheap with amazing performances and amazing writing in them, and that engendered this whole radical shift in film into the early '70s. So that they pointed out that that happened at this pivot point in film.
 
 [00:12:23] Will:  
-So I was going to say the thing that hasn't happened as much with film as it has happened with online video and even TV to a lesser extent is that the democratization of the process hasn't gone down. And part of it is that you know with a podcast, the stuff that we have sitting on our desk would have cost $15,000 or $20,000 right 10 or 12 years ago. And now it's five less than $1,000 to get everything you need to have a three-person podcast in your living room.
+So I was going to say the thing that hasn't happened as much with film as it has happened with online video and even TV to a lesser extent is that the democratization of the process hasn't gone down. And part of it is that you know with a podcast, the stuff that we have sitting on our desk would have cost $15,000 or $20,000 right 10 or 12 years ago. And now it's five... less than $1,000 to get everything you need to have a three-person podcast in your living room.
 
 [00:12:46] Adam:  
 And this is why I love what Neill Blomkamp is doing with Oats Studio. I love that he is let's build a Roger Corman model where the quality now is 10 times what it was when Roger Corman was putting ships on sticks and filming them with cameras and make some compelling stories.
@@ -1148,7 +1148,7 @@ Exactly. And then there's one that's just lakeside properties,
 Right?
 
 [00:32:31] Norm:  
-And like. How many lakeside properties are there?
+And like, how many lakeside properties are there?
 
 [00:32:31] Will:  
 Oh,

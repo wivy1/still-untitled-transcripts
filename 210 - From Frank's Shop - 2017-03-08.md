@@ -164,7 +164,7 @@ I know that's a bold statement, but small mom and pop places like this that have
 Yes, that’s what I was gonna ask, yeah.
 
 [00:06:36] Adam:  
-Yes, we would, and they've got a it's called Photo Antiques, a museum dedicated to norm 19th century photography.
+Yes, we would, and they've got a it's called Photo Antiques, a museum dedicated to, Norm, 19th century photography.
 
 [00:06:47] Norm:  
 Wow!
@@ -188,7 +188,7 @@ Do you know? Did you know, for instance, you know how Kodak invented the little 
 Wow. Yeah, I guess they didn't want to be the subjects, or the men wanted to be the subjects. Did they have those cameras actually in the museum as well, and all on display in addition to the photos?
 
 [00:08:25] Adam:  
-Oh yeah, they had over 200 original like eight millimeter and Super 8 film cameras. It really was a museum to film with a jaw dropping collection. It was beautiful. Wow. $10 each for the tour, and like I said, I'm going back. The museum is called Photo Antiques. The exhibit they're about to open, and Abraham Lincoln opens in May, and that is there on East Ohio in Pittsburgh, Pennsylvania. And I was yeah, it was one of those. It was like the hidden gem you seek every kind every day. You walk out of the bus on tour.
+Oh yeah, they had over 200 original like eight millimeter and Super 8 film cameras. It really was a museum to film with a jaw dropping collection. It was beautiful. Wow. $10 each for the tour, and like I said, I'm going back. The museum is called Photo Antiques. The exhibit they're about to open, and Abraham Lincoln opens in May, and that is there on East Ohio in Pittsburgh, Pennsylvania. And I was yeah, it was one of those. It was like the hidden gem you seek every kind every day you walk out of the bus on tour.
 
 [00:09:02] Frank Ippolito:  
 That's so. I lived in Pittsburgh for a couple of years around my college age, and I sadly never found that place. So I'm gonna have to make a trip back to Pittsburgh to check it out.

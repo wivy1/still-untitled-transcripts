@@ -893,7 +893,7 @@ As like there's no feeling quite like coming through Kansas and being like, oh, 
 Right.
 
 [00:20:10] Will:  
-And then you realize, no, that's not a hill. That's the top of a 5,000 foot mountain peak that literally represents the divide between. Water flowing east and water flowing west from that point.
+And then you realize, no, that's not a hill. That's the top of a 5,000 foot mountain peak that literally represents the divide between water flowing east and water flowing west from that point.
 
 [00:20:20] Adam:  
 And let me also say, if you're nervous because you've got teenagers and they're totally addicted to screens that they're not going to look up, you don't get a very good cell reception for a good portion of that drive.
