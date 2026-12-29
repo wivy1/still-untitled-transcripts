@@ -419,7 +419,7 @@ I believe one's on the blimp as well.
 Yes, there are two on the blimp.
 
 [00:21:56] Adam:  
-I gave a whole bunch to Jack White's crew when he came and visited the cave, and I still get. Emails or texts from them as they travel around the world. Because what I like to do is take a Savage Industries sticker and I put it on the back of every hotel television that I encounter.
+I gave a whole bunch to Jack White's crew when he came and visited the cave, and I still get emails or texts from them as they travel around the world. Because what I like to do is take a Savage Industries sticker and I put it on the back of every hotel television that I encounter.
 
 [00:22:10] Norm:  
 Fits very appropriately.

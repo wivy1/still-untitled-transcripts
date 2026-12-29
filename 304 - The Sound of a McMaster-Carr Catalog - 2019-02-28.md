@@ -455,7 +455,7 @@ So, in this current political climate, which, if you follow me on Twitter I'm ta
 Yes, yes, Brooke Gladstone,
 
 [00:16:13] Adam:  
-Brooke Gladstone, Bob Garfield, they. So, if you're not familiar with on the media, it is basically a weekly compendium of analyzing media itself and how the world is being viewed through the different lenses of the different media that we imbibe.
+Brooke Gladstone, Bob Garfield, they. So, if you're not familiar with On the Media, it is basically a weekly compendium of analyzing media itself and how the world is being viewed through the different lenses of the different media that we imbibe.
 
 [00:16:29] Norm:  
 As and it's been long running, and it's been interesting to track it as media has changed.

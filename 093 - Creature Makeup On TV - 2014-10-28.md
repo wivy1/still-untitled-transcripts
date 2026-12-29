@@ -194,7 +194,7 @@ It was the coolest thing ever. Like it was my first time on set, on real set. It
 Buffy is amazing. Buffy was really amazing. They had a lot of fun with their makeup. They had a lot of fun within their budget, and because the drama was so good and the writing was so good, you often didn't mind that sometimes the makeups were a little bit crunchy.
 
 [00:04:51] Frank:  
-Some. I mean, that's not. Of the fault of the designers or the makeup artists, a lot of times that's fault just because of the amount of time that they have.
+Some. I mean, that's not of the fault of the designers or the makeup artists. A lot of times that's fault just because of the amount of time that they have.
 
 [00:04:57] Adam:  
 Exactly, exactly, and that's totally understandable.
@@ -395,7 +395,7 @@ And the whole time at ILM, I only ran into a couple of people who were like that
 Yeah.
 
 [00:09:51] Adam:  
-Yeah. I mean, and one was actually one was really open about it. I said, " Do you mind if I take pictures of the thing you're doing?" And he said, " Yeah, but I'm not going to tell you everything I know about it." And I was like, " Really?" And he goes, " Yeah, I know that's weird, but it's one of the things I get hired for a lot." And wow, I said that I'm sad about that. And he was like, " Yeah, I know.
+Yeah. I mean, and one was actually one was really open about it. I said, " Do you mind if I take pictures of the thing you're doing?" And he said, " Yeah, but I'm not going to tell you everything I know about it." And I was like, " Really?" And he goes, " Yeah, I know that's weird, but it's one of the things I get hired for a lot." And wow, I said that I'm sad about that. And he was like, " Yeah, I know."
 
 [00:10:19] Frank:  
 All right,

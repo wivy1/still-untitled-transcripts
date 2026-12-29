@@ -491,7 +491,7 @@ Really?
 And the exterior shots of the city is the best looking footage because he paid for high quality 35 mil B roll that they shot custom and there's a great shot of him and the other guy throwing a football in Golden Gate Park where they you know used to have like the Alice concerts and that's all San Francisco. There's the thing that I always find is the disconnect between the exterior stuff and the interior stuff. Right, you can have great exterior if it's really shot and not shot as in it's in San Francisco. You know that one street in L A. that looks like it's a S F alley or something, but like yeah, that stuff is always better than any of the interior stuff because interiors hardly match and rarely match.
 
 [00:28:19] Adam:  
-There was a during the whole. I mean, maybe you didn't watch Beverly Hills 90210 with the fervor that I did, but during the whole Emily Valentine section of BH Niner, Brandon went to her apartment in San Francisco, and they perfectly chose a San Francisco type apartment for her apartment. What is that ridiculous yet weirdly enjoyable Mark Ruffalo ghost film with Reese Witherspoon? That's another one in which she lives in a nice quintessential San Francisco apartment.
+There was a - during the whole - I mean, maybe you didn't watch Beverly Hills 90210 with the fervor that I did, but during the whole Emily Valentine section of BH Niner, Brandon went to her apartment in San Francisco, and they perfectly chose a San Francisco type apartment for her apartment. What is that ridiculous yet weirdly enjoyable Mark Ruffalo ghost film with Reese Witherspoon? That's another one in which she lives in a nice quintessential San Francisco apartment.
 
 [00:28:54] Will:  
 Oh God, this is like a late '90s, early 2000s thing, right?
@@ -629,7 +629,7 @@ Directed by Elaine May, who went on to direct Ishtar. So
 Don't take that as her the worst thing you could do for Elaine May is mention Ishtar. That's an early part of discussing her.
 
 [00:32:27] Will:  
-That's what I was going to say. My point was she got railroaded because of she had one commercial lack of success, got pushed into doing Ishtar, and then like didn't show up for like 15 years until Primary Colors came out. But I'm super excited to watch this movie and
+That's what I was going to say. My point was she got railroaded because of - she had one commercial lack of success, got pushed into doing Ishtar, and then like didn't show up for like 15 years until Primary Colors came out. But I'm super excited to watch this movie and
 
 [00:32:45] Adam:  
 Elaine May,

@@ -449,7 +449,7 @@ Got to hang out in the green room. Sat next to Bill Shatner. Did not say hi. He'
 I rode the escalator down to.
 
 [00:13:30] Adam:  
-And to be clear, I've met him. He's always been very gracious to me. I just didn't feel like interrupting him while he was sitting there looking at reading a book.
+And to be clear, I've met him. He's always been very gracious to me. I just didn't feel like interrupting him while he was sitting there looking at - reading a book.
 
 [00:13:37] Will:  
 Well, I've heard so many stories about him, like being rude to people who walk up to him. I mean, you're a different space. I have -

@@ -86,7 +86,7 @@ Uh, yeah, yeah, actually, just about a week. I left last Tuesday to head to Reno
 Wow.
 
 [00:03:45] Adam:  
-Yeah, that was really fun. Actually. Look, he and I might not get along on a day-to-day basis, but working together is something that's pretty much, like we understand each other's patterns in a way that is like falling off a log when we get together. Sometimes,
+Yeah, that was really fun. Actually. Look, he and I might not get along on a day-to-day basis, but working together is something that's pretty much, like we understand each other's patterns in a way that is like falling off a log when we get together sometimes.
 
 [00:04:01] Will:  
 Is this the first time you've seen him in a while?
@@ -116,7 +116,7 @@ Yeah, no, you get used to their patterns, and that's so that's actually a nice s
 Oh man! I would never have thought that a show comes together like that.
 
 [00:06:00] Adam:  
-Understand, understand. We've been working on an outline for a year. We have had ideas. We've been bouncing back and forth for months. We've had structures that we've gone through, but ultimately we ended up with so many props, so many pieces in the show that we do that require motion and activation, experimentation and demonstration. That there was a certain point at which you just had to get among the stuff and start writing into what it is to use it. Right. You can't do that in the abstract. So that's what really we spent five days doing and building several brand new pieces for the show.
+Understand, understand. We've been working on an outline for a year. We have had ideas. We've been bouncing back and forth for months. We've had structures that we've gone through, but ultimately we ended up with so many props, so many pieces in the show that we do that require motion and activation, experimentation and demonstration that there was a certain point at which you just had to get among the stuff and start writing into what it is to use it. Right. You can't do that in the abstract. So that's what really we spent five days doing and building several brand new pieces for the show.
 
 [00:06:40] Norm:  
 Some of the photos you shared were not in the venue you performed last night. Like it looked almost like a hotel, rented hotel ballroom or something. Can you describe it?

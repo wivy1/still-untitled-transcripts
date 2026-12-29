@@ -182,7 +182,7 @@ It's straddling that fine line of like a trade publication, which it kind of is
 Right.
 
 [00:07:22] Norm:  
-For people working in the industry, and a something that can still appeal to the mass market because if you watch Avengers or Solo, and I think you're educated enough at this point. And it's, I think a lot of what we do on Tested has follows the model of what Cinefex has been doing for so many years, decades.
+For people working in the industry, and a something that can still appeal to the mass market because if you watch Avengers or Solo, and I think you're educated enough at this point. And it's, I think a lot of what we do on Tested follows the model of what Cinefex has been doing for so many years, decades.
 
 [00:07:42] Adam:  
 Well, and you're somewhat educated, but boy sitting and reading through an entire article of Cinefex is it's a deep dive, and it's deeper than you think.

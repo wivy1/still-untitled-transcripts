@@ -290,7 +290,7 @@ And it opens up in the back, and
 You put on your halo mask, and the Tom Cruise jumps out and you follow after.
 
 [00:20:18] Ariel:  
-Yeah, so that was actually pretty comfortable considering on the way. Back from Antarctica, so coming back, the runways as the summer goes on, the runways start melting, and then different planes are not allowed to fly in anymore. And so I had to take a smaller plane on the way back, which was a C 130, which is a four propeller plane.
+Yeah, so that was actually pretty comfortable considering on the way back from Antarctica. So coming back, the runways as the summer goes on, the runways start melting, and then different planes are not allowed to fly in anymore. And so I had to take a smaller plane on the way back, which was a C 130, which is a four propeller plane.
 
 [00:20:18] Norm:  
 Vietnam era.

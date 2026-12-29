@@ -653,7 +653,7 @@ What's the name for that type of podcast? It's like when they did the Hamilton o
 Yeah. Oh,
 
 [00:17:04] Norm:  
-Yeah. Where they dissect. This thing,
+Yeah. Where they dissect this thing,
 
 [00:17:06] Adam:  
 The room where it happened,
