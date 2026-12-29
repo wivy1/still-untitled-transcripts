@@ -323,7 +323,7 @@ It's the reveals, and because the last film, Last Jedi, did not satisfy for some
 Right?
 
 [00:06:52] Norm:  
-Reveal, reveal, impact, and then also the other thing is I was thinking back a lot to honestly End Game, which came out this year.
+Reveal, reveal, impact, and then also the other thing is I was thinking back a lot to honestly Endgame, which came out this year.
 
 [00:06:59] Adam:  
 Yeah, I can. Endgame is all is this year, and

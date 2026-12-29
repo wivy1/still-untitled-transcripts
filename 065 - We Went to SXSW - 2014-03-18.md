@@ -140,7 +140,7 @@ Doing a shorthand that uses the word sounds.
 Right,
 
 [00:02:46] Adam:  
-And I have seen the mistakes that I have seen the syntactical mistakes on the television closed captioning live television is specifically oh you. I have a homonym there,
+And I have seen the mistakes that I have seen the syntactical mistakes on the television closed captioning live television is specifically, "Oh, you have a homonym there,"
 
 [00:02:59] Will:  
 Right?

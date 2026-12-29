@@ -584,7 +584,7 @@ Yeah.
 So less I had suffered the illusion that Alan Moore was simply cantankerous, but the fact is, is no, no, no, with his fans and those things, he is a picture of grace and loveliness, and it's important to recognize that there are all these facets.
 
 [00:14:51] Will:  
-But my understanding is that his his he's so connected to the work that when he feels like the other stuff doesn't. Other people that are working on it don't live up to it. He he just can't mentally handle.
+But my understanding is that he's so connected to the work that when he feels like the other stuff doesn't. Other people that are working on it don't live up to it. He he just can't mentally handle.
 
 [00:15:01] Norm:  
 Well, there's no point because he wrote what he wrote was for that medium, for that era, and it stands on his own. And I think Damon Lindelof has acknowledged that that while he is writing he wrote the show and agreed to do the show purely as a fan. Yeah. And his big takeaway is if people watch the show, arms folded, and like in you know when the show aired when premiered and you know not trusting Damon Lindelof, Lindelof's ability to wrap up a series and write a satisfying show, if they still didn't feel like it hit the mark, but felt like okay, I understand that Damon Lindelof loves Watchmen, then that's all he really wanted to get out of this. He

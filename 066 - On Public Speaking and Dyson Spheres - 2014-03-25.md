@@ -731,7 +731,7 @@ There's a giraffe outside waiting for you.
 Oh my god. On the flip side, people are taking great speeches and then throwing visuals in front of them.
 
 [00:21:49] Adam:  
-Yes, that's a, got a long history.
+Yes, that's got a long history.
 
 [00:21:51] Norm:  
 Yes, and even though it wasn't the same person, you know, it was a great famous speech, but it's evoking those images a shared sense of imagery.
