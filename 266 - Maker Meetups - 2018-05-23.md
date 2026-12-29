@@ -998,13 +998,13 @@ I haven't watched that yet. Is it great?
 The outtake.
 
 [00:28:50] Norm:  
-If you the outtake, if you watch it, it's like there are two videos, total of like three minutes, but it will make you smile and laugh. It's basically they stay in character.
+If you the outtake, if you watch it, it's like there are two videos, total of like three minutes, but it will make you smile and laugh. It's basically they stay in character,
 
 [00:28:59] Adam:  
 Yeah.
 
 [00:28:59] Norm:  
-While the film crew is trying to get this one gag.
+While the film crew is trying to get this one gag,
 
 [00:29:02] Adam:  
 Yeah.
