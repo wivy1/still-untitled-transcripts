@@ -539,7 +539,7 @@ For this year,
 Okay.
 
 [00:17:39] Will:  
-And watched a simple favor.
+And watched A Simple Favor.
 
 [00:17:43] Norm:  
 Yes,

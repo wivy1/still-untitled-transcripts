@@ -467,7 +467,7 @@ No 3D.
 No, I didn't see it in 3D.
 
 [00:12:13] Will:  
-If I never see another 3D movie again. I'm probably okay.
+If I never see another 3D movie again, I'm probably okay.
 
 [00:12:15] Adam:  
 I want to say one more thing about it for me is that it started right off the bat. I got choked up, and I got choked up at multiple, multiple, multiple points.

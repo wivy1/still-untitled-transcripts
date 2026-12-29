@@ -857,7 +857,7 @@ And I think that's the success of the film because it's hard to go into this fil
 Well, and
 
 [00:19:19] Norm:  
-And so. They do a good job of trying to subvert at least that expectation initially.
+And so they do a good job of trying to subvert at least that expectation initially.
 
 [00:19:24] Adam:  
 And to be honest, that scene where they're talking on the roof is one of those. Here's what Marvel gets so right is here's a kid in a superhero suit sitting on the corner of a roof, and a guy named Mysterio is landing next to him, and all you're paying attention to is the character dialogue.

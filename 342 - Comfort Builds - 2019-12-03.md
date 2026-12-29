@@ -368,7 +368,7 @@ Is that who is inside of it.
 Yeah.
 
 [00:11:58] Norm:  
-Yeah, that practical suit, which Weta Workshop made, of course. They made just. The one, I believe,
+Yeah, that practical suit, which Weta Workshop made, of course. They made just the one, I believe,
 
 [00:12:03] Adam:  
 Yeah,
@@ -656,7 +656,7 @@ There are consequences to publicly taking off the helmet.
 This is the way.
 
 [00:18:42] Adam:  
-And as such, you have an actor, Pedro Pascal, who has to do the performance. At like mask work, right? Totally inside an armored costume, and he does an amazing job. But then you spend a tremendous amount of time on the series looking at this helmet because it's the head of the main character.
+And as such, you have an actor, Pedro Pascal, who has to do the performance at, like, mask work, right? Totally inside an armored costume, and he does an amazing job. But then you spend a tremendous amount of time on the series looking at this helmet because it's the head of the main character.
 
 [00:19:02] Norm:  
 And in any other context, it would be silly to have a lead character in a drama have dramatic dialogue exchanges while all they're doing is the physical movements of tilting and nodding their head.
