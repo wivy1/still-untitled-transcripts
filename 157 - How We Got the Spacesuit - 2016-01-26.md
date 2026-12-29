@@ -368,7 +368,7 @@ We are super super lucky as a city to get this and Tested will be covering key p
 Was it the type of art gallery that feels a little intimidating to go into, or kind of welcoming?
 
 [00:14:11] Adam:  
-No, no, no, no, no. There's it's not intimidating. It's not like a big white space like you run into at 49 Geary, where the big established art galleries in San Francisco tend to be housed. This is a small space. I'd say it's not much bigger than about 800 square feet.
+No, no, no, no, no. It's not intimidating. It's not like a big white space like you run into at 49 Geary, where the big established art galleries in San Francisco tend to be housed. This is a small space. I'd say it's not much bigger than about 800 square feet.
 
 [00:14:25] Norm:  
 Okay.

@@ -686,7 +686,7 @@ Exactly.
 Yeah.
 
 [00:23:18] Will:  
-Like how I I know I mean I know you work you're working at Daily Kos so your deadline I'm sure is upload the JPEG and mash the button and it goes at a specific and they put it up when they want. But what's your like? How do you what's your cutoff for story? Like, if, I’m sure Trump is great.
+Like how I know I mean I know you're working at Daily Kos so your deadline I'm sure is upload the JPEG and mash the button and it goes at a specific and they put it up when they want. But what's your like? How do you what's your cutoff for story? Like, if, I’m sure Trump is great.
 
 [00:23:39] Dan:  
 No, he's not. This is the misconception. But he's a walking cartoon. He's a walking caricature.

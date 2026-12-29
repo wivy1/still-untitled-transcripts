@@ -1517,7 +1517,7 @@ Yeah. So Norm, what's going on Tested this week?
 Uh oh. So last week we went to visit Ryan Nagata's shop, and we'll be back this week where Adam and Ryan talk more about spacesuits.
 
 [00:36:37] Adam:  
-And I this visiting shops, I really appreciate everyone's amazing comments and questions. And I, it's clear to me that we got to visit a lot more shops.
+And this visiting shops, I really appreciate everyone's amazing comments and questions. And I, it's clear to me that we got to visit a lot more shops.
 
 [00:36:47] Norm:  
 Yep.
@@ -1526,10 +1526,10 @@ Yep.
 It's just a great thing to do to see other people's philosophies. I want to visit somebody's tiny bedroom shop, tiny little you know condo shop, and somebody's giant big you know facility. So
 
 [00:36:59] Will:  
-I hope you'll get a Tom Sachs's studio next time you're in New York.
+I hope you'll go to Tom Sachs's studio next time you're in New York.
 
 [00:37:01] Adam:  
-We at some point we will get a visit to Tom Sachs's amazing studio, which is a sculpture in and of itself.
+At some point we will get a visit to Tom Sachs's amazing studio, which is a sculpture in and of itself.
 
 [00:37:08] Will:  
 So I guess that'll do it for us this week. Adam, you and I are talking at Maker Faire at the end of the month on different times and days.

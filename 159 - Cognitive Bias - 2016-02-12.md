@@ -566,7 +566,7 @@ Anyway, it doesn't matter.
 Ryan Seacrest.
 
 [00:13:27] Will:  
-Seacrest out. I mean, I think you're right. I think that the core of it, though, is that it's really hard to cope with the fact that you are one of an impossibly large number of people that are walking in the face of the planet. No matter how large your impact, unless you're one of a few dozen people, you it's almost impossible to make a measurable impact on what we've done, and that's how we get into all the trouble we get into as a species too.
+Seacrest out. I mean, I think you're right. I think that the core of it, though, is that it's really hard to cope with the fact that you are one of an impossibly large number of people that are walking in the face of the planet. No matter how large your impact, unless you're one of a few dozen people, it's almost impossible to make a measurable impact on what we've done, and that's how we get into all the trouble we get into as a species too.
 
 [00:13:54] Adam:  
 I think that if you could also crack open the brain of like the Koch brothers and those people who are funding the denial of climate change and climate science, you'd find you might find in some of them a feeling of like, damn straight, we are changing the world. That is power. I once knew someone who thought it was a bragable thing that in Manhattan trees only grow where humans say they grow, like that. That was a triumph.
