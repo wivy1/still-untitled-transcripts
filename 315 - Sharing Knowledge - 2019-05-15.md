@@ -224,7 +224,7 @@ Via YouTube.
 And they'll some of them are recording that on YouTube and putting it up. And so there's nothing better to have a paper explained than having somebody who's just read it try to explain it to all their peers.
 
 [00:08:23] Adam:  
-Oh my gosh, what a great! I had no idea this existed.
+Oh my gosh, what a great! I had no idea.
 
 [00:08:25] Kevin:  
 So you search for something and add journal club on YouTube.
