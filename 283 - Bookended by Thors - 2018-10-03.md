@@ -1666,23 +1666,23 @@ And now the Rule 34 Award for the Academy.
 [00:42:03] Norm:  
 But you are right. That we need criteria. Like, what is our criteria?
 
-[00:42:03] Adam:  
+[00:42:07] Adam:  
 Right.
 
-[00:42:03] Norm:  
+[00:42:08] Norm:  
 Is it,
 
 [00:42:09] Adam:  
-It’s character development? Is it great action sequences? Is it how affected emotionally we were?
+Is it the character development? Is it great action sequences? Is it how affected emotionally we were?
 
 [00:42:14] Norm:  
 The movie you enjoyed the most. You enjoy you would rewatch the most.
 
 [00:42:17] Will:  
-It's the movie you enjoyed the most. That's what it will always be.
+It's the movie you enjoyed the most. That's what it should always be.
 
 [00:42:19] Norm:  
-Okay, movie we were entertained by enjoyed the most.
+Okay, movie we were entertained by, enjoyed the most.
 
 [00:42:22] Will:  
 No, I said enjoyed, not entertained.

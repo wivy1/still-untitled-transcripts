@@ -233,7 +233,7 @@ Yeah,
 And it was more about the recording.
 
 [00:05:47] Adam:  
-It was more about the soul of the recording and his stance, which is lovely and poetic, is that when the needle never lifts, you are getting something much more directly. Akin to what was being recorded,
+It was more about the soul of the recording and his stance, which is lovely and poetic, is that when the needle never lifts, you are getting something much more directly akin to what was being recorded,
 
 [00:05:59] Will:  
 I and look, I can see that, right? You like you're at some point. It's the what's the prob- what's the logic problem where you have to walk half the distance to the thing and you're not.

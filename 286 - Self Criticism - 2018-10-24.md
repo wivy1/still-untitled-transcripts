@@ -14,10 +14,10 @@ I'm Adam,
 And I'm Norm.
 
 [00:00:07] Adam:  
-Hello, hello,
+Well, hello.
 
 [00:00:08] Will:  
-Gentlemen.
+Hello, gentlemen.
 
 [00:00:08] Norm:  
 Hello.
@@ -25,11 +25,11 @@ Hello.
 [00:00:10] Adam:  
 How’s it going? Good, good.
 
-[00:00:10] Will:  
+[00:00:12] Will:  
 That was a deep breath. That was a big sigh. That's like an end of podcast sigh.
 
 [00:00:15] Adam:  
-Oh, it's. I. Sorry, I've been. Is it Tuesday?
+No, it's... I... Sorry, I've been... Is it Tuesday?
 
 [00:00:19] Norm:  
 It is.

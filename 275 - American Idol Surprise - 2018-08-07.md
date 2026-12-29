@@ -2041,11 +2041,11 @@ Yes.
 [00:44:31] Will:  
 Oh, fascinating. Yeah. That's a good one.
 
-[00:44:32] Adam:  
+[00:44:34] Adam:  
 Oh, that's really cool. I had another thought, and it totally left because that idea was really nifty. Yeah. The odd pairings. No, I lost it.
 
 [00:44:42] Will:  
-God, I had I used to have a I have a list of good ones someplace I can't remember what they are I think I have them in my head.
+God, I have a list of good ones someplace. I can't remember what they are. I think I have them in my head.
 
 [00:44:46] Adam:  
 I think this is a good place to leave.
@@ -2092,23 +2092,23 @@ Get that chicken dinner, Will.
 [00:45:14] Will:  
 I love that chicken dinner. It's basically Battle Royale, the movie, the video game.
 
-[00:45:14] Adam:  
+[00:45:19] Adam:  
 All right.
 
-[00:45:14] Will:  
+[00:45:19] Will:  
 Unlicensed.
 
-[00:45:14] Adam:  
+[00:45:20] Adam:  
 Fabulous.
 
-[00:45:14] Will:  
+[00:45:20] Will:  
 Patent pending. See you guys next week.
 
 [00:45:22] Adam:  
 All right. Thanks, guys.
 
-[00:45:22] Norm:  
+[00:45:23] Norm:  
 Bye.
 
-[00:45:22] Adam:  
+[00:45:24] Adam:  
 Bye.
