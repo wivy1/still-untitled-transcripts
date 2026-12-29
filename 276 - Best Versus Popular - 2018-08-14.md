@@ -587,7 +587,7 @@ I know.
 Just letting that sentence go.
 
 [00:15:02] Norm:  
-But if you're a fan of filmmaking, and this is written and directed by Christopher McQuarrie, who's long now a longtime collaborator with Tom Cruise, he wrote Edge of Tomorrow, he directed Jack Reacher, he did some work on Valkyrie, also Tom Cruise he directed the last Mission Impossible. He did a Three hour long podcast with Empire Magazine
+But if you're a fan of filmmaking, and this is written and directed by Christopher McQuarrie, who's long now a longtime collaborator with Tom Cruise, he wrote Edge of Tomorrow, he directed Jack Reacher, he did some work on Valkyrie, also Tom Cruise he directed the last Mission Impossible. He did a three hour long podcast with Empire Magazine
 
 [00:15:02] Adam:  
 Really?

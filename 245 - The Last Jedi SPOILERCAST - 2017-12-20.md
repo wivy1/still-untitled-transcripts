@@ -1382,7 +1382,7 @@ With the force. Yeah,
 And I don't think it's that one kid. Is like the next coming. It's all kids. Right. It's the end of Buffy. It's all the potentials getting all the power.
 
 [00:43:00] Adam:  
-This is what the last Jedi means: is that this is the Force's ability to be used for good is no longer in the hands of a single people who are training each other.
+This is what the last Jedi means, is that this is the Force's ability to be used for good is no longer in the hands of a single people who are training each other.
 
 [00:43:09] Will:  
 It's a diaspora of the Force,

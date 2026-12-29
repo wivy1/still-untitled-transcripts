@@ -1115,7 +1115,7 @@ K-2SO.
 Him and Bodhi, the tie is it's like I don't know. They're both amazing characters. I want more from them.
 
 [00:27:06] Adam:  
-Here's the thing: is I've often said, and I said this on the podcast. I think one of the big differences between the original Star Wars films and the prequels is that the prequels have no real sense of humor. And
+Here's the thing is I've often said, and I said this on the podcast. I think one of the big differences between the original Star Wars films and the prequels is that the prequels have no real sense of humor. And
 
 [00:27:22] Unknown speaker:  
 That's right.

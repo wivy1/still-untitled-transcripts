@@ -443,7 +443,7 @@ Right, right. This is this is an important. I mean, I don't know that that's act
 But that's the sort of the sweet discussion between them is that this is an issue, and you do get to see them talk racial politics in a way that makes her seem quite woke, and to makes them seem really kind of sweet. Although there are some little tiny around the corners that don't necessarily draw attention to themselves, but become much bigger later.
 
 [00:23:57] Will:  
-Well, so that's the thing: is like going in if you don't. So I assume you went in completely clean, right? You had no idea what was going on.
+Well, so that's the thing is like going in if you don't. So I assume you went in completely clean, right? You had no idea what was going on.
 
 [00:24:05] Adam:  
 I had watched the very first trailer way back when, and I hadn't paid attention to anything since then.

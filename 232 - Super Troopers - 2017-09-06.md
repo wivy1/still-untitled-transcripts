@@ -866,7 +866,7 @@ That story, by the way, of Kathy Kennedy walking in as I did - that is totally t
 Oh,
 
 [00:28:03] Adam:  
-Can I tell you? I have a specific pet peeve: is when your supervisor goes, " Oh, yeah, I know we're supposed to work till seven, but now it looks like we'll get out of here at 4:30." And you're like, " Oh my god! Wow, that’s us" And then at like four, it's like, " Nope, we’re staying"
+Can I tell you? I have a specific pet peeve, is when your supervisor goes, " Oh, yeah, I know we're supposed to work till seven, but now it looks like we'll get out of here at 4:30." And you're like, " Oh my god! Wow, that’s us" And then at like four, it's like, " Nope, we’re staying"
 
 [00:28:18] Ryan Kiser:  
 Oh, why would you do that? That's harsh. That’s right.

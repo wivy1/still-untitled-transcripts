@@ -305,7 +305,7 @@ Yeah. We were talking about this yesterday because this is a costume that, and i
 Seven collaborators from all over the world
 
 [00:05:59] Norm:  
-Have worked on it, and this is something that absolutely happens in cosplaying in general, right? When communities of people come together, sometimes when there are Themes for costumes people do runs of things, and I asked you how difficult is it to make the third one or the fourth one, and you know, when you're thinking about building a costume like this, I know you want to put a lot of effort in whether it's machining something or painting something up, but do you think about, well, ooh, this is a costume that's gonna be really difficult to make a second one?
+Have worked on it, and this is something that absolutely happens in cosplaying in general, right? When communities of people come together, sometimes when there are themes for costumes people do runs of things, and I asked you how difficult is it to make the third one or the fourth one, and you know, when you're thinking about building a costume like this, I know you want to put a lot of effort in whether it's machining something or painting something up, but do you think about, well, ooh, this is a costume that's gonna be really difficult to make a second one?
 
 [00:06:30] Adam:  
 It's a really good question. So understand that for the various vendors I had for this costume, part of the cost of so I had everybody make two of everything. Part of the cost of that is they're figuring out how to make this thing. So I'm paying their R and D costs as well as the supply costs, right, for the item that I actually bought from them. Which means that the next one I get, if I ordered another one, it would be a little bit cheaper.

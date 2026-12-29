@@ -1175,7 +1175,7 @@ Right. So, Apollo 13 is like my favorite scene in Apollo 13 is when they're maki
 Yes,
 
 [00:45:52] Andy Weir:  
-Basically the mailbox as it was called, right? That's like one of my favorite scenes of any kind in cinematic history, And so I want -
+Basically the mailbox as it was called, right? That's like one of my favorite scenes of any kind in cinematic history. And so I want -
 
 [00:45:59] Adam:  
 Mine too,

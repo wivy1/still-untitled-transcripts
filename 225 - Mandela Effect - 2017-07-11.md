@@ -164,7 +164,7 @@ Right. Yeah. Well, and there is pinball machines are filled with them nowadays.
 Yeah.
 
 [00:03:18] Jeremy:  
-They all used to be physical switches, and then they moved to optical switches. So that's a possibility too: is just to put IR holes maybe in the bottom of the card so that it would read that way. Or yeah, there is a
+They all used to be physical switches, and then they moved to optical switches. So that's a possibility too, is just to put IR holes maybe in the bottom of the card so that it would read that way. Or yeah, there is a
 
 [00:03:34] Norm:  
 What's the smallest form factor card you could put you can make that would still have that magnet inside a specific location?

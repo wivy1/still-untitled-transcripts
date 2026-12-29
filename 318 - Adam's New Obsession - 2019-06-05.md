@@ -1151,7 +1151,7 @@ An impossible project.
 It's very difficult to make. This has a lot of those elements.
 
 [00:28:39] Will:  
-Um, Maybe, maybe this will knock the. If this does well, this will knock the trees.
+Um, maybe, maybe this will knock the - if this does well, this will knock the trees.
 
 [00:28:42] Norm:  
 He has a deal with Amazon, yeah.

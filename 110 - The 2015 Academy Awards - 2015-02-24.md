@@ -455,7 +455,7 @@ Runs organization, and they recruit new members. They offer invitations to new m
 Where do they invite members? Is it just people from the film community?
 
 [00:11:06] Norm:  
-Okay, the people who are invited. They were. It's about 200 members every year, and the list of people who are invited. It's out there. You can You know who's in the academy. The average age is still about 60,
+Okay, the people who are invited. They were. It's about 200 members every year, and the list of people who are invited. It's out there. You can - you know who's in the academy. The average age is still about 60,
 
 [00:11:16] Will:  
 Sixty-seven.

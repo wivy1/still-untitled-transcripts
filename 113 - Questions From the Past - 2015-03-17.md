@@ -140,7 +140,7 @@ It's subconscious. He's not even there.
 No, and it is really important. Same thing for me doing MythBusters, right? I'm talking on camera. I'm not thinking about the camera. I'm thinking about the story. I'm thinking about the narrative. I have my own thoughts. And when someone comes in who's nervous, I can actually take some of my mental energy and give it to them to slow time down for them.
 
 [00:07:58] Will:  
-Well, and one of the things we've always found with the stuff that we do, even, is that If people are knowledgeable and passionate about something, then it doesn't matter if they're camera trained or not. Once you can get them to the point that they're just talking, talking about the thing that they love,
+Well, and one of the things we've always found with the stuff that we do, even, is that if people are knowledgeable and passionate about something, then it doesn't matter if they're camera trained or not. Once you can get them to the point that they're just talking, talking about the thing that they love,
 
 [00:07:58] Unknown speaker:  
 Yeah.

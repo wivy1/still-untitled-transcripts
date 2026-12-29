@@ -425,7 +425,7 @@ Manufactured
 Manufactured by computer from a database so is is it impossible for to make a juggalo face then
 
 [00:14:34] Adam:  
-Oh no no no no no well here's the other aspect of this is it's easy to feel a little like oh my god they're coming for me but I really appreciate that paper of record like the Times is writing a deep dive into this we are right now as a society and culture across the world having this discussion is this a value to have me being tracked like this and the Paper and the reporters are really writing about it in a way that I find is engendering a public debate. The question is, how much do you sign over, and how clear is what you're signing over when you're in the process of doing it? These are the questions that we need to ask and to decide on what is our value.
+Oh no no no no no well here's the other aspect of this is it's easy to feel a little like oh my god they're coming for me but I really appreciate that paper of record like the Times is writing a deep dive into this we are right now as a society and culture across the world having this discussion: Is this a value to have me being tracked like this? And the paper and the reporters are really writing about it in a way that I find is engendering a public debate. The question is, how much do you sign over, and how clear is what you're signing over when you're in the process of doing it? These are the questions that we need to ask and to decide on what is our value.
 
 [00:15:13] Norm:  
 In weighing cost benefit, the benefits are tangible; the costs are not. They're incredibly intangible.

@@ -473,7 +473,7 @@ Right. That okay. This is super, super, super cool.
 Was it just so they could track it?
 
 [00:14:11] Adam:  
-No, Okay. It was so that they could track how well it was doing. Here's the thing about Sputnik: is in order to send its radio signals, it used tube technology, right?
+No, okay. It was so that they could track how well it was doing. Here's the thing about Sputnik is in order to send its radio signals, it used tube technology, right?
 
 [00:14:11] Norm:  
 Oh, radio tubes. Yeah.

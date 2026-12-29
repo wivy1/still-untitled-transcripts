@@ -293,7 +293,7 @@ Somebody, I want to say Laura Hall on my Twitter feed, who's a game designer in 
 Right.
 
 [00:07:04] Will:  
-But one of them was that it was designed to be pretty and not to be legible, like the actual envelopes. You couldn't like it; didn't have in big letters
+But one of them was that it was designed to be pretty and not to be legible, like the actual envelopes. You couldn't, like - it didn't have in big letters
 
 [00:07:11] Adam:  
 Right.
@@ -623,7 +623,7 @@ And then how it goes back full circle to the very end, the very last scene nails
 Yeah, it's the very last scene. It's been a while since I saw it. The very last scene is when Killmonger.
 
 [00:18:09] Norm:  
-No, no, it's in,. In when they go back to Oakland.
+No, no, it's in when they go back to Oakland.
 
 [00:18:12] Will:  
 Oh,

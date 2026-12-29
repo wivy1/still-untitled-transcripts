@@ -1112,7 +1112,7 @@ There is clearly some fear behind it because as I picture my future, I picture m
 I mean, I think so. In the early days of us working with you at Tested, I think the first maybe two years, a lot of the projects were things that you'd been working on for like five plus years.
 
 [00:32:51] Adam:  
-Right, We were filming the tail end of the long term.
+Right, we were filming the tail end of the long term.
 
 [00:32:53] Will:  
 We did ZF1, the Mechahand from Hellboy. There were a lot of projects that had been kind of stewing for you for a really long time. In some cases, that then we caught up on it. And the thing that's been fascinating for me to watch from the outside now is over the last two or three years, you've been doing more kind of start to finish projects that have been things that you wanted to do clearly for a really long time, and then kind of had never had an excuse. Like I think in a lot of ways, Tested is a good excuse for you to do some of this stuff.

@@ -980,7 +980,7 @@ I wasn't saying that.
 No, no, no, no. I know, but I'm just saying like that. I think that that is a deliberate choice by the film. Probably this one, maybe not so much on. Blade Runner originally to highlight that the replicants are a created slave race to drive. I mean, that's the that that's the that's the non superficial theme of the film. And
 
 [00:30:15] Norm:  
-I mean, and from a macro level, that's what makes this so awesome: is that it's Roy Batty's story, it's not Deckard's story. And then, I mean, he dies at the end, and it is Roy Batty's theme.
+I mean, and from a macro level, that's what makes this so awesome is that it's Roy Batty's story, it's not Deckard's story. And then, I mean, he dies at the end, and it is Roy Batty's theme.
 
 [00:30:25] Will:  
 Does he die at the end?

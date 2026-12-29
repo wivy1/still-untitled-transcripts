@@ -71,7 +71,7 @@ I'm not even sure that's correct, Norm. It's more like the entire time it tours,
 Is that what they say at Disney World?
 
 [00:02:26] Adam:  
-That's a Disney concept: is to take something that's really good and make it just one notch better. It's called plussing.
+That's a Disney concept, is to take something that's really good and make it just one notch better. It's called plussing.
 
 [00:02:32] Will:  
 So I had a boss who told me when I wrote something that everything I wrote should be the best thing I've ever written, which I said was like that's a horrible, monstrous thing to say to somebody. But like you should always be getting better. Yeah, if you're on a daily deadline, it's maybe a little harder. But if you're doing monthly, you should be able to make everything better than the one that came before.

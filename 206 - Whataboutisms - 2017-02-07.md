@@ -1025,7 +1025,7 @@ See hard ground and rocks below you.
 Yeah, you see what's actually below you.
 
 [00:35:46] Adam:  
-And here's the best part: is going up, you're like, " Ooh, this is scary! This is scary!" You get up, you look, you have lunch. It's nice up here, and then you realize you've got to go down, which is twice as bad because it looks twice as far when you're facing the incline, facing away from the incline.
+And here's the best part is going up, you're like, " Ooh, this is scary! This is scary!" You get up, you look, you have lunch. It's nice up here, and then you realize you've got to go down, which is twice as bad because it looks twice as far when you're facing the incline, facing away from the incline.
 
 [00:36:00] Simone:  
 It's terrifying. Yeah, terrifying. I actually had a nightmare tonight, or like last night, about skiing.

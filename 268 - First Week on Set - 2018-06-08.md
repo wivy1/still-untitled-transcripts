@@ -161,7 +161,7 @@ We ended up calling up Ritual, and we hired a barista baristo to come over for a
 Like 90% of it is getting your grind right, and then once you've done that, then everything else kind of works itself out.
 
 [00:04:58] Adam:  
-And I actually I bought a grinder that kind of failed. It was a conical burr grinder, which I that was easy to figure out that that's the best grinder for a consistent grind. And then I bought one, and it wasn't quite great. And I think I brought it and gave it to You or Norm? I can't remember.
+And I actually I bought a grinder that kind of failed. It was a conical burr grinder, which I that was easy to figure out that that's the best grinder for a consistent grind. And then I bought one, and it wasn't quite great. And I think I brought it and gave it to you or Norm? I can't remember.
 
 [00:05:13] Will:  
 Rancilio Rocky, I think is What you had before, right?

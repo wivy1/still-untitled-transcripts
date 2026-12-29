@@ -773,7 +773,7 @@ Yeah, yeah,
 And that was really fun. I was using the same techniques that we had used to build those sets for the film for the mini for the bigatures for Star Wars Episode One, except I was doing this in my little shop over on Bartlett Street.
 
 [00:29:33] Norm:  
-It is a Really fun, and you can deep dive in a hobby that you can really deep dive into on places like Instagram.
+It is a really fun, and you can deep dive in a hobby that you can really deep dive into on places like Instagram.
 
 [00:29:39] Adam:  
 I should find those photos. We could put them up.
