@@ -80,7 +80,7 @@ They do, significantly. One of them reminds me a lot of Jamie, but only because
 The mustache.
 
 [00:02:07] Adam:  
-No, because he's very recalcitrant and does not want to do the thing you expect to be done, and that is a very that is a key personality trait of Jamie's. Yeah. If you give Jamie a range of parameters, he's always going to go, " Well, what's the upside down and backwards version of this? What is the way no one's looking at this? How could I do this in a way that has never been tried before? Even just to say a joke, yeah. So this young man reminds me very much of that,
+No, because he's very recalcitrant and does not want to do the thing you expect to be done, and that is a very that is a key personality trait of Jamie's. Yeah. If you give Jamie a range of parameters, he's always going to go, "Well, what's the upside down and backwards version of this? What is the way no one's looking at this? How could I do this in a way that has never been tried before?" Even just to say a joke, yeah. So this young man reminds me very much of that,
 
 [00:02:39] Norm:  
 And that's not something necessarily that he did for camera. It was the behind the scenes operating procedure that made what he did.

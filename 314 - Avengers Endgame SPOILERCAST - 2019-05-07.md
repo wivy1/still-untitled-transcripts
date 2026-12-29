@@ -359,7 +359,7 @@ Like it helps them get into the.
 They'll make a suggestion. Hey, maybe you should have a beard in this next one.
 
 [00:08:28] Adam:  
-I remember was as I was watching Infinity War again. I was remembering reading that the Russo brothers, when they brought in all the Wakanda cast for the big battle, they were they said upfront to the cast, " Hey, we weren't on set for Black Panther, so we're going to rely on you guys as the canon repository of what these battles might look like, how these folks might behave. You got to help us build this action correctly.
+I remember was as I was watching Infinity War again. I was remembering reading that the Russo brothers, when they brought in all the Wakanda cast for the big battle, they were they said upfront to the cast, " Hey, we weren't on set for Black Panther, so we're going to rely on you guys as the canon repository of what these battles might look like, how these folks might behave. You got to help us build this action correctly."
 
 [00:08:51] Norm:  
 That's awesome.
