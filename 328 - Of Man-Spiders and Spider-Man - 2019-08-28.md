@@ -1193,7 +1193,7 @@ Spider Verse is in the so we were talking about this before the podcast. There i
 I think somebody. I think they just sacked enough executives as they were going. That was you know
 
 [00:30:16] Adam:  
-Like just it was so sing. It Spider Verse is so singular and such a unique and perfect vision. It's. I'm so happy it exists.
+Like, just, Spider Verse is so singular and such a unique and perfect vision. I'm so happy it exists.
 
 [00:30:23] Will:  
 It's like the matrix.

@@ -419,15 +419,15 @@ Indeed, it did. Out of the Office of Science and Technology Policy under under t
 It's a lot of organizers, a lot of people who have had experience setting up,
 
 [00:13:14] Adam:  
-exactly.
+Exactly.
 
 [00:13:15] Norm:  
 Lots of makerspaces, or are starting their first one,
 
-[00:13:15] Adam:  
-exactly.
+[00:13:17] Adam:  
+Exactly.
 
-[00:13:15] Norm:  
+[00:13:18] Norm:  
 Yeah, open to the public.
 
 [00:13:19] Adam:  

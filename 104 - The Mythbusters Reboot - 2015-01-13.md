@@ -911,7 +911,7 @@ That is not something. That is something that's tough to get right.
 Well, especially if you get one shot at it,
 
 [00:31:33] Adam:  
-It is. And the one that he got that got the gasp at Comic Con was I was braiding a whip for the Indy episode. This. This clip is online, so it's not really a spoiler. I'm braiding a whip, and he has the camera underneath, pointed up, tracking with my hands. And this is also me working with him. He's like, " Where? Whenever I'm building, it's like, 'Where are you going to be? I'm going to be within this frame.' And then he shows me the frame. Okay, make it up a little bit because I'm probably going to. All right, now, okay. How long is this going to take?
+It is. And the one that he got that got the gasp at Comic Con was I was braiding a whip for the Indy episode. This. This clip is online, so it's not really a spoiler. I'm braiding a whip, and he has the camera underneath, pointed up, tracking with my hands. And this is also me working with him. He's like, " Where? Whenever I'm building, it's like, 'Where are you going to be? I'm going to be within this frame.' And then he shows me the frame. Okay, make it up a little bit because I'm probably going to... All right, now, okay. How long is this going to take?
 
 [00:32:05] Unknown:  
 Like
