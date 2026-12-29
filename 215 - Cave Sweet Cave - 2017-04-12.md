@@ -131,7 +131,7 @@ Yeah,
 So you'll be shocked at what they remember and what they don't. Like they're much more astute, but the sense of time they definitely do not have.
 
 [00:04:38] Adam:  
-Well, yeah, I think there's plenty of memory because I notice it on the dogs too when I take them through sections of town near dog parks I frequent. They're like, " What's going on?" But yeah, I think that their sense of temporal distance is is very different than ours.
+Well, yeah, I think there's plenty of memory because I notice it on the dogs too when I take them through sections of town near dog parks I frequent. They're like, " What's going on?" But yeah, I think that their sense of temporal distance is very different than ours.
 
 [00:04:54] Will:  
 And the going to dog parks is funny because when we go to a dog park that Chloe hasn't been to in like nine years, she still does exactly the same stuff that she did when we took her there when she was a puppy, right? She goes in, she goes under the same bench, she sniffs around, she goes over and gets a drink of water, and then she goes and does a lap and checks out the yeah.

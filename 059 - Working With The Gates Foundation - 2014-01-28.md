@@ -608,7 +608,7 @@ So I have one last question,
 Yeah,
 
 [00:18:49] Will:  
-And then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire I kind of you kind of want to say, man, I really love X. What is X? What like? What's the? What's? Is it just? Oh, it's so nice to meet you. When you're introduced to Bill,
+And then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire you kind of want to say, "Man, I really love X." What is X? What, like - what's the - what's - is it just, "Oh, it's so nice to meet you"? When you're introduced to Bill,
 
 [00:19:07] Adam:  
 What did I say? I said I shook his hand and I said it's really a pleasure to meet you. I'm a really big fan of your work. I'm that's
