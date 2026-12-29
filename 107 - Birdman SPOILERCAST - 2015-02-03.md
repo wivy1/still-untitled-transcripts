@@ -239,7 +239,7 @@ I thought it was terrific. I thought the premise was really interesting.
 Wow!
 
 [00:05:15] Norm:  
-So that was great. And then another. It's a movie that was actually at South by Southwest, and I wanted to see it there, didn't see it. It is on iTunes now, called The Infinite Man. And
+So that was great. And then another - it's a movie that was actually at South by Southwest, and I wanted to see it there, didn't see it. It is on iTunes now, called The Infinite Man. And
 
 [00:05:28] Adam:  
 I haven't heard of this.
@@ -665,7 +665,7 @@ She's incredible.
 She was wonderful in Oblivion.
 
 [00:16:14] Adam:  
-Yeah, I loved her in Oblivion, and she's shows a range in this film that takes Oblivion and kicks it down the stairs and takes its lunch money. And I really enjoyed Oblivion as a piece of bubble gum.
+Yeah, I loved her in Oblivion, and she's - shows a range in this film that takes Oblivion and kicks it down the stairs and takes its lunch money. And I really enjoyed Oblivion as a piece of bubble gum.
 
 [00:16:24] Will:  
 Oblivion was a popcorn, yeah.

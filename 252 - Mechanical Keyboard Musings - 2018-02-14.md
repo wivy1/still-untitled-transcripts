@@ -539,7 +539,7 @@ I have a friend who collects typewriters I'm gonna ask them
 He I mean I'm sure that everybody has a different feeling.
 
 [00:12:00] Adam:  
-Actually, no two people collect. Typewriters.
+Actually, no, two people collect typewriters.
 
 [00:12:01] Norm:  
 I was going to say, of course you do, is it Mister?
@@ -1601,7 +1601,7 @@ You said it. Now it'll probably happen. Here's
 How. All right.
 
 [00:39:03] Will:  
-That was awesome. Anything special on the site.
+That was awesome. Anything special on the site?
 
 [00:39:05] Norm:  
 Yeah. We are ramping up on all of our Aardman animations coverage.

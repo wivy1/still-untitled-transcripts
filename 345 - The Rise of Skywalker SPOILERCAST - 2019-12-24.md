@@ -467,7 +467,7 @@ And to me that makes it feel very much like old Star Wars.
 Yes, yes. But to your point, this movie I feel like the concept art and what they put on screen is equal.
 
 [00:10:55] Adam:  
-It's One to one.
+It's one to one.
 
 [00:10:56] Norm:  
 Yeah,

@@ -1196,7 +1196,7 @@ I -
 So exciting.
 
 [00:30:19] Will:  
-Yeah, the scene in the middle where they where Scarlett Johansson and Chris Evans find the go to his training grounds and they find the Hydra scientist in the computer, and it's amazing. It's great.
+Yeah, the scene in the middle where Scarlett Johansson and Chris Evans find the - go to his training grounds and they find the Hydra scientist in the computer, and it's amazing. It's great.
 
 [00:30:32] Norm:  
 The fight scenes were also very well shot. There, you could actually see what was going on.

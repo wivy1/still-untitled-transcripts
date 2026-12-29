@@ -635,7 +635,7 @@ But the plaster will be about right. Right,
 Plaster should be about. It's going to be slightly lighter than water. Again, you could throw in a lead ingot into the middle if you wanted.
 
 [00:25:20] Will:  
-Okay, I think that's a good place to start if nothing else. David Martin wants to know how often do you wreck your glasses at work, Adam?
+Okay, I think that's a good place to start if nothing else. David Martin wants to know, "How often do you wreck your glasses at work, Adam?"
 
 [00:25:28] Adam:  
 Oh, how often do I wreck my glasses? I don't think I've wrecked them very much at work. They've certainly split in the middle.

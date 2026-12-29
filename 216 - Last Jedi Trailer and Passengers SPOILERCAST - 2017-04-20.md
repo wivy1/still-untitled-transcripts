@@ -67,7 +67,7 @@ Yeah.
 [00:01:29] Adam:  
 So one broke down outside of the shop here, and I went out to taunt them and say hi, and an ice cream cart came by at the same time.
 
-[00:01:38] Unknown speaker:  
+[00:01:38] Norm:  
 Oh, that's perfect.
 
 [00:01:39] Adam:  

@@ -539,7 +539,7 @@ It was those are astonishing.
 Those are Greg Cannom did those makeups. Yeah, him and his crew, and you know I'm sure he's got. There's a lot of people, but Greg Cannom’s shop did all that stuff.
 
 [00:14:18] Norm:  
-So when you're watching a movie or a TV show, what are the things you look for and say, "Oh, that's a really good job with that makeup," or that the way they made that skin move.
+So when you're watching a movie or a TV show, what are the things you look for and say, "Oh, that's a really good job with that makeup," or that the way they made that skin move?
 
 [00:14:27] Adam:  
 The first I'm just saying as a layperson on this, I always notice if the hair is bad, and it's really one of those weird like some people spend a lot on the makeup and then not a lot on the hair, and you're like, " What the hell are you guys doing?"

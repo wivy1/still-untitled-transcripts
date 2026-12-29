@@ -293,7 +293,7 @@ Hmm. They did this with a collaboration with the University of San Diego, so stu
 Yeah. Sure.
 
 [00:05:41] Norm:  
-And the Museum of California has the whole history of California, so it's very appropriate because it's a big part of culture. I went anticipating like, oh, this is great. Like, it's going to be an exhibit about all the things I love about Comic Con.
+And the Museum of California has the whole history of California, so it's very appropriate because it's a big part of culture. I went anticipating like, "Oh, this is great. Like, it's going to be an exhibit about all the things I love about Comic Con."
 
 [00:05:51] Frank:  
 Did they just make you wait in line for half a day?

@@ -176,7 +176,7 @@ Depends on how small the magnet is. I mean, really,
 So you can do pretty small.
 
 [00:03:45] Adam:  
-Yeah, what I've got on well, these cards are specific size; they're Canon to Star Trek, and I've I machined three grooves in each one, and in some I have a magnet in one, and some I have a magnet in one of three places, and then I have a couple with two magnets. I can't even remember.
+Yeah, what I've got on well, these cards are specific size; they're canon to Star Trek, and I've I machined three grooves in each one, and in some I have a magnet in one, and some I have a magnet in one of three places, and then I have a couple with two magnets. I can't even remember.
 
 [00:04:01] Jeremy:  
 Yeah, I thought there were three, and so there was a lot of configurations. I think there were more possibilities than we had cards to use.

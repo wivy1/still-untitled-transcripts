@@ -569,7 +569,7 @@ I am sad, and I am totally impressed. That's a train is my favorite way to trave
 I've never gone on a long train ride. I've always wanted to, and it's so hard to say. I'll tell you, like
 
 [00:11:48] Norm:  
-When you think of trains, because people, of course, Amtrak is fine way to commute, right? People do the and when you think of trains like Bart, it is row by row. You are sitting, and it's like an airplane.
+When you think of trains, because people, of course, Amtrak is fine way to commute, right? People do the and when you think of trains like BART, it is row by row. You are sitting, and it's like an airplane.
 
 [00:11:56] Adam:  
 Yeah.

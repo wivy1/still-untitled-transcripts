@@ -377,7 +377,7 @@ Yeah.
 But when you're going to get into a restaurant and the they have a cat flap kind of like a double door thing to keep the nuclear winter out, yeah, and keep the hot inside
 
 [00:11:34] Adam:  
-the airlock.
+The airlock.
 
 [00:11:35] Will:  
 And people are really incredible. Like somebody offered to help me with my coat when I was there in January, and I was like, I thought I was getting mugged. Right, I thought they were trying to lift my wallet. I was like yeah. But yeah, like people are incredibly kind. The drivers are polite. They let people in. They merge. All the things that nobody does here. It's it was lovely.

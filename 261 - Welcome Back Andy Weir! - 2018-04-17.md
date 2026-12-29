@@ -824,7 +824,7 @@ I'm just saying for the public.
 Oh,
 
 [00:24:31] Norm:  
-Well, we'll find you on tested.
+Well, we'll find you on Tested.
 
 [00:24:35] Andy:  
 Yeah, we'll be eating unicorn at the famous people's party that no one knows about. Right.

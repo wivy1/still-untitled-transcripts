@@ -110,7 +110,7 @@ I'm going to love them. And as far as I can see from the comments, no one's real
 I mean, people like them so much they've asked us to actually break it out, make its own separate podcast, and we just do a regular spoiler cast. I don't know that we can do that just logistically, because it's hard enough getting just one podcast done. But it's going to be another spoiler cast.
 
 [00:02:10] Adam:  
-We want to do another spoiler cast this time about the just an amazing book, an incredible achievement, and it's called The Martian.
+We want to do another spoiler cast this time about the - just an amazing book, an incredible achievement, and it's called The Martian.
 
 [00:02:19] Will:  
 I thought you were going to say this time it's personal.
@@ -128,7 +128,7 @@ Yes,
 It’s a book club.
 
 [00:02:27] Adam:  
-But what a book! And I keep on reading. I keep on getting tweets from tested members and from of my regular tweets. Thank you for recommending The Martian. I'm reading it. I've read it. I love it. It's incredible.
+But what a book! And I keep on reading - I keep on getting tweets from tested members and from of my regular tweets: "Thank you for recommending The Martian. I'm reading it. I've read it. I love it. It's incredible."
 
 [00:02:39] Norm:  
 What's the story behind The Martian, written by Andy Weir?

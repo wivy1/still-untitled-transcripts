@@ -281,7 +281,7 @@ Sounds like ninth grade.
 But they're not. Yes, but they're not learning about how to balance a checkbook.
 
 [00:06:30] Will:  
-Well, the things that they actually need to know, like here's here's how in car insurance and house insurance work.
+Well, the things that they actually need to know, like here's how in car insurance and house insurance work.
 
 [00:06:35] Norm:  
 Right. That's so funny.

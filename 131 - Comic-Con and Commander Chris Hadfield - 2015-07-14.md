@@ -362,7 +362,7 @@ The reason we're talking about it is because we're sitting in the shop
 Yeah.
 
 [00:10:58] Will:  
-Before a show, and we're like, "Hey, what should we talk about today?" And you are like, "Oh, we just we're good. We just talked about it. Let's go deeper on this."
+Before a show, and we're like, "Hey, what should we talk about today?" And you are like, "Oh, we just - we're good. We just talked about it. Let's go deeper on this."
 
 [00:11:07] Adam:  
 Exactly, and I got tons of feedback just that that stuff that the stuff that we're doing really it hits on a deep level, and people really appreciate it. And

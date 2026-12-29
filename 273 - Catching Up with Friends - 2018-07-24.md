@@ -677,7 +677,7 @@ Yeah.
 So it's a bigature.
 
 [00:19:12] Norm:  
-Yep. Yep. Sideshow Collectibles has like over 200 new statues. It's one of those things like I can never, I can you know I can afford to buy one if I wanted to, but I go here just to look at them. Like this is like the sculpture garden for pop culture. Where I'm like, that's the most beautiful Wolverine I've seen.
+Yep. Yep. Sideshow Collectibles has like over 200 new statues. It's one of those things like I can never, I can you know I can afford to buy one if I wanted to, but I go here just to look at them. Like this is like the sculpture garden for pop culture, where I'm like, "That's the most beautiful Wolverine I've seen."
 
 [00:19:28] Adam:  
 You brought one of my favorite pop culture sculptors to the party last night, Jason Freeny.

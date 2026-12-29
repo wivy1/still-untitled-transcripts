@@ -797,7 +797,7 @@ She's determined.
 She is like she's kind of like Aspie. She's going to say what she thinks. She has a super quick moral center. She reads people instantaneously
 
 [00:28:18] Norm:  
-In three billboards.
+In Three Billboards.
 
 [00:28:19] Adam:  
 Um, Yeah, a little bit like that. Like. Yeah, I mean, look, Frances McDormand is kind of plays that character a lot. This is a sort of a wonderful example of that. But I was talking about the casting in Watchmen.
@@ -860,7 +860,7 @@ It was they spent $20,000 on this.
 Oh my god!
 
 [00:30:27] Adam:  
-15 15 years ago.
+15 years ago.
 
 [00:30:29] Zach:  
 Yeah.

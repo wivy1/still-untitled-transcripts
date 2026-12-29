@@ -1046,10 +1046,10 @@ All right, so in 2017, right? Which what won best picture in 2017? Shape of Wate
 Definitely not a popular film.
 
 [00:26:43] Norm:  
-No, no, but of the five, let's say Last Jedi, Wonder Woman, Thor Ragnarok, it, and Coco.
+No, no, but of the five, let's say Last Jedi, Wonder Woman, Thor: Ragnarok, It, and Coco.
 
 [00:26:53] Will:  
-So I didn't see it, but I saw the rest of them. Oh
+So I didn't see It, but I saw the rest of them. Oh
 
 [00:26:55] Adam:  
 Wow!

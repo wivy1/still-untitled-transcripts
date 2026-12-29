@@ -536,7 +536,7 @@ That is so good.
 Is it really?
 
 [00:11:45] Norm:  
-So good.? Yeah.
+So good. Yeah.
 
 [00:11:47] Will:  
 I mean, I assume that right now throughout Hollywood there are executive assistants and associate producers collecting all the Korean movies that they can watch as quickly as possible.

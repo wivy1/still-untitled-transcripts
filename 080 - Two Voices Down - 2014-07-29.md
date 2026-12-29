@@ -584,7 +584,7 @@ Yes, yes.
 He is a person who, yeah. Anyway,
 
 [00:17:30] Adam:  
-I mean, that’s the other thing I love about coming to Comic Con is I get to meet a lot of my heroes and people that I admire, and they're all really sweet. Like you got to, if you're here and you're actually mingling.
+I mean, that’s the other thing I love about coming to Comic Con is I get to meet a lot of my heroes and people that I admire, and they're all really sweet. Like you got to - if you're here and you're actually mingling.
 
 [00:17:41] Will:  
 Yeah,

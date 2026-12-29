@@ -1367,7 +1367,7 @@ Right. It's not like oh, this is silly. Apes are talking. Like they acknowledge,
 Yeah.
 
 [00:31:27] Norm:  
-You talked about how movies should can be summed up. The theme of movies should be summed up in one word. Like Star Trek, the theme of the Star Trek movies is friendship above all. And I thought for this movie, leadership was the theme
+You talked about how movies should - can be summed up - the theme of movies should be summed up in one word. Like Star Trek, the theme of the Star Trek movies is friendship above all. And I thought for this movie, leadership was the theme
 
 [00:31:39] Adam:  
 Yeah.
@@ -1379,7 +1379,7 @@ Throughout both on the ape side and the human side? Because you had the Jason Cl
 Yeah.
 
 [00:31:44] Norm:  
-Character, and the and I rewatched the trailer because the movie it's actually before the movie is out right now. The trailer is a little misleading.
+Character, and the - and I rewatched the trailer because the movie - it's actually before the movie is out right now. The trailer is a little misleading.
 
 [00:31:52] Adam:  
 Oh, really?

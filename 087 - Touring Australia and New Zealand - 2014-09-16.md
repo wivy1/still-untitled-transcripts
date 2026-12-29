@@ -1319,7 +1319,7 @@ But the Martian,
 The Martian, the Martian's the book I want to say just killed me and was so amazing.
 
 [00:40:53] Will:  
-The setup, the first chapter, maybe chapter and a half of that is so. It is an unbelievable first chapter of a book, and
+The setup, the first chapter, maybe chapter and a half of that is so - it is an unbelievable first chapter of a book, and
 
 [00:41:01] Adam:  
 You have to read it.

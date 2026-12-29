@@ -650,7 +650,7 @@ and everyone in it's everyone in it is just killing at their roles.
 I feel I should learn to trust HBO at this point. Like, feels like everything they put out is
 
 [00:22:34] Will:  
-Like they landed the leftovers.
+Like they landed The Leftovers.
 
 [00:22:36] Norm:  
 Yeah, that stuck its landing. And then.

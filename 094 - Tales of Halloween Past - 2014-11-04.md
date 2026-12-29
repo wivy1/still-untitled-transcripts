@@ -404,7 +404,7 @@ Recharging, all that,
 All of that is really really impressive, really like to be you know astonished by. But it solves a problem that wasn't really a problem.
 
 [00:10:43] Will:  
-Well, but it is. I mean, so the problem that it tries to solve, which is the it's hard to get from your house to public transit, right?
+Well, but it is. I mean, so the problem that it tries to solve, which is the - it's hard to get from your house to public transit, right?
 
 [00:10:51] Adam:  
 Yeah,

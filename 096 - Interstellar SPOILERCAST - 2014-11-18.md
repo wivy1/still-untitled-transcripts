@@ -683,7 +683,7 @@ He's magic. He gets reunited with his daughter. You get this touching movement.
 I was so ready for him to die too. I mean, I was like, that would be really intense and poignant.
 
 [00:17:00] Norm:  
-Yes. Yes. And I wanted when he was in black hole, I felt that there was a moment the movie could have salvaged
+Yes. Yes. And I wanted - when he was in black hole, I felt that there was a moment the movie could have salvaged
 
 [00:17:05] Will:  
 He told his daughter he was going to come back.

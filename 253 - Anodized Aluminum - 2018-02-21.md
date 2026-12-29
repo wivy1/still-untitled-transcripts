@@ -875,7 +875,7 @@ And for audio
 Light up.
 
 [00:23:51] Will:  
-I like it. for audio, we'll just play a buzzing sound when spoilers are on. It's just like. The whole time, underneath the talking, yeah, that's good, that's great. Yeah,
+I like it. For audio, we'll just play a buzzing sound when spoilers are on. It's just like. The whole time, underneath the talking, yeah, that's good, that's great. Yeah,
 
 [00:24:01] Norm:  
 Four channel audio. Yeah,

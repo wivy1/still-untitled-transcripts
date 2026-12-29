@@ -674,7 +674,7 @@ Right? And they would say, "Oh, we're making a movie. You know, once a year, my 
 Is it?
 
 [00:15:11] Norm:  
-We make we've come and if you think about it that way, it's like every year they made a short film, little vignettes.
+We make - we've come - and if you think about it that way, it's like every year they made a short film, little vignettes.
 
 [00:15:17] Will:  
 But is it cohesive?

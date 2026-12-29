@@ -872,7 +872,7 @@ Well, okay, so are you? There's a lot to unpack here. There's definitely an arti
 And I want to see what people do with it, and I want to provide the opportunity for people to do their own thing with it. And I want to see what they do. So that's totally like I want to engender a community in that regard.
 
 [00:27:43] Norm:  
-Yeah, and I think of the requests you're getting, they're coming from a lot of different sides. I mean, there are definitely probably some people who are on the other side of the world, for which shipping is probably more than. Well,
+Yeah, and I think of the requests you're getting, they're coming from a lot of different sides. I mean, there are definitely probably some people who are on the other side of the world, for which shipping is probably more than... Well,
 
 [00:27:53] Adam:  
 That's we've had this shipping issue with Shopify because Shopify doesn't necessarily allow you to isolate certain items and ship. So, some of the shipping international shipping charges on these plans have been ludicrous, and we're working on that.

@@ -1001,7 +1001,7 @@ Yes.
 A couple weeks ago, people, someone posted 140 photos of the ILM model shop from Jedi.
 
 [00:36:52] Adam:  
-Those photos are so beautiful. I know. And look at getting to see. Lorne Peterson and Mike Fulmer's signatures on the Millennium Falcon was so awesome.
+Those photos are so beautiful. I know. And look at getting to see Lorne Peterson and Mike Fulmer's signatures on the Millennium Falcon was so awesome.
 
 [00:37:01] Norm:  
 It's, I don't know if those are from the archives or if it was someone working there. They look like professional photos.
