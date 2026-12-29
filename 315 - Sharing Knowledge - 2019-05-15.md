@@ -446,7 +446,7 @@ It is.
 Yeah.
 
 [00:19:11] Norm:  
-Kevin, you also publish books. You've written books. You got a new book, Recomendo.
+Kevin, you also publish books. You've written books. You got a new book, Recomendo?
 
 [00:19:16] Kevin:  
 Yeah, I have a little book, Recomendo, which is the accumulation of a weekly newsletter that Mark Frauenfelder, boing boing, and Claudia, my assistant, and I put out. It's the funnest thing we do because it's coming from a newsletter called Recomendo, one M, which is a free newsletter of our six recommendations of cool stuff that week. Could be a tool, could be a destination, museum, could be something we heard, a movie, a tip, anything great that we that week we recommend. And we made a little publish on demand book. So this is exploring the Amazon technology of print on demand. So when you order the book, they print the book for you.

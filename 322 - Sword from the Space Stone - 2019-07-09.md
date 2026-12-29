@@ -452,7 +452,7 @@ Yep, exactly.
 I'm so glad. I'm so glad that we'll get to see him.
 
 [00:10:39] Will:  
-He was in something recently. He popped up somewhere, and not in a way you would expect him.
+He was in something recently. He popped up somewhere in not a way you would expect him.
 
 [00:10:43] Adam:  
 Well, he's in all the Saw movies, right?

@@ -182,7 +182,7 @@ Yeah, [unclear: I got it / I doubt it / I've got a few].
 Without all that restaurant butter because we ate out a lot beforehand. I find that like Julia will make a beautiful chicken salad or something delightful in the fridge that you can eat for a few days. And I'll be like, for dinner, I'll put some chicken salad on a piece of toast and split it, and like that's suddenly fine for dinner with a snack later on, and that's probably half the amount of calories I normally eat.
 
 [00:08:01] Will:  
-I didn't realize how much a salt and butter we were eating in the food that we were buying at restaurants, and I also didn't really appreciate how much time. Well, how much our lunches are hard. It turns out because most of our lunches. I mean, we have a seven-year-old so we eat lunch every day.
+I didn't realize how much a salt and butter we were eating in the food that we were buying at restaurants, and I also didn't really appreciate how much time - well, how much our lunches are hard. It turns out because most of our lunches. I mean, we have a seven-year-old so we eat lunch every day.
 
 [00:08:22] Adam:  
 Oh right, right, right.
