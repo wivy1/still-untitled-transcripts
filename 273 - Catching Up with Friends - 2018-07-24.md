@@ -374,13 +374,13 @@ No.
 No.
 
 [00:09:42] Adam:  
-But I was at the prop store of London booth, looking very closely at a full size Terminator they had, and like I'm in my helmet and I bump up against the glass, and this guy goes, " Adam," and I'm like, " How did you guess?" And he's like, " Well, I saw you staring intently at the Terminator, and then I saw the detailing in your costume,
+But I was at the prop store of London booth, looking very closely at a full size Terminator they had, and like I'm in my helmet and I bump up against the glass, and this guy goes, " Adam," and I'm like, " How did you guess?" And he's like, " Well, I saw you staring intently at the Terminator, and then I saw the detailing in your costume,"
 
 [00:09:56] Simone:  
 Oh, man.
 
-[00:09:56] Adam:  
-And I made the connection."
+[00:10:03] Adam:  
+"And I made the connection."
 
 [00:10:04] Simone:  
 Yeah.

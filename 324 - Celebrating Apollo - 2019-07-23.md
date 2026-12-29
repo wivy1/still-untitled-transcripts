@@ -986,7 +986,7 @@ Oh yeah, the mothership. Oh yeah, I've actually pointed out many many details to
 That one, I was yeah, it's. If you go, it's off on the side.
 
 [00:36:13] Adam:  
-As beautiful a model as has ever been built for a science fiction film, it's totally incredible. Yeah,
+It's as beautiful a model as has ever been built for a science fiction film, it's totally incredible. Yeah,
 
 [00:36:21] Will:  
 I think

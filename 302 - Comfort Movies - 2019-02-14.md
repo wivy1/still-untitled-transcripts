@@ -311,7 +311,7 @@ And that is one I think where it drags a little bit toward the end. It's much st
 And you know what, I will point out to you. I think I might have agreed with you in the abstract, but that whole vacation in Venice to the denouement of her betrayal - spoilers.
 
 [00:10:04] Will:  
-10-year-old movie.
+It's a 10-year-old movie.
 
 [00:10:05] Adam:  
 It happens much quicker than you think. Those beats are tight.

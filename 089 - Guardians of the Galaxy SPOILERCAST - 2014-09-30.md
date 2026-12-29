@@ -896,7 +896,7 @@ Because there is a cabal of these Marvel comics writers. If the stinger scene at
 What was that stinger?
 
 [00:22:05] Norm:  
-The stinger was Nick Fury, Sam Jackson walking up and saying, " It says literally, 'Who are you?' I'm I'm Nick Fury." And you're now entering a world. He says, " Literally, you're entering a like a new world of possibility, or something, something like that." And he goes, " And I want to talk to you about the Avengers Initiative."
+The stinger was Nick Fury, Sam Jackson walking up and saying - he says literally, "Who are you?" He goes, "I'm, I'm Nick Fury." And you're now entering a world. He says, " Literally, you're entering a like a new world of possibility, or something, something like that." And he goes, " And I want to talk to you about the Avengers Initiative."
 
 [00:22:27] Will:  
 And that - cold chills.

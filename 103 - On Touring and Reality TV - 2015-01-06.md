@@ -566,7 +566,7 @@ Anyway,
 Because the internet.
 
 [00:12:49] Adam:  
-We played Toronto, and on our way into Toronto, I realized that there were several things I wanted to see in Toronto. One was the traveling Kubrick exhibit, which was at the Toronto International Film Festival building, which is a fantastic building which you should just go to if you're in Toronto. They show lots of great movies. They show old movies. They show new movies. They always have exhibitions, and the Stanley Kubrick exhibition is playing there through the end of January, I believe, and then it's moving on to, I think, Mexico City. So I wanted to see that. I was also cognizant of the fact that the dodo casting - I have a casting of a dodo skeleton upstairs, and again, we covered on the podcast.
+We played Toronto, and on our way into Toronto, I realized that there were several things I wanted to see in Toronto. One was the traveling Kubrick exhibit, which was at the Toronto International Film Festival building, which is a fantastic building which you should just go to if you're in Toronto. They show lots of great movies. They show old movies. They show new movies. They always have exhibitions, and the Stanley Kubrick exhibition is playing there through the end of January, I believe, and then it's moving on to, I think, Mexico City. So I wanted to see that. I was also cognizant of the fact that the dodo casting - I have a casting of a dodo skeleton upstairs, and again, we've covered on the podcast.
 
 [00:13:27] Will:  
 Well, we covered the one you made out of Sculpey, the one you sculpted,
