@@ -68,7 +68,7 @@ Absolutely. If you did Wicked, you'd miss a lot about the development between El
 Wow.
 
 [00:03:14] Adam:  
-Oh yeah. No different things ring through my head. Maybe the most - I don't want to spend a lot more time on it, but maybe the most important thing is - is when you read histories of the founding fathers, there's two things that are really surprising. One was how much they all hated each other, like really seriously did not get along. The factional factionalization of the founding fathers and how much they disagree, and still, what an amazing document came out of that. Those disagreements.
+Oh yeah. No different things ring through my head. Maybe the most - I don't want to spend a lot more time on it, but maybe the most important thing is - is when you read histories of the founding fathers, there's two things that are really surprising. One was how much they all hated each other, like really seriously did not get along. The factional factionalization of the founding fathers and how much they disagree, and still, what an amazing document came out of that - those disagreements.
 
 [00:03:51] Will:  
 You're talking about Madison, Washington, and Madison, Washington, Jefferson, and Franklin to a lesser extent.

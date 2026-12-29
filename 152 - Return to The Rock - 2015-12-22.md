@@ -524,10 +524,10 @@ And I also, well, I love watching Discovery Channel and those. Those that's not 
 So, this is one of the things I love asking folks from NASA. But we have a lot of listeners who are younger who are students, whether in high school, elementary school, or later. If people want to come work for NASA and help us get to Mars and beyond, what should they be studying? What should they be doing? What should they focus on?
 
 [00:24:40] Dave Miller:  
-Well it's gotten so broad. I mean, it used to be you know aeronautics and astronautics and planetary science and astrophysics, but now it's biotechnology, it's medicine. I mean, a lot of the work on space station is contributing to our knowledge of You know the humans and how they adapt and how that might apply to people on Earth. So there's a broad areas, even law, international laws, treaties, policies. You know,
+Well it's gotten so broad. I mean, it used to be you know aeronautics and astronautics and planetary science and astrophysics, but now it's biotechnology, it's medicine. I mean, a lot of the work on space station is contributing to our knowledge of, you know, the humans and how they adapt and how that might apply to people on Earth. So there's a broad areas, even law, international laws, treaties, policies. You know,
 
 [00:25:10] Adam:  
-piracy being a pirate.
+Piracy being a pirate.
 
 [00:25:10] Dave Miller:  
 piracy. That's right. That's right.

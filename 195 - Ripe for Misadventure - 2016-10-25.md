@@ -1142,13 +1142,13 @@ Yeah,
 Yeah, yeah, and turning all these old buildings into like these amusements.
 
 [00:28:01] Adam:  
-Now there used to be a famous one in New Jersey when I was growing up. That I can't even remember what it was called or where it was. I'm sure someone will remember. But when I worked at one of my first adult jobs in was in New York. I worked at the Eighth Street Playhouse, where the Rocky Horror Picture Show fad and the Midnight Movie fad both began in downtown New York.
+Now there used to be a famous one in New Jersey when I was growing up. That I can't even remember what it was called or where it was. I'm sure someone will remember. But when I worked at one of my first adult jobs was in New York. I worked at the Eighth Street Playhouse, where the Rocky Horror Picture Show fad and the Midnight Movie fad both began in downtown New York.
 
 [00:28:20] Will:  
-At the same time, or one after the other.
+At the same time, or one after the other?
 
 [00:28:21] Adam:  
-I think actually a good question. I believe Midnight Movies. So Rocky Horror Picture Show began at the Waverly Theater on 6th Avenue and then moved to the Eighth Street Playhouse after a couple of years. And the Midnight Movies were also in several different theaters down there at the Waverly, at the Eighth Street, at the Thalia. And so I worked there in the mid '80s. And my manager, one of my managers, Chris Johnson, who I saw recently in Florida on tour, amazingly, used to work at this haunted house in Jersey. And he said that like all of those performers back then in the '70s and '80s. Were like tripping balls on acid the whole time they were performing in the haunted house.
+I think actually a good question. I believe Midnight Movies - so Rocky Horror Picture Show began at the Waverly Theater on 6th Avenue and then moved to the Eighth Street Playhouse after a couple of years. And the Midnight Movies were also in several different theaters down there at the Waverly, at the Eighth Street, at the Thalia. And so I worked there in the mid '80s. And my manager, one of my managers, Chris Johnson, who I saw recently in Florida on tour, amazingly, used to work at this haunted house in Jersey. And he said that like all of those performers back then in the '70s and '80s. Were like tripping balls on acid the whole time they were performing in the haunted house.
 
 [00:29:00] Norm:  
 I don't want. I wouldn't want to know that going through it.

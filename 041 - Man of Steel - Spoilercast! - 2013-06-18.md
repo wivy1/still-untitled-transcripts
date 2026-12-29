@@ -1577,7 +1577,7 @@ And he was on like some like teenage soap opera for a long time or something.
 Really, wasn't he? He was like he played the dad.
 
 [00:31:01] Adam:  
-I don't know. He's amazing in this in Mad Men. He's got this really slick voice, and he is a weird enigma. He's almost like a kind of a Greek chorus type character.
+I don't know. He's amazing in Mad Men. He's got this really slick voice, and he is a weird enigma. He's almost like a kind of a Greek chorus type character.
 
 [00:31:10] Will:  
 Oh, that's fantastic.

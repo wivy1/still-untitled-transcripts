@@ -161,7 +161,7 @@ So this week, the amazing and wonderful sketch fest is happening in San Francisc
 John Hodgman,
 
 [00:04:29] Adam:  
-Rhett Miller, John Hodgman, all of these wonderful people who like I just I love this week because Janet, Cole and David bring all these all my favorite people to San Francisco. And last night, a friend of mine was telling me they were at a party, a loud party, and another friend came over and he thought he heard David Bowie is here, which
+Rhett Miller, John Hodgman, all of these wonderful people who like I just I love this week because Janet, Cole and David bring all these all my favorite people to San Francisco. And last night, a friend of mine was telling me they were at a party, a loud party, and another friend came over and he thought he heard, "David Bowie is here," which -
 
 [00:04:51] Norm:  
 Oh no.
@@ -662,7 +662,7 @@ Yeah. So edgy,
 Not edgy enough.
 
 [00:30:33] Adam:  
-I don't want to spoil. There's a couple of there's like a couple of amazing jaw dropping spit take jokes within this really poignant, beautiful coming of age. Pilot that I don't want to spoil, so I won't. But we'll include a link to that podcast on Tested, either with this or as soon as it's up.
+I don't want to spoil. There's a couple of there's like a couple of amazing jaw dropping spit take jokes within this really poignant, beautiful coming of age pilot that I don't want to spoil, so I won't. But we'll include a link to that podcast on Tested, either with this or as soon as it's up.
 
 [00:30:56] Norm:  
 What is name of the podcast?

@@ -1190,7 +1190,7 @@ So musicians and amazing photographers and videographers, some YouTubers who jus
 I love the dedicated musician Chris really is. That's awesome,
 
 [00:25:38] Norm:  
-And sing songs while the ice while the sun was still setting at you know one a.m. and the ice is rolling by. Like those are the kind of nice moments that.
+And sing songs while the ice - while the sun was still setting at you know one a.m. and the ice is rolling by. Like those are the kind of nice moments that.
 
 [00:25:47] Unknown speaker:  
 That's awesome!

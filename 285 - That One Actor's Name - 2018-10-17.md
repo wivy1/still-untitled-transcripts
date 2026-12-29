@@ -803,7 +803,7 @@ Because if you pull up from that day,
 It wasn’t on the front page.
 
 [00:19:31] Norm:  
-The story that it was not, it was, it technically was like a small paragraph, like you know, it was not the top story. So they had they photoshopped a Wall Street Journal to emphasize that it was on the quote unquote the front page.
+The story that it was not, it was, it technically was like a small paragraph, like you know, it was not the top story. So they photoshopped a Wall Street Journal to emphasize that it was on the quote unquote "the front page."
 
 [00:19:43] Will:  
 This whole film industry is living a lie. It was I enjoyed the first two thirds of that movie.

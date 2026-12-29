@@ -575,7 +575,7 @@ Because the further and this is like a simplification one of the reasons potenti
 To make it readable as small sizes, yeah
 
 [00:16:58] Norm:  
-On paper in the quote unquote future paper is not the medium you read on and so the further you distance yourself from the mechanics of type then the more futuristic it looks.
+On paper, in the quote unquote "future," paper is not the medium you read on. And so, the further you distance yourself from the mechanics of type, then the more futuristic it looks.
 
 [00:17:09] Adam:  
 Interesting.
