@@ -479,7 +479,7 @@ And I'm not sure I can't remember exactly where.
 We’ll figure it out.
 
 [00:13:20] Adam:  
-But she’s she talked about all the things that she was able. She got this exhibit has some unbelievable things on open display. She has Indiana Jones hat number one, jacket number one,
+But she talked about all the things that she was able. She got this exhibit has some unbelievable things on open display. She has Indiana Jones hat number one, jacket number one,
 
 [00:13:38] Will:  
 Good grief.

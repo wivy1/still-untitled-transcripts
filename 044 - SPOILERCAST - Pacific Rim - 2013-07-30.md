@@ -1073,7 +1073,7 @@ See you next week.
 Next Tuesday with another episode of Still Untitled. Bye.
 
 [00:29:52] Norm:  
-Bye,
+Bye.
 
 [00:29:53] Adam:  
 Bye.

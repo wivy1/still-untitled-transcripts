@@ -665,7 +665,7 @@ One or two characters, no crawl.
 That's right. It's a Star Wars story and it's set in that universe, but it is not a episode one, two, three, four, five, six, seven.
 
 [00:16:09] Adam:  
-Well, so I'm going to make an admission here, and even though I said I try not to watch the trailers, and I didn't watch any Rogue One trailers for the last eight month and a half, I did give in, and I on Wednesday it said, " What are the reviewers saying about Rogue One?" And I just wanted to see those one paragraph encapsulations,
+Well, so I'm going to make an admission here, and even though I said I try not to watch the trailers, and I didn't watch any Rogue One trailers for the last eight - month and a half, I did give in, and I on Wednesday it said, " What are the reviewers saying about Rogue One?" And I just wanted to see those one paragraph encapsulations,
 
 [00:16:27] Norm:  
 Yeah, like the Rotten Tomatoes,

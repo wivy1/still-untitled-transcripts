@@ -542,7 +542,7 @@ And it's out on the floor of the Smithsonian now. It's out there in one of the m
 That's so cool.
 
 [00:22:57] Adam:  
-Yeah, right. And Jen designed these beautiful placards on the side that tell the whole story, give credit to all the collaborators, and it starts from the front one and then it moves clockwise around. So It's phenomenal.
+Yeah, right. And Jen designed these beautiful placards on the side that tell the whole story, give credit to all the collaborators, and it starts from the front one and then it moves clockwise around. So it's phenomenal.
 
 [00:23:10] Will:  
 It's like the plaque left on the moon.

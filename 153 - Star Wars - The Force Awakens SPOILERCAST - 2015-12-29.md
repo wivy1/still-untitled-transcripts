@@ -1541,7 +1541,7 @@ Well I felt like and there's a little bit of it in Lupita Nyong'o's character
 Yeah she looked a little CG
 
 [00:40:52] Adam:  
-Whenever I'm looking at a fully CG face I feel like I'm being dragged into sometimes into Hobbitland into Weta workshops the there's something about the full animation of a face. Of a non-human face that's like there's like an alien, uncanny valley.
+Whenever I'm looking at a fully CG face I feel like I'm being dragged into sometimes into Hobbitland into Weta workshops the there's something about the full animation of a face, of a non-human face that's like there's like an alien, uncanny valley.
 
 [00:41:09] Will:  
 It wasn't uncanny enough. Yeah,

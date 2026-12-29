@@ -563,7 +563,7 @@ No, it's not about the tricks. The tricks are in service of a narrative, not the
 And that's why it's suitable for Broadway and off Broadway.
 
 [00:15:49] Adam:  
-They push. And extend and deepen that narrative.
+They push and extend and deepen that narrative.
 
 [00:15:52] Will:  
 So I was going to say, like when we saw Penn and Teller's show in Vegas, which is the most recent big magic show I've seen, they do maybe 10 tricks in an hour, hour and a half,
@@ -590,7 +590,7 @@ Oh God, it's so good. I want everyone in the world to see this show.
 What else has he done? Has he have other like? If you go on YouTube, can you find examples of his presentation?
 
 [00:16:40] Adam:  
-Well, okay. So magicians out there who listen to this podcast, please forgive me, as I am not. Officially a magician, I just know a lot of magicians. I may have some of the facts wrong here.
+Well, okay. So magicians out there who listen to this podcast, please forgive me, as I am not officially a magician, I just know a lot of magicians. I may have some of the facts wrong here.
 
 [00:16:52] Will:  
 You are magician adjacent,

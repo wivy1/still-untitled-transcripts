@@ -1013,10 +1013,10 @@ If you're watching a movie and you hear a line, you go, "Hmm, I wish they could 
 Yeah, everything they say should be clever,
 
 [00:20:31] Norm:  
-And everything should be like, "Oh, that was." That was really well written, or I got a chill from that
+And everything should be like, "Oh, that was - that was really well written," or "I got a chill from that."
 
 [00:20:36] Adam:  
-Having having you know just having the tiniest limited experience I have with writing stuff and then producing it. I get the feeling sometimes in these movies that early on in the process somebody writes down something thinking we're going to fix that later, we're going to refine that later, and then it doesn't get refined, and you end up feeling like a good chunk, maybe 10% of the script just feels like a first run.
+Having you know just having the tiniest limited experience I have with writing stuff and then producing it. I get the feeling sometimes in these movies that early on in the process somebody writes down something thinking we're going to fix that later, we're going to refine that later, and then it doesn't get refined, and you end up feeling like a good chunk, maybe 10% of the script just feels like a first run.
 
 [00:21:01] Will:  
 Well, or they leave you leave the line in that is specifically there so that they can say well this scene's a little bit long we need to cut this you know this doesn't add anything and then nobody ever complains about it.

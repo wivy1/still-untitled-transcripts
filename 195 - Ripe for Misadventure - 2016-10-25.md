@@ -194,7 +194,7 @@ And to do that we will be doing that we could only do in VR, or we'd have to. I 
 And for people in the audience to see that type of performance and to see it projected on screen is something that, as I've read in many VR publications, is exciting, is a thrilling adventure.
 
 [00:04:41] Will:  
-We have done this once before. We did it at XOXO last month, and people from The Verge to upload VR and a bunch of other places seem to be really excited about it. So
+We have done this once before. We did it at XOXO last month, and people from The Verge to UploadVR and a bunch of other places seem to be really excited about it. So
 
 [00:04:51] Adam:  
 I'm looking forward to this.

@@ -599,7 +599,7 @@ Like you used to have to think like, How do we smash it into that box? You know,
 Right.
 
 [00:25:36] Michael Green:  
-And so you had to. You know, machine it down into fitting those things, and now it's kind of like you know - is this a joke? Is it a Saturday Night Live sketch? Is it an epic poem? Is it a web series? Well, I’m fine. Is it a movie? Is it a mini? Is it who knows what it is?
+And so you had to, you know, machine it down into fitting those things, and now it's kind of like you know - is this a joke? Is it a Saturday Night Live sketch? Is it an epic poem? Is it a web series? Well, I’m fine. Is it a movie? Is it a mini? Is it who knows what it is?
 
 [00:25:50] Adam:  
 I find myself wondering if you might write a scene and then go, "Oh, I wrote a scene for the feature version, but I - have more time."

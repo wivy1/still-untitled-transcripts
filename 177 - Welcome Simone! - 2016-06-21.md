@@ -731,7 +731,7 @@ It does. It is slow. It does, and yet there are still times when I lose my train
 Your brain is very malleable, and I think it trains itself over time. I don't know if I've mentioned this, but when chatting with people on camera, I found that I have no track of time. You know how long things have gone, but at around exactly the six-minute mark, the person's name comes back to me, and I know that's the six-minute mark. And I know I have two more questions, and that's it to get to around eight minutes.
 
 [00:22:23] Simone:  
-It just comes flying, like the Star Wars text. Yeah, It's just,
+It just comes flying, like the Star Wars text. Yeah, it's just,
 
 [00:22:26] Norm:  
 The name comes flying. The name comes like I'm talking to Danny right now.

@@ -359,7 +359,7 @@ But they look almost exactly the same.
 Well, actually, when you get up close, there are many ways in which his is far more accurate than mine.
 
 [00:08:38] Norm:  
-Really.
+Really?
 
 [00:08:38] Adam:  
 Ryan is. Yeah. Ryan's fidelity to detail absolutely gobsmacks me.

@@ -1232,7 +1232,7 @@ Yeah, so I have a theory,
 And we want to hear your theory.
 
 [00:29:53] Adam:  
-Basically, Wait, wait, let’s just say this. We're getting into territory of if you like to watch a show without knowing anything. You should perhaps stop listening now because even like hearing that there's a gigantic twist at the end of Sixth Sense.
+Basically, Wait, wait, let’s just say this. We're getting into territory of if you like to watch a show without knowing anything, you should perhaps stop listening now because even like hearing that there's a gigantic twist at the end of Sixth Sense.
 
 [00:30:08] Will:  
 Oh my God! Spoilers.

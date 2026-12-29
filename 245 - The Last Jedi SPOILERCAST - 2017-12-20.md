@@ -296,7 +296,7 @@ Oh no, not again!
 But he clearly is invested in the role and into the making of this film, both in terms of the tongue-in-cheek aspects, the winks and nods, and the emotional impact in a way that of the three main actors that came back Harrison Ford, Carrie Fisher, and Mark Hamill, I think he does the best.
 
 [00:12:16] Will:  
-Well, so. Like he knows why people love Luke, and he's been invested in owning Luke for a long time, right? the thing that struck me about this film more than anything, especially watching it a couple times, is that it usurps expectations, all of your expectations, no matter what your expectations were coming into this film, they were almost immediately thrown out. You should you realize immediately you have to throw them out the window,
+Well, so. Like he knows why people love Luke, and he's been invested in owning Luke for a long time, right? The thing that struck me about this film more than anything, especially watching it a couple times, is that it usurps expectations, all of your expectations, no matter what your expectations were coming into this film, they were almost immediately thrown out. You should you realize immediately you have to throw them out the window,
 
 [00:12:40] Adam:  
 And they did that gesturally with the very first moment of the film.

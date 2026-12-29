@@ -494,7 +494,7 @@ So we're almost done shooting, and the director says, Adam. Do you want to tell 
 Well, they had only the best people.
 
 [00:14:39] Adam:  
-I know that you could be listening to this and thinking, "Well, Adam has to say that because this is a public outreach thing, and he believes in the mission, and he would have to say that." But it's totally freaking true. These were great people to work with. It is really rare that we get pitched something that we instantly want to do. Number one, that we have time to do. Number two, and that the people we're working with get us, we get them, and doing it is really easy and fun. Number three, and this Fulfilled all of that.
+I know that you could be listening to this and thinking, "Well, Adam has to say that because this is a public outreach thing, and he believes in the mission, and he would have to say that." But it's totally freaking true. These were great people to work with. It is really rare that we get pitched something that we instantly want to do. Number one, that we have time to do. Number two, and that the people we're working with get us, we get them, and doing it is really easy and fun. Number three, and this fulfilled all of that.
 
 [00:15:04] Will:  
 That's fantastic.

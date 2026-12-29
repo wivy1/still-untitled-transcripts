@@ -227,7 +227,7 @@ So, so, okay, so speaking of unexplained plasma phenomena, did you see the schol
 I'm into this.
 
 [00:06:08] Kishore:  
-Are we talking about grapes
+Are we talking about grapes?
 
 [00:06:09] Will:  
 We're gonna talk about grapes.
@@ -242,7 +242,7 @@ Microwave grapes.
 I didn't know that you could microwave grapes and make plasma come out make them catch on fire
 
 [00:06:16] Kishore:  
-What did you do during your youth this is like the description about like I've actually destroyed microwaves accidentally as a child doing that
+What did you do during your youth? This is like the description about like I've actually destroyed microwaves accidentally as a child doing that
 
 [00:06:24] Will:  
 I didn't know you could

@@ -584,7 +584,7 @@ I think it's got a little squirrel fan in it, or some kind of computer fan and a
 Okay.
 
 [00:19:57] Adam:  
-Or do you put it out the window or something like that? But that sort of thing to hold on to that dust is a great, is is a terrific solution.
+Or do you put it out the window or something like that? But that sort of thing to hold on to that dust is a great, is a terrific solution.
 
 [00:20:06] Will:  
 Now you are not going to sand like a shelf or something like that in your.

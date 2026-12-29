@@ -509,7 +509,7 @@ Oh, another play
 Or an immersive theater.
 
 [00:11:38] Will:  
-Like, just to be clear, I think I really like Hotel Artemis. I felt rewarded at the end for pushing through. Right. Okay. I had the same moment early on when Sofia Sofia. Boutella is talking to Charlie Day in the bar. Like these, these characters are all bad. Everybody here is bad,
+Like, just to be clear, I think I really like Hotel Artemis. I felt rewarded at the end for pushing through. Right. Okay. I had the same moment early on when Sofia Boutella is talking to Charlie Day in the bar. Like these, these characters are all bad. Everybody here is bad,
 
 [00:11:53] Adam:  
 And it's almost like they're wearing cards that go, "I'm bad."

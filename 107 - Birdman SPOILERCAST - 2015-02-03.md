@@ -14,7 +14,7 @@ I am Adam,
 And I am Norm. We talked last time. We ended last time. I said that I watched a bunch of movies.
 
 [00:01:20] Adam:  
-Yes. What’s, what’s, what did you watch?
+Yes. What did you watch?
 
 [00:01:21] Norm:  
 So I have some recommendations before we talk about a movie that I think.
@@ -278,7 +278,7 @@ La Jetée. Oh, sorry. Is it the pause tangent right here? 12 Monkeys is based on
 Ooh!
 
 [00:06:04] Adam:  
-It's told almost no, told entirely through voiceover and stills, and is I will stand by one of the 30 greatest science fiction movies ever made. And it's, I mean, really, and there is no plot, no props more complicated than like a paper bag with some wires. And yet, La Jetée is completely compelling. Go watch it, like now. It’s Terrific,
+It's told almost no, told entirely through voiceover and stills, and is I will stand by one of the 30 greatest science fiction movies ever made. And it's, I mean, really, and there is no plot, no props more complicated than like a paper bag with some wires. And yet, La Jetée is completely compelling. Go watch it, like now. It’s terrific.
 
 [00:06:31] Norm:  
 Another recommendation.
@@ -425,7 +425,7 @@ Yeah. Sorry guys, we do talk outside of the podcast.
 We had a wet space conversation.
 
 [00:08:53] Will:  
-Meat space. Meat space. Wet space is completely different. Those are for special times. The the basically the upshot is that she had each individual group of people or main character. And then she showed what they were doing at any given time, which, if you think about the climaxes of some of those books, there are sometimes like 10 or 12 groups of people, and she just literally had a piece of like notebook paper where she had boxes across the top that had the groups of people, and then time was going down the left side, and what they were doing was filling in the blocks along the way. It was amazing,
+Meat space. Meat space. Wet space is completely different. Those are for special times. Basically the upshot is that she had each individual group of people or main character. And then she showed what they were doing at any given time, which, if you think about the climaxes of some of those books, there are sometimes like 10 or 12 groups of people, and she just literally had a piece of like notebook paper where she had boxes across the top that had the groups of people, and then time was going down the left side, and what they were doing was filling in the blocks along the way. It was amazing,
 
 [00:09:23] Adam:  
 And that's actually the same thing that Kubrick did with the file cabinet about Napoleon.
@@ -758,7 +758,7 @@ I don't know.
 I felt like Sally Kellerman, but I don't think it was.
 
 [00:20:12] Norm:  
-But her and she does a speech, also a monologue about her perception of this production of and of him that I think is incredible, and then their blow up at that moment is is the big climax, and everything after that that which is the leap I am talking about is character leap is the thing I am on.
+But her and she does a speech, also a monologue about her perception of this production of and of him that I think is incredible, and then their blow up at that moment is the big climax, and everything after that that which is the leap I am talking about is character leap is the thing I am on.
 
 [00:20:31] Adam:  
 Yeah, and look, there is some amazing stuff. His scenes flying through New York are beautiful and really intense. The shots of New York.

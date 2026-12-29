@@ -914,7 +914,7 @@ Mm-hmm. Mm-hmm.
 So that show is in one hour spurts, and occasionally for an hour at a time, the universe of Star Trek gets affected, and everyone says things they don't believe, and things happen that are totally crazy
 
 [00:23:58] Norm:  
-Memories pop in. yeah, and the rules change. They don't know why they behave that way, and then everything goes back to normal,
+Memories pop in. Yeah, and the rules change. They don't know why they behave that way, and then everything goes back to normal,
 
 [00:24:05] Will:  
 Yeah,

@@ -119,7 +119,7 @@ Muppets, I believe, are there as well. A lot of incredible stuff. Toy Story Land
 Have you not been yet?
 
 [00:01:58] Norm:  
-I've been to one in L.A. And you know what? They're Almost exactly the same.
+I've been to one in L.A. And you know what? They're almost exactly the same.
 
 [00:02:01] Adam:  
 Are they really? Are they almost identical?
@@ -263,7 +263,7 @@ They are really all they absolutely we're talking about small increments here. B
 Like the Maya Rudolph, Kristen Wiig segment was brilliant, really, really funny, but went on like, you know, it went on a real long time.
 
 [00:04:59] Adam:  
-Also, I, some part of Twitter that I was intersecting with this morning was really upset about that whole bit about how they were somehow insulting people in film, and I'm like, no, they're making fun of people not knowing how come on, let's have a joke about some meta analysis here.
+Also, I, some part of Twitter that I was intersecting with this morning was really upset about that whole bit about how they were somehow insulting people in film, and I'm like, no, they're making fun of people not knowing how. Come on, let's have a joke about some meta analysis here.
 
 [00:05:14] Will:  
 Well, I mean, they did the same thing later with the DP when Will Ferrell and I can't remember who he's out with did the DP nomination,
@@ -767,7 +767,7 @@ We had Matt Parker from Numberphile here.
 Oh, delightful.
 
 [00:17:03] Norm:  
-And the video is out. Where you can watch it right now on the channel, but tell me about interacting with Matt.
+And the video is out, where you can watch it right now on the channel, but tell me about interacting with Matt.
 
 [00:17:10] Adam:  
 Well so Matt Parker of Numberphile fame and also Stand Up Maths fame is a mathematician enthusiast who's written a wonderful book that's been out in the UK for a while called Humble Pi, P-I. And it's just been released in the US. It's the first book of my book club. And it's a terrific book. It's basically how maths can go wrong in the real world. So it starts with those like the decimal point that screwed a NASA mission.
@@ -776,7 +776,7 @@ Well so Matt Parker of Numberphile fame and also Stand Up Maths fame is a mathem
 Beagle,
 
 [00:17:43] Adam:  
-And goes to all these amazing stories of tiny little ways in which you know the counting by zero error can lead to amazing unintended consequences, and it's terrific. And Matt is a wonderful ambassador. For the landscape that is mathematics, because any one of us who was raised in a public school system was raised to believe that math is this grueling slog to suffer through while you're trying not to fall asleep, and that it is this intense acreage of facts to memorize by the test on Tuesday. And what Numberphile and people like Matt Parker and Brady Haran and others have taught me is that mathematics is this amazing field of knowledge in which there are tons of mysteries, and that just calculating pi, figuring out new and different ways to calculate pi, can unpack the most bizarre things you've ever imagined. Like throwing needles at a grid is one way to calculate pi.
+And goes to all these amazing stories of tiny little ways in which you know the counting by zero error can lead to amazing unintended consequences, and it's terrific. And Matt is a wonderful ambassador for the landscape that is mathematics, because any one of us who was raised in a public school system was raised to believe that math is this grueling slog to suffer through while you're trying not to fall asleep, and that it is this intense acreage of facts to memorize by the test on Tuesday. And what Numberphile and people like Matt Parker and Brady Haran and others have taught me is that mathematics is this amazing field of knowledge in which there are tons of mysteries, and that just calculating pi, figuring out new and different ways to calculate pi, can unpack the most bizarre things you've ever imagined. Like throwing needles at a grid is one way to calculate pi.
 
 [00:18:44] Will:  
 Really?

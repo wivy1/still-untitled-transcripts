@@ -1238,7 +1238,7 @@ Perfect. So I shouldn’t have said that.
 But I saw technically they’re completely accurate.
 
 [00:28:00] Will:  
-But yeah, like I feel like the stuff that you like I look at the Indiana Jones. I'm I've been looking at the Indiana Jones shelf the entire time we've been talking about this.
+But yeah, like I feel like the stuff that you like I look at the Indiana Jones. I've been looking at the Indiana Jones shelf the entire time we've been talking about this.
 
 [00:28:00] Adam:  
 Now it's bigger than a hand prop, but I have always wanted a complete Ark of the Covenant. Always and actually, so what I've got up there are the cherubs, and I have beautiful sculptures of the bas reliefs that were on the three sides, the front and two sides of the Ark of the Covenant. And I have been talking to a guy who's doing some castings about getting the lip molding. But where the hell would you put it? It's giant.

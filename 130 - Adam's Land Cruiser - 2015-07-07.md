@@ -161,7 +161,7 @@ No.
 Oh, you enjoyed it?
 
 [00:03:35] Norm:  
-I also. I too enjoyed the experience. The filmmaking experience.
+I too enjoyed the experience. The filmmaking experience.
 
 [00:03:40] Adam:  
 I did too. I thought filmmaking wise, it was absolutely gorgeous. Plot wise, it felt like a total hot mess. I think that's a perfect descriptor.

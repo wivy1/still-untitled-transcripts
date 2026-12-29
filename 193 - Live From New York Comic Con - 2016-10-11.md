@@ -452,7 +452,7 @@ So and of course, someone
 I can see the gears turning your head, Adam.
 
 [00:12:59] Adam:  
-I want. I want an inflatable Baymax. Baymax.
+I want an inflatable Baymax. Baymax.
 
 [00:13:03] John Scalzi:  
 Baymax.

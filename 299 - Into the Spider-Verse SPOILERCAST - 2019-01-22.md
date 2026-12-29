@@ -1100,7 +1100,7 @@ I believe it was Oscar Isaac.
 Oh,
 
 [00:24:38] Norm:  
-Oh, nice. And that was appropriate casting, and yeah. Going back to the idea that anyone can be Spider-Man, it's a it's totally a trope in Spider-Man films, specifically. With the kid, the fan of Spider-Man, wearing the janky Spider-Man costume, right? And isn't that like the manifestation of anyone can be Spider-Man, right?
+Oh, nice. And that was appropriate casting, and yeah. Going back to the idea that anyone can be Spider-Man, it's a it's totally a trope in Spider-Man films, specifically with the kid, the fan of Spider-Man, wearing the janky Spider-Man costume, right? And isn't that like the manifestation of anyone can be Spider-Man, right?
 
 [00:24:59] Ben:  
 Right. I'm just saying, doesn't that?

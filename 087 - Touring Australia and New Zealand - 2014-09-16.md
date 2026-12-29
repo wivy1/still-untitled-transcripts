@@ -56,7 +56,7 @@ They are all amazing cities, actually. And we, because Australia is so spread ou
 Oh my goodness!
 
 [00:00:59] Adam:  
-It takes to get. To where we are.
+It takes to get to where we are.
 
 [00:01:01] Norm:  
 So, how many shows over how many days?
@@ -299,7 +299,7 @@ It's produced out of Beyond Productions in Sydney.
 The response or the fan reaction and your interactions with the audience, what is that like?
 
 [00:08:12] Adam:  
-On that front, it was great. It was a good portion of every audience knew that we were an Australian show, and we talked about that at every performance, that we consider the show's sense of humor to be deeply Australian in that Anglo-Saxon taking the piss way. Hmm. So after Melbourne, I think, how did it work? I think Melbourne, then Adelaide, then Perth, then Brisbane. But I could be wrong about that order.
+On that front, it was great. A good portion of every audience knew that we were an Australian show, and we talked about that at every performance, that we consider the show's sense of humor to be deeply Australian in that Anglo-Saxon taking the piss way. Hmm. So after Melbourne, I think, how did it work? I think Melbourne, then Adelaide, then Perth, then Brisbane. But I could be wrong about that order.
 
 [00:08:37] Will:  
 We're not going to judge you. There's not a quiz.
@@ -809,7 +809,7 @@ I mean, I've watched that happen a dozen. I'm sure you've seen that happen hundr
 Absolutely.
 
 [00:23:03] Will:  
-And like it's it happens to.
+And like it happens to.
 
 [00:23:05] Adam:  
 Everybody who walks in.
@@ -1115,7 +1115,7 @@ We had one dish that. What's that?
 Oh no, go ahead.
 
 [00:35:13] Adam:  
-We had one dish that totally floored us, which was Korean fried. Cauliflower, which was like
+We had one dish that totally floored us, which was Korean fried cauliflower, which was like
 
 [00:35:21] Will:  
 I like all of those things,

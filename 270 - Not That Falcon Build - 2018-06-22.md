@@ -704,13 +704,13 @@ Those organizations
 Right, right, right.
 
 [00:18:16] Will:  
-Right it's the thing I always say about Maker Faire which is I love that by the time a kid is walking around Maker Faire for four hours they're so tired of seeing robots they're like no dad I don't need to see another robot you know let's like what those kids that saw enough robots by like at age five I could have never gotten tired of seeing robots
+Right, it's the thing I always say about Maker Faire, which is I love that by the time a kid is walking around Maker Faire for four hours, they're so tired of seeing robots. They're like, "No, Dad, I don't need to see another robot," you know let's like what those kids that saw enough robots by like at age five I could have never gotten tired of seeing robots
 
 [00:18:16] Adam:  
 Right right right
 
 [00:18:16] Will:  
-Right I like the fact that stuff that those kids are going to build is astounding
+Right. I like the fact that stuff that those kids are going to build is astounding.
 
 [00:18:16] Norm:  
 Yeah yeah

@@ -974,7 +974,7 @@ Yes,
 And there's a good reason for this, is because when she was weightless, they investigated wire work in all sorts of other ways, and they used. I'm not sure if this is brand new, but it seems pretty. I haven't heard of it being done before. They actually repurposed and a factory robot, a five-axis factory robot arm, with a fiberglass shell cast to her body and spun her, so she's actually holding her orientation tightly, perfectly during all those interior ISS shots.
 
 [00:27:49] Will:  
-It's The kind of thing you can do if you work that out.
+It's the kind of thing you can do if you work that out.
 
 [00:27:50] Norm:  
 When she gets on the radio, talks trying to reach back to Clooney, and he doesn't respond because he doesn't want her to look for him.
@@ -995,7 +995,7 @@ Because she's being held up by 12 wires.
 She's did a very, very incredible job at holding steady in that stuff, and they did a lot of, I think, from what I understand from the articles that I've read, and I've gone and read a whole crap ton of them. Did a ton of removal of that robot arm, but it allowed them a freedom and repeatability of movement through the sets that you wouldn't have otherwise got. They also did a ton of building out the interiors of those sets in CG, from what I understand.
 
 [00:28:32] Will:  
-Oh, really? So those weren't practical sets.
+Oh, really? So those weren't practical sets?
 
 [00:28:33] Adam:  
 I think that they. I think that there was lots of parts of them that were practical, but I don't think that they were totally practical.

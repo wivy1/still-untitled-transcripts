@@ -353,7 +353,7 @@ Something like that.
 9 or 10,
 
 [00:07:08] Norm:  
-Yeah, yeah. It is early this week because of the rise of Skywalker. Oh. So I think you get the episode before not on Friday because, of course, Disney wants people in theaters on Friday.
+Yeah, yeah. It is early this week because of The Rise of Skywalker. Oh. So I think you get the episode before not on Friday because, of course, Disney wants people in theaters on Friday.
 
 [00:07:19] Adam:  
 I think it's actually next.

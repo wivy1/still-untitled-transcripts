@@ -284,7 +284,7 @@ The name and it's not just the actual name but the name that other people have b
 Tools parts, all that stuff.
 
 [00:09:55] Norm:  
-A specific problem you know it's you know a screen problem the name for how what the actual problem is Is like five different things.
+A specific problem you know it's you know a screen problem the name for how what the actual problem is, is like five different things.
 
 [00:10:03] Adam:  
 Oh, you know, it's

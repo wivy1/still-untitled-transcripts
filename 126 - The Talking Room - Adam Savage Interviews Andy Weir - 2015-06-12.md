@@ -989,7 +989,7 @@ That was call my dad at seven in the morning. Like as soon as I saw that email, 
 I can imagine. Is anything that you're now that you are conversing with the very engineers who you've been representing in the book? Do you have other ideas for another space-themed book?
 
 [00:40:06] Andy Weir:  
-I have. So I have. I have ideas for a for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publishers like, "What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
+I have. So I have. I have ideas for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publishers like, "What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
 
 [00:40:25] Adam:  
 Right.
@@ -998,7 +998,7 @@ Right.
 So it has to actually be something they think is good.
 
 [00:40:28] Adam:  
-I just worry about that because one of the other things I love about the book is that you repeatedly show the math. And I tell this to people, like. He shows the math, and it's still narratively exciting. I don't know how that works because any editor I would imagine would be like, "You've got to take that section out of all that math." It’s too much.
+I just worry about that because one of the other things I love about the book is that you repeatedly show the math. And I tell this to people, like, he shows the math, and it's still narratively exciting. I don't know how that works because any editor I would imagine would be like, "You've got to take that section out of all that math." It’s too much.
 
 [00:40:46] Andy Weir:  
 Oh, they loved that. They didn't have a problem with that.
@@ -1025,7 +1025,7 @@ So the editing process was pretty smooth. It was not a lot of changes at all. Mo
 Oh, right.
 
 [00:41:11] Andy Weir:  
-It's like so. Give me a paragraph up here to set the setting because I was always like too eager to get into the scene.
+It's like, so, give me a paragraph up here to set the setting because I was always like too eager to get into the scene.
 
 [00:41:17] Adam:  
 Okay, so I have a theory, and I don't think you can probably confirm this theory, but I like it, so I'm going to state it anyway.
@@ -1091,7 +1091,7 @@ Excellent job.
 We talked about it on our podcast.
 
 [00:42:42] Andy Weir:  
-He's a great voice actor. He, there's a video of him like just trying to eat just raw potatoes. Like he's just like I'm getting into character and stuff like that. He's like, ah, this is disgusting.
+He's a great voice actor. There's a video of him like just trying to eat just raw potatoes. Like he's just like I'm getting into character and stuff like that. He's like, ah, this is disgusting.
 
 [00:42:55] Adam:  
 Have you had... There must be all sorts of different fan interactions about this. People cosplaying, perhaps, or

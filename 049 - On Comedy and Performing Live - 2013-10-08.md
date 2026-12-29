@@ -173,7 +173,7 @@ Now, in terms of things that are scripted, it's a little bit of acting on stage,
 Absolutely.
 
 [00:10:15] Norm:  
-But you also do improv. Some of your lines, or you workshop it.
+But you also do improv, some of your lines, or you workshop it.
 
 [00:10:21] Adam:  
 So it's um yeah I do a lot. I do much of the talking in the show as you'd expect
@@ -182,7 +182,7 @@ So it's um yeah I do a lot. I do much of the talking in the show as you'd expect
 By design
 
 [00:10:28] Adam:  
-And you know Jamie and I have the marks that we hit in order for transitions and stuff like that but for me it is like an incredible incredible learning experience in the subtleties of performance. I had never done a show where you are effectively doing the same thing every night. That's not to say the show is the same every night because the audience is always different. What they react to is always different. The people that come up on stage are different every time, and what they say and what they want to do is different. So we go with that. And then even more than that, I find the practice of changing up a timing on a joke, dragging it out. Shortening it, tightening it, getting rid of it, coming up with a new joke, coming up with a new way of telling something. There are whole bits where I only know three marks in terms of where I've got to hit, and the rest I wing it every single night. And sometimes I nail it, and sometimes I find myself not nailing it. And I got to pull it out and figure out a way to get it back. That to me is like going to college as a performer, and it's really invigorating. I have a fantastic time doing it.
+And you know Jamie and I have the marks that we hit in order for transitions and stuff like that but for me it is like an incredible incredible learning experience in the subtleties of performance. I had never done a show where you are effectively doing the same thing every night. That's not to say the show is the same every night because the audience is always different. What they react to is always different. The people that come up on stage are different every time, and what they say and what they want to do is different. So we go with that. And then even more than that, I find the practice of changing up a timing on a joke, dragging it out, shortening it, tightening it, getting rid of it, coming up with a new joke, coming up with a new way of telling something. There are whole bits where I only know three marks in terms of where I've got to hit, and the rest I wing it every single night. And sometimes I nail it, and sometimes I find myself not nailing it. And I got to pull it out and figure out a way to get it back. That to me is like going to college as a performer, and it's really invigorating. I have a fantastic time doing it.
 
 [00:11:41] Norm:  
 Now that brings up a different topic. I didn't even think about this before. I don't think we've ever talked about comedy on this podcast.
@@ -227,7 +227,7 @@ Okay.
 And someone during Louis C.K.'s last AMA on Reddit, they asked him, "Who do you find really funny?" And he said, "Hannibal Buress." And I went and spent a whole night, hours, watching Hannibal Buress doing standup. And the guy's a freaking genius.
 
 [00:15:42] Norm:  
-See the one with the new late night show.
+See the one with the new late night show?
 
 [00:15:44] Adam:  
 I don't know.

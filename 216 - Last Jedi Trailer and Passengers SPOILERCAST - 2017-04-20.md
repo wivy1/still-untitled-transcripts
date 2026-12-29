@@ -308,7 +308,7 @@ A trailer. I didn't know that something happened.
 What? I it might I will tell you, I enjoyed watching it, but the degree to which it teased and delivered nothing.
 
 [00:06:22] Will:  
-Yeah, that's what I wanted. a teaser though.
+Yeah, that's what I wanted, a teaser, though.
 
 [00:06:23] Adam:  
 That's exactly what I want, and I was happy about that. And I think that might be the last trailer I watch.

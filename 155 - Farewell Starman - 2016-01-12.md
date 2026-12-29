@@ -704,7 +704,7 @@ Oh, they read them totally interesting. But that's a show where I watched the pi
 Terrible.
 
 [00:31:32] Adam:  
-Terrible." Which I couldn't, I couldn't bear it.
+Terrible. Which I couldn't, I couldn't bear it.
 
 [00:31:41] Rebecca:  
 Poor doughy James Spader.

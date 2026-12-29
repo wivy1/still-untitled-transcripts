@@ -1148,7 +1148,7 @@ It was.
 As Ellen did last year, right?
 
 [00:26:52] Adam:  
-I think Now all he has to do is host the Grammys, and he's got his hosting version of the EGOT.
+I think now all he has to do is host the Grammys, and he's got his hosting version of the EGOT.
 
 [00:26:56] Will:  
 Oh man. Well, he has a Tony.
@@ -1178,7 +1178,7 @@ And a few people have done it: Rita Moreno,
 Whoopi Goldberg,
 
 [00:27:09] Adam:  
-Whoopi Goldberg. But Neil has hosted the Tonys, hosted the Emmys, hosted the Oscars. Now, and I think the Grammys is the one he hasn't yet done.
+Whoopi Goldberg. But Neil has hosted the Tonys, hosted the Emmys, hosted the Oscars now, and I think the Grammys is the one he hasn't yet done.
 
 [00:27:18] Will:  
 They can get. They know how to reach him.

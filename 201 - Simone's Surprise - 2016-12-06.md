@@ -1010,13 +1010,13 @@ The medium post is
 Coming. [unclear: This is / Yeah. It’s just] amazing. How many
 
 [00:25:02] Will:  
-Of those I’ve read. But so first, I have to say that i had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them at Tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
+Of those I’ve read. But so first, I have to say that I had no idea how difficult the crowdfunding campaigns are actually in practice. Like we have covered a lot of them at Tested over the years, and I had like you looked at it and you are like, oh, this is like a feature length article with a video, right? And then it's absolutely way more work than a feature length article with a video.
 
 [00:25:27] Simone:  
 So, in what ways is it more work? Like, what were the surprising parts?
 
 [00:25:30] Will:  
-So the big thing is that like getting the video right is there is a really specific tone, and I and after we finish the campaign, [unclear: I I’m happy / I I’ll, I’m happy] to come out and talk more about that stuff, so it doesn't look like I'm shilling for my thing. But it's like you have, I made a classic what the Kickstarter folks described as a classic Kickstarter Kickstarter mistake by making the first video about what we need as a company to do the thing that we want to do instead of making it about what the people who are backing the Kickstarter want to get from that Kickstarter.
+So the big thing is that like getting the video right is there is a really specific tone, and I and after we finish the campaign, [unclear: I I’m happy / I I’ll, I’m happy] to come out and talk more about that stuff, so it doesn't look like I'm shilling for my thing. But it's like you have, I made a classic what the Kickstarter folks described as a classic Kickstarter mistake by making the first video about what we need as a company to do the thing that we want to do instead of making it about what the people who are backing the Kickstarter want to get from that Kickstarter.
 
 [00:26:01] Adam:  
 Yeah, yeah,

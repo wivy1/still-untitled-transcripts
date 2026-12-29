@@ -293,10 +293,10 @@ Yeah.
 But like that third act turn when no doubt comes on and she's just like, it's so good. It's so good.
 
 [00:06:52] Norm:  
-But to answer the question. It does also work after End Game as a nice background story as well.
+But to answer the question, it does also work after End Game as a nice background story as well.
 
 [00:06:57] Will:  
-And the thing you need to know is that Captain Marvel is an absolute badass, and she lives in space. And if you know those two things. You got the gist. You got the important bits.
+And the thing you need to know is that Captain Marvel is an absolute badass, and she lives in space. And if you know those two things, you got the gist. You got the important bits.
 
 [00:07:09] Norm:  
 The interesting production thing for Captain Marvel was Brie Larson filmed in or Endgame before Captain Marvel.

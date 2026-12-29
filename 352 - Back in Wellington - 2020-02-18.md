@@ -146,7 +146,7 @@ Yes, but today, many directors have not got that depth of understanding of physi
 Right.
 
 [00:06:53] Richard Taylor:  
-Because they've grown up in recent years as a young filmmaker, primarily, if not exclusively, working in digital effects, they can. In many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and " I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
+Because they've grown up in recent years as a young filmmaker, primarily, if not exclusively, working in digital effects, they can. In many cases, they're doing them themselves on their own computer, or they've put together a team of university graduates or friends that have helped them make their first short film and then their first feature film. So, with some directors, it's a process of inspiring them to think about physical effects. And what's lovely today, though, is that we're getting some directors, and "I Am Mother" is a very good example of a movie by an amazing director that came to us only focused on trying to do it with a physical suit.
 
 [00:07:38] Adam:  
 And this is a film about a robot that's raising a child on a space station or on a
@@ -185,7 +185,7 @@ Yeah, or a stand-up.
 Exactly. That sometimes are built, or to have physicalised digital things, but it's the opposite.
 
 [00:08:36] Richard Taylor:  
-And you can totally understand why, because the vernacular of effects and film today is in that world, and it's not. I've never really seen it as a competition. It's the right. Solution for the particular challenge, and I like the fact that we can complement Weta Digital and other companies as they do us,
+And you can totally understand why, because the vernacular of effects and film today is in that world, and it's not. I've never really seen it as a competition. It's the right solution for the particular challenge, and I like the fact that we can complement Weta Digital and other companies as they do us,
 
 [00:09:00] Adam:  
 And to be able to talk to each other because you're doing stuff that has to match. I love the fact that in I am Mother the robot actor, our friend and your wonderful colleague Luke Hawker, also built the costume, worked on the team that built the costume, so he had to get bolted into this. We shot a Tested video about this, watching him get bolted into this robot costume, which is not trivial for anyone, but made much easier by the fact that he helped design.
@@ -245,7 +245,7 @@ Right.
 And this is the reason your video resonated, specifically because you're so. I mean, I'd say insane with the highest of compliments because I share. We all share the same insanity. It's such a pure love of bringing something extant. That that resonates to anybody that sees it of like holy cow look at that and there it is and now you get to experience it
 
 [00:15:02] Richard Taylor:  
-And I might say of course that people such as Johnny and many others that has preceded Johnny and are here in the building right now are very gracious in their thanks to myself and Tania for giving them the environment the platform in some cases the funding to do these things but we benefit hugely too as you know only too well from your interactions with the people that you both of you are building a community for the opportunity to hang out and live in this in these worlds is phenomenally rewarding and then to see how they then spur on other people and that
+And I might say of course that people such as Johnny and many others that has preceded Johnny and are here in the building right now are very gracious in their thanks to myself and Tania for giving them the environment, the platform, in some cases the funding to do these things. But we benefit hugely too, as you know only too well from your interactions with the people that you both of you are building a community for. The opportunity to hang out and live in this in these worlds is phenomenally rewarding. And then to see how they then spur on other people and that
 
 [00:15:48] Adam:  
 That virtuous cycle that starts to build
@@ -254,7 +254,7 @@ That virtuous cycle that starts to build
 Yeah, it's really really actually quite beautiful
 
 [00:15:52] Johnny Fraser-Allen:  
-You said something in your book about this it really resonated for me with how Weta and Richard have been for me. You're talking about when Jamie Hyneman gave you the opportunity to when he hired you. He let you use his shop,
+You said something in your book about this. It really resonated for me with how Weta and Richard have been for me. You're talking about when Jamie Hyneman gave you the opportunity to when he hired you. He let you use his shop,
 
 [00:16:07] Adam:  
 Yes,
@@ -275,7 +275,7 @@ Yeah.
 But Richard also was such a helpful benefactor of my work that he owns nearly all of it.
 
 [00:18:34] Richard Taylor:  
-Well, can I just explain for a moment? One of the reasons that I purchased that first exhibition is that Johnny had it up for sale, and had I not, the artwork would have dissipated to the four corners. And for a young artist, one of the most critical things is to have a collection that you can hang as a gallery of art. Yeah. And I saw so fundamentally in Johnny's early work that he would go on to do wonderful and great things. And if his collection wasn't held and held closely, where he could access it, or we could exhibit it, and we've held some beautiful exhibitions, even taking as far a field as Korea and exhibiting it there twice, so that people get to see all of his art. And that's really what motivated it. Rather than also, I just love Johnny's art. So even my father now has a very beautiful, almost shrine-like section of his house dedicated to Johnny's art, which is really nice.
+Well, can I just explain for a moment? One of the reasons that I purchased that first exhibition is that Johnny had it up for sale, and had I not, the artwork would have dissipated to the four corners. And for a young artist, one of the most critical things is to have a collection that you can hang as a gallery of art. Yeah. And I saw so fundamentally in Johnny's early work that he would go on to do wonderful and great things. And if his collection wasn't held and held closely, where he could access it, or we could exhibit it, and we've held some beautiful exhibitions, even taking as far afield as Korea and exhibiting it there twice, so that people get to see all of his art. And that's really what motivated it. Rather than also, I just love Johnny's art. So even my father now has a very beautiful, almost shrine-like section of his house dedicated to Johnny's art, which is really nice.
 
 [00:20:19] Adam:  
 And it is a virtuous cycle, right? Like Jamie knew, I didn't know that he knew this, but Jamie knew that letting me come in on weekends and have access to the shop to try stuff out made me more valuable to him. It was a direct exchange.
@@ -377,7 +377,7 @@ To a much bigger capacity.
 Every Monday morning, these guys come in and I point, I said, I built some stuff over the weekend. I didn't film it. I'm sorry. I want to say I have this feeling, and I have not told you this, Richard, but we spend a lot of time chatting and doing podcasts in this room where we have all these amazing collectibles around. And I want to say the prevailing thing I think of as I walk through and look at each collectible is I think about the final paint job. I think about the sculpt and the detail and all that. But for me, that any one of these, the most fun part is those last washes that take your paint job and bring it all together.
 
 [00:30:51] Richard Taylor:  
-Yeah, and I actually think it was the signature that we brought to the collectibles. Business there are incredible artists in the collectibles business, and but when we had the opportunity to get into this business, when we got a chance to collaborate with sideshow on the early Lord of the Rings collectibles, which are actually right behind your head by total chance, it was exactly the desire that we had had to bring that the world onto the characters, the mud of the world onto the characters, the pigments that we then carried through to the collectibles, and people weren't really doing that at the time. People wanted to collect beautiful, shiny, perfect collectibles, so that that was a nice opportunity to do something really special. And I agree. I go down and enjoy art directing that final pass when I get the chance.
+Yeah, and I actually think it was the signature that we brought to the collectibles business. There are incredible artists in the collectibles business, and but when we had the opportunity to get into this business, when we got a chance to collaborate with Sideshow on the early Lord of the Rings collectibles, which are actually right behind your head by total chance, it was exactly the desire that we had had to bring that the world onto the characters, the mud of the world onto the characters, the pigments that we then carried through to the collectibles, and people weren't really doing that at the time. People wanted to collect beautiful, shiny, perfect collectibles, so that that was a nice opportunity to do something really special. And I agree. I go down and enjoy art directing that final pass when I get the chance.
 
 [00:31:46] Adam:  
 It's like it's so thrilling when you I I've talked about it on Tested a lot that weathering always requires. At least three different colors, no matter how light your weathering is, and that fact is, is that second and third pass of like a light brown or green or whatever it is that made the things pop is always a magic trick to me. It always

@@ -440,7 +440,7 @@ Mm-hmm.
 And now it's like all of those master shots really do feel like those paintings brought to life with all the depth and all the beautiful variants and incredible detail.
 
 [00:10:18] Norm:  
-It's Funny in that one of my criticisms or one of my let's not say criticisms, one of my disappointments in the Mandalorian is that the end credits art concept art that's shown. Oh God,
+It's funny in that one of my criticisms or one of my let's not say criticisms, one of my disappointments in the Mandalorian is that the end credits art concept art that's shown. Oh God,
 
 [00:10:30] Will:  
 I love that.

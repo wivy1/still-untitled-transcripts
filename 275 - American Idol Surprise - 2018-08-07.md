@@ -851,7 +851,7 @@ Absolutely, with the right group,
 With the right group.
 
 [00:21:38] Will:  
-Yeah, the giant bomb guys do their game of the year deliberations live on. Like they record podcasts of them talking about what their game of the years are going to be for year.
+Yeah, the Giant Bomb guys do their game of the year deliberations live on. Like they record podcasts of them talking about what their game of the years are going to be for year.
 
 [00:21:45] Norm:  
 Bring a whiteboard out. Bring the cards out. Do enough preparation where we can, you know, do it for movies or something.
@@ -1202,7 +1202,7 @@ Late August.
 Late August.
 
 [00:27:58] Adam:  
-Great. Awesome. I will reach out. To see John.
+Great. Awesome. I will reach out to see John.
 
 [00:28:00] Norm:  
 Number seven, Survivor,

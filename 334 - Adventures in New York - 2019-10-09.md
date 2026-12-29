@@ -179,10 +179,10 @@ Oh, there certainly is. But the fact was that as I was riding my Onewheel around
 You took your Onewheel to New York Comic Con.
 
 [00:03:27] Adam:  
-I did not Onewheel. The lovely folks at Onewheel sent me a loaner.
+I did not. Onewheel, the lovely folks at Onewheel sent me a loaner.
 
 [00:03:32] Norm:  
-It's a concierge service. You get off the plane. Someone's here's your Onewheel to get around New York.
+It's a concierge service. You get off the plane. Someone's, here's your Onewheel to get around New York.
 
 [00:03:36] Adam:  
 This is specifically because of our long standing relationship.
@@ -1163,7 +1163,7 @@ Beverly Downen, Downen Creative.
 Yep, yep, and some cosplayers we had met before, but. Incredible work. I don't want to spoil too much of it, but there's a series of interviews coming. Gobsmacking.
 
 [00:31:25] Adam:  
-Yeah. So, Kristen Lomasney, part of our tested team, curated this group of cosplayers, and each one bringing unbelievable skill and totally different approaches to some amazing costumes. I saw some really nifty techniques. For instance, Beverly Downen did a Hela costume. She did Hela without the headdress.
+Yeah. So, Kristen Lomasney, part of our Tested team, curated this group of cosplayers, and each one bringing unbelievable skill and totally different approaches to some amazing costumes. I saw some really nifty techniques. For instance, Beverly Downen did a Hela costume. She did Hela without the headdress.
 
 [00:31:46] Will:  
 Okay.

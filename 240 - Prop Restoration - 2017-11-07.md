@@ -35,7 +35,7 @@ Soon, right?
 Yeah, very soon, just in a week or so, for people who don't know your work, how would you best describe yourself?
 
 [00:01:27] Tom Spina:  
-Well, let's see here. It's a lot. We, you know, the simplest way to do it is we make and restore cool stuff. I think is like how I would boil it down. But I have two companies. One is called Tom Spina Designs. The other is called Regal Robot. Tom Spina Designs started about a dozen years ago. Really, it began when I was this big, though. Like I think so many people,
+Well, let's see here. It's a lot. We, you know, the simplest way to do it is we make and restore cool stuff, I think, is like how I would boil it down. But I have two companies. One is called Tom Spina Designs. The other is called Regal Robot. Tom Spina Designs started about a dozen years ago. Really, it began when I was this big, though. Like I think so many people,
 
 [00:01:49] Adam:  
 Like all of our endeavors did.

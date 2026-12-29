@@ -461,7 +461,7 @@ Did you see the trash montage today?
 Yeah, no. It's when we were in Joshua Tree on a few days ago. People were being incredibly respectful, and it was not out of hand at all. It was very, very. It was being very well taken care of, which it made me feel very good. But thing two did some rock climbing up there, and I supported him and did a little bit myself. I didn't do any. I'm not actually contractually not allowed to do extreme sports.
 
 [00:12:08] Will:  
-Is rock climbing an extreme sport? If you have ropes,
+Is rock climbing an extreme sport if you have ropes?
 
 [00:12:10] Adam:  
 With the it's listed on the form that I signed.
@@ -500,7 +500,7 @@ At any rate, yeah, we watched at his insistence. Meru.
 M e r u. It's on Netflix.
 
 [00:12:37] Adam:  
-It's a Netflix show, and it's about these three world-class Climbers climbing a heretofore unclimbed peak in the Himalayas, 22,000 foot. The problem with this is it is like this 6,000 foot face where the last 2,500 feet is just this smooth granite shark fin.
+It's a Netflix show, and it's about these three world-class climbers climbing a heretofore unclimbed peak in the Himalayas, 22,000 foot. The problem with this is it is like this 6,000 foot face where the last 2,500 feet is just this smooth granite shark fin.
 
 [00:13:01] Norm:  
 Oh God! In the snow, what in the like in the cold?
@@ -1133,7 +1133,7 @@ It’s a difficult thing, some people yeah
 Is the understanding of your relationship with those things to a point, and it's okay if like you go through the things and you actually don't want to get rid of things because you have deep connections with everything. It's finding those connections again.
 
 [00:33:10] Adam:  
-I watched the trailer for that and I found it uplifting as it was intended. It's a well cut trailer and it looks like an enjoyable show. I found myself worried that the show would do this classic American television thing of. Hey, you can fix your whole life by Thursday if you only have the right guidance and willpower.
+I watched the trailer for that and I found it uplifting as it was intended. It's a well cut trailer and it looks like an enjoyable show. I found myself worried that the show would do this classic American television thing of, "Hey, you can fix your whole life by Thursday if you only have the right guidance and willpower."
 
 [00:33:28] Will:  
 Yeah,
@@ -1142,7 +1142,7 @@ Yeah,
 Which is just one of the most
 
 [00:33:30] Will:  
-Wait what
+Wait, what?
 
 [00:33:30] Adam:  
 Screwed up.

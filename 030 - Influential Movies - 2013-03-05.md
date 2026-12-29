@@ -308,7 +308,7 @@ So what movie influences?
 Well, first off, we have to do the movie list. We promised this like a year ago now.
 
 [00:10:51] Adam:  
-We did, and it was silly. So because in honor of the Oscars happening somewhere close to this, podcast.
+We did, and it was silly. So because in honor of the Oscars happening somewhere close to this podcast.
 
 [00:10:58] Will:  
 Maybe a week ago, yeah, something like that.

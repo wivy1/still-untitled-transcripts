@@ -1217,7 +1217,7 @@ You were just on.
 I was it was the suspension of disbelief.
 
 [00:26:49] Adam:  
-Yeah, I will say the thing that they did really beautifully. The fur work, the fur CG work, was shockingly good.
+Yeah, I will say the thing that they did really beautifully, the fur work, the fur CG work, was shockingly good.
 
 [00:26:58] Will:  
 And that's a just to be, it's a really hard like.

@@ -545,7 +545,7 @@ That's Iron Man.
 I can do this all natural language. I mean, Iron Man.
 
 [00:29:05] Will:  
-It's so frustrating taking something that you know how to do really well in one context, and then trying to spending it three hours - not three hours, but an hour - trying to figure out something that would take five minutes in the tool you already used. It's - I mean, I know this is no surprise to anybody who's listening to this.
+It's so frustrating taking something that you know how to do really well in one context, and then trying to, spending it three hours - not three hours, but an hour - trying to figure out something that would take five minutes in the tool you already used. It's - I mean, I know this is no surprise to anybody who's listening to this.
 
 [00:29:21] Norm:  
 Will, I'm going to recommend Tinkercad for you,

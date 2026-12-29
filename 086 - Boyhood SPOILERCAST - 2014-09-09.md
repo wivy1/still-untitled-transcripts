@@ -371,10 +371,10 @@ Right. I mean, wash them out, but they're absolutely gorgeous in person a lot of
 Oh yeah, so I bought Julia a first. So in movie posters, you can pay $5 for a movie poster, or you can buy one from the year the film came out in the country that it was first released and made in, and that's going to be the most expensive one. That's always going to,
 
 [00:08:05] Norm:  
-And that's the bigger than when people buy posters. When you go to the local college art store, it's 24 by 36 is the reprint, but movie posters are bigger. They're 47. tall.
+And that's the bigger than when people buy posters. When you go to the local college art store, it's 24 by 36 is the reprint, but movie posters are bigger. They're 47 tall.
 
 [00:08:14] Adam:  
-Often, yeah. And if you buy the originals, sometimes they come that they've never been really unfolded. So it is comes in a thing like this.
+Often, yeah. And if you buy the originals, sometimes they come that they've never been really unfolded. So it comes in a thing like this.
 
 [00:08:22] Will:  
 Wow, so they don't even roll them?
