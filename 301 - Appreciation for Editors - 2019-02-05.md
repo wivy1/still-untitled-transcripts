@@ -523,11 +523,11 @@ And it was exactly what you're talking about, but for film, and I realized that 
 [00:18:34] Adam:  
 She was saying she does the first cut pass without talking, not without talking to anybody, but as a totally fresh pair of eyes.
 
-[00:18:34] Norm:  
+[00:18:42] Norm:  
 Yeah,
 
-[00:18:34] Adam:  
-And that's Martin Scorsese is has been very vocal in his career that editing is the one aspect of filmmaking that's different than any other narrative art form. Every filmmaking uses all the other narrative art forms, but editing is its own.
+[00:18:42] Adam:  
+And Martin Scorsese has been very vocal in his career that editing is the one aspect of filmmaking that's different than any other narrative art form. Every filmmaking uses all the other narrative art forms, but editing is its own.
 
 [00:18:56] Will:  
 Well, it's like you have a found footage film. Like you find the editor walks into a room. There's a bunch of footage, and they have to figure out how to glue it all together. Right,

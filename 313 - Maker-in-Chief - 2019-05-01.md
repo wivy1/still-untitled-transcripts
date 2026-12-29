@@ -167,7 +167,7 @@ Seven or eight years ago.
 But I mean like I remember there was a period where like look this book thing's getting real. I got to buckle down.
 
 [00:02:28] Adam:  
-Yeah, so it's a long story which is not worth telling. But ultimately, I got down to the hard work of writing this book last in January, last January, and delivered the final manuscript. I think just before the end of 2018.
+Yeah, so it's a long story which is not worth telling. But ultimately, I got down to the hard work of writing this book last January, and delivered the final manuscript. I think just before the end of 2018.
 
 [00:02:48] Will:  
 Wow.

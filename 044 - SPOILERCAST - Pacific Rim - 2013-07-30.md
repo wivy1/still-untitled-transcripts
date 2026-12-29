@@ -1037,7 +1037,7 @@ Maybe we should do a post where we explain the lineage of the Tingler, which is 
 It's on the site.
 
 [00:28:58] Adam:  
-Oh, it is okay. Good.
+Oh, it is? Okay, good.
 
 [00:28:59] Will:  
 I think we should just go to the D box theater at like eight o'clock in the morning and record from the D box theater.
