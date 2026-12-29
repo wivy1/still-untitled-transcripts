@@ -833,10 +833,10 @@ Speaking of plumbing,
 Yeah, you guys did. Like, I came in to a scene.
 
 [00:18:31] Adam:  
-You came in at 11 to do this podcast, and we were like, " We're gonna have to pause." And you were like, " I have a hard out.
+You came in at 11 to do this podcast, and we were like, " We're gonna have to pause." And you were like, "I have a hard out."
 
 [00:18:37] Will:  
-I am such a pain in the ass."
+I am such a pain in the ass.
 
 [00:18:39] Adam:  
 No, no, that's we have all done this, and you said today I have a hard out, and we said this plumbing repair should take 10 minutes,

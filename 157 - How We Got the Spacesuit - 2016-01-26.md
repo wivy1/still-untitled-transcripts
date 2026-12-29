@@ -350,7 +350,7 @@ Absolutely, an Evergold Gallery is a terrific little gallery, and they had a sho
 Tom's been posting about this a lot lately.
 
 [00:12:45] Adam:  
-Yeah, and so they had a they had an opening on Saturday night. The show is amazing. Like, it's really, really incredible. It’s. I, I don’t even want to just tell you too much about it because the pieces in it are amazing. Go see it. Evergold is open. I think Fridays and Saturdays. I'm not sure if they're full schedule. They might be open more than that. So please check.
+Yeah, and so they had an opening on Saturday night. The show is amazing. Like, it's really, really incredible. It’s. I, I don’t even want to just tell you too much about it because the pieces in it are amazing. Go see it. Evergold is open. I think Fridays and Saturdays. I'm not sure if they're full schedule. They might be open more than that. So please check.
 
 [00:13:08] Will:  
 Can people see stuff online if they're not in San Francisco or San Francisco adjacent?

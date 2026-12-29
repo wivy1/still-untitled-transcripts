@@ -488,7 +488,7 @@ No, I just want one keyboard
 You can hacker console it if you want
 
 [00:10:56] Norm:  
-On my mechanical keyboard I have a functionality where it. The keys backlight when I touch the key when I depress it.
+On my mechanical keyboard I have a functionality where the keys backlight when I touch the key when I depress it.
 
 [00:11:03] Will:  
 Why would you need that?

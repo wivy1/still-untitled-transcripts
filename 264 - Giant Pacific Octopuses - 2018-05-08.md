@@ -308,7 +308,7 @@ Look, look.
 I might even be wrong. I might be 16 inches. I had not a lot of sleep these past couple of days.
 
 [00:08:05] Adam:  
-I hear dozens of tested listeners yelling at their device.
+I hear dozens of Tested listeners yelling at their device.
 
 [00:08:11] Norm:  
 It's not to the center. It's not to the core.

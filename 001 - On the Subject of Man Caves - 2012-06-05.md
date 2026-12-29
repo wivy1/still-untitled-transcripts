@@ -151,10 +151,10 @@ You said you had 15 of them. That's very specific. Like -
 [00:04:50] Adam:  
 Well, I think that, I think I've counted 15. I think I have pictures of seven of them.
 
-[00:04:50] Norm:  
+[00:04:55] Norm:  
 Okay.
 
-[00:04:50] Adam:  
+[00:04:56] Adam:  
 If I -
 
 [00:04:57] Norm:  

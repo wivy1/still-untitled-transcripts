@@ -1663,7 +1663,7 @@ This is welcome to the world. Yeah, and to those of you that watched Fleabag on 
 [00:43:51] Will:  
 Wow,
 
-[00:43:51] Adam:  
+[00:44:10] Adam:  
 I've watched the first season twice, and I plan to watch it again. I really can't get enough of this show.
 
 [00:44:15] Will:  

@@ -523,10 +523,10 @@ Right, and if you know that it exists, that gives you new power.
 [00:22:15] Norm:  
 Well that whole category. I mean, that's what I love about cool tools and Recomendo. It's like I love you know sites like the Wire Cutter, and they do they exhaustive research, but that's about the best.
 
-[00:22:15] Kevin:  
+[00:22:24] Kevin:  
 Right,
 
-[00:22:15] Norm:  
+[00:22:24] Norm:  
 Right, and if you are looking, if you know that you need something in a category, I am going to go there and I am going to find the best. But these open my eyes up to possible things, whole categories that I didn’t know existed and doesn't need to be the best. It's just this is a good, good enough, and it's great.
 
 [00:22:38] Adam:  
