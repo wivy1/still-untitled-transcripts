@@ -232,10 +232,10 @@ He was here for Space Fest, space convention up in Santa Rosa, and brought by so
 [00:07:44] Norm:  
 Was he on his way up from? I guess if he was here over that weekend, he was not in Las Vegas for Star Trek Las Vegas because
 
-[00:07:44] Adam:  
+[00:07:51] Adam:  
 That's true.
 
-[00:07:44] Norm:  
+[00:07:51] Norm:  
 He was big. He's a big Star Trek fan, and that's a convention I think he would have otherwise been at if not for Space Fest.
 
 [00:07:58] Adam:  

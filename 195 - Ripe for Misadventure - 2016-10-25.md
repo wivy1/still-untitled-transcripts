@@ -1280,7 +1280,7 @@ Well, because the Disney Store Halloween costumes are - it is as if the merchand
 Right.
 
 [00:32:13] Will:  
-Because they make these costumes. They look nothing like the character. Like the they made a mermaid princess dress. They call it the Ariel costume,
+Because they make these costumes. They look nothing like the character. Like, they made a mermaid princess dress. They call it the Ariel costume,
 
 [00:32:22] Adam:  
 But it doesn't have any semblance of what she's wearing.

@@ -1144,7 +1144,7 @@ Yeah, and tell us about if you live. Doesn't matter if you live in San Francisco
 [00:35:50] Adam:  
 Oh, yes.
 
-[00:35:50] Norm:  
+[00:35:58] Norm:  
 Old films about cities you live in and because. Next time I go, I will watch those films before visiting the city.
 
 [00:36:04] Adam:  

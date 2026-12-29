@@ -1067,7 +1067,7 @@ Silverado's amazing.
 Oh, I've never
 
 [00:32:49] Adam:  
-Silverado is a phenomenal movie, and Kasdan is just one of the really he's one of the true great old guard Hollywood screenwriters. So I just have the highest hopes that this film is genuinely great. Yeah,
+Silverado is a phenomenal movie, and Kasdan is just one of the really - he's one of the true great old guard Hollywood screenwriters. So I just have the highest hopes that this film is genuinely great. Yeah,
 
 [00:33:04] Norm:  
 And I think,

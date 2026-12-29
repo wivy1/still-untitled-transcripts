@@ -1967,7 +1967,7 @@ Yeah, it's
 A lot of cross appeal.
 
 [01:02:20] Kevin:  
-Yeah, right. So it's and it's a how to again. It's how to design something.
+Yeah, right. So it's - and it's a how to, again. It's how to design something.
 
 [01:02:28] Will:  
 How to install a composting toilet?

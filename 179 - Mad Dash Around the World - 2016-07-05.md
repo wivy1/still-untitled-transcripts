@@ -398,7 +398,7 @@ Well, not really breaking things.
 No, no,
 
 [00:10:38] Will:  
-No. But because he has the camera on his shoulder and he's moving around to track stuff and all that, he's bumped into some stuff that's of really high value or. Maybe like a stop motion set before.
+No. But because he has the camera on his shoulder and he's moving around to track stuff and all that, he's bumped into some stuff that's of really high value or maybe like a stop motion set before.
 
 [00:10:48] Adam:  
 Oh, whoops!

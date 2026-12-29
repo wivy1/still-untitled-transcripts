@@ -512,7 +512,7 @@ Yes, and Hugh Jackman. It's an ensemble.
 Very dark and
 
 [00:14:33] Norm:  
-Yes, all his movies end. You leave the theater or you end the screening, and you feel like your whole your soul has been drained.
+Yes, all his movies end. You leave the theater or you end the screening, and you feel like your whole - your soul has been drained.
 
 [00:14:40] Adam:  
 I'm worried about that.

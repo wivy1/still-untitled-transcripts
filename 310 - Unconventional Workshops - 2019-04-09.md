@@ -640,10 +640,10 @@ It's all the same.
 [00:32:23] Norm:  
 Yeah. Did you know the RoboCop of the artwork was not a photo? The movie poster when him out of the car. I just found that out recently. That was a painting.
 
-[00:32:23] Kayte:  
+[00:32:35] Kayte:  
 Oh.
 
-[00:32:23] Norm:  
+[00:32:35] Norm:  
 Yeah.
 
 [00:32:36] Kayte:  

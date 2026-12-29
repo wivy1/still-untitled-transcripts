@@ -535,11 +535,11 @@ And so you can actually, I mean, they do workshops. You can you know you can use
 [00:15:42] Will:  
 Chattanooga is one of those places. When I was starting Foo, we were looking at places we might set up, and actually, if we decided to do a real office instead of a virtual office. And they were like they have a they have fiber everywhere
 
-[00:15:42] Adam:  
-Yeah
+[00:15:53] Adam:  
+Yeah.
 
-[00:15:42] Will:  
-Which is amazing
+[00:15:53] Will:  
+Which is amazing.
 
 [00:15:54] Adam:  
 The city investment

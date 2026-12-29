@@ -1894,10 +1894,10 @@ I want to see he's doing the pilot, but it is in the outskirts of the galaxy, or
 [00:36:10] Jeremy:  
 I am so glad that people posted these videos because even the shaky cam shots of the two trailer bits that they shared from the Mandalorian have me about 10 times as excited.
 
-[00:36:10] Norm:  
+[00:36:20] Norm:  
 Really?
 
-[00:36:10] Jeremy:  
+[00:36:21] Jeremy:  
 For the Mandalorian than I am for episode nine. So it looks
 
 [00:36:23] Norm:  
