@@ -214,10 +214,10 @@ I'm excited about the show.
 [00:04:32] Adam:  
 So there is a myth. I'm going to give one tiny spoiler for the coming season. There is a myth about how much a pencil can write.
 
-[00:04:32] Will:  
+[00:04:41] Will:  
 Oh, okay.
 
-[00:04:32] Adam:  
+[00:04:42] Adam:  
 I'm not going to go into more detail than that. It got tested in at least five different ways, and the artifacts of those tests are amazing. So yeah, I kept a couple of those
 
 [00:04:57] Will:  

@@ -256,10 +256,10 @@ Yeah,
 [00:08:57] Tom Spina:  
 Not so great 20 30 years later. But we've seen stuff going way back to 2001. We restored one of Stuart's apes head to toe. In fact, it was missing a foot, so head to toe on one side, head to an ankle on the other, and then we made the foot. But yeah, in some cases like that, Stuart's foam on the face for that was 90% of it felt fresh.
 
-[00:08:57] Adam:  
+[00:09:21] Adam:  
 Wow.
 
-[00:08:57] Tom Spina:  
+[00:09:22] Tom Spina:  
 Yeah, and this is
 
 [00:09:22] Adam:  

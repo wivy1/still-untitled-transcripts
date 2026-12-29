@@ -721,10 +721,10 @@ It's like super spicy. A couple people in the crew were having a little trouble 
 [00:25:38] Norm:  
 Yeah, yeah. They're chicken wings. It's a numbing. It's a Szechuan pepper. I want to say that is so good. Yeah, I want to sprinkle you sprinkle that on popcorn if you can buy that.
 
-[00:25:38] Adam:  
+[00:25:47] Adam:  
 Really?
 
-[00:25:38] Norm:  
+[00:25:47] Norm:  
 Yeah, that's really good.
 
 [00:25:48] Adam:  

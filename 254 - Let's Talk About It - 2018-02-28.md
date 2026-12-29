@@ -760,10 +760,10 @@ Peach cobbler.
 [00:29:01] Adam:  
 Most people who end up eating with a chef of Traci or Dave's caliber ends up wondering, was I able to contribute to Dave's overall enjoyment of food?
 
-[00:29:01] Will:  
+[00:29:13] Will:  
 No.
 
-[00:29:01] Adam:  
+[00:29:13] Adam:  
 Here's the thing: they live their lives not knowing, but you know definitively.
 
 [00:29:19] Will:  

@@ -901,10 +901,10 @@ Which is a subtle reminder that we all have homework this week. Because I'm sure
 [00:27:09] Adam:  
 Can I tell you what I'm nervous about Solo? And I have not watched a single trailer.
 
-[00:27:09] Norm:  
+[00:27:13] Norm:  
 Yeah,
 
-[00:27:09] Adam:  
+[00:27:14] Adam:  
 I'm nervous about Chewie. I'm nervous.
 
 [00:27:17] Will:  

@@ -964,10 +964,10 @@ You can see it's not shrouded.
 [00:22:51] Norm:  
 No, no, no. It is it is there in the movie, and it's a foam latex bodysuit that he's performing in
 
-[00:22:51] Will:  
+[00:22:59] Will:  
 In the water?
 
-[00:22:51] Norm:  
+[00:23:00] Norm:  
 In the water with you know silicone hands and an animatronic rigs in the back for the moving gills and that is not easy to perform in six hours at a time.
 
 [00:23:09] Adam:  
