@@ -554,7 +554,7 @@ You were the youngest people on the train by 25 years,
 By far. Oh yes, yeah, yes. A lovely gentleman we met, Eric, who's a school teacher and has ridden every long train ride across country, called it his favorite route. And they shut down that parlor car because of how expensive it is to maintain. It was the last ride.
 
 [00:11:35] Adam:  
-This was the last ride.
+This was the last ride?
 
 [00:11:36] Norm:  
 I went on the last ride on the car.

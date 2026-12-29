@@ -626,7 +626,7 @@ Hey, somebody scored a goal this weekend. Congratulations, guys!
 Nifty head goal. Ooh, own goal.
 
 [00:13:22] Will:  
-But yeah, the Natalie Portman thing, the Oprah talk was incredible.
+But yeah, the Natalie Portman thing, Oprah's talk was incredible.
 
 [00:13:27] Adam:  
 I turned to my friends and I was like, " I'm going to go out on a limb here and say that Oprah is really good at talking. "
