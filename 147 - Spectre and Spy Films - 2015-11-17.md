@@ -146,7 +146,7 @@ yes, yes, yes,
 he ends up icing Mulder, trying to get Mulder to kill Scully, or Scully to kill Mulder. I can't remember which way it went, but so good,
 
 [00:05:09] Adam:  
-yeah, yeah. And they recently for Halloween they replayed the mom under the bed episode,
+Yeah, yeah. And they recently for Halloween they replayed the mom under the bed episode,
 
 [00:05:15] Will:  
 House, I think is what that one was called.
@@ -179,7 +179,7 @@ Which I've seen,
 Which I have, which neither of us have seen,
 
 [00:05:52] Norm:  
-neither of you guys, have seen. I'm going to try this, and I want to talk about spy movies in a broader sense because there have been a lot of spy movies this year. But can I talk about Spectre in a way to not talk about Spectre?
+Neither of you guys, have seen. I'm going to try this, and I want to talk about spy movies in a broader sense because there have been a lot of spy movies this year. But can I talk about Spectre in a way to not talk about Spectre?
 
 [00:06:02] Will:  
 Did any of us see The Man from Uncle?
@@ -458,7 +458,7 @@ Can I tell you, speaking of it getting exhausting after a while, I love all the 
 Yeah,
 
 [00:11:39] Adam:  
-it's like awesome. He's Daniel Craig's becoming my new. I mean, you can't imagine how tired he must be after two years of doing this fight scenes and sequences and hurting his knee, blowing out. I mean, you know.
+It's like awesome. He's Daniel Craig's becoming my new. I mean, you can't imagine how tired he must be after two years of doing this fight scenes and sequences and hurting his knee, blowing out. I mean, you know.
 
 [00:11:50] Will:  
 That scene at the end of Casino Royale must have been really awful for him, is all I can -
@@ -536,7 +536,7 @@ I just I'm so bummed that this movie is is that you're not excited about this mo
 No, I was just disappointed. It was boring. It was Bond formula, and there is something to say about. Bond formula, but what Casino Royale did was take Bond formula and really modernize it and take him out of the Bond comfort zone, get him dirty, get him gritty, and yes, that’s all there.
 
 [00:13:11] Adam:  
-totally. And from the opening sequence on in, and I will also say, it's amazing to me how much I love Casino Royale, given that it's got the dumbest poker game in all of movie history.
+Totally. And from the opening sequence on in, and I will also say, it's amazing to me how much I love Casino Royale, given that it's got the dumbest poker game in all of movie history.
 
 [00:13:20] Will:  
 Oh my god, it is such a dumb poker game.

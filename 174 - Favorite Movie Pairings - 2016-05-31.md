@@ -161,7 +161,7 @@ No, I know. In terms of politically incorrect humor, it is off the charts.
 Yeah, he didn't like gay people much at all. No,
 
 [00:02:49] Adam:  
-no, no, it's awful. That that is awful. At the same time, his comedic constructions, his, It's almost like he arrives fully formed as a stand-up. I mean, just as an ability to tell a story. The stuff that's not crossing all those lines.
+No, no, it's awful. That that is awful. At the same time, his comedic constructions, his, It's almost like he arrives fully formed as a stand-up. I mean, just as an ability to tell a story. The stuff that's not crossing all those lines.
 
 [00:03:04] Will:  
 The ice cream truck bit from Delirious is one of the all-time funniest.
@@ -293,7 +293,7 @@ I watched that and it. It's charmingly even bigger. Right,
 it's like Lethal Weapon. There's an earnestness in the first one,
 
 [00:04:58] Adam:  
-exactly. And Beverly Hills Cop has exactly that. Eddie Murphy is incredibly magnetic, but also the movie is able to pivot between serious drama and hilarious comedy on a dime. Interesting cameo: Jonathan Banks plays Victor Maitland's henchman.
+Exactly. And Beverly Hills Cop has exactly that. Eddie Murphy is incredibly magnetic, but also the movie is able to pivot between serious drama and hilarious comedy on a dime. Interesting cameo: Jonathan Banks plays Victor Maitland's henchman.
 
 [00:04:58] Will:  
 Wow, really?
@@ -326,7 +326,7 @@ It’s, yeah,
 Like Nick Nolte spends the movie calling Eddie Murphy. Every racial epithet that there is,
 
 [00:05:57] Will:  
-it's like the John Pryor free association skit from SNL in '76, made into a feature length film.
+It's like the John Pryor free association skit from SNL in '76, made into a feature length film.
 
 [00:06:04] Adam:  
 It's terrifying, and you watch it, you realize Julia was like, my wife was like, they wouldn't do that today, and I said, no, they would do that, but they'd make in the you could see in the screenwriter's head, I think of 48 hours that he's like, oh well, Nick's an old racist cop, and he turns around and realizes that Eddie's great. That's the arc, but today it'd be like you he can't call him watermelon without him suffering later for some reason, and that is the least awful of the things he calls Murphy.
@@ -464,7 +464,7 @@ He triumphed over adversity, Sean Astin,
 Sean Astin,
 
 [00:09:30] Norm:  
-yeah. Did you see - You named those three movies?
+Yeah. Did you see - You named those three movies?
 
 [00:09:32] Adam:  
 John Astin’s son, John Astin, who played Gomez on the
@@ -941,7 +941,7 @@ And even that was transfixing.
 Right,
 
 [00:18:00] Will:  
-like my three year old sat there and just we we were just sitting there looking. She’s like this, this really cool dad.
+Like my three year old sat there and just we we were just sitting there looking. She’s like this, this really cool dad.
 
 [00:18:07] Adam:  
 Oh totally, and I got to see some things close up that are really sort of critical. So I'm building a Strandbeest. We've talked about this.

@@ -92,7 +92,7 @@ That's right.
 You can watch other people's children sleep, and if that's not about as creepy as it gets,
 
 [00:01:16] Will:  
-did you see the thing?
+Did you see the thing?
 
 [00:01:16] Adam:  
 I could just see the Law and Order SVU. So you are telling me that there is some guy that gets off for watching babies sleep.
@@ -158,7 +158,7 @@ Like that feeling is bad enough when you're not you're jacked up on acid. Like I
 No. Speaking so the baby monitors, the Internet of Things, the
 
 [00:03:46] Norm:  
-water bottles. No, there's a limit.
+Water bottles. No, there's a limit.
 
 [00:03:49] Adam:  
 So there's a Twitter
@@ -353,7 +353,7 @@ Right. Right. Right.
 And they did. 12 of those, I guess, and they were 12. Like it, widely ranged from really personal stuff and and stuff about health and and you know social social reform and stuff like that to you know a funny story that the guy who made exploding kittens told about the card game. Yeah, about
 
 [00:09:22] Adam:  
-actually exploding kittens.
+Actually exploding kittens.
 
 [00:09:23] Will:  
 Yeah, exactly. It's there's a whole range,

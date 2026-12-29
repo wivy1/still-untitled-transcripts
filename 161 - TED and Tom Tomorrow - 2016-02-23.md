@@ -14,7 +14,7 @@ I'm Adam, and
 I'm Norm,
 
 [00:00:10] Adam:  
-and we have a special guest today in the person of Dan Perkins, but you might know him better as Tom Tomorrow, political cartoonist extraordinaire. Hello.
+And we have a special guest today in the person of Dan Perkins, but you might know him better as Tom Tomorrow, political cartoonist extraordinaire. Hello.
 
 [00:00:19] Dan:  
 Hello. Thank you for having me.
@@ -263,7 +263,7 @@ Well, it's sort of prepping ourselves for a new future.
 Okay,
 
 [00:08:52] Adam:  
-changing the way we do things, and my talk didn't have a beginning or an end. It had a giant middle, but as Chris pointed out, you need something in the beginning as a lens with which people can look at the talk.
+Changing the way we do things, and my talk didn't have a beginning or an end. It had a giant middle, but as Chris pointed out, you need something in the beginning as a lens with which people can look at the talk.
 
 [00:09:06] Will:  
 Your icebreaker, your music anecdote, whatever.
@@ -353,7 +353,7 @@ Oh, wait. Sorry. This is great. So,
 You know that year,
 
 [00:12:11] Will:  
-it was around the time that Bill Bill and Melinda were launching the Bill and Melinda Gates Foundation. Around the time he left Microsoft, and he was like talking about making change that's impactful, and the kind of punchline, the moment in this in the thing that was, I think, one of the big moments that year was that he released a bunch of mosquitoes.
+It was around the time that Bill Bill and Melinda were launching the Bill and Melinda Gates Foundation. Around the time he left Microsoft, and he was like talking about making change that's impactful, and the kind of punchline, the moment in this in the thing that was, I think, one of the big moments that year was that he released a bunch of mosquitoes.
 
 [00:12:30] Adam:  
 He was talking about malaria.
@@ -464,13 +464,13 @@ It’s a full week, right?
 It's the Wednesday. It's a full week. So I arrived on a Friday afternoon and I didn't leave till the following. Actually, I left the following Thursday night because I had some stuff to deal with back here. But on the Wednesday night, Amanda Palmer, Neil Gaiman's wife and mother of his wonderful their wonderful baby
 
 [00:14:51] Norm:  
-and
+And
 
 [00:14:51] Adam:  
-gorgeous baby
+Gorgeous baby
 
 [00:14:52] Norm:  
-lead singer
+Lead singer
 
 [00:14:53] Adam:  
 Lead singer of the Dresden Dolls.
@@ -485,7 +485,7 @@ I haven't met their baby, so I arrived at the speakers meetup, which was on the 
 Yeah,
 
 [00:15:14] Adam:  
-this baby was just like, ah, just grabbed my beard, pulled on it. It was fabulous. And the best part about babies is when they're somebody else's.
+This baby was just like, ah, just grabbed my beard, pulled on it. It was fabulous. And the best part about babies is when they're somebody else's.
 
 [00:15:22] Will:  
 Yeah.
@@ -650,7 +650,7 @@ on top of the weekly cartoon, and continue to do so. Yeah, no, I've been for var
 Telling a story for its own sake.
 
 [00:22:47] Dan:  
-telling a story for its own sake, which is which I hope to continue to explore because it's actually much more fun. There's a certain there's there's a certain element of of Being involved in in doing this political work every week that's that's actually kind of depressing.
+Telling a story for its own sake, which is which I hope to continue to explore because it's actually much more fun. There's a certain there's there's a certain element of of Being involved in in doing this political work every week that's that's actually kind of depressing.
 
 [00:23:07] Will:  
 I mean, especially the last what nine months probably.
@@ -689,7 +689,7 @@ Yeah.
 Like how I I know I mean I know you work you're working at Daily Kos so your deadline I'm sure is upload the JPEG and mash the button and it goes at a specific and they put it up when they want. But what's your like? How do you what's your cutoff for story? Like, if, I’m sure Trump is great.
 
 [00:23:39] Dan:  
-no, he's not. This is the misconception. But he's a walking cartoon. He's a walking caricature.
+No, he's not. This is the misconception. But he's a walking cartoon. He's a walking caricature.
 
 [00:23:44] Adam:  
 I guess it’s true.

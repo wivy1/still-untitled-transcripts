@@ -53,7 +53,7 @@ Is it just a bunch of stakes with strings and cans hanging off them?
 No, there are several different versions. There are trip wires which use little party poppers,
 
 [00:02:19] Will:  
-okay,
+Okay,
 
 [00:02:19] Adam:  
 as the trip wires, and you can buy those right. So you could basically drive eye bolts into the ground, set up monofilament with little party poppers, but then there are also electronic trip wires that will pull a pin and make a thing go, whee whee. and then there is motion alarms
@@ -134,7 +134,7 @@ Yeah.
 You hit a button and it inflates. No,
 
 [00:03:58] Adam:  
-no, no. It's a foam mattress.
+No, no. It's a foam mattress.
 
 [00:04:00] Will:  
 Oh, it just rolls up. Right.
@@ -290,7 +290,7 @@ We have a potential bomb right here on the table.
 Yes, this is an old Elgin, an Elgin train bomb or clock bomb, clock. However, you want to describe it.
 
 [00:07:13] Will:  
-six of one, they all look the same to me.
+Six of one, they all look the same to me.
 
 [00:07:16] Adam:  
 I was a little late to the Ahmed train. I didn't know that it was happening. I had seen the headline on Metafilter the night before last. Yeah, the night before last.
@@ -509,7 +509,7 @@ I mean, it's probably more prevalent. In a lot in places,
 I've known many people who have - I've known many people of color who said they trust Southerners better, more because at least they're honest about the racism. when it exists
 
 [00:13:19] Will:  
-predictable and yeah, the rural rural poor, scary conservative. Those are the three markers,
+Predictable and yeah, the rural rural poor, scary conservative. Those are the three markers,
 
 [00:13:28] Adam:  
 Right, right, right. The MIT student who was arrested, I think, at Logan Airport for wearing the shirt with blinky LEDs wired into it.
@@ -551,10 +551,10 @@ My favorite thing was that a bomb disposal expert from a local police department
 And oh god, yeah. I mean, hold on, I had a point. I had a point. The one of the things I've been seeing on Twitter that that I find really shocking is all of these white people saying, " Oh yeah, a couple of years ago in high school, I actually made a thing called a fake bomb, and a little flame came out of it, and I got an A in my science class. " Yeah,
 
 [00:14:54] Will:  
-yeah, or the there was a story that went around a few years ago about a kid that made a working fission reactor,
+Yeah, or the there was a story that went around a few years ago about a kid that made a working fission reactor,
 
 [00:14:54] Adam:  
-right?
+Right?
 
 [00:14:54] Will:  
 And like he was encouraged.
@@ -593,7 +593,7 @@ Yeah, it's. I mean, it's a huge mess up.
 It is a huge mess up, and one to which the response seems almost universally. Correct. Oh,
 
 [00:16:11] Will:  
-did you see the response from the school system? The note they sent out to parents.
+Did you see the response from the school system? The note they sent out to parents.
 
 [00:16:14] Adam:  
 I did. I
@@ -803,7 +803,7 @@ And then
 When they go back to Earth's early history,
 
 [00:20:40] Norm:  
-yes, yeah, they go back to through because they're in the future, and they can analyze their own situation through the lens of actual Star Trek.
+Yes, yeah, they go back to through because they're in the future, and they can analyze their own situation through the lens of actual Star Trek.
 
 [00:20:50] Will:  
 To the point that they literally do data analyses on rates of crew death,
@@ -863,10 +863,10 @@ And at this point, when you are reading it, you are like, I am really not sure w
 And so it's really like when you read it. So I just read it the second time because I read it when it came out in 2012 and read it again when we started talking about this. The thing that's interesting about it is he sets it all up really well in the beginning. So when he introduces the four main characters,
 
 [00:22:31] Adam:  
-yeah,
+Yeah,
 
 [00:22:31] Will:  
-you have one that's the son of a rich kid, or one of the son of an incredibly wealthy magnate. One who is
+You have one that's the son of a rich kid, or one of the son of an incredibly wealthy magnate. One who is
 
 [00:22:38] Adam:  
 the main character.
@@ -1010,7 +1010,7 @@ Exactly. But there is a lovely convention at the end that I found incredibly mov
 Mm-hmm.
 
 [00:25:51] Adam:  
-and he meets the actress that played his wife back on Earth, and has and ends up with this lovely sense of closure.
+And he meets the actress that played his wife back on Earth, and has and ends up with this lovely sense of closure.
 
 [00:26:13] Will:  
 Well, he doesn't, but somebody else does.
@@ -1409,7 +1409,7 @@ And then the other one, we're yeah,
 I don't know.
 
 [00:33:40] Norm:  
-two episodes. Anyway, find out more about our shows. For our October live show, testedtheShow.eventbrite.com is where you can get tickets, and then we'll have more information in the description below.
+Two episodes. Anyway, find out more about our shows. For our October live show, testedtheShow.eventbrite.com is where you can get tickets, and then we'll have more information in the description below.
 
 [00:33:51] Will:  
 Exactly. See you guys next week.

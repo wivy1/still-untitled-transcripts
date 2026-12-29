@@ -131,7 +131,7 @@ It's also as even though the show is an hour long every week when they air it it
 Yeah.
 
 [00:02:45] Norm:  
-watching it. It's a production, and to but it's all worth it. Waiting to get everything set up to get make sure everyone's safe. Safety is. Paramount for that type of production, but then once the light turns on and the BattleBots go at it, it's awesome.
+Watching it. It's a production, and to but it's all worth it. Waiting to get everything set up to get make sure everyone's safe. Safety is. Paramount for that type of production, but then once the light turns on and the BattleBots go at it, it's awesome.
 
 [00:03:14] Adam:  
 And then.
@@ -161,7 +161,7 @@ You drove.
 I we hired an SUV and I slept in the back. For a,
 
 [00:03:55] Norm:  
-it wasn't an Uber because that would be very expensive.
+It wasn't an Uber because that would be very expensive.
 
 [00:03:57] Adam:  
 No, was it? We hired a limo company. Yeah. Look, they you know they paid for my flight down there and back, and for about the cost of a flight, some a guy drove me from L.A. at 11 o'clock at night to my house by like five. A.M. where I met up with my wife and my son, and we got in the car, went back to Oakland Airport, and flew to Memphis with Vocal Rush, which is the Oakland School for the Arts acapella group. And we went to Memphis.
@@ -302,7 +302,7 @@ Okay.
 One is the Cold War Spy Museum,
 
 [00:07:01] Adam:  
-oh,
+Oh,
 
 [00:07:01] Will:  
 Which is off the Mall and is supposed to be incredible. And it's
@@ -395,7 +395,7 @@ So for things like the laser cutter, there's much less of a qualification proces
 Well, I mean, that's the thing that that's like that's the tech shop secret,
 
 [00:10:58] Adam:  
-right?
+Right?
 
 [00:10:58] Will:  
 It's the same thing that. What was the hackerspace we went to in New York, Norm?
@@ -479,7 +479,7 @@ To teach and use it.
 Yeah,
 
 [00:12:47] Norm:  
-and I think you know there's going to be a huge opportunity in the next 10 15 years as kids who grew up with 3D printers who know how to use it and those type of CNC machines then get to work in environments so they're not having to learn new technologies like teachers today and maintain them.
+And I think you know there's going to be a huge opportunity in the next 10 15 years as kids who grew up with 3D printers who know how to use it and those type of CNC machines then get to work in environments so they're not having to learn new technologies like teachers today and maintain them.
 
 [00:13:03] Adam:  
 Yeah, yeah, and again, yeah, this is really it's a fascinating thing. There are a lot of cities like Cleveland, Cleveland's way. Way out there in terms of being really clear about its mission, and it was on the tail end of having traveled to Memphis with this incredible diverse group of super talented teenagers, it felt like being part of the solution. That's really what it felt like. So we were on a bus all day. We're traveling around with city council members and state senators, and we're getting the stories of the people who live in the neighborhoods and how these neighborhoods were harmed by the crack epidemic or harmed by the financial crisis. How Cleveland's divides haven't yielded the right things, and how there are people building groups to gather other groups to heal these things. And so you talk to someone, and you know, the Boys and Girls Club. I didn't. I'd forgotten about the Boys and Girls Club. There's 4,000 of them that serve over 4 million kids around the country.
@@ -506,7 +506,7 @@ Yeah.
 We take the 10 minutes every single day. It's maddening, right,
 
 [00:14:47] Adam:  
-dude? You just wait. Let me tell you that you'll spend the next like 15 years waiting for her to put on her shoes. I still my teenagers. It's like I don't. Socks are hard, man. How many laces do you have to have on your shoes?
+Dude? You just wait. Let me tell you that you'll spend the next like 15 years waiting for her to put on her shoes. I still my teenagers. It's like I don't. Socks are hard, man. How many laces do you have to have on your shoes?
 
 [00:14:58] Will:  
 Well, that's the fun. That's the fun, like how to break something down to explain it to a three-year-old is one of my new favorite games to play.
@@ -713,7 +713,7 @@ This is for the test.
 This is for the test of Blendo, the first engine start of Blendo sandbags, and we didn't have the horns on it. However, this is -
 
 [00:21:09] Will:  
-you mean the horns, the blades?
+You mean the horns, the blades?
 
 [00:21:10] Adam:  
 Yeah, the blades. This exterior ring was its ID was about 30 inches, and its OD was about 42 inches. Right, so it's very fairly thick, and it's thicker than quarter-inch plate. It might have even been three-eighths.
@@ -869,7 +869,7 @@ Absolutely. Yeah, it's a lot of travel. It's nice to be back and not traveling.
 You here for a little bit now,
 
 [00:25:26] Adam:  
-ish?
+Ish?
 
 [00:25:27] Will:  
 Norm, anything on Tested this week people should check out?

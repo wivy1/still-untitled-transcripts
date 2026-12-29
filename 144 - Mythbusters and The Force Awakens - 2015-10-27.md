@@ -206,7 +206,7 @@ When you do the Christmas special
 with the little Gary Coleman Chewbacca,
 
 [00:10:18] Will:  
-right? And then Jamie gets buried in rubble under the building, and the whole family has to wait at the side. I think that may be the Brady now special.
+Right? And then Jamie gets buried in rubble under the building, and the whole family has to wait at the side. I think that may be the Brady now special.
 
 [00:10:26] Adam:  
 Now, speaking of burying the lead, we are going to talk about the Star Wars trailer. But I have to tell you a story.
@@ -254,7 +254,7 @@ Well it's iterative, like any skill. So you get good at things and you learn to 
 Just like Glenn,
 
 [00:12:13] Adam:  
-and it's just like no problem. Two days later, my wife had to go. Stop aiming for the black ice. Oh, because I found it really fun. But all the oversteer, understeer stuff that I've learned just made that a trivial thing to deal with. A couple of days ago, I am driving back from. Where were we? We drove somewhere with the boys and the dogs, and we were driving back in my Land Cruiser.
+And it's just like no problem. Two days later, my wife had to go. Stop aiming for the black ice. Oh, because I found it really fun. But all the oversteer, understeer stuff that I've learned just made that a trivial thing to deal with. A couple of days ago, I am driving back from. Where were we? We drove somewhere with the boys and the dogs, and we were driving back in my Land Cruiser.
 
 [00:12:44] Will:  
 It's a lot of people in the Land Cruiser.
@@ -497,7 +497,7 @@ Do the Cubs play baseball or not?
 The one with the stripes. Yeah. The other thing aside from MythBusters ending, the most tweets I think we got last week was about the new Star Wars trailer,
 
 [00:19:00] Adam:  
-wanting us to talk about it.
+Wanting us to talk about it.
 
 [00:19:01] Norm:  
 Yes, and so the important question here is: Everyone have their tickets?
@@ -617,7 +617,7 @@ It was a really good trailer.
 No, it wasn't.
 
 [00:20:39] Will:  
-when the things come over the grassy hill and you're like, oh, there's going to be a huge fight. It's going to be outside on grass. It can be like hoth, but outside. I want to see the and then
+When the things come over the grassy hill and you're like, oh, there's going to be a huge fight. It's going to be outside on grass. It can be like hoth, but outside. I want to see the and then
 
 [00:20:48] Norm:  
 There's a lot of Jar Jar in that trailer also.
@@ -626,7 +626,7 @@ There's a lot of Jar Jar in that trailer also.
 Oh yeah. Well, anyway I got Misty. I got Misty. It felt great. I'm really excited about. I'm just really excited. I feel like I'm seeing exactly what Abrams does, which was pay homage and to modernize the franchise. And he is the you know all you have to do is watch eight millimeter. No,
 
 [00:21:12] Will:  
-eight millimeter. Don't watch eight millimeter.
+Eight millimeter. Don't watch eight millimeter.
 
 [00:21:14] Adam:  
 Not eight millimeter. Super eight. I'm always mixing that up. Eight millimeter is a snuff film.
@@ -644,7 +644,7 @@ It made me think. It made me think. So we won't get into specifics yet. We'll ta
 Yeah, that
 
 [00:22:12] Norm:  
-moon has the moon they're all gravitational wells.
+Moon has the moon they're all gravitational wells.
 
 [00:22:15] Will:  
 Bad bad things happen when a Death Star explodes in low orbit over your planet.
@@ -749,7 +749,7 @@ Right?
 And then there's 40 years, basically 35 years, and all of the stuff that happened that we know about the Jedi fight at the end of Episode Four,
 
 [00:24:27] Adam:  
-right?
+Right?
 
 [00:24:27] Will:  
 The Bespin fight. There were no witnesses.
@@ -890,7 +890,7 @@ Why I think it's absolutely. And I somehow, I suspect that's on the planet Arrak
 Yeah, yeah. You got to get. You can't. You got to walk off step or else the sandworms come. [unclear: It’s the]
 
 [00:28:49] Adam:  
-spice. That's what they're fighting over.
+Spice. That's what they're fighting over.
 
 [00:28:51] Will:  
 If what's his name is there,
@@ -962,7 +962,7 @@ They became two one-bladed lightsabers.
 Yeah,
 
 [00:30:59] Norm:  
-it's still a great fight. That's the best part.
+It's still a great fight. That's the best part.
 
 [00:31:00] Will:  
 It's the best part of the whole prequel. and
@@ -974,7 +974,7 @@ Yeah, that’s not saying a lot
 And it says a lot about the music. Just like
 
 [00:31:04] Will:  
-yeah, yeah, Duel of the Fates is incredible,
+Yeah, yeah, Duel of the Fates is incredible,
 
 [00:31:06] Adam:  
 John. John Williams is just the master. The master. It's like when you start to make a list of iconic movie soundtrack themes, and you realize they're all John's. I mean, but they-
@@ -1088,7 +1088,7 @@ Yeah
 Mm-hmm.
 
 [00:33:15] Norm:  
-and new trilogy will get new heroes. But the arc of the story of someone from nowhere becoming an important person and develop becoming a real person - that is what we hope to see.
+And new trilogy will get new heroes. But the arc of the story of someone from nowhere becoming an important person and develop becoming a real person - that is what we hope to see.
 
 [00:33:27] Adam:  
 My guess is her parents are dead.
@@ -1175,7 +1175,7 @@ If you haven't seen it, somebody Medley Weaver went back and recut
 Yes
 
 [00:34:58] Will:  
-footage from the original trilogy using the same voiceover techniques as is used in the Force Awakens trailer
+Footage from the original trilogy using the same voiceover techniques as is used in the Force Awakens trailer
 
 [00:35:05] Norm:  
 and soundtrack.
@@ -1208,7 +1208,7 @@ Excellent. I think that's a great place to stop.
 Throw your phone,
 
 [00:35:23] Norm:  
-get your tickets.
+Get your tickets.
 
 [00:35:24] Will:  
 Yeah, if you haven't got your tickets yet, I think you're probably boned.

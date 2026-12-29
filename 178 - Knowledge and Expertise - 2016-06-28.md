@@ -785,7 +785,7 @@ Yeah, Seveneves goes deep into all the different kinds of reactions one could ha
 Yeah,
 
 [00:25:15] Adam:  
-it's written by Neal Stephenson, who's famous for, along with William Gibson, establishing cyberpunk as a literary genre with Snow Crash, The Diamond Age, Cryptonomicon. He's one of my favorite writers. Neal's also a good friend. I actually saw him last week up in Seattle, and we were talking about the Seveneves back then before it was announced. It was very exciting. It's a great team to put that movie to take that book and put it on screen. I still wonder how they're going to do.
+It's written by Neal Stephenson, who's famous for, along with William Gibson, establishing cyberpunk as a literary genre with Snow Crash, The Diamond Age, Cryptonomicon. He's one of my favorite writers. Neal's also a good friend. I actually saw him last week up in Seattle, and we were talking about the Seveneves back then before it was announced. It was very exciting. It's a great team to put that movie to take that book and put it on screen. I still wonder how they're going to do.
 
 [00:25:46] Norm:  
 I know in two hours. That's you got to break it up. I feel like it's got to be a trilogy.
@@ -878,7 +878,7 @@ Okay. So in it, what Norm is referring to is
 You didn’t see the Captain America, the first one. No,
 
 [00:29:10] Adam:  
-that's fine. What Norm is referring to is Captain America gets unfrozen after 50 years in a sort of cryogenic sleep, and as he's woken up now in the 2000s, he's like, " How do I catch up on culture since World War Two?" And people keep giving him suggestions, and he's writing down his suggestions in a notebook. And in the film, you catch a glimpse of what's in that notebook. But what's really cool is they changed what was in that notebook depending on the market that the film was released in.
+That's fine. What Norm is referring to is Captain America gets unfrozen after 50 years in a sort of cryogenic sleep, and as he's woken up now in the 2000s, he's like, " How do I catch up on culture since World War Two?" And people keep giving him suggestions, and he's writing down his suggestions in a notebook. And in the film, you catch a glimpse of what's in that notebook. But what's really cool is they changed what was in that notebook depending on the market that the film was released in.
 
 [00:29:36] Simone:  
 Oh, really?

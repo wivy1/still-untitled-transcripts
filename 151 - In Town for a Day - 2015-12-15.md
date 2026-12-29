@@ -71,7 +71,7 @@ I have gotten some dried fruits. They tend to make a create some problems a litt
 Yeah yeah
 
 [00:03:05] Will:  
-pistachios.
+Pistachios.
 
 [00:03:05] Adam:  
 So then a Thing Two drove me home last night after the show
@@ -203,16 +203,16 @@ Yes actually I have been this is going to be a longer podcast than most I suspec
 Incredible
 
 [00:06:38] Adam:  
-holy crap holy cow it's amazing
+Holy crap holy cow it's amazing
 
 [00:06:43] Will:  
-so okay so I avoided it because I heard it's about PTSD and violence against, violence in general like intense violence
+So okay so I avoided it because I heard it's about PTSD and violence against, violence in general like intense violence
 
 [00:06:51] Adam:  
-there is intense violence but so
+There is intense violence but so
 
 [00:06:53] Norm:  
-there is it's a About that, but it doesn't necessarily doesn't show it.
+There is it's a About that, but it doesn't necessarily doesn't show it.
 
 [00:06:57] Adam:  
 It's it also tends to the violence that exists is often quite over the top superhero battles, which takes it way out of the realm of somebody beating a woman, which is absolutely like I can't deal with that shit. That that totally throws. I you know I need to take a shower after I see stuff like that.
@@ -224,7 +224,7 @@ As I've gotten older, it's gotten like it originally just about women, and now i
 Yeah,
 
 [00:07:26] Will:  
-like I was just like I don't think I need like I'm not okay with this. This isn't good for me.
+Like I was just like I don't think I need like I'm not okay with this. This isn't good for me.
 
 [00:07:31] Adam:  
 So there is some intense violence in Jessica Jones. It is an amazing show on so many many levels, and I you know we should probably do an actual spoiler cast at some point. But I want to say
@@ -266,7 +266,7 @@ Okay, so just imagine that somebody has somebody just imagine that there's a per
 Okay,
 
 [00:08:44] Adam:  
-that's the only thing they have, and then imagine they had a terribly abusive relationship, and I won't spoil the nature of the abusive relationship. It wasn't. It's different than you think, and David Tennant is the scariest. Marvel villain, yet
+That's the only thing they have, and then imagine they had a terribly abusive relationship, and I won't spoil the nature of the abusive relationship. It wasn't. It's different than you think, and David Tennant is the scariest. Marvel villain, yet
 
 [00:09:00] Norm:  
 Yeah, it's both his power, but also just every scene gets you paranoid about who to trust and anything could happen.
@@ -503,7 +503,7 @@ Something like that,
 or it used to have seven families. At this point, this story has essentially two threads, right? From where we are now, we've set up the world. I think we're going to keep checking in with the political lady on Earth,
 
 [00:16:52] Adam:  
-right?
+Right?
 
 [00:16:53] Will:  
 We're going to keep checking in with the detective on Ceres. We keep checking in with Holden.
@@ -569,7 +569,7 @@ The thing that I liked, the thing that struck me early on because I read this bo
 Yeah,
 
 [00:19:31] Will:  
-and we're seeing a lot of internal strife in the U.S. right now, even, and a lot of Islamophobia and other things that we're not going to get into here. But this held up a mirror to that in a way that I wasn't expecting at all. In the same way that BSG ended up being a really good allegory for the early 2000s and the Iraq War
+And we're seeing a lot of internal strife in the U.S. right now, even, and a lot of Islamophobia and other things that we're not going to get into here. But this held up a mirror to that in a way that I wasn't expecting at all. In the same way that BSG ended up being a really good allegory for the early 2000s and the Iraq War
 
 [00:19:54] Adam:  
 Yeah.
@@ -1322,7 +1322,7 @@ I have a. I think I have a day off on the 17th. I think I'm coming back here on 
 Right. I know, but I unless someone wants to give me a ticket,
 
 [00:36:11] Will:  
-if we don't get a babysitter, I have a ticket for the 17th.
+If we don't get a babysitter, I have a ticket for the 17th.
 
 [00:36:16] Adam:  
 Okay. maybe I’ll go see it as well.
@@ -1343,7 +1343,7 @@ Holy cow!
 So yeah, if you think they're going to sell some movie tickets,
 
 [00:36:38] Adam:  
-okay.
+Okay.
 
 [00:36:38] Will:  
 I mean, they already have. Yeah. Have we talked about the Field Notes?

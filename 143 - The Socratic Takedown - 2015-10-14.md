@@ -224,7 +224,7 @@ Genius Scan. So when I need to take a picture of a receipt, I can go straight to
 Oh,
 
 [00:04:49] Will:  
-right. Like I love the deep link into the thing that I used the most. I wish that the apps that used it let you configure it.
+Right. Like I love the deep link into the thing that I used the most. I wish that the apps that used it let you configure it.
 
 [00:04:56] Adam:  
 Let's talk about a configurable parameter that almost that killed me and ate up my entire data plan.
@@ -464,7 +464,7 @@ I can see how that might get hinky.
 Yeah,
 
 [00:10:20] Norm:  
-so it's a playing herself, poking fun at Hollywood,
+So it's a playing herself, poking fun at Hollywood,
 
 [00:10:23] Adam:  
 poking fun at Hollywood, and narcissism and myopia and the culture of. Yeah, it's very very interesting.
@@ -662,10 +662,10 @@ In a universe populated with normal humans, but also some animal humans like bir
 Sounds good. Yeah.
 
 [00:15:47] Will:  
-something like that. Like it's a horse pun. And he you know he was a single guy, single horse guy who brought some small children into his life, and then wacky hijinks ensue. You know in the Alf slash full house slash
+Something like that. Like it's a horse pun. And he you know he was a single guy, single horse guy who brought some small children into his life, and then wacky hijinks ensue. You know in the Alf slash full house slash
 
 [00:16:02] Adam:  
-okay that was the
+Okay that was the
 
 [00:16:04] Will:  
 That's the premise of the show that he was on but now it's 30 years later and he's kind of washed up but maybe knows that he's washed up but also doesn't know that he's washed up it's a Will Arnett joint so like it's oh it's Will Arnett being Will Arnett
@@ -689,7 +689,7 @@ No, I’m coming back
 I was going to say the other thing yeah have we talked about the show on USA Mr Robot yet
 
 [00:16:47] Adam:  
-no but I'm dying to watch it
+No but I'm dying to watch it
 
 [00:16:48] Norm:  
 I know you really like it

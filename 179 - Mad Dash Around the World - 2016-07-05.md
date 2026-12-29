@@ -230,10 +230,10 @@ armor for Lord of the Rings,
 Exactly.
 
 [00:05:11] Will:  
-and our host ,
+And our host ,
 
 [00:05:16] Adam:  
-yeah, and our host was Richard Taylor, who runs Weta Workshop, and Richard, childhood friends with Peter Jackson, ran the workshop all through all of Peter's films, including Lord of the Rings. And very specifically runs it and says this is not an effects shop. That's just one of the things we do. We also do public art. We also do performance. We do films, of course. We do commercials, but it's a like the artisans get a chance to apply their craft in almost every way that that craft could be applied. At one point, we're talking to one of their lead sculptors. We're in the sculpting room, which is like you are looking around at the tops of the topi shelves in the sculpting room. You are like. It's oh, and it's oh, it's like freaking you out. And the guy says, he started at Weta right out of college after working in the art department on a couple of projects. They had some downtime, and he said he wanted to learn how to sculpt. And so Richard put him on the payroll for a couple months to learn how to sculpt.
+Yeah, and our host was Richard Taylor, who runs Weta Workshop, and Richard, childhood friends with Peter Jackson, ran the workshop all through all of Peter's films, including Lord of the Rings. And very specifically runs it and says this is not an effects shop. That's just one of the things we do. We also do public art. We also do performance. We do films, of course. We do commercials, but it's a like the artisans get a chance to apply their craft in almost every way that that craft could be applied. At one point, we're talking to one of their lead sculptors. We're in the sculpting room, which is like you are looking around at the tops of the topi shelves in the sculpting room. You are like. It's oh, and it's oh, it's like freaking you out. And the guy says, he started at Weta right out of college after working in the art department on a couple of projects. They had some downtime, and he said he wanted to learn how to sculpt. And so Richard put him on the payroll for a couple months to learn how to sculpt.
 
 [00:06:10] Norm:  
 Let him hang out.
@@ -374,7 +374,7 @@ everything, and so does. Then he picks up Boromir's sword, made of both of these
 It's a shorter, it's a big, long, great sword,
 
 [00:10:06] Adam:  
-but it's also fatter, wider, and then he bends it on this arc that's shocking, and he's like, " This shows you how strong, how strong it is." And and
+But it's also fatter, wider, and then he bends it on this arc that's shocking, and he's like, " This shows you how strong, how strong it is." And and
 
 [00:10:15] Norm:  
 Joey's like, " Can I try that?" Yeah. And so Joey takes the sword, and Joey goes, " Bends it," and then Peter says, " Wow, yeah, that's that's that's impressive that you would bend something with market value of $450,000." And Joey, that
@@ -497,7 +497,7 @@ Devastating battle. And by the way, actually, before you talk about the exhibit,
 [speaker unclear: Will / Adam] Oh, it’s the one where he’s, yeah, yeah,
 
 [00:15:08] Adam:  
-but he's dying to Adagio for Strings.
+But he's dying to Adagio for Strings.
 
 [00:15:08] Will:  
 Yeah,
@@ -542,7 +542,7 @@ Yes, three and a half times.
 The exhibit's called " The Scale of Our War," and it's yeah,
 
 [00:15:50] Adam:  
-it's very intense.
+It's very intense.
 
 [00:15:51] Norm:  
 And so, if you think about, if you're trying to create like a scene of a soldier bleeding, holding a gun out, and with this anguished look on his face, from beginning to end, the sculpting of the face, but also the fabrication of the weapons and the costume, you can't. None of that is off the shelf.
@@ -899,7 +899,7 @@ So if you guys are around, come by. We'll actually we'll also be doing some stre
 Yeah, cool.
 
 [00:28:14] Norm:  
-so please click a like on that.
+So please click a like on that.
 
 [00:28:24] Will:  
 Are you making a video?

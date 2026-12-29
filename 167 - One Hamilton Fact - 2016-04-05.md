@@ -329,7 +329,7 @@ Right
 Now,
 
 [00:05:58] Adam:  
-that's like when the that's when the White House. Puts out its worst.
+That's like when the that's when the White House. Puts out its worst.
 
 [00:06:02] Will:  
 Yeah, that's when you release the. Oh, we accidentally killed a few thousand people by it was the wrong people. The AI targeted the wrong guys. Oops. Yeah, it's when Microsoft releases the. Yeah, we there are 35 million infected Windows PCs report.
@@ -707,7 +707,7 @@ opening song. The company is amazing. Leslie Odom stands out. He plays Burr?
 Yeah,
 
 [00:16:34] Adam:  
-he stands out as having maybe I think one of the more difficult tasks to always be to always show a duality to his character. He is always bridging a gap between civility and what he’s waiting for.
+He stands out as having maybe I think one of the more difficult tasks to always be to always show a duality to his character. He is always bridging a gap between civility and what he’s waiting for.
 
 [00:16:48] Norm:  
 Oh, I'm getting chills because I'm thinking of the song where he sings about his daughter,
@@ -851,7 +851,7 @@ Yeah, it takes. This is what it does. Is and Lin said that every time he. Every 
 Okay,
 
 [00:25:39] Adam:  
-like gender just doesn't matter. They're all dressed the same, and then they'll put on costumes. There'll be redcoats, there'll be townspeople. They'll the stage has revolving center that they use to such a great effect.
+Like gender just doesn't matter. They're all dressed the same, and then they'll put on costumes. There'll be redcoats, there'll be townspeople. They'll the stage has revolving center that they use to such a great effect.
 
 [00:25:52] Norm:  
 I mean, outside even just like the visual performance,
@@ -1028,7 +1028,7 @@ You sing really slow tempo.
 [unclear: And I find four words / I think I went to upper voice],
 
 [00:31:49] Norm:  
-four words that rhyme, and you're good.
+Four words that rhyme, and you're good.
 
 [00:31:52] Adam:  
 That's exactly exactly. I was gratified when the other actors were saying yes. No, improvising a song is terrifying for everybody.

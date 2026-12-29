@@ -113,7 +113,7 @@ But you used to get calls from your dad like, " Have you seen this cat on the in
 Yeah, like, " Hey, what's up with the lolcats?" My mom asked in 2011,
 
 [00:03:08] Norm:  
-and they leapfrog you as their time becomes more available and your time becomes less available.
+And they leapfrog you as their time becomes more available and your time becomes less available.
 
 [00:03:13] Will:  
 Oh wow, that's dark. I haven't reached that point yet, but now the gap is closed to like 16 hours and something. Like my dad is on it. He will drop some some some hardcore business that like filtered from Reddit through 15 different sites and ends up on Fox News or some horrible neocon site.
@@ -734,7 +734,7 @@ And then you hear that siren sound. That was, yeah, I was doing that in second g
 And it's just like people in California today. Kids in California have never experienced the big earthquake.
 
 [00:16:21] Adam:  
-early '70s.
+Early '70s.
 
 [00:16:22] Will:  
 Yeah, [unclear speaker: I have earthquake / I have earthquakes]. The big earthquake.
@@ -797,7 +797,7 @@ Well, read the Dark Knight Returns, right, or Transmetropolitan, or any of those
 Yeah,
 
 [00:18:18] Will:  
-because you know the Ronald Reagan or maybe it was Nixon. I can't remember whatever the whoever the TV president was in Dark Knight Returns, written by Frank Miller.
+Because you know the Ronald Reagan or maybe it was Nixon. I can't remember whatever the whoever the TV president was in Dark Knight Returns, written by Frank Miller.
 
 [00:18:28] Adam:  
 Oh, it's Reagan.

@@ -47,7 +47,7 @@ It's that kind of party.
 Hey man,
 
 [00:01:51] Will:  
-we'll have to ask Norm how it goes when he gets back.
+We'll have to ask Norm how it goes when he gets back.
 
 [00:01:53] Adam:  
 I am a obviously, I am the biggest. Promoter of " Let Your Freak Flag Fly," and I have no qualms about that. Like, hey, if that's your thing, do your thing. And I'm so glad you found a place to go do it. And I love DragonCon. I haven't been in a couple of years, which I miss. I'm hoping to go next year. Well, so I hope I said basically, if you're at DragonCon and you're having sex in your costume, I am actually totally think that's great. It's also kind of funny. So I'm making a little bit of fun of it here, but only just a tad.
@@ -83,10 +83,10 @@ Are assless.
 This is true. But when you're getting an assful,
 
 [00:03:29] Will:  
-yes, and you're
+Yes, and you're
 
 [00:03:29] Adam:  
-seeing that, it feels like it's necessary. So, but my mom's my mom's birthday is in October, so there was a period of time where every single time she came to San Francisco, it was during the Folsom Street Fair.
+Seeing that, it feels like it's necessary. So, but my mom's my mom's birthday is in October, so there was a period of time where every single time she came to San Francisco, it was during the Folsom Street Fair.
 
 [00:03:42] Will:  
 Oh yeah,
@@ -95,7 +95,7 @@ Oh yeah,
 And she would see some man's hairy bottom.
 
 [00:03:46] Will:  
-well, so we our second apartment in the city was at 11th and Harrison, which is right on the outside border of Folsom Street Fair Zone. And one year, my dad came out to visit, and he's you know he's lived in northeast Tennessee for a long time. He's reasonably conservative by San Francisco standards probably a dirty hippie by northeast Tennessee standards, but the whipping post for Folsom Street Fair was right outside my apartment window.
+Well, so we our second apartment in the city was at 11th and Harrison, which is right on the outside border of Folsom Street Fair Zone. And one year, my dad came out to visit, and he's you know he's lived in northeast Tennessee for a long time. He's reasonably conservative by San Francisco standards probably a dirty hippie by northeast Tennessee standards, but the whipping post for Folsom Street Fair was right outside my apartment window.
 
 [00:04:13] Adam:  
 Oh man!
@@ -308,10 +308,10 @@ Wait, I have one more thing, which is last week's the wonderful the interview wi
 Yes. Yes,
 
 [00:11:24] Adam:  
-up on the site,
+Up on the site,
 
 [00:11:25] Will:  
-you guys should all go watch that. I'll do audio for that in the Mary Roach talking room soon, so they'll be on the feeds in the not too distant future.
+You guys should all go watch that. I'll do audio for that in the Mary Roach talking room soon, so they'll be on the feeds in the not too distant future.
 
 [00:11:31] Adam:  
 Request to have audio is happening.
@@ -749,7 +749,7 @@ But the Swedish version is a masterpiece.
 Okay,
 
 [00:25:17] Adam:  
-it is a masterpiece, and my wife and I watched it. We were totally blown away by it. I walked into work the next day, and I was talking to Steve, my director, my co-director, my producer, Steve Christiansen, and we're talking about Let the Right One In, and he says, " Oh yeah, I really liked the fact that at the end you realize blah blah blah." And I was like, " Oh my God, he's totally right." I missed what might be the central theme of the film somehow. And I called up my wife, and I was like, " Hey, baby, get this. Listen to this. What do you think?" Blah blah blah. And I told her Steve's conclusion. And she was like, " Oh my God!" And we both were like, " We're idiots. How did we not get that?" So it's not like you just like get a bone and all of a sudden you're able to deeply analyze film. It's a process of talking through it and figuring out like what you liked, what resonated with you, why it resonated, whether it was on purpose from a filmmaker or not, because both happen all the time.
+It is a masterpiece, and my wife and I watched it. We were totally blown away by it. I walked into work the next day, and I was talking to Steve, my director, my co-director, my producer, Steve Christiansen, and we're talking about Let the Right One In, and he says, " Oh yeah, I really liked the fact that at the end you realize blah blah blah." And I was like, " Oh my God, he's totally right." I missed what might be the central theme of the film somehow. And I called up my wife, and I was like, " Hey, baby, get this. Listen to this. What do you think?" Blah blah blah. And I told her Steve's conclusion. And she was like, " Oh my God!" And we both were like, " We're idiots. How did we not get that?" So it's not like you just like get a bone and all of a sudden you're able to deeply analyze film. It's a process of talking through it and figuring out like what you liked, what resonated with you, why it resonated, whether it was on purpose from a filmmaker or not, because both happen all the time.
 
 [00:26:15] Will:  
 Yeah. Yeah,

@@ -215,7 +215,7 @@ Really.
 Yeah,
 
 [00:05:06] Adam:  
-wow.
+Wow.
 
 [00:05:06] Will:  
 My wife worked with travel directors, so they do events, and they are it's the same situation. They see their apartments maybe a month or two a year, and the rest of the year they're just on the road helping people run like giant conferences and small events and all sorts of stuff like that.
@@ -245,7 +245,7 @@ He gets back to sales guys.
 Yeah,
 
 [00:05:30] Norm:  
-sales guys and crime solving.
+Sales guys and crime solving.
 
 [00:05:32] Adam:  
 So okay, so we will have a nice dinner.
@@ -260,7 +260,7 @@ Stop it! Stop it!  This is slashfic now. No, actually, also, Mrs., don't try thi
 Okay,
 
 [00:05:51] Adam:  
-she gets a little extra time off from schools, so she's going to come out. In fact, on this tour, I'm gone for five and a half weeks. For I think three of those weeks, I have family with me. Thing one is coming out for eight days. Thing two is coming out for I think six days, and my wife is coming out for five days, so I get. I get a bunch of time with the family while out on the road.
+She gets a little extra time off from schools, so she's going to come out. In fact, on this tour, I'm gone for five and a half weeks. For I think three of those weeks, I have family with me. Thing one is coming out for eight days. Thing two is coming out for I think six days, and my wife is coming out for five days, so I get. I get a bunch of time with the family while out on the road.
 
 [00:06:11] Will:  
 Oh, that's great.
@@ -299,13 +299,13 @@ Yeah,
 Like laying out props,
 
 [00:07:07] Adam:  
-and it's a gold gold felt. Pool table that I've had for several years. We had it. re... I had it recovered a couple of years back, and normally it is covered with shit all the time. But for the last few weeks, it has been open, and that is a specific reason because I've been playing a lot of pool with my kids.
+And it's a gold gold felt. Pool table that I've had for several years. We had it. re... I had it recovered a couple of years back, and normally it is covered with shit all the time. But for the last few weeks, it has been open, and that is a specific reason because I've been playing a lot of pool with my kids.
 
 [00:07:27] Will:  
 I, So I grew up. My grandfather had a pool table in his basement, and like in full
 
 [00:07:31] Adam:  
-yeah full regulation size.
+Yeah full regulation size.
 
 [00:07:33] Will:  
 The room, and the amount. The appropriate amount of because the problem everybody has they buy a pool table and they're like oh man this is a lot bigger than I thought it was
@@ -359,7 +359,7 @@ And he would go to pool halls when he was a kid.
 Well, I know that he went to some of the legendary pool halls like Toots Shor’s. Then, if he grew up in New York in the '50s,
 
 [00:08:33] Will:  
-no, he would have been. He was in World War II, so he would have grown up in the '30s
+No, he would have been. He was in World War II, so he would have grown up in the '30s
 
 [00:08:38] Adam:  
 '30s and '40s. Yeah. So the maybe the most famous pool hall back then was Toots Shor’s, and Jackie Gleason was an absolute regular. Jackie Gleason, who famously played Minnesota Fats in the original Hustler film, and from which the famous pool player Minnesota Fats took his name, because Minnesota Fats, the pool player's original name was New York Fats. But when he saw the movie, he was like, " They based that movie on me," and he changed his name to Minnesota Fats.
@@ -443,7 +443,7 @@ Might have been a Radiolab, but I think it was.
 I love telling that story. But so it had all original 1910 Brunswick-Balke-Collender equipment. I've still got the Kelly pool board, which is an incredibly rare piece. We sold the table a few years ago. I think my mom got a good amount of money for it at auction, but I grew up playing on that table, playing poorly. And then, when I was, I think, about 16, my dad's randy friend - he really has no other way to describe this crazy Irishman named Bob Clatworthy - I think he was Irish, might have been British anyway. Bob Clatworthy,
 
 [00:12:18] Will:  
-wonderful artist. The story's better if he's Irish.
+Wonderful artist. The story's better if he's Irish.
 
 [00:12:20] Adam:  
 Randy, friend of my dad's, we're playing pool, and I am playing terribly. And he turns to me and says, " It's not really a game, is it?" And I thought, " Fuck you!" And so I don't know for some reason I started practicing,

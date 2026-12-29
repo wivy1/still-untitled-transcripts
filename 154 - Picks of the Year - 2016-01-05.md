@@ -185,10 +185,10 @@ Going from having basically no free time. I mean, I thought I had no free time f
 Absolutely, I'm just opening my head up to building things over. So over the last three days, for instance, I've been making a piece of Apollo hardware with my new sewing machine. I'll end up doing a piece on tested about it. We'll shoot that next week. But it was just it's been liberating just to come in here for two or three hours and do something, and then go back home and chill out, take the dogs down to the park, have a latte,
 
 [00:05:34] Will:  
-spend some time with your kids, 
+Spend some time with your kids, 
 
 [00:05:36] Adam:  
-watch a movie. I've read several books over Christmas. Oh God, there's so much we haven't talked about. I spent the day over at intellectual ventures in Seattle. Ooh,
+Watch a movie. I've read several books over Christmas. Oh God, there's so much we haven't talked about. I spent the day over at intellectual ventures in Seattle. Ooh,
 
 [00:05:45] Will:  
 Woo! Oh, hold on.
@@ -473,7 +473,7 @@ Seveneves at length, and I mentioned Elizabeth Gilbert, the signature of all thi
 Think it's next. Yeah,
 
 [00:13:45] Adam:  
-it floored me. Totally floored me. It still sticks. It sticks with me still. Norm,
+It floored me. Totally floored me. It still sticks. It sticks with me still. Norm,
 
 [00:13:50] Norm:  
 I'm going to switch over to movies, and over the break I watched Sicario.
@@ -545,7 +545,7 @@ Okay, if Deakins is doing Blade Runner two, I suddenly have more hope.
 Homework.
 
 [00:15:07] Adam:  
-also, you know, when we talk about Blade Runner two, I get so nervous because you know it's going to such a deeply important part of history, and yet it was so lovely watching Harrison Ford totally deliver an ancient character for him. He hasn't played that character in decades, and just right there at the tip of his fingers, I'm looking at Han again.
+Also, you know, when we talk about Blade Runner two, I get so nervous because you know it's going to such a deeply important part of history, and yet it was so lovely watching Harrison Ford totally deliver an ancient character for him. He hasn't played that character in decades, and just right there at the tip of his fingers, I'm looking at Han again.
 
 [00:15:27] Will:  
 Well, it was fun watching. So I watched Rogue Nation over the break, the fifth Mission Impossible movie.
@@ -566,7 +566,7 @@ Yeah.
 And then I thought about it. I was like, man, they just have a series of cards on a whiteboard that say car chase, heist. Death-defying stunt and they just kind of rearrange it. I am kind of okay with that. It turns out
 
 [00:15:55] Norm:  
-that's great. I liked it more than the Bond movie.
+That's great. I liked it more than the Bond movie.
 
 [00:15:57] Will:  
 I liked it better than Ghost. I mean, I didn't like it better than Ghost Protocol
@@ -656,7 +656,7 @@ But it doesn't necessarily make you finish the film going, " Wow, Simon Pegg's a
 So I think my two favorite films of last year are both big movies that everybody's seen. But I really really loved Inside Out. Like I thought Inside Out was the best thing that Pixar has done. Probably, I mean, everything Pixar does is good. Wave. I think that it's the best thing that they've done since The Incredibles in terms of like the thing that spoke to me, and I had the benefit of watching it through a kid's eyes,
 
 [00:18:30] Adam:  
-yeah.
+Yeah.
 
 [00:18:30] Will:  
 Which helps. I've also it's been on 100 times probably since it came out on video.
@@ -785,7 +785,7 @@ Turns out I have time.
 If you,
 
 [00:21:24] Adam:  
-it's going to be playing in January here at the. Alamo.
+It's going to be playing in January here at the. Alamo.
 
 [00:21:27] Will:  
 I want to. I'm going to go. I'm. I'm down to see it twice. I want to go see the full.
@@ -866,10 +866,10 @@ Back to the Future.
 Back. I disagree with that one. I
 
 [00:24:13] Norm:  
-know you disagree,
+Know you disagree,
 
 [00:24:14] Adam:  
-but that's fine. I don't care. We can totally disagree. Thing two, thing one, and thing two both spent time with me out on tour. Thing two is behind the camera right now. No, you don't get to see him. And he and I sat and watched one of my all-time favorite movies on the bus on tour, The Departed.
+But that's fine. I don't care. We can totally disagree. Thing two, thing one, and thing two both spent time with me out on tour. Thing two is behind the camera right now. No, you don't get to see him. And he and I sat and watched one of my all-time favorite movies on the bus on tour, The Departed.
 
 [00:24:35] Will:  
 Oh, that movie's great!
@@ -911,7 +911,7 @@ Yeah.
 Well, that makes a lot of sense. I mean, that movie wouldn’t have worked
 
 [00:25:38] Adam:  
-if I remember correctly. That's his editor going. Here's what we should do. Everything of this that you shot is prologue, and then we cut to that the Irish band screaming while he's doing exercises in prison, and it's just so great.
+If I remember correctly. That's his editor going. Here's what we should do. Everything of this that you shot is prologue, and then we cut to that the Irish band screaming while he's doing exercises in prison, and it's just so great.
 
 [00:25:53] Will:  
 It builds an incredible amount of tension early in the film that you don't even realize is there until the credits pop.
@@ -1148,7 +1148,7 @@ I know.
 Um,
 
 [00:33:07] Norm:  
-lots to look forward to.
+Lots to look forward to.
 
 [00:33:08] Adam:  
 We hosted the Tippetts. Phil and his family came by here a week or so ago, and we had a wonderful lunch. I love the Tippetts. Just all of them. They're all awesome. They’re friends of Tested. We're going to do some stuff with them. We're going to have some more fun. You'll see more Tippetness on the.

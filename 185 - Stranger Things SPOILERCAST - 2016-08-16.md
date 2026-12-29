@@ -113,7 +113,7 @@ No, napping works. Yeah, it works like a savings bank, as far as I can tell.
 It doesn't work. I can't nap. I'm not a napper. I just lay there and think about my life and how I'm going to die one day and then
 
 [00:01:57] Adam:  
-that's actually meditation. You just you're performing what meditation actually-
+That's actually meditation. You just you're performing what meditation actually-
 
 [00:02:00] Rebecca:  
 Oh, I did become one with the universe at one point. Is that what that was?
@@ -311,7 +311,7 @@ Yeah, that's sweet.
 I haven't seen it. In terms of public speaking, where does Being the officiant rank in terms of pressure and preparation,
 
 [00:06:50] Adam:  
-it's a great question. So as a performer, like you're the whole thing that comedians have about like slaying the audience, the battle. It's true. There are some crowds in which you are winning them over, and it is an active campaign. There are other crowds, like Largo, the kind of comedy crowds that people like Maria Bamford and Paul F. Tompkins have cultivated, where the audience is already kind of bought in. Jonathan Coulton and Paul and Storm are great examples. A wedding, there is nothing but love coming from the audience. They've bought the whole thing, hook, line, and sinker. They're ready to play, and you are merely, like I said, a focusing dish. And so, it is this lovely thing to stand there, and everyone's just like the emotion is really high. It feels like a beam coming towards you, and when you turn to the couple, and your words help focus this energy, and you see that. What you are able to do as a performer, it's really lovely because it does take you way out of yourself. It's kind of like, yeah, it does take you way, way out of yourself in a lovely way.
+It's a great question. So as a performer, like you're the whole thing that comedians have about like slaying the audience, the battle. It's true. There are some crowds in which you are winning them over, and it is an active campaign. There are other crowds, like Largo, the kind of comedy crowds that people like Maria Bamford and Paul F. Tompkins have cultivated, where the audience is already kind of bought in. Jonathan Coulton and Paul and Storm are great examples. A wedding, there is nothing but love coming from the audience. They've bought the whole thing, hook, line, and sinker. They're ready to play, and you are merely, like I said, a focusing dish. And so, it is this lovely thing to stand there, and everyone's just like the emotion is really high. It feels like a beam coming towards you, and when you turn to the couple, and your words help focus this energy, and you see that. What you are able to do as a performer, it's really lovely because it does take you way out of yourself. It's kind of like, yeah, it does take you way, way out of yourself in a lovely way.
 
 [00:07:51] Rebecca:  
 It's one of my favorite things to do. I love doing it, and
@@ -356,7 +356,7 @@ I for my brother got married last year on the beach. It was a beautiful wedding,
 Yeah, the ocean is a portal to death. Of course, it is.
 
 [00:09:04] Rebecca:  
-right. And so instead, I ended up quoting Sylvia Earle, the oceanographer who has spent the most amount of time under the ocean over. Like she spent like a full year under the ocean. in her time.
+Right. And so instead, I ended up quoting Sylvia Earle, the oceanographer who has spent the most amount of time under the ocean over. Like she spent like a full year under the ocean. in her time.
 
 [00:09:17] Adam:  
 She's an aquanaut.
@@ -575,10 +575,10 @@ The one from Mad Men.
 But the
 
 [00:13:57] Adam:  
-thing is, she plays the psychologist from Mad Men, but she also plays. I don't know if you ever saw the first Noah Baumbach film, Kicking and Screaming. She plays the townie that Chris Eigeman goes out on a date with, and she starts trying to talk shit to a guy in another car. And the guy has this bumper sticker on his car that says, " I'd rather be bow hunting." And Eigeman’s trying to stop her, going, " Stop! He'd already rather be bow hunting." Anyway,
+Thing is, she plays the psychologist from Mad Men, but she also plays. I don't know if you ever saw the first Noah Baumbach film, Kicking and Screaming. She plays the townie that Chris Eigeman goes out on a date with, and she starts trying to talk shit to a guy in another car. And the guy has this bumper sticker on his car that says, " I'd rather be bow hunting." And Eigeman’s trying to stop her, going, " Stop! He'd already rather be bow hunting." Anyway,
 
 [00:14:20] Rebecca:  
-anyway, I did not think she was neglectful. I thought that she was subverting the trope of the woman. The neglectful mother because she was constantly trying to get her daughter to talk to her Oh and to tell her what was going on, and it was the father who was actually a giant piece of shit. And she was constantly like going. Around him Yeah to make sure her kids knew that they were loved and being paid attention to.
+Anyway, I did not think she was neglectful. I thought that she was subverting the trope of the woman. The neglectful mother because she was constantly trying to get her daughter to talk to her Oh and to tell her what was going on, and it was the father who was actually a giant piece of shit. And she was constantly like going. Around him Yeah to make sure her kids knew that they were loved and being paid attention to.
 
 [00:14:43] Unknown speaker:  
 Right.
@@ -689,13 +689,13 @@ Yeah.
 . Whereas most pilots often feel a little clunky,
 
 [00:18:22] Rebecca:  
-yeah, right, and they're usually cringy when you go back and watch just the pilot.
+Yeah, right, and they're usually cringy when you go back and watch just the pilot.
 
 [00:18:25] Norm:  
-because over the season, then the actors get into the roles, but they don't have to shoot that way,
+Because over the season, then the actors get into the roles, but they don't have to shoot that way,
 
 [00:18:30] Adam:  
-yeah. I came across a funny word. I was surfing Reddit posts about terrible restaurant customers because I really enjoy that. stuff.
+Yeah. I came across a funny word. I was surfing Reddit posts about terrible restaurant customers because I really enjoy that. stuff.
 
 [00:18:37] Rebecca:  
 Those are great stories. Was there one about you in there?
@@ -866,7 +866,7 @@ Precisely.
 Yeah, the lesser of twins. Sorry,
 
 [00:23:53] Norm:  
-it is. It absolutely is.
+It is. It absolutely is.
 
 [00:23:55] Adam:  
 Let me point out that fraternal twins are passed maternally through a family's proclivity to double ovulate and create two eggs, thus two babies. So they're no more genetically similar than any siblings.
@@ -968,10 +968,10 @@ No, I said, I almost said the same thing. I know you're screaming at the podcast
 We can't hear you guys.
 
 [00:26:01] Adam:  
-because of the
+Because of the
 
 [00:26:01] Rebecca:  
-time-space continuum.. Just like Nancy couldn't hear me when I screamed, " Don't climb in that tree vagina!"
+Time-space continuum.. Just like Nancy couldn't hear me when I screamed, " Don't climb in that tree vagina!"
 
 [00:26:05] Adam:  
 Oh my god, I can't believe. So the upside down. Wait, let's talk about one of my favorite special effects, which is Matthew Modine's hair.
@@ -983,13 +983,13 @@ Oh god, yeah, he was like a Lego man.
 He has a painting in the attic because he looks fantastic,
 
 [00:26:18] Rebecca:  
-amazing. Yeah,
+Amazing. Yeah,
 
 [00:26:19] Adam:  
-he was a movie star when I was a kid from movies like Birdy, and you know he's he looks amazing and he's terrifying in this,
+He was a movie star when I was a kid from movies like Birdy, and you know he's he looks amazing and he's terrifying in this,
 
 [00:26:28] Rebecca:  
-so creepy. Immediately, just oozes. Creepiness.
+So creepy. Immediately, just oozes. Creepiness.
 
 [00:26:32] Norm:  
 When he puts his hand over Eleven's hands, his hands are so much bigger, and like the way he cradles her, really, really creepy.
@@ -1208,7 +1208,7 @@ Yes,
 and also is a dog whistle term a lot applied to women who are. Who's come across as being over the top, and so it was a nice. I thought it was a good part of that story where, yeah, they're going against this sort of sexist understanding of like the mother who completely loses her shit,
 
 [00:31:51] Adam:  
-right? And I love that bit when Hop the sheriff turns around on a conceptual level and turns back to her and says, " You were right all along." That got me totally choked up.
+Right? And I love that bit when Hop the sheriff turns around on a conceptual level and turns back to her and says, " You were right all along." That got me totally choked up.
 
 [00:32:05] Rebecca:  
 Oh, God! And like the last episode where Hop is trying doing the CPR,
@@ -1394,10 +1394,10 @@ I think that they could take a page out of American Horror Story’s book and po
 Same thing with like Fargo, where you know, the rules of the world, and it has a tone, but it's not necessarily the same cast or crew. Maybe some intersections,
 
 [00:36:29] Rebecca:  
-and they were inspired a lot by True Detective. And I read an interview where they did consider doing a completely different thing each time. But yeah, with the waffle at the end, I feel like we're going to see these same characters Right. continuing on, which. Yeah, I mean, it raises the stakes. They could ruin our childhood. And by our childhood, I mean last month.
+And they were inspired a lot by True Detective. And I read an interview where they did consider doing a completely different thing each time. But yeah, with the waffle at the end, I feel like we're going to see these same characters Right. continuing on, which. Yeah, I mean, it raises the stakes. They could ruin our childhood. And by our childhood, I mean last month.
 
 [00:36:52] Norm:  
-yeah, exactly. Right, they could ruin the summer, the great summer of 2016.
+Yeah, exactly. Right, they could ruin the summer, the great summer of 2016.
 
 [00:36:57] Adam:  
 The actress who plays Eleven's name is I don't know, advertisement. What are you doing to me? Three, two, one. Hold on. Here we go. Her name is Millie Bobby Brown.
@@ -1427,7 +1427,7 @@ Yeah.
 Is really impressive,
 
 [00:37:36] Rebecca:  
-and especially if you go back and watch it again. I watched it all the way through, and then my boyfriend watched it, and so I watched it with him, and so there. In those early episodes, you don't really know what's going on. You don't know where she's coming from. You don't really know what she's supposed to be feeling. And so when you go back and watch it, it's like, oh wow, yeah, she completely nailed everything. That's you see her whole history in her face. Yeah, beautiful.
+And especially if you go back and watch it again. I watched it all the way through, and then my boyfriend watched it, and so I watched it with him, and so there. In those early episodes, you don't really know what's going on. You don't know where she's coming from. You don't really know what she's supposed to be feeling. And so when you go back and watch it, it's like, oh wow, yeah, she completely nailed everything. That's you see her whole history in her face. Yeah, beautiful.
 
 [00:38:01] Adam:  
 It's like watching The Sixth Sense again. Actually, Haley Osment's acting is far better when you know the surprise. Yeah, and you get to see the complexity he's weaving into his performance than when you don't know. I submit most movies with a big twist are better when you know the twist.

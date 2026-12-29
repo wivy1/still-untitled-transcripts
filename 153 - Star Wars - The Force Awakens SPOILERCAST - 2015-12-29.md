@@ -293,7 +293,7 @@ Right.
 Because I knew. With reasonable certainty that when they announced that Harrison Ford was coming back for another Star Wars movie,
 
 [00:05:57] Norm:  
-yeah,
+Yeah,
 
 [00:05:58] Will:  
 based on his previous comments that if he didn’t die, he was basically going to get all of Disney for appearing in the movie, so I assumed that they were killing him off in the film.
@@ -512,7 +512,7 @@ Of the Force Awakens, seems to be one create a satisfying sequel,
 Right.
 
 [00:12:13] Norm:  
-and this isn't just a prequel. This is actually a sequel, which I think is even harder to do than a prequel. A satisfying sequel for the fans of the original, of which there are legion, and two create a new story that for someone who's maybe six years old or seven years old or eight years old, who's watching this movie for the first time, this can be their " quote unquote" Star Wars, the trilogy, the original trilogy for them.
+And this isn't just a prequel. This is actually a sequel, which I think is even harder to do than a prequel. A satisfying sequel for the fans of the original, of which there are legion, and two create a new story that for someone who's maybe six years old or seven years old or eight years old, who's watching this movie for the first time, this can be their " quote unquote" Star Wars, the trilogy, the original trilogy for them.
 
 [00:12:38] Adam:  
 And yet, does not pander to a bunch of kids buying toys. It doesn't give us Shia LaBeouf as Indiana Jones's son kind of bullshit. And also, let me just say. Like when I say the paragons of clever cinema, I mean I love Star Wars and I love Empire for two totally different reasons. I mean, Star Wars is a hungry little movie, and I and aesthetically, forget about it. But Empire is wonderful, and I love. I sorry, I'm just gonna. But I loved Kasdan’s, Kasdan’s writing. This is one of the best screenplays he's written in a long time, I think. And I just I loved hearing Han Solo's voice come out of Harrison Ford so well.
@@ -662,7 +662,7 @@ No, I don't think it's going to be framed that way. I think that they'll use Car
 I think that we were debating my kids and I whether the next movie opens. Post training,
 
 [00:18:50] Will:  
-no, no, they have to show training.
+No, no, they have to show training.
 
 [00:18:51] Adam:  
 It interrupted. Well, if it starts post training, I guarantee you there’ll be flashbacks. Or you start mid training, and it gets broken, just like Empire.
@@ -818,7 +818,7 @@ Really, really good. And love, I love a strong, wonderful directed female charac
 So no, not a lot of lens flare in this, but I think the way that J.J. just in terms of his direction of action, the ways he made it his own, which I found so much pleasure in. One X-wing destroying Tie fighters and Tie fighters falling apart in pieces, not just nebulous explosions, but being chunks falling off,
 
 [00:23:10] Will:  
-crumbling,
+Crumbling,
 
 [00:23:10] Norm:  
 Crumbling. That was beautiful. Yeah, and worked with that
@@ -869,7 +869,7 @@ I think he has to end up being a bigger character.
 Oh, I'm sure. In the next part of the film,
 
 [00:25:14] Will:  
-because he owns BB-8, right?
+Because he owns BB-8, right?
 
 [00:25:15] Adam:  
 He was supposed to die in the original screenplay.
@@ -953,7 +953,7 @@ I would think not much.
 But I loved how he, while sitting there waiting, he’d do the waving and how sort of messed up his lightsaber was. Not a clean blade, but sort of
 
 [00:26:56] Norm:  
-right. It was spitty was what they called it, and it was actually an idea in the concept art. It's not that way at all. J. J. Abrams had a conversation with Jony Ive, and Jony Ive. Of Apple was actually the one who inspired J. J. Abrams to make it kind of fiery and spitty,
+Right. It was spitty was what they called it, and it was actually an idea in the concept art. It's not that way at all. J. J. Abrams had a conversation with Jony Ive, and Jony Ive. Of Apple was actually the one who inspired J. J. Abrams to make it kind of fiery and spitty,
 
 [00:27:10] Will:  
 Janky.
@@ -1469,7 +1469,7 @@ And even the story. When you talk about clones and not clones, and she says, you
 Yeah,
 
 [00:38:56] Norm:  
-like she could have been one a leader, a commando of stormtroopers. Make them make the stormtroopers badass by having her lead them, and two, she gets turned into a joke, like her. Bit her payoff is the trash compactor. Chewie tackles her. Make that a fight. Give her some some physical presence.
+Like she could have been one a leader, a commando of stormtroopers. Make them make the stormtroopers badass by having her lead them, and two, she gets turned into a joke, like her. Bit her payoff is the trash compactor. Chewie tackles her. Make that a fight. Give her some some physical presence.
 
 [00:39:14] Adam:  
 There could be. I liked. I enjoyed that joke immensely. Is there a trash compactor? Yeah. Yeah, there is. And that was a nice callback to the sanitation work.
@@ -1754,7 +1754,7 @@ I think you're right, Adam. I think they want to make you think that is, but Maz
 Yeah,
 
 [00:45:42] Norm:  
-like dad grew up on a desert planet. You have to too. I don't think that's going to be.
+Like dad grew up on a desert planet. You have to too. I don't think that's going to be.
 
 [00:45:45] Adam:  
 But I think there's going to be.
@@ -1766,7 +1766,7 @@ She's clearly not Han and Leia's kid.
 Yes,
 
 [00:45:51] Will:  
-because Leia would have known that she had another kid, probably.
+Because Leia would have known that she had another kid, probably.
 
 [00:45:53] Norm:  
 Yes,
@@ -1847,7 +1847,7 @@ I think he gets the redemption that
 That Anakin never
 
 [00:47:34] Norm:  
-got, and I think he is of the right age that they fight a greater evil where he becomes the antihero, the badass that all kids want to be because he's on the good side by the end.
+Got, and I think he is of the right age that they fight a greater evil where he becomes the antihero, the badass that all kids want to be because he's on the good side by the end.
 
 [00:47:45] Adam:  
 I think this is a fine place to. What?
@@ -1934,7 +1934,7 @@ Snoke has been breeding force-sensitive clones.
 Yeah,
 
 [00:48:46] Norm:  
-and this is a discarded one. Maybe something one that was escaped, or and that she is a literally a reincarnation.
+And this is a discarded one. Maybe something one that was escaped, or and that she is a literally a reincarnation.
 
 [00:48:57] Adam:  
 Maybe he hired those aliens from AI to work on Topoka to make some.

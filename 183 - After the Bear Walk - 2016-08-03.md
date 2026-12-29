@@ -71,7 +71,7 @@ And last year, it wasn't until October that I had the shop back to really clean.
 Well, you had other stuff going on. I
 
 [00:01:48] Adam:  
-did. I did. No, to be sure, it's just been really nice because the last week I've spent doing a lot of shop infrastructure. I found these great LED lights. These like LED, they basically replace a 40-inch fluorescent. And they're as bright. They're $30 at the local place, Discount Builders, and I bought, I think, eight of them.
+Did. I did. No, to be sure, it's just been really nice because the last week I've spent doing a lot of shop infrastructure. I found these great LED lights. These like LED, they basically replace a 40-inch fluorescent. And they're as bright. They're $30 at the local place, Discount Builders, and I bought, I think, eight of them.
 
 [00:02:08] Will:  
 They don't hum or flicker.
@@ -131,13 +131,13 @@ Yeah, they had like one. There was one that we took her to that was just a bunch
 There was a really good story. Yeah, it wasn't in the Atlantic, but similar publication reminiscing about the playgrounds of old. How back then, when safety wasn't really a concern, like
 
 [00:03:29] Will:  
-life was cheap.
+Life was cheap.
 
 [00:03:29] Norm:  
 In company, right, right, in the '60s and '70s, companies would sell like just like you could buy your house in a box. They would sell your playground in a box to counties and small cities, and they would be incredible. That whole futuristic age, giant robots that kids would climb on, and
 
 [00:03:47] Adam:  
-we they built one in my hometown in I think 1984, and it was all out of recycled lumber, and it was all bolted together, and it was really elaborate. Isn't
+We they built one in my hometown in I think 1984, and it was all out of recycled lumber, and it was all bolted together, and it was really elaborate. Isn't
 
 [00:03:56] Will:  
 Truck tires?
@@ -179,7 +179,7 @@ A metal frame.
 Yeah,
 
 [00:04:45] Will:  
-yeah, like the playground that I played on most when I was a kid. I grew up in a rural part of Northeast Tennessee where we didn't have money to spend on things like playgrounds. So when it came time to build a new playground for the elementary school, I'm pretty sure that they just went out to the hardware store and bought a bunch of pipes and pipe fittings, and they like made these crazy monkey bars that were like 15 feet high out of that. They were awesome,
+Yeah, like the playground that I played on most when I was a kid. I grew up in a rural part of Northeast Tennessee where we didn't have money to spend on things like playgrounds. So when it came time to build a new playground for the elementary school, I'm pretty sure that they just went out to the hardware store and bought a bunch of pipes and pipe fittings, and they like made these crazy monkey bars that were like 15 feet high out of that. They were awesome,
 
 [00:04:47] Adam:  
 Right?
@@ -227,7 +227,7 @@ I love corgis running on anything.
 They're pretty good. So yeah, so
 
 [00:05:39] Norm:  
-you're on a trip.
+You're on a trip.
 
 [00:05:40] Will:  
 A lot of time on the East Coast. The week of Comic Con, I was at my parents' house in Northern Virginia, and they live in again rural Northern Virginia. No, no DSL, no cable. You can get satellite internet. You can get microwave internet, which is blasted from a like it's like down here. But you have that line of sight,
@@ -464,7 +464,7 @@ Yes, and then you picked up the bear.
 I picked up the bear, walked through the doors of Hall A. I picked up sorry, picked up Leo, walked through the doors of Hall A, and immediately heard everyone in the vicinity break into a round of applause
 
 [00:11:21] Norm:  
-because they got it.
+Because they got it.
 
 [00:11:22] Will:  
 Because they got the joke.
@@ -704,7 +704,7 @@ Yeah, I mean,
 I mean, for a Marvel movie, it was low budget,
 
 [00:16:37] Norm:  
-sure. And this one is clearly big budget, like World War One giant battles.
+Sure. And this one is clearly big budget, like World War One giant battles.
 
 [00:16:42] Will:  
 Who's directing it?
@@ -872,7 +872,7 @@ This year was Thing One's turn to go because he'd never been with me. Thing Two 
 That's awesome.
 
 [00:21:38] Adam:  
-and I danced with my sons, and that was so much fun. At first my son was like, " No, I'm not going to dance with you." And like half an hour later we're all
+And I danced with my sons, and that was so much fun. At first my son was like, " No, I'm not going to dance with you." And like half an hour later we're all
 
 [00:22:16] Norm:  
 They're at the age where
@@ -1148,7 +1148,7 @@ No, and so most of the audience came in costume. It was
 That’s awesome.
 
 [00:29:00] Adam:  
-some real diehard, awesome, awesome Comic Con fans, and Jay Justice is a legend, and she's hand built over 70 costumes. She also runs this thing, LGBT HQ, which provides safe spaces for people at. Cons, she's an activist, she's an advocate, and Deborah is just one of my great friends and one of my heroes. She did Raiders, she did Thriller, and Deborah was amazing because I asked her to talk about the brilliance of Dorothy's dress from The Wizard of Oz because she's seen the real thing and it was in her exhibit. And I won't spoil the story because it's up on the site, but she really made it a beautiful story and kept on actually bringing the panel back to the storytelling that exists within the making of a costume and how that costume gets paired with an actor.
+Some real diehard, awesome, awesome Comic Con fans, and Jay Justice is a legend, and she's hand built over 70 costumes. She also runs this thing, LGBT HQ, which provides safe spaces for people at. Cons, she's an activist, she's an advocate, and Deborah is just one of my great friends and one of my heroes. She did Raiders, she did Thriller, and Deborah was amazing because I asked her to talk about the brilliance of Dorothy's dress from The Wizard of Oz because she's seen the real thing and it was in her exhibit. And I won't spoil the story because it's up on the site, but she really made it a beautiful story and kept on actually bringing the panel back to the storytelling that exists within the making of a costume and how that costume gets paired with an actor.
 
 [00:29:52] Will:  
 She's so good,

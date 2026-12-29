@@ -515,7 +515,7 @@ No, no, I guess not. Well, holy…, okay, I'm trying it.
 If we expand to prison movies,
 
 [00:16:21] Adam:  
-well, if you have a fetish, will it's time to come clean.
+Well, if you have a fetish, will it's time to come clean.
 
 [00:16:23] Will:  
 No, no, no. I'm just

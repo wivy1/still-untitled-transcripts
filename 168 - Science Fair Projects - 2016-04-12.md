@@ -68,7 +68,7 @@ It's in the White House.
 Okay,
 
 [00:02:10] Adam:  
-it was in the actual White House, and it's showcasing just this amazing ingenuity of kids. I last time I was there, these three like 11-year-old boys in suits and ties were showing me how they used accelerometers in the iPhone to test the efficacy of football helmets.
+It was in the actual White House, and it's showcasing just this amazing ingenuity of kids. I last time I was there, these three like 11-year-old boys in suits and ties were showing me how they used accelerometers in the iPhone to test the efficacy of football helmets.
 
 [00:02:28] Norm:  
 Wow!
@@ -287,13 +287,13 @@ Wait, what?
 There are
 
 [00:07:33] Norm:  
-circa when circa 1991,
+Circa when circa 1991,
 
 [00:07:35] Adam:  
-circa 1993. There were two secret spaces on Green Street. There was a there were two red curbs. So this is a curb between two driveways, and they were at either. I'm just going to say it. They were at either end. So Green Street is
+Circa 1993. There were two secret spaces on Green Street. There was a there were two red curbs. So this is a curb between two driveways, and they were at either. I'm just going to say it. They were at either end. So Green Street is
 
 [00:07:49] Will:  
-way to burn those bridges out. Yeah!
+Way to burn those bridges out. Yeah!
 
 [00:07:50] Adam:  
 Boom! North Beach, I'm done with you. Green Street is this long basket almost, and it goes from hill to hill. So on the north side of the hill, way up at the top, there are two driveways with a red curb between them. But they won't get you towed if you park in that red curb. And the same thing on the southern end at the high end of Green Street.
@@ -440,7 +440,7 @@ Yeah.
 As a way for really, really hyper wealthy white guys to go hang out with each other in the woods and get naked and go swimming and stuff,
 
 [00:11:53] Adam:  
-and piss on trees. Out in the open,
+And piss on trees. Out in the open,
 
 [00:11:55] Will:  
 Do whatever they wanted. No talking about business. Still exists. It's very exclusive.
@@ -461,13 +461,13 @@ No, no, no, it's up in Sonoma.
 It's up in Sonoma. Okay. And it's one of these few places in which you might be walking around and see someone as a di- a juxtaposition as weird as let's say a major NPR personality and Karl Rove,
 
 [00:12:18] Will:  
-right? Or Nixon used to like going there.
+Right? Or Nixon used to like going there.
 
 [00:12:20] Adam:  
 Nixon used to go. Reagan went. Lots of conservative, but also
 
 [00:12:25] Will:  
-so this is so this was made by the wives of the gentlemen who founded the Bohemian Club as a response, is my understanding. This may be apocryphal. I don't know.
+So this is so this was made by the wives of the gentlemen who founded the Bohemian Club as a response, is my understanding. This may be apocryphal. I don't know.
 
 [00:12:34] Adam:  
 I love this idea, though.
@@ -599,7 +599,7 @@ It worked one time for the press demo,
 right? That that somebody requires what I would need is someone almost full time to manage this bloody system. It's probably
 
 [00:17:30] Norm:  
-cheap. At some point you have the gnome sitting in behind the walls, following, watching, and pulling the switches. Yeah.
+Cheap. At some point you have the gnome sitting in behind the walls, following, watching, and pulling the switches. Yeah.
 
 [00:17:38] Will:  
 So, rather than build the perfect system, it's cheaper to just pay some guy to sit in the control room and be like, " Oh, Bill's moving to the living room"
@@ -626,10 +626,10 @@ Well, I also feel like as nerds we go to extraordinary lengths to make things ju
 To be clear, to be honest I've now got a projector in my living room, and the problem I end up having is depending on whether I'm watching Roku or Apple TV I might have different problems with how to get sound out of the Sonos speakers in my ceiling. And like
 
 [00:19:14] Will:  
-they probably are using different inputs and stuff like that. Yeah, and the Sonos doesn't speak to the universal remote,
+They probably are using different inputs and stuff like that. Yeah, and the Sonos doesn't speak to the universal remote,
 
 [00:19:19] Adam:  
-and nothing's telling you this, so I have to resolve to my IT manager, who is my 17 year old son, and we pay him in this position. Yeah to go and like you know go through and basically turn shit off and turn it back on again so it resets. Yeah, that's often this is the thing we have all of this equipment, and when we want to watch a movie, we have to go into a closet and like get on the ground and turn a bunch of stuff off and turn it back on again, and it's like. I want a light bulb. Click, it goes on.
+And nothing's telling you this, so I have to resolve to my IT manager, who is my 17 year old son, and we pay him in this position. Yeah to go and like you know go through and basically turn shit off and turn it back on again so it resets. Yeah, that's often this is the thing we have all of this equipment, and when we want to watch a movie, we have to go into a closet and like get on the ground and turn a bunch of stuff off and turn it back on again, and it's like. I want a light bulb. Click, it goes on.
 
 [00:19:46] Will:  
 Well, so this was when I set up all the smart lighting stuff in my house when we were testing it a couple of years ago. I realized that the hard part isn't actually getting it all to work the way you want it to do. The hard part is figuring out what you want it to do. Right. Right. So my office, I have a completely different set of requirements for when the lights turn on and off than I do in my master bedroom because I don't want the master bedroom to respond to say a motion sensor after ten o'clock, but I always want the office to respond to a motion sensor because it's on the dark side of the house.
@@ -701,7 +701,7 @@ You need to use a laser cutter to print.  Yes, a thousand times.
 Here's what you're gonna do: take a sheet of paper and put it. On the glowforge bed, and then sprinkle toner on it,
 
 [00:22:37] Norm:  
-and let it burn in place.
+And let it burn in place.
 
 [00:22:38] Will:  
 Oh my god! We just invented artisanal laser printing.
@@ -728,7 +728,7 @@ Right, it's all black, and like hands, and
 Oh my god,
 
 [00:23:04] Norm:  
-and they're holding a perfectly white sheet of paper with.
+And they're holding a perfectly white sheet of paper with.
 
 [00:23:07] Will:  
 It turns out toner is really, really bad for you. They all get black lung and die exactly, and then we're all responsible. Don't do this at home, kids.
@@ -761,7 +761,7 @@ The amazing
 Simone Giertz, who's our newest Tested team member. She's still in Sweden right now. But we are getting her over to the states, and you should check out her YouTube channel where she has all her robots.
 
 [00:23:51] Adam:  
-we’re having her kidnapped.
+We’re having her kidnapped.
 
 [00:23:51] Will:  
 She's going to be trundled into the back of a black sprinter and brought here.

@@ -236,7 +236,7 @@ Beatrix, Beatrix, Beatrix runs, bursts through the door in Salinas, in the hotel
 Oh man,
 
 [00:06:35] Adam:  
-yeah, so you're hit with the weight of that all at once. You don't spend the second half of the movie knowing the daughter's alive. No, I mean I already knew the daughter was alive, but I will tell you from a filmic standpoint, it's a much more powerful thing all at once.
+Yeah, so you're hit with the weight of that all at once. You don't spend the second half of the movie knowing the daughter's alive. No, I mean I already knew the daughter was alive, but I will tell you from a filmic standpoint, it's a much more powerful thing all at once.
 
 [00:06:49] Will:  
 I so I I made a real push to have my daughter's name be Beatrix, and just did the wife wouldn't go for it because she saw through that motive immediately. Like I like that movie that much, so if I had to pick a favorite. It's probably. I mean, I know it's two movies, but Kill Bill.
@@ -1175,7 +1175,7 @@ What was your favorite Tarantino movie? You never said. I Pulp Fiction.
 It's got to be Pulp Fiction. It's look. It's impossible. They're all amazing for various for very specific reasons. But I'm going to start with Pulp Fiction because it's just it's so important to me and it's so deeply ingrained
 
 [00:35:40] Will:  
-and it's watchable
+And it's watchable
 
 [00:35:40] Adam:  
 In the way that I think. My wife and I quote it to each other almost every day, and now me and my kids do too.
@@ -1196,13 +1196,13 @@ Yeah, really loud. Something on that front. And I saw it at the Strand in Tarryt
 So for me, it was either the Muppet movie, the you know the original,
 
 [00:36:09] Adam:  
-yeah,
+Yeah,
 
 [00:36:09] Will:  
-yeah, or it could have been the Apple Dumpling Gang. I'm not sure. My mom can't remember which order we went in. No, it's Don Knotts. It might be Walter Matthau, but it's Don Knotts and. And it's the guy who always played the kind of drunk guy in Disney movies, right? Like the I want to say he was the banker in Mary Poppins,
+Yeah, or it could have been the Apple Dumpling Gang. I'm not sure. My mom can't remember which order we went in. No, it's Don Knotts. It might be Walter Matthau, but it's Don Knotts and. And it's the guy who always played the kind of drunk guy in Disney movies, right? Like the I want to say he was the banker in Mary Poppins,
 
 [00:36:30] Adam:  
-right? Right? Right? There's a there was a bunch of actors that made a living playing drunk people.
+Right? Right? Right? There's a there was a bunch of actors that made a living playing drunk people.
 
 [00:36:34] Will:  
 Yeah, like lovable, affable drunks.

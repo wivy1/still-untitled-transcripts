@@ -47,7 +47,7 @@ We have lots to say next week.
 But yeah, so next week's going to be a spoiler cast. Next
 
 [00:00:56] Adam:  
-week will be a spoiler cast. So we were all up late last night.
+Week will be a spoiler cast. So we were all up late last night.
 
 [00:00:59] Will:  
 You guys should go see it.
@@ -56,7 +56,7 @@ You guys should go see it.
 Yes,
 
 [00:01:01] Will:  
-it comes out this Friday.
+It comes out this Friday.
 
 [00:01:02] Adam:  
 Go see it.
@@ -107,7 +107,7 @@ Wow.
 Which makes you feel like. Absolute scumbags because you wake up every morning at like ten o'clock and then go to bed at midnight or one and you and but you're in weird situations because you have a six month old baby in a restaurant at ten o'clock at night totally fine
 
 [00:02:18] Adam:  
-right yeah generally pretty fine
+Right yeah generally pretty fine
 
 [00:02:20] Will:  
 But you know frowned upon
@@ -140,13 +140,13 @@ Yeah
 One how weird it was I stayed one extra day like it goes went till Labor Day DragonCon is Labor Day every weekend Friday to Monday everyone's gone Monday and because DragonCon is such a nonstop 72 hour party
 
 [00:02:57] Adam:  
-yeah
+Yeah
 
 [00:02:57] Norm:  
-densely packed all until four a.m. in the morning crazy and you just affiliate those Spaces with the atmosphere,
+Densely packed all until four a.m. in the morning crazy and you just affiliate those Spaces with the atmosphere,
 
 [00:03:07] Adam:  
-yeah.
+Yeah.
 
 [00:03:07] Norm:  
 To then walk through those same hotels, very much like eight hours right after you're partying there and being completely empty is very wistful.
@@ -290,7 +290,7 @@ Throughout the evening,
 Oh, that’s so good. He was walking around going " Yippee ki yay, mofo,"
 
 [00:05:53] Norm:  
-and you could run, and if you didn't know,
+And you could run, and if you didn't know,
 
 [00:05:55] Adam:  
 Wow,
@@ -440,7 +440,7 @@ Oh,
 Fantastic!
 
 [00:12:56] Will:  
-which Going to see it's the first time I've taken to her to a movie in the theater. Well, we took her to Inside Out a couple of weeks ago, but going to the theater is a new experience. And it was the Sunday afternoon at one o'clock show, so the theater was packed with like. There were a lot of kind of grumpy-looking dads and small children. It's fascinating to watch a movie like that in the presence of a two and a half, three-year-old kid.
+Which Going to see it's the first time I've taken to her to a movie in the theater. Well, we took her to Inside Out a couple of weeks ago, but going to the theater is a new experience. And it was the Sunday afternoon at one o'clock show, so the theater was packed with like. There were a lot of kind of grumpy-looking dads and small children. It's fascinating to watch a movie like that in the presence of a two and a half, three-year-old kid.
 
 [00:13:20] Adam:  
 Explain, tell me, explain.
@@ -548,7 +548,7 @@ And there were many movies like that.
 [unclear: stop eating / Eating] those Quaker Oats afterward. Sponsored by
 
 [00:16:49] Will:  
-well, so we started with stuff like Totoro. You would mention Ghibli films and Totoro, Kiki's Delivery Service, the kind of more, more
+Well, so we started with stuff like Totoro. You would mention Ghibli films and Totoro, Kiki's Delivery Service, the kind of more, more
 
 [00:17:00] Adam:  
 There are in the Miyazaki of there are some really sweet ones that don't get at all scary,
@@ -647,7 +647,7 @@ I mean, they're all it's a little surreal. Princess Mononoke gets genuinely scar
 Spirited Away also
 
 [00:20:34] Adam:  
-and Spirited actually, so Spirited Away is one of the earliest movies I got my boys weaned on because I wanted, I personally wanted them to experience that scary. And there is an age threshold that's actually quite interesting. Like since I started them really early on Spirited Away, probably by two and a half or three, at that point, wait, Spirited Away came out when they were three, right? So right around then, three and a half, four was when they started watching Spirited Away, totally able to take that scary stuff and not. Really internalize it, but I've seen it freak out seven and eight year olds.
+And Spirited actually, so Spirited Away is one of the earliest movies I got my boys weaned on because I wanted, I personally wanted them to experience that scary. And there is an age threshold that's actually quite interesting. Like since I started them really early on Spirited Away, probably by two and a half or three, at that point, wait, Spirited Away came out when they were three, right? So right around then, three and a half, four was when they started watching Spirited Away, totally able to take that scary stuff and not. Really internalize it, but I've seen it freak out seven and eight year olds.
 
 [00:21:10] Will:  
 Well, so that's the thing is I've noticed that that has even changed because you know when she was a little bit younger, we would put Nemo on when she was on the plane, and we thought she was just watching the pretty fish swim.
@@ -680,7 +680,7 @@ Sword in the Stone.
 Sword in the Stone.
 
 [00:22:30] Will:  
-that was kind of a dark time for Disney those movies aren't awesome Robin Hood is pretty good
+That was kind of a dark time for Disney those movies aren't awesome Robin Hood is pretty good
 
 [00:22:35] Adam:  
 I would like to, you know I've never seen Sword in the Stone and I just read Once and Future King by T H White which Sword in the Stone is based upon and I'm really curious to see it having just read the book
@@ -707,7 +707,7 @@ Charlie Day no, no, Charlie Hunnam
 Hunnam he is I believe King Arthur
 
 [00:22:57] Adam:  
-oh that's a great choice Charlie Day I love Charlie but not so much
+Oh that's a great choice Charlie Day I love Charlie but not so much
 
 [00:23:01] Will:  
 I mean he could be a certain type of King Arthur I pulled the sword out Green Man
@@ -827,7 +827,7 @@ Speed in Point Break.
 In Point Break,
 
 [00:24:47] Norm:  
-he's the partner.
+He's the partner.
 
 [00:24:48] Will:  
 He's the FBI partner.

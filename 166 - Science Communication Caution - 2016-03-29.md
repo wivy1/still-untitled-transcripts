@@ -113,7 +113,7 @@ Is those giant one of the biggest electronics markets in the world.
 Here's what I would want. I would want something that exemplifies the only place you could get this is in this amazing confluence of technology that is. Current modern day China, right? So, so whether it's the iPhone knockoff that has like a drawer for cigarettes built into it, or something, or
 
 [00:02:07] Norm:  
-so today's date is, I think it's the 28th or 29th, even.
+So today's date is, I think it's the 28th or 29th, even.
 
 [00:02:12] Adam:  
 All right.
@@ -131,7 +131,7 @@ I could be there for peak turnaround.
 They're
 
 [00:02:23] Will:  
-all for baby iPhone.
+All for baby iPhone.
 
 [00:02:25] Norm:  
 Yeah, for announcement to copy.
@@ -455,7 +455,7 @@ What I need is a is some sort of high level neural network powered AI that looks
 Will, your Samsung television notices that you and your wife have been arguing lately? Perhaps you'd like to watch this movie. Yeah,
 
 [00:09:35] Will:  
-yeah, it's
+Yeah, it's
 
 [00:09:36] Adam:  
 Time to watch Harold and Maude again.
@@ -779,16 +779,16 @@ You do have to have a different standard when it's a public conversation. I, 100
 Oh, oh, never mind. Okay,
 
 [00:19:49] Adam:  
-no, no, no. I just mean there's no formula here. But one of the, I came across this on Metafilter. I found this out, and the Metafilter discussion goes into some fairly deep stuff about you know about patriarchy, about seeing this only from a man, a male scientist's point of view, and all that is totally valid. All of that is absolutely, and other people are like, look, isn't he just a kind of a semi fool making some dad jokes? And that's Also true,
+No, no, no. I just mean there's no formula here. But one of the, I came across this on Metafilter. I found this out, and the Metafilter discussion goes into some fairly deep stuff about you know about patriarchy, about seeing this only from a man, a male scientist's point of view, and all that is totally valid. All of that is absolutely, and other people are like, look, isn't he just a kind of a semi fool making some dad jokes? And that's Also true,
 
 [00:20:18] Will:  
-yeah. I mean, will you get this right? I'm sure when you post something about politics, which you don't do that often anymore, then you get a horde of people saying, " Hey, I don't follow you for politics stuff. Keep it to the topic."
+Yeah. I mean, will you get this right? I'm sure when you post something about politics, which you don't do that often anymore, then you get a horde of people saying, " Hey, I don't follow you for politics stuff. Keep it to the topic."
 
 [00:20:30] Adam:  
 I have definitely gotten,
 
 [00:20:31] Will:  
-yeah. And those people can kind of die in a fire, as far as I'm concerned.
+Yeah. And those people can kind of die in a fire, as far as I'm concerned.
 
 [00:20:34] Adam:  
 Funny because I'm sure they're posting about politics in comment sections all over the internet.
@@ -797,7 +797,7 @@ Funny because I'm sure they're posting about politics in comment sections all ov
 Yeah, I mean,
 
 [00:20:39] Adam:  
-it's just what you say to people whose politics you disagree with. Let's be clear.
+It's just what you say to people whose politics you disagree with. Let's be clear.
 
 [00:20:43] Will:  
 But Twitter is a weird thing.
@@ -815,10 +815,10 @@ Yeah, I think, but he could have done it in a more. He could have done it to be 
 Should he? If he had prefaced it by saying " dad joke:" colon, and then
 
 [00:21:07] Adam:  
-absolutely,
+Absolutely,
 
 [00:21:08] Norm:  
-then it's deliberately. Then he's making a dad joke. I don't think it was a dad joke.
+Then it's deliberately. Then he's making a dad joke. I don't think it was a dad joke.
 
 [00:21:11] Will:  
 I don't think it was a dad joke.
@@ -920,7 +920,7 @@ Let's cast this forward about. Let's cast this forward about being an authority.
 Yeah,
 
 [00:25:12] Adam:  
-you go out and you repeat it. And you use it, and we have tons of conversational shorthand because many people aren't even reading the articles; they're reading the headlines, and then having political discussions based on a bunch of headlines they've read without any deeper knowledge. This is how the world is working right now.
+You go out and you repeat it. And you use it, and we have tons of conversational shorthand because many people aren't even reading the articles; they're reading the headlines, and then having political discussions based on a bunch of headlines they've read without any deeper knowledge. This is how the world is working right now.
 
 [00:25:26] Will:  
 More toddlers killed Americans last year than terrorists with guns. Right. I read that headline this morning. I'm an expert.
@@ -959,7 +959,7 @@ We love Neil deGrasse Tyson. This is yeah, no, he's a friend. He's a colleague. 
 He's done a lot of good for Science.
 
 [00:27:03] Adam:  
-totally. And this is an instructive case to discuss. I don't have a conclusion I've made about it. I just noted it and thought, oh shit, I better be careful.
+Totally. And this is an instructive case to discuss. I don't have a conclusion I've made about it. I just noted it and thought, oh shit, I better be careful.
 
 [00:27:12] Will:  
 I mean, I think it's also probably he's also being held to a higher standard because of the war on science, right? Yeah, the fact that we have a significant portion of the population.
@@ -974,7 +974,7 @@ I think he has to be better than everyone else. If he's the face and voice of th
 Which is a symptom. That's just depressed. That's a sorry. That's just a symptom of how debates are made. Oh, and right, that's
 
 [00:27:50] Adam:  
-just the internet comment debate. My mom did that, and it didn't hurt her. Ergo, your argument is invalid.
+Just the internet comment debate. My mom did that, and it didn't hurt her. Ergo, your argument is invalid.
 
 [00:27:55] Norm:  
 You made one mistake. All of your other arguments are invalid.

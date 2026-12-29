@@ -110,7 +110,7 @@ Yeah, you have to work at night. It turns out
 Yeah.
 
 [00:03:24] Norm:  
-that's right. Sorry, they he put a sign. All the kids show up for the show, and Adam.
+That's right. Sorry, they he put a sign. All the kids show up for the show, and Adam.
 
 [00:03:29] Adam:  
 What date does it open?
@@ -119,10 +119,10 @@ What date does it open?
 This is 17
 
 [00:03:30] Norm:  
-seven p.m.. on the 17th.
+Seven p.m.. on the 17th.
 
 [00:03:32] Adam:  
-which is Thursday. Wait a second. If you haven't, I can't not take my kids that day.
+Which is Thursday. Wait a second. If you haven't, I can't not take my kids that day.
 
 [00:03:38] Will:  
 Yeah, you could. I mean, it depends on whether you are a good dad or. a bad dad.
@@ -131,7 +131,7 @@ Yeah, you could. I mean, it depends on whether you are a good dad or. a bad dad.
 What Adam is asking for, like three tickets.
 
 [00:03:44] Adam:  
-no. Here is the thing: is I am actually on the 16th. I am performing, I think, in Portland, Oregon. On the 18th, I am performing in Fresno, California, and on the 19th. We are doing our last show here in San Francisco, and that is the last Jamie show. It's the last Adam and Jamie touring show. It's this the end of everything.
+No. Here is the thing: is I am actually on the 16th. I am performing, I think, in Portland, Oregon. On the 18th, I am performing in Fresno, California, and on the 19th. We are doing our last show here in San Francisco, and that is the last Jamie show. It's the last Adam and Jamie touring show. It's this the end of everything.
 
 [00:04:09] Will:  
 Yeah,
@@ -374,7 +374,7 @@ Doesn't work against the Ewoks.
 No, no,
 
 [00:08:17] Will:  
-no. It's useless.
+No. It's useless.
 
 [00:08:18] Adam:  
 And it should, because the Ewoks need to be. I my thing one and thing two know for a fact that the way to annoy their stepmom, my wife, is by making Ewok impressions.
@@ -452,7 +452,7 @@ With the Props, and
 I haven't gone to look at them. I only saw the Han Solo one, which seems to show what looks like a modified DL-44 with a machined flat bottom
 
 [00:09:36] Norm:  
-machined flat bottom, which is nice, but also it has the magazine, so it's not exactly the same as the old one.
+Machined flat bottom, which is nice, but also it has the magazine, so it's not exactly the same as the old one.
 
 [00:09:39] Adam:  
 Oh,
@@ -653,7 +653,7 @@ What he didn't bet big enough in the. I mean, he you have to slow play four jack
 He was playing a player who really liked aces and chasing the aces. And Adam was slow playing because he's a brilliant poker player. But.
 
 [00:14:08] Will:  
-is this the Adam we know?
+Is this the Adam we know?
 
 [00:14:10] Adam:  
 Adam, Adam Tobin.
@@ -683,7 +683,7 @@ Hey, and bad beats are what you remember.
 Yep,
 
 [00:14:45] Norm:  
-that's all you are.
+That's all you are.
 
 [00:14:46] Adam:  
 We had a great game. It was a really fun game. I am a very aggressive and taciturn poker player. I've got hot nights and cold nights. My wife has the hardest face to read in all of history. So when she plays aggressively, you're screwed because you will have no idea what's what's what she's holding.
@@ -746,7 +746,7 @@ For years up until like I'd say 2009, 2010, it was Jamie and I were doing a good
 You guys all just all walk the field afterwards and pick up scrap and carry back,
 
 [00:17:06] Adam:  
-yeah, and get everything into the trucks and everything. With the greater demands on our time from other appearances and discovery, et cetera, we've been able to build a bigger crew over the years, and we have a great crew, and we have some expansion people who we hire on a per shoot basis to come in and do cleanup and to do both some sometimes early setup like you know we need 300 cones placed around a runway for driving. We'll send out a map and have somebody set it up before we arrive in order to save time.
+Yeah, and get everything into the trucks and everything. With the greater demands on our time from other appearances and discovery, et cetera, we've been able to build a bigger crew over the years, and we have a great crew, and we have some expansion people who we hire on a per shoot basis to come in and do cleanup and to do both some sometimes early setup like you know we need 300 cones placed around a runway for driving. We'll send out a map and have somebody set it up before we arrive in order to save time.
 
 [00:17:37] Norm:  
 What's been the most difficult cleanup or one of the most? You remember
@@ -839,7 +839,7 @@ Oh wow
 For one of the Shark Week episodes we spent almost two weeks in Simonstown South Africa on False Bay where the great white sharks leap all the way out of the water and I got to watch that happen right in front of me like right over there
 
 [00:19:27] Will:  
-why do they do it there and not elsewhere is it just fun?
+Why do they do it there and not elsewhere is it just fun?
 
 [00:19:29] Adam:  
 nobody knows it's like the culture of the sharks is such that that's how they kill the seals on Seal Island out there in the middle of False Bay
@@ -1118,7 +1118,7 @@ Cool well we answered. Two to three questions. Wow, I think it's a good rate. I 
 The quality of questions is terrific. And yeah, these are involved answers. We yeah
 
 [00:30:45] Norm:  
-yeah we'll do it again sometime. Sure.
+Yeah we'll do it again sometime. Sure.
 
 [00:30:47] Will:  
 Can I ask you a couple? Should we blast out a couple of yes or no questions real quick?

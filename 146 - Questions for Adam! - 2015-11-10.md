@@ -50,7 +50,7 @@ Yeah.
 Like where, what its reaction was,
 
 [00:01:57] Adam:  
-and orcas are. Like insanely smart, right? You understand this? They have a full culture. They have family units. They have adjustable hierarchies among themselves.
+And orcas are. Like insanely smart, right? You understand this? They have a full culture. They have family units. They have adjustable hierarchies among themselves.
 
 [00:02:08] Will:  
 They're giant dolphins,
@@ -269,10 +269,10 @@ Dad?
 Yeah, older
 
 [00:06:32] Norm:  
-banker, Dad,
+Banker, Dad,
 
 [00:06:33] Adam:  
-rugged country, Dad. Man, he plays that to perfect to a perfection that I feel like Dennis Quaid must look at and be like, 'God damn it!
+Rugged country, Dad. Man, he plays that to perfect to a perfection that I feel like Dennis Quaid must look at and be like, 'God damn it!
 
 [00:06:40] Norm:  
 Yeah, it is. It is the Dennis Quaid role. A lot of character actors. You're like, yeah."
@@ -380,7 +380,7 @@ The little
 Replica of the hardware
 
 [00:08:54] Adam:  
-stuff like this is incredible. His labels, he even and I love this to make sure no one might ever sell one of his pieces as original. He puts repro on the serial numbers of everything.
+Stuff like this is incredible. His labels, he even and I love this to make sure no one might ever sell one of his pieces as original. He puts repro on the serial numbers of everything.
 
 [00:09:08] Will:  
 Nice.
@@ -599,7 +599,7 @@ If you have to blow something up,
 Yeah,
 
 [00:18:18] Adam:  
-blowing up more than two things in a day is really difficult.
+Blowing up more than two things in a day is really difficult.
 
 [00:18:21] Will:  
 Norm and I went out to the bomb range once for a blow up day, and while the final explosion was really compelling, it was a six hours of kind of hanging around waiting for something to explode.

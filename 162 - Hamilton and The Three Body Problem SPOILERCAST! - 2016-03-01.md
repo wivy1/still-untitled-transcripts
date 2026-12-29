@@ -326,10 +326,10 @@ So so they build these multi-dimensional protons, which they encode as computers
 as intelligence as artificial intelligence, and they send them at the speed of light toward Earth. And two of these protons, these sophons, these computational protons, wreak havoc and destabilize our understanding of science. Which is this is where
 
 [00:14:01] Adam:  
-they start to break basic physics on Earth
+They start to break basic physics on Earth
 
 [00:14:03] Norm:  
-intentionally, so to stunt our growth of science.
+Intentionally, so to stunt our growth of science.
 
 [00:14:06] Adam:  
 And to be clear, the way they break it is they start making sure that any result we get from testing the laws of physics gives different and
@@ -524,7 +524,7 @@ But I completely agree with you, Will. Where the beauty of narrative is how the 
 Because the thing that's interesting is you're seeing the world through that main character's perspective, and it unpacks the world in a way that sells this incredibly high concepts high high science fiction concept. The Sophon,
 
 [00:19:25] Norm:  
-it's a very very great unpacking, and there's a great Star Trek episode.
+It's a very very great unpacking, and there's a great Star Trek episode.
 
 [00:19:29] Will:  
 The book unpacks like a Sophon.
@@ -578,7 +578,7 @@ Exactly, because the moment he unravels the three body solution, and he intuits 
 The problem is literally so. The problem works through basic physics. And mirrors ancient cultures, moves forward each time with Earth's ancient cultures, and then the moment you realize around that third or fourth time that oh they're trying to solve this because they want to know they want to be able to predict you know when the third sun is going to come up that's going to fry their what fry you know raise the heat I mean they all have to hibernate and not because I think the bit the biological bit we haven't talked about and people who read the book know is that if you don't if they don't dehydrate properly if the sun comes out before they dehydrate properly then they all die
 
 [00:21:27] Adam:  
-yeah
+Yeah
 
 [00:21:27] Will:  
 yeah
@@ -734,10 +734,10 @@ I would have been totally happy if it all wrapped up nicely and
 And it didn't need to wrap it didn't have wrapped up nicely because
 
 [00:24:39] Will:  
-no no
+No no
 
 [00:24:39] Norm:  
-and I'm happy that it didn't because the message at the end that the police chief and the professor Wang they talk about is that you know they may feel like bugs but guess what the bugs survive and so does a story of survival and human endurance
+And I'm happy that it didn't because the message at the end that the police chief and the professor Wang they talk about is that you know they may feel like bugs but guess what the bugs survive and so does a story of survival and human endurance
 
 [00:24:53] Adam:  
 I loved that take on it
@@ -773,7 +773,7 @@ She killed her husband.
 She killed her husband and her boss, and where she betrayed the human race essentially. And they say in the beginning of the book, her last thoughts and her last thoughts, which is this is the part that actually ties back to the Cultural Revolution, is that the people in the Cultural Revolution, all the young, the students who rose up against the privilege and the intellectuals, which we're seeing echo now 50 years later in America a little bit.
 
 [00:25:48] Will:  
-at a much less violent scale.
+At a much less violent scale.
 
 [00:25:50] Norm:  
 Right. Her dying thought is, " Will." Who will judge humanity? Humanity can't judge itself because she's seen both sides of the cultural revolution. Her father dying, and also their uprising, and it really takes a third party, impartial, relatively impartial third party, which is the aliens. And so she embraces that. That's what. That's her motive.

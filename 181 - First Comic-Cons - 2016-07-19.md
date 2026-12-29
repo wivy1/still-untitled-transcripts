@@ -131,7 +131,7 @@ Oh, hello, neighbor.
 And he goes, " Oh, hey, I like your work." I said, " Thank you," and he's like, " Have a good day," and then he walked off with his handlebar mustache. But I was thinking about hipsters, and I was thinking about my cameraman on MythBusters, Will Nail, used to hate it when I called him a hipster. But if the shoe fits,
 
 [00:02:54] Rebecca:  
-most hipsters do hate it when you call them a hipster.
+Most hipsters do hate it when you call them a hipster.
 
 [00:02:57] Norm:  
 But it's like the opposite of a narcissist.
@@ -272,7 +272,7 @@ Praying for the cop,
 Not the singer Prince,
 
 [00:05:44] Rebecca:  
-right? Not not singer Prince. He was not shot.
+Right? Not not singer Prince. He was not shot.
 
 [00:05:46] Adam:  
 He was not shot by police.
@@ -287,13 +287,13 @@ It's a really important book. So the construct of the book have I talked about i
 You have a little bit,
 
 [00:06:17] Adam:  
-okay? Yeah, it's the talk. It's the talk that African American parents give to their children as they're coming of age about the realities of the world they're coming of age in. So the first word of the book is " son."
+Okay? Yeah, it's the talk. It's the talk that African American parents give to their children as they're coming of age about the realities of the world they're coming of age in. So the first word of the book is " son."
 
 [00:06:29] Rebecca:  
 Yeah,
 
 [00:06:29] Adam:  
-and it's to his 16-year-old son, and it's ludicrously powerful.
+And it's to his 16-year-old son, and it's ludicrously powerful.
 
 [00:06:34] Rebecca:  
 Yeah.
@@ -305,7 +305,7 @@ It's really changed it. It altered the way I saw the world.
 Yeah, and I I think of myself as someone who is very open and allied and you know supportive of Black Lives Matter and things like that, but. Yeah, they were. He put things into a context that I hadn't considered before. Even even even me, the pinnacle of liberal.
 
 [00:07:03] Adam:  
-right, no We think that we're liberal until we really read a worldview that's radically the construct. And we talked about this on the podcast last week about the my feeling the microaggression of the TSA agent. Yeah, stop right there. It was that book that helped me understand that microaggression because at one point in the book he has an altercation with a woman in a mall where it goes bad, and I think it's a woman. She's the person he has the altercation with. Says I could call the cops, and Ta-Nehisi says what they meant was I can have control of your body anytime I want.
+Right, no We think that we're liberal until we really read a worldview that's radically the construct. And we talked about this on the podcast last week about the my feeling the microaggression of the TSA agent. Yeah, stop right there. It was that book that helped me understand that microaggression because at one point in the book he has an altercation with a woman in a mall where it goes bad, and I think it's a woman. She's the person he has the altercation with. Says I could call the cops, and Ta-Nehisi says what they meant was I can have control of your body anytime I want.
 
 [00:07:39] Rebecca:  
 Yeah,
@@ -422,7 +422,7 @@ And
 Dancing barefoot,
 
 [00:09:42] Adam:  
-we had a lot of mutual friends in common. But there was a time I didn't know him, and now having him as a friend, he's such a lovely, important presence in my life. I mean, not just as a personal thing, but every now and then he'll put up one of his. Blogs about depression, which I find so powerful.
+We had a lot of mutual friends in common. But there was a time I didn't know him, and now having him as a friend, he's such a lovely, important presence in my life. I mean, not just as a personal thing, but every now and then he'll put up one of his. Blogs about depression, which I find so powerful.
 
 [00:10:01] Rebecca:  
 Yeah,
@@ -551,7 +551,7 @@ And Next Generation, that cast is the one that everyone talks about being the cl
 Well, that’s.
 
 [00:12:35] Norm:  
-being the family.
+Being the family.
 
 [00:12:36] Adam:  
 I met them all together at DragonCon. They all came to a party I was throwing.
@@ -782,7 +782,7 @@ Jon Benjamin is the voice of Sterling Archer.
 Oh, okay. First of all,
 
 [00:17:38] Rebecca:  
-but also goes back to one of my favorite early cartoons, Dr. Katz, when he played Dr. Katz’s son. He's also in the amazingly hilarious short-lived show H. Jon Benjamin has a van, which everyone should watch on Comedy Central. Also stars Nathan for you, Nathan Fielder.
+But also goes back to one of my favorite early cartoons, Dr. Katz, when he played Dr. Katz’s son. He's also in the amazingly hilarious short-lived show H. Jon Benjamin has a van, which everyone should watch on Comedy Central. Also stars Nathan for you, Nathan Fielder.
 
 [00:17:57] Adam:  
 Yeah,
@@ -857,7 +857,7 @@ That's the one where we've often stayed at.
 Yes,
 
 [00:19:00] Adam:  
-they have these big hospitality suites that are in the corners of the hotel, and I stay in those. And my wife Julia came back to the hotel room one afternoon, and her key didn't work. And she's like, " Oh, I mean, there's nothing more boring.
+They have these big hospitality suites that are in the corners of the hotel, and I stay in those. And my wife Julia came back to the hotel room one afternoon, and her key didn't work. And she's like, " Oh, I mean, there's nothing more boring.
 
 [00:19:16] Rebecca:  
 No, it's the worst. "
@@ -1070,7 +1070,7 @@ No, we didn't have a shark. We did have a Bruce Jenner prior to Caitlyn,
 Nice.
 
 [00:24:12] Rebecca:  
-and Bruce Jenner was my girlfriend Maria, who was wearing a Wheaties box with her face sticking out.
+And Bruce Jenner was my girlfriend Maria, who was wearing a Wheaties box with her face sticking out.
 
 [00:24:19] Norm:  
 Yeah.

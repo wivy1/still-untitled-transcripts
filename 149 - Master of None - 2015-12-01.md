@@ -89,10 +89,10 @@ There's exactly
 Those guys have infinite time,
 
 [00:02:46] Adam:  
-so they heat it up and they mold it with their palms and they slowly push the air out of it and they turn it into a plastic knife. But Mm-hmm, their palms can leave marks that identify who made the knife, so they put socks over their hands to do it. They can also turn poop into a deadly knife. They have in the San Quentin Museum arsenal of shivs, et cetera. That really should be what the
+So they heat it up and they mold it with their palms and they slowly push the air out of it and they turn it into a plastic knife. But Mm-hmm, their palms can leave marks that identify who made the knife, so they put socks over their hands to do it. They can also turn poop into a deadly knife. They have in the San Quentin Museum arsenal of shivs, et cetera. That really should be what the
 
 [00:03:13] Will:  
-museum is called. Wow. Yeah, shivs, shivs, et cetera.
+Museum is called. Wow. Yeah, shivs, shivs, et cetera.
 
 [00:03:16] Adam:  
 They have they have a semi or seemingly an automatic rifle made out of plumbing parts that could fire multiple bullets. It's it's like where do these guys get?
@@ -104,7 +104,7 @@ They have they have a semi or seemingly an automatic rifle made out of plumbing 
 One of my neighbors seems to have a
 
 [00:03:44] Will:  
-grow operation.
+Grow operation.
 
 [00:03:45] Adam:  
 I just think maybe a marijuana card.
@@ -320,7 +320,7 @@ like Le Chiffre or the Nazi from Raiders, and you've got to fall in love with th
 She's also Mission Impossible: Ghost Protocol,
 
 [00:09:09] Adam:  
-and she's terrific. I think she's a great actress, but she's freaking. There's a point at which she walks away from Bond, this symbolic walking away from Bond. And Julia, my wife, turns to me and says, " She has to get back to high school." It's ludicrous. Daniel Craig is like 48 or something like that, and this girl is just beautiful. But the idea that there's like some intense connection between them just is never sold in the movie.
+And she's terrific. I think she's a great actress, but she's freaking. There's a point at which she walks away from Bond, this symbolic walking away from Bond. And Julia, my wife, turns to me and says, " She has to get back to high school." It's ludicrous. Daniel Craig is like 48 or something like that, and this girl is just beautiful. But the idea that there's like some intense connection between them just is never sold in the movie.
 
 [00:09:37] Norm:  
 No one is likable.
@@ -416,13 +416,13 @@ But okay, for all the bad faults of Quantum of Solace, the way Bond leaves him a
 Yes, but it's but the problem
 
 [00:13:14] Will:  
-it's unearned. I thought in Quantum of Solace.
+It's unearned. I thought in Quantum of Solace.
 
 [00:13:17] Norm:  
 He well, they leave him to die and
 
 [00:13:19] Adam:  
-but the problem with Quantum of Solace is because they didn't set it up in an interesting way. You didn't give a crap.
+But the problem with Quantum of Solace is because they didn't set it up in an interesting way. You didn't give a crap.
 
 [00:13:25] Will:  
 Yeah,
@@ -485,7 +485,7 @@ the Mardi Gras scenes from Spy Who Loved Me.
 So there's a long shot in the opening without spoiling, and there's a great helicopter fight scene.
 
 [00:14:20] Adam:  
-hell of a shot,
+Hell of a shot,
 
 [00:14:22] Norm:  
 Amazing.
@@ -599,7 +599,7 @@ Aziz Ansari and his writing partner, I want to say Justin Yang, I want to say ma
 I don't know,
 
 [00:17:31] Norm:  
-but they co-write all the episodes. Aziz directed the second one. It is a show
+But they co-write all the episodes. Aziz directed the second one. It is a show
 
 [00:17:36] Adam:  
 which is the one with dinner with the parents.
@@ -623,7 +623,7 @@ Oh yeah,
 And they the like I'm watching this show going yeah I get it that's
 
 [00:18:08] Norm:  
-that’s me right there
+That’s me right there
 
 [00:18:10] Will:  
 the parents the you realize the parents are his parents.
@@ -638,7 +638,7 @@ Yeah.
 The acting, I mean, not the parents, but the acting they got all around. It's
 
 [00:18:19] Adam:  
-it's spotty.
+It's spotty.
 
 [00:18:20] Norm:  
 Spotty.
@@ -932,7 +932,7 @@ Yeah cool so we'll be back next week with another episode of Still in
 I'm still on tour go to MythBustersTour dot com if you want to see where I'm coming see if I'm coming to your part of the country it's a great show and it's Jamie's last tour so this is the last chance to see us together we finish here in San Francisco on December 19 and there are still some tickets available so please get out and come see us
 
 [00:29:49] Norm:  
-awesome
+Awesome
 
 [00:29:50] Will:  
 And I guess we'll be back next week with another show if you like us on YouTube and you know leave comments we love them see you guys later

@@ -443,7 +443,7 @@ I think it's often like in Stockholm, it's always like risotto with like asparag
 That's the vegetarian,
 
 [00:11:54] Simone:  
-yeah. That's the vegetarian option. Yeah, I'm not complaining. I mean, San Francisco is great for that. So yeah, a lot of food that I wanted to eat.
+Yeah. That's the vegetarian option. Yeah, I'm not complaining. I mean, San Francisco is great for that. So yeah, a lot of food that I wanted to eat.
 
 [00:12:01] Adam:  
 There is a place that my son introduced me to that blew my freaking mind. I haven't talked about Shizen, have I?
@@ -962,7 +962,7 @@ Like that's how he responded to
 to have a child to
 
 [00:30:41] Adam:  
-hearing about his first grandchild being born. But my mom remembers going with him to the hospital when she was like 9 or 10 and discovering that my grandfather had this tremendously awesome bedside manner, super great with people and charismatic, and all of this side of him she had never seen. It's just not at home. She was absolutely livid. How did we get on this subject?
+Hearing about his first grandchild being born. But my mom remembers going with him to the hospital when she was like 9 or 10 and discovering that my grandfather had this tremendously awesome bedside manner, super great with people and charismatic, and all of this side of him she had never seen. It's just not at home. She was absolutely livid. How did we get on this subject?
 
 [00:31:03] Norm:  
 I don't know. You had a story.
@@ -1043,7 +1043,7 @@ No problem.
 Yes. Okay. So this week we're gonna have some BattleBots stuff going up on the site this week
 
 [00:32:23] Adam:  
-because I very specifically tested was at BattleBots for the recording of the most recent season. I was a guest judge on two of the episodes. Yeah, was super fun.
+Because I very specifically tested was at BattleBots for the recording of the most recent season. I was a guest judge on two of the episodes. Yeah, was super fun.
 
 [00:32:32] Norm:  
 When the next season happens, we gotta get you there.

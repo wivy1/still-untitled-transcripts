@@ -161,7 +161,7 @@ So I will say something about this Comic Con right up front that I find really e
 Yes,
 
 [00:05:23] Adam:  
-and that I find really exciting. Now, one of the symptoms of this is the Force Awakens. There's tons and tons of girls and women dressed as Rey from the Force Awakens, and I love that costume. It's everyone looks great.
+And that I find really exciting. Now, one of the symptoms of this is the Force Awakens. There's tons and tons of girls and women dressed as Rey from the Force Awakens, and I love that costume. It's everyone looks great.
 
 [00:05:39] Norm:  
 And in previous years, we saw like the rise of gender-crossing cosplay. Like, groups would come in where the roles would be reversed. You'd have women playing Superman and Batman, and men playing Wonder Woman and a lot of the female heroes. And now, yeah,
@@ -731,7 +731,7 @@ Yeah, it's crazy. I didn't anticipate that the people. I mean, they wait for lik
 Well, and the waiting is actually it's hard to for civilians maybe to understand, but the waiting is a key part of the culture here at Comic Con. The sitting in line and the community that's built with the people that are on either side of you in line is actually something that is intrinsic to the Comic Con experience, and it's not something you could remove if you stripped it out immediately and like did Disney World like no lines. You'd actually harm something important about it
 
 [00:28:40] Simone:  
-because, as I mean, as a person who hasn't been to Comic Con before, I'm like, there must be more effective ways to do this. Couldn't you like go online and sign up for a list,
+Because, as I mean, as a person who hasn't been to Comic Con before, I'm like, there must be more effective ways to do this. Couldn't you like go online and sign up for a list,
 
 [00:28:49] Adam:  
 Oh, they tried.
@@ -770,7 +770,7 @@ Yes, yes, they've made the Black Panther costume, the Batman vs Superman costume
 His hair, The helmet is gorgeous.
 
 [00:29:50] Adam:  
-yeah, the hair was really really a work of art.
+Yeah, the hair was really really a work of art.
 
 [00:29:52] Norm:  
 Yeah, you gotta check out that video on Conan's site.

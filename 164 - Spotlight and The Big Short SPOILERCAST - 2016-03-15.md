@@ -251,7 +251,7 @@ Yeah. And the story they're telling -
 It's the worst story ever
 
 [00:05:49] Norm:  
-about the scandal itself, of course.
+About the scandal itself, of course.
 
 [00:05:52] Will:  
 Institutionalized child abuse by the Catholic Church,
@@ -302,7 +302,7 @@ And to be clear, the Spotlight Group is a specialized group of five reporters wi
 Big stories,
 
 [00:07:11] Adam:  
-big stories. And so, this one took them months to bring to fruition. And there's discussions happening right on screen. Are we covering the crime committed by the cardinal or by the church? And this is actually one of the first big turns. Is that the new editor says, " No, no, no, no, no. We don't want to just bring down a cardinal that shuffled around these priests. If this is institutional, find me the evidence. Let's let's go after the institution,
+Big stories. And so, this one took them months to bring to fruition. And there's discussions happening right on screen. Are we covering the crime committed by the cardinal or by the church? And this is actually one of the first big turns. Is that the new editor says, " No, no, no, no, no. We don't want to just bring down a cardinal that shuffled around these priests. If this is institutional, find me the evidence. Let's let's go after the institution,
 
 [00:07:52] Norm:  
 The systemic problem.
@@ -458,10 +458,10 @@ right?
 Something everybody can be con on. We understand where we stand. The mortgage default swap. Most of the people affected probably still don't understand what happened today,
 
 [00:13:40] Adam:  
-and the and just figuring out what the crime is takes a level of base knowledge, which is
+And the and just figuring out what the crime is takes a level of base knowledge, which is
 
 [00:13:45] Will:  
-super intense. At least all those people eventually went to jail, right?
+Super intense. At least all those people eventually went to jail, right?
 
 [00:13:49] Norm:  
 I would say that for both those movies, the villains are actually not as clear-cut as the stories would.
@@ -596,7 +596,7 @@ But I want to go back to from the filmmaking standpoint. When you say a movie li
 Do they do like fourth wall break? And they
 
 [00:16:52] Norm:  
-totally. They'll say this thing, this conversation, this crazy thing actually happened, and you watch it. And then there's a thing that they do.
+Totally. They'll say this thing, this conversation, this crazy thing actually happened, and you watch it. And then there's a thing that they do.
 
 [00:16:59] Adam:  
 There's this point at which Steve Carell again. A world-beating performance from Steve Carell and Christian Bale, both playing very different people than they normally play. Christian Bale plays a guy who's so Asperger'sy he's barely there, and yet so compelling to watch. And Carell is completely on the other end of the spectrum, just like noisy and gets up in the middle of this meeting and yells. And there's this.
@@ -821,7 +821,7 @@ The other thing I've been watching lately is, and I actually watched all of this
 Yeah.
 
 [00:22:20] Will:  
-performances out of people, and that's Love, which is the Judd Apatow produced Netflix series that I think is brand new.
+Performances out of people, and that's Love, which is the Judd Apatow produced Netflix series that I think is brand new.
 
 [00:22:27] Adam:  
 So my 17 year old son just texted me the other day and said, " Have you seen it? It's really great. It's spectacular." So I, I'm going to give it a shot.
@@ -983,10 +983,10 @@ it's what a brilliant. [unclear: How can how how / like, how can, how, how / How
 I mean, she did do Packing for Mars,
 
 [00:25:52] Norm:  
-right, right, but after you got all these other titles, like how could you come up with another one perfectly
+Right, right, but after you got all these other titles, like how could you come up with another one perfectly
 
 [00:25:57] Adam:  
-grunt? So it's all about the military.
+Grunt? So it's all about the military.
 
 [00:26:00] Norm:  
 Yes, about the crazy science of military and war.

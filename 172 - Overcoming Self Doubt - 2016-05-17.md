@@ -50,7 +50,7 @@ Pleasantville. Pleasantville has one great failing as a script,
 Which is
 
 [00:01:17] Adam:  
-so the plot of Pleasantville is that everyone lives in a black and white world, and then Tobey Maguire starts to be able to see in color, and he starts to infect other people with the ability to see in color. Right? Yes. We understand this allegory,
+So the plot of Pleasantville is that everyone lives in a black and white world, and then Tobey Maguire starts to be able to see in color, and he starts to infect other people with the ability to see in color. Right? Yes. We understand this allegory,
 
 [00:01:31] Norm:  
 and it's a sexual awakening for a lot of the characters, Yes. or it’s just a character development.
@@ -257,7 +257,7 @@ It's important you start when your time is still cheap
 Yeah well yeah it's really important that you start then but it was so that AMA happened on a Wednesday morning and I was right in the middle of maybe one of the most difficult weeks of building I have ever had
 
 [00:05:43] Norm:  
-right we were there on Monday you were
+Right we were there on Monday you were
 
 [00:05:45] Adam:  
 you were there on Monday shooting it

@@ -209,7 +209,7 @@ Good science fiction.
 The social dynamics and interpersonal dynamics are really quite compelling, and don't some of them don't have anything to do with science fiction itself. It's just it's a very well it's a very rounded world
 
 [00:04:29] Norm:  
-and relatable in today's political climate.
+And relatable in today's political climate.
 
 [00:04:32] Adam:  
 Relatable in today's political climate, and a glimpse of the political climate from China, which is so different than ours. They've gone through completely. You know how it's like every now and then you're talking to a European and they bring up World War II, and eventually the conversation has to come around to the fact that Americans have no idea what it was like to have a war on our soil. We haven't had a city over there destroyed or a church over there
@@ -221,7 +221,7 @@ or been on rations for 15 years
 or been on exactly. So there's China. Like again, completely different experience of the last couple of millennia than we did,
 
 [00:05:08] Will:  
-and even more recently, they went through an entire like they know what the current right war on science like they saw the much amplified and much much worse version of that in the I guess '50s and '60s
+And even more recently, they went through an entire like they know what the current right war on science like they saw the much amplified and much much worse version of that in the I guess '50s and '60s
 
 [00:05:22] Adam:  
 During the cultural
@@ -785,7 +785,7 @@ Empathy is better than not having empathy.
 Totally
 
 [00:20:44] Will:  
-have empathy for the other people, even if they're saying something that is on the face, in unimaginably dumb.
+Have empathy for the other people, even if they're saying something that is on the face, in unimaginably dumb.
 
 [00:20:51] Adam:  
 As Bugs Bunny said about the witch, she might not be pretty now, but she was someone's baby once. So you can remember that about Chancellor Trump.

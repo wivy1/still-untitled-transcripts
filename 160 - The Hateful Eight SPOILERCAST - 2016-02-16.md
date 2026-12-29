@@ -26,7 +26,7 @@ yes, sir.
 That's a nice laser sword,
 
 [00:00:14] Adam:  
-isn't it? Lovely. I’m really pleased with it. I particularly like the fact that it gets thin here.
+Isn't it? Lovely. I’m really pleased with it. I particularly like the fact that it gets thin here.
 
 [00:00:20] Will:  
 They totally Luke Return of the Jedi lightsabered it.
@@ -80,7 +80,7 @@ Two, my children destroyed my television with one.
 Oh, I remember. Yeah, [unclear: it’s on / I tell / it’s all] that story. Yep, and also the actual lightsaber itself was massive because you had to put the C or D batteries. It was much fatter, and technology in 10 years has improved to. I mean, we have
 
 [00:01:50] Will:  
-thanks lithium polymer.
+Thanks lithium polymer.
 
 [00:01:51] Adam:  
 Yes, it's exactly. It's using those big fatty batteries.
@@ -380,7 +380,7 @@ Right. Yeah, that's my new go to.
 And for just personally for me, they're like five blocks from my house,
 
 [00:06:57] Will:  
-and the tickets were cheap too.
+And the tickets were cheap too.
 
 [00:06:57] Adam:  
 Yeah,
@@ -668,7 +668,7 @@ Because you're like, oh, she's she's this woman. She's been captured. She probab
 Yeah,
 
 [00:11:53] Will:  
-and then Kurt Russell just backhands the shit out of her, and about half the audience laughed, and the other half the audience gasped, and it was like almost cartoonish violence that then had a really very real and visceral depiction. It wasn't your Jackie Brown cartoon violence.
+And then Kurt Russell just backhands the shit out of her, and about half the audience laughed, and the other half the audience gasped, and it was like almost cartoonish violence that then had a really very real and visceral depiction. It wasn't your Jackie Brown cartoon violence.
 
 [00:12:28] Adam:  
 No, no,
@@ -854,13 +854,13 @@ It's an interesting,
 Yeah. As much as they get along, Kurt Russell and Sam Jackson do their relationship. It's also clear the context of that
 
 [00:18:44] Adam:  
-right?
+Right?
 
 [00:18:54] Norm:  
 Post Civil War, and
 
 [00:18:56] Will:  
-and they have the closest to a friendly relationship with anybody in the movie.
+And they have the closest to a friendly relationship with anybody in the movie.
 
 [00:18:59] Adam:  
 And then let's talk about the tragedy that happened on set, the destruction of the. So there is a scene in the film where Kurt Russell destroys a guitar, and they had a bunch of copy guitars because they'd been lent this priceless Martin.
@@ -902,7 +902,7 @@ Right?
 She has an. Like she has the option to give the delivery. She could have broken character,
 
 [00:20:06] Adam:  
-and I haven't watched it again, so I don't know whether she just screams and they cut from that to the next shot.
+And I haven't watched it again, so I don't know whether she just screams and they cut from that to the next shot.
 
 [00:20:11] Will:  
 It's a it was a. So as I recall, I didn't know this beforehand, but as I recall, he smashes it against the pole to directly to her right, yells at her to stop playing it, and then the cut.

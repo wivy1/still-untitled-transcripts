@@ -131,7 +131,7 @@ Well, I guess I would say that you know I'm not a native to the digital world. T
 Boondoggle.
 
 [00:08:51] Tom:  
-yeah a tautological cycle, right? It didn't really flying toilet.
+Yeah a tautological cycle, right? It didn't really flying toilet.
 
 [00:08:58] Simone:  
 Would you go to space if you had the opportunity to?
@@ -293,7 +293,7 @@ Even at minimum wage, which we don't pay.
 You don't want to lose a week's worth of work ever,
 
 [00:14:31] Tom:  
-right? So we have these ways of testing and vetting. Now we don't take people's Adderall away. However, I was given a jar of of Adderall, pharmaceutical adolescent adolescent grade pharmaceutical amphetamines by an by an employee, an intern who's who said that she didn't need it anymore because she found her ability to focus on her life through the work.
+Right? So we have these ways of testing and vetting. Now we don't take people's Adderall away. However, I was given a jar of of Adderall, pharmaceutical adolescent adolescent grade pharmaceutical amphetamines by an by an employee, an intern who's who said that she didn't need it anymore because she found her ability to focus on her life through the work.
 
 [00:14:57] Will:  
 Oh, that's awesome!
@@ -311,7 +311,7 @@ It does. It does work. I just don't need it.
 Are you going to be on Adderall on the date of your exhibition or exhibit? Well,
 
 [00:15:19] Tom:  
-there is a marathon demo that's very long. It's, I think, in New York, it was 11 hours. We're trying to figure out a way to make it five, and in the middle of that, there is this thing called the indoctrination ritual, where we all gather around and we mix Adderall with Kool Aid, and we recite the Mentat prayer.
+There is a marathon demo that's very long. It's, I think, in New York, it was 11 hours. We're trying to figure out a way to make it five, and in the middle of that, there is this thing called the indoctrination ritual, where we all gather around and we mix Adderall with Kool Aid, and we recite the Mentat prayer.
 
 [00:15:41] Simone:  
 You have people drink the Kool Aid.
@@ -371,7 +371,7 @@ Vectran also
 Vectran's such a good name. That watching like my three year old kid will take a cardboard box and play with it, and the difference is that she's three, and that you spend what a year or two or longer in some cases building these incredibly elaborate displays, and making that fantasy even more and more real within the context of what is
 
 [00:20:44] Tom:  
-you like? Well, you said cargo cult, and the word I use, I like sympathetic magic, another anthropological term. Sympathetic magic is a voodoo doll that you push pins into, or you build a model of your enemy's fort and burn it down as a way of visualizing the demise of your foe. In the same way, you could there’s this thing called a, an ex voto, which is you build a model of your arm. Maybe you broke your arm, build a model of it. You bring it to your religious practitioner. He helps you pray to it, and what he's helping you do is visualize creatively the success of your healing. Like if you hurt yourself and you believe you'll never get better, you'll stay sick for a while. If you believe you're getting better, you'll get better. You can control that. You can control. The only thing we can control is our thoughts, and through our thoughts, we can affect things up to 20%. Which is in business, they say that's the leverage you need to like build or destroy anything. And similarly, I built my space program because I couldn't afford my own. And at the beginning, I did want to fly, but as I was learning about it was such a difficult thing that I realized that to organize everything, I really couldn't fly. I had to be organizing it. But similarly, this came. This has been my whole life. I've I grew up in this affluent community, but I didn't have as much. My parents didn't have as much money as the neighbors, so we. Buy things at Goodwill and refinished furniture. My mom taught me about how to do that, and I went to a fancy prep school, and it was really gross. You had to wear like the blue jacket and the in and the gray slacks and the and a striped tie, or you could wear a suit. But all the kids wore uniforms, so I'd go to Goodwill and I would buy these like '60s mod polyester suits with narrow lapels, and I was the only non-preppy at the school, and I felt in a sense of artistic expression there before I ever made sculpture through clothes.
+You like? Well, you said cargo cult, and the word I use, I like sympathetic magic, another anthropological term. Sympathetic magic is a voodoo doll that you push pins into, or you build a model of your enemy's fort and burn it down as a way of visualizing the demise of your foe. In the same way, you could there’s this thing called a, an ex voto, which is you build a model of your arm. Maybe you broke your arm, build a model of it. You bring it to your religious practitioner. He helps you pray to it, and what he's helping you do is visualize creatively the success of your healing. Like if you hurt yourself and you believe you'll never get better, you'll stay sick for a while. If you believe you're getting better, you'll get better. You can control that. You can control. The only thing we can control is our thoughts, and through our thoughts, we can affect things up to 20%. Which is in business, they say that's the leverage you need to like build or destroy anything. And similarly, I built my space program because I couldn't afford my own. And at the beginning, I did want to fly, but as I was learning about it was such a difficult thing that I realized that to organize everything, I really couldn't fly. I had to be organizing it. But similarly, this came. This has been my whole life. I've I grew up in this affluent community, but I didn't have as much. My parents didn't have as much money as the neighbors, so we. Buy things at Goodwill and refinished furniture. My mom taught me about how to do that, and I went to a fancy prep school, and it was really gross. You had to wear like the blue jacket and the in and the gray slacks and the and a striped tie, or you could wear a suit. But all the kids wore uniforms, so I'd go to Goodwill and I would buy these like '60s mod polyester suits with narrow lapels, and I was the only non-preppy at the school, and I felt in a sense of artistic expression there before I ever made sculpture through clothes.
 
 [00:22:36] Will:  
 Did you realize it was artistic expression, or did you just do it to be different? And to
@@ -449,7 +449,7 @@ I want to.
 I can do beard shaving though my sister forced me to shave my mustache for a photo shoot because she was like
 
 [00:24:54] Will:  
-okay
+Okay
 
 [00:24:54] Simone:  
 Simone Your mustache is so annoying to Photoshop. Please shave it.
@@ -458,10 +458,10 @@ Simone Your mustache is so annoying to Photoshop. Please shave it.
 So you, did you shave?
 
 [00:25:05] Simone:  
-so I shaved my mustache. I did it. We took a photo of it. It was very. It felt kind of nice. It was like because I was doing this thing that I've seen my dad do all the time, and I'm like,
+So I shaved my mustache. I did it. We took a photo of it. It was very. It felt kind of nice. It was like because I was doing this thing that I've seen my dad do all the time, and I'm like,
 
 [00:25:17] Will:  
-it feels good.
+It feels good.
 
 [00:25:18] Simone:  
 Okay, yeah. It was like I was playing.

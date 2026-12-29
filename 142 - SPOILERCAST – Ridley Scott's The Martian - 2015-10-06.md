@@ -11,7 +11,7 @@ So, given that we'll probably run this before this podcast, I want to point out 
 Yes, yes, yes.
 
 [00:00:40] Adam:  
-that you mentioned to me, that you sent to me recently, which is we're often talking about movies on this podcast, and whenever we do, we say spoiler alert, and I then will frequently make a joke from The Simpsons about the Crying Game. I'm not going to make that joke here because a YouTube user. Allowed that that was potentially offensive and actually offensive because the joke is making it's making an assumption about the gender of transgender people being something or the other. And while I've always laughed at that joke simply because it demonstrates someone being bullheaded and stupid, I didn't realize that by making it.
+That you mentioned to me, that you sent to me recently, which is we're often talking about movies on this podcast, and whenever we do, we say spoiler alert, and I then will frequently make a joke from The Simpsons about the Crying Game. I'm not going to make that joke here because a YouTube user. Allowed that that was potentially offensive and actually offensive because the joke is making it's making an assumption about the gender of transgender people being something or the other. And while I've always laughed at that joke simply because it demonstrates someone being bullheaded and stupid, I didn't realize that by making it.
 
 [00:01:21] Will:  
 About spoilers, just to be clear not about being transgendered.
@@ -347,7 +347,7 @@ Is, you know, really really he creates a very very distinct character instantly,
 And
 
 [00:11:46] Norm:  
-it's borderline caricature. And it's a fine line.
+It's borderline caricature. And it's a fine line.
 
 [00:11:49] Adam:  
 Well, my son was like I I bet you didn't like that because there's another character from another film we had seen that I didn't like that kind of characterization that's sort of over the top. I'm a genius, but can't tie my -
@@ -410,7 +410,7 @@ How does he play this?
 Yeah, maybe less so because the characterization.
 
 [00:12:39] Will:  
-spoilers. This is spoilers now territory. If you haven't seen it, go see the movie. It's in theaters. It's worth your $15. Go.
+Spoilers. This is spoilers now territory. If you haven't seen it, go see the movie. It's in theaters. It's worth your $15. Go.
 
 [00:12:46] Norm:  
 We should really enjoy it. Let's talk about characterization.
@@ -515,7 +515,7 @@ Oh my god.
 His his yeah puncture wounds absolutely as real as anything I've ever seen.
 
 [00:16:52] Will:  
-and the shot that they did with the mirror, so you think, oh, I'm not going to have to look at it. I'm not going to have. Oh, outstanding.
+And the shot that they did with the mirror, so you think, oh, I'm not going to have to look at it. I'm not going to have. Oh, outstanding.
 
 [00:17:00] Norm:  
 And you think about you know when you have 120 minutes for a movie, you got to condense a book that could go six hours long if you're telling it that way. What you choose to linger on it's important, and so choosing to have that moment of brutal survival in the very
@@ -548,7 +548,7 @@ That was the thing to me that they captured really, really well with the film wa
 Yeah.
 
 [00:18:39] Will:  
-and you'd have hard swings from a real low point on Earth where everybody's like, " Oh man, that guy's going to totally die." To Watney, you know, the what's his reaction? What's his mindset right now? And then it cuts to him listening to disco and cursing at the commander of the mission who brought all the disco with him because
+And you'd have hard swings from a real low point on Earth where everybody's like, " Oh man, that guy's going to totally die." To Watney, you know, the what's his reaction? What's his mindset right now? And then it cuts to him listening to disco and cursing at the commander of the mission who brought all the disco with him because
 
 [00:18:57] Norm:  
 It's supposed to be over years.
@@ -1196,7 +1196,7 @@ And that's like the NASA mission. I mean, any astronaut would say the same.
 Exactly. In fact, somebody would have already been assigned at NASA to
 
 [00:38:13] Will:  
-they would have already happened
+They would have already happened
 
 [00:38:14] Adam:  
 to be a The liaison to the family for the astronaut who's up in space.
@@ -1349,7 +1349,7 @@ That's the way I thought of it.
 Which is
 
 [00:41:31] Adam:  
-actually even further than that. It was occurring to me that from a Buddhist perspective, your emotional landscape is only part of the mental landscape. It's not necessarily the most important one, and in fact, one of the things that I have learned at any given point in any of our lives, we can get have really difficult times where we feel emotionally in crisis. And when you feel emotionally in crisis, the thing that helps me from a Buddhist perspective is to realize I am not in physical danger. I'm not in a physical danger. I my brain and my emotions actually I'm responding from a place of feeling like I might be in physical danger, but I'm not.
+Actually even further than that. It was occurring to me that from a Buddhist perspective, your emotional landscape is only part of the mental landscape. It's not necessarily the most important one, and in fact, one of the things that I have learned at any given point in any of our lives, we can get have really difficult times where we feel emotionally in crisis. And when you feel emotionally in crisis, the thing that helps me from a Buddhist perspective is to realize I am not in physical danger. I'm not in a physical danger. I my brain and my emotions actually I'm responding from a place of feeling like I might be in physical danger, but I'm not.
 
 [00:42:13] Norm:  
 So an intellectual part. You just came up the sequel to Inside Out. Where headquarters meets other headquarters.

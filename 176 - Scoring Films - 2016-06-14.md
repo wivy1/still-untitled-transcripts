@@ -80,7 +80,7 @@ Every day is a fantasy camp day in some way.
 So we talked about what we talked about was the fact that tested was at the Paramount fan event for Star Trek Beyond. We saw Karl Urban, Chris Pine, Zachary Quinto, Justin Lin, J. J. Abrams talking about the film, and then from that, I went to a. It's a secret. It's a secret conclave of nerds. I met up with a secret conclave of nerds. The
 
 [00:03:04] Norm:  
-cabal of nerds.
+Cabal of nerds.
 
 [00:03:05] Will:  
 Are you allowed to talk about this?
@@ -386,7 +386,7 @@ Hey don't knock the triangle guy that's a hard job
 He has to get it right every single time
 
 [00:12:29] Will:  
-every single time
+Every single time
 
 [00:12:29] Adam:  
 the timpanist in this orchestra John Williams brother oh the Williams are all musicians apparently John Williams' dad was a major percussionist and the other kids besides John he's the black sheep being a composer.
@@ -485,7 +485,7 @@ But those usually come out after the movie.
 No, actually, most much of the
 
 [00:14:41] Will:  
-day. If you like the Force Awakens score, spoilers. By the way,
+Day. If you like the Force Awakens score, spoilers. By the way,
 
 [00:14:46] Norm:  
 Han dies. It's the name of this song.
@@ -695,7 +695,7 @@ It is all snapped together. I want to do it as a one day build because I'd love 
 Yes,
 
 [00:18:30] Adam:  
-spend an hour and a half building it, and then four or five hours painting it.
+Spend an hour and a half building it, and then four or five hours painting it.
 
 [00:18:38] Norm:  
 Yeah, the problem with some of those kits is they don't sell in the U.S. Like they have their release schedule in Japan.

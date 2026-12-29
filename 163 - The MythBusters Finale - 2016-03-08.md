@@ -149,7 +149,7 @@ Yeah, from here.
 From here, yeah, and it was. I've never had this on Twitter. Often when we're doing this, I'm sitting next to Kristen, my social person, and I'm finding tweets and responding to them. She's finding tweets and giving them to me to respond to. We were trending so much that I would go to reload just every five seconds. It was like hundreds of tweets every few seconds. It was astounding the deluge. And I mean, people were making cakes. MythBuster last episode
 
 [00:05:30] Will:  
-did it explode at the end?
+Did it explode at the end?
 
 [00:05:30] Adam:  
 I have no idea. But I really, the fans turned out to celebrate it in their way, and it was amazing. I've personally gone through, we've talked about this in the podcast before, the catharsis of ending something so long. I've personally already passed through a lot of that, so I didn't find I wasn't feeling very elegiac this weekend. You know, it was mostly just really glad to be able to tweet it to the fans and talk to my old friends and old staff members and really sort of get to feel how what the wonderful thing that we built
@@ -194,7 +194,7 @@ and then so just to recap, then we drove through a miles worth of MythBuster pro
 Wow. So the first one, which was blowing up the RV,
 
 [00:07:12] Adam:  
-yeah.
+Yeah.
 
 [00:07:12] Norm:  
 You explained why use an RV, and kind of you're also demonstrating recording an explosion at 50,000 frames per second.
@@ -584,7 +584,7 @@ That's where all the car chases
 Freeway and all that. Yep, yeah,
 
 [00:18:50] Adam:  
-and so we've filmed there hundreds of times over the years on MythBusters, and that was the last shoot. It was beautiful.
+And so we've filmed there hundreds of times over the years on MythBusters, and that was the last shoot. It was beautiful.
 
 [00:18:58] Will:  
 I didn't know that was the last one.
@@ -599,10 +599,10 @@ Right? Because it's not like they were just in ready in M5 to dig out.
 No, no, no, no. In fact, most of the time they were making a lot of that stuff from scratch in
 
 [00:19:13] Norm:  
-wow
+Wow
 
 [00:19:13] Adam:  
-bulk, and so it was. We hired extra people. Old friends of mine from ILM came down and worked for us, and it was just weeks and weeks of poor Tory Fink, our main shop guy, and his team just assembling this stuff and putting it together, painting, cutting out mannequins, duct tape boats, asking for solutions. So I was on tour during some of that. Was I on tour? I can't remember where I was. I was on. I was somewhere where I was like literally dipping in constantly to put out fires and give them simple solutions for putting stuff together. But it was the most monumental effort on behalf of the crew.
+Bulk, and so it was. We hired extra people. Old friends of mine from ILM came down and worked for us, and it was just weeks and weeks of poor Tory Fink, our main shop guy, and his team just assembling this stuff and putting it together, painting, cutting out mannequins, duct tape boats, asking for solutions. So I was on tour during some of that. Was I on tour? I can't remember where I was. I was on. I was somewhere where I was like literally dipping in constantly to put out fires and give them simple solutions for putting stuff together. But it was the most monumental effort on behalf of the crew.
 
 [00:20:01] Norm:  
 Because for some, you have a whole series of things, 200 objects or so.
@@ -791,7 +791,7 @@ And off on the sides as well.
 Yeah, everything,
 
 [00:24:21] Norm:  
-no trace.
+No trace.
 
 [00:24:22] Will:  
 Same thing for the explosions.
@@ -1112,7 +1112,7 @@ Lovely.
 It sounded like a lot of fun, and the bit was really funny. It was
 
 [00:35:15] Adam:  
-great. Stephen is such a fan and such a deep fan. He's watched the show for years with his family, and super complimentary about the achievement. He he's they just finished their 100th episode of the Late Show, so I mean, he had the he had to deal with, and we didn't even get to talking about this, but he had the thing to deal with the ending the Colbert Report, and no time to kind of acclimatize because we're already into the Late Show. That would be very intense.
+Great. Stephen is such a fan and such a deep fan. He's watched the show for years with his family, and super complimentary about the achievement. He he's they just finished their 100th episode of the Late Show, so I mean, he had the he had to deal with, and we didn't even get to talking about this, but he had the thing to deal with the ending the Colbert Report, and no time to kind of acclimatize because we're already into the Late Show. That would be very intense.
 
 [00:35:43] Will:  
 Well, and on top of that, like he had the whole, is this the performance or is this not the performance? And all that stuff to like your
@@ -1130,7 +1130,7 @@ It's again, it couldn't happen to a nicer team. I you know I'll go on and do tha
 Awesome,
 
 [00:36:00] Norm:  
-awesome. Until then you can find more of Adam on Tested.
+Awesome. Until then you can find more of Adam on Tested.
 
 [00:36:02] Will:  
 Yeah, Have you ever considered shooting things in Adam?
@@ -1151,7 +1151,7 @@ Butt on the cheek,
 30 degrees to the right, guys. And on that, I think we should probably wrap this up. No, no, no, no, no. This is for kids. This is show for kids. Norm,
 
 [00:36:31] Norm:  
-congratulations, Adam.
+Congratulations, Adam.
 
 [00:36:31] Adam:  
 Thank you

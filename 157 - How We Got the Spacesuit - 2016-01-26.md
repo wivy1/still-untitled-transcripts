@@ -248,7 +248,7 @@ Don't tip badly, and also tip your pizza guy 20% for Christ's sake. But really, 
 Yeah, the guy he knows where you live
 
 [00:08:23] Adam:  
-first. Frequently, they are delivering, they're delivering something and it's $19.26, and this is more common than not. Someone says, " Keep the change, kid." What?
+First. Frequently, they are delivering, they're delivering something and it's $19.26, and this is more common than not. Someone says, " Keep the change, kid." What?
 
 [00:08:23] Norm:  
 That's like a movie thing. That's just a movie thing.
@@ -599,7 +599,7 @@ A big meerschaum, for instance.
 Exactly, something
 
 [00:22:22] Norm:  
-it's incredible because those companies, the people who run those companies, they spend their entire lives shopping basically for things that they feel like, based on their experience, could work for these directors or for these studios for these films.
+It's incredible because those companies, the people who run those companies, they spend their entire lives shopping basically for things that they feel like, based on their experience, could work for these directors or for these studios for these films.
 
 [00:22:34] Adam:  
 When you're an actor and you're playing someone who's married, someone comes over to you with a box of like 40 wedding rings in it and says, " Which one feels like your character would wear it?"

@@ -101,10 +101,10 @@ Hey,
 A movie came out on the
 
 [00:02:27] Will:  
-weekend. You had
+Weekend. You had
 
 [00:02:28] Adam:  
-before we get before we stampede towards Captain America: Civil War.
+Before we get before we stampede towards Captain America: Civil War.
 
 [00:02:33] Will:  
 So many people saw that at my theater that the escalators were broken by Sunday night when I went to the movie theater.
@@ -131,7 +131,7 @@ I think so.
 Oh my! I mean,
 
 [00:02:51] Will:  
-sorry, Robert Redford.
+Sorry, Robert Redford.
 
 [00:02:52] Adam:  
 On Friday afternoon, wait, no, yeah, on Friday afternoon, I bought four tickets for Sunday's show.
@@ -191,7 +191,7 @@ And it's a totally different show too. The it's a it it's. However, I guess the 
 Well, everybody thinks they're good,
 
 [00:04:27] Adam:  
-right? No, and it's that's the most devastating line in the talented Mr. Ripley. No one thinks they're a bad person, and this is the case. And so you're watching like the second season deals deeply with the totally messed up relationship between Saul and his brother Chuck, played by Michael McKean, and it's super complicated, super complex, and amazing. I also watched the series finale of Girls.
+Right? No, and it's that's the most devastating line in the talented Mr. Ripley. No one thinks they're a bad person, and this is the case. And so you're watching like the second season deals deeply with the totally messed up relationship between Saul and his brother Chuck, played by Michael McKean, and it's super complicated, super complex, and amazing. I also watched the series finale of Girls.
 
 [00:04:54] Norm:  
 Oh yeah, you.
@@ -221,7 +221,7 @@ I don't know.
 I don't know. The only source I have for this is my wife, and she's almost always right. So I'm just going to go with that.
 
 [00:05:04] Will:  
-good policy. Yeah.
+Good policy. Yeah.
 
 [00:05:05] Adam:  
 Yeah. So, Girls had a return to form this season. I love. I think the first season of Girls is a masterpiece.
@@ -473,7 +473,7 @@ That was the show. This is the show. He's not likable.
 Well, for a few hundred years at least,
 
 [00:11:48] Adam:  
-he was right until Chancellor Trump.
+He was right until Chancellor Trump.
 
 [00:11:52] Will:  
 Well, no, I was going to say until Tricky Dick.
@@ -482,10 +482,10 @@ Well, no, I was going to say until Tricky Dick.
 Oh God, actually, yeah, he is to the left. I he's to the left of our centrist Democratic Party now. I'd vote for Nixon.
 
 [00:12:03] Will:  
-oh Dick,
+Oh Dick,
 
 [00:12:03] Adam:  
-yeah,
+Yeah,
 
 [00:12:04] Will:  
 Nick Dick Nixon. Yeah, all of a sudden,
@@ -494,13 +494,13 @@ Nick Dick Nixon. Yeah, all of a sudden,
 Nixon, He started the EPA.
 
 [00:12:05] Norm:  
-just based on the policies.
+Just based on the policies.
 
 [00:12:07] Will:  
 Yeah,
 
 [00:12:08] Adam:  
-he tried to get single payer passed.
+He tried to get single payer passed.
 
 [00:12:10] Will:  
 I mean, yes, I think everyone at this table would probably vote for Nixon in the current political.
@@ -590,7 +590,7 @@ It's Laura Linney. Am I right?
 Laura Linney, who's wonderful, and
 
 [00:14:00] Adam:  
-then everyone else plays all the founding fathers.
+Then everyone else plays all the founding fathers.
 
 [00:14:02] Norm:  
 Uh, yes, yeah, yeah, yeah. I'm only episode two in the Continental Congress.
@@ -620,7 +620,7 @@ Revolution and finishes with the Constitution. Right.
 You got to see something good about him before you get to his presidency, because
 
 [00:14:24] Will:  
-yeah. Well, we're figuring it out. Yeah, this good presidents and bad presidents, Adam.
+Yeah. Well, we're figuring it out. Yeah, this good presidents and bad presidents, Adam.
 
 [00:14:30] Adam:  
 You know the thing I'm curious about how the show will treat is Hamilton's sort of ghost running of Adams's entire cabinet.
@@ -695,7 +695,7 @@ Yeah, it was just one of those like, don't just go and do your prepared material
 What plays for the daughters of the American Revolution isn't gonna won't hunt here? Speaking of revolution,
 
 [00:16:18] Adam:  
-oh, nice another segue.
+Oh, nice another segue.
 
 [00:16:20] Will:  
 Another bad segue by Will Smith.
@@ -758,7 +758,7 @@ You see what I'm saying? You're actually thinking that there's going to be a sep
 for the image
 
 [00:17:21] Adam:  
-and splash of Iron Man and agree with his politics, and I don't think that there's.
+And splash of Iron Man and agree with his politics, and I don't think that there's.
 
 [00:17:26] Will:  
 I think either you feel Iron Man deep in your heart. Yeah, exactly.
@@ -845,7 +845,7 @@ I still haven't seen Batman v Superman.
 I should go see that,
 
 [00:19:25] Norm:  
-but it's interesting because
+But it's interesting because
 
 [00:19:27] Will:  
 Same movie.
@@ -956,7 +956,7 @@ is the world ready for Hot Aunt May.
 I am
 
 [00:22:13] Will:  
-totally. That's the thing I had the most problem with of all. I am.
+Totally. That's the thing I had the most problem with of all. I am.
 
 [00:22:16] Norm:  
 I'm sorry that sounded sexist.
@@ -971,7 +971,7 @@ Mentally unprepared.
 Aunt May is played by Marisa Tomei. Who I fear will never love me as much as I love her,
 
 [00:22:26] Norm:  
-but Tony Stark says as much in the movie.
+But Tony Stark says as much in the movie.
 
 [00:22:29] Adam:  
 Yeah, like
@@ -1079,7 +1079,7 @@ Oh yeah, it's great.
 I did still keep hearing Tony Zhou’s Every Frame a Painting about Jackie Chan's fight scene choreography because the Russo brothers also cut on the punches. Like American directors,
 
 [00:25:23] Norm:  
-and they crank up their shutter, so everything was a little bit faster. That scene in the airport. I mean, I would only say and it’s a masterpiece of choreography and fight writing because you're talking about eight characters that you have to juggle back and forth, give them individual moments.
+And they crank up their shutter, so everything was a little bit faster. That scene in the airport. I mean, I would only say and it’s a masterpiece of choreography and fight writing because you're talking about eight characters that you have to juggle back and forth, give them individual moments.
 
 [00:25:39] Will:  
 More than eight, it's 12,
@@ -1199,13 +1199,13 @@ The so that motorcycle, the thing that you called out, like that was one of thos
 Yeah,
 
 [00:28:54] Will:  
-like that could have been John McClane jumping the motorcycle into the F-35 at the end of Die Hard four. Yeah, Die Hard four.
+Like that could have been John McClane jumping the motorcycle into the F-35 at the end of Die Hard four. Yeah, Die Hard four.
 
 [00:29:03] Adam:  
 There's a Die Hard four. Yeah,
 
 [00:29:05] Will:  
-just don't watch it.
+Just don't watch it.
 
 [00:29:06] Norm:  
 I mean, it was equivalent to you know Dark Knight when Batman does Joker gets the motorcycle around the big trailer and then flips the Joker up and then he does that. spin with the Batpod. It's like just like nice little
@@ -1232,7 +1232,7 @@ Pulled up on the horse
 Or runs up the back of the elephant thing and
 
 [00:29:34] Adam:  
-yeah, exactly,
+Yeah, exactly,
 
 [00:29:35] Will:  
 A bunch of arrows and then people die.
@@ -1292,7 +1292,7 @@ Michael Douglas. And they've done the digital aging with Hayley Atwell in the Wi
 They so
 
 [00:30:59] Adam:  
-yeah, the Benjamin Button’s treatment.
+Yeah, the Benjamin Button’s treatment.
 
 [00:31:01] Will:  
 So that whole like the thing that was interesting to me about this movie structurally is that it simultaneously closed up a lot of the loose threads from
@@ -1361,7 +1361,7 @@ I mean,
 Hard to say that they would do it any differently,
 
 [00:32:42] Norm:  
-right? Because they hadn't introduced him before. If there was a whole Spider-Man before, yeah, and they brought him back.
+Right? Because they hadn't introduced him before. If there was a whole Spider-Man before, yeah, and they brought him back.
 
 [00:32:47] Will:  
 If only we knew how he got his powers and what his relationship with his aunt May was like.
@@ -1472,13 +1472,13 @@ Oh my god,
 She did it like three times in this movie,
 
 [00:35:10] Norm:  
-like in that first scene where they're chasing Crossbones and his crew, like and that market fight scene.
+Like in that first scene where they're chasing Crossbones and his crew, like and that market fight scene.
 
 [00:35:18] Adam:  
 Yes,
 
 [00:35:18] Norm:  
-like the way they shoot that stuff is. crazy.
+Like the way they shoot that stuff is. crazy.
 
 [00:35:20] Will:  
 She's just wearing normal street clothes too. That's so like this is the knock I have against the movie. It's the end of this movie. I walk through it normally. I guess partly because the previously we're used to the normal structure where you have like the fight that they win, the fight that they lose, the fight that has the ambiguous ending, and then the big finish.

@@ -179,7 +179,7 @@ My dogs. Did we talk about my dogs on July Fourth? Huxley, Maggie doesn't really
 Yeah,
 
 [00:04:15] Adam:  
-it's a noisy location. People across the courtyard from me were like sitting on the roof, firing Roman candles.
+It's a noisy location. People across the courtyard from me were like sitting on the roof, firing Roman candles.
 
 [00:04:30] Norm:  
 Yep.
@@ -314,7 +314,7 @@ My acquaintance. Oh, he's one. I love him. I'm a huge fan of his.
 From This American Life
 
 [00:06:34] Adam:  
-and Psychopath Test and
+And Psychopath Test and
 
 [00:06:34] Rebecca:  
 Yes,
@@ -344,7 +344,7 @@ He was Amy Schumer had him on to talk about the psychopath test, and it is fanta
 Yeah,
 
 [00:07:26] Adam:  
-and it's worth seeing.
+And it's worth seeing.
 
 [00:07:28] Rebecca:  
 Okay, I will check that out.
@@ -440,7 +440,7 @@ Yes.
 So the answer is, if someone self identifies, even jokingly to you, as a narcissist,
 
 [00:09:31] Norm:  
-they're
+They're
 
 [00:09:31] Rebecca:  
 a narcissist, probably.
@@ -545,7 +545,7 @@ You could have been impaled.
 I could have. And I was -
 
 [00:13:34] Rebecca:  
-what a way to go though, On your tombstone. impaled on his own Strandbeest.
+What a way to go though, On your tombstone. impaled on his own Strandbeest.
 
 [00:13:39] Adam:  
 Even my mom would be proud, I think. Yeah, and it worked. I was able to actually pedal my base while riding on top of it, which was totally a thrilling way to go.
@@ -722,7 +722,7 @@ Okay. Well, that's the difference between a serious pool player
 It is.
 
 [00:18:20] Rebecca:  
-and a pool player who only gets good after one beer.
+And a pool player who only gets good after one beer.
 
 [00:18:26] Adam:  
 My mom says she speaks fluent French after two glasses of wine.
@@ -1244,7 +1244,7 @@ Lots of sleep.
 Yeah,
 
 [00:31:25] Adam:  
-lots of sleep. That's when I get sick. Is when I don't get enough sleep.
+Lots of sleep. That's when I get sick. Is when I don't get enough sleep.
 
 [00:31:27] Rebecca:  
 Well, I did wake up at like 7 a.m. for this, so thanks, thanks, really helping out there, Adam. Couldn't do this at a normal human hour.
@@ -1331,10 +1331,10 @@ And they should get some sort of scholarship or something. Like get these guys o
 Scholarship to the School of Hard Knocks. Clearly,
 
 [00:33:03] Rebecca:  
-something like they should not be in prison. They should be like there's some sort of rehabilitation program that can make good use of this device.
+Something like they should not be in prison. They should be like there's some sort of rehabilitation program that can make good use of this device.
 
 [00:33:11] Adam:  
-well, really clever. I know the NSA has turned a bunch of you know gray hat hackers into assets.
+Well, really clever. I know the NSA has turned a bunch of you know gray hat hackers into assets.
 
 [00:33:18] Rebecca:  
 There you go. Something, anything.

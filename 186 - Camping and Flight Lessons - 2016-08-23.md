@@ -422,7 +422,7 @@ Apparently they have them for Mini Coopers, which is what I have.
 No way.
 
 [00:07:06] Rebecca:  
-and I'm a little afraid that it's just going to collapse the entire roof. But if this is true. I'm going to get one because that is amazing.
+And I'm a little afraid that it's just going to collapse the entire roof. But if this is true. I'm going to get one because that is amazing.
 
 [00:07:13] Adam:  
 It is totally an amazing way to camp. Yeah, I love camping off the ground. It has its own mattress because the whole tent folds in half. So what happens is to describe this, the tent takes up a huge amount of the roof rack, but it actually folds out to be double that amount of square area. And as it folds out, a ladder deploys and holds up that other second half that cantilevers off the car.
@@ -578,7 +578,7 @@ People who key cars really upset me. Yeah.
 I-
 
 [00:11:17] Adam:  
-see it in the mission all the time.
+See it in the mission all the time.
 
 [00:11:19] Rebecca:  
 When I was a teenager, I wrecked my parents' car. I didn't wreck it. I well, I did later, but my first
@@ -599,7 +599,7 @@ and I back up into our porch and collapse the whole porch down on the van, and s
 Beer, apology beer.
 
 [00:12:43] Rebecca:  
-and and yeah, I just sit on the collapsed porch holding the beer, and my dad pulls up after work, gets out of the car, and like reaches in the box, the box, opens a Moosehead, and goes, " I was going to redo the porch anyway." Best parents ever.
+And and yeah, I just sit on the collapsed porch holding the beer, and my dad pulls up after work, gets out of the car, and like reaches in the box, the box, opens a Moosehead, and goes, " I was going to redo the porch anyway." Best parents ever.
 
 [00:13:00] Adam:  
 That's awesome.
@@ -728,7 +728,7 @@ That is so cool.
 For like an hour. Yeah, and then yeah, he landed it, but. It was like the flight Microsoft Flight Simulator '94 or whatever. Like,
 
 [00:19:24] Norm:  
-and it wasn't until last year that you realized it was all simulation.
+And it wasn't until last year that you realized it was all simulation.
 
 [00:19:27] Rebecca:  
 Oh, right, and I've been dead the entire time. Right, but yeah, it was. And because a lot of that, though, it translated. I think because it's so gentle when you when you're moving in a Cessna it's not like you fly to the side or you know you shouldn't be.

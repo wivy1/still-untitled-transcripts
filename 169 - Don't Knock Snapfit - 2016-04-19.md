@@ -146,7 +146,7 @@ Yeah.
 Like if you think about hobby kits in the past, a lot of them snap together. You need glue, and yet need to finish it. These have a engineering in them where it's not just the shell, but you build up to the shell. So if you're building a robot, you build up the frame. There's articulation. There's
 
 [00:02:52] Unknown speaker (Adam or Will):  
-so there's internals
+So there's internals
 
 [00:02:52] Norm:  
 internals that you never see when you finish it underneath the armor plating.
@@ -227,7 +227,7 @@ So did you get any? That's where you
 Got. Yeah, I did get some there, and also use that as an opportunity to kind of inventory and
 
 [00:04:37] Adam:  
-see what's out there. So then you can help me pick out a good one.
+See what's out there. So then you can help me pick out a good one.
 
 [00:04:40] Norm:  
 That's right, and I want to get recommendations. I'm now subscribed to the Reddit r Gunpla subreddit.
@@ -275,7 +275,7 @@ Those are pretty cool.
 Those are plastic with diecast metal in there. That was really
 
 [00:05:20] Will:  
-all I know. Is I had a couple of aunts and uncles that were like young enough. My dad was the oldest one, and I was the first kid in the generation. So like, I have an aunt who's 13 years older than me.
+All I know. Is I had a couple of aunts and uncles that were like young enough. My dad was the oldest one, and I was the first kid in the generation. So like, I have an aunt who's 13 years older than me.
 
 [00:05:30] Adam:  
 Oh, nice!
@@ -407,7 +407,7 @@ Exactly. Um,
 but we were talking about Gunpla. I totally just distracted.
 
 [00:07:37] Norm:  
-we're going to find some model kits and maybe bring them into the cave. And I think it's more to find one that you like aesthetically.
+We're going to find some model kits and maybe bring them into the cave. And I think it's more to find one that you like aesthetically.
 
 [00:07:44] Adam:  
 Yeah, yeah, yeah, absolutely.
@@ -434,13 +434,13 @@ Yeah, and for babies.
 Yeah,
 
 [00:08:02] Will:  
-yeah,
+Yeah,
 
 [00:08:02] Norm:  
-and for baby for
+And for baby for
 
 [00:08:03] Adam:  
-babies. Here you go, baby.
+Babies. Here you go, baby.
 
 [00:08:05] Will:  
 Well, no.
@@ -614,7 +614,7 @@ From Capcom and like all that stuff. The amazing thing about it is that it puts 
 Wow,
 
 [00:11:09] Will:  
-like I was a little bummed because they weren't all articulated; they aren't all like actually animated and stuff. But even the ones that aren't, it's like you never get to look at that stuff up close anymore. Because when I was a kid, you used to be able to get in the command modules at science museums, and I think they don't even let you in those anymore.
+Like I was a little bummed because they weren't all articulated; they aren't all like actually animated and stuff. But even the ones that aren't, it's like you never get to look at that stuff up close anymore. Because when I was a kid, you used to be able to get in the command modules at science museums, and I think they don't even let you in those anymore.
 
 [00:11:25] Adam:  
 Yeah, probably for the best. climbing into the gunners, the circular polycarbonate gunners turret on a bomber,
@@ -944,7 +944,7 @@ What is what's it? What is on Twitter today?
 Hey, my wife texted me 18 times. I wonder if it's anything important,
 
 [00:19:21] Norm:  
-right? Like the idea that Tesla tells you that even with this feature on, you should pay your full attention to the road as if you are still the driver.
+Right? Like the idea that Tesla tells you that even with this feature on, you should pay your full attention to the road as if you are still the driver.
 
 [00:19:29] Will:  
 It's just the lawyers talking.
@@ -968,10 +968,10 @@ I'd be afraid to drive Lloyd's Tesla.
 No, that was great. It was awesome, and he had me like back up. He had me like back off the cars ahead, and then goose the throttle. And holy hell,
 
 [00:19:59] Norm:  
-that's the that's
+That's the that's
 
 [00:20:00] Adam:  
-amazing! But we're totally burying the lead. I was at SpaceX last week. I got to see some of the rocket factory, which is incredible. And I was there on Thursday.
+Amazing! But we're totally burying the lead. I was at SpaceX last week. I got to see some of the rocket factory, which is incredible. And I was there on Thursday.
 
 [00:20:09] Will:  
 They ship those rockets from the west coast to the east coast to launch.
@@ -1043,10 +1043,10 @@ Okay,
 And even in a video game, it's incredibly difficult. The fact that they come in basically uncontrolled, not uncontrolled, but just enough thrust to keep it in the right orientation,
 
 [00:21:23] Adam:  
-yeah,
+Yeah,
 
 [00:21:23] Will:  
-and then at the last minute goose it when it's the least fuel in the system, and it's incredible.
+And then at the last minute goose it when it's the least fuel in the system, and it's incredible.
 
 [00:21:28] Adam:  
 It's an amazing, amazing achievement, and it is it's the it's one of the high watermarks for the commercial space industry.
@@ -1106,7 +1106,7 @@ Yeah.
 It was amazing. So I think that's a great
 
 [00:23:08] Will:  
-mad props
+Mad props
 
 [00:23:08] Adam:  
 to end. Mad props to SpaceX for their successful landing
@@ -1151,7 +1151,7 @@ I'll take you out there. I have an invite.
 Okay,
 
 [00:23:42] Adam:  
-we can go see just how close to your childhood  fantasy.
+We can go see just how close to your childhood  fantasy.
 
 [00:23:45] Will:  
 I will totally go and shoot some giant cannons with you at the robots.

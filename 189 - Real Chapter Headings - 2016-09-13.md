@@ -41,7 +41,7 @@ Right.
 that episode actually aired.
 
 [00:01:12] Will:  
-well, no, we recorded. We were actually we recorded a couple days before your wedding, didn't we?
+Well, no, we recorded. We were actually we recorded a couple days before your wedding, didn't we?
 
 [00:01:16] Norm:  
 Yeah,
@@ -77,7 +77,7 @@ It worked out. It was absolutely lovely, Norm. You guys did an amazing job, and 
 There and let me just say, just just for the public's edification, like you know Norm as somebody who has a clear idea about what he wants and how he wants to do something. Your wedding exemplified that in every way. You and Danica had your touch on every little aspect, and it wasn't like. It felt completely homegrown. It's like you know when you go to someone's your good friend's house and they've done a centerpiece on the table for the dinner party that's really lovely. The wedding was like that for 150 people
 
 [00:02:18] Will:  
-and
+And
 
 [00:02:18] Norm:  
 208
@@ -92,7 +92,7 @@ Oh wow, really?
 Yeah,
 
 [00:02:20] Will:  
-and like every every single person that I talked to, I didn't get to talk to a lot of people because I was chasing my daughter a lot. But every single person I talked to that was there was interesting, and I had a bunch of lovely conversations with people, which is really like that's what that's the best you can hope for.
+And like every every single person that I talked to, I didn't get to talk to a lot of people because I was chasing my daughter a lot. But every single person I talked to that was there was interesting, and I had a bunch of lovely conversations with people, which is really like that's what that's the best you can hope for.
 
 [00:02:38] Adam:  
 Oh my goodness, I had one of the most stimulating dinner conversations with Rick Prelinger.
@@ -161,7 +161,7 @@ Oh, that's awesome!
 We sat most of the single band members with our single female friends at at a table, and my great friend Evany and Marco now have a beautiful son. And
 
 [00:03:42] Will:  
-that's on you.
+That's on you.
 
 [00:03:42] Adam:  
 And
@@ -170,7 +170,7 @@ And
 If he turns out to be evil.
 
 [00:03:44] Adam:  
-every year on our anniversary, she texts me and says happy anniversary because this is the anniversary of me meeting my husband.
+Every year on our anniversary, she texts me and says happy anniversary because this is the anniversary of me meeting my husband.
 
 [00:03:50] Will:  
 Wow! Did you? We were at the new parents' table, I think.
@@ -329,7 +329,7 @@ It's remarkable. It's remarkable how much that film holds up. The opening pre-cr
 I'm excited to rewatch it. Gene is in, too.
 
 [00:07:29] Norm:  
-the places you stopped at. How much preparation? And I assume was just you and the kids.
+The places you stopped at. How much preparation? And I assume was just you and the kids.
 
 [00:07:33] Adam:  
 It was me and thing one and thing two, just the three of us in a rental car. We rented a car so that I could drop it off. It's a long way.
@@ -815,7 +815,7 @@ They're beautiful,
 absolutely gorgeous. [unclear: Want one]? It was really really fun. Then
 
 [00:17:36] Will:  
-did you go see Thomas Edison's last breath while you were in Detroit?
+Did you go see Thomas Edison's last breath while you were in Detroit?
 
 [00:17:38] Adam:  
 I did not.
@@ -935,7 +935,7 @@ Right right
 That you have a whole beginning middle end and it's you can't get that any other any type of other trip
 
 [00:21:42] Adam:  
-well I kept on one of the main pictures I kept taking was I would hand my camera and have one of the boys hold the camera right up to the dashboard and just look at the road and that view is so similar and yet changes so radically in so many ways and we went through wildfires so we saw terrifying skies and we talked about you know my sons started to ask questions about like why do the clouds have flat bottoms and we talked about thermal layers and how air is liquid and it's like you actually start to understand that when you have enough time to contemplate and look at that
+Well I kept on one of the main pictures I kept taking was I would hand my camera and have one of the boys hold the camera right up to the dashboard and just look at the road and that view is so similar and yet changes so radically in so many ways and we went through wildfires so we saw terrifying skies and we talked about you know my sons started to ask questions about like why do the clouds have flat bottoms and we talked about thermal layers and how air is liquid and it's like you actually start to understand that when you have enough time to contemplate and look at that
 
 [00:22:15] Will:  
 Well and the thing is when you're driving First off, the windshield of the car kind of frames the world for you when you're on that kind of a long road trip, and it becomes a static part of your environment, and then everything else is framed around it. So when you're driving through the Rockies or the Eastern Sierras, and you're in a giant valley, and there's you know 3,000-4,000 foot mountains on either side of you, the world feels a little bit smaller.
@@ -947,7 +947,7 @@ Yeah.
 And then you get to New Mexico or Kansas, and you've never seen sky that's as big as the sky in the Midwest where it's
 
 [00:22:49] Adam:  
-flat. My dad, my dad grew up in in Texas and said and really spent his whole life just so in love with what he called miles and miles of nothing but miles and miles.
+Flat. My dad, my dad grew up in in Texas and said and really spent his whole life just so in love with what he called miles and miles of nothing but miles and miles.
 
 [00:22:49] Will:  
 Yeah.
@@ -1070,7 +1070,7 @@ I was able to help make decisions about what we were doing and all that stuff.
 Well,
 
 [00:26:37] Will:  
-and I have to imagine that this was a little bittersweet.
+And I have to imagine that this was a little bittersweet.
 
 [00:26:39] Adam:  
 I said it. It was all sweet. I mean it's intense to watch your kids. I got back last night, and I turned to my wife after a few hours, and I was like, " Right, thing, thing one isn't here. He's now, like, he'll look. Don't get me wrong. I'm pretty sure my kids are going to come back and live with me for periods of time. But, you know, he's off now for a couple years, and that's an intense thing. And when we separated in Detroit, I sat down with the boys, and I said, " Look, I want to explain. This key thing is that life is full of artificial chapter headings. Birthdays and anniversaries. My wife and I don't we don't pay a lot of attention to those. It's like if we have something beautiful for the other one, and it corresponds with a birthday, then that happens. But it's not like we're like, oh, gotta get an anniversary present. It's we don't put much, a lot of stock in that. And I'm not grudging anyone who does, but I think of those as artificial chapter headings. It's just a day.

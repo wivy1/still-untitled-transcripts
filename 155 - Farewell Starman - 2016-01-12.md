@@ -86,7 +86,7 @@ And he's been battling cancer for 18 months.
 Yeah,
 
 [00:01:03] Adam:  
-and it's just I'm I I'm gobsmacked and nearly speechless.
+And it's just I'm I I'm gobsmacked and nearly speechless.
 
 [00:01:11] Norm:  
 Fuck cancer.
@@ -95,7 +95,7 @@ Fuck cancer.
 Yeah,
 
 [00:01:12] Adam:  
-yeah.
+Yeah.
 
 [00:01:13] Rebecca:  
 He made that album knowing that it was going to be his last. Released it on his birthday, knowing for fans, so that he would have a chance to release one more album. And I was listening to Lazarus today, which is all about you know being you know dead. He's going to die, and it's so moving. And it what really blows my mind is the whole album is brilliant. I think, but he made that while he was literally dying,
@@ -188,10 +188,10 @@ Yeah, and he made it okay for. You to feel weird. I think that’s a good thing.
 Yeah,
 
 [00:06:11] Norm:  
-and
+And
 
 [00:06:12] Rebecca:  
-he was gender fluid before gender fluid was a thing.
+He was gender fluid before gender fluid was a thing.
 
 [00:06:16] Adam:  
 He was gender fluid and gave he was a. I've often enjoyed saying that I like to feel like in my best I can be a permission machine for a 10 year old me to go ahead and let the freak flag fly. Yeah, but Bowie's confidence at that fluidity - I think he announced that he was gay in 1973 as part of space as part of Ziggy Stardust. And there are some accounts that it was a cynical attempt to get more attention for the album, but really, in the arc of his life, none of that matters. He really was so weird and so bizarre. And so confident at it that he transcended any opinions you could have about it, because at the same time it was totally public. It was also completely personal, and it was his, and he owned it totally.
@@ -398,7 +398,7 @@ I was about to say the same thing.
 Was unable to watch more than one episode at a time, and I needed at least half an hour, if not a day, sometimes. To breathe. It is a very slow-moving show with tons of character building, and this is a complaint that I have heard, and I don't disagree with it. There's not a tremendous amount of plot going on, and yet the dive that it makes into what it is to survive an abusive relationship, which is pretty much what this show is all about. All the characters are surviving varying degrees of abusive relationships, whether it's their mother, their ex, their current,
 
 [00:13:44] Rebecca:  
-yeah,
+Yeah,
 
 [00:13:44] Adam:  
 Their sibling.
@@ -410,7 +410,7 @@ It's the sort of show. I agree with you. I could do up to two episodes at a time
 [unclear: She / You] could just punch him,
 
 [00:14:41] Rebecca:  
-right? And but that's where I think the brilliance lies is in the fact that yeah, you're talking about an abusive relationship, and those are the sort of things that, from an outside perspective, seem to have very easy solutions. Just leave. Oh, did he hit you? Just leave, but that's not the solution, and for a number of reasons that the show explores very well, I think.
+Right? And but that's where I think the brilliance lies is in the fact that yeah, you're talking about an abusive relationship, and those are the sort of things that, from an outside perspective, seem to have very easy solutions. Just leave. Oh, did he hit you? Just leave, but that's not the solution, and for a number of reasons that the show explores very well, I think.
 
 [00:15:01] Adam:  
 And it uses the look. All superhero stories, the superpower is the stand-in for our self-esteem, and that what you're saying. Why not just leave? The most amazing part is you're really clear. Very quickly, why she's blaming herself, even as you understand that she’s blaming herself, and she shouldn't, and so does she. You also understand deeply why she's doing that, and that's an impressive little bit of narrative magic that they're achieving there.
@@ -497,7 +497,7 @@ Yeah.
 He thinks he's a hero, and
 
 [00:20:14] Adam:  
-well, it's the he's the physical embodiment of the one question narcissist test. Are you a narcissist? And the narcissist will 80% of the time say yes because they don't view the things that make them a narcissist as nags.
+Well, it's the he's the physical embodiment of the one question narcissist test. Are you a narcissist? And the narcissist will 80% of the time say yes because they don't view the things that make them a narcissist as nags.
 
 [00:20:14] Norm:  
 Right. Right.
@@ -521,7 +521,7 @@ And I like that it's left gray. There are times when you sympathize with him dee
 So this whole thing, I really want to give props. Like it's a great time to love superhero movies because not only are the movies themselves great, but the people that they're casting from - Chris Evans, Robert Downey Jr., even the Hemsworths, especially the Hemsworths,
 
 [00:21:19] Unknown speaker (Rebecca or Adam):  
-not even the Hemsworths. Especially the
+Not even the Hemsworths. Especially the
 
 [00:21:21] Adam:  
 no, no, no! Like all these men and women - Scarlett Johansson - they're all actually terrific actors with great directors, making lovely product. And then Marvel delves into television. Daredevil was really wonderful. I think some of the dialogue in Daredevil is is really difficultly bad. At the same time, as Vincent D'Onofrio does a world-beating villain in Kingpin, the Kingpin I always wanted from the Frank Millers that I was reading 30 years ago. Jessica Jones, which is created by Melissa Rosenberg, I would love to see her original pitch documents because she brings. She's clearly influenced by Chandler. With the smoked glass window on Jessica's apartment door, she's quoting Chinatown. I think of the broken front door as Jack Nicholson's bandaged nose. Yeah. Again, Vince Gilligan played around with this in Breaking Bad. That this character is there's a line. Chandler wrote an essay, and I've quoted it on the podcast before. The simple art of murder. One of the things that he said, and in it he illustrates the things that make a proper hero of this kind of noir tale. And Jessica Jones is absolutely noir.
@@ -638,7 +638,7 @@ No, I know, if you guys performed it already,
 yeah, we did. So at part of Sketchfest, we did. We I participated in a cast reading of the Dead Pilots Society, which is a podcast that reads pilots that were bought but never produced. And one of them we read yesterday with John Hodgman's " The Only Child,"
 
 [00:29:07] Rebecca:  
-so goddamn funny.
+So goddamn funny.
 
 [00:29:08] Adam:  
 Which Hodgman himself wrote. Hodgman is a friend of ours and a lovely, lovely man, and as crazy smart as anybody I've ever known.
@@ -647,7 +647,7 @@ Which Hodgman himself wrote. Hodgman is a friend of ours and a lovely, lovely ma
 Yeah,
 
 [00:29:08] Adam:  
-and wrote this beautiful pilot about himself at 14, in which within the pilot, all the kids he's hanging out with are played by children. And at our reading, we had many children, including a couple of people I already knew, but Hodgman playing himself as an adult, playing 14-year-old Hodgman, and it was
+And wrote this beautiful pilot about himself at 14, in which within the pilot, all the kids he's hanging out with are played by children. And at our reading, we had many children, including a couple of people I already knew, but Hodgman playing himself as an adult, playing 14-year-old Hodgman, and it was
 
 [00:29:38] Rebecca:  
 So I laughed until I was crying. And what I really loved is that he introduced it. I love the whole concept of this podcast. I can't wait for it to come out. But he talked a little bit about why. It didn't get picked up, and he said that they pitched it to I think it was FX, and FX was like, " We really like it," and they bought it in the end. But they said it's we tend to go edgier, and he said, " So you're saying that a 45 year old man almost kissing a 13 year old girl is not edgy?"
