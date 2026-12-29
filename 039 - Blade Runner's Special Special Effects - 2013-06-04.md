@@ -17,7 +17,7 @@ We're sitting on a couch today in your office.
 Yes.
 
 [00:00:10] Will:  
-Together, we're not facing the right direction. This is, in retrospect, maybe this was the wrong idea, but we'll figure it out as we go.
+Together. We're not facing the right direction. This is, in retrospect, maybe this was the wrong idea, but we'll figure it out as we go.
 
 [00:00:16] Adam:  
 Everyone only gets to see the photos behind us. We've got my dad's portrait of Modigliani.

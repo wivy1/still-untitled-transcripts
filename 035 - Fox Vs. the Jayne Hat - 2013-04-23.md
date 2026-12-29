@@ -674,13 +674,13 @@ We need to do a Google Hangout, absolutely.
 I think we have that technology nailed now, so we can make that happen.
 
 [00:20:26] Adam:  
-We tried to do it while I was in Utah, but I was just too.
+We tried to do it while I was in Utah, but I was just too -
 
 [00:20:29] Will:  
 It turns out they don't. They don't have internet at Utah. It turns out.
 
 [00:20:31] Adam:  
-No, no, no. We had it was pretty slow.
+No, no, no. We had - it was pretty slow.
 
 [00:20:34] Will:  
 Okay.

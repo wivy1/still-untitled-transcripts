@@ -44,7 +44,7 @@ Well, so now
 Oh, rewind on YouTube, press the rewind button,
 
 [00:00:26] Adam:  
-Right? It's like the oh, it's the YouTube thing where the first third has to be totally useless.
+Right? It's like the - oh, it's the YouTube thing where the first third has to be totally useless.
 
 [00:00:31] Will:  
 It's 30 seconds.

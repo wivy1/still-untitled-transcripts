@@ -734,7 +734,7 @@ The Kubrick movie that keeps affecting me over the years is Doctor Strangelove.
 Doctor Strangelove, I come back to.
 
 [00:16:35] Adam:  
-I saw the when the beautiful print came to the Castro when Kubrick released about 12 years ago, I think he released a new he struck new prints from his master
+I saw - when the beautiful print came to the Castro when Kubrick released about 12 years ago, I think he released a new - he struck new prints from his master
 
 [00:16:45] Will:  
 right before he died.
