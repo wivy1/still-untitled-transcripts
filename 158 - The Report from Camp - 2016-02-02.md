@@ -695,7 +695,7 @@ Yeah, I think that's a good,
 Quiet podcast.
 
 [00:20:01] Norm:  
-We also like taking recommendations from. From you guys,
+We also like taking recommendations from you guys,
 
 [00:20:03] Adam:  
 Absolutely.

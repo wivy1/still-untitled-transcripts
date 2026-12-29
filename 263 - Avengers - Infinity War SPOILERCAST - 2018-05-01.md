@@ -707,7 +707,7 @@ Cobie
 Smulders,
 
 [00:21:46] Will:  
-Right? Cobie Smulders. She has a moment where she meets somebody. She's like she get in the. Oh, it's when she meets Sam in. Winter Soldier, the Falcon.
+Right? Cobie Smulders. She has a moment where she meets somebody. She's like she get in the. Oh, it's when she meets Sam in Winter Soldier, the Falcon.
 
 [00:21:57] Adam:  
 Right.

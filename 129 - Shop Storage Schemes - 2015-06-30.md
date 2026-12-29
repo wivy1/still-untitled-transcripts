@@ -230,7 +230,7 @@ For
 Storage.
 
 [00:07:45] Adam:  
-They’re, it's terrible for storage. Unless you have dedicated a drawer like there are. If you go into a standard racing support trailer. The drawers in those toolboxes have been laser cut to fit every tool that they go in. Those are great drawers. That's what drawers are great for. But drawers, as like the drawer full of pliers, that's where your favorite pair of pliers will go to die because it'll get shoved to the back underneath a thing you won't see it. And I've lost so many tools that are still in my shop because of drawers.
+They’re, it's terrible for storage. Unless you have dedicated a drawer like there are. If you go into a standard racing support trailer, the drawers in those toolboxes have been laser cut to fit every tool that they go in. Those are great drawers. That's what drawers are great for. But drawers, as like the drawer full of pliers, that's where your favorite pair of pliers will go to die because it'll get shoved to the back underneath a thing you won't see it. And I've lost so many tools that are still in my shop because of drawers.
 
 [00:08:18] Will:  
 This is the thing. Like I wish I was the kind of cleanly organized person that was able to make the laser cut drawer holders and actually use them. But I know that at some point in the future, I will be in a hurry and I'll be cleaning up fast. I'll just chuck three pairs of pliers in the plier drawer and then, like you said, the good ones disappear and you end up with the crap ones on the front.

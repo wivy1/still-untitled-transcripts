@@ -392,7 +392,7 @@ Well, so
 Just a duct tape and ice pack.
 
 [00:13:25] Adam:  
-Yeah, and then right there at the base of your spine. Look, I think anything would have helped me in that. In that suit.
+Yeah, and then right there at the base of your spine. Look, I think anything would have helped me in that suit.
 
 [00:13:31] Will:  
 Yeah, I mean, one of the other things that people mentioned that's come up a lot is the army did a ton of research when we were fighting two wars in deserts where it's 120 degrees about the fastest way to dump heat from a body and palm of your hand has a ton of blood flow and they were putting coolers chill chillers on the palms of your hand.

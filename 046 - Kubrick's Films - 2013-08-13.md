@@ -671,7 +671,7 @@ And then I remember a huge blizzard in New York when I was a kid. I was in high 
 Yeah, like you're in the house for a week, and you're boiling water, boiling snow to make water and all that.
 
 [00:14:38] Adam:  
-It wasn't that bad, but it was like everything got quiet, and I watched Clockwork Orange, and I remember being like, " Wow, now I love Clockwork Orange, but I always get a little suspicious of people who are like, 'That is my favorite movie.'
+It wasn't that bad, but it was like everything got quiet, and I watched Clockwork Orange, and I remember being like, " Wow, now I love Clockwork Orange, but I always get a little suspicious of people who are like, 'That is my favorite movie.'"
 
 [00:14:50] Will:  
 Yeah, it's a little - it's not something you come out and say, right?
@@ -884,7 +884,7 @@ Right? And it's all the way to it was his Kubrick's reveal to the world that he 
 Right, right,
 
 [00:21:03] Norm:  
-Right, right. And there is the best thing is that okay, the climax or the central focus of the movie is at Room Room Two Three Seven, and there is a shot that goes on the key, and one guy goes, " Well, if you look at the key and the room, it says, you know, R O O M, and if you rearrange the letters, only thing that you could get with those letters is moon, and so that must be proof that it, that Kubrick faked the moon landing
+Right, right. And there is the best thing is that okay, the climax or the central focus of the movie is at Room Room Two Three Seven, and there is a shot that goes on the key, and one guy goes, " Well, if you look at the key and the room, it says, you know, R O O M, and if you rearrange the letters, only thing that you could get with those letters is moon, and so that must be proof that it, that Kubrick faked the moon landing."
 
 [00:21:27] Will:  
 These people are really bad at spelling
@@ -1280,7 +1280,7 @@ Wow! Well, and he had people doing that constantly. Apparently, for The Shining,
 Like.
 
 [00:32:49] Adam:  
-like every ghost story they could find was read and synopsized and cross-referenced to take a look at. Because Kubrick thought of you know the form. I love this. Is a story about him calling up Stephen King and saying, " Don't you think that every ghost story is essentially optimistic because it posits that there's life after death?
+like every ghost story they could find was read and synopsized and cross-referenced to take a look at. Because Kubrick thought of you know the form. I love this. Is a story about him calling up Stephen King and saying, " Don't you think that every ghost story is essentially optimistic because it posits that there's life after death?"
 
 [00:33:08] Norm:  
 Which is true.

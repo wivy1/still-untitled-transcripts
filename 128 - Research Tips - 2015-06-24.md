@@ -710,7 +710,7 @@ Isn't that called hacking? According to the federal prosecutors,
 Wait, what is that? That's against the law.
 
 [00:26:00] Adam:  
-People have been prosecuted for changing URLs and prosecuted and. Convicted of hacking because of zealous prosecutors.
+People have been prosecuted for changing URLs and prosecuted and convicted of hacking because of zealous prosecutors.
 
 [00:26:10] Will:  
 We need to buy an island and move to our own country. And on that note, I think we'll wrap it up today. If you guys have research suggestions, other favorite books,
