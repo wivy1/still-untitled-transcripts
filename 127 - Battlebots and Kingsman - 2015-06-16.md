@@ -62,7 +62,7 @@ It's gorgeous?
 This is for people who are listening. I'm holding a cast of a stormtrooper helmet. Looks like a stormtrooper from The Force Awakens, and Yeah, you said you got this from the RPF.
 
 [00:01:03] Adam:  
-I did. It was a kit run on the RPF. It's a sculpted by a member, so this is not from the movie or any.
+I did. It was a kit run on the RPF. It's sculpted by a member, so this is not from the movie or any -
 
 [00:01:10] Norm:  
 Yeah, I think this looks like it's something that someone watched the trailers and then sculpted and wanted to get it ahead of time before, as we talked about in previous podcasts, Star Wars Celebration. 

@@ -467,7 +467,7 @@ I do know Jeff.
 You do. What's he like?
 
 [00:15:40] Adam:  
-He has an infectious laugh. He is intensely curious. On an interpersonal level, I really like him. He his his effect on the world has large positive things and large negative things, and I recognize that on a personal level. I you know.
+He has an infectious laugh. He is intensely curious. On an interpersonal level, I really like him. His effect on the world has large positive things and large negative things, and I recognize that. On a personal level, I, you know.
 
 [00:15:59] Will:  
 Do you think he's aware of that?

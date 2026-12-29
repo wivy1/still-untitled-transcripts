@@ -227,10 +227,10 @@ Cinephile.
 Cinephile was the name of it. It was a celebration of film, our favorite films.
 
 [00:05:29] Adam:  
-Now to give some backstory, this party started six or seven years ago. Of just as it started as a way for me to make sure I got to see my favorite people at Comic Con. So Discovery was renting me - Discovery was bringing us to Comic Con back then. They would rent me a hospitality suite, and I'd have as many of my friends as the hotel would allow, usually between 40 and 70. And then that party has grown. We rented a restaurant downstairs at the hotel after a few years, and then last year we were at Club in the Gaslight. We had about 250 people. This year was at Fluxx in the Gaslight. We were at capacity at 903.
+Now to give some backstory, this party started six or seven years ago. Of just as it started as a way for me to make sure I got to see my favorite people at Comic Con. So Discovery was renting me - Discovery was bringing us to Comic Con back then. They would rent me a hospitality suite, and I'd have as many of my friends as the hotel would allow, usually between 40 and 70. And then that party has grown. We rented a restaurant downstairs at the hotel after a few years, and then last year we were at a club in the Gaslight. We had about 250 people. This year was at Fluxx in the Gaslight. We were at capacity at 903.
 
 [00:06:06] Will:  
-Yeah, yeah, it was full all night. It was. It's the kind of party that quite. I mean. So here's the thing I love about the party we do. This is the second year we've done it. It's the kind of party that I can't get into normally. So like it was you know you always hear about Comic Con parties and it's always like oh that's for other people. We try to like premium members are all welcome. You have to RSVP, but come on in. And it's just a it's a lovely event. Yes, we have a good time. And yeah, I'll actually watch this one.
+Yeah, yeah, it was full all night. It was - it's the kind of party that quite - I mean, so here's the thing I love about the party we do. This is the second year we've done it. It's the kind of party that I can't get into normally. So like it was you know you always hear about Comic Con parties and it's always like oh that's for other people. We try to like premium members are all welcome. You have to RSVP, but come on in. And it's just a it's a lovely event. Yes, we have a good time. And yeah, I'll actually watch this one.
 
 [00:06:37] Adam:  
 You know how much people loved the five minutes of
