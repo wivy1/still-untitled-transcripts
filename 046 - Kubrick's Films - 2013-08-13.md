@@ -248,7 +248,7 @@ I think totally
 Completely works.
 
 [00:04:20] Norm:  
-That's the mark of a good movie.
+That's the mark of a good movie -
 
 [00:04:20] Will:  
 Yeah.

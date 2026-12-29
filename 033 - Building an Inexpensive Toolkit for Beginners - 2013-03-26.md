@@ -812,7 +812,7 @@ Oh, that's a good call.
 Get yourself a cutting board. You can buy them in 8 by 10. You can buy them in 30 by 40.
 
 [00:24:21] Will:  
-Yeah, and you don't have to. This is one of those things you can go to the kitchen supply place and get. You can get like kitchen cutting boards for restaurants for like $10.
+Yeah, and you don't have to. This is one of those things you can go to the kitchen supply place and get. You can get like kitchen cutting boards for restaurants for like $10 -
 
 [00:24:21] Unknown speaker:  
 Yeah.

@@ -62,13 +62,13 @@ Yeah,
 Like there's the anglicization. Anyway, yeah,
 
 [00:02:02] Adam:  
-Right, which is totally valid too because it's language and we're communicating. I find I get upset when people are hard to correct. Like someone said to me, " Have you seen this new movie, Cinedoshi New York?" And I said, "
+Right, which is totally valid too because it's language and we're communicating. I find I get upset when people are hard to correct. Like someone said to me, " Have you seen this new movie, Cinedoshi New York?" And I said -
 
 [00:02:16] Will:  
-Oh, yeah, Cinedouche."
+Oh, yeah, Cinedouche.
 
 [00:02:17] Adam:  
-And I said, " I made the same thing. I had to look it up because I didn't get the joke, and then I realized Synecdoche, New York, Schenectady, New York. I get it. and I and I said it's actually Synecdoche." And
+And I said, I made the same thing. I had to look it up because I didn't get the joke, and then I realized Synecdoche, New York, Schenectady, New York. I get it. and I and I said, "It's actually Synecdoche." And
 
 [00:02:29] Norm:  
 As you were saying it, did you?

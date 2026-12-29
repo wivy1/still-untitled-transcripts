@@ -767,7 +767,7 @@ Tiny. I don't understand because the thing I realized after we got out is that w
 Right?
 
 [00:16:08] Will:  
-So it's on the launch pad, ready to go up. I don't know how you would have climbed into the seats, the launch seats.
+So it's on the launch pad, ready to go up. I don't know how you would have climbed into the seats, the launch seats -
 
 [00:16:15] Adam:  
 Wow.

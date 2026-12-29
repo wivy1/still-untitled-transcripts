@@ -554,7 +554,7 @@ Yeah. Do you do like Goodreads or anything like that, where you kind of keep tra
 What do you mean?
 
 [00:20:14] Will:  
-So there's a site called Goodreads.
+So there's a site called Goodreads -
 
 [00:20:17] Adam:  
 Yeah.
