@@ -355,10 +355,10 @@ Not very often.
 [00:14:03] Norm:  
 Danica is a big fan of Wonder Woman. Right, forever, from Lynda Carter on. And did you guys ever watch the leaked pilot for that TV, David E. Kelley Wonder Woman?
 
-[00:14:03] Adam:  
+[00:14:14] Adam:  
 No.
 
-[00:14:03] Norm:  
+[00:14:15] Norm:  
 Wonder Woman was going to be a TV show, I believe, in seven years ago or so.
 
 [00:14:20] Danica:  

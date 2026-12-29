@@ -403,10 +403,10 @@ Exactly. It was stunning. Joey and I were down there doing a project, which we'l
 [00:11:19] Norm:  
 And I think you were able to film some pieces for Tested.
 
-[00:11:19] Adam:  
+[00:11:22] Adam:  
 We were.
 
-[00:11:19] Norm:  
+[00:11:22] Norm:  
 You guys out there will be able to see some of the event. You also did a talk. I saw in the New York Times. You had some spacesuits down there.
 
 [00:11:29] Adam:  

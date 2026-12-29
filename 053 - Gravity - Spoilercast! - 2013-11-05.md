@@ -1601,7 +1601,7 @@ You know where the vodka is.
 Well, he had mentioned it earlier, and that's what it seems. It was a callback.
 
 [00:43:27] Will:  
-Yeah, of course. I just do.
+Yeah, of course. I just -
 
 [00:43:33] Norm:  
 Do you think this movie is successful? Because the movie has been very successful now.

@@ -370,10 +370,10 @@ This is the most Simone thing ever. But
 [00:21:03] Adam:  
 She asked me; she emailed me and said, " Do you think that Woz will mind that I that I took apart a Mac to do this?"
 
-[00:21:03] Kishore:  
+[00:21:09] Kishore:  
 No way.
 
-[00:21:03] Adam:  
+[00:21:10] Adam:  
 Not at all. He's going to love it.
 
 [00:21:12] Norm:  

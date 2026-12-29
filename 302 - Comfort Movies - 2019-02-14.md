@@ -1196,7 +1196,7 @@ Yeah.
 Actually,
 
 [00:32:04] Adam:  
-Better than. I'm sorry, but if you did a showdown watching those two back to back, you'd choose Casino Royale.
+Better than—I'm sorry, but if you did a showdown watching those two back to back, you'd choose Casino Royale.
 
 [00:32:10] Will:  
 But you have to put them in the context of their time.

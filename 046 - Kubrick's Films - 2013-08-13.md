@@ -1157,7 +1157,7 @@ Yes, so that was at LACMA. It's a traveling exhibit.
 Yes,
 
 [00:28:15] Adam:  
-Been traveling around the world. It's going somewhere in the over the Atlantic Ocean now, but it's coming back to Toronto, if I remember correctly, later on in the year or next early next year.
+Been traveling around the world. It's going somewhere in the over the Atlantic Ocean now, but it's coming back to Toronto, if I remember correctly, later on in the year or next - early next year.
 
 [00:28:26] Norm:  
 I think it was an exhibit that popped up in 2004 in Germany.

@@ -647,7 +647,7 @@ I was gonna say I've been doing some Glowforge projects, and I'm building a robo
 I want to mention one thing because we're getting toward the end. I did finish the West Wing. I don't know if you're continuing watching that, Adam.
 
 [00:32:50] Adam:  
-I'm actually we've now reverted to Aaron Sorkin and Tommy Schlamme's first show, Sports Night, and we're like a third of the way through season two now. And this is like I think the fourth time I've watched the entire run of that show.
+Actually, we've now reverted to Aaron Sorkin and Tommy Schlamme's first show, Sports Night, and we're like a third of the way through season two now. And this is like I think the fourth time I've watched the entire run of that show.
 
 [00:33:06] Will:  
 There's only what three or four seasons of that. It's short.

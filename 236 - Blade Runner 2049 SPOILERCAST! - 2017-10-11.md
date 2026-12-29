@@ -1141,10 +1141,10 @@ The emanator.
 [00:33:59] Norm:  
 I think you clearly, it's very clear from the filmmaker's intent that she has no real agency, but the illusion of agency,
 
-[00:33:59] Adam:  
+[00:34:06] Adam:  
 Yeah.
 
-[00:33:59] Norm:  
+[00:34:07] Norm:  
 Um,
 
 [00:34:07] Adam:  

@@ -1819,10 +1819,10 @@ It's a Wonderful Life still moves me to tears every single time I see it. I abso
 [00:45:38] Will:  
 I love Jimmy Stewart, and it's one of my least favorite Jimmy Stewart movies.
 
-[00:45:38] Adam:  
+[00:45:42] Adam:  
 Wow.
 
-[00:45:38] Will:  
+[00:45:42] Will:  
 Yeah, it's like Man Who Shot Liberty Valance and Mr. Smith Goes to Washington.
 
 [00:45:46] Adam:  

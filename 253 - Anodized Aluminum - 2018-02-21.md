@@ -442,10 +442,10 @@ And there's holes that line up with the ribs and the outer pieces.
 [00:13:33] Norm:  
 And they all just zip tied, and that perfectly bends the boat, the wood, the plywood.
 
-[00:13:33] Will:  
+[00:13:38] Will:  
 Huh.
 
-[00:13:33] Norm:  
+[00:13:39] Norm:  
 Against each other.
 
 [00:13:40] Will:  

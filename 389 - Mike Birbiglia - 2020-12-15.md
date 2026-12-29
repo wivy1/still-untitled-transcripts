@@ -515,7 +515,7 @@ Right. Because he was like I can't wait to get back and I'm like I can't wait to
 I feel the same way. I've done a lot of touring over the years and I can't wait to get to tell stories on stage again because it's just a different way to tell stories.
 
 [00:42:50] Mike Birbiglia:  
-Here's what I tell me what you're the reason why you crave it so much. I love knowing in person. I love sharing a story and finding out like is that something you've experienced basically because that's what the laughter and applause or awes or oohs and all that kind of stuff is where you go oh. That's not just something that I experience.
+Tell me the reason why you crave it so much. I love knowing in person. I love sharing a story and finding out like is that something you've experienced basically because that's what the laughter and applause or awes or oohs and all that kind of stuff is where you go oh. That's not just something that I experience.
 
 [00:43:13] Adam:  
 Yeah, that there's an immediacy to the interaction and reactivity, right? And there's halls that I like better than others because I can hear the audience better.

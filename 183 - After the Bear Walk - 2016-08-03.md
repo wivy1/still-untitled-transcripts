@@ -1157,7 +1157,7 @@ She's so good,
 Yeah. She had some really good questions for Jay Justice and for the audience. Yeah.
 
 [00:29:57] Adam:  
-She really opened up. Also, that exactly what I was hoping to do was to talk about the similarities in what a costume designer is doing and what a cosplayer is doing. What's that? where they Venn, as it were, and that was great. I saw the sorry. The other thing I got excited about was I saw Neil Gaiman, who's a friend, and I saw him on the carpet at the EW party with his entire American Gods cast.
+She really opened up. Also, that exactly what I was hoping to do was to talk about the similarities in what a costume designer is doing and what a cosplayer is doing. What's that? Where they Venn, as it were, and that was great. I saw the - sorry. The other thing I got excited about was I saw Neil Gaiman, who's a friend, and I saw him on the carpet at the EW party with his entire American Gods cast.
 
 [00:30:24] Will:  
 Oh my god!

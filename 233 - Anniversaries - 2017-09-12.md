@@ -505,10 +505,10 @@ And it's similar enough to our second.
 [00:15:37] Will:  
 So yeah, it's an actual like it. They found the they probably found the thing that vibrated the right speed to make it the second.
 
-[00:15:37] Norm:  
+[00:15:43] Norm:  
 Right?
 
-[00:15:37] Will:  
+[00:15:43] Will:  
 But yeah,
 
 [00:15:44] Norm:  

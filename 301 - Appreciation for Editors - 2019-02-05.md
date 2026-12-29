@@ -1112,7 +1112,7 @@ To make the right call, and Gene Hackman plays like the agent, the operative who
 So the secret of John Grisham novels is that there are three good ones. There's the firm made into a okay movie with Tom Cruise.
 
 [00:37:32] Norm:  
-As I was saying, is it bookended by Thor’s as well.
+As I was saying, is it bookended by Thor’s as well?
 
 [00:37:34] Will:  
 It is not bookended by Thor's. There's a Time to Kill, which is the one that got made into the movie with Sam Jackson, which is amazing.
