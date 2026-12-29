@@ -346,11 +346,11 @@ Very, and then suddenly you got a very, and then he experiments with different w
 [00:08:40] Adam:  
 And even goes to even more distant third person to talk to you about the manufacturing of parts of the habitat that he's in that will fail, called the hab.
 
-[00:08:40] Will:  
+[00:08:49] Will:  
 Right.
 
-[00:08:40] Adam:  
-When that the when
+[00:08:50] Adam:  
+When that, the airlock.
 
 [00:08:51] Will:  
 The seam breaks, there's a and it's interesting because it's the kind of thing you think, oh, this crazy sequence of events could never happen, and then you go back and think about what you know about Apollo 13 and the and you know the Challenger disaster and the Columbia disaster and the tiny series of mistakes, hundreds and thousands of hours back down the supply chain that caused

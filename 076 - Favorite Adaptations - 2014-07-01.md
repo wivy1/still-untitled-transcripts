@@ -376,10 +376,10 @@ Well, Fargo, and
 [00:11:28] Will:  
 Well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style of those books,
 
-[00:11:28] Adam:  
+[00:11:57] Adam:  
 Oh, that's great.
 
-[00:11:28] Will:  
+[00:11:57] Will:  
 Which is the perfect place to explore really this sprawling story of a young man who's coming of age.
 
 [00:12:03] Norm:  
