@@ -272,7 +272,7 @@ Also recorded on a reel to reel, but the recording that we did was cut directly 
 Oh.
 
 [00:06:52] Adam:  
-What the five test pressings here. So after this podcast, later on today, we're gonna film me pulling out my record player and listening to these for the first time and giving my acceptance so that we can run these.
+What? The five test pressings here. So after this podcast, later on today, we're gonna film me pulling out my record player and listening to these for the first time and giving my acceptance so that we can run these.
 
 [00:07:15] Norm:  
 Yes.

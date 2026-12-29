@@ -710,16 +710,16 @@ Yeah. So if you so it was interesting, and we can I can talk a little bit about 
 A link in the show notes, in the YouTube description.
 
 [00:36:55] Will:  
-I'm very near Carl. Anyway, yeah. So, but we had a basically a feed. We like we set up a virtual studio, so we had our studio where Carl was walking around and interacting with the environment and stuff like that, and then we had multiple computers that were in that studio. We basically set up drone cameras that you controlled with an Xbox 360 controller that you could fly around the space just like you would with an Inspire Phantom 2 or whatever that that served as the 2D cameras for the actual show that went out on the stream and is on YouTube and all that stuff. So it was really it was interesting. It was interesting watching that work in a more real production environment. Too
+I'm very near Carl. Anyway, yeah. So, but we had a basically a feed. We like we set up a virtual studio, so we had our studio where Carl was walking around and interacting with the environment and stuff like that, and then we had multiple computers that were in that studio. We basically set up drone cameras that you controlled with an Xbox 360 controller that you could fly around the space just like you would with an Inspire Phantom 2 or whatever that that served as the 2D cameras for the actual show that went out on the stream and is on YouTube and all that stuff. So it was really it was interesting. It was interesting watching that work in a more real production environment, too.
 
-[00:36:55] Adam:  
+[00:37:41] Adam:  
 That's super cool.
 
-[00:36:55] Will:  
+[00:37:42] Will:  
 It was fun.
 
 [00:37:43] Norm:  
-Yeah. One last thing. I don't know if we want to talk. Too much about this, but Ridley Scott and the team behind Alien Covenant just released a four-minute featurette.
+Yeah. One last thing. I don't know if we want to talk too much about this, but Ridley Scott and the team behind Alien Covenant just released a four-minute featurette.
 
 [00:37:57] Adam:  
 I watched it.
