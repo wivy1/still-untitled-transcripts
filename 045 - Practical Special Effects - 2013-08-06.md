@@ -680,7 +680,7 @@ It is really, really good.
 Yeah.
 
 [00:24:08] Will:  
-There's pictures. There's Norm has a ton of photos on the site of it. I'm sure by now.
+There's pictures. Norm has a ton of photos on the site of it, I'm sure by now.
 
 [00:24:15] Adam:  
 And I there will be other monsters in the future. I someday I'm going to walk around in this alien costume once I get the animatronics of the head finished.

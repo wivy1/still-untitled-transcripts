@@ -707,7 +707,7 @@ The tooth bouncing back and forth.
 When you see in the first shot and it's super still, and then the second shot it's twanging back and forth like crazy, it was so out of place and so bizarre, and I just guffawed. You should go see Django.
 
 [00:24:12] Adam:  
-Django is, yes, it is worth seeing. It's important. It's really difficult to watch in many places. It is concerning and confusing. And I, I, I think it's, I think we're better that it exists.
+Django is, yes, it is worth seeing. It's important. It's really difficult to watch in many places. It is concerning and confusing. And I think we're better that it exists.
 
 [00:24:23] Norm:  
 But I'm so glad that Jamie Foxx, who I was skeptical of the role because originally it was -
@@ -749,7 +749,7 @@ So the Jodie Foster method.
 It was, yeah, it was very strange.
 
 [00:25:37] Will:  
-Wow. I think the teleprompter might have been it seemed like the teleprompter broke like three times.
+Wow. I think the teleprompter might have been - it seemed like the teleprompter broke like three times.
 
 [00:25:41] Adam:  
 But I'm a big fan of Foxx, and I have been for a long time. I think -

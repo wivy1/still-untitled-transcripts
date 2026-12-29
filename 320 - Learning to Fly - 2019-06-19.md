@@ -1715,7 +1715,7 @@ Did I?
 Yes.
 
 [00:45:15] Adam:  
-Okay, I all I am doing is the same podcast two weeks in a row.
+Okay, all I am doing is the same podcast two weeks in a row.
 
 [00:45:17] Will:  
 Look, I am sorry. This is my fault.
