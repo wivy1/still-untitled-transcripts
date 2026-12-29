@@ -185,7 +185,13 @@ Wow!
 So it might have explained a little bit to some people. I don't know. A lot of people aren't aware, but there is the music center company that my sisters and I run. So that's kind of like my daytime life. From we, I wake up start at seven. The company, the music school, in Queens, that's family business. The family, my sisters and I, we are there from morning until maybe eight PM, but in between then, I also try to find time to work on Lumecluster, and so then I might work. Oops, sorry. I might work on that maybe till midnight or three.
 
 [00:05:05] Adam:  
-Wow. You're obsessed.
+Wow.
+
+[00:05:06] Melissa:  
+I am.
+
+[00:05:07] Adam:  
+You're obsessed.
 
 [00:05:08] Kayte:  
 Commitment.
@@ -203,7 +209,7 @@ Designing these things, but I'm also fortunate that I found what I loved along t
 Yeah.
 
 [00:05:20] Melissa:  
-Even though I started this like a couple years ago, I don't feel like a lot of people get that that chance, and I feel like I'm grateful for that. But also the people who have you know showed me these great things out there for me to you know find my way into art again.
+Even though I started this like a couple years ago, I don't feel like a lot of people get that that chance, and I feel like I'm grateful for that, but also the people who have you know showed me these great things out there for me to you know find my way into art again.
 
 [00:05:34] Adam:  
 Yeah.
@@ -308,7 +314,7 @@ You beat yourself up about beating yourself up.
 Yeah, I feel bad. I feel bad about feeling bad, and then I feel worse because I I tell myself I shouldn't worry, and then I worry about worrying, and then it just becomes this awful cycle.
 
 [00:11:34] Adam:  
-Yeah. Oh, those spirals - they're delightful. Yeah. No, look, I mean, the best part is I appreciate you're talking about them because I really think that it's important to be open about how difficult the process is. Nobody, nobody escapes from it being difficult. There's no amount of circumstance that suddenly turns it all into an unalloyed pleasure, and it's not because of anything that we lack or the nature of people. It's just that you're creating something from nothing, and when you're doing that, you're. It's a confrontational art.
+Yeah. Oh, those spirals - they're delightful. Yeah. No, look, I mean, the best part is I appreciate you're talking about them because I really think that it's important to be open about how difficult the process is. Nobody, nobody escapes from it being difficult. There's no amount of circumstance that suddenly turns it all into an unalloyed pleasure, and it's not because of anything that we lack or the nature of people. It's just that you're creating something from nothing, and when you're doing that, you're—it's a confrontational art.
 
 [00:12:06] Kayte:  
 Well, something I have found about it that is actually a really great balance is that when you're going after it and you're doing this to find your happiness or because it makes you happy, you'll have these down times, and it starts to weigh on you, thinking like, No, all I'm looking for is like to do what I want. But on the other hand, when something really bad happens in your life, and when you're struggling, and you have that to turn to, it becomes your antidepressant. Like it becomes your boost, and all of a sudden, you're getting much more done than you ever thought you could. And it's like by the time you pause and look around, you realize you've gotten through whatever that hard thing was. So like each time I've struggled with something in my personal life. It's like turning to your craft and your art is such a great motivator, and I feel like I've met a lot of really successful hyper creative people who have said like this is how you stay sane, like having that outlet.

@@ -935,7 +935,7 @@ Right? But it's going to be all, yeah,
 Memorable for sure.
 
 [00:31:15] Adam:  
-Exactly, and that's actually one of the things that I delight so much in. A Great British Bake Off is how much the show itself works to encourage the best from its contestants. It does not work to inhibit them; it works to augment them.
+Exactly, and that's actually one of the things that I delight so much in Great British Bake Off is how much the show itself works to encourage the best from its contestants. It does not work to inhibit them; it works to augment them.
 
 [00:31:36] Kayte:  
 And they all try to help each other. If somebody's running behind, the other one's like, "What can I do? How can I help you?"

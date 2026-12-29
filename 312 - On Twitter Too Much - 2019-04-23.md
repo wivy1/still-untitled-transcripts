@@ -476,7 +476,7 @@ You know,
 Right.
 
 [00:17:41] Michael Green:  
-But the closest I've come was like there was one screening we went to where we're doing a panel, and I walked into the theater for the last like three minutes, and I actually like sunk into maybe 30 seconds or a minute of it and felt something, and I was like, "Oh, that worked." And that was it. And the rest is like the closest is. I'll turn on the TV and it's on HBO, and a scene comes on. I'm like, "Oh, that's a pretty Deakins shot." I remember being there for that one, but like I still, and yeah, the dump file on it is just a survival mechanism. Otherwise, you can just keep playing it out or thinking what I could have done.
+But the closest I've come was like there was one screening we went to where we're doing a panel, and I walked into the theater for the last like three minutes, and I actually like sunk into maybe 30 seconds or a minute of it and felt something, and I was like, "Oh, that worked." And that was it. And the rest is like the closest is, I'll turn on the TV and it's on HBO, and a scene comes on. I'm like, "Oh, that's a pretty Deakins shot." I remember being there for that one, but like I still, and yeah, the dump file on it is just a survival mechanism. Otherwise, you can just keep playing it out or thinking what I could have done.
 
 [00:18:15] Norm:  
 So that's the material, but your relationship with that film is in the years that leading up to and the making of, and I think you wrote a whole like your journey.

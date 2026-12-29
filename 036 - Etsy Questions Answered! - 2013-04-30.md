@@ -728,7 +728,7 @@ I totally do. Well, I see. I think that the thing that's happening now, and I th
 Mm-hmm.
 
 [00:27:26] Adam:  
-And culturally, when I was a kid, science was the field that you would refer to talk about the opposite of creativity. It was just people making lists and stuff like that. But I think that people are understanding now, with the communities that the web engenders, that science is both is very creative. You also have Sorry, I just lost my train of thought. I started thinking about communities of scientists doing art. I mean, that's the other one is you have a lot of wonderful art over the past 20 years, based deeply and in embedded deeply in science
+And culturally, when I was a kid, science was the field that you would refer to talk about the opposite of creativity. It was just people making lists and stuff like that. But I think that people are understanding now, with the communities that the web engenders, that science is both - is very creative. You also have - sorry, I just lost my train of thought. I started thinking about communities of scientists doing art. I mean, that's the other one is you have a lot of wonderful art over the past 20 years, based deeply and in embedded deeply in science
 
 [00:28:09] Will:  
 And math. Yeah,

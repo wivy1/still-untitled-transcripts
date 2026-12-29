@@ -785,12 +785,12 @@ So yeah, I mean
 Synopsis
 
 [00:22:31] Will:  
-In a non-spoiler perspective. The setup is that they are Russian deep. Deep cover spies who have been set up in America with a family; their kids don't know they're spies at the beginning of the show.
+In a non-spoiler perspective, the setup is that they are Russian deep, deep cover spies who have been set up in America with a family; their kids don't know they're spies at the beginning of the show.
 
-[00:22:31] Adam:  
+[00:22:41] Adam:  
 Right, yep.
 
-[00:22:31] Will:  
+[00:22:42] Will:  
 They have an FBI agent who is like their
 
 [00:22:47] Adam:  
