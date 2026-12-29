@@ -605,10 +605,10 @@ Yes,
 I first met him dressed as a in a perfect. I mean, perfect down to the painted eyebrows. 1960s Batman costume.
 
 [00:23:53] Norm:  
-I think he has four cowl's, and Rick will correct me. Maybe it's more, but I spotted.
+I think he has four cowls, and Rick will correct me. Maybe it's more, but I spotted.
 
 [00:23:57] Adam:  
-I got a. I got a. I got a. I just want one of those costumes. I've got the dad bod for it. I can totally make that work.
+I gotta... I just want one of those costumes. I've got the dad bod for it. I can totally make that work.
 
 [00:24:07] Norm:  
 You'd have to Cesar Romero paint over the facial hair.

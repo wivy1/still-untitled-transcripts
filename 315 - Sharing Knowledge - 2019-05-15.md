@@ -398,7 +398,7 @@ I mean, I think that you can watch a lot of videos of people doing how-to's, and
 Right, but like even watching the making of, I like to see all the designs that were disapproved. Right, all the alternative versions of things that they said, well, this doesn't work. Like that would tell you something very, very important.
 
 [00:14:52] Adam:  
-That's something I love about over the past couple of dozen years. Has been a Almost every big aesthetic film, usually like Star Wars or special effects or Guillermo del Toro films, comes out with a commensurate book, The Art of, and that will often show you the iterative journey of how many hundreds of drawings Mike Mignola and all the art department made for Hellboy villains,
+That's something I love about... Over the past couple of dozen years, there's been a... almost every big aesthetic film, usually like Star Wars or special effects or Guillermo del Toro films, comes out with a commensurate book, The Art of, and that will often show you the iterative journey of how many hundreds of drawings Mike Mignola and all the art department made for Hellboy villains,
 
 [00:15:16] Kevin:  
 Right?

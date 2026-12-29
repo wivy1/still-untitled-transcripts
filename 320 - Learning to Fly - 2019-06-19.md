@@ -1183,10 +1183,10 @@ Love Dredd.
 [00:30:01] Norm:  
 Floor by floor, the recommendation I wanted to give has nothing to do with martial arts, but has to do with food. On Netflix, Jon Favreau has a show called The Chef Show.
 
-[00:30:01] Adam:  
+[00:30:12] Adam:  
 Yeah,
 
-[00:30:01] Norm:  
+[00:30:13] Norm:  
 and I don't know if you've seen this, but Jon Favreau did a movie called Chef,
 
 [00:30:17] Adam:  
@@ -1198,10 +1198,10 @@ It's so delightful. It's about you know a very successful traditional you know F
 [00:30:28] Adam:  
 He has a falling out with his benefactor.
 
-[00:30:28] Norm:  
+[00:30:31] Norm:  
 Mm-hmm.
 
-[00:30:28] Adam:  
+[00:30:31] Adam:  
 He gets fired, and he builds a Cuban sandwich truck,
 
 [00:30:35] Norm:  
