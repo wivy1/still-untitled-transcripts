@@ -338,7 +338,7 @@ And I mean, even extending beyond to our extended families of uncles and cousins
 That's true.
 
 [00:17:12] Norm:  
-And did you have to push in one direction? Was it just? letting -
+And did you have to push in one direction? Was it just letting -
 
 [00:17:15] Adam:  
 Oh, here's a question. So when I was in seventh grade, the summer between seventh and eighth grade, so that would have me between 12 and 13 years old. A really great time in any kid's life. And you took me to the White Plains Cultural Center to take a whole bunch of classes. Like I, you signed me up for like four different classes at that over that summer. I have never asked about how come. What was the reasoning? Because I hadn't done a lot of art classes or other kind of things before that.

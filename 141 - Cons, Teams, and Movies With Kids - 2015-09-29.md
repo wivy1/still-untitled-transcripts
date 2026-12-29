@@ -854,7 +854,7 @@ Wow. At any rate,
 Yeah.
 
 [00:24:55] Adam:  
-Spy Magazine used to have movie reviews by Walter Monheit, and Walter Monheit was fictional movie reviewer whose only goal was to get his movie reviews to be blurbs on the poster. Thus, he wrote. Pithy, punny movie reviews that were only one line, and his review for Point Break was, " Get ready for the lazy, hazy, swazy days of summer, Keanu, feel the heat."
+Spy Magazine used to have movie reviews by Walter Monheit, and Walter Monheit was fictional movie reviewer whose only goal was to get his movie reviews to be blurbs on the poster. Thus, he wrote pithy, punny movie reviews that were only one line, and his review for Point Break was, " Get ready for the lazy, hazy, swazy days of summer, Keanu, feel the heat."
 
 [00:25:24] Will:  
 Wow! Wow!

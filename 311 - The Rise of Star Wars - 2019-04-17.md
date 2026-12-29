@@ -704,7 +704,7 @@ I'm right in the middle. This is getting really awkward.
 No, aren’t you envious?
 
 [00:13:50] Will:  
-Where are you? Where do you fall? you’ve been very coy. About this whole thing, I.
+Where are you? Where do you fall? You’ve been very coy about this whole thing, I.
 
 [00:13:53] Norm:  
 I like them.

@@ -173,7 +173,7 @@ And there's much less unpredictability. The worst thing that happens is everybod
 Right.
 
 [00:03:50] Will:  
-This one came off at Vermont, where I got off to go to work. Turned left by the UPS place, went underneath the freeway, and was going down 16th as if it was going toward the Mission. It was really crazy. I had not seen that before, and it may not have been self-driving at that point, but it was somewhat unexpected.
+This one came off at Vermont, where I got off to go to work, turned left by the UPS place, went underneath the freeway, and was going down 16th as if it was going toward the Mission. It was really crazy. I had not seen that before, and it may not have been self-driving at that point, but it was somewhat unexpected.
 
 [00:04:06] Adam:  
 That's fascinating. I love that thing. So, I got a - when I got a ride in it, I was - my eyes were glued to its, the computer showing its brain and its thinking methods, even down to watching it parse the lane as it merged to get off the freeway. That was awesome.
@@ -416,7 +416,7 @@ Yeah, a mole sauce is a chocolate. What's effectively a chocolate sauce. It's a 
 I'm a terrible distracting left and right.
 
 [00:12:36] Adam:  
-And at the end of making the mole, which was amazing, we made five pounds of it, and we made some incredible mole food and mole chicken and stuff. But then we also bagged and vacuum packed a bunch of the other and gave it out as Christmas presents. Now, because we had so much fun doing this, and by the way, making a really elaborate mole, Traci Des Jardins called it the gift that keeps on giving because mole gets everywhere. And when she told us that. Apropos of nothing, somebody looked up and we realized we had spots from the mole mixing on our ceiling.
+And at the end of making the mole, which was amazing, we made five pounds of it, and we made some incredible mole food and mole chicken and stuff. But then we also bagged and vacuum packed a bunch of the other and gave it out as Christmas presents. Now, because we had so much fun doing this, and by the way, making a really elaborate mole, Traci Des Jardins called it the gift that keeps on giving because mole gets everywhere. And when she told us that, apropos of nothing, somebody looked up and we realized we had spots from the mole mixing on our ceiling.
 
 [00:13:05] Will:  
 Grinding just constantly.

@@ -476,7 +476,7 @@ Unbelievable. And I will tell you that they. So Rick Baker told me. Rick Baker t
 That's a yeah
 
 [00:09:04] Adam:  
-Okay. How about that? I could start a story like that. Rick Baker told me that they showed him a list of actors they were thinking about casting for Apes for Planet of the Apes, and he said, " All these guys are fine. Please, please, please, for the love of God, do not cast Tim Roth. His nose is too big, and I won't be able to deal with it in ape makeup. Boom! They cast him as the lead ape. And actually, uh, uh, that makeup is amazing. The way it moves on his face is incredible.
+Okay. How about that? I could start a story like that. Rick Baker told me that they showed him a list of actors they were thinking about casting for Apes for Planet of the Apes, and he said, "All these guys are fine. Please, please, please, for the love of God, do not cast Tim Roth. His nose is too big, and I won't be able to deal with it in ape makeup." Boom! They cast him as the lead ape. And actually, uh, uh, that makeup is amazing. The way it moves on his face is incredible.
 
 [00:09:33] Will:  
 That movie has the best supporting materials because when you go and watch the DVD for that movie, which I own, yeah it goes through the whole ape school that they sent everybody to. Tim Roth and Hella, they all learned how to move like the appropriate kind of apes, and the movie was still really bad.
@@ -1112,7 +1112,7 @@ He was in John Landis's last movie, *Burke and Hare*and John gave me contact inf
 That's amazing.
 
 [00:24:38] Adam:  
-I never heard back from him. I mean, look, he's a busy guy. He was directing * Lord of the Rings: The Hobbit*, right? He's the second unit director on the * Hobbit* films. Keri Russell, who many people might remember from Felicity, is not only a phenomenal actress but just so pretty. I mean, and I know that's like one of her jobs is to be really, really pretty. She's really good at it.
+I never heard back from him. I mean, look, he's a busy guy. He was directing *Lord of the Rings: The Hobbit*, right? He's the second unit director on the *Hobbit* films. Keri Russell, who many people might remember from Felicity, is not only a phenomenal actress but just so pretty. I mean, and I know that's like one of her jobs is to be really, really pretty. She's really good at it.
 
 [00:25:00] Will:  
 She was so good in Mission Impossible Three,
@@ -1196,7 +1196,7 @@ And you, I think I don't know if it's with you. I spent the first 20% of the mov
 Well, I spent half the movie.
 
 [00:26:35] Norm:  
-I spent about first 20% of the movie whenever an ape is on screen. That looks like really good CG. Like trying to pick out. The CG
+I spent about first 20% of the movie whenever an ape is on screen. That looks like really good CG. Like trying to pick out the CG
 
 [00:26:41] Will:  
 So were you first three rows?

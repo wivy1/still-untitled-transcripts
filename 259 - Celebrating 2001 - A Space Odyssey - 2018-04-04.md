@@ -935,7 +935,7 @@ That's pretty amazing.
 That's one of my favorite 2001 facts. That came out in the Cinefex. Cinefex released an entire issue devoted to 2001 in 2001.
 
 [00:23:31] Norm:  
-Hmm, hmm. What are you looking at, Will? Which part of your film is your favorite or the most impactful? You think? It's a film with many acts.
+Hmm, hmm. What are you looking at, Will? Which part of your film is your favorite or the most impactful, you think? It's a film with many acts.
 
 [00:23:49] Adam:  
 I have. So I have a particular fondness for the Dawn of Man.
@@ -1067,7 +1067,7 @@ The paperback book.
 Thank you.
 
 [00:28:50] Adam:  
-In the paperback book, there is a letter reproduced of a young college student who went and saw the film and sent a letter to Kubrick saying, " I don't know what you meant to say by this film, but looking at its larger themes, here is my breakdown of what I believe you were trying to say," and Kubrick. Apparently responded to that letter saying, " Of all of the critical theory and assumptions about what 2001 is about, this young woman has written a more cogent and thoughtful analysis than anybody else."
+In the paperback book, there is a letter reproduced of a young college student who went and saw the film and sent a letter to Kubrick saying, " I don't know what you meant to say by this film, but looking at its larger themes, here is my breakdown of what I believe you were trying to say," and Kubrick apparently responded to that letter saying, " Of all of the critical theory and assumptions about what 2001 is about, this young woman has written a more cogent and thoughtful analysis than anybody else."
 
 [00:29:27] Norm:  
 Wow!

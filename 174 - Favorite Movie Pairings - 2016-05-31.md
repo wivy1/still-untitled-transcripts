@@ -1166,7 +1166,7 @@ We interviewed somebody last year or the year before that built like Burning Man
 Yeah, that design is all public,
 
 [00:23:59] Adam:  
-Right? And I was actually a little nervous when I decided to make mine out of steel. If he would approve, right? I wanted it to feel. Oh, I am giving away more. I wanted to feel like it was within a canon of materials, right? Because I feel like if it was all laser cut carbon fiber, that somehow isn't. Here is the thing: the beauty of seeing them made out of PVC is that part of what you are watching is the machine is triumphing over its own.
+Right? And I was actually a little nervous when I decided to make mine out of steel, if he would approve, right? I wanted it to feel. Oh, I am giving away more. I wanted to feel like it was within a canon of materials, right? Because I feel like if it was all laser cut carbon fiber, that somehow isn't. Here is the thing: the beauty of seeing them made out of PVC is that part of what you are watching is the machine is triumphing over its own.
 
 [00:24:28] Will:  
 Wiggliness,

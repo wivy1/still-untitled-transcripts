@@ -836,7 +836,7 @@ Yeah. And Fincher loves The Sopranos, and Sopranos is one of the things that got
 House of Cards.
 
 [00:27:28] Adam:  
-House of Cards, and Fincher was saying to David Chase, one of the things that he likes about the narrative of long form television is you've got such a long time to lay out a story that your main character can actually contradict themselves, as humans do. Yeah, we are all contradictions. We're all hypocrites. We all change our minds, and all of that's just naturally part of being human. But within a feature film, you've only got two hours. You can't. You don't really have time to have the character. Contradict themselves and then come back.
+House of Cards, and Fincher was saying to David Chase, one of the things that he likes about the narrative of long form television is you've got such a long time to lay out a story that your main character can actually contradict themselves, as humans do. Yeah, we are all contradictions. We're all hypocrites. We all change our minds, and all of that's just naturally part of being human. But within a feature film, you've only got two hours. You can't. You don't really have time to have the character contradict themselves and then come back.
 
 [00:27:56] Simone:  
 Yeah, because then it's not going to be.

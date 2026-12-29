@@ -47,7 +47,7 @@ You know, yeah.
 You guys know Scalzi and Pat, and a bunch of wonderful human beings.
 
 [00:01:07] Adam:  
-I love Pat. Did you see his tweet this weekend? he was on a plane and he said he was getting a pat down, and he went, " Oh yeah,
+I love Pat. Did you see his tweet this weekend? He was on a plane and he said he was getting a pat down, and he went, " Oh yeah,
 
 [00:01:16] Will:  
 Just work the hair."
@@ -959,7 +959,7 @@ And then the next night we watched Guardians Two, and the night after that we wa
 Wow,
 
 [00:27:27] Adam:  
-Actually unparalleled for the past. Five years, and it's been feeling really nice to sit down and enjoy some long-form content because everything's been half an hour or an hour increments.
+Actually unparalleled for the past five years, and it's been feeling really nice to sit down and enjoy some long-form content because everything's been half an hour or an hour increments.
 
 [00:27:38] Will:  
 So I've been thinking about a Kickstarter that I want to do that's that ties into this because it is basically a time lock safe for your phone. So when you start watching a movie, you just put your phone in there, and it seals up, and you can't get it out no matter what. Well, for the next two hours and 30 minutes.
@@ -1142,7 +1142,7 @@ I'll tell you. DM me.
 Max's DMs are open.
 
 [00:35:25] Adam:  
-Is that we've had that every episode is going to include a lot of that iterative. Failure or iterative, not think things not quite working until maybe they do, and you know that tension is much more extant in this because I consider that one of my favorite stories to tell.
+Is that we've had that every episode is going to include a lot of that iterative failure or iterative, not think things not quite working until maybe they do, and you know that tension is much more extant in this because I consider that one of my favorite stories to tell.
 
 [00:35:45] Max:  
 There's a book I really like. I think it's called " 99 Things I Learned in Architecture School," and it's like a design theory book. And he has a list in there of things that are important to the creative process. And one of them that I think about all the time is part of becoming like creatively successful is learning to embrace as normal the anxiety of not knowing what to do next. And I think to people who I work with, I mean, I have many friends. I work with people who like they get an idea in their head and they're like, "What if I never have another idea? Like, this is it." Like, and part of it is part of it is no, is you have to be at peace with sometimes you don't know what to do next.

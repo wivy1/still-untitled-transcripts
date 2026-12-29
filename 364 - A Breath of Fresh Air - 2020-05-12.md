@@ -299,7 +299,7 @@ Well, and of all the things that we don't have control of in the world right now
 Yeah,
 
 [00:18:02] Adam:  
-Yeah. Also, doing this accuracy and watching all these videos of different machinists executing different builds I am starting to see the little pieces of equipment I never understood how they could be useful before, and now I am. For instance, there's a piece of machinist equipment called a sine bar, which is basically two rollers with a flat bar that's perfectly parallel to the bottom of the rollers, and when you want to make an angle, you look up a chart for the size sine bar you have, and it tells you exactly how many gauge blocks to stack underneath one of the rollers, and you will get this crazy accurate angle. And there's no other protractor or anything that will give you such an accurate angle as a sine bar. And I've never understood them. I've known about them for years, but I've never really gotten them. And now I'm like. Oh yeah, gotta! I need a sine bar now.
+Yeah. Also, doing this accuracy and watching all these videos of different machinists executing different builds I am starting to see the little pieces of equipment. I never understood how they could be useful before, and now I am. For instance, there's a piece of machinist equipment called a sine bar, which is basically two rollers with a flat bar that's perfectly parallel to the bottom of the rollers, and when you want to make an angle, you look up a chart for the size sine bar you have, and it tells you exactly how many gauge blocks to stack underneath one of the rollers, and you will get this crazy accurate angle. And there's no other protractor or anything that will give you such an accurate angle as a sine bar. And I've never understood them. I've known about them for years, but I've never really gotten them. And now I'm like. Oh yeah, gotta! I need a sine bar now.
 
 [00:19:04] Norm:  
 One thing to shift gears, I want to talk about is I know we love the Mandalorian. We've talked about the podcast, how much we really love the show, and it's on Disney Plus. And for people who may not know, there’s a like a compendium show that Disney has started releasing week by week. They're calling it Disney Gallery The Mandalorian. So it's their own in-house behind the scenes series. It's called Disney Galleries, so I presume they're going to do the same thing for like the MCU shows when those eventually come out. But this is in lieu of having a director's commentary for the TV show, which I would love as well.
@@ -596,7 +596,7 @@ Okay. Yeah. That it's an incredible. The fact that you can tell what's going on 
 The more I watch it, the more astounded I am by what the Russos were able to achieve. It is like a Mozart symphony in which you never don't hear the oboe.
 
 [00:37:53] Norm:  
-Well, and we could, as fan films or film fans, we can backseat direct and kind of cut these movies apart and take them apart, right? As we've done. In this podcast, but if you watch the deleted scenes, like there are some great deleted scenes on Disney Plus, you can watch even for Endgame.
+Well, and we could, as fan films or film fans, we can backseat direct and kind of cut these movies apart and take them apart, right? As we've done in this podcast, but if you watch the deleted scenes, like there are some great deleted scenes on Disney Plus, you can watch even for Endgame.
 
 [00:38:10] Adam:  
 Yep, yep,

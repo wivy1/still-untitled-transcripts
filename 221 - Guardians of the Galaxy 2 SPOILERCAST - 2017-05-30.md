@@ -221,7 +221,7 @@ And you end up with a little bit of a dissonance on the sequel sometimes, and th
 Yeah,
 
 [00:03:59] Norm:  
-And then gave it some heart and. And didn't let secondary characters fall by the wayside.
+And then gave it some heart and didn't let secondary characters fall by the wayside.
 
 [00:04:05] Adam:  
 It also, both movies take their time to get around to their point. Well, both movies are just kind of like here's a world, and you're kind of swirling around in it. What I mean is, is that for some movies, there's this capital P plot. Is everything all right with the sound?

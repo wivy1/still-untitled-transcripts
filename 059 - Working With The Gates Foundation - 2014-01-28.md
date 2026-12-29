@@ -494,7 +494,7 @@ So we're almost done shooting, and the director says, Adam. Do you want to tell 
 Well, they had only the best people.
 
 [00:14:39] Adam:  
-I know that you could be listening to this and thinking, " Well, Adam has to say that because this is a public outreach thing, and he believes in the mission, and he would have to say that." But it's totally freaking true. These were great people to work with. It is really rare that we get pitched something that we instantly want to do. Number one, that we have time to do. Number two, and that the people we're working with get us, we get them, and doing it is really easy and fun. Number three, and this Fulfilled all of that.
+I know that you could be listening to this and thinking, "Well, Adam has to say that because this is a public outreach thing, and he believes in the mission, and he would have to say that." But it's totally freaking true. These were great people to work with. It is really rare that we get pitched something that we instantly want to do. Number one, that we have time to do. Number two, and that the people we're working with get us, we get them, and doing it is really easy and fun. Number three, and this Fulfilled all of that.
 
 [00:15:04] Will:  
 That's fantastic.
@@ -665,7 +665,7 @@ That turns out to be the way.
 Let's come up.
 
 [00:21:49] Adam:  
-That turns out to be the way that I keep it from being awkward and to my best ability. I want to make the interaction engaging and fun for the person I'm meeting. I want them to go, " Oh, that was really cool." So that's actually. Always the thing that's running through my mind, and that actually makes the interaction really. Excuse me. That makes it good.
+That turns out to be the way that I keep it from being awkward and to my best ability. I want to make the interaction engaging and fun for the person I'm meeting. I want them to go, "Oh, that was really cool." So that's actually. Always the thing that's running through my mind, and that actually makes the interaction really. Excuse me. That makes it good.
 
 [00:22:07] Will:  
 That makes it more

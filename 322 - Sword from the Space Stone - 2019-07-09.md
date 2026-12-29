@@ -80,7 +80,7 @@ amazing, amazing. I went to Portland to see my in-laws for the fourth, which was
 Perfect.
 
 [00:00:59] Adam:  
-And then I went and gave a talk on Friday night. In Phoenix at Mensa's annual convention.
+And then I went and gave a talk on Friday night in Phoenix at Mensa's annual convention.
 
 [00:01:06] Will:  
 Wow!
@@ -704,7 +704,7 @@ like that was yeah yeah but it was
 so it's
 
 [00:16:00] Will:  
-it's it is a lovely lovely exercise. In making there's some single player stuff in there. Don't if you're not like the single player stuff exists to show you what you can do with the editor, basically.
+it's it is a lovely lovely exercise in making. There's some single player stuff in there. Don't if you're not like the single player stuff exists to show you what you can do with the editor, basically.
 
 [00:16:12] Adam:  
 Right, right.

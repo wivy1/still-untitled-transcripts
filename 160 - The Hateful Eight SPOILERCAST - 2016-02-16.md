@@ -698,7 +698,7 @@ And he said he would never do the movie because the script was leaked. And then
 This was a big brouhaha a couple
 
 [00:13:01] Norm:  
-Years back. And then so what got the movie made, or what compelled Tarantino to make the movie, was then a live reading of the script. And there was a theater event where he and some of his regulars got together and they did a reading of it line by line. He narrated and did all the, and the reaction to that was so good that he felt like they then he should make this movie. And one of the reasons he got the movie made and they allowed him to make the movie, or he allowed the movie to be made, was that he got to also play with the Panavision 70 millimeter, which there's been a lot of discussion about his use of it. But I mean, I think just bring the format back and allowing to film and edit. In that format, I think is a great moment for modern film.
+Years back. And then so what got the movie made, or what compelled Tarantino to make the movie, was then a live reading of the script. And there was a theater event where he and some of his regulars got together and they did a reading of it line by line. He narrated and did all the, and the reaction to that was so good that he felt like they then he should make this movie. And one of the reasons he got the movie made and they allowed him to make the movie, or he allowed the movie to be made, was that he got to also play with the Panavision 70 millimeter, which there's been a lot of discussion about his use of it. But I mean, I think just bring the format back and allowing to film and edit in that format, I think, is a great moment for modern film.
 
 [00:13:40] Will:  
 I would love to see the first what two parts that are that happened on the trail, in that

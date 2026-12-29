@@ -947,7 +947,7 @@ The no face walk was a unique one because it was highly performative. Usually, I
 Mm-hmm.
 
 [00:25:01] Adam:  
-I wanted it to not quite feel like it was connected. And then I just wandered the floor yelling, " Sen, where are you, Sen? What have you done to me? I'm hungry. You better bring me some food. Yeah, and I just did that for 45 minutes.
+I wanted it to not quite feel like it was connected. And then I just wandered the floor yelling, "Sen, where are you, Sen? What have you done to me? I'm hungry. You better bring me some food." Yeah, and I just did that for 45 minutes.
 
 [00:25:16] Will:  
 Did you? Have you? Has the video gone up yet?
@@ -1175,7 +1175,7 @@ I'm a reasonable person.
 Casual Hela,
 
 [00:31:50] Adam:  
-Yes, casual Hela, and perfect costume with silicone appliques over the cloth costume. But then she had this extra layer of like a pill pattern, like a screen pattern on the fabric, and I'm not used to seeing this. And I said, " Is this a fabric you bought with this texture on? She said, " No, she used a Cricut machine to cut out the pattern out of a semi-gloss iron-on applique."
+Yes, casual Hela, and perfect costume with silicone appliques over the cloth costume. But then she had this extra layer of like a pill pattern, like a screen pattern on the fabric, and I'm not used to seeing this. And I said, "Is this a fabric you bought with this texture on?" She said, "No, she used a Cricut machine to cut out the pattern out of a semi-gloss iron-on applique."
 
 [00:32:20] Will:  
 Wow, and then she lined it up,
@@ -1262,7 +1262,7 @@ Oh wow!
 The first thing I asked was I connected the dots because I heard about this yesterday. I was like, Phoebe Waller-Bridge hosted that night.
 
 [00:34:40] Adam:  
-Yes, she did, and Tay-Tay was the musical. actor.
+Yes, she did, and Tay-Tay was the musical actor.
 
 [00:34:43] Will:  
 Yeah,

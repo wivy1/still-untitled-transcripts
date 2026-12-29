@@ -473,7 +473,7 @@ No, no, no, with a Smashing Pumpkins.
 Yes, and there are just feats of editing. And sometimes, even if the film ends up not being great, to have just that moment in time where you were excited about the movie for the trailer and that told the story, that glimpse of it is totally fine. I'm happy to have that.
 
 [00:12:26] Adam:  
-So, speaking of trailers that were way better than the movie, I watched a thing just this morning, Nerdwriter's piece on how passengers would be far more watchable. If you watched it in a complete, if they cut it in a totally different order,
+So, speaking of trailers that were way better than the movie, I watched a thing just this morning, Nerdwriter's piece on how passengers would be far more watchable if you watched it in a complete, if they cut it in a totally different order,
 
 [00:12:40] Norm:  
 So yeah, passengers is.

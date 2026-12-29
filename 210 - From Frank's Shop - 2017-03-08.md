@@ -296,7 +296,7 @@ Yep.
 Yeah.
 
 [00:14:11] Adam:  
-And then that's the only time that happens in the movie that he's three steps ahead of his opponents, and that may be what bothered me. Is in the first movie he was kind of like always a step ahead, and you couldn't see into his head. And in this one, just like the ending of him running, I felt like the whole movie he's just running, and that that I felt it was it exhausted me.
+And then that's the only time that happens in the movie that he's three steps ahead of his opponents, and that may be what bothered me is in the first movie he was kind of like always a step ahead, and you couldn't see into his head. And in this one, just like the ending of him running, I felt like the whole movie he's just running, and that that I felt it was it exhausted me.
 
 [00:14:34] Norm:  
 You're right that the latter half absolutely

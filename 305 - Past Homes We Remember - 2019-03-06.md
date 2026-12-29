@@ -692,7 +692,7 @@ Oh my god! Directed by Rian Johnson.
 Directed by Rian Johnson, and that happens early enough in the final season that you really the
 
 [00:20:20] Adam:  
-Ozymandias? episode eight of the final season.
+Ozymandias? Episode eight of the final season.
 
 [00:20:20] Norm:  
 Yeah, it is

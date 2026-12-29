@@ -101,7 +101,7 @@ Right.
 So my headcanon for Zojirushi's existence, and I don't want to. I don't get one of them.
 
 [00:02:14] Adam:  
-Is it somewhere they've got a gasket specialist? that's off the hook.
+Is it somewhere they've got a gasket specialist? That's off the hook.
 
 [00:02:17] Will:  
 Yes. Sometime in the '50s, there was a gasket company. They were like, we need to round up all the vertical interests around gaskets. And that's what they did. So they like locked down all the Japanese industries that involved gasket making.

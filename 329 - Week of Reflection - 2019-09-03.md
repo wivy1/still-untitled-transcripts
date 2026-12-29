@@ -581,7 +581,7 @@ You end up getting. I end up with institutional memory. Like, oh, they do a lot 
 You're doing the Phil Collins drum fill there, yeah.
 
 [00:15:38] Adam:  
-Yeah. But no, I'm actually I appreciate that. What I'm really seeking every time is the flow state, not the memorization state. Of like, here they come, da, da, da, da. So it was really fun to stick like yesterday. I burned through eight levels that I had not gotten to expert in on expert. On the first try on each, like I have made a real, I progressed to the next level.
+Yeah. But no, I'm actually I appreciate that. What I'm really seeking every time is the flow state, not the memorization state. Of like, here they come, da, da, da, da. So it was really fun to stick like yesterday. I burned through eight levels that I had not gotten to expert in on expert on the first try on each, like I have made a real, I progressed to the next level.
 
 [00:15:59] Will:  
 It occurs to me that using a game like this, probably it's burned for Beat Saber on you now, is a way to quantify how quickly you can learn new skills, like how people in general can learn new skills.

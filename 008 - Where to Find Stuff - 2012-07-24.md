@@ -107,13 +107,13 @@ I would go in and I’d go. The hardware store guy would go, "What do you need?"
 Yeah.
 
 [00:03:00] Adam:  
-I'm making this thing, and I need a chrome ring. That's about 10 inches in diameter. Do you have something like that? And he goes, " Well, what are you making?"
+I'm making this thing, and I need a chrome ring. That's about 10 inches in diameter. Do you have something like that? And he goes, "Well, what are you making?"
 
 [00:03:10] Will:  
 And then it’s just a -
 
 [00:03:10] Adam:  
-You got to pause and you go, " How much do I tell?" Okay, I'm making a spacesuit. And sometimes they'll even go, " Well, you can't make one of those with one of those," or like what? And then other times they'll go, " Yeah, I don't think anyone makes anything like that." Yeah. And I think why would you try and stop me?
+You got to pause and you go, "How much do I tell?" Okay, I'm making a spacesuit. And sometimes they'll even go, "Well, you can't make one of those with one of those," or like what? And then other times they'll go, "Yeah, I don't think anyone makes anything like that." Yeah. And I think why would you try and stop me?
 
 [00:03:27] Will:  
 Yeah.

@@ -263,7 +263,7 @@ They are really all they absolutely we're talking about small increments here. B
 Like the Maya Rudolph, Kristen Wiig segment was brilliant, really, really funny, but went on like, you know, it went on a real long time.
 
 [00:04:59] Adam:  
-Also, I, some part of Twitter that I was intersecting with this morning was really upset about that whole bit about how they were somehow insulting people in film, and I'm like, no, they're making fun. Of people not knowing how come on, let's have a joke about some meta analysis here.
+Also, I, some part of Twitter that I was intersecting with this morning was really upset about that whole bit about how they were somehow insulting people in film, and I'm like, no, they're making fun of people not knowing how come on, let's have a joke about some meta analysis here.
 
 [00:05:14] Will:  
 Well, I mean, they did the same thing later with the DP when Will Ferrell and I can't remember who he's out with did the DP nomination,
@@ -617,7 +617,7 @@ Well, I was talking about Thelma Louise.
 I know what you were talking about.
 
 [00:13:09] Adam:  
-So I remember hearing a conversation that Brad Pitt and Matt Damon had while on the set of Ocean's Eleven, and I think it was that one of the Bourne movies was coming out. Something was coming out that Damon was the lead face of the franchise, and he said he was nervous about it. And Brad Pitt goes, " Try taking down a studio, which apparently Legends of the Fall. When when when Legends of the Fall tanked, it took the studio that made it with it.
+So I remember hearing a conversation that Brad Pitt and Matt Damon had while on the set of Ocean's Eleven, and I think it was that one of the Bourne movies was coming out. Something was coming out that Damon was the lead face of the franchise, and he said he was nervous about it. And Brad Pitt goes, "Try taking down a studio," which apparently Legends of the Fall. When when when Legends of the Fall tanked, it took the studio that made it with it.
 
 [00:13:35] Will:  
 Wow.
@@ -1169,7 +1169,7 @@ Did you engage? So, one of the things that is both most fascinating and-.
 Did you drink the blue milk? Is that what you're gonna ask?
 
 [00:30:48] Will:  
-No, no, no. We know it's not milk, Adam. He, like the thing that is interesting to me about Batuu is that Disney has the world of technology at their hand, and rather than try to build like automated. Characters that people can interact with. They were just like we're just paying a bunch of people to walk around in character and engage with the audience. Like, did you-
+No, no, no. We know it's not milk, Adam. He, like the thing that is interesting to me about Batuu is that Disney has the world of technology at their hand, and rather than try to build like automated characters that people can interact with. They were just like we're just paying a bunch of people to walk around in character and engage with the audience. Like, did you-
 
 [00:31:08] Norm:  
 I didn't do a lot of that character interaction.

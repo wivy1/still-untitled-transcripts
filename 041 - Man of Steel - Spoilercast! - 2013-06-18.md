@@ -1007,13 +1007,13 @@ The pacing and the writing. I thought some of the writing needed to be tightened
 Just the dialogue?
 
 [00:20:11] Norm:  
-If you're watching a movie and you hear a line, you go, " Hmm, I wish they could have said exactly what they said, but use more elegant words." And if you're thinking that, then you shouldn't have to think that. You want to, I, for these type of blockbuster movies, especially like the fanboy superhero movies, I rate them in terms of like chills per metric of time.
+If you're watching a movie and you hear a line, you go, "Hmm, I wish they could have said exactly what they said, but use more elegant words." And if you're thinking that, then you shouldn't have to think that. You want to, I, for these type of blockbuster movies, especially like the fanboy superhero movies, I rate them in terms of like chills per metric of time.
 
 [00:20:30] Will:  
 Yeah, everything they say should be clever,
 
 [00:20:31] Norm:  
-And everything should be like, " Oh, that was." That was really well written, or I got a chill from that
+And everything should be like, "Oh, that was." That was really well written, or I got a chill from that
 
 [00:20:36] Adam:  
 Having having you know just having the tiniest limited experience I have with writing stuff and then producing it. I get the feeling sometimes in these movies that early on in the process somebody writes down something thinking we're going to fix that later, we're going to refine that later, and then it doesn't get refined, and you end up feeling like a good chunk, maybe 10% of the script just feels like a first run.

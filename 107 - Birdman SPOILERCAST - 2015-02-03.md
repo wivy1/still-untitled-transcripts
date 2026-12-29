@@ -302,7 +302,7 @@ It was.
 I am so sorry.
 
 [00:06:40] Will:  
-There is a moment. There was a moment that I recognized as I was watching that film at the end. That if they had just stopped it right then, it would have just been bad instead of terrible.
+There is a moment. There was a moment that I recognized as I was watching that film at the end, that if they had just stopped it right then, it would have just been bad instead of terrible.
 
 [00:06:49] Adam:  
 Oh, you know,
@@ -425,7 +425,7 @@ Yeah. Sorry guys, we do talk outside of the podcast.
 We had a wet space conversation.
 
 [00:08:53] Will:  
-Meat space. Meat space. Wet space is completely different. Those are for special times. The the basically the upshot is that she had each individual group of people or main character. And then she showed what they were doing at any given time. Which, if you think about the climaxes of some of those books, there are sometimes like 10 or 12 groups of people, and she just literally had a piece of like notebook paper where she had boxes across the top that had the groups of people, and then time was going down the left side, and what they were doing was filling in the blocks along the way. It was amazing,
+Meat space. Meat space. Wet space is completely different. Those are for special times. The the basically the upshot is that she had each individual group of people or main character. And then she showed what they were doing at any given time, which, if you think about the climaxes of some of those books, there are sometimes like 10 or 12 groups of people, and she just literally had a piece of like notebook paper where she had boxes across the top that had the groups of people, and then time was going down the left side, and what they were doing was filling in the blocks along the way. It was amazing,
 
 [00:09:23] Adam:  
 And that's actually the same thing that Kubrick did with the file cabinet about Napoleon.

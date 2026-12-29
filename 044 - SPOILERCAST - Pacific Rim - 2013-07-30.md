@@ -251,7 +251,7 @@ I haven't seen a movie this widely reviewed in a while.
 Yeah there are some people like, ah, what a ridiculous, stupid movie. But for the most part, it seems to me. I mean, and
 
 [00:05:57] Will:  
-Just to be clear, I came out and said, " What a ridiculous, stupid movie!"
+Just to be clear, I came out and said, "What a ridiculous, stupid movie!"
 
 [00:05:58] Adam:  
 Well, I mean, it's. I'm called back to a memory I had at a cocktail party years and years ago. Con Air had just come out. I went to see it and enjoyed the spit out of it.
@@ -332,7 +332,7 @@ We're in a segue to a segue
 Yeah
 
 [00:07:46] Adam:  
-I am at a cocktail party and there's a guy there going ah Con Air no again I remind you it had just come out like three days before. What a piece of shit that movie was! God, I hated it. And I, it occurred to me, and I asked, " You have to tell me what you were expecting."
+I am at a cocktail party and there's a guy there going ah Con Air no again I remind you it had just come out like three days before. What a piece of shit that movie was! God, I hated it. And I, it occurred to me, and I asked, "You have to tell me what you were expecting."
 
 [00:08:03] Will:  
 Yeah,
@@ -617,7 +617,7 @@ So then, to loop back around,
 Yeah,
 
 [00:16:00] Will:  
-There was a lot of nitpicking. Like it was a film that critics came out and were like, " Well, you know, blah blah blah," didn't have character development. Why were they building the wall? Blah blah. There was a lot of stuff as with any giant action movie that hundreds of people touch. There is some stuff that doesn't make sense.
+There was a lot of nitpicking. Like it was a film that critics came out and were like, "Well, you know, blah blah blah," didn't have character development. Why were they building the wall? Blah blah. There was a lot of stuff as with any giant action movie that hundreds of people touch. There is some stuff that doesn't make sense.
 
 [00:16:16] Adam:  
 Yeah,

@@ -86,7 +86,7 @@ Right.
 Flight.
 
 [00:02:53] Adam:  
-So then you just. Think of - I start to think about all the things about what it's like to be a different kind of animal, right? Like we move around the world, we understand the topology, topography of our world. We have proprioception and situational awareness, and so does a shark. But in the open ocean, it's a completely different awareness than we have. There's warmth, there's cold, there's currents, and all of this is information to it that is a landscape,
+So then you just. Think of - I start to think about all the things about what it's like to be a different kind of animal, right? Like we move around the world. We understand the topology, topography of our world. We have proprioception and situational awareness, and so does a shark. But in the open ocean, it's a completely different awareness than we have. There's warmth, there's cold, there's currents, and all of this is information to it that is a landscape,
 
 [00:03:16] Will:  
 Yeah,
@@ -344,10 +344,10 @@ People got to watch the video for this.
 Yes. Yeah.
 
 [00:07:58] Adam:  
-We're going to do a video of this. I recently collected a new spacesuit by my new friend. And master spacesuit replicator Ryan Nagata. Is it Nagata or Nagata?
+We're going to do a video of this. I recently collected a new spacesuit by my new friend and master spacesuit replicator Ryan Nagata. Is it Nagata or Nagata?
 
 [00:08:12] Norm:  
-Nagata, I think. Okay. Now we met Ryan. I met Ryan at the RPF prop party this year, which was at Frank's shop. And there was actually a video on tested where I chat with Ryan about his spacesuits. He had a Mercury suit, so he has one he built. While you were building yours, completely independent.
+Nagata, I think. Okay. Now we met Ryan. I met Ryan at the RPF prop party this year, which was at Frank's shop. And there was actually a video on tested where I chat with Ryan about his spacesuits. He had a Mercury suit, so he has one he built while you were building yours, completely independent.
 
 [00:08:29] Adam:  
 Yep.

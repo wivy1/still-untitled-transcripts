@@ -125,7 +125,7 @@ That was so fun. Yeah.
 That was crazy fun.
 
 [00:01:46] Norm:  
-Yeah. It was a bunch of people from the tested team for a project that will be on the site in the coming months. But we can talk about how fun it was just to get out. We've threatened to do this for a long time, and Adam, I know. You are a big fan of camping.
+Yeah. It was a bunch of people from the tested team for a project that will be on the site in the coming months. But we can talk about how fun it was just to get out. We've threatened to do this for a long time, and Adam, I know you are a big fan of camping.
 
 [00:02:01] Adam:  
 I'm a fan of camping. I'm also I'm a gearhead, so I love the idea of bivouacking, sorting, making sure you have plans for every contingency. We did discover on this camping trip, to my shame and horror, that I did not have salt.

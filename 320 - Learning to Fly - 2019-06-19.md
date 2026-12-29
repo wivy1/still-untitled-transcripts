@@ -1355,7 +1355,7 @@ When she's talking, when she's breaking the so, okay, spoilers. And we talked ab
 [unclear: Maybe you didn’t understand this].
 
 [00:36:12] Adam:  
-Yeah. but this is she turns she breaks the fourth wall constantly throughout the series to talk to us, the viewer, and in the second season towards the end, the priest who she's flirting with sees her do it and comments on it, and it's like cracking the world open when it happens. I've never been so shocked by a brand new thing watching some new piece of media.
+Yeah. But this is she turns she breaks the fourth wall constantly throughout the series to talk to us, the viewer, and in the second season towards the end, the priest who she's flirting with sees her do it and comments on it, and it's like cracking the world open when it happens. I've never been so shocked by a brand new thing watching some new piece of media.
 
 [00:36:42] Will:  
 I knew it was coming, and I still gasped, right? Like it was. It was, Yeah.

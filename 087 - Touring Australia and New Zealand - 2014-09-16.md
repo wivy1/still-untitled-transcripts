@@ -299,7 +299,7 @@ It's produced out of Beyond Productions in Sydney.
 The response or the fan reaction and your interactions with the audience, what is that like?
 
 [00:08:12] Adam:  
-On that front, it was great. It was a good portion of every audience knew that we were an Australian show, and we talked about that at every performance. That we consider the show's sense of humor to be deeply Australian in that Anglo-Saxon taking the piss way. Hmm. So after Melbourne, I think, how did it work? I think Melbourne, then Adelaide, then Perth, then Brisbane. But I could be wrong about that order.
+On that front, it was great. It was a good portion of every audience knew that we were an Australian show, and we talked about that at every performance, that we consider the show's sense of humor to be deeply Australian in that Anglo-Saxon taking the piss way. Hmm. So after Melbourne, I think, how did it work? I think Melbourne, then Adelaide, then Perth, then Brisbane. But I could be wrong about that order.
 
 [00:08:37] Will:  
 We're not going to judge you. There's not a quiz.

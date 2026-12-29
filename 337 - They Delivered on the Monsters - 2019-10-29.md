@@ -212,7 +212,7 @@ In the artwork.
 Yeah,
 
 [00:09:00] Adam:  
-In the art. So on the big wall that Michelangelo painted in his 60s, on the back wall, there's a figure over top. That literally looks like it's carved and sitting out from the wall. And as you look up and you see the nine panels of the three different God creating the Earth, Adam and Eve, and then Noah and the flood - the three panels for each. As you stand at each crossover, if you are directly underneath it, the perspective works for you right there and only there. Wow. And the other stuff looks slightly farther away. But then, as you get underneath each one, the perspective has this effect of kind of making all the colors pop because the shadows are all in the right place.
+In the art. So on the big wall that Michelangelo painted in his 60s, on the back wall, there's a figure over top that literally looks like it's carved and sitting out from the wall. And as you look up and you see the nine panels of the three different God creating the Earth, Adam and Eve, and then Noah and the flood - the three panels for each. As you stand at each crossover, if you are directly underneath it, the perspective works for you right there and only there. Wow. And the other stuff looks slightly farther away. But then, as you get underneath each one, the perspective has this effect of kind of making all the colors pop because the shadows are all in the right place.
 
 [00:09:46] Unknown speaker:  
 Wow.

@@ -65,7 +65,7 @@ But not a literal X-ray. A lot of inferences and a lot of just guessing, and usi
 Yeah. So we use pretty standard off-the-shelf remote sensing software. So it's the same software that you know biologists use to map different parts of the rainforest, or that meteorologists use to look at look for differences in climate.
 
 [00:03:04] Adam:  
-And in addition, you're crowdsourcing. This discovery process - that's one of the things I find most exciting about this - is you're giving civilians a chance to join in the journey.
+And in addition, you're crowdsourcing this discovery process - that's one of the things I find most exciting about this - is you're giving civilians a chance to join in the journey.
 
 [00:03:15] Sarah:  
 So yeah, so there are only a couple hundred of us space archaeologists around the world. Maybe maybe there's a couple thousand, but you look at where we've lived over the last you know several hundred thousand years. There are millions and millions of archaeological sites out there to discover. And so, a couple years ago, I started an organization called GlobalXplorer, and it's an online citizen science crowdsourcing platform, and it allows anyone in the world to help look at satellite imagery and find sites. And we've had I think about 84,000, 85,000 people from over 100 countries, and they found almost 30,000 potential archaeological features in Peru alone.

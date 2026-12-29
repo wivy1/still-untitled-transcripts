@@ -383,7 +383,7 @@ I mean, he doesn't live that far away. He's in Santa Fe.
 But he was too busy smashing somebody's guitar. I think the weirdest smash guitar smash I've ever seen. It was amazing.
 
 [00:07:34] Norm:  
-Something that's you notice when wearing the Star Trek uniform. We did a video about it. Also, is that there's a trend in Hollywood of the small small logo making like pattern.
+Something that's you notice when wearing the Star Trek uniform - we did a video about it also - is that there's a trend in Hollywood of the small small logo making like pattern.
 
 [00:07:44] Adam:  
 The little repeated pattern. And it started with Spider Man.

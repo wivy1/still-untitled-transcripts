@@ -566,7 +566,7 @@ No, it's totally funny.
 It's totally funny, but it's also kind of intense.
 
 [00:12:49] Norm:  
-It's emotionally intense at some parts, which is a surprise and a nice surprise. There's actually some trauma. This is a Adult Swim Cartoon Network show, and it is on its face a parody. Of the relationship between Doc Brown and Marty McFly, in Back to the Future,
+It's emotionally intense at some parts, which is a surprise and a nice surprise. There's actually some trauma. This is a Adult Swim Cartoon Network show, and it is on its face a parody of the relationship between Doc Brown and Marty McFly, in Back to the Future,
 
 [00:13:06] Will:  
 The thing that's just kind of hinted at, right?

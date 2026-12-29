@@ -38,7 +38,7 @@ Yeah.
 Will and I, as we have these past two years, now working with you, is there a weird time dilation effect that you feel?
 
 [00:00:50] Adam:  
-It's just that, like every now and then, I look up and I think, " Oh my gosh, a month has passed," and you know, something that like we were at DragonCon what 12 days ago or something, right? Like 14 days ago,
+It's just that, like every now and then, I look up and I think, "Oh my gosh, a month has passed," and you know, something that like we were at DragonCon what 12 days ago or something, right? Like 14 days ago,
 
 [00:01:01] Norm:  
 About two weeks ago.

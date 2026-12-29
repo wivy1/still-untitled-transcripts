@@ -200,7 +200,7 @@ Yeah,
 And I'd like to make one that's a little more proportionally smaller.
 
 [00:04:30] Will:  
-Well, the thing that struck me about walking around with you at Comic Con while you were wearing the Chewbacca costume is that everybody who saw you was like, " Can I have a hug?"
+Well, the thing that struck me about walking around with you at Comic Con while you were wearing the Chewbacca costume is that everybody who saw you was like, "Can I have a hug?"
 
 [00:04:37] Adam:  
 Yes,
@@ -623,7 +623,7 @@ I mean, it's one of those things when you like browse Wikipedia and you go to a 
 Yep.
 
 [00:21:55] Norm:  
-Right? And you read that's like. A small fraction of the stories that you get from reading these kind of magazines.
+Right? And you read that's like a small fraction of the stories that you get from reading these kind of magazines.
 
 [00:22:03] Will:  
 I want to go back and read the stuff from there, like the early CG stuff when we when they were starting to do CG characters for the first time, like Lord of the Rings and Harry Potter and episodes one and two. I want to go back and read the conversations that are in there about that time period because that stuff

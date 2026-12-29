@@ -350,7 +350,7 @@ And then, from the most elaborate cosplay to something relatively simple but sup
 It was great, and she was lit. And on the inside, she had lines of LED lights. She agreed with me that whenever you light like that, you just look fantastic.
 
 [00:20:56] Kishore:  
-Wait, she. She hollowed out the Macintosh,
+Wait, she hollowed out the Macintosh,
 
 [00:20:56] Adam:  
 Yes.

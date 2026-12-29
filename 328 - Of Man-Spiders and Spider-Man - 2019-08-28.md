@@ -233,7 +233,7 @@ I didn't actually watch the video, and I was like, I really should have committe
 Well, in the moment, it's like with every cosplay, you feel, and also maybe it's appropriate for Star Lord. You feel more awesome than you actually.
 
 [00:06:09] Adam:  
-No, no, I should have committed more. I wanted to go. Farther, I wanted more dancing. I should have done a couple of twirls. That's all I'm thinking.
+No, no, I should have committed more. I wanted to go farther, I wanted more dancing. I should have done a couple of twirls. That's all I'm thinking.
 
 [00:06:16] Will:  
 To play Star Lord, you need a certain level of complete

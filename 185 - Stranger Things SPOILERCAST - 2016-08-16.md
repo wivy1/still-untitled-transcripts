@@ -1001,7 +1001,7 @@ Yeah, and he's not - he doesn't have a huge physical presence. He's a slight man
 And you get the sense that it's not just her that he can manipulate. When one of his subordinates walks into the Upside Down, and then he looks at him almost for approval. Yeah. Like you get that he has that kind of control over everyone.
 
 [00:27:09] Adam:  
-And they still left a whole wholly unanswered what the Upside Down actually is. I have this interesting idea that that that the whole that the show is positing that the idea of second sight of being able to see things at a distance or temporally shifted involves busting. A hole through the space-time continuum, and that the upside down is like this universe. I mean, that reveal when Barb wakes up in the upside down, and you realize that she's in the pool, and then you have this greater understanding is so terrifying.
+And they still left a whole wholly unanswered what the Upside Down actually is. I have this interesting idea that that that the whole that the show is positing that the idea of second sight of being able to see things at a distance or temporally shifted involves busting a hole through the space-time continuum, and that the upside down is like this universe. I mean, that reveal when Barb wakes up in the upside down, and you realize that she's in the pool, and then you have this greater understanding is so terrifying.
 
 [00:27:44] Rebecca:  
 Yeah,

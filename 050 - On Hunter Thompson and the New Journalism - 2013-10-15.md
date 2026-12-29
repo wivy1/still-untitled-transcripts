@@ -554,7 +554,7 @@ This is I think in the early '70s. Okay, Muhammad Ali is at his peak, and he is 
 That's gold,
 
 [00:13:46] Adam:  
-Right? Yeah. So they get into the same room, and it's like you know midnight, and Ali shouldn't even be awake according to his training schedule. And he and Thompson start talking, and they're having a great time. They totally get along great. And Thompson is giving him advice for how he should like big up his image, and he says, " Wait a minute, I've got it. I've got it in my room. I'm going to bring it back." And he goes into his room, and he's got some of his people there, right? He goes into his room, and he comes back in a gorilla mask.
+Right? Yeah. So they get into the same room, and it's like you know midnight, and Ali shouldn't even be awake according to his training schedule. And he and Thompson start talking, and they're having a great time. They totally get along great. And Thompson is giving him advice for how he should like big up his image, and he says, "Wait a minute, I've got it. I've got it in my room. I'm going to bring it back." And he goes into his room, and he's got some of his people there, right? He goes into his room, and he comes back in a gorilla mask.
 
 [00:14:21] Will:  
 Hunter Thompson.
@@ -947,7 +947,7 @@ I do. I do. But yeah, Hunter Thompson was saturated in our culture at the time t
 So this is something you may know. Is the character Gonzo on Muppets?
 
 [00:24:40] Adam:  
-I do not know. That's a great question, and I have no idea. Even though I know Dave Goelz, who is Gonzo, is the voice of Gonzo and the puppeteer. I've never asked him. I don't know why.
+I do not know. That's a great question, and I have no idea. Even though I know Dave Goelz, who is Gonzo, is the voice of Gonzo and the puppeteer, I've never asked him. I don't know why.
 
 [00:24:54] Will:  
 We got to get to the bottom of this.

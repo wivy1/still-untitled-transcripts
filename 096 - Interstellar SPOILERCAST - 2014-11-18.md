@@ -323,7 +323,7 @@ I was too.
 So instead of outright hating it, I was just disappointed. There's a difference.
 
 [00:05:36] Adam:  
-Okay, I didn't outright hate it, but Norm told me before I saw it. He said, " There's going to be a point in this movie where you go, 'Ah, crap.'
+Okay, I didn't outright hate it, but Norm told me before I saw it. He said, "There's going to be a point in this movie where you go, 'Ah, crap.'"
 
 [00:05:45] Will:  
 Hold on, was it Anne Hathaway's bit?

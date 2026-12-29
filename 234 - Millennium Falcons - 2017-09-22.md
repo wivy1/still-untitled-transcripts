@@ -662,7 +662,7 @@ You mean the filming, the way they filmed it, the way. Yeah,
 Tell me that they did film it though, because my concern is always now that it's CG. You know, when you see what they can do with car commercials, even or with every car scene in a film, you worry now that it might. Is this real? Is it practical? Or is this a CG effect?
 
 [00:29:42] Adam:  
-Well, so understand that even when they're doing CG for car commercials, they're using when one of the main things they're now using is a. A chassis,
+Well, so understand that even when they're doing CG for car commercials, they're using when one of the main things they're now using is a chassis,
 
 [00:29:51] Norm:  
 A platform,

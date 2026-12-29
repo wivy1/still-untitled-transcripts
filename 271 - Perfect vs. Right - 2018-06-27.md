@@ -512,7 +512,7 @@ Yeah, so it should be updated.
 Oh, that's great. So even the Freedom Tower, which is relatively new,
 
 [00:14:32] Adam:  
-Yeah, yeah, and so there is also there is little wires for planes that take off at LaGuardia and land at Kennedy on little strings. It's it's. Gobsmacking to see it's something like 100 some 150,000 buildings.
+Yeah, yeah, and so there is also there is little wires for planes that take off at LaGuardia and land at Kennedy on little strings. It's gobsmacking to see it's something like 100 some 150,000 buildings.
 
 [00:14:47] Kishore:  
 I've never seen this.

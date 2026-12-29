@@ -221,7 +221,7 @@ Yeah, no, I was I would give the book about Alien, which I took out from the lib
 Wow.
 
 [00:14:40] Adam:  
-And so, uh, uh, yeah, and I took it out of the library in 1981, and it gave me nightmares just the pictures. In the book of all of Ron Cobb's and everybody's sketches
+And so, uh, uh, yeah, and I took it out of the library in 1981, and it gave me nightmares just the pictures in the book of all of Ron Cobb's and everybody's sketches
 
 [00:14:47] Unknown speaker:  
 And you know,

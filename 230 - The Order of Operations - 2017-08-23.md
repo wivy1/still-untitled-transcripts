@@ -410,7 +410,7 @@ Oh, so you had a different style.
 There's water connector, and that has a certain topography. Then there is the gas connectors, and the gas connectors are actually chiral. There's left hand ones and right hand ones, and so I had to keep track of all of. Ah, yeah, I'm getting chills just as. But it was deeply satisfying, and I'm about to send these out to have them anodized.
 
 [00:14:55] Norm:  
-I mean, the drawings that you made it makes me think of like programming almost. Like you remember, like those drawing programs, like drawing the what was that? The one that kids used back in the '90s, where you use a turtle and you. You program all your steps in, and draws a house or something. Okay, it's like that. Like you write out all your steps, and then you press execute.
+I mean, the drawings that you made it makes me think of like programming almost. Like you remember, like those drawing programs, like drawing the what was that? The one that kids used back in the '90s, where you use a turtle and you program all your steps in, and draws a house or something. Okay, it's like that. Like you write out all your steps, and then you press execute.
 
 [00:15:14] Adam:  
 Do you do planning in longhand on big projects? Do you sit down and sketch, or do you what's your methodology?

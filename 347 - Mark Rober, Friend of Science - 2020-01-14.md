@@ -140,7 +140,7 @@ So I'm just slowly sloughing it off and making this much more of a directed cost
 But you're also not the builder that would like have a digital repository of shapes and then want to browse through that way and 3D print one. Like you would want something immediate if you were to build something.
 
 [00:03:18] Adam:  
-Ah, no, actually, now I see that the prop builds I do are much more sort of focused and directed to replicate a specific thing, rather than like, oh, this is a cool shape I could use that in a something someday. That's the kind of stuff I'm getting rid of.
+Ah, no, actually, now I see that the prop builds I do are much more sort of focused and directed to replicate a specific thing, rather than like, oh, this is a cool shape. I could use that in a something someday. That's the kind of stuff I'm getting rid of.
 
 [00:03:32] Mark Rober:  
 Yeah.

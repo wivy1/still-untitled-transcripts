@@ -1019,7 +1019,7 @@ They liked it. Although, bear in mind, like I'd written the whole book before th
 Right.
 
 [00:40:56] Andy Weir:  
-So the editing process was pretty smooth. It was not a lot of changes at all. Mostly things like, " Oh, hey, here you have a scene that takes place back on Earth of the NASA guys, and they're all talking, but you never tell me where. You know, you never tell me are they in a meeting room? Are they on the phone? Are they at a restaurant? Are they at somebody's house?
+So the editing process was pretty smooth. It was not a lot of changes at all. Mostly things like, "Oh, hey, here you have a scene that takes place back on Earth of the NASA guys, and they're all talking, but you never tell me where. You know, you never tell me are they in a meeting room? Are they on the phone? Are they at a restaurant? Are they at somebody's house?"
 
 [00:41:11] Adam:  
 Oh, right.

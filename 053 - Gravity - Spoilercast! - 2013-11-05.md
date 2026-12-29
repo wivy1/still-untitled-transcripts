@@ -65,7 +65,7 @@ But most of it, most of what we talked about was just as an appreciation of the 
 And I worked on it for more than a year. And, you know, it was a really wonderful project to work on. So it was great to see it again. I have a higher opinion of the movie now than I did when it first came out.
 
 [00:01:02] Will:  
-It's interesting to me to hear you say, " Oh, I worked on that movie for a year, and then we saw maybe what a couple of dozen shots all told."
+It's interesting to me to hear you say, "Oh, I worked on that movie for a year, and then we saw maybe what a couple of dozen shots all told."
 
 [00:01:11] Adam:  
 Yeah,
@@ -302,7 +302,7 @@ Which is
 Which is wonderful.
 
 [00:06:40] Adam:  
-Yeah, no, and it is. It is. I don't remember the 3D. That's the thing about it. I don't remember going, " Oh, that's really cool 3D." I just remember being completely exhausted by how incredibly tense the film was.
+Yeah, no, and it is. It is. I don't remember the 3D. That's the thing about it. I don't remember going, "Oh, that's really cool 3D." I just remember being completely exhausted by how incredibly tense the film was.
 
 [00:06:54] Will:  
 It's a pretty subtle 3D. Like, there is not. I think there were a couple of times where something kind of flew out at you a little bit. Maybe an elbow came out of the screen a little bit.
@@ -524,7 +524,7 @@ Yeah, and
 He had to go on the radio and back up
 
 [00:12:42] Adam:  
-And mea culpa and say, " Okay, you know, it’s a tempest in a teapot here."
+And mea culpa and say, "Okay, you know, it’s a tempest in a teapot here."
 
 [00:12:47] Will:  
 It's not like we were watching the core and you know,
@@ -842,7 +842,7 @@ Lubinsky. Cuarón and Lubeski are absolutely - I mean, they're like doing Harryh
 Taking the pieces apart, putting them back together in a different way.
 
 [00:23:36] Adam:  
-I cannot wait to get the Cinefex about this movie. I'm going to read it twice. I was - I just want to say one other thing is that apparently Sandra Bullock, who, if you know her, apparently says, " Call me Sandy," and is every bit as nice and sweet as you could imagine. I know a couple people who know her. Was a machine and would sit in that chair in the box for nine hours at a stretch to get her stuff in. I mean, you only ever see two people on two people in this movie. It is her and Clooney, and Clooney's gone halfway through the movie. This whole movie is her in every single shot, and she just kills it. I
+I cannot wait to get the Cinefex about this movie. I'm going to read it twice. I was - I just want to say one other thing is that apparently Sandra Bullock, who, if you know her, apparently says, "Call me Sandy," and is every bit as nice and sweet as you could imagine. I know a couple people who know her. Was a machine and would sit in that chair in the box for nine hours at a stretch to get her stuff in. I mean, you only ever see two people on two people in this movie. It is her and Clooney, and Clooney's gone halfway through the movie. This whole movie is her in every single shot, and she just kills it. I
 
 [00:24:16] Will:  
 Yeah
@@ -992,7 +992,7 @@ Yep, yep.
 Because she's being held up by 12 wires.
 
 [00:28:05] Adam:  
-She's did a very, very incredible job at holding steady in that stuff, and they did a lot of, I think, from what I understand from the articles that I've read, and I've gone and read a whole crap ton of them. Did a ton of removal of that robot arm, but it allowed them a freedom. And repeatability of movement through the sets that you wouldn't have otherwise got. They also did a ton of building out the interiors of those sets in CG, from what I understand.
+She's did a very, very incredible job at holding steady in that stuff, and they did a lot of, I think, from what I understand from the articles that I've read, and I've gone and read a whole crap ton of them. Did a ton of removal of that robot arm, but it allowed them a freedom and repeatability of movement through the sets that you wouldn't have otherwise got. They also did a ton of building out the interiors of those sets in CG, from what I understand.
 
 [00:28:32] Will:  
 Oh, really? So those weren't practical sets.

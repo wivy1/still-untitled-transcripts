@@ -134,7 +134,7 @@ Louis.
 Yeah.
 
 [00:03:03] Adam:  
-Tarantino in the extra materials in the DVD, which is really worth watching, says. He wanted to make. He wanted to write a movie in which it felt like you were hanging out with the main characters. And I will say, having watched Jackie Brown four or five times over the years, it gets better every time I watch it. Ordell. Ordell.
+Tarantino in the extra materials in the DVD, which is really worth watching, says he wanted to make. He wanted to write a movie in which it felt like you were hanging out with the main characters. And I will say, having watched Jackie Brown four or five times over the years, it gets better every time I watch it. Ordell. Ordell.
 
 [00:03:23] Will:  
 Ordell. Yeah.  Same.

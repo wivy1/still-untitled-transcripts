@@ -1211,7 +1211,7 @@ Drawing and writing and talking to them and spending time, validating, and conve
 Well, and just to be clear, Neil is one of those people that when you go to a signing, he'll be there until two o'clock in the morning if that's how long it takes to get the last person signed.
 
 [00:29:43] Adam:  
-When I saw him at Comic Con, we were eating and talking about what he's been doing, and he said, " I've just signed 40,000 books."
+When I saw him at Comic Con, we were eating and talking about what he's been doing, and he said, "I've just signed 40,000 books."
 
 [00:29:49] Will:  
 Yeah, yeah. I mean, he is, and

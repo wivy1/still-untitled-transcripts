@@ -299,7 +299,7 @@ I saw all of that. I think that Spectre tries way too hard to tie all of the thi
 Shoehorned.
 
 [00:07:56] Adam:  
-And I can easily see. Actually, I could easily see how. We could be flies on the wall, and every meeting about this script looks like it's make. It looks like everyone is making very reasonable decisions. The script is absolutely; it's very solid. From a no, I think from a pacing and motivation standpoint, it the things make sense. Listen, way more than Quantum of Solace.
+And I can easily see. Actually, I could easily see how we could be flies on the wall, and every meeting about this script looks like it's make. It looks like everyone is making very reasonable decisions. The script is absolutely; it's very solid. From a no, I think from a pacing and motivation standpoint, it the things make sense. Listen, way more than Quantum of Solace.
 
 [00:08:24] Norm:  
 Well, Quantum of Solace is not

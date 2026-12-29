@@ -710,7 +710,7 @@ It's so delightful last night to live watch it with Twitter and hear the real ti
 Not a kids show.
 
 [00:22:19] Adam:  
-Not a kids show. And the press that I did the L.A. Times and USA Today and a bunch of other outlets really covered that. Peter Hartlaub Chronicle. It's been very gratifying. That the responses are coming back and people are really seeing that we made something that is both deeply part of the culture of Mythbusters and also new.
+Not a kids show. And the press that I did the L.A. Times and USA Today and a bunch of other outlets really covered that. Peter Hartlaub Chronicle. It's been very gratifying that the responses are coming back and people are really seeing that we made something that is both deeply part of the culture of Mythbusters and also new.
 
 [00:22:40] Norm:  
 I'd been on set a couple times and I'd not seen the cut of the episode, but what surprised me is that it did two things with the idea of a kid like a junior show. When I think about shows that feature kids you know Master Chef or American Ninja Warrior kids I feel like they can go in two directions. One, you can have kids are really impressive that then do things as an adult I am impressed by, and then two, you can have kids really live out a fantasy so the other kids can they are avatars for other kids for the aspiration of wish fulfillment. I think this has both of that where they are clearly in fantasy camp, right? They're having a time of their lives,
@@ -731,7 +731,7 @@ Yeah,
 And doing the driving and doing really impressive things. So that was really cool that it tapped into both those.
 
 [00:23:30] Will:  
-Just, you know, when you ask people. If they've ever taken a helicopter ride before, even if they're not 15, most of them probably are going to say no. Adam,
+Just, you know, when you ask people if they've ever taken a helicopter ride before, even if they're not 15, most of them probably are going to say no. Adam,
 
 [00:23:40] Adam:  
 That's true.

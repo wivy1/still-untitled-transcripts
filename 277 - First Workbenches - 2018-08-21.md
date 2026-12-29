@@ -140,7 +140,7 @@ Also, Cinefex, we've talked about it on the podcast, but it's been a few years. 
 Yes.
 
 [00:05:50] Adam:  
-And you can buy access to their entire back catalog digitally. And as you know, Cinefex is a PhD college education in the history of 20th century special effects. It is not. A cursory dive, and even though films now are far more CG based than they are in the practical, when it was in the practical, you would hear them say, " Oh, I use this great two-part self-skinning foam that BJB just came out with,
+And you can buy access to their entire back catalog digitally. And as you know, Cinefex is a PhD college education in the history of 20th century special effects. It is not a cursory dive, and even though films now are far more CG based than they are in the practical, when it was in the practical, you would hear them say, " Oh, I use this great two-part self-skinning foam that BJB just came out with,
 
 [00:06:15] Kayte Sabicer:  
 Right.

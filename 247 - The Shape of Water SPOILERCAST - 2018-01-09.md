@@ -1289,7 +1289,7 @@ I mean, his but his villains are always. I mean, he doesn't do one-dimensional c
 No.
 
 [00:32:44] Will:  
-Like if there's a character in his film, it's going to be somebody that's interesting and. And you should spend time thinking about.
+Like if there's a character in his film, it's going to be somebody that's interesting and you should spend time thinking about.
 
 [00:32:53] Adam:  
 And as Elmore Leonard said, I never met a villain I didn't. I never wrote a villain I didn't like.

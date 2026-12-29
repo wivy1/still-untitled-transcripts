@@ -323,7 +323,7 @@ And it is worth rereading. I want to reread it after this.
 It's probably my least favorite of the Neal Stephenson oeuvre.
 
 [00:08:43] Adam:  
-Well, it's way outside his normal. Dive, and yet I love Reamde. In the same way that Vineland is a great Pynchon novel. Yeah, it's fun and funny and sweet,
+Well, it's way outside his normal dive, and yet I love Reamde. In the same way that Vineland is a great Pynchon novel. Yeah, it's fun and funny and sweet,
 
 [00:08:55] Will:  
 And Summerland and Chabon.

@@ -200,7 +200,7 @@ Yeah.
 But you're right. We'll talk about this for future time. A little review.
 
 [00:05:30] Adam:  
-And I thought Eddie Redmayne did an amazing performance as Hawking. It's an incredible performance. He really, really, I loved both of those movies. * Imitation Game*.
+And I thought Eddie Redmayne did an amazing performance as Hawking. It's an incredible performance. He really, really, I loved both of those movies. *Imitation Game*.
 
 [00:05:30] Norm:  
 It kind of balances out.

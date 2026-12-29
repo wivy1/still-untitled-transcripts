@@ -140,7 +140,7 @@ She’s been on the podcast.
 Yeah, she's on the podcast. We did a talking room with her.
 
 [00:03:09] Adam:  
-She Was so delighted. She just had hearts. Coming out of her eyes, and so did the fans that were asking for the autographs. It was delightful.
+She Was so delighted. She just had hearts coming out of her eyes, and so did the fans that were asking for the autographs. It was delightful.
 
 [00:03:16] Will:  
 That's rad.
@@ -668,7 +668,7 @@ Put in your pocket. Yep.
 To get extra power, which I think is nifty. I think the handsets are every bit as responsible. Sorry, every bit as responsive as I would want them to be, and I really like that.
 
 [00:16:57] Will:  
-They're really good. Have you? Are you finding the edges of the visible limit playing Beat Saber? or not really.
+They're really good. Have you? Are you finding the edges of the visible limit playing Beat Saber or not really?
 
 [00:17:02] Adam:  
 The ever, no.

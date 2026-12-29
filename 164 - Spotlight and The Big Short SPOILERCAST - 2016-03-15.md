@@ -311,7 +311,7 @@ The systemic problem.
 Yes.
 
 [00:07:52] Norm:  
-And the fact that I think in the news cycle today, and with blogs and a lot of people getting their news from sources that news outlets that are online and do short-term reporting, and some, a lot of places do great long-term reporting. I think a lot of people don't understand. And can't comprehend a team working on a single story for six months to a year.
+And the fact that I think in the news cycle today, and with blogs and a lot of people getting their news from sources that news outlets that are online and do short-term reporting, and some, a lot of places do great long-term reporting. I think a lot of people don't understand and can't comprehend a team working on a single story for six months to a year.
 
 [00:08:14] Will:  
 I mean, it doesn't exist anymore,
@@ -428,7 +428,7 @@ Yeah,
 You know, the phone calls. But it's not it's about telling the process, and it's not like putting them on pedestals.
 
 [00:11:44] Adam:  
-No, and it's not even making it very black and white. Like there's lots of conversations. There are many conversations in Spotlight that aren't that are all subtext. So there's a conversation happening between two people, but what's really being said is not what's being spoken, and that level of subtlety, both in the script. And in the directing and in the acting is an amazing confluence of all those three arts brought together, because there is so much subtlety to the relationships between all the players.
+No, and it's not even making it very black and white. Like there's lots of conversations. There are many conversations in Spotlight that aren't that are all subtext. So there's a conversation happening between two people, but what's really being said is not what's being spoken, and that level of subtlety, both in the script and in the directing and in the acting, is an amazing confluence of all those three arts brought together, because there is so much subtlety to the relationships between all the players.
 
 [00:12:14] Norm:  
 And it's one of those cases where the truth, as strange it is, those coincidences that happen, the perfect timing, the finding of the certain people - in reality, these are things that actually happen. And it's why investigation works, is because people are careless and they don't think a long picture. And when people and when journalists investigate, they can find these ties.

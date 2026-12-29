@@ -668,7 +668,7 @@ Exact. I didn't know that.
 I could see that.
 
 [00:11:21] Norm:  
-I was walking with him in Bakersfield or something. I was like, " Oh, it's Sunday." I'm sure people were watching football. He's like, " That's the one with the pointy ball."
+I was walking with him in Bakersfield or something. I was like, "Oh, it's Sunday." I'm sure people were watching football. He's like, "That's the one with the pointy ball."
 
 [00:11:27] Adam:  
 Yeah, I once said that in a Texas crowd.
@@ -722,13 +722,13 @@ Yeah, he does like to stretch things out. So
 That was really inappropriate.
 
 [00:12:32] Will:  
-The long story short is that we were going to watch the next two episodes, and then I said, " Wait, let's see when the one after that's on." And we decided to hold off because we had a week. We watched on Friday.
+The long story short is that we were going to watch the next two episodes, and then I said, "Wait, let's see when the one after that's on." And we decided to hold off because we had a week. We watched on Friday.
 
 [00:12:44] Adam:  
 Okay,
 
 [00:12:45] Will:  
-We're like, " Okay, I'm in. Let's go."
+We're like, "Okay, I'm in. Let's go."
 
 [00:12:47] Norm:  
 So, like all HBO shows, still are right now. It's not the Netflix model. Netflix is the only one that I know so far who releases all the episodes at once. Which is great. You watch them exactly when you want to. You don't have to binge. It has changed internet water cooler culture a little bit.

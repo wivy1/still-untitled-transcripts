@@ -668,7 +668,7 @@ Yeah, a lot of authors like to read their work out loud before they finally subm
 Well, so someone asked Jeff Tweedy about his wonderful new autobiography. Why does it feel so so extemporaneous? Like you're just telling stories, and he's like, "Cause I'm just telling stories." He's like, "The way I wrote this book was that I told the stories, recorded them, and then transcribed what I was saying."
 
 [00:28:46] Kevin:  
-Yeah, that’s really good. So, will you be talking? You know what you're going to talk about? at Maker Faire.
+Yeah, that’s really good. So, will you be talking? You know what you're going to talk about at Maker Faire?
 
 [00:28:50] Adam:  
 I don't. And this is - I've given lots of different talks, and actually, I don't know if I've credited you with this on this podcast, but you are my gateway drug to giving talks, Kevin. For the longest time, I would do public speaking. I did it for ILM, and then I was doing it for MythBusters. But it was mostly as a - you know - oh, here we go. This is a gig. I'll do this kind of talk. And then we were at an IDEO quickie where people give quick eight-minute presentations, and I gave one in the Maltese Falcon. And I came down, and you said that was great. You should workshop that.

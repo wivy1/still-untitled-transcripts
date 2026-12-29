@@ -749,7 +749,7 @@ Oh, I love that idea.
 That's a cool idea.
 
 [00:28:15] Adam:  
-Now, Stephanie, you also have the distinction of being the you were the first. What is the name of the title? you had?
+Now, Stephanie, you also have the distinction of being the you were the first. What is the name of the title you had?
 
 [00:28:23] Steph:  
 Officially, first senior advisor for making at the White House during the Obama administration. Yeah,
@@ -962,7 +962,7 @@ Oh no, no.
 What's coming up on the site this week?
 
 [00:38:23] Norm:  
-We have some some stuff that was in the premium member community catalog that's going up on YouTube. I have some embargoed stuff that I can't say now, but you'll see. Later this week too. Yes, that's all I can say.
+We have some some stuff that was in the premium member community catalog that's going up on YouTube. I have some embargoed stuff that I can't say now, but you'll see later this week too. Yes, that's all I can say.
 
 [00:38:35] Adam:  
 Very exciting.

@@ -173,7 +173,7 @@ And you've already committed.
 Yep.
 
 [00:07:06] Norm:  
-In the actual wood to the blimp, since Jason. Designed the kit, and of course, original blimp 30 odd years ago is what was made. What I loved about this one is that it has a lot of old technology.
+In the actual wood to the blimp, since Jason designed the kit, and of course, original blimp 30 odd years ago is what was made. What I loved about this one is that it has a lot of old technology.
 
 [00:07:20] Kayte:  
 Yes,

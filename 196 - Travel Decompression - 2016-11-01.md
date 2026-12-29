@@ -206,7 +206,7 @@ Yeah.
 So those moments I find quite difficult. So sometimes I've said, " Sit right here. Let me figure out where I am." Okay, hi.
 
 [00:07:59] Norm:  
-Why don't airports have like? Architectural models of the airport itself in a main hub, where you can stand around and spatially visualize down that quarter, that left there.
+Why don't airports have, like, architectural models of the airport itself in a main hub, where you can stand around and spatially visualize down that quarter, that left there?
 
 [00:08:09] Adam:  
 Augmented reality would take all take care of all of this in five years.

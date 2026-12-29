@@ -1421,7 +1421,7 @@ Like I look,
 Sweatshirt Ben.
 
 [00:31:58] Adam:  
-Even if you really dislike this movie, and a lot of people are going to be unhappy, and a lot of people are going to be left disappointed, the fact is. It's beautiful. The performances are stellar,
+Even if you really dislike this movie, and a lot of people are going to be unhappy, and a lot of people are going to be left disappointed, the fact is it's beautiful. The performances are stellar,
 
 [00:32:09] Will:  
 Across the board. Pretty much across the board. Yeah.

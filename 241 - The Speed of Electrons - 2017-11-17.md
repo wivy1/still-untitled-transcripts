@@ -206,7 +206,7 @@ Yeah, absolutely. They have to figure out where that piece was used. A lot of th
 So they really just get a giant box full of stuff from the studio at the end of the production. Like they don't. They don't. Do they buy that stuff in lots? I guess.
 
 [00:09:59] Adam:  
-I think they have different relationships with different studios. They have I think it's always different for them. Every single realize that every single film is in and of itself its own company to a certain extent, and thus every single film has its own corporate culture. And I think that prop store has to navigate that on a studio by studio, and sometimes. Film by film and sometimes director... Director by director basis.
+I think they have different relationships with different studios. They have I think it's always different for them. Every single realize that every single film is in and of itself its own company to a certain extent, and thus every single film has its own corporate culture. And I think that prop store has to navigate that on a studio by studio, and sometimes film by film and sometimes director... Director by director basis.
 
 [00:10:31] Will:  
 Cool. Hey, can we like jump track a little bit here? I'm trying to find a. I don't want to make a lot of noise typing, but there was a really interesting thread on Twitter yesterday about Justice League. Did you see this, Norm? The one of the

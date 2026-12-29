@@ -125,7 +125,7 @@ We've been expecting to do hand-cut pasta using the Hamilton Beach pasta attachm
 Oh, and
 
 [00:05:00] Will:  
-I don't even think he uses. The machine. I think he just rolls it out by hand with the guides,
+I don't even think he uses the machine. I think he just rolls it out by hand with the guides,
 
 [00:05:05] Norm:  
 And he has.

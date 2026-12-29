@@ -905,7 +905,7 @@ Impeccable logic,
 And the way they reconcile that is then through the lens of not just narrative fiction, but television fiction,
 
 [00:23:32] Adam:  
-And the logic and the weird logic of television fiction, which they're able to apply to the universe. It turns out they're in. So what they realize is they are in a universe that is created by the television show that is occasionally dictated by that television show.
+And the logic and the weird logic of television fiction, which they're able to apply to the universe it turns out they're in. So what they realize is they are in a universe that is created by the television show that is occasionally dictated by that television show.
 
 [00:23:32] Unknown speaker:  
 Mm-hmm. Mm-hmm.

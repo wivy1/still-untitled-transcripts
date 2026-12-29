@@ -2216,7 +2216,7 @@ Oh, interesting.
 What do you mean?
 
 [00:50:42] Norm:  
-So Thanos says in the last movie when he snaps his fingers, what happens? What his end? His end game is his goal is to wake up on a farm. As the sun rises,
+So Thanos says in the last movie when he snaps his fingers, what happens? What his end? His end game is his goal is to wake up on a farm as the sun rises,
 
 [00:50:51] Adam:  
 Oh man!
@@ -2261,7 +2261,7 @@ So if you watch again, Bucky knew.
 Really,
 
 [00:51:37] Norm:  
-When Bucky says goodbye to Steve Rogers, Cap's going to go on his mission. He has Mjolnir. He has the stones. Bucky is the only one who says, "I'm going to miss you." It's goodbye because he knows that's the last time. He'll see Cap because presumably old Cap has then come back and let him know, "I’m okay."
+When Bucky says goodbye to Steve Rogers, Cap's going to go on his mission. He has Mjolnir. He has the stones. Bucky is the only one who says, "I'm going to miss you." It's goodbye because he knows that's the last time he'll see Cap because presumably old Cap has then come back and let him know, "I’m okay."
 
 [00:51:55] Adam:  
 Oh, right. And then he passes the shield to Sam.

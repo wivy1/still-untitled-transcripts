@@ -869,7 +869,7 @@ Perfect for the holidays. And I think that does it for this week's podcast. Oh, 
 She is so amazing. I'm her Phoenix gauntlets have have they're sitting right over there on my pool table because I'm. Trying to figure out how best to display all of my gauntlets, I realized in the same way I have helmet display, I need to come up with a way for the gauntlets to all be visible in a singular way, and that's non trivial.
 
 [00:30:09] Norm:  
-Oh well, these, because they're so posable, yeah. Might want to. How do you find a? hand?
+Oh well, these, because they're so posable, yeah. Might want to. How do you find a hand?
 
 [00:30:13] Adam:  
 Well, I have some posable hands over there. I bought some of those wooden artist posable hands, but then really, I want all the gauntlets to be posed and visible. So that’s it. Melissa Ng is lightning in a bottle. It's delightful to know her, and she was so much fun to host here in the cave.

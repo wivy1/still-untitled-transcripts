@@ -431,7 +431,7 @@ If you're mowing you try to figure out what how you get your fastest lap.
 I think if you can work hard without working smart, but if you work hard long enough, the smarts come.
 
 [00:13:49] Adam:  
-They come, but you do need to ask yourself, " What am I doing? " it's like you do need to run a subroutine that says, " Am I doing this right? Am I doing it fast enough? Could I be doing it more efficiently? " Because I see. I had to tell our shop guys at MythBusters, unless I say that the measurements matter, don't measure.
+They come, but you do need to ask yourself, "What am I doing?" it's like you do need to run a subroutine that says, "Am I doing this right? Am I doing it fast enough? Could I be doing it more efficiently?" Because I see. I had to tell our shop guys at MythBusters, unless I say that the measurements matter, don't measure.
 
 [00:14:13] Will:  
 Just eyeball.
@@ -794,7 +794,7 @@ Absolutely.
 And that's a good way to learn that stuff.
 
 [00:25:59] Adam:  
-In fact, when I was freelancing, when I was in the mid '90s, early '90s through the late '90s through the early 2000s was my freelancing days, about 12 years. 14 years, I would have a price structure where I'd often say to people, " They would say, 'We got, we don't have enough money to do this.'" And I'd say, " Great, I will build it for you for your budget if you cover materials, but I get to keep it when we're done."
+In fact, when I was freelancing, when I was in the mid '90s, early '90s through the late '90s through the early 2000s was my freelancing days, about 12 years. 14 years, I would have a price structure where I'd often say to people, "They would say, 'We got, we don't have enough money to do this.'" And I'd say, "Great, I will build it for you for your budget if you cover materials, but I get to keep it when we're done."
 
 [00:26:24] Will:  
 Yeah.
