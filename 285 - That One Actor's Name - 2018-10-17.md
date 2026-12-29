@@ -1256,7 +1256,7 @@ Rickety. It sounds rickety. Yeah, looks rickety.
 They work really hard to show that, and
 
 [00:30:53] Will:  
-Well, you see the close ups of the dials, and when you know I don't know if this came across, but the screen shake, like the camera was moving constantly, giving a ton of motion. On those dials, and so it's a, it's when you see it in the theater, it's a 20 foot tall, three inch dial that's blowing from left to right across a wide screen, and it's a little hard to watch. Like it was challenging.
+Well, you see the close ups of the dials, and when you know I don't know if this came across, but the screen shake, like the camera was moving constantly, giving a ton of motion on those dials, and so it's a, it's when you see it in the theater, it's a 20 foot tall, three inch dial that's blowing from left to right across a wide screen, and it's a little hard to watch. Like it was challenging.
 
 [00:30:53] Adam:  
 Yeah.
