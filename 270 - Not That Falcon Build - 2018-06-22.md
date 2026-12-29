@@ -1282,14 +1282,14 @@ Oh, nice.
 [00:32:14] Will:  
 Yeah,
 
-[00:32:14] Adam:  
+[00:32:15] Adam:  
 I could dig this.
 
-[00:32:14] Will:  
+[00:32:15] Will:  
 Wow.
 
-[00:32:14] Adam:  
-I have been. My wife and I have been rewatching Mad Men. From the beginning, did I talk about this yet?
+[00:32:16] Adam:  
+I have been... My wife and I have been rewatching Mad Men from the beginning. Did I talk about this yet?
 
 [00:32:23] Will:  
 You and I talked about it before the show last week, but not. Yeah.
