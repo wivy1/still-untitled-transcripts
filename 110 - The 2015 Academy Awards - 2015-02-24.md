@@ -167,13 +167,13 @@ It was.
 Look actually I'll disagree. I'm disagreeing with myself. I don't think the script was weak. It just was fictional. It didn't have anything to do with Alan Turing.
 
 [00:05:04] Norm:  
-So we didn't. We haven't done * Imitation Game*.
+So we didn't - we haven't done *Imitation Game*.
 
 [00:05:07] Adam:  
-Or * Theory of Everything*.
+Or *Theory of Everything*.
 
 [00:05:09] Norm:  
-Or * Theory of Everything*, and maybe those should be a combination.
+Or *Theory of Everything*, and maybe those should be a combination.
 
 [00:05:11] Adam:  
 Yeah.
@@ -191,7 +191,7 @@ They’re both
 Two sides of a coin.
 
 [00:05:15] Norm:  
-They're both British biopics in the same way that the Academy loves the same way that * King's Speech*, for example, was, or* Troubled Great Minds*, like * A Beautiful Mind*.
+They're both British biopics in the same way that the Academy loves, the same way that *King's Speech*, for example, was, or *Troubled Great Minds*, like *A Beautiful Mind*.
 
 [00:05:15] Adam:  
 Yeah.

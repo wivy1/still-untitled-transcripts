@@ -698,13 +698,13 @@ It's a quantity.
 It's a quantity. It's a calories per dollar evaluation.
 
 [00:27:44] Norm:  
-So to set it up, this is an old tested video, but we at one point were able to bring David Chang along with Traci Chan to Houston to NASA, and
+So to set it up, this is an old Tested video, but we at one point were able to bring David Chang along with Traci Chan to Houston to NASA, and
 
 [00:27:55] Will:  
 There was, we got to eat food from outer space. It wasn't from outer space, but we got to eat the food they eat in outer space.
 
 [00:28:00] Norm:  
-And I think you were unavailable, Adam. So we went and we picked up. Dave and one of his chefs from the airport.
+And I think you were unavailable, Adam. So we went and we picked up Dave and one of his chefs from the airport.
 
 [00:28:08] Will:  
 That’s true.

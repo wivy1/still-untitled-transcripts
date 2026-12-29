@@ -71,7 +71,7 @@ Doing pretty good. We've been watching some fun movies. We watched Michael Clayt
 That's a fabulous movie,
 
 [00:01:37] Adam:  
-And it holds up as 100% fantastic. And then, wanting some more action adventure, I was deciding to re-crawl over Soderbergh's filmography because that he's the kind of director that feels like Tony Gilroy to me. Uh huh. And we watched The Limey last night.
+And it holds up as 100% fantastic. And then, wanting some more action adventure, I was deciding to re-crawl over Soderbergh's filmography because he's the kind of director that feels like Tony Gilroy to me. Uh huh. And we watched The Limey last night.
 
 [00:02:00] Will:  
 Oh, I've never seen that.

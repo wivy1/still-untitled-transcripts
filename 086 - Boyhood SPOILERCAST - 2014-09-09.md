@@ -884,7 +884,7 @@ No,
 It is these. You're just a part of their lives, and you realize it's so optimistic.
 
 [00:22:21] Adam:  
-Here's the thing: is over 12 years, they spend about 10, 14 minutes between on each year, but the transitions. Are seamless, so there's just he's walking to school, and you may cut to a reverse angle, and he's a year older, and it's a different school.
+Here's the thing: is over 12 years, they spend about 10, 14 minutes between on each year, but the transitions are seamless, so there's just he's walking to school, and you may cut to a reverse angle, and he's a year older, and it's a different school.
 
 [00:22:21] Will:  
 Oh,

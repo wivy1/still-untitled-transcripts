@@ -1031,7 +1031,7 @@ And I like sleeping in hammocks because they're comfortable.
 Yeah.
 
 [00:25:42] Will:  
-So I would I went for two weeks, and by the end of the two weeks, I, because I like that for me was the lead up to I'm graduating from college next year, and I'm gonna go walk the Appalachian Trail. Maybe I'll go walk the Appalachian Trail. And that was the dry run to see if I liked walking for two weeks.
+So I would - I went for two weeks, and by the end of the two weeks, I, because I like that for me was the lead up to I'm graduating from college next year, and I'm gonna go walk the Appalachian Trail. Maybe I'll go walk the Appalachian Trail. And that was the dry run to see if I liked walking for two weeks.
 
 [00:25:58] Adam:  
 Right, right. And
@@ -1043,7 +1043,7 @@ I need more social interaction with human beings.
 Yeah. Did you run into anybody else?
 
 [00:26:05] Will:  
-Oh, I met tons of fascinating people. Like I met. So I walked from. I grew up about four miles from the trail from the AT, and I just started.
+Oh, I met tons of fascinating people. Like I met - so I walked from - I grew up about four miles from the trail from the AT, and I just started.
 
 [00:26:15] Adam:  
 Oh right, so I've heard

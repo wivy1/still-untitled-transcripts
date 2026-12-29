@@ -908,13 +908,13 @@ And maybe they can. It's an evolving institution.
 They're not even planning to do it for this year, are they?
 
 [00:24:24] Will:  
-No, It's 2020. Yeah,
+No, it's 2020. Yeah,
 
 [00:24:25] Adam:  
 That's what. Yeah,
 
 [00:24:25] Norm:  
-Really.
+Really?
 
 [00:24:25] Adam:  
 They're

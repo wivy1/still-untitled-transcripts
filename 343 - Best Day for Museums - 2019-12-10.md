@@ -395,7 +395,7 @@ The relationships, yeah, exactly, and how people can be candid about certain thi
 Well, and also they probably didn't have real NDAs that year.
 
 [00:08:53] Adam:  
-In the Dirty Dancing one, there is a point, They're talking about who auditioned to play Patrick Swayze's character, and among them, Billy Zane. And they say
+In the Dirty Dancing one, there is a point, they're talking about who auditioned to play Patrick Swayze's character, and among them, Billy Zane. And they say
 
 [00:09:04] Norm:  
 Wow, that's an alternate reality.

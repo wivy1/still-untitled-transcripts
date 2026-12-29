@@ -443,7 +443,7 @@ That is so awesome.
 I'm on a couple.
 
 [00:10:14] Will:  
-There's a hole. There's a hole that once you go down, It started when Norm and I built. The I got him completely blanking on the name. The columnar. You want a normal QWERTY layout too? That's the thing
+There's a hole. There's a hole that once you go down. It started when Norm and I built. The I got him completely blanking on the name. The columnar. You want a normal QWERTY layout too? That's the thing
 
 [00:10:27] Adam:  
 Yeah. I don’t need the Dvorak.

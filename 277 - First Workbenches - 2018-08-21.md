@@ -122,7 +122,7 @@ Oh no!
 [unclear: No, no, no / No, no, no, no]!
 
 [00:05:04] Kayte Sabicer:  
-Secrets out! Secrets out!
+Secret's out! Secret's out!
 
 [00:05:04] Norm:  
 It's because they're based in the UK. They can get away with it. Maybe I don't know. But even when you look at the art books, you know the story of how films get made. We sometimes get behind the scenes stories with directors' interviews, commentary. But sometimes the authors, like the journalists at Cinefex or the people writing the art books, the exposure they get to the film is in that moment of time, and it may be different. Like they'll show, tell stories of scenes that we never see,

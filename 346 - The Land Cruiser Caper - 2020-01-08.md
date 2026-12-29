@@ -707,10 +707,10 @@ So you got to see it for your first time,
 Very first time.
 
 [00:15:35] Adam:  
-And you are familiar with the libretto.
+And you are familiar with the libretto?
 
 [00:15:37] Will:  
-I have listened to the original cast recording. I don't know Spotify would probably tell you at least hundreds, maybe thousands of times.
+I have listened to the original cast recording. I don't know, Spotify would probably tell you at least hundreds, maybe thousands of times.
 
 [00:15:45] Adam:  
 Okay, so that to me that's the best way to see it.

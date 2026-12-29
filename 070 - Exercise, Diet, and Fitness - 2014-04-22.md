@@ -683,13 +683,13 @@ Well, no, I started. I started that I started the pushups on the last tour, so I
 Okay,
 
 [00:17:09] Adam:  
-And basically, I was doing. I started doing 20 at a time, and I just found that I was able to find the time to do five sets of 20, and then three sets of. Three sets of 33. The hardest thing for me about the pushups is that I'm really impatient about them. It's this tiny period of time.
+And basically, I was doing - I started doing 20 at a time, and I just found that I was able to find the time to do five sets of 20, and then three sets of 33. The hardest thing for me about the pushups is that I'm really impatient about them. It's this tiny period of time.
 
 [00:17:36] Norm:  
 It's very small period of time.
 
 [00:17:37] Adam:  
-But for Christ's sakes, I find it so stupefyingly boring that I realize from a meditative perspective. I really need to just stop being there, thinking. I can't wait till these are done. Can't wait till these are done. Can't wait till these are done. It's an awful exercise to do like that. I have to just get into the mindset of just like this is what I do. This is what this is what's happening now.
+But for Christ's sakes, I find it so stupefyingly boring that I realize from a meditative perspective I really need to just stop being there, thinking: I can't wait till these are done. Can't wait till these are done. Can't wait till these are done. It's an awful exercise to do like that. I have to just get into the mindset of just like this is what I do. This is what's happening now.
 
 [00:17:57] Norm:  
 This is why first thing in the morning and last thing at night.

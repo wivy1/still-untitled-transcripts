@@ -143,7 +143,7 @@ One how weird it was I stayed one extra day like it goes went till Labor Day Dra
 Yeah
 
 [00:02:57] Norm:  
-Densely packed all until four a.m. in the morning crazy and you just affiliate those Spaces with the atmosphere,
+Densely packed all until four a.m. in the morning crazy and you just affiliate those spaces with the atmosphere,
 
 [00:03:07] Adam:  
 Yeah.

@@ -509,7 +509,7 @@ Yeah, I have no interest in 3D.
 But like I wear glasses, and double glasses suck no matter how nice the glasses are,
 
 [00:19:29] Adam:  
-You know how they have those like. Double glasses.
+You know how they have those like double glasses?
 
 [00:19:31] Will:  
 Yo, dog! I heard you like glasses.

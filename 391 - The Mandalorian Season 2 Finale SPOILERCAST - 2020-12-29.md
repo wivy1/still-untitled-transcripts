@@ -914,10 +914,10 @@ It's pretty good.
 Yeah, I think the Rangers of the New Republic. I think I want to see that that part of the mythos, right? Like that that that's the you know it's the pure the heroic side, and then you know it's creating some drama out of that.
 
 [00:45:49] Joey:  
-I'm really interested in the there's the one that happens kind of pre like hundreds of years before a new hope.
+I'm really interested in the there's the one that happens kind of pre like hundreds of years before A New Hope.
 
 [00:45:56] Norm:  
-The acolyte.
+The Acolyte.
 
 [00:45:57] Joey:  
 Acolyte.
@@ -926,7 +926,7 @@ Acolyte.
 Yeah, it's, uh, it's gonna be in the High Republic.
 
 [00:45:59] Joey:  
-High Republic, right? That sounds like it could be interesting if they play that right, I want to see. I want to see like a good city, urban noirish Star Wars. That's not just like let's just put an alien as a cook at a diner. Like I want to see what the urban development is like with when you have that many different species and people. And
+High Republic, right? That sounds like it could be interesting if they play that right. I want to see. I want to see like a good city, urban noirish Star Wars. That's not just like let's just put an alien as a cook at a diner. Like I want to see what the urban development is like with when you have that many different species and people. And
 
 [00:46:19] Adam:  
 I have a guarantee: if it's hundreds of years in the past, we're gonna meet Yoda,

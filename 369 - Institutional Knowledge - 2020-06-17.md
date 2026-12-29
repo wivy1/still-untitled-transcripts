@@ -452,7 +452,7 @@ Yeah. I have a recommendation for a movie that's on Amazon. It's called The Vast
 The Vast of Night.
 
 [00:24:15] Norm:  
-The vast of night. It's a great name. It's a hugely inspired by Twilight Zone. A story about a small town in New Mexico in, I believe, the '50s, and something weirds happening.
+The Vast of Night. It's a great name. It's a hugely inspired by Twilight Zone. A story about a small town in New Mexico in, I believe, the '50s, and something weird's happening.
 
 [00:24:27] Adam:  
 Oh, right. Area 51. Somebody discovers something.

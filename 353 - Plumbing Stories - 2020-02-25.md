@@ -1286,7 +1286,7 @@ And again there's a lot more to say about it, but I think that's enough.
 But I think people out there, if one, you should go. But if people want to pitch us things, feel free to reach out. We're open ideas for tracks and things.
 
 [00:30:45] Will:  
-What's the best way to do that? Twitter,
+What's the best way to do that? Twitter?
 
 [00:30:47] Norm:  
 Probably. Twitter, email,
@@ -1301,10 +1301,10 @@ What on earth is that?
 Was that my Siri? Oh, Siri, somehow I said something that she thought. I didn't. Stop! Stop! Anyway. Uh. Yes, maker cosplay the open source sharing economy of the make of the cosplay community and the maker community. I'm like I love when those two intersect on this deep level, and we plan to help.
 
 [00:31:23] Will:  
-So you want to see some places where people could come and take the hard-earned lessons and share them with other people so that they are less hard-earned.
+So you want to see some places where people could come and take the hard-earned lessons and share them with other people so that they are less hard-earned?
 
 [00:31:29] Adam:  
-Yeah, because what have we been doing the last few years, but just covering wonderful innovations by all sorts of different people working in their shops across the country. It's time to like codify more and more of that sharing of information.
+Yeah, because what have we been doing the last few years but just covering wonderful innovations by all sorts of different people working in their shops across the country? It's time to like codify more and more of that sharing of information.
 
 [00:31:42] Norm:  
 I love that. Yeah. Before we wrap, I want to give one more shout out. We were there in Wellington for a full week, and we only got basically one day - the last day before we left - to do a little bit of walking around. And we stayed at a hotel that's very close to the Te Papa Museum, and the Te Papa Museum is highly recommended, as always. They have the scale of our War Gallipoli exhibit, which is, I believe, running at least through 2023.

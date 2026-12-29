@@ -101,7 +101,7 @@ That's awesome.
 Which is lovely. Yeah. I mean, we have spent a bunch of time together in the past, but never quite so concentrated and so sort of relaxed and chill.
 
 [00:02:48] Will:  
-Cool. And that's going to be an episode of Star Talk at some point in the future.
+Cool. And that's going to be an episode of StarTalk at some point in the future.
 
 [00:02:50] Norm:  
 Yes, and we have a video, so that will go up on the site toward the end of the month to time with their release. And then you did a solo panel.

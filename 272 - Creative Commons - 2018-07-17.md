@@ -806,7 +806,7 @@ Yeah,
 I released new black versions of the EDC one sailcloth bag. I released a new smaller and less expensive version called the EDC two in white recycled upcycled sailcloth. I released some patches for specific use cases for the bag. Whether you're a writer or a painter or a coder, actually, I don't have a coding patch. And I took a.
 
 [00:24:04] Will:  
-What's the coding one? Just like some brackets.
+What's the coding one? Just like some brackets?
 
 [00:24:05] Adam:  
 So I did a poll on Twitter as to what would a coding patch be, and I got all of these like special ASCII characters, none of which I think I'm going to use. I really feel like it's a keyboard and a cup of coffee. I feel like, but

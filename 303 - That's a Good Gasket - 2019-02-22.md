@@ -908,7 +908,7 @@ Well, but the thing that's interesting about it is the thing about Tetris that's
 Right.
 
 [00:28:44] Will:  
-And the thing is, it turns out that can expand even further. So if when you get in the groove, you can kind of pay attention to what's going on in the overall. Amazing. You're not going to look at what's going on. Like, just let me take a step back.
+And the thing is, it turns out that can expand even further. So if when you get in the groove, you can kind of pay attention to what's going on in the overall. You're not going to look at what's going on. Like, just let me take a step back.
 
 [00:28:55] Adam:  
 You're getting excited, Will.

@@ -143,7 +143,7 @@ Yeah, and it's great, great stuff. Stuff you've always wondered about. I mean, t
 Wow, God!
 
 [00:02:53] Adam:  
-And he just tweets these pictures, and it's just it's great. It's this wonderful sort of archival dive through it's. Easy to forget with CG that Rick Baker and Phil Tippett invented a genre. I mean, these guys established, along with like Rob Bottin and Stuart Freeborn and all these amazing guys in the late '70s, mid '70s, late '70s, early '80s, just did such unbelievable work.
+And he just tweets these pictures, and it's just it's great. It's this wonderful sort of archival dive through - it's easy to forget with CG that Rick Baker and Phil Tippett invented a genre. I mean, these guys established, along with like Rob Bottin and Stuart Freeborn and all these amazing guys in the late '70s, mid '70s, late '70s, early '80s, just did such unbelievable work.
 
 [00:03:30] Norm:  
 Of character design,

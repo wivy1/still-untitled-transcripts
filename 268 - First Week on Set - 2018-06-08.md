@@ -578,13 +578,13 @@ While I'm down there,
 Is this the Rosie project?
 
 [00:17:25] Adam:  
-Yes. So makerspaces all over the country have contributed 3D printed chunks of a giant Rosie the Riveter sculpture that Jen has.
+Yes. So makerspaces all over the country have contributed 3D printed chunks of a giant Rosie the Riveter sculpture that Jen has...
 
 [00:17:33] Will:  
 Oh, wow!
 
 [00:17:33] Adam:  
-Designed to go together.
+...designed to go together.
 
 [00:17:36] Will:  
 And now you have to figure out how to put it all together.
@@ -593,7 +593,7 @@ And now you have to figure out how to put it all together.
 Yeah,
 
 [00:17:38] Kayte:  
-Has it been confirmed? It's 100% complete. Has everybody finished it?
+Has it been confirmed it's 100% complete? Has everybody finished it?
 
 [00:17:42] Adam:  
 Last I checked in, it was like 95% complete. So they felt confident we were going to get all the pieces.

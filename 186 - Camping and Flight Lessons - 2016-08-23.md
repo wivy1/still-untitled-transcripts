@@ -422,7 +422,7 @@ Apparently they have them for Mini Coopers, which is what I have.
 No way.
 
 [00:07:06] Rebecca:  
-And I'm a little afraid that it's just going to collapse the entire roof. But if this is true. I'm going to get one because that is amazing.
+And I'm a little afraid that it's just going to collapse the entire roof. But if this is true, I'm going to get one because that is amazing.
 
 [00:07:13] Adam:  
 It is totally an amazing way to camp. Yeah, I love camping off the ground. It has its own mattress because the whole tent folds in half. So what happens is to describe this, the tent takes up a huge amount of the roof rack, but it actually folds out to be double that amount of square area. And as it folds out, a ladder deploys and holds up that other second half that cantilevers off the car.

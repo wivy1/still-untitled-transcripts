@@ -464,7 +464,7 @@ So what they did was they interviewed several including Phil Plait was interview
 Yeah, yeah, their MMUs absolutely do have.
 
 [00:11:09] Norm:  
-But the amount of time you could use it and the maneuverability for that. Was it was exaggerated.
+But the amount of time you could use it and the maneuverability for that was - it was exaggerated.
 
 [00:11:14] Adam:  
 They did go on to say that he was operating a new prototype.

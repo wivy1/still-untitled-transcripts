@@ -500,7 +500,7 @@ I also tend to do this thing like.
 I mean, my jeans have a life cycle that starts as nice pairs of jeans that I wear out into social events, and maybe even to work. Then they kind of gradually devolve into the jeans that I wear to work every day. Oh, go ahead.
 
 [00:19:23] Adam:  
-Oh, I was going to say I do this thing where if I find a pair that I really like of something, I'll buy two or three of it. This shirt I'm wearing is a Barney's interior brand called Basco and I bought first a shirt one of these shirts in gabardine, and I liked it so much I bought two more because I knew I love this shirt. It works in almost every occasion, and having three, I never have to worry about not having one available.
+Oh, I was going to say I do this thing where if I find a pair that I really like of something, I'll buy two or three of it. This shirt I'm wearing is a Barney's interior brand called Basco and I bought first a shirt, one of these shirts in gabardine, and I liked it so much I bought two more because I knew I love this shirt. It works in almost every occasion, and having three, I never have to worry about not having one available.
 
 [00:19:55] Will:  
 Well, and by, by the time you wear out those shirts, something else will be in fashion anyway. So you’ll

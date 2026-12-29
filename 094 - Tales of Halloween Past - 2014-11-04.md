@@ -737,7 +737,7 @@ And is essentially, I mean, they've added and removed stuff, obviously, but like
 Literally, smoke and mirrors.
 
 [00:17:47] Will:  
-It's it exactly. It's and it's amazing.
+Exactly. And it's amazing.
 
 [00:17:50] Adam:  
 Yeah, absolutely.
@@ -761,7 +761,7 @@ Excellent.
 Yeah.
 
 [00:17:58] Adam:  
-Well done. That was there's a good segue.
+Well done. That was - there's a good segue.
 
 [00:18:03] Will:  
 Yeah, we're throwing softballs today, guys. So, Adam, when you go trick or treating, do you take your Segway or do you just go on foot?

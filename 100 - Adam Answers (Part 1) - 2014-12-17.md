@@ -584,7 +584,7 @@ Oh, that is a really good question. It depends if it makes a shit ton of money o
 It's a Star Wars movie, right? The bar for it making a shit ton of money starts really, really high.
 
 [00:17:09] Adam:  
-Yeah. I think that. I feel like the powers that be that are pushing the Star Wars universe forward are making all of the right moves.
+Yeah. I think that - I feel like the powers that be that are pushing the Star Wars universe forward are making all of the right moves.
 
 [00:17:20] Will:  
 Kathleen Kennedy and people on her team,

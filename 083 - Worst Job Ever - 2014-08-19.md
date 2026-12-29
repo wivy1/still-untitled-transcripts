@@ -470,13 +470,13 @@ First car, make the money. No.
 So. Okay, I'm pretty sure I know all of Norm's employment history. But I bet that you have some interesting terrible jobs.
 
 [00:10:11] Adam:  
-Well, I just I thought that yeah, I thought that's a great you know we get a lot of wonderful conversational response in the comments on our podcasts when we talk about interesting inventories, and you know I think we should talk about first apartments and stuff like that. Yeah,
+Well, I just - I thought that - yeah, I thought that's a great - you know, we get a lot of wonderful conversational response in the comments on our podcasts when we talk about interesting inventories, and you know I think we should talk about first apartments and stuff like that. Yeah,
 
 [00:10:28] Will:  
 I bet yours is better than mine.
 
 [00:10:30] Adam:  
-But truly terrible jobs is I mean we've all had to suffer some difficult employment.
+But truly terrible jobs is - I mean, we've all had to suffer some difficult employment.
 
 [00:10:37] Will:  
 Okay, I'm gonna ask to ask a questionnaire.

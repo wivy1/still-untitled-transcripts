@@ -425,7 +425,7 @@ What do you think makes a good adaptation? Like you look at things like * Hitchh
 Right?
 
 [00:13:33] Will:  
-But then when you actually look at it, a lot of the stuff that's that makes *Hitchhiker's Guide* clever and smart are kind of written gags that may not translate to film.
+But then when you actually look at it, a lot of the stuff that makes *Hitchhiker's Guide* clever and smart are kind of written gags that may not translate to film.
 
 [00:13:42] Adam:  
 So I think that there's one. There's a respect for understanding what can and can't translate to film. But I also think, I don't think there's anything special about adaptations that make them more or less difficult to make than movies, because,

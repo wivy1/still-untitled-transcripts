@@ -1349,7 +1349,7 @@ When the last time we saw him do stand up, he was like, " Man, that sketch has j
 Yeah, it's like the Eddie Murphy bit when he when he starts at the beginning of I can't remember which of the stand up specials, but he's like, "If you expect me to put on the buckwheat win, you are going to be really disappointed." Take your kids and get the fuck out right now.
 
 [00:31:06] Adam:  
-I will say, I heard a lovely thing from a friend of mine who's a comedy writer in LA, who said that Eddie Murphy. You'll be happy to know, even though he doesn't do stand up and isn't interested in doing stand up, is still the funniest guy you've ever met.
+I will say, I heard a lovely thing from a friend of mine who's a comedy writer in LA, who said that Eddie Murphy, you'll be happy to know, even though he doesn't do stand up and isn't interested in doing stand up, is still the funniest guy you've ever met.
 
 [00:31:06] Norm:  
 It's good to know.

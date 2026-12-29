@@ -200,7 +200,7 @@ But there's no magic. It's based in reality. A lot of it. I mean, there's some h
 It’s based in some, there are some stretches of what is possible and what would be plausible, and he definitely takes you to the edge of possibility.
 
 [00:07:00] Will:  
-And it's the most interesting singularity I've ever I've read. So I'm not gonna. Yeah,
+And it's the most interesting singularity I've ever read. So I'm not gonna. Yeah,
 
 [00:07:05] Adam:  
 Yeah. I'm just gonna say that there's this point at which a central theme of the book becomes clear, that both Will and I, in our respective places, were reading it, just spontaneously burst into tears.

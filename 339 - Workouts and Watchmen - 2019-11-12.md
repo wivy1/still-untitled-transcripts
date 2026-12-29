@@ -926,7 +926,7 @@ The amount of weight and timing and stakes they're adding to their dialogue is l
 Yeah.
 
 [00:26:36] Adam:  
-And There's a turn in the scene, and the turn - I'm getting chills just thinking about it. The turn in the scene that both of them - it's like because they're comedians, they have explored within an art form that has immediate stakes. People laugh or they don't laugh, depending on how good you served the joke. And those stakes, I think, make comedians truly great actors because they understand within the narrative arc of a set of lines where the turn is, where the punch is, where your emotional arc is going to be. And watching the two of them talk is chilling.
+And there's a turn in the scene, and the turn - I'm getting chills just thinking about it. The turn in the scene that both of them - it's like because they're comedians, they have explored within an art form that has immediate stakes. People laugh or they don't laugh, depending on how good you served the joke. And those stakes, I think, make comedians truly great actors because they understand within the narrative arc of a set of lines where the turn is, where the punch is, where your emotional arc is going to be. And watching the two of them talk is chilling.
 
 [00:27:13] Will:  
 It's the difference, like the difference in cadence between a huge audience laugh and a huge audience groan. Right? Same words, same delivery, same timing, even.
