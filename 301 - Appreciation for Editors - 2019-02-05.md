@@ -383,7 +383,7 @@ Well, so the other thing that they do, and this is another part of being inclusi
 Nice.
 
 [00:13:26] Will:  
-And that's something like that. It's good for listening exercises because I think at least Adam, you and I probably have problems listening sometimes.  Norm’s a much better listener than either of us..
+And that's something like that. It's good for listening exercises because I think at least Adam, you and I probably have problems listening sometimes.  Norm’s a much better listener than either of us.
 
 [00:13:38] Adam:  
 Actively recovering mansplainer. Sorry, what was that, Norm?
@@ -434,7 +434,7 @@ Well, I mean, so there's a conference, there's a festival in Portland every once
 Yeah,
 
 [00:14:29] Will:  
-You spoke there with the first one..
+You spoke there with the first one.
 
 [00:14:29] Adam:  
 Yeah.
@@ -506,7 +506,7 @@ Right?
 It's just an assembly of the story, but it doesn't have a point of view, and you kind of find that point of view in the first two or three episodes, and then you start to understand what you're working with. And that's been really fun.
 
 [00:17:48] Norm:  
-This reminds Did you read that io nine interview with one of the editors of Black Panther?
+This reminds - did you read that io9 interview with one of the editors of Black Panther?
 
 [00:17:53] Adam:  
 I did.
@@ -518,7 +518,7 @@ And Captain Marvel. Berman is her name.
 Yes,
 
 [00:17:56] Norm:  
-And it was exactly what you're talking about, but for film, and I realized that also applied to TV shows. And it's with interview I think with Charles Pulliam-Moore, totally worth reading on io nine. But the insights what people say about film is true. Films are made multiple times when it's written, when it's shot, and when it's edited. And from her perspective as an editor, she said she edits a film without having it's almost like being dropped into the kitchen when the meal’s already been half cooked, but she's cooking it then her way, like without any of the direction of the director.
+And it was exactly what you're talking about, but for film, and I realized that also applied to TV shows. And it's with interview I think with Charles Pulliam-Moore, totally worth reading on io9. But the insights what people say about film is true. Films are made multiple times when it's written, when it's shot, and when it's edited. And from her perspective as an editor, she said she edits a film without having it's almost like being dropped into the kitchen when the meal’s already been half cooked, but she's cooking it then her way, like without any of the direction of the director.
 
 [00:18:34] Adam:  
 She was saying she does the first cut pass without talking, not without talking to anybody, but as a totally fresh pair of eyes.

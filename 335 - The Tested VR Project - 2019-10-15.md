@@ -407,7 +407,7 @@ Yeah, and there's a lot of people. I read the comments on the Oculus app, and th
 Yeah, I mean I think you were saying, if you want to create I can see 360 being like a horror narrative, right? Where you are trying to create a certain sense of unknowing or FOMO. But for our intents and purposes, there was no. It just didn't. It didn't make sense.
 
 [00:31:08] Norm:  
-The spaces would have the spaces we would have picked would have been completely different. We would have looked to spaces where people have tools or work in a space where it is 360, and most of the people don't work that way. They need doors, and most shops have
+The spaces we would have picked would have been completely different. We would have looked to spaces where people have tools or work in a space where it is 360, and most of the people don't work that way. They need doors, and most shops have
 
 [00:31:26] Adam:  
 Right. I am curious about the actual pipeline. So you get back to your edit suite, and you've got the stereo VR, and then you've got all these other camera coverage. How do you start? How did you start to work out the pipeline of how to parse this stuff just for yourself before cutting it together?

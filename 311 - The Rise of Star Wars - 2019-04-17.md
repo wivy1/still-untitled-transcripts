@@ -668,7 +668,7 @@ Realizing that yeah. Oh, you mean the remakes, the special editions.
 No, no, the 20 years of nothing was the dark times.
 
 [00:12:52] Norm:  
-Oh, sure. which culminated in the special editions, which were
+Oh, sure. Which culminated in the special editions, which were
 
 [00:12:55] Will:  
 It was like. Look, as a 20 year old who had never been able to see Star Wars or Empire Strikes Back in the theater, and who saw Return of the Jedi in like a Twin Plex that was that I have a TV larger than now, it was cool to get to see the re releases. Yeah, and then I went and watched the first special edition. Didn't go for the other two.
@@ -713,7 +713,7 @@ I like them.
 Okay,
 
 [00:13:54] Jeremy:  
-You like. you just like that.
+You like, you just like that.
 
 [00:13:56] Norm:  
 I really like Last Jedi. I really. I mean, we're not going. We're not going back to reviewing the Last Jedi.

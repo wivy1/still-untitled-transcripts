@@ -377,7 +377,7 @@ Right.
 And let you pull multi things from multiple disciplines. So that if you want to be an industrial designer and your school doesn't have an industrial design program,
 
 [00:13:52] Adam:  
-Well, and that's exactly what I was going to say is product design. Is a fantastic general degree that will give you access to every making lab that college has. Any college that offers product design will give you access to a wood shop, a metal shop, a plastic shop, 3D printing, laser cutting, water cutting. All of that stuff should be within their offering.
+Well, and that's exactly what I was going to say is product design is a fantastic general degree that will give you access to every making lab that college has. Any college that offers product design will give you access to a wood shop, a metal shop, a plastic shop, 3D printing, laser cutting, water cutting. All of that stuff should be within their offering.
 
 [00:14:15] Will:  
 Essentially, a badass state-supported maker space.

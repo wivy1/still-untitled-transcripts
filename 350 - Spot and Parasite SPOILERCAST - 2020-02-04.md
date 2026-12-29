@@ -476,7 +476,7 @@ But he gets to.
 It's so subjective, and all I'm sure nothing, everything here is like, "Why isn't this film in there?"
 
 [00:13:47] Adam:  
-I mean, I'm sure that. But then when you look at the channel, you see all the different ways he's intersected different directors with other directors to talk about film and to really go into the depth of how this came to be, why this is important, what does it mean culturally, what it means. Plot-wise,
+I mean, I'm sure that. But then when you look at the channel, you see all the different ways he's intersected different directors with other directors to talk about film and to really go into the depth of how this came to be, why this is important, what does it mean culturally, what it means plot-wise,
 
 [00:14:02] Will:  
 From Armageddon to Zardoz, probably.

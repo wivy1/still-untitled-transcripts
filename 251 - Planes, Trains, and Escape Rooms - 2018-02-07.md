@@ -782,7 +782,7 @@ And so a friend of mine started asking him questions about himself, and he was a
 So interactive,
 
 [00:18:46] Will:  
-It's all it becomes a game.
+It's all - it becomes a game.
 
 [00:18:47] Adam:  
 Well, and he's a comedy writer, so by definition, he's an amazing charades player. And this was that was really fun.
@@ -1058,7 +1058,7 @@ It looks like it's glued. So it's two rings. This outer ring, and then yeah,
 It's a zoetrope. It's a zoetrope. It's a little yeah zoetrope that shows an animation through the slot slits when you look at it. And he included several other. He included an envelope with some other things that we could slip in there for frames.
 
 [00:24:10] Will:  
-It's clever in that. Oh, I can't believe nobody thought of this before. Like, right? Like, you look and you're like, " Oh, right, yeah these these are all things that work together."
+It's clever in that, "Oh, I can't believe nobody thought of this before." Like, right? Like, you look and you're like, " Oh, right, yeah these these are all things that work together."
 
 [00:24:17] Adam:  
 But there have been a lot of play with fidget spinners and animation, both 3D printed animation and flat 2D art animation. And we've been talking about me doing some more 3D drawing because I have not yet delved into the into

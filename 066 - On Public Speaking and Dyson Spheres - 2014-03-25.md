@@ -326,7 +326,7 @@ It’s like PowerPoint, but static, right?
 That's fantastic.
 
 [00:05:58] Adam:  
-And more than that, though, it turned out that having read every issue of Cinefex, I really did. Have this deep well of understanding about the history of special effects and Lucasfilm's place in it. So I was actually uniquely qualified to talk about the effects we'd done for Star Wars, the effects that led to that, the technology, how it progressed, and then I also was able to grab videos from the video library that also showed transitions. You know those videos where you get to see the blue screen and then the CG and then you see it all together. They've got hundreds and hundreds of those for every movie.
+And more than that, though, it turned out that having read every issue of Cinefex, I really did have this deep well of understanding about the history of special effects and Lucasfilm's place in it. So I was actually uniquely qualified to talk about the effects we'd done for Star Wars, the effects that led to that, the technology, how it progressed, and then I also was able to grab videos from the video library that also showed transitions. You know those videos where you get to see the blue screen and then the CG and then you see it all together. They've got hundreds and hundreds of those for every movie.
 
 [00:06:33] Will:  
 That special that they ran on CBS after Star Wars, like after the first airing of Star Wars on network TV, it was magical.

@@ -1238,7 +1238,7 @@ Got it.
 Oh,
 
 [00:32:06] Adam:  
-And the reporter asked him a question about. That and he just stopped cooperating with the interview.
+And the reporter asked him a question about that, and he just stopped cooperating with the interview.
 
 [00:32:15] Norm:  
 Oh no!
@@ -1280,7 +1280,7 @@ Room with the worst.
 Tommy Wiseau. Yes,
 
 [00:32:56] Adam:  
-I heard that. I've heard someone was just telling me maybe it was Ryan Kiser was saying that the Disaster Artist is not just a compendium of the shittiest movie ever made. That there's actually some real heart to it.
+I heard that. I've heard someone was just telling me maybe it was Ryan Kiser was saying that the Disaster Artist is not just a compendium of the shittiest movie ever made, that there's actually some real heart to it.
 
 [00:33:09] Norm:  
 I would say it's not even a good. It's not a compendium to the room. Like people who are fans of how bad that film is as a cult film probably won't be satisfied by a disaster artist, but it's like a Bowfinger light, like Bowfinger.
@@ -1616,7 +1616,7 @@ Well, yeah. I mean, you gotta have. I mean,
 No, you don't.
 
 [00:40:52] Will:  
-But I mean, today you don't. It depends. A lot of these shows are written though. I think for and they don't know where they're going to end up when they write them. So if you're writing something for a network and it needs 13 episodes, but then it gets bought by Netflix and they only need eight, then who knows what happens?
+But I mean, today you don't. It depends. A lot of these shows are written though, I think, for - and they don't know where they're going to end up when they write them. So if you're writing something for a network and it needs 13 episodes, but then it gets bought by Netflix and they only need eight, then who knows what happens?
 
 [00:41:08] Adam:  
 I you know it could be look there's could be a lot of reasons for it. I felt like the OA was magnificent storytelling and really interesting science fiction. And when I got to the end, I felt like I had lost a few hours. And I probably would watch it again because I found the acting so compelling.
