@@ -1061,7 +1061,7 @@ This is Cafe Hanoi.
 Okay.
 
 [00:33:20] Adam:  
-Phenomenal Vietnamese food, like. I think out of 31 days, we had five meals that weren't Asian food. The thing is, Asia is a three-hour flight,
+Phenomenal Vietnamese food, like, I think out of 31 days, we had five meals that weren't Asian food. The thing is, Asia is a three-hour flight,
 
 [00:33:31] Will:  
 Right.

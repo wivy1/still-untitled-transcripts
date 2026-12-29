@@ -299,7 +299,7 @@ That's indicative. Yeah, it's self-selected here, but you know I got a lot out o
 You find a better solution for a problem that you didn't know you had
 
 [00:15:19] Adam:  
-By by by the random looking
+By the random looking.
 
 [00:15:21] Will:  
 Well and then other stuff that's hard
@@ -314,7 +314,7 @@ Do you think so
 I think we'll have
 
 [00:15:28] Adam:  
-That's really nicely optimistic but I feel like that solution like the ideal application of that which is being able to sort of wander it wander the aisles of a virtual store where you know hell hell's bells like you probably put something in your basket and all the shelves you start to look at are different because they've prioritized again this is that's problematic to me even though it probably seems like well first of all it seems like 20 years away.
+That's really nicely optimistic but I feel like that solution like the ideal application of that which is being able to sort of wander it - wander the aisles of a virtual store where you know hell hell's bells like you probably put something in your basket and all the shelves you start to look at are different because they've prioritized. Again, this is - that's problematic to me even though it probably seems like well first of all it seems like 20 years away.
 
 [00:15:53] Norm:  
 So you're saying the permanence of space and the our brains being able to sort and analyze and inventory

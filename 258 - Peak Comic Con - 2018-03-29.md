@@ -626,7 +626,7 @@ W. B. Warner Brothers is distributing this one, so it does that
 They refuse to shave off Henry Cavill's mustache.
 
 [00:15:21] Norm:  
-That was paramount.
+That was Paramount.
 
 [00:15:22] Adam:  
 I know. I know.

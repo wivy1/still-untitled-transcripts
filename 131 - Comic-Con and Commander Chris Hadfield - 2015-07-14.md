@@ -464,7 +464,7 @@ Next to the nice art to get ready to enjoy his first Comic Con in costume.
 That's right.
 
 [00:14:40] Will:  
-It's both your is it your first Comic Con and your first Comic Con in costume? Well, I got the you got the cracking voice there.
+It's both your - is it your first Comic Con and your first Comic Con in costume? Well, I got the - you got the cracking voice there.
 
 [00:14:46] Chris Hadfield:  
 In fact, it's the other order. That's right. Yeah, yeah,

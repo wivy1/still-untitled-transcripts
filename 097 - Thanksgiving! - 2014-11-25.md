@@ -935,7 +935,7 @@ Canada. The audiences in Canada are amazing. They are really loud. They are real
 Yes, I love Canada. I'm a fan.
 
 [00:21:02] Adam:  
-So that's I. I like the Thanksgiving week tradition that we have now going to Canada. Last year we had a Thanksgiving dinner with our crew in Canada.
+So that's - I like the Thanksgiving week tradition that we have now going to Canada. Last year we had a Thanksgiving dinner with our crew in Canada.
 
 [00:21:12] Will:  
 That's that that kind of road crew thing seemed when we when we stopped in for a day last year, it seemed like this weird road family, right?

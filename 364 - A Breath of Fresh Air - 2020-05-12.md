@@ -419,7 +419,7 @@ Oh.
 I finished the last done the season finale of season three and meanwhile, my mom's been watching West Wing, so I keep getting them mixed up in my head, and so I tell my wife, " We're gonna go downstairs and watch some West Wing, World Wing, World."
 
 [00:31:36] Will:  
-Wait, Bartlet was a Cylon.
+Wait, Bartlet was a Cylon?
 
 [00:31:39] Norm:  
 So remember a couple weeks ago when you were still in season two, right, Adam? I asked how important was the Western setting,
@@ -428,7 +428,7 @@ So remember a couple weeks ago when you were still in season two, right, Adam? I
 Yeah,
 
 [00:31:49] Norm:  
-And being in the park, how important was that to you for the Westworld experience? And it's not a big spoiler. We won't spoil the whole plot for you, Will? But season three takes place not in Westworld,
+And being in the park, how important was that to you for the Westworld experience? And it's not a big spoiler. We won't spoil the whole plot for you, Will. But season three takes place not in Westworld,
 
 [00:32:01] Adam:  
 Yeah.
@@ -449,7 +449,7 @@ I really liked how far it wandered, but I loved Evan Rachel Wood and the whole k
 Most of it, yeah. I think Berlin or Germany or maybe it was. It was definitely they had you know false LA and false San Francisco and using the architecture of Singapore and was part of it.
 
 [00:32:58] Adam:  
-Their vision of the future, which was undefined, how far into the future you were looking, but my guess is somewhere around 50 to 80 years. Was fascinating and really lovely. I really enjoyed that. I found it meaty and delicious all the way through.
+Their vision of the future, which was undefined, how far into the future you were looking, but my guess is somewhere around 50 to 80 years, was fascinating and really lovely. I really enjoyed that. I found it meaty and delicious all the way through.
 
 [00:33:15] Will:  
 So does that mean Anthony Hopkins is Norm's age?

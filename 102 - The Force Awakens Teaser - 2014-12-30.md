@@ -950,7 +950,7 @@ Clips in that don't give anything away.
 Oh, you, I I think that JJ.
 
 [00:24:39] Adam:  
-No, so I think that they were carefully chosen, and JJ is he's absolutely doing what his job is. If you were JJ, there's a point at which the studio in
+No, so I think that they were carefully chosen, and JJ is - he's absolutely doing what his job is. If you were JJ, there's a point at which the studio in
 
 [00:24:49] Frank:  
 Obeying Disney marketing.

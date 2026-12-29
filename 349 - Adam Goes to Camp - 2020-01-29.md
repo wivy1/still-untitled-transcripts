@@ -305,7 +305,7 @@ Oh, is that what that is?
 With the black background and the yeah.
 
 [00:09:41] Will:  
-So okay, so just to give people an idea, so okay, there is two things everybody should know. Yeah, one unconferences. It's hard to do one at the scale that they do ORD Camp now, but ORD Camp started.
+So okay, so just to give people an idea, so okay, there is two things everybody should know. Yeah. One, unconferences. It's hard to do one at the scale that they do ORD Camp now, but ORD Camp started.
 
 [00:09:52] Adam:  
 It takes a huge amount of consciousness and institutional knowledge to do it right. I think.

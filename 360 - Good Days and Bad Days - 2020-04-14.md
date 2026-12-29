@@ -155,7 +155,7 @@ Elmore Leonard. We did in three nights. We did Jackie Brown, Out of Sight, and G
 Wow, that's a hellacious trio. Did you do them in that order?
 
 [00:12:16] Adam:  
-Exactly in that order, and it's a fascinating order because you remember when Get Shorty came out, it just like maybe you don't, but when Get Shorty came out, it was a big deal. Like everyone was like, " Holy cow, this amazing movie!" John Travolta was.
+Exactly in that order, and it's a fascinating order because you remember when Get Shorty came out, it just like maybe you don't, but when Get Shorty came out, it was a big deal. Like everyone was like, "Holy cow, this amazing movie!" John Travolta was.
 
 [00:12:32] Will:  
 It's funny. I don't think I've seen it since it came out. I saw it in theaters, and I don't think I've been back to it since then. I've watched Out of Sight and Jackie Brown dozens of times each.

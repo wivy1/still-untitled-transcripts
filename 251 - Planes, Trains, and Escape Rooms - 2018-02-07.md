@@ -1034,7 +1034,7 @@ And yet,
 And yet, it's actually a zoetrope.
 
 [00:23:30] Adam:  
-It is by friend of tested Jonatron
+It is by friend of Tested Jonatron
 
 [00:23:32] Norm:  
 Jonathan Odom.
@@ -1046,7 +1046,7 @@ Jonathan Odom, who made the files for the beautiful Blade Runner binoculars I bu
 Yeah, and it uses the two bearings from a fidget spinner
 
 [00:23:43] Will:  
-Those are just skate bearings..
+Those are just skate bearings.
 
 [00:23:44] Norm:  
 Yeah. Yes. Two. It's like four 3D printed parts, including this outer layer. This is I don't know how this got attached.

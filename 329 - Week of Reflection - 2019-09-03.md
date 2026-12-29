@@ -677,7 +677,7 @@ How did that happen? I remember
 They're all taller than all of us now.
 
 [00:20:44] Will:  
-I'm sorry, Norm. I have bad news for you. Um. Yeah. They that that happened. It's funny because we watched the last like the last bit of their adolescence fade away.
+I'm sorry, Norm. I have bad news for you. Um. Yeah. They... that happened. It's funny because we watched the last like the last bit of their adolescence fade away.
 
 [00:20:52] Adam:  
 Yep. Yep. And just and remember, both of you, that at the very moment you will feel at the peak of your professional prowess, you will be completely useless to them.

@@ -44,7 +44,7 @@ So I think it's the same thing, where it's a slow creep. Where I saw the word " 
 Still under, still on probation. Apple TV.
 
 [00:01:55] Norm:  
-Exactly, exactly. It's still proving itself, and. And you know it's a comedy, so like, okay, I can binge at any time. Jason Sudeikis is in it, and we're going to talk about the spoiler free to start. But it really is that first leap where you once you get through the first episode, you're like, this feels it's not your Parks and Rec, your Office style, the style of half hour comedy that we've seen. It felt a little bit more like a like an HBO show. To be honest,
+Exactly, exactly. It's still proving itself, and you know it's a comedy, so like, okay, I can binge at any time. Jason Sudeikis is in it, and we're going to talk about the spoiler free to start. But it really is that first leap where you once you get through the first episode, you're like, this feels it's not your Parks and Rec, your Office style, the style of half hour comedy that we've seen. It felt a little bit more like a like an HBO show. To be honest,
 
 [00:02:22] Joey:  
 It was a hybrid between like a sitcom and a one camera drama. HBO,

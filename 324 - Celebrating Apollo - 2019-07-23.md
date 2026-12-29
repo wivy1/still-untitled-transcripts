@@ -488,7 +488,7 @@ It's a delightful. So it's funny that now you say that it strikes me that maybe 
 And if it's the same person, then great.
 
 [00:21:06] Adam:  
-Yeah, I mean. I've had bad cameramen who didn't care about, and by bad, I only mean they didn't care about what I was doing.
+Yeah, I mean, I've had bad cameramen who didn't care about, and by bad, I only mean they didn't care about what I was doing.
 
 [00:21:14] Will:  
 Yeah,

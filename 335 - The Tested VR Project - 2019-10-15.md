@@ -203,7 +203,7 @@ And also getting the stereo source at a different scale,
 Right? Yes, yes, yeah. The problem of macro because that's one of the first things. Like, how could we capture something small? And you would think, can you just move a camera lower, right? And moving a camera lower and closer doesn't solve the problem because one, there's focal lengths. Like these cameras have a sweet spot for the distance that an object is, and the height really mattered. Like we shot everything at like close to eye level.
 
 [00:15:30] Adam:  
-In fact, at the release party, a short person came up to me and said, " I really appreciate your choice of where the height was placed." In general, in VR, they found the height was often disconcerting to them, and they felt like we hit this perfect sweet spot. I really appreciated that.
+In fact, at the release party, a short person came up to me and said, "I really appreciate your choice of where the height was placed." In general, in VR, they found the height was often disconcerting to them, and they felt like we hit this perfect sweet spot. I really appreciated that.
 
 [00:15:47] Eric Cheng:  
 Yeah, and that height sweet spot is not obvious.

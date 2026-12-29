@@ -371,7 +371,7 @@ You have a very specific set of skills, and no, they don't need to be. It's not 
 It could be murdering MacGruber or MacGyver.
 
 [00:06:56] Norm:  
-It's like they're very. Unassuming, badasses.
+It's like they're very unassuming badasses.
 
 [00:07:01] Adam:  
 All of this is by way of saying that the Man of Tai Chi is a terrible, terrible movie.

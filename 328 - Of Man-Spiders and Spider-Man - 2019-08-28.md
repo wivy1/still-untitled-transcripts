@@ -722,7 +722,7 @@ Okay.
 Yeah.
 
 [00:14:23] Adam:  
-I really, I, I really liked it. Yeah. Sorry, I we haven't gotten to spoil it.
+I really liked it. Yeah. Sorry, I we haven't gotten to spoil it.
 
 [00:14:30] Norm:  
 No, no, no. I know.

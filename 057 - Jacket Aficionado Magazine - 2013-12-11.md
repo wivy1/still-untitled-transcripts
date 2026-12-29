@@ -323,7 +323,7 @@ And you can just you can try on a whole bunch, and we can kind of sculpt the Wil
 Adam, you're going to Ryan Gosling, Will Smith, Steve Carell from Crazy Stupid Love.
 
 [00:13:14] Will:  
-This is a weird place we're going with this show. I think we should just launch a new site called Jacket Aficionado, and put you in charge of it. Adam.
+This is a weird place we're going with this show. I think we should just launch a new site called Jacket Aficionado, and put you in charge of it, Adam.
 
 [00:13:21] Norm:  
 I think people are curious about fashion tastes and utility.

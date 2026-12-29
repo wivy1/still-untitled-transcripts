@@ -41,7 +41,7 @@ It could be. It could be.
 Where you have to tell them that you have ended this
 
 [00:01:04] Will:  
-This transaction. Is done.
+This transaction is done.
 
 [00:01:05] Norm:  
 Yes, this conversational transaction,

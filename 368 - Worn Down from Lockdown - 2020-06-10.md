@@ -464,7 +464,7 @@ Working with you on a workbench.
 Yes, someone was asking me about my bench, and I talked about the bench, and then I talked about making one, and talked about various options that I understood I needed something. And Andrew reached out and said, " I make these benches." I was actually familiar with his vises, which have a plexi front with visible gears and two speeds for operating the vise, so that you can operate it fast for opening it quickly and slow. And there's some really cool linkages in there. And Andrew is in the middle of making me a workbench, and the wood for this workbench is monolithic. Actually, it looks like it's going to be two giant slabs of monolithic wood boards.
 
 [00:30:00] Norm:  
-The whole thing he's documenting will include some links because he's doing like he does a lot of digital work and he has plans and stuff. And so we're watching it come together through YouTube, and eventually it'll get to the cave. This you're thinking, Adam. Is going to take the place of that primary workbench that you have your lights attached to.
+The whole thing he's documenting will include some links because he's doing like he does a lot of digital work and he has plans and stuff. And so we're watching it come together through YouTube, and eventually it'll get to the cave. This, you're thinking, Adam, is going to take the place of that primary workbench that you have your lights attached to?
 
 [00:30:18] Adam:  
 It is right. Yes, it will live there. It will not roll because I have learned the limits of making things roll.

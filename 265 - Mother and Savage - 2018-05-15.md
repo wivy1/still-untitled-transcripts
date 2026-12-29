@@ -332,7 +332,7 @@ Get out of your way.
 And you'll find a way to make your life work around it.
 
 [00:16:47] Adam:  
-And I mean, even extending beyond to our extended families of uncles and cousins and everything, there there's not a lot of rigorous. A path striking like there's a lot of different ways that people achieved their careers, and so all around me were different examples of radically different ways to go about it.
+And I mean, even extending beyond to our extended families of uncles and cousins and everything, there's not a lot of rigorous path-striking. Like there's a lot of different ways that people achieved their careers, and so all around me were different examples of radically different ways to go about it.
 
 [00:17:11] Karen Savage:  
 That's true.

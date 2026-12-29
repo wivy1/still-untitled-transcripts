@@ -770,7 +770,7 @@ Okay, Norm. Are you going to say this week that you never had a great job?
 They've all been great jobs. I think they've all been great jobs.
 
 [00:25:19] Adam:  
-Tell us about because you've been kind of quiet. I just want to know about like an early job that helped shape Norman Chan.
+Tell us about - because you've been kind of quiet. I just want to know about like an early job that helped shape Norman Chan.
 
 [00:25:25] Norm:  
 Oh Jesus!

@@ -740,7 +740,7 @@ For oh, you mean like upcoming movies?
 Yeah, yeah, movies. Books.
 
 [00:23:23] Andy:  
-I never know the dang schedules. Well, the solo movie coming out. What else we got Star Wars wise coming up? Just Ep nine after that, or what?
+I never know the dang schedules. Well, the Solo movie coming out. What else we got Star Wars wise coming up? Just Ep nine after that, or what?
 
 [00:23:31] Norm:  
 I think it's in a little while out, a little further out. Yeah, so

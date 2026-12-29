@@ -188,7 +188,7 @@ Yes.
 So this was made by Cloudhead Games. They've made a ton of stuff. They made the Portal, the Aperture Science Hand Lab. They made the Gallery games.
 
 [00:02:49] Norm:  
-So they're early VR developers who've been working for about six years in VR, and their first. VR games were Myst. Basically, VR Myst games.
+So they're early VR developers who've been working for about six years in VR, and their first VR games were Myst. Basically, VR Myst games.
 
 [00:02:56] Will:  
 Puzzle games, yeah,

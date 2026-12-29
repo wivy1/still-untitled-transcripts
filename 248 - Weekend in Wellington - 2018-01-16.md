@@ -425,7 +425,7 @@ I'm in.
 I think something that they get across is how they tell a story through exhibit space, right? They guide you along. They're all storytellers here, and so it's not just the centerpieces, which if you haven't heard of it, you can Google it. It's these large, literally larger than life. I want to say four times bigger than human size.
 
 [00:16:37] Joey:  
-No, no, Bigger than that, right?
+No, no, bigger than that, right?
 
 [00:16:39] Adam:  
 No, no, no, less than that. I think it's. I. But I actually can’t call them

@@ -20,7 +20,7 @@ You got to maintain the norms, Adam. We have to make a list of all the things th
 Yes, the electrons are moving a little faster this week, I think.
 
 [00:01:04] Adam:  
-It's possible. It's entirely possible. I am in Buffalo, New York, this afternoon. I'm actually going to see our tested contributor Terry Dunn later on today.
+It's possible. It's entirely possible. I am in Buffalo, New York, this afternoon. I'm actually going to see our Tested contributor Terry Dunn later on today.
 
 [00:01:15] Norm:  
 Ah, you got to fly some RC planes or quadcopters.

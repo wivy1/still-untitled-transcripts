@@ -695,7 +695,7 @@ Right. My son Thing Two watched * The Shining* the other night with some friends
 It's been 10 years, probably.
 
 [00:36:28] Adam:  
-Okay. The thing about * The Shining* is that in your head, I'll bet that I bet in your head you feel like * The Shining* is a little bit slow at the beginning, but then it picks up. And the answer is, * The Shining* starts off at a gallop and never stops.
+Okay. The thing about *The Shining* is that in your head, I'll bet that I bet in your head you feel like *The Shining* is a little bit slow at the beginning, but then it picks up. And the answer is, *The Shining* starts off at a gallop and never stops.
 
 [00:36:43] Will:  
 So I read the book probably twice before I saw the movie. The movie starts with him driving—with them driving up into the mountains, right? It has that long shot of the car running along. Yeah,

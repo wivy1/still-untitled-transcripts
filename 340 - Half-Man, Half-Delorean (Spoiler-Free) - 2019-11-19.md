@@ -962,7 +962,7 @@ Wow, amazing. I also want to give a shout out to His Dark Materials, oh, which i
 HBO.
 
 [00:27:58] Adam:  
-HBO. So this is a television series that is a recapitulation of the Philip Pullman books, the Golden Compass, the Amber Spyglass and the Subtle Knife. Is it called the Subtle Knife?
+HBO. So this is a television series that is a recapitulation of the Philip Pullman books, The Golden Compass, The Amber Spyglass and The Subtle Knife. Is it called The Subtle Knife?
 
 [00:28:11] Will:  
 Is the Golden Compass the creepy - That's the -

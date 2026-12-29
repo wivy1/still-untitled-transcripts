@@ -1829,7 +1829,7 @@ What you're saying.
 We'll see you next year. For part two,
 
 [00:51:32] Will:  
-Yeah, that was my first reaction. Is holy crap! I gotta wait until next May.
+Yeah, that was my first reaction is, holy crap! I gotta wait until next May.
 
 [00:51:35] Adam:  
 I that's not so bad.
