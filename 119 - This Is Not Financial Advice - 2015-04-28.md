@@ -86,7 +86,7 @@ Oh yeah,
 That's not good.
 
 [00:01:25] Norm:  
-It's A lot of waste. We export a lot of our water.
+It's a lot of waste. We export a lot of our water.
 
 [00:01:27] Adam:  
 But then, so then the thing that gets me is golf courses.
@@ -152,7 +152,7 @@ It is a lot of water.
 It's a lot of water.
 
 [00:02:39] Will:  
-I got much more upset a few years ago when the reports about the farmers in the valley using 80% of California's water and not actually using like water conservative irrigation methods like drip irrigation and stuff like that. Now a lot of those guys, it seems like, have have Turned over to
+I got much more upset a few years ago when the reports about the farmers in the valley using 80% of California's water and not actually using like water conservative irrigation methods like drip irrigation and stuff like that. Now a lot of those guys, it seems like, have have turned over to
 
 [00:03:03] Adam:  
 Seen the light and

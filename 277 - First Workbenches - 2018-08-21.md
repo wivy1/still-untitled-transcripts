@@ -482,7 +482,7 @@ And then I ended up moving away from stained glass a little more, and I set up I
 That's that process of watching the watcher, of monitoring your own usage patterns. Yes, it's constantly ongoing, isn't it?
 
 [00:22:13] Kayte Sabicer:  
-It is 100%. Every time I think I get a handle on it, I mean, I'm sure you see that because I'm seeing you. I come in and I go, " Oh, this shop is perfect and it's perfectly organized," and yet I'll come in days and you'll have changed a bunch of things, and I'm thought, " Well, that wasn't necessary, was it?" Until I go, "Oh, no, this is much better. I didn't even know it could be better."
+It is 100%. Every time I think I get a handle on it, I mean, I'm sure you see that because I'm seeing you. I come in and I go, "Oh, this shop is perfect and it's perfectly organized," and yet I'll come in days and you'll have changed a bunch of things, and I'm thought, "Well, that wasn't necessary, was it?" Until I go, "Oh, no, this is much better. I didn't even know it could be better."
 
 [00:22:31] Norm:  
 It's all informed by the work.

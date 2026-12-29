@@ -2045,7 +2045,7 @@ Well, his motivation is pure, but his execution is undeniably evil.
 Again, he's given so much expositional dialogue to cover that yeah, it's a lot of heavy lifting to do.
 
 [01:01:45] Will:  
-Yeah, he explains most of the stuff that's I think in the anime. In that first kind of monologue.
+Yeah, he explains most of the stuff that's I think in the anime in that first kind of monologue.
 
 [01:01:45] Will:  
 Right,

@@ -1526,7 +1526,7 @@ You shouldn't have been listening to everything that I'm saying.
 Yeah, you made a horrible mistake already.
 
 [00:42:01] Adam:  
-It is. It's a stunning achievement. That that Cuarón is a groundbreaking filmmaker, both from a story standpoint and a technological standpoint, all in the service of making going to the movies more immersive in a really in what feels like a new way.
+It is. It's a stunning achievement. That that Cuarón is a groundbreaking filmmaker, both from a story standpoint and a technological standpoint, all in the service of making going to the movies more immersive in a really - in what feels like a new way.
 
 [00:42:21] Will:  
 The amazing thing to me about the movie was that I stopped noticing effects. I mean, I was noticing effects because I knew we were going to talk about it. I was paying attention.
@@ -1688,7 +1688,7 @@ Yep.
 Yeah. It's a really good movie, guys.
 
 [00:45:20] Adam:  
-I think that about wraps it up. It is a stunning movie. It is really, really wonderful. If you really, if you get a chance, and I'll bet it'll come back to IMAX. It really needs to be seen in IMAX in 3D. That is the proper way to see this film. The Blu-ray, I'm sure, will be incredible. But if you have a 3D television, please watch it in that. But the immersive, it is intended to be immersive, and like Pacific Rim, which I saw both in normal,
+I think that about wraps it up. It is a stunning movie. It is really, really wonderful. If you really - if you get a chance, and I'll bet it'll come back to IMAX - It really needs to be seen in IMAX in 3D. That is the proper way to see this film. The Blu-ray, I'm sure, will be incredible. But if you have a 3D television, please watch it in that. But the immersive - it is intended to be immersive, and like Pacific Rim, which I saw both in normal,
 
 [00:45:50] Will:  
 Yeah,

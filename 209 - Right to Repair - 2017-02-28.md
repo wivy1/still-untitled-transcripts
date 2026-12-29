@@ -605,7 +605,7 @@ I.
 I'm really glad he's coming. Kind of going to make another movie.
 
 [00:33:05] Will:  
-As look as long as he wants to keep making movies, I'll keep going to see them. So
+Look, as long as he wants to keep making movies, I'll keep going to see them. So
 
 [00:33:09] Adam:  
 Precisely, Precisely. He's not only a national treasure, but an international treasure.
@@ -701,7 +701,7 @@ No, so we did 2D animation, and we animated Carl from Aqua Teen Hunger Force, wh
 That's awesome.
 
 [00:36:20] Norm:  
-Will is that something people can watch on YouTube? Like a capture of that?
+Will, is that something people can watch on YouTube? Like a capture of that?
 
 [00:36:24] Will:  
 Yeah. So if you so it was interesting, and we can I can talk a little bit about how it works if you guys are interested, or if not, that's also fine. If you look for Carl's Pigskin Pigskin let's see what comes up. Uh oh, God, I can't remember what they called it. It's it has a really long name. It's on the Adult Swim site, so we'll put
