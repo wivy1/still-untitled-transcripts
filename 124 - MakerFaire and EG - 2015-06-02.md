@@ -1019,7 +1019,7 @@ Yeah.
 So you drew. You have these toolboxes.
 
 [00:28:01] Adam:  
-I have these toolboxes that I used professionally when I worked at Industrial Light and Magic. They were the end result of seven years of working as a model maker, year round, and honing and refining the tools that I needed to be able to work as fast and efficiently as humanly possible, so that I could be completely autonomous when I sat down at a table and I could have access to these tools as quickly as possible. These toolboxes are the zenith of my engineering of how to be the fastest possible model maker. I drew an elaborate drawing of both of my toolboxes, A and B, and included a list of every single tool and part and piece that was in all of them. I think at one point I tallied it up, and it was in the it was over $10,000 worth of tools in terms of the retail cost of each one new,
+I have these toolboxes that I used professionally when I worked at Industrial Light and Magic. They were the end result of seven years of working as a model maker, year round, and honing and refining the tools that I needed to be able to work as fast and efficiently as humanly possible, so that I could be completely autonomous when I sat down at a table and I could have access to these tools as quickly as possible. These toolboxes are the zenith of my engineering of how to be the fastest possible model maker. I drew an elaborate drawing of both of my toolboxes, A and B, and included a list of every single tool and part and piece that was in all of them. I think at one point I tallied it up, and it was over $10,000 worth of tools in terms of the retail cost of each one new,
 
 [00:28:54] Will:  
 And those toolboxes are so heavy. You put them on screw jacks?

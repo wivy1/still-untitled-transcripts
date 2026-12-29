@@ -989,7 +989,7 @@ That was call my dad at seven in the morning. Like as soon as I saw that email, 
 I can imagine. Is anything that you're... now that you are conversing with the very engineers who you've been representing in the book. Do you have other ideas for another space-themed book?
 
 [00:40:06] Andy Weir:  
-I have. So I have. I have ideas for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publishers like, "What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
+I have. So I have. I have ideas for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publisher's like, "What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
 
 [00:40:25] Adam:  
 Right.

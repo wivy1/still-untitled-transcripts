@@ -902,7 +902,7 @@ They shouldn't.
 You can smell them from a mile off.
 
 [00:32:36] Will:  
-I mean, the thing that the difference in the questions were you could tell from the questions that they asked. The people who needed handholding would say, " What should I do now?" And the people who like wanted to go out and learn how to do new things would say, " Hey, how do I do this?" And that was, made a huge difference. And those were the people that we hired and got real jobs. And it was much easier from a management perspective to do that than to say here's 50 things you need to do today.
+I mean, the thing that the difference in the questions were you could tell from the questions that they asked. The people who needed handholding would say, " What should I do now?" And the people who like wanted to go out and learn how to do new things would say, " Hey, how do I do this?" And that made a huge difference. And those were the people that we hired and got real jobs. And it was much easier from a management perspective to do that than to say here's 50 things you need to do today.
 
 [00:33:01] Adam:  
 Yeah.

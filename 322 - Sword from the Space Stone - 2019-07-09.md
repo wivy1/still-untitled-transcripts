@@ -92,7 +92,7 @@ Yes, and I sustained an injury on stage during my talk.
 Were you juggling, what -?
 
 [00:01:12] Adam:  
-No, paper cut. No, they specifically asked for a talk that was about the history of MythBusters and some things that I stories that I wanted to tell about it. So I went through a bunch of old stuff I had, and way back after we had aired Waterslide Wipeout,
+No, paper cut. No, they specifically asked for a talk that was about the history of MythBusters and some things that I... stories that I wanted to tell about it. So I went through a bunch of old stuff I had, and way back after we had aired Waterslide Wipeout,
 
 [00:01:29] Will:  
 Is that the one where you went down the hill on the waterslide?
@@ -1076,7 +1076,7 @@ And then also the name Project Egress, which is also Jen's, and I love that name
 Very good.
 
 [00:28:00] Adam:  
-I it because we do these things to collaborate with people we know and people we don't know, but from all over to bring something together as a way of inspiring other people to collaborate, to share their work, to try things they haven't tried before, and so to me, it is always. Any one of these collaborative projects is about showing someone a door and opening it for them, and saying, "There's, there's this whole universe through this door, and here's this perfect analogy of we're actually making a door."
+I it because we do these things to collaborate with people we know and people we don't know, but from all over to bring something together as a way of inspiring other people to collaborate, to share their work, to try things they haven't tried before, and so to me, it is always... Any one of these collaborative projects is about showing someone a door and opening it for them, and saying, "There's, there's this whole universe through this door, and here's this perfect analogy of we're actually making a door."
 
 [00:28:33] Will:  
 Well, and like I want to, I think it's great that people are making their own sets, but I want to hear about like people that work in maker spaces or work in shared shops that everybody takes a component and does their own work and does the same thing on a different different scale. Yeah, this is it's this is a fascinating kind of project. It

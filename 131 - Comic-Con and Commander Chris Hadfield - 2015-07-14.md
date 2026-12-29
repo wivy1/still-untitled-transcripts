@@ -353,7 +353,7 @@ Yeah,
 It's frankly it's a lot of nerds, but it's also in San Diego, and people like to party in San Diego. So we planned it better this year, so we had a good hour before the general admission where fans and test members could come and chat with you. And Adam, you met a ton of them.
 
 [00:10:24] Adam:  
-Yeah, I spent about 80 minutes out front at the beginning of the party talking to premium members and people telling me about their stories, about stuff that they were making, troubles they were having, getting stuff done, balancing work and life. And I love those conversations. It's like you we talk about the stuff that we talk about, and we're kind of just responding to the world and responding to our own lives. And then people come back and let you know that what you are saying is resonating with them, and exactly the way that we're talking about it resonates with us too.
+Yeah, I spent about 80 minutes out front at the beginning of the party talking to premium members and people telling me about their stories, about stuff that they were making, troubles they were having, getting stuff done, balancing work and life. And I love those conversations. It's like we talk about the stuff that we talk about, and we're kind of just responding to the world and responding to our own lives. And then people come back and let you know that what you are saying is resonating with them, and exactly the way that we're talking about it resonates with us too.
 
 [00:10:55] Will:  
 The reason we're talking about it is because we're sitting in the shop
