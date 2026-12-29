@@ -839,7 +839,7 @@ I think so. I think and often it. I mean, often things fall out better than, Som
 Right?
 
 [00:27:23] Simone:  
-Like, I would never have thought that I could make a living off of building useless robots because how,
+Like, I would never have thought that I could make a living off of building useless robots because how?
 
 [00:27:28] Adam:  
 Right?

@@ -1559,7 +1559,7 @@ He seemed it like it was especially sad to take somebody who was very much in th
 Yeah,
 
 [00:38:32] Will:  
-And to make him not the Brad Pitt's character in this movie was that guy, but that's the read I got on this at the beginning was that that the lead
+And to make him not the - Brad Pitt's character in this movie was that guy, but that's the read I got on this at the beginning was that that the lead
 
 [00:38:43] Adam:  
 Leonardo DiCaprio

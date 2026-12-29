@@ -1535,7 +1535,7 @@ His face was the one problem I had with the film.
 Like all the jacked up scarring and stuff?
 
 [00:40:43] Adam:  
-Well I felt like and there's a little bit of it in Lupita Nyong'o's character
+Well, I felt like - and there's a little bit of it in Lupita Nyong'o's character.
 
 [00:40:51] Will:  
 Yeah she looked a little CG

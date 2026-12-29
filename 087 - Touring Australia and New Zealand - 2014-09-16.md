@@ -1349,7 +1349,7 @@ Did Hadfield agree? Had he -
 He totally agreed. He was like, " I want to know who that guy spoke to at NASA because he clearly knows stuff in a deep, deep way." Hadfield wrote one of the blurbs on the back.
 
 [00:41:34] Will:  
-Well, and he clearly like from talking to him about because when we were talking to him about asparagus, eating asparagus in space,
+Well, and he clearly - like from talking to him about - because when we were talking to him about asparagus, eating asparagus in space -
 
 [00:41:34] Adam:  
 Yeah.

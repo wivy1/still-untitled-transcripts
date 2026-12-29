@@ -2039,7 +2039,7 @@ With his wife yeah
 Yeah I really loved the article that he wrote about making that show with his wife
 
 [00:50:38] Will:  
-I mean it was yeah it was narrated it was the script that was going to be for the last episode they've never gotten around doing
+I mean, it was, yeah, it was narrated. It was the script that was going to be for the last episode they've never gotten around doing.
 
 [00:50:43] Adam:  
 And I found it really moving
@@ -2048,7 +2048,7 @@ And I found it really moving
 It was lovely so
 
 [00:50:45] Adam:  
-And it's a you know I look Tony's going to keep on producing content he's doing it now for Criterion and the world is better
+And it's a, you know, I look, Tony's going to keep on producing content. He's doing it now for Criterion and the world is better.
 
 [00:50:54] Will:  
 There's no better place yeah

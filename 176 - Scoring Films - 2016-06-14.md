@@ -131,7 +131,7 @@ Alias. He started with alias,
 Yeah.
 
 [00:04:04] Adam:  
-And his beginning was he went to film school, then he went to Juilliard, then he was in marketing for years,
+And his beginning was he went to film school, then he went to Juilliard. Then he was in marketing for years.
 
 [00:04:14] Will:  
 As one does,

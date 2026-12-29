@@ -593,7 +593,7 @@ This is a show called Master of None.
 Master of None.
 
 [00:17:25] Norm:  
-Aziz Ansari and his writing partner, I want to say Justin Yang, I want to say maybe
+Aziz Ansari and his writing partner, I want to say Justin Yang, I want to say maybe?
 
 [00:17:29] Adam:  
 I don't know,

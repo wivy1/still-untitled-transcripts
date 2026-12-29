@@ -653,7 +653,7 @@ In six years, he's literally scoring shows for 22 to 25 weeks a year for six yea
 Not Penny's boat. The floating away.
 
 [00:25:48] Adam:  
-So they play, and the thing was was that because they're writing these scripts in,
+So they play, and the thing was was that because they're writing these scripts in -
 
 [00:25:52] Will:  
 Hold on, I’m gonna fix you here.

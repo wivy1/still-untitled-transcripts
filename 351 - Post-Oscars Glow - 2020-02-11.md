@@ -266,7 +266,7 @@ Like the Maya Rudolph, Kristen Wiig segment was brilliant, really, really funny,
 Also, I, some part of Twitter that I was intersecting with this morning was really upset about that whole bit about how they were somehow insulting people in film, and I'm like, no, they're making fun of people not knowing how. Come on, let's have a joke about some meta analysis here.
 
 [00:05:14] Will:  
-Well, I mean, they did the same thing later with the DP when Will Ferrell and I can't remember who he's out with did the DP nomination,
+Well, I mean, they did the same thing later with the DP when Will Ferrell - and I can't remember who he's out with - did the DP nomination,
 
 [00:05:22] Adam:  
 Right?

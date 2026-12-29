@@ -1718,7 +1718,7 @@ Yeah
 And I started crying
 
 [00:51:06] Will:  
-She looked so much even in the opening scene she looked so much like Sean Sean hold on
+She looked so much, even in the opening scene she looked so much like Sean, Sean... Hold on.
 
 [00:51:11] Norm:  
 Sean Young

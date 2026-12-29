@@ -989,7 +989,7 @@ But yeah, he's going through and trying to fix the things that he made mistakes 
 Yeah,
 
 [00:26:35] Will:  
-It's definitely not like hey, we're going to go out and have an adventure every week,
+It's definitely not like, "Hey, we're going to go out and have an adventure every week."
 
 [00:26:38] Norm:  
 Right?

@@ -188,7 +188,7 @@ Yeah, yeah.
 I do that all the time now for everything.
 
 [00:10:31] Will:  
-You said at XO, and I think that you copy edited the whole book in like three three
+You said at XO, and I think that you copy edited the whole book in like three three -
 
 [00:10:35] Kevin:  
 48 hours.

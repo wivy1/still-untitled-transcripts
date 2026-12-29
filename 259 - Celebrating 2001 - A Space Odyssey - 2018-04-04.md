@@ -1007,7 +1007,7 @@ So the movie's on Jupiter and the book is on Saturn. So the book they flip flop 
 I know
 
 [00:26:55] Will:  
-He did a genre like people didn't do genre films like serious directors didn't do genre films like that so it's a fascinating film
+He did a genre like people didn't do genre films, like serious directors didn't do genre films like that. So it's a fascinating film.
 
 [00:27:04] Adam:  
 So if you have not seen it on the big screen all of us exhort you to find a big screen near you where it is likely to be playing and this whole 50th anniversary thing is about to get really cool because we're only a year away from the 50th anniversary of the Apollo Moon.

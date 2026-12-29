@@ -1148,7 +1148,7 @@ And then there's this amazing adventure in the third
 Third part, and the adventure is wonderful. I want to read sequels. I want to see more about this.
 
 [00:33:44] Will:  
-I will read as many books as he produces in this yeah in this world
+I will read as many books as he produces in this - yeah, in this world.
 
 [00:33:47] Adam:  
 Or television

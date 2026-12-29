@@ -1295,7 +1295,7 @@ They so
 Yeah, the Benjamin Button’s treatment.
 
 [00:31:01] Will:  
-So that whole like the thing that was interesting to me about this movie structurally is that it simultaneously closed up a lot of the loose threads from
+So that whole - like the thing that was interesting to me about this movie structurally is that it simultaneously closed up a lot of the loose threads from -
 
 [00:31:12] Norm:  
 Ultron

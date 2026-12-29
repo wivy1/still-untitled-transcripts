@@ -596,7 +596,7 @@ The director of Kong Skull Island,
 Jordan Vogt Roberts.
 
 [00:18:40] Norm:  
-Yes, he took issue with some videos that were there's a YouTube channel that makes videos critiquing films
+Yes, he took issue with some videos that were... There's a YouTube channel that makes videos critiquing films.
 
 [00:18:40] Adam:  
 Mm-hmm.

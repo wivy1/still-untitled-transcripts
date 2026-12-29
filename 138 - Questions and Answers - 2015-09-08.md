@@ -176,7 +176,7 @@ Maybe I have answers.
 You mean for the podcast or just in general?
 
 [00:07:01] Adam:  
-Well, I must have said this on the podcast back when RadioShacks RadioShack is no longer
+Well, I must have said this on the podcast back when RadioShacks - RadioShack is no longer.
 
 [00:07:08] Will:  
 Right. No, they're all gone now.

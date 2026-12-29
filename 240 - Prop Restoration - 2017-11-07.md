@@ -1187,7 +1187,7 @@ Yeah,
 Right. Like good drama with some aspects that are dated, but in the right way that are more like nostalgia than oh that didn't work that doesn't work anymore.
 
 [00:32:03] Tom Spina:  
-It's not even there's something about the first series that felt like you discovered something that had like you just forgot to watch
+It's not even... There's something about the first series that felt like you discovered something that had like you just forgot to watch.
 
 [00:32:13] Adam:  
 Right right

@@ -593,7 +593,7 @@ Yep.
 Which
 
 [00:27:17] Tom:  
-Oh, we were supposed to speak about that because there's an amazing scene where in
+Oh, we were supposed to speak about that because there's an amazing scene where in -
 
 [00:27:21] Will:  
 In Close Encounters,
