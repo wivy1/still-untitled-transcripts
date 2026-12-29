@@ -1538,7 +1538,7 @@ Starts out with N7. And the idea was that Tyrell, who was a everyone agreed, man
 Right.
 
 [00:43:04] Norm:  
-But we don't know how many sevens there are. And then after Tyrell dies, Tyrell Corp tries to. Tries to salvage the company by making eights that can live indefinitely, open-ended lifespan, and that's Sapper. And then the blackout happens because there's a robot uprising. This is in the anime short film. Okay. And then there's no numbering afterward. But then the Wallace comes in, and then those are just the new controllable replicants.
+But we don't know how many sevens there are. And then after Tyrell dies, Tyrell Corp tries to salvage the company by making eights that can live indefinitely, open-ended lifespan, and that's Sapper. And then the blackout happens because there's a robot uprising. This is in the anime short film. Okay. And then there's no numbering afterward. But then the Wallace comes in, and then those are just the new controllable replicants.
 
 [00:43:38] Adam:  
 Now, let's also point out to me the logic of the world speaks to Deckard being a replicant as well. If you're Tyrell and you've just made an unspotable, undetect nearly undetectable replicant, and the best replicant hunter that existed in L.A. Holden was defeated by the first Nexus Six he encounters, you are duty bound in your own mind to create something that can hunt down what you've made and help contain it because quote embarrassing. No, it's not embarrassing because you're going to find them and you're going to air them out. Yeah. So again, the world logic says the Deckards are replicant to me just as much as

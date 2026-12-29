@@ -146,7 +146,7 @@ Wow.
 He was amazing.
 
 [00:11:00] Kishore:  
-He talked about it. His mom. He talked about. How she was a government scientist. It was just beautiful. And then, as I was walking up Market Street, I am talking to people in the crowd, and he comes, grabs me, pulls me off to the side of the street, and he's like, " This guy organized this thing." And he's like, " He's a star. You should make scientists the star on just the side of the street on Market Street." It was so beautiful. I am forever impressed with his sense of where science can be in this land. And he, yeah,
+He talked about it. His mom. He talked about how she was a government scientist. It was just beautiful. And then, as I was walking up Market Street, I am talking to people in the crowd, and he comes, grabs me, pulls me off to the side of the street, and he's like, " This guy organized this thing." And he's like, " He's a star. You should make scientists the star on just the side of the street on Market Street." It was so beautiful. I am forever impressed with his sense of where science can be in this land. And he, yeah,
 
 [00:11:33] Adam:  
 His talk was wonderful, really, and off the top of his head too, which frankly blows my mind,

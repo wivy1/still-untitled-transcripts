@@ -1589,7 +1589,7 @@ I mean, look, they made the movie about the tree and the raccoon. Good.
 Yes, look, that's true.
 
 [00:44:05] Will:  
-If they can do that. Well, they deserve benefit of the doubt.
+If they can do that, well, they deserve benefit of the doubt.
 
 [00:44:09] Adam:  
 And speaking of a studio concluding that Scarlett Johansson can't anchor a movie, I loved Whedon's quote. And again, I quoted this before, but he said, " Well, hopefully, now that the studios realize that raccoon can anchor a film, maybe they'll let a woman try it."

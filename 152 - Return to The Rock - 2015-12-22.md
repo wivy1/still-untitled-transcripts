@@ -191,7 +191,7 @@ Yeah, yeah.
 In incredible, unimaginable distances.
 
 [00:11:09] Dave Miller:  
-So after you do that, then there's an even more unimaginable thing that. Unimaginable thing we do, and that is if the planet has an atmosphere that is transparent enough, kind of like our atmosphere, that when the planet goes in front of its star from our perspective and it dims the light that we see, that's how we know it's there. Then the light refracts through that atmosphere, and we see it. We see that there are additional molecular absorption. I don't want to get too techie here, but more
+So after you do that, then there's an even more unimaginable thing we do, and that is if the planet has an atmosphere that is transparent enough, kind of like our atmosphere, that when the planet goes in front of its star from our perspective and it dims the light that we see, that's how we know it's there. Then the light refracts through that atmosphere, and we see it. We see that there are additional molecular absorption. I don't want to get too techie here, but more
 
 [00:11:34] Will:  
 You can nerd out. It's fine.

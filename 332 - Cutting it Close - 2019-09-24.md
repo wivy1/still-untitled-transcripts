@@ -1034,7 +1034,7 @@ He's played
 Especially in War of the Worlds. He's terrifying.
 
 [00:27:11] Will:  
-Yeah. And he's just such a. Feckless goofball,
+Yeah. And he's just such a feckless goofball,
 
 [00:27:16] Adam:  
 Yeah,

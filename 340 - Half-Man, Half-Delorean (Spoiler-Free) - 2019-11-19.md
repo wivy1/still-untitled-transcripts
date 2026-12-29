@@ -920,7 +920,7 @@ Right. So in but they're gonna they the fans have spoken. Yeah, they're going ba
 Yeah, it's great. All right.
 
 [00:26:58] Norm:  
-And she comes from a family of Imagineers, and it is unprecedented access into Imagineering and the history. You see, there's footage, archival footage from the '50s of. Anaheim being orange groves and being bulldozed and them building the 20 foot mounds around the edge of the perimeter of Disneyland and then laying down the railroad track
+And she comes from a family of Imagineers, and it is unprecedented access into Imagineering and the history. You see, there's footage, archival footage from the '50s of Anaheim being orange groves and being bulldozed and them building the 20 foot mounds around the edge of the perimeter of Disneyland and then laying down the railroad track
 
 [00:27:22] Adam:  
 Amazing wow.

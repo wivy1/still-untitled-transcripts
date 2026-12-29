@@ -575,7 +575,7 @@ Just great,
 And we had 45 minutes to get as many books as we could get the librarians to give us.
 
 [00:19:57] Norm:  
-Maybe it's retired that idea of. Needs to be quiet in the library for the local branches and reassign the quiet areas to.
+Maybe it's retired that idea of "needs to be quiet in the library" for the local branches and reassign the quiet areas to.
 
 [00:20:04] Adam:  
 I mean, there's I was when I was in Cleveland. The Cleveland Public Library was one of the earliest public library makerspaces, and the director of the Cleveland Public Library is now director of the National Library Association, looking to bring the innovations that he learned in Cleveland to the whole country. There, I've heard about a library that has sewing machines you can check out in the library.

@@ -383,7 +383,7 @@ What was her name?
 Samara Weaving. She is Hugo Weaving's niece.
 
 [00:09:09] Adam:  
-Ah, she's. Terrific in the film. She has to carry a lot of. She has to carry the movie, and she does. And it's a movie about a woman marrying into a rich family that has a very spoilers. I think this is a movie totally worth
+Ah, she's terrific in the film. She has to carry a lot of - she has to carry the movie, and she does. And it's a movie about a woman marrying into a rich family that has a very spoilers. I think this is a movie totally worth
 
 [00:09:25] Will:  
 The trailer spoils the whole thing,

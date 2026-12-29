@@ -1622,7 +1622,7 @@ I hope he's huge. I hope he's like 30 feet tall.
 Wouldn't that be the best?
 
 [00:42:58] Will:  
-Oh, it'd be so cool if this all of a sudden giants for no apparent reason in Star Wars. The Maz thing, I didn't have a problem with her until she took the glasses off. When she took the glasses off, it became a hard to like. That's when. That's when my uncanny valley sense trip.
+Oh, it'd be so cool if this all of a sudden giants for no apparent reason in Star Wars. The Maz thing, I didn't have a problem with her until she took the glasses off. When she took the glasses off, it became a hard to like. That's when my uncanny valley sense trip.
 
 [00:43:12] Norm:  
 That Wookiee. Yeah, that's a great.
