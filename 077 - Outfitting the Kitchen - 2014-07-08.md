@@ -863,7 +863,7 @@ Oh, no! That was terrible.
 No iPhone stuff.
 
 [00:23:58] Will:  
-The iPhone stuff. It's just It's first order retrievability, right?
+The iPhone stuff. It's just - it's first order retrievability, right?
 
 [00:24:01] Adam:  
 Right.
@@ -887,7 +887,7 @@ A roasting pan is great. You can get away with the aluminum disposable ones from
 I love the lasagna trays for all sorts of things, from baking and prepping and Pyrex. Yeah,
 
 [00:24:25] Will:  
-A good Dutch oven is a like we. I got a Le Creuset for Christmas a few 10 years ago. Now it is probably the most used piece of cookware in our house because you can sauté stuff in it, and then when you are ready to turn, if you are making chili, you sauté the meat, you brown the meat, you chuck all your vegetables in, and then you just boil it. If you are making a casserole, you can start it up on the range, move it into the oven. It's great.
+A good Dutch oven is a - like, we - I got a Le Creuset for Christmas a few 10 years ago. Now it is probably the most used piece of cookware in our house because you can sauté stuff in it, and then when you are ready to turn, if you are making chili, you sauté the meat, you brown the meat, you chuck all your vegetables in, and then you just boil it. If you are making a casserole, you can start it up on the range, move it into the oven. It's great.
 
 [00:24:48] Adam:  
 And the
@@ -896,7 +896,7 @@ And the
 But you can use the non you don't have to get the ceramic one.
 
 [00:24:49] Adam:  
-That Le Creuset stuff is there is no bullshit about it. It's wonderful, wonderful stuff. It's expensive.
+That Le Creuset stuff is - there is no bullshit about it. It's wonderful, wonderful stuff. It's expensive.
 
 [00:24:58] Will:  
 The only thing that annoys me about that is that they use it on all the cooking shows, and the cooking shows get new supplies every three months, so it always looks brand new.

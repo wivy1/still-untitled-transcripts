@@ -281,13 +281,13 @@ Yes,
 That will be fun for
 
 [00:06:44] Adam:  
-Nice little Easter eggs for fans of tested.
+Nice little Easter eggs for fans of Tested.
 
 [00:06:44] Norm:  
 Yeah.
 
 [00:06:44] Adam:  
-Speaking of fans of tested, I am late, but I finally gave you some things to scan this week.
+Speaking of fans of Tested, I am late, but I finally gave you some things to scan this week.
 
 [00:06:53] Norm:  
 Yes. Yeah, I'm very excited. Yes, or if you're one of our members, you will be very excited about what's coming in the near future.

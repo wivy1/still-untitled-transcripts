@@ -227,7 +227,7 @@ That is
 So
 
 [00:03:39] Norm:  
-Sad that he Liam Neeson is now like that is the thing he's known for in popular culture.
+Sad that Liam Neeson is now - like, that is the thing he's known for in popular culture.
 
 [00:03:44] Adam:  
 Well, no, no, no,
@@ -236,7 +236,7 @@ Well, no, no, no,
 No. Better than Qui-Gon Jinn.
 
 [00:03:46] Adam:  
-Actually, I there was a long article I think it was on the Dissolve last year, which is one of my new favorite film websites, and you should check it out because they have great film writing.
+Actually, there was a long article, I think it was on the Dissolve last year, which is one of my new favorite film websites, and you should check it out because they have great film writing.
 
 [00:03:54] Will:  
 I'm in based on the name.
@@ -278,7 +278,7 @@ He's the spy one where he lost his memory.
 That one was very entertaining with January Jones.
 
 [00:04:52] Will:  
-I've only watched two. I've only watched the two Taken movies. I think I don't think I've seen any of the rest of these.
+I've only watched two. I've only watched the two Taken movies, I think. I don't think I've seen any of the rest of these.
 
 [00:04:56] Norm:  
 Oh,

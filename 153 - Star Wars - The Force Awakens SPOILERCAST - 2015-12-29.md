@@ -497,7 +497,7 @@ So
 Yeah, the narrative exactly. Thanks, John Scalzi.
 
 [00:11:44] Adam:  
-I just like with the hero with a thousand faces and all that, notwithstanding, I don't think anyone ever held up. The screenplays of Star Wars and Empire for being masterful - masterpieces of clever cinema writing. They are to me. It's different. It's more visceral. It's more emotional, and like it's satisfying on a different level than a Fincher film or something like that.
+I just like with the hero with a thousand faces and all that, notwithstanding, I don't think anyone ever held up the screenplays of Star Wars and Empire for being masterful - masterpieces of clever cinema writing. They are to me. It's different. It's more visceral. It's more emotional, and like it's satisfying on a different level than a Fincher film or something like that.
 
 [00:12:11] Norm:  
 The dual challenges of

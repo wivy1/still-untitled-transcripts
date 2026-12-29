@@ -749,7 +749,7 @@ Oh, nice. Yeah, I will tell you that I think Tom Cruise was making an in joke ab
 He has to be like movies have become self-aware in the time that he's been making movies. Yeah, like thanks, Joss.
 
 [00:16:30] Norm:  
-So the movie that one of the successes is editing because they don't tell you how many times he's done it. Right, it is a Groundhog Day esque movie where things have to be repeated, like Bill Paxton's monologue, certain scenes. But in the writing and the editing, it doesn't feel as repetitive as it could.
+So the movie - that one of the successes is editing because they don't tell you how many times he's done it. Right, it is a Groundhog Day esque movie where things have to be repeated, like Bill Paxton's monologue, certain scenes. But in the writing and the editing, it doesn't feel as repetitive as it could.
 
 [00:16:46] Will:  
 Do they actually repeat? Like, are they reshooting each day? Or is it that they just reuse the Paxton monologue?
@@ -758,13 +758,13 @@ Do they actually repeat? Like, are they reshooting each day? Or is it that they 
 They do. They do a very - good job at letting you know you're seeing the same day again, without ever letting you be bored at seeing the same scene again.
 
 [00:16:59] Will:  
-Like the book was like one of the things I love. So I love kind of like I don't know enough about where this book falls in Japanese fiction, but I kind of assume it's in the same place as like the battle royale novel, which if you've never read, you've only seen the movie is is a fascinating exercise in how do you make a kind of shitty movie off of a an amazing book
+Like the book was like one of the things I love. So I love kind of like I don't know enough about where this book falls in Japanese fiction, but I kind of assume it's in the same place as like the Battle Royale novel, which if you've never read, you've only seen the movie, is a fascinating exercise in how do you make a kind of shitty movie off of an amazing book
 
 [00:16:59] Adam:  
 Right. Interesting.
 
 [00:17:22] Will:  
-And it's kind of like kind of pop fiction is what I assume. Is it's not something that's it's not like Murakami where you know you're reading this and you're feeling enlightened. This is just a trashy action novel.
+And it's kind of like kind of pop fiction is what I assume. It's not something that's - it's not like Murakami where you know you're reading this and you're feeling enlightened. This is just a trashy action novel.
 
 [00:17:34] Adam:  
 Well, I also think the film does well with the twist

@@ -689,7 +689,7 @@ So it's basically the train station where the trains come in from New Jersey and
 Sure,
 
 [00:22:20] Will:  
-And it's right under the it's in the same one World Trade one World Trade Center, and it is the most gorgeous piece of modern architecture that I have ever seen in person.
+And it's right under the it's in the same One World Trade Center, and it is the most gorgeous piece of modern architecture that I have ever seen in person.
 
 [00:22:32] Norm:  
 What? How big is it?

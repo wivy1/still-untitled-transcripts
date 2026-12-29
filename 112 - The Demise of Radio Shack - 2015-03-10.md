@@ -236,7 +236,7 @@ which is ironic because they killed the actual showroom model of electronics, wh
 Circuit City, yeah.
 
 [00:11:59] Adam:  
-And frankly, I will tell you, I like Best Buy. The Best Buy we have here in San Francisco is staffed by a bunch of great people. They genuinely know where stuff is, and in general, they're the for the most part, I think they're knowledgeable and all and sweet.
+And frankly, I will tell you, I like Best Buy. The Best Buy we have here in San Francisco is staffed by a bunch of great people. They genuinely know where stuff is, and in general, for the most part, I think they're knowledgeable and all and sweet.
 
 [00:12:15] Will:  
 When I was in Chicago a few weeks ago, I needed to get a DVI to HDMI adapter, and the people at Best Buy not only knew exactly where it was, they were happy to direct me to it. It was only $30. I'm serious. It was a $29.97 thing that usually comes with your video card for free,
@@ -260,7 +260,7 @@ And I think the internet analog in terms of retail to Radio Shack, it's like Mon
 All colors.
 
 [00:12:46] Norm:  
-They make it, and then and you can get it real cheap. And that is what people used to go to a RadioShack for. It is,
+They make it, and then you can get it real cheap. And that is what people used to go to a RadioShack for. It is,
 
 [00:12:53] Adam:  
 And how could you? And you have this open question of how could that be supportable to keep a nationwide chain of franchises where you make sure that they all have a six inch, one foot, 18 inch, two foot, 36 inch, everything. It's not.

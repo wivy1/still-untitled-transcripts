@@ -95,7 +95,7 @@ And they have the chemistry.
 And they have so much chemistry that actually Scarlett Johansson ends up a little bit like overshadowed by them, which is kind of impressive to see.
 
 [00:02:59] Will:  
-I don't know that I've ever actually seen. That movie?
+I don't know that I've ever actually seen that movie.
 
 [00:03:02] Adam:  
 Oh, it's worth seeing.

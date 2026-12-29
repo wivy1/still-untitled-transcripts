@@ -1145,7 +1145,7 @@ It's a really good one.
 That's fabulous.
 
 [00:28:44] Adam:  
-I'm Really pleased with it.
+I'm really pleased with it.
 
 [00:28:44] Will:  
 It's like getting to watch that coming in once a week and seeing the progress on that was really lovely. It's been very fun.

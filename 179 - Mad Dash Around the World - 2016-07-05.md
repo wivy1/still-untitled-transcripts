@@ -728,7 +728,7 @@ And it speaks to how you build.
 Yeah.
 
 [00:22:04] Norm:  
-I mean, it speaks to how you problem solve and build because you want to have that that grasp that 3D model, so to speak, in your head that you can view from all angles.
+I mean, it speaks to how you problem solve and build because you want to have that grasp that 3D model, so to speak, in your head that you can view from all angles.
 
 [00:22:13] Adam:  
 But I also want to normalize the not knowing. I also want to talk about the not knowing because this is very much a state I was in frequently on MythBusters. We're like, all right, it's time to get in and build this. And if it was like a you know Chinese rocket chair, I know this is a one day build. I'm going to get it done. Bang! It's aesthetic. It's fine. But if it's a mechanical set of problem solving, the difficulty you can run into with a complex mechanical system is the fact that a single choice you made early on can bone you so hard towards the end. So. It's about making sure your build is flexible enough to adjust to solving some of those problems.

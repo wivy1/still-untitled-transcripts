@@ -506,7 +506,7 @@ It's very destabilizing, and he has this great and scientists are murdering and 
 What can we do?
 
 [00:18:46] Will:  
-So that's a Vernor Vinge concept. That has no he like this actually has a little bit of scientific backing behind it. And it lines with physics in some interesting ways. The Vernor Vinge concept is that there's different different areas of space, and that things behave differently.
+So that's a Vernor Vinge concept. That has no he like this actually has a little bit of scientific backing behind it. And it lines with physics in some interesting ways. The Vernor Vinge concept is that there's different areas of space, and that things behave differently.
 
 [00:19:02] Adam:  
 The laws of physics may be different
