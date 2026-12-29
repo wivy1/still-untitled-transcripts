@@ -770,7 +770,7 @@ A friend of Tested, Ben Acker,
 Yes,
 
 [00:18:18] Adam:  
-Acker and Blacker, writers of the thrilling Adventure Hour, came and he was at the very tail end of the norovirus and had no voice.
+Acker and Blacker, writers of the Thrilling Adventure Hour, came and he was at the very tail end of the norovirus and had no voice.
 
 [00:18:27] Norm:  
 Oh,

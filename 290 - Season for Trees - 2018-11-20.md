@@ -671,7 +671,7 @@ It's weird to have a decade when I was already a functioning, rent-paying adult 
 A lot of screen-printed shirts.
 
 [00:23:26] Adam:  
-Yeah, a lot of happy days. A lot of Norman Lear. I mean, it's they're really, really pleasurable to watch. Tom Hanks is one of the executive producers and one of the regulars. [unclear: No / I know] he's a dreamboat.
+Yeah, a lot of Happy Days. A lot of Norman Lear. I mean, it's they're really, really pleasurable to watch. Tom Hanks is one of the executive producers and one of the regulars. [unclear: No / I know] he's a dreamboat.
 
 [00:23:37] Kayte:  
 Love of my life.
@@ -935,7 +935,7 @@ Right? But it's going to be all, yeah,
 Memorable for sure.
 
 [00:31:15] Adam:  
-Exactly, and that's actually one of the things that I delight so much in. A great British Bake Off is how much the show itself works to encourage the best from its contestants. It does not work to inhibit them; it works to augment them.
+Exactly, and that's actually one of the things that I delight so much in. A Great British Bake Off is how much the show itself works to encourage the best from its contestants. It does not work to inhibit them; it works to augment them.
 
 [00:31:36] Kayte:  
 And they all try to help each other. If somebody's running behind, the other one's like, "What can I do? How can I help you?"

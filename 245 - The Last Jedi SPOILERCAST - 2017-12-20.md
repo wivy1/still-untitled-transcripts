@@ -23,7 +23,7 @@ Dun dun dun dun dun dun dun. They didn't do that one, actually. did they?
 No, I don't know. I don't know if they did. The time has come.
 
 [00:01:10] Adam:  
-This is a spoiler cast. We have just gotten back from the last Jedi.
+This is a spoiler cast. We have just gotten back from The Last Jedi.
 
 [00:01:16] Will:  
 I think actually our first, second, and third showings, respectively.

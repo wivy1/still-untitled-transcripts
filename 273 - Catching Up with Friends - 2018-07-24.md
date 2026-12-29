@@ -530,7 +530,7 @@ Yeah, yeah. I know you're still in production for that for a couple of months.
 Oh yeah, I'll be back. I'll be back the day after tomorrow, Monday. I'll be back on Monday.
 
 [00:14:29] Norm:  
-Wow. The other thing that we, by the time you listen to this, have revealed is a tested project, and we can finally talk about it. Back in January when we visited New Zealand, it was a return trip to visit Weta workshop, and this time, in addition to covering some of the things that the products they make and the movies they've worked on, we're able to do something with them,
+Wow. The other thing that we, by the time you listen to this, have revealed is a tested project, and we can finally talk about it. Back in January when we visited New Zealand, it was a return trip to visit Weta Workshop, and this time, in addition to covering some of the things that the products they make and the movies they've worked on, we're able to do something with them,
 
 [00:14:52] Adam:  
 Yeah,

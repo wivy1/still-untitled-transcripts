@@ -503,7 +503,7 @@ Right? And experimenting in film.
 Yeah.
 
 [00:12:00] Norm:  
-All types of weird film experimentation and performing, right? Like, and so yeah, it's a permanent exhibition, museum moving image, and we have we just finished our cut of a video piece we shot there, so
+All types of weird film experimentation and performing, right? Like, and so yeah, it's a permanent exhibition, Museum Moving Image, and we have we just finished our cut of a video piece we shot there, so
 
 [00:12:14] Will:  
 Oh, in the exhibition,

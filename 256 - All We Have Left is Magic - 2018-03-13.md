@@ -278,7 +278,7 @@ From his mind,
 Yeah.
 
 [00:06:56] Norm:  
-And he was working on armatures. He was taking apart armatures from these sixth scale dolls he had bought from China, where it's not like the hot toys where they're like ball joints on plastic, yeah, yeah, but it was like silicone dolls with metal armatures
+And he was working on armatures. He was taking apart armatures from these sixth scale dolls he had bought from China, where it's not like the Hot Toys where they're like ball joints on plastic, yeah, yeah, but it was like silicone dolls with metal armatures
 
 [00:06:56] Adam:  
 Oh my gosh!

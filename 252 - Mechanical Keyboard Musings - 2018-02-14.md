@@ -911,10 +911,10 @@ There's like four trilogies now.
 Well, then pattern recognition, whatever the middle ones called.
 
 [00:22:22] Adam:  
-Spook country.
+Spook Country.
 
 [00:22:23] Will:  
-Spook country, and those three. Those are my favorites. The Cayce Pollard ones are amazing.
+Spook Country, and those three. Those are my favorites. The Cayce Pollard ones are amazing.
 
 [00:22:28] Adam:  
 There is a device in that trilogy,

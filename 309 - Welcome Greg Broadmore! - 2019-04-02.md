@@ -266,7 +266,7 @@ Yeah, I I have started letting my six year old try a little bit of VR.
 Yeah,
 
 [00:13:00] Will:  
-And when we hit the magic leap, I couldn't resist letting her try it.
+And when we hit the Magic Leap, I couldn't resist letting her try it.
 
 [00:13:00] Greg:  
 Yeah,

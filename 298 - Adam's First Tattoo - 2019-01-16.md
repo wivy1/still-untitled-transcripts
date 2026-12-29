@@ -77,7 +77,7 @@ Last week it's a little messier now
 A little bit.
 
 [00:01:49] Norm:  
-And you've had people. I didn't get to make it. How'd that sketch fest event go?
+And you've had people. I didn't get to make it. How'd that Sketchfest event go?
 
 [00:01:53] Adam:  
 Well, so for the last several years, I've been throwing usually one of the opening night parties for Sketch Fest. And yeah, it's a lovely crowd. I love the Sketchfest crowd. The organizers, mainly my friend Janet Varney. I mean, I just have no idea how they manage all the different talent and people and shows that they put on every year for two weeks. If you can get out to see Sketchfest, you really should. Some of my favorite people in the world: Paul F. Tompkins, John Hodgman, Paul and Storm, Jonathan Coulton, John Roderick. Who else is lurking about? I mean all my favorite people converge on San Francisco, so it's really awesome.
@@ -869,7 +869,7 @@ Awesome.
 Last but you also announced your book is available for pre order.
 
 [00:28:59] Adam:  
-Yes, every tool's a hammer, right? We haven't talked about that on here either.
+Yes, Every Tool's a Hammer, right? We haven't talked about that on here either.
 
 [00:29:04] Norm:  
 Yeah, it's a little bit we teased it, but you can, and I am sure we'll have more opportunity to dive deeper into it.

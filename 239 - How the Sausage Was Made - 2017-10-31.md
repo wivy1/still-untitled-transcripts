@@ -566,7 +566,7 @@ I was. BAHFest is scientists get up and defend absurd hypotheses, and that was r
 Yeah. Carl Zimmer, who's the lead science reporter for the New York Times, was one of the judges.
 
 [00:20:56] Adam:  
-My and someone I'm a huge fan of Maggie Koerth-Baker, and she I'm actually she's now another person that I know in Minneapolis, along with my RiffTrax friends and some other folks like Ana Marie. So we're gonna see her, and when I travel through Minneapolis on a brain candy tour. But watching the presentations each of the scientists gave of their absurd hypotheses was great. But watching them defend that hypothesis against questioning from the panel of judges was super great.
+My and someone I'm a huge fan of Maggie Koerth-Baker, and she I'm actually she's now another person that I know in Minneapolis, along with my RiffTrax friends and some other folks like Ana Marie. So we're gonna see her, and when I travel through Minneapolis on a Brain Candy tour. But watching the presentations each of the scientists gave of their absurd hypotheses was great. But watching them defend that hypothesis against questioning from the panel of judges was super great.
 
 [00:21:32] Kishore:  
 It was so they have to face a Q and A, and it's like a deadpan scientific seminar.

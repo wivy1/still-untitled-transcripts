@@ -482,7 +482,7 @@ And the grain there's no like there there's
 Okay.
 
 [00:14:02] Adam:  
-So when you laser cut plywood. Cheap plywood will have voids sometimes between, and those can help; those can assist your laser cutter in burning your house down, because you can get hot gases in there, and then a little fire will shoot out. That's why at industrial light and magic, it was required that you only use marine grade plywood for plywood cutting.
+So when you laser cut plywood. Cheap plywood will have voids sometimes between, and those can help; those can assist your laser cutter in burning your house down, because you can get hot gases in there, and then a little fire will shoot out. That's why at Industrial Light and Magic, it was required that you only use marine grade plywood for plywood cutting.
 
 [00:14:02] Will:  
 Well, that’s interesting.

@@ -86,7 +86,7 @@ They love gathering. There's one event happening this year. I'm so bummed I won'
 Yeah,
 
 [00:02:18] Norm:  
-You spend like four hours in 1920s a 1920s speakeasy somewhere in North Beach of San Francisco. It's all era appropriate, and they're doing events for sketch fest with comedians on the stage. I think John Hodgman's doing it.
+You spend like four hours in 1920s a 1920s speakeasy somewhere in North Beach of San Francisco. It's all era appropriate, and they're doing events for Sketchfest with comedians on the stage. I think John Hodgman's doing it.
 
 [00:02:34] Will:  
 Are they doing 1920s era sets? Because

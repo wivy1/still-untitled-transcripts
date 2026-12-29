@@ -440,7 +440,7 @@ Please vote. Yeah, I think that's an excellent way to wrap this up.
 Okay. See you guys next week. You're back in town for a little bit.
 
 [00:28:26] Adam:  
-I am back in town for a little bit. I apologize to tested listeners of still untitled because I was meeting a lot of you guys at the meet and greets. Apologies for last week's lack of a podcast. It's been difficult to maintain on the road, but we'll be back next week with a in person podcast altogether.
+I am back in town for a little bit. I apologize to Tested listeners of Still Untitled because I was meeting a lot of you guys at the meet and greets. Apologies for last week's lack of a podcast. It's been difficult to maintain on the road, but we'll be back next week with a in person podcast altogether.
 
 [00:28:43] Will:  
 Ooh, very good. We'll see you then. Have a safe trip. Enjoy your travels. Enjoy the next few shows. And Norm, anything on tested this week that's exciting?
