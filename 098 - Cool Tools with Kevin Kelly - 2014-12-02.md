@@ -1862,7 +1862,7 @@ Every tool can be a hammer, but there are other things like scissors. You need a
 That's it. I would recommend having two pairs of scissors. One that's labeled I label mine fabric or die, and then scissors for everything else.
 
 [00:59:06] Kevin:  
-Yeah, I have actually tied a red. String a red yarn around the handle of the fabric scissors.
+Yeah, I have actually tied a red string, a red yarn around the handle of the fabric scissors.
 
 [00:59:10] Adam:  
 Nothing is worse for fabric scissors than cutting paper.

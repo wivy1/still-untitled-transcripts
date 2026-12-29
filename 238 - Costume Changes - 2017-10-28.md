@@ -494,7 +494,7 @@ There are several films within the exhibition, so it is a small exhibition becau
 Yeah.
 
 [00:11:33] Adam:  
-But it is magnificently laid out with incredible thought and foresight into making it. It they really wanted to give an analog, an architectural analog to Henson's career. So it's not linear. It's more like it goes off in this direction, goes off in that direction, goes off in this direction, and shows the kind of peripatetic, creative mind of someone who just never stopped looking at new avenues of really bringing joy to people,
+But it is magnificently laid out with incredible thought and foresight into making it. They really wanted to give an analog, an architectural analog to Henson's career. So it's not linear. It's more like it goes off in this direction, goes off in that direction, goes off in this direction, and shows the kind of peripatetic, creative mind of someone who just never stopped looking at new avenues of really bringing joy to people,
 
 [00:12:00] Norm:  
 Right? And experimenting in film.

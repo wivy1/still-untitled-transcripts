@@ -295,10 +295,10 @@ it's like Lethal Weapon. There's an earnestness in the first one,
 [00:04:58] Adam:  
 Exactly. And Beverly Hills Cop has exactly that. Eddie Murphy is incredibly magnetic, but also the movie is able to pivot between serious drama and hilarious comedy on a dime. Interesting cameo: Jonathan Banks plays Victor Maitland's henchman.
 
-[00:04:58] Will:  
+[00:05:16] Will:  
 Wow, really?
 
-[00:04:58] Adam:  
+[00:05:17] Adam:  
 Yeah. Eddie Murphy throws him over the buffet. I remember.
 
 [00:05:21] Will:  
