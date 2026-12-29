@@ -1091,7 +1091,7 @@ It's very plausible that just off the top of my head that Chabon and Murakami ar
 The Chabon is definitely one of my favorites.
 
 [00:36:15] Adam:  
-I actually just bought because I kept giving it away. I just bought another copy of Yiddish Policeman's Union because I want to read it again. I want to go back to Sitka. I want to talk about the Verbover Mafia.
+I actually just bought because I kept giving it away. I just bought another copy of Yiddish Policemen's Union because I want to read it again. I want to go back to Sitka. I want to talk about the Verbover Mafia.
 
 [00:36:26] Will:  
 Have you read China Mieville? Mieville,
@@ -1112,7 +1112,7 @@ The City in the city
 Given to me recently, recently a couple years ago, and I have not read that. Three moments from an explosion, something like that.
 
 [00:36:44] Will:  
-Yeah, the city in the city is very much your business. It's like a it's very Yiddish Policeman's Union in ways that I don't want to get into
+Yeah, the city in the city is very much your business. It's like a it's very Yiddish Policemen's Union in ways that I don't want to get into
 
 [00:36:53] Adam:  
 Oh, cool.

@@ -887,7 +887,7 @@ It's really, really delightfully written. It is incredibly intense and poignant 
 [unclear: Yeah / onset absent in Q/M]. Let’s not talk about [speaker unclear: Will / Adam] plot.
 
 [00:22:19] Will:  
-But Donald Glover, if you don't know, is Childish Gambino, and then also played Rich Parnell on The Martian.
+But Donald Glover, if you don't know, is Childish Gambino, and then also played Rich Purnell on The Martian.
 
 [00:22:25] Norm:  
 He’s On Community,

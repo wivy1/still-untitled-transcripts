@@ -629,7 +629,7 @@ It was.
 She gets Annie right. She does, and they didn't need to caricature her.
 
 [00:21:05] Will:  
-Yeah. Right. The the so there were a lot of loving nods. I feel like the screen in the back of Donald Glover's computer on Rich Parnell's computer when he's doing the initial calculation in his office. I'm pretty sure that was Andy's simulation, the one that he did to figure out the orbital mechanics.
+Yeah. Right. The the so there were a lot of loving nods. I feel like the screen in the back of Donald Glover's computer on Rich Purnell's computer when he's doing the initial calculation in his office. I'm pretty sure that was Andy's simulation, the one that he did to figure out the orbital mechanics.
 
 [00:21:21] Norm:  
 That’s very nice.

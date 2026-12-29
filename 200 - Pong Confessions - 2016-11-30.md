@@ -656,7 +656,7 @@ Yeah.
 How he downregulates is he makes pasta. He hand rolls and cuts pasta in his kitchen. Yeah, he's a big old cook, and I had no idea.
 
 [00:21:30] Simone:  
-Joey Family making
+Joey Fameli making
 
 [00:21:32] Norm:  
 Pasta. Makes his own pasta
