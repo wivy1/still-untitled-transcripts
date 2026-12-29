@@ -149,7 +149,7 @@ It sounds gross, but it's a wonderful meal. Oh no, highly recommended.
 I actually even have some. I think a comment on Tested today about some poutine here in Minneapolis that I'm hoping to try.
 
 [00:07:19] Will:  
-Okay, and I know that there were some there was some talk on. I can't remember where, but maybe it was a Bourdain or a Dave Chang show about Quebec poutine. So you guys are heading there soon, right?
+Okay, and I know that there were some - there was some talk on - I can't remember where, but maybe it was a Bourdain or a Dave Chang show about Quebec poutine. So you guys are heading there soon, right?
 
 [00:07:29] Adam:  
 And I know that Bourdain covered specifically the poutine at Pied de Cochon in Montreal, which is a foie gras poutine.
@@ -224,7 +224,7 @@ Like in a bad way or an okay way?
 No, in just - I guess in an obvious way. Like you know the sets are well constructed, but they're almost a little too clean from what we understand real space looks like.
 
 [00:11:09] Norm:  
-Oh, so you have to describe let the people know it's a space exploration movie. Set in the near future.
+Oh, so you have to describe let the people know it's a space exploration movie set in the near future.
 
 [00:11:15] Adam:  
 Yes, it's set in the future. A manned mission of, I think, eight astronauts to one of the moons of Jupiter, Europa, to do samples of the water under the ice on Europa, and hopefully to see if there is life on the planet. Of course, that's where the drama comes in. It's a

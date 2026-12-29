@@ -587,7 +587,7 @@ Oh, sorry. Yes,
 And I know you're. You did a collaboration with him there, but how was he? You guys talked about the show, visiting.
 
 [00:17:47] Adam:  
-No, we so we were working on a. I'm not sure how much I can say about this project right yet. It's going to it's tested. It's going to benefit from this interview that we did. We talked about movies as viewers, as lovers of movies. We also talked about a bunch of Guillermo's favorite movies, and I watched in preparation. I had the list ahead of time. I watched a bunch of his favorite movies, and man it's a really amazing film education to watch movies like Vampire and The Spirit of the Beehive.
+No, we so we were working on a. I'm not sure how much I can say about this project right yet. It's going to it's Tested. It's going to benefit from this interview that we did. We talked about movies as viewers, as lovers of movies. We also talked about a bunch of Guillermo's favorite movies, and I watched in preparation. I had the list ahead of time. I watched a bunch of his favorite movies, and man it's a really amazing film education to watch movies like Vampire and The Spirit of the Beehive.
 
 [00:18:18] Will:  
 I've never even heard of the Spirit of the Beehive.

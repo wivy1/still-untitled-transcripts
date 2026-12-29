@@ -1286,7 +1286,7 @@ The conceit would be there, but not the exact story. I would love to see it as a
 Yeah,
 
 [00:32:02] Will:  
-Like oh, yeah, or I mean, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
+Like oh, yeah, or I mean, I think here is the thing. Lower Decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
 
 [00:32:15] Adam:  
 Yeah,

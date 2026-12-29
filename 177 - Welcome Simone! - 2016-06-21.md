@@ -635,7 +635,7 @@ Can't wait to look forward to it. I realize now.
 As soon as we know when it's going to air, we'll put it up on Tested.
 
 [00:17:03] Norm:  
-Yes, well, absolutely, and we'll embed that as well. I realized because I was listening. I'm like, oh, you guys have both been on Colbert on TV with Colbert. All three of us have been on TV with Colbert at one point or another. I know you know this. Last year at Comic Con. When it was still the Colbert Report, one of his last bits was that he walked through Comic Con incognito as a character, Hawkcat. Do you remember this?
+Yes, well, absolutely, and we'll embed that as well. I realized because I was listening. I'm like, oh, you guys have both been on Colbert on TV with Colbert. All three of us have been on TV with Colbert at one point or another. I know you know this. Last year at Comic Con, when it was still the Colbert Report, one of his last bits was that he walked through Comic Con incognito as a character, Hawkcat. Do you remember this?
 
 [00:17:25] Adam:  
 Yes, I do remember this.

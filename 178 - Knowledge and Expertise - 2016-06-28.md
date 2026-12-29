@@ -56,7 +56,7 @@ I think you're expecting too much of their brain capacity.
 It sounds like that's a philosophy that you can apply not only to internet commenting but to conversation in general.
 
 [00:01:44] Adam:  
-Yes, one could one could absolutely. Some people have a way with words, and some people don't.
+Yes, one could absolutely. Some people have a way with words, and some people don't.
 
 [00:01:56] Norm:  
 Hey Adam, I noticed, and we had this in last week's episode. You have some eyes on the table.

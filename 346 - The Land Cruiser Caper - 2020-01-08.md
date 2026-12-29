@@ -1190,7 +1190,7 @@ The chemistry that the chemistry's with
 With all. Yeah, it's
 
 [00:26:25] Adam:  
-He's surpassingly charismatic. Every bit deserved to be the it guy because he's incredible. And I watched the King.
+He's surpassingly charismatic. Every bit deserved to be the it guy because he's incredible. And I watched The King.
 
 [00:26:31] Norm:  
 Oh, okay.
@@ -1328,7 +1328,7 @@ Oh.
 Because if you know that going in, and I'm sure plenty people go in not knowing it, and they don't even think about it. It's like, oh wow, why am I feeling exhausted?
 
 [00:29:28] Will:  
-Well, You're just tense.
+Well, you're just tense.
 
 [00:29:29] Norm:  
 Yeah, you’re just tense. Why am I feeling this? And then maybe they realize, oh wow, this is single shot, like Birdman was. But if you go in knowing that, and you have worked in film or any type of production, you're looking for the cuts,

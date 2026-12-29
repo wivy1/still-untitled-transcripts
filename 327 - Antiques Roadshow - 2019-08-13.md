@@ -434,7 +434,7 @@ Correct
 the story, the interesting provenance.
 
 [00:18:43] Sam Farrell:  
-There was a fabulous piece which I happened to pick, and it gives you goosebumps because this is especially this being shortly after the 100th anniversary of the First World War. It was a peach can label, and this American, GI, had and you know resources were scarce, so he peeled off the peach can label, and he decided to write to the company that made the can of peaches, and he wrote this letter, and at the end he wrote you know these. Peaches are worth fighting for, and it sort of gives you goosebumps, right?
+There was a fabulous piece which I happened to pick, and it gives you goosebumps because this is especially this being shortly after the 100th anniversary of the First World War. It was a peach can label, and this American, GI, had and you know resources were scarce, so he peeled off the peach can label, and he decided to write to the company that made the can of peaches, and he wrote this letter, and at the end he wrote, you know, "These peaches are worth fighting for," and it sort of gives you goosebumps, right?
 
 [00:19:20] Will:  
 Right.

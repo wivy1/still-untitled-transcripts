@@ -1199,7 +1199,7 @@ Hey, one last hit on Bull Durham. Shout out to Robert Wuhl because his performan
 Totally right.
 
 [00:31:07] Will:  
-Maybe the best like coaching performance. In a sports movie, ever
+Maybe the best like coaching performance in a sports movie, ever
 
 [00:31:12] Adam:  
 Well, and that wonderful bit. So, Bull Durham also doesn't do anything to educate the audience. You're deep in technical talk, and they don't help you explain. When Costner first meets Wuhl, and he's like, " Oh yeah, you and I met at the blah blah blah blah blah," and you sent me an easy pitch, and I tattooed it over the right. And they're going through all this terminology, not helping you know what it means.

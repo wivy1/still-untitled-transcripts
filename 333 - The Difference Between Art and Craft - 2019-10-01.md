@@ -503,7 +503,7 @@ Yeah. I'm so glad you had fun at TwitchCon. That's awesome.
 It was great.
 
 [00:19:40] Will:  
-It's the thing that amazes me about that about Twitch in general is how and I've been streaming for like two years on Twitch now, three years or something on Twitch. Is how like obviously you see all the channels that have like 60,000 people watching, and that has all the problems that large scale internet has.
+It's the thing that amazes me about that about Twitch in general is how and I've been streaming for like two years on Twitch now, three years or something on Twitch, is how like obviously you see all the channels that have like 60,000 people watching, and that has all the problems that large scale internet has.
 
 [00:19:55] Adam:  
 Right.

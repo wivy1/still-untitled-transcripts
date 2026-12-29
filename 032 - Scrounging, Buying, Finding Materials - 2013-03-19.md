@@ -746,7 +746,7 @@ And let's talk about catalogs too, because I'm still a big believer in catalogs 
 Yeah, the internet hasn't figured out browsing. I mean, Amazon kind of does, but you still have to know what you're looking for when you go in there.
 
 [00:21:45] Adam:  
-So we could give the we could talk about the high end of getting every last thing you need are catalogs like Small Parts catalog.
+So we could give the - we could talk about the high end of getting every last thing you need are catalogs like Small Parts catalog.
 
 [00:21:54] Will:  
 Mm-hmm.

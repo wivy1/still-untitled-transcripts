@@ -476,7 +476,7 @@ Adam, it was the second time you saw it. Now
 It was. Yeah, we got to go to the screening in San Francisco.
 
 [00:18:56] Simone:  
-Yeah, was it better? The second time, or
+Yeah, was it better the second time, or
 
 [00:18:59] Adam:  
 No, it was about the same. I'm not a. I don't usually watch movies more than once.

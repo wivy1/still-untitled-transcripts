@@ -935,7 +935,7 @@ Can we move on from this?
 Yeah, sorry, yeah, yeah.
 
 [00:22:27] Adam:  
-This is Just making me madder and madder.
+This is just making me madder and madder.
 
 [00:22:28] Norm:  
 This is the other podcast.

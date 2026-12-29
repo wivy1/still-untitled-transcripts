@@ -479,7 +479,7 @@ So, but it's not happening with film, and part of it is that that distribution i
 And I think that's only good. I think that's only good when the distribution can get wider for smaller projects.
 
 [00:13:58] Will:  
-Well, that's why it feels gross when Spielberg complains about Roma being in the Academy Awards because it feels like he's trying to pull up the ladder after him when he's one of those people that directly benefited from the people that that that broke the studio system in the '60s.
+Well, that's why it feels gross when Spielberg complains about Roma being in the Academy Awards because it feels like he's trying to pull up the ladder after him when he's one of those people that directly benefited from the people that broke the studio system in the '60s.
 
 [00:14:11] Adam:  
 Interesting, I'm because I think of Spielberg as a solidly. You're right. His career comes about at this perfect.

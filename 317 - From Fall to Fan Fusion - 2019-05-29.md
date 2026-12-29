@@ -1073,7 +1073,7 @@ And the costuming.
 So we didn't talk about the like speaking of props and costuming, like the end. Sorry to add money to my meter. We had to talk. We haven't talked about the end of Game of Thrones here. I don't think yet.
 
 [00:29:45] Adam:  
-And that's a television show, yes,
+And that's a television show, yes?
 
 [00:29:47] Will:  
 I believe so. Yes, on the Home Box Office network. But I mean, there was a lot of kerfuffle about the end of the show.

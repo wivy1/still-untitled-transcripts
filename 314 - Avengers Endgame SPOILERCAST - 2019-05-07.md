@@ -1139,7 +1139,7 @@ Well, she says,
 and she's like, "You have to do it."
 
 [00:27:00] Adam:  
-Well, and again, that's that last thing, that bit in Infinity War that's so intense. Is when he calls her,
+Well, and again, that's that last thing, that bit in Infinity War that's so intense is when he calls her,
 
 [00:27:06] Will:  
 Oh, from the ship,

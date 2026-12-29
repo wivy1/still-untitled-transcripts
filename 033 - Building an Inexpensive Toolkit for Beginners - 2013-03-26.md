@@ -1343,7 +1343,7 @@ Yeah.
 Anything that's metal rubbing on metal that shouldn't be making a noise.
 
 [00:38:55] Adam:  
-Exactly. I can't stress enough having a good toolbox, having a good box that you like. If you want something nonstandard, you could look on Craigslist for things like a radio tube sales box, which are actually these kind of great big sample case suitcase size, not suitcase size, a sample case sized thing. With compartments in it, those are awesome. They look beautiful. They're vintage. They're usually not that expensive. Old toolboxes show up on Craigslist constantly,
+Exactly. I can't stress enough having a good toolbox, having a good box that you like. If you want something nonstandard, you could look on Craigslist for things like a radio tube sales box, which are actually these kind of great big sample case suitcase size, not suitcase size, a sample case sized thing with compartments in it. Those are awesome. They look beautiful. They're vintage. They're usually not that expensive. Old toolboxes show up on Craigslist constantly,
 
 [00:39:23] Will:  
 And again, garage sales, estate sales, all that kind of stuff.

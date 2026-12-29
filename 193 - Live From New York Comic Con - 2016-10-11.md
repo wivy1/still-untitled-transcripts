@@ -599,7 +599,7 @@ What's that?
 It's labeled in the toy as a computer core.
 
 [00:15:52] Adam:  
-A computer core, and it turns out fans figured out that it was an ice cream maker. And there's this whole contingent of people now at every con who Put on the right coveralls, and there that guy, and they run everywhere. And like, not only did they choose the most what at that point was a super esoteric costume, not esoteric anymore.
+A computer core, and it turns out fans figured out that it was an ice cream maker. And there's this whole contingent of people now at every con who put on the right coveralls, and they're that guy, and they run everywhere. And like, not only did they choose the most what at that point was a super esoteric costume, not esoteric anymore.
 
 [00:15:52] John Scalzi:  
 Right, right.

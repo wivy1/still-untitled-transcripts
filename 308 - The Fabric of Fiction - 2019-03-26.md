@@ -1049,7 +1049,7 @@ Yeah, totally.
 And the only difference between it happening and it not happening is that you can just do it. And I really appreciate and that was a gave me and it still gives me that feeling watching Junior.
 
 [00:30:16] Adam:  
-You could barely give bestow a higher compliment on the show. Honestly, that is the exactly what we were. That's the story we were always trying to tell.
+You could barely give, bestow a higher compliment on the show. Honestly, that is the exactly what we were. That's the story we were always trying to tell.
 
 [00:30:25] Max:  
 Well, it came through to me, and it was I really feel like it. I learned it was. I mean, yeah, it was. It made a big impression on me. But here is my.

@@ -62,7 +62,7 @@ Sweaty, cloudy with a chance of. Um. Yes, we just got back from. We just, you kn
 What did you keep on thinking this weekend?
 
 [00:01:08] Adam:  
-I kept on hearing Roman Mars in my head, going, " Hello, beautiful nerds."
+I kept on hearing Roman Mars in my head, going, "Hello, beautiful nerds."
 
 [00:01:14] Will:  
 Yes,
@@ -77,7 +77,7 @@ Yes,
 It's exactly that. So, Will and I just got back from ORD Camp in Chicago. Do you want to? You can give the elevator pitch for ORD Camp.
 
 [00:01:25] Will:  
-We have talked about it in the past, but it is an unconference, which means that the curators the hosts pick an interesting group of people. Some people have been there many times, like me. I'm hashtag blessed. Some people who are brand new, like you, and they put you together and they explain the ground rules of the event. And then at the end of that opening session, they give everybody these big, like three by five Post-it cards and some Sharpies, and you write something that either you'd like to teach, that you'd like to talk about, or that you think you would like to learn. And you smack them up on this big board that has a list of all the. It has a grid of all the rooms and all the times, and Then it kind of organizes itself from there. Like you put dots on, but the dots are really just to help get the big talks in the big rooms and the small talks in the small rooms.
+We have talked about it in the past, but it is an unconference, which means that the curators the hosts pick an interesting group of people. Some people have been there many times, like me. I'm hashtag blessed. Some people who are brand new, like you, and they put you together and they explain the ground rules of the event. And then at the end of that opening session, they give everybody these big, like three by five Post-it cards and some Sharpies, and you write something that either you'd like to teach, that you'd like to talk about, or that you think you would like to learn. And you smack them up on this big board that has a list of all the. It has a grid of all the rooms and all the times, and then it kind of organizes itself from there. Like you put dots on, but the dots are really just to help get the big talks in the big rooms and the small talks in the small rooms.
 
 [00:02:10] Adam:  
 So that's part of it. But the other part of it is that you show up on Friday at like two p.m. to hear the opening plenary session, and then start to think about what you'd like to talk about and what you'd like to hear other people talk about. And then you go that night until like two or three in the morning,
@@ -632,13 +632,13 @@ People play games.
 That was
 
 [00:19:46] Norm:  
-I was going to say. You guys came back, and Adam, you are talking about werewolf.
+I was going to say. You guys came back, and Adam, you are talking about Werewolf.
 
 [00:19:50] Adam:  
-We were playing. So it's so funny. I think that ultimately, I am not an excellent werewolf player, but I am a.
+We were playing. So it's so funny. I think that ultimately, I am not an excellent Werewolf player, but I am a.
 
 [00:19:59] Will:  
-That's real werewolf talk, right there.
+That's real Werewolf talk, right there.
 
 [00:20:00] Adam:  
 I'm a producer, so if I see a lag, I'm going to push the game away from the lag, which means I'm very aggressive, and I'm always pointing out any little tells I can see, and I'm usually wrong about what I'm surmising from those tells. But I also like I don't mind being the villain Gotham needs. So I had so much fun playing like four straight hours.

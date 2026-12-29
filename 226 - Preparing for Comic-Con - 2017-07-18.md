@@ -656,7 +656,7 @@ Back in the day, when we first started doing that, which it's been almost - 10, 
 This will be my 12th year at Comic Con.
 
 [00:16:00] Will:  
-Yeah. Wow. The norm would go out every year, and he'd be like, " I'm going to get 800 photos." We're like, " Did you have to take? You have to take 60 photos a day if you're going to get 800 photos.
+Yeah. Wow. The Norm would go out every year, and he'd be like, " I'm going to get 800 photos." We're like, " Did you have to take? You have to take 60 photos a day if you're going to get 800 photos.
 
 [00:16:09] Norm:  
 200, four days.

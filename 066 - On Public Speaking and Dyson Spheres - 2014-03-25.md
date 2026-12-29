@@ -124,11 +124,11 @@ There would be stars that would just turn off all the time.
 [00:01:55] Adam:  
 And that only presupposes that during the very tiny period of like 150 or 300 years, let's say that we've been examining the night sky, that a completion happened during that time, which is given the probable construction time of a Dyson sphere.
 
-[00:01:55] Will:  
+[00:02:10] Will:  
 Well, it's a massive.
 
-[00:01:55] Adam:  
-Is Unlikely.
+[00:02:10] Adam:  
+Is unlikely.
 
 [00:02:11] Will:  
 No, it's an exponential process because you build the machines that build the first piece, and then those machines build the next pieces, and you build two machines. I don't know. It's a terrible idea.

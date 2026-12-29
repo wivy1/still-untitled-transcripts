@@ -293,7 +293,7 @@ Well, this was so part of the thing is that I know this happens. I know this fee
 So, was it something that was easy, or something that's new, or just you just needed to fire a different part of your brain off for a little while?
 
 [00:10:22] Adam:  
-I think it was firing off a different part of the brain. It was like jump into a material you have no former experience with. And try and get something out of it, and I got something out of it. It wasn't perfect, and there were some learning difficulties with it, but that was what broke me out of the rut of doing high precision machining work had sort of captured me in.
+I think it was firing off a different part of the brain. It was like jump into a material you have no former experience with and try and get something out of it, and I got something out of it. It wasn't perfect, and there were some learning difficulties with it, but that was what broke me out of the rut of doing high precision machining work had sort of captured me in.
 
 [00:10:42] Will:  
 So you did something you needed to be good enough, rather than something that needed to be perfect?

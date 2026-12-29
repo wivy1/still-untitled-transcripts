@@ -752,7 +752,7 @@ Well, the thing that marks a great documentary for me is showing me a world that
 Right. Right.
 
 [00:19:05] Will:  
-So and this is that's a great example of it. I recently watched the September issue, which is something.
+So and this is that's a great example of it. I recently watched The September Issue, which is something.
 
 [00:19:12] Adam:  
 Oh, yeah.
@@ -800,7 +800,7 @@ Is it an unintentional trilogy kind of?
 Unintentional, totally unintentional.
 
 [00:19:48] Will:  
-But September issue is great because it shows you the work that goes into making a 400 page magazine,
+But The September Issue is great because it shows you the work that goes into making a 400 page magazine,
 
 [00:19:56] Adam:  
 Right?

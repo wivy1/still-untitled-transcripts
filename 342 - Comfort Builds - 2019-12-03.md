@@ -419,7 +419,7 @@ Exactly. Right.
 It's the Magnificent Two.
 
 [00:13:22] Norm:  
-Mm-hmm, and It's Gina Carano who plays the heavy on in that.
+Mm-hmm, and it's Gina Carano who plays the heavy on in that.
 
 [00:13:26] Adam:  
 Gina Carano struck me as I kept on wondering if it was my television or if they'd done some post processing on her because she looked a little like when you first see her in the episode, she's framed in such a way that she looks a little like a CG character from a video game.

@@ -572,7 +572,7 @@ There's a logic in that world, and I you can tell that the makers of FBFX, the s
 Well, yeah,
 
 [00:20:46] Norm:  
-And a lot of people ask on YouTube why couldn't you just reach out to them and buy a suit? And they don't understand when productions end, that's it. It's intellectual property. It belongs to Fox. You know, the production Ridley or whoever. Decides.
+And a lot of people ask on YouTube why couldn't you just reach out to them and buy a suit? And they don't understand when productions end, that's it. It's intellectual property. It belongs to Fox. You know, the production Ridley or whoever decides.
 
 [00:20:58] Adam:  
 Oh, people were wondering that.
@@ -623,7 +623,7 @@ They do auctions, and they’re, yeah, sometimes directors have stuff destroyed 
 Sometimes directors keep stuff at the end of films, or they buy it themselves,
 
 [00:23:41] Adam:  
-Or executives, high executives with the company, will get key pieces. That's you know, that's how Maltese Falcon made it around. It was given to William Conrad by the studio. Those. Absolutely, there are many other channels in which stuff becomes available. And frankly, for the longest time, Hollywood itself didn't value. The props very much.
+Or executives, high executives with the company, will get key pieces. That's you know, that's how Maltese Falcon made it around. It was given to William Conrad by the studio. Those. Absolutely, there are many other channels in which stuff becomes available. And frankly, for the longest time, Hollywood itself didn't value the props very much.
 
 [00:24:00] Will:  
 That's a story that's told over and over again across all mediums, right? For a long time, early NES cartridges were really really expensive, and then as people who grew up with the NES got old, nostalgia kicked in, and all of a sudden they get the

@@ -1034,7 +1034,7 @@ She's fantastic in this show. And it is said in the show, somebody turns to him 
 Oh boy,
 
 [00:30:45] Adam:  
-Elisabeth Shue. Plays a key role in this show, and I haven't seen her since she played herself in Hamlet 2,
+Elisabeth Shue plays a key role in this show, and I haven't seen her since she played herself in Hamlet 2,
 
 [00:30:53] Norm:  
 With Steve Coogan.

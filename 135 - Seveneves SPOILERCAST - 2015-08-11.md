@@ -383,7 +383,7 @@ Right, right, and you can't do things like prepare food.
 Right
 
 [00:12:38] Will:  
-Without you know without gravity. So this is the place where my question is: Is the plan built by man by people on Earth designed by people on Earth a sinecure to Make the people that are going to get left behind not fall into chaos, or is this actually a good faith attempt to secure the future of humanity? And I think it's a sinecure.
+Without you know without gravity. So this is the place where my question is: Is the plan built by man by people on Earth designed by people on Earth a sinecure to make the people that are going to get left behind not fall into chaos, or is this actually a good faith attempt to secure the future of humanity? And I think it's a sinecure.
 
 [00:13:03] Adam:  
 I think it's a little bit of both. I think that if it's going to work, yeah. And he addresses that

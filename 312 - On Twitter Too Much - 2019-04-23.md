@@ -491,7 +491,7 @@ You used a turn of phrase when we were talking on Twitter Twitter DMs a few week
 That's that thing.
 
 [00:20:34] Adam:  
-It's a very specific thing because you hand this over, and what you hand over could also get. Butchered before
+It's a very specific thing because you hand this over, and what you hand over could also get butchered before
 
 [00:20:40] Michael Green:  
 That happens sometimes too, and sometimes you're more involved than other times. As a screenwriter, you're unlike television, film. Your relationship to the process is entirely subject to the director's disposition,

@@ -476,7 +476,7 @@ Have a wonderful experience." Yeah.
 So yeah, avoid talking about work, and then when they do get there, that's this is great advice. Not at all the answer, but we I think we got an answer in there somewhere.
 
 [00:17:04] Adam:  
-Somewhere in there is an answer. You can take home.
+Somewhere in there is an answer you can take home.
 
 [00:17:05] Will:  
 Work it out. Andrew Murphy. Or stoppable Murph. Stop. That's a pretty good Twitter handle too.

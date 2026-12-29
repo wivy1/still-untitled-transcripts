@@ -482,7 +482,7 @@ He’s in Star Wars.
 That's like I don't mind famous people you recognize being in Star Wars, but there are certain actors that they have their own persona that just maybe takes over too much.
 
 [00:27:56] Adam:  
-They do have their persona, but I think that look. I think of Woody Harrelson as a genuinely excellent actor, obviously. Who I think I get this feeling. This is not based on anything, so take it for what it's worth. But I get the feeling that with a strong and with a strong director who's got a clear vision, Harrelson will will just deliver great performances. And if you just count on him doing what he does, he's going to do what he does.
+They do have their persona, but I think that look. I think of Woody Harrelson as a genuinely excellent actor, obviously, who I think I get this feeling. This is not based on anything, so take it for what it's worth. But I get the feeling that with a strong and with a strong director who's got a clear vision, Harrelson will just deliver great performances. And if you just count on him doing what he does, he's going to do what he does.
 
 [00:28:27] Will:  
 The perfect confluence of that is Ed TV. It's Harrelson being Harrelson, but in exactly the right role.

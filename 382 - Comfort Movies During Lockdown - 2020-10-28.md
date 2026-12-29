@@ -638,7 +638,7 @@ Yeah. Yeah. Yeah. I'm happy for it. I don't need to binge right now.
 Yeah.
 
 [00:40:42] Adam:  
-No, when Watchmen was being played out, and I think also His Dark Materials was airing at the same time, and also I think Mandalorian was airing at the same time. I was having a great Time noting which day of the week it was, and it felt like I was in my 20s again. And it was like, " Ooh, Thursday night, Seinfeld, Mad About You, Friends."
+No, when Watchmen was being played out, and I think also His Dark Materials was airing at the same time, and also I think Mandalorian was airing at the same time. I was having a great time noting which day of the week it was, and it felt like I was in my 20s again. And it was like, " Ooh, Thursday night, Seinfeld, Mad About You, Friends."
 
 [00:41:01] Joey:  
 Especially at a time when like the weeks are all blending. Like, what day is it? I've been wearing shorts and sweats for the last five weeks.

@@ -791,7 +791,7 @@ It is it is intense and weird in the best way. It's sort of in the look. I'm thi
 Okay,
 
 [00:24:03] Adam:  
-Like taking. The device of their institutional knowledge of puppeteering and creating separate worlds and creating one that was so different and weird that you like you went along
+Like taking the device of their institutional knowledge of puppeteering and creating separate worlds and creating one that was so different and weird that you like you went along
 
 [00:24:13] Norm:  
 Has its own rules. It's the pace is it's a slow movie for children, but perfectly paced for adults.

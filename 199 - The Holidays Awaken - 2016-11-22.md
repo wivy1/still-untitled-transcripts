@@ -929,7 +929,7 @@ Wow, wow.
 It's the best. What I need is a web browser plugin that for sites that track anytime a link goes to there, it opens an incognito window, so it doesn't tie to your cookies.
 
 [00:18:38] Will:  
-Well, That would be smart,
+Well, that would be smart,
 
 [00:18:39] Norm:  
 Right? And then if you want it to curate, you want to curate your what Google thinks of you, then you can hit it.

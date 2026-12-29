@@ -458,7 +458,7 @@ Okay, good.
 Um,
 
 [00:30:43] Mary Roach:  
-I don't even get the little fussy thing at the end that goes about the typeface. Like, I want to know how did that come up? We're like, I think we need. A whole separate page about the typeface. I think people really want to know about the origins of this typeface. I love that it exists.
+I don't even get the little fussy thing at the end that goes about the typeface. Like, I want to know how did that come up? We're like, I think we need a whole separate page about the typeface. I think people really want to know about the origins of this typeface. I love that it exists.
 
 [00:31:03] Adam:  
 I love that page.
