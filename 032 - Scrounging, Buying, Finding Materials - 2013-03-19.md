@@ -491,7 +491,7 @@ Like the quietness of them on the weekend, it's kind of relaxing to me. And San 
 Oh wow!
 
 [00:13:29] Adam:  
-And so they would have scrap wood generated from projects, and they would just put it in the free bin. I knew of a window manufacturer Ocean Glass and Sash here, that gave me a bunch of scrap wood. You know, if you if what you want is let's say wood, different kinds of hardwoods or softwoods and stuff like that, and what you need is little scraps of it, go to a business that makes stuff with that wood and start a relationship with them. Ask them and you're going to run into a lot of people who are like, "Buzz off! I don't have time for you."
+And so they would have scrap wood generated from projects, and they would just put it in the free bin. I knew of a window manufacturer Ocean Glass and Sash here, that gave me a bunch of scrap wood. You know, if what you want is let's say wood, different kinds of hardwoods or softwoods and stuff like that, and what you need is little scraps of it, go to a business that makes stuff with that wood and start a relationship with them. Ask them and you're going to run into a lot of people who are like, "Buzz off! I don't have time for you."
 
 [00:14:00] Will:  
 Yeah.

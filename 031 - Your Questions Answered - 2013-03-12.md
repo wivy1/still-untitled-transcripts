@@ -257,7 +257,7 @@ It really does. It really does. So, this question coming from a filmmaker is gre
 Yeah.
 
 [00:08:09] Adam:  
-And you can learn by directing them. You can learn by asking their opinion. I mean, so to me, I'd say so. There's two things about drawing the line. One is try everything once, and then find other people that do it better than you, and learn from watching them do it. Maybe you end up being an editor, right I know editors that didn't intend to end up that way. I know DPs that didn't intend to end up there, but they found that they loved it after doing it.
+And you can learn by directing them. You can learn by asking their opinion. I mean, so to me, I'd say so. There's two things about drawing the line. One is try everything once, and then find other people that do it better than you, and learn from watching them do it. Maybe you end up being an editor, right? I know editors that didn't intend to end up that way. I know DPs that didn't intend to end up there, but they found that they loved it after doing it.
 
 [00:08:32] Will:  
 Well, I mean, a lot of times, I didn't intend to end up doing what I do today.
@@ -401,7 +401,7 @@ I like to think that I do the same thing. I think about things for a while and t
 Well, figuring out what your career is.
 
 [00:12:42] Adam:  
-Yeah, figuring out what it is. But the one thing that people don't do, and this is the smartest way to work hard, as far as I'm concerned, is running a subroutine. And this is what I've always done: is the subroutine is could I be doing this more efficiently? And it's I do it constantly. Could I be doing this more efficiently? Could I be doing this faster? Where does what I'm doing fit into the bigger picture? Those. Those three questions are the questions I'm constantly, constantly scrolling through as I'm working on stuff.
+Yeah, figuring out what it is. But the one thing that people don't do, and this is the smartest way to work hard, as far as I'm concerned, is running a subroutine. And this is what I've always done: is the subroutine is could I be doing this more efficiently? And it's I do it constantly. Could I be doing this more efficiently? Could I be doing this faster? Where does what I'm doing fit into the bigger picture? Those three questions are the questions I'm constantly, constantly scrolling through as I'm working on stuff.
 
 [00:13:11] Will:  
 Can I do this better, faster?

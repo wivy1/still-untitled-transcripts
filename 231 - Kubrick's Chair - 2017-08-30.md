@@ -689,7 +689,7 @@ We learned that he did not travel well when we took him to San Diego that first 
 But even the artist alley, so like typical big convention has a giant room, and maybe artist alley is like three rows of benches in one corner. And here they had one full ballroom that was their artist gallery and artist alley. And you imagine like rows of these tables, right? But they're back to back, so you have one row people facing one direction, and behind them is the immediate table of people behind them. No dividers, and that space that like three feet of space between the two rows becomes its own little community where people and their friends are just hanging out and sitting on the floor and drawing and chatting with their neighbors and walking up and down the aisle, as opposed to just sequestered sitting at their table the whole time.
 
 [00:16:46] Will:  
-That's what Comic Con's artist alley was like when I was when I first started going 15 years ago, probably
+That's what Comic Con's artist alley was like when I first started going 15 years ago, probably
 
 [00:16:46] Norm:  
 Right, right, right.

@@ -137,7 +137,7 @@ At Ritual,
 Yeah, that's where I go to get my beans because I don't have a Ritual in my neighborhood.
 
 [00:02:51] Adam:  
-Yes, so I go back and forth between Ritual and Stanza on 16th Street. And at Ritual, this guy came up to me and he goes. I'm a big fan, and I said, " Oh, thank you very much." And he said, " I'm listening to your podcast right now."
+Yes, so I go back and forth between Ritual and Stanza on 16th Street. And at Ritual, this guy came up to me and he goes, " I'm a big fan," and I said, " Oh, thank you very much." And he said, " I'm listening to your podcast right now."
 
 [00:03:06] Will:  
 Well, that has never happened.
@@ -404,7 +404,7 @@ Yeah. And like it becomes real for them in a really short order. And we're all i
 Right?
 
 [00:09:03] Will:  
-We talked about the little jokes that they put on copy that they expect no one to ever see. Like there's dozens of books in the game. And they all they wrote like. Back blurbs for all of them.
+We talked about the little jokes that they put on copy that they expect no one to ever see. Like there's dozens of books in the game. And they all they wrote like back blurbs for all of them.
 
 [00:09:13] Adam:  
 Yeah.

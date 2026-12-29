@@ -179,7 +179,7 @@ And by the way,
 Yeah.
 
 [00:12:28] Norm:  
-Now it feels like the perfect time to realize if you would ever make use of your bookcase, right? Like some people have books, and I know, like Will, you did a big purge years ago. I remember because you went full digital. You went with e-books, But if a month of staying and sheltering at home hasn't gotten you to your physical archive of whether it's DVDs, Blu-rays, books, magazines. Then maybe you're not keeping it there for the right reason.
+Now it feels like the perfect time to realize if you would ever make use of your bookcase, right? Like some people have books, and I know, like Will, you did a big purge years ago. I remember because you went full digital. You went with e-books, But if a month of staying and sheltering at home hasn't gotten you to your physical archive of whether it's DVDs, Blu-rays, books, magazines, then maybe you're not keeping it there for the right reason.
 
 [00:12:57] Adam:  
 Hmm. We had actually just done. Julia and I had just done a book purge. We had gotten rid of I think about 12 or 15 linear feet of books.

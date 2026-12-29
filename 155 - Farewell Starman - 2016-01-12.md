@@ -698,7 +698,7 @@ Is it the one with the Blacklist where they do the full Blacklist scripts?
 Yeah.
 
 [00:31:32] Adam:  
-Oh, they read them totally interesting. But that's a show where I watched the pilot and I was like, " This is terrible show."
+Oh, they read them totally interesting. But that's a show where I watched the pilot and I was like, " This is a terrible show."
 
 [00:31:32] Unknown (Rebecca or Adam):  
 Terrible.

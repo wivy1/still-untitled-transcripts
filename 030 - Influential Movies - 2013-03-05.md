@@ -344,7 +344,7 @@ And then each of us will have to watch four movies.
 Yeah.
 
 [00:11:21] Adam:  
-In the in that period of time, and then we can really talk about those influences.
+In that period of time, and then we can really talk about those influences.
 
 [00:11:24] Unknown speaker:  
 Perfect.

@@ -1169,7 +1169,7 @@ And that's kind of like I that that's I wouldn't get to do that. It's almost lik
 Dude. That's fabulous. I mean, the thing is, is that's an extension of what you do anyway. Like, I wouldn't this be cool if
 
 [00:36:21] Mark Rober:  
-That? Yeah, totally. And on my YouTube channel, I probably wouldn't like go to that extreme, or I tend to not like think so big. So this will just be a fun experience for me to like see what it's like. When you have a team at your disposal and really, really good creative people to like help you and collaborate with, like that's the part I'm pretty excited about.
+That? Yeah, totally. And on my YouTube channel, I probably wouldn't like go to that extreme, or I tend to not like think so big. So this will just be a fun experience for me to like see what it's like when you have a team at your disposal and really, really good creative people to like help you and collaborate with, like that's the part I'm pretty excited about.
 
 [00:36:40] Adam:  
 I'll bet.
