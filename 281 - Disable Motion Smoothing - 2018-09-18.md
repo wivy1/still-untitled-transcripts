@@ -803,7 +803,7 @@ Everyone does.
 Exactly, yeah. And then the movie iTunes lost the rights to deliver
 
 [00:28:46] Adam:  
-His movie disappeared from his library, and when he reached out to iTunes, they were like, " Oh, that movie is no longer available on our service.
+His movie disappeared from his library, and when he reached out to iTunes, they were like, "Oh, that movie is no longer available on our service."
 
 [00:28:54] Norm:  
 So here's a code for three rentals or something.

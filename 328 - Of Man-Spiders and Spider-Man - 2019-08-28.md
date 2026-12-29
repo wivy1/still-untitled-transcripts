@@ -188,7 +188,7 @@ I thought that was a really fun one day build, and we haven't put that up yet. Y
 Of the decal sheet
 
 [00:05:03] Adam:  
-Of the decal sheet that says Sony Walkman for the Cricut cutter, and maybe we can post.
+Of the decal sheet that says Sony Walkman for the Cricut cutter, and maybe we can post -
 
 [00:05:03] Norm:  
 Yeah,

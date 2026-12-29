@@ -1679,7 +1679,7 @@ Well, I think that about does it for Christmas.
 Yeah, we'll be back next week. We'll tell stories of Christmas past or New Year's to come or something like that,
 
 [00:34:50] Adam:  
-And talk about the actual tour.
+And talk about the actual tour -
 
 [00:34:51] Will:  
 Yeah,
