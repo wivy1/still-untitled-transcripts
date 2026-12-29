@@ -317,7 +317,7 @@ Oh, who texted you, Kishore?
 No, Gary.
 
 [00:08:46] Will:  
-Oh, Gary. Okay. Yeah, I was very excited. There's so many different ways you could go with that Patrick Stewart thing. Like it could be like an inner light kind of Patrick Stewart. It could be. I don't know.
+Oh, Gary. Okay. Yeah, I was very excited. There's so many different ways you could go with that Patrick Stewart thing. Like it could be like an Inner Light kind of Patrick Stewart. It could be. I don't know.
 
 [00:09:02] Norm:  
 I don't think. I mean, and certainly many people listening to this podcast are of our generation who maybe watched Next Generation or Star Trek back in the early '90s. But a lot of millennials or younger folk don't realize how how big of a cultural phenomenon just watched Star Trek was.
@@ -881,7 +881,7 @@ Well, I mean, Titanic. Maybe you could argue as an important movie that won.
 I totally agree with that.
 
 [00:23:56] Will:  
-Return of the King, maybe. I don't know if Return of the King is actually an important movie, though, when I look back on it.
+Return of the King, maybe? I don't know if Return of the King is actually an important movie, though, when I look back on it.
 
 [00:24:00] Adam:  
 What's funny is that I love Return of the King, but it's actually my least favorite of the three movies.

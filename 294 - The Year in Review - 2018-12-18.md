@@ -500,7 +500,7 @@ I had never been to any comic cons before. It was nice starting out. I eased my 
 A gentle con if there ever was one.
 
 [00:23:50] Kayte:  
-And then I think I did Maker Faire after that, Monsterpalooza after that, then San Diego Comic Con was a big shock, and then I even got to go to New York Comic Con as well. So I got to Go all over the place and really get immersed in it. And being there with you guys was a great introduction. I mean, there's no better way.
+And then I think I did Maker Faire after that, Monsterpalooza after that, then San Diego Comic Con was a big shock, and then I even got to go to New York Comic Con as well. So I got to go all over the place and really get immersed in it. And being there with you guys was a great introduction. I mean, there's no better way.
 
 [00:24:08] Adam:  
 No, it feels like our family, and each one feels like different aspects of our family. And we have relationships with the folks behind the scenes and in front of the cameras. It's... I've been going to cons now for 11 or 12 years, and in the last couple, it has started to feel just like family reunions at each one.
