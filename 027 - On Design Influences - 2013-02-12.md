@@ -557,7 +557,7 @@ Yeah.
 But this is one of our go-to family dishes.
 
 [00:13:43] Will:  
-Well, the, I mean, the thing is, the mushrooms, when you can concentrate that mushroom flavor, it makes everything better. And -
+Well, the - I mean, the thing is, the mushrooms, when you can concentrate that mushroom flavor, it makes everything better. And -
 
 [00:13:48] Adam:  
 The fresher, honestly, the fresher the mushrooms, the better.

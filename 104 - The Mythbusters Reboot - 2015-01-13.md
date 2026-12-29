@@ -170,7 +170,7 @@ And it was cool. I mean, we got some great shots, and in fact, actually, you can
 Yeah, he was working on it when we were there to shoot the Ebola PSA, I think. And it was, I mean, it is a big monster that you can put a real camera on. Yeah. He said he has good good linger time and all that stuff.
 
 [00:04:15] Adam:  
-Yeah, and he's gotten really good at it because it's you're not just flying something that has a camera on it. You're also a cameraman, which means every frame has to tell a story. Yes. And so you can't just while it might be interesting to pan across the city, if it's in an episode, there has to be a reason it's panning across the city, which means you have to keep in mind what you've got. That's actually one of the things I'm super excited about the Inspire One is that it comes with dual controllers, so you can have a cameraman controlling the camera shot while a guy is actually
+Yeah, and he's gotten really good at it because you're not just flying something that has a camera on it. You're also a cameraman, which means every frame has to tell a story. Yes. And so you can't just—while it might be interesting to pan across the city, if it's in an episode, there has to be a reason it's panning across the city, which means you have to keep in mind what you've got. That's actually one of the things I'm super excited about the Inspire One is that it comes with dual controllers, so you can have a cameraman controlling the camera shot while a guy is actually
 
 [00:04:46] Will:  
 Well, it doesn’t come with them, but you can get that as an oh yeah.

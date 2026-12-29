@@ -188,7 +188,7 @@ Of Dan Brown.
 - of Dan Brown's Angels and Demons because that's the - popularized LHC.
 
 [00:03:42] Adam:  
-That is funny. We gave them the biggest props imaginable. We've been doing some press about it, and talking about Superman's, if he's going to look for the pinnacle of Earth technology to introduce some new alien molecular structures, the LHC is where you would go do it.
+That is funny. We gave them the biggest props imaginable. We've been doing some press about it, and talking about Superman's - if he's going to look for the pinnacle of Earth technology to introduce some new alien molecular structures, the LHC is where you would go do it.
 
 [00:03:57] Norm:  
 Yeah.

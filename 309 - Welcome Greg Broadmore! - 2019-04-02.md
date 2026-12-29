@@ -476,7 +476,7 @@ And makes it much, much, much worse. Even that's not enough of a parody to work 
 No, when you're in the thick of it, like the reality is darker than fiction.
 
 [00:21:51] Adam:  
-Somebody said all all product all productivity software is competing with Excel, and all notification software is competing with emailing yourself.
+Somebody said all productivity software is competing with Excel, and all notification software is competing with emailing yourself.
 
 [00:22:05] Will:  
 People text themselves now.
