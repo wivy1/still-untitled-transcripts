@@ -158,7 +158,7 @@ Wow! How do you do that?
 I don't know.
 
 [00:03:56] Kishore:  
-How do you write a book While you're writing a book,
+How do you write a book while you're writing a book?
 
 [00:03:58] Will:  
 Maybe. Well,
@@ -218,7 +218,7 @@ I was gonna go I don't -
 Need to ask.
 
 [00:05:51] Adam:  
-This is one in which no. Spoiler like literally this is like Seveneves go in cold get to the drop and when that drop hits you it's gonna hit you like a ton of bricks
+This is one in which no spoiler, like literally this is like Seveneves go in cold get to the drop and when that drop hits you it's gonna hit you like a ton of bricks
 
 [00:06:00] Will:  
 So, so, okay, so speaking of unexplained plasma phenomena, did you see the scholarly...
@@ -374,7 +374,7 @@ It is always all dad.
 Norm hasn't had time to hone his joking abilities yet.
 
 [00:08:54] Adam:  
-. No, he hasn't had time to get the deep pun gene installed.
+No, he hasn't had time to get the deep pun gene installed.
 
 [00:08:58] Kishore:  
 He still thinks being a dad is about segues, and it's not about puns.

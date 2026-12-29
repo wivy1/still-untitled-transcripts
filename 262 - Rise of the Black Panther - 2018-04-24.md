@@ -266,7 +266,7 @@ It. So I haven't talked about this publicly, but I finished the sixth and last i
 And what's that collaboration like?
 
 [00:26:19] Evan:  
-It's good. It's great. So you know, the process comics are assembly lines. So I write a script after working out the major beats and outline with my editors. I write a script. It gets sent to my editor, we go back and forth for notes and refinement, and it gets sent to an artist. The artist draws it. Sometimes I'll get rough layouts and breakdowns. Sometimes I won't. And then it goes to a colorist and a letterer, and I get lettered pages back to again, kind of like all right, this is next to final. Let's lock it in and send it to the printer. So when the art comes in, it's always been amazing. It's stunning. I've had a few different artists on this series, and they've all been absolutely stellar. There is stuff I go back and read issue one, which was all drawn by Paul Renaud, a French artist who's great, and I like I get all verklempt. There's a scene where like young T'Challa is playing hide and seek with Ramonda, and I'm like, he nailed it so hard; it's so good.
+It's good. It's great. So you know, the process - comics are assembly lines. So I write a script after working out the major beats and outline with my editors. I write a script. It gets sent to my editor, we go back and forth for notes and refinement, and it gets sent to an artist. The artist draws it. Sometimes I'll get rough layouts and breakdowns. Sometimes I won't. And then it goes to a colorist and a letterer, and I get lettered pages back to again, kind of like all right, this is next to final. Let's lock it in and send it to the printer. So when the art comes in, it's always been amazing. It's stunning. I've had a few different artists on this series, and they've all been absolutely stellar. There is stuff I go back and read issue one, which was all drawn by Paul Renaud, a French artist who's great, and I like I get all verklempt. There's a scene where like young T'Challa is playing hide and seek with Ramonda, and I'm like, he nailed it so hard; it's so good.
 
 [00:27:20] Adam:  
 So then the artist is adding stuff to your narrative.
@@ -284,7 +284,7 @@ Right? Right. And it's very different. Comics are so weird in such a hybrid form
 It's why I love reading the physical comic because I want the page turn.
 
 [00:28:59] Evan:  
-Yes, yeah, it's and thinking about like, okay, you assume that people are gonna follow from one page to the next, but I've learned other tools. Through my great editors, like here's how you can make sure that people are make those transitions in a different way. So yeah, it's been a lot to learn mechanically.
+Yes, yeah, it's and thinking about like, okay, you assume that people are gonna follow from one page to the next, but I've learned other tools through my great editors, like here's how you can make sure that people are make those transitions in a different way. So yeah, it's been a lot to learn mechanically.
 
 [00:29:19] Adam:  
 This I'm assuming this will radically change the next time you critique a comic.

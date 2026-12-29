@@ -260,7 +260,7 @@ It's fine. No, no, it's okay. There are certain places I go, and it's like we're
 Right?
 
 [00:07:12] Michael Green:  
-And yeah, so I couldn't say yes quickly enough and got to go and you know just have a discussion and. They'd been talking about an idea for a while with the original writer Hampton Fancher, who I only got to know much later in the process when the movie was done. Now we're now -
+And yeah, so I couldn't say yes quickly enough and got to go and you know just have a discussion. And they'd been talking about an idea for a while with the original writer Hampton Fancher, who I only got to know much later in the process when the movie was done. Now we're now -
 
 [00:07:30] Adam:  
 Oh, fascinating.

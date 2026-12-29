@@ -503,10 +503,10 @@ Speaking of stage,
 The comfort food of the idea that someone in charge actually gives a shit.
 
 [00:33:25] Norm:  
-And it ties everything we're talking about together in terms of it being Sorkin written for the stage. It is a modern production. They showed in the special the precautions they took. But to lay it out for people who don't know we're obviously big fans of West Wing. We talk a lot endlessly when Will was on specifically, and it's been off the air for so long. And the cast of they've come together a few times for small little things supporting. Causes here and there, but this is a full-blown HBO Max produced re. They call it a reading, but basically a performance of one of the famous episodes, Hartsfield's Landing.
+And it ties everything we're talking about together in terms of it being Sorkin written for the stage. It is a modern production. They showed in the special the precautions they took. But to lay it out for people who don't know we're obviously big fans of West Wing. We talk a lot endlessly when Will was on specifically, and it's been off the air for so long. And the cast of they've come together a few times for small little things supporting causes here and there, but this is a full-blown HBO Max produced re. They call it a reading, but basically a performance of one of the famous episodes, Hartsfield's Landing.
 
 [00:34:06] Adam:  
-It's a really impressive interpretation because it's more than a reading; it's less than a filmed episode, but it's pieces of both used really artistically in a way that Joey. I'm really curious what you'd think about it because the way they block it, it's like
+It's a really impressive interpretation because it's more than a reading; it's less than a filmed episode, but it's pieces of both used really artistically in a way that - Joey, I'm really curious what you'd think about it because the way they block it, it's like
 
 [00:34:24] Norm:  
 How do you do a walk and talk?

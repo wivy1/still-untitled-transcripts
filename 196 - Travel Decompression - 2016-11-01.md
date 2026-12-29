@@ -554,7 +554,7 @@ After a week of travel.
 So it's a hand crank or a motorized pasta maker.
 
 [00:19:05] Joey Fameli:  
-It's a hand crank, so it's got a few different attachments I can do for you know. Different pasta types, but
+It's a hand crank, so it's got a few different attachments I can do for, you know, different pasta types, but
 
 [00:19:11] Adam:  
 But you know the if you have a Hamilton Beach mixer, you can get a pasta attachment that plugs into the top of that. Yeah, I got to tell you, owning one, it's pretty awesome.

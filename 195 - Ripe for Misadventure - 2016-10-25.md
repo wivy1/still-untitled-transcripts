@@ -278,7 +278,7 @@ It's tiny. I mean, you really could see. I mean, it's as if I'm holding it 30 fe
 You knew it was a map.
 
 [00:07:36] Adam:  
-I knew it was a map. So I started to think, I wonder if I could find that map, and I started to look. I can't quite remember the full search parameters that led me to this, but I started to look at lodge pamphlets, and lo and behold, I found this map. On eBay, and when I turned it over, it was another map that's clear on the kiosk. And then when I opened it up, several of these pieces are also visible on the kiosk in the shining.
+I knew it was a map. So I started to think, I wonder if I could find that map, and I started to look. I can't quite remember the full search parameters that led me to this, but I started to look at lodge pamphlets, and lo and behold, I found this map on eBay, and when I turned it over, it was another map that's clear on the kiosk. And then when I opened it up, several of these pieces are also visible on the kiosk in the shining.
 
 [00:08:10] Norm:  
 So they, it's got six of them and folded them in different ways.

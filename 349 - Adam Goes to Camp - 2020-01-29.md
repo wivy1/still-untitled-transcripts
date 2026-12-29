@@ -167,7 +167,7 @@ Oh, interesting.
 Or exiting.
 
 [00:04:02] Will:  
-Well, so you go, you pick some sessions you want to go talk. See, usually I recommend that people find a mix of things that they're really, really interested in, and then like a couple of things that you would never think you'd be into, and you always will learn something interesting. But also, like everybody's so Fitz, who's a friend of the site and used to work at Google, now runs this site thing called Tock, has always introduced the idea of the Pac-Man rule when you're having a conversation.
+Well, so you go, you pick some sessions you want to go talk - see, usually I recommend that people find a mix of things that they're really, really interested in, and then like a couple of things that you would never think you'd be into, and you always will learn something interesting. But also, like everybody's so Fitz, who's a friend of the site and used to work at Google, now runs this site thing called Tock, has always introduced the idea of the Pac-Man rule when you're having a conversation.
 
 [00:04:30] Adam:  
 Pac-Man rule for conversation is so freaking awesome. I mean, I didn't

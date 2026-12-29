@@ -215,7 +215,7 @@ Yeah, why not? Why not? I just watched a very cool movie last night called Europ
 It's found footage.
 
 [00:10:45] Adam:  
-The documentary. Yeah, it's a found footage film. And it's good. It it's low budget is clearly visible in a bunch of ways.
+The documentary. Yeah, it's a found footage film. And it's good. Its low budget is clearly visible in a bunch of ways.
 
 [00:10:56] Will:  
 Like in a bad way or an okay way?
@@ -233,7 +233,7 @@ Yes, it's set in the future. A manned mission of, I think, eight astronauts to o
 Oh, go ahead.
 
 [00:11:35] Adam:  
-It's like an 18 month 18 month trip, so you bounce back and forth in time a bit. Testimonials from the astronauts, right to a camera, footage from all over the space station from fixed cameras, each one labeled every time you cut to it, and it is really well constructed. It's a sophisticated and well constructed film. Like I said, some of its budget shows up in some of the CG shots of the exterior of the capsule. I think they're CG, even if they're model shots, they're still pretty low res. Like the model making isn't. Isn't as tight as I would have expected.
+It's like an 18 month 18 month trip, so you bounce back and forth in time a bit. Testimonials from the astronauts, right to a camera, footage from all over the space station from fixed cameras, each one labeled every time you cut to it, and it is really well constructed. It's a sophisticated and well constructed film. Like I said, some of its budget shows up in some of the CG shots of the exterior of the capsule. I think they're CG, even if they're model shots, they're still pretty low res. Like the model making isn't as tight as I would have expected.
 
 [00:12:14] Norm:  
 That's really funny that when you talk about it being low budget it's not about the actors; it's about the special effects and the model making and the things that catch your eye.
@@ -248,7 +248,7 @@ He was hired on District Nine because he improvised the whole candy, the sweets 
 Oh, really?
 
 [00:13:04] Adam:  
-And he was supposed. He's a producer. He was not one of the actors. He just sent Peter Jackson a sample of like, " Oh, this is what a you know, you know, a regular you know Joe in South Africa would look like." It would talk like, and they were like, " You've got to do this. You've got to play this role."
+And he was supposed. He's a producer. He was not one of the actors. He just sent Peter Jackson a sample of like, " Oh, this is what a you know, you know, a regular you know Joe in South Africa would look like. It would talk like," and they were like, " You've got to do this. You've got to play this role."
 
 [00:13:19] Will:  
 So you said it's. I mean, is this like Moon had kind of a low budget look? Is it the same kind of thing as that?

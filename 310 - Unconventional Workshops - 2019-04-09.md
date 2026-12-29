@@ -107,7 +107,7 @@ I have a gorget,
 Headdresses, and so all of them are a little bit more multifunctional because that's important to me. I want the versatility. But the same thing with the gauntlets. And if you're a gaming fan, are you guys game right? Or you like?
 
 [00:02:14] Adam:  
-I played millipede, and that's it.
+I played Millipede, and that's it.
 
 [00:02:15] Norm:  
 I'm aware of it. Yeah,

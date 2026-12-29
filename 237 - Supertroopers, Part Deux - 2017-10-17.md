@@ -506,7 +506,7 @@ A great museum. If you're any a fan of Anything related to Disney culture or jus
 Is it really?
 
 [00:20:08] Norm:  
-It's amazing. Some of the original cel back. It's not matte paintings, but I guess they're just the cel backgrounds for the layered multiplane camera for Sleeping Beauty are on display, and it's. Wonderful!
+It's amazing. Some of the original cel back. It's not matte paintings, but I guess they're just the cel backgrounds for the layered multiplane camera for Sleeping Beauty are on display, and it's wonderful!
 
 [00:20:19] Adam:  
 Awesome!

@@ -317,7 +317,7 @@ Here's some pictures of the blue upholstery foam bear head we strapped to our st
 Nice.
 
 [00:08:11] Adam:  
-And then she said, " You know, we corresponded back and forth, and she said, 'You know, I'd love to have you on my list of people to consult for weird shit we haven't encountered before. Can I can I reach out at some point if I encounter a problem?'" And I said, " By all means, I love being that kind of consultant.
+And then she said - you know, we corresponded back and forth, and she said, "You know, I'd love to have you on my list of people to consult for weird shit we haven't encountered before. Can I can I reach out at some point if I encounter a problem?" And I said, "By all means, I love being that kind of consultant."
 
 [00:08:28] Norm:  
 Wonderful!

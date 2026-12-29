@@ -1355,7 +1355,7 @@ Exactly,
 All three Emmys.
 
 [00:34:01] Norm:  
-Yes, writing best. Show and actress, I believe,
+Yes, writing, best show and actress, I believe,
 
 [00:34:05] Adam:  
 And performer of the year.
