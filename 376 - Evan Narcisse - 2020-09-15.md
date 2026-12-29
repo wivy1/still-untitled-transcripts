@@ -218,7 +218,7 @@ Then Adam, you got people in L.A. flying jetpacks, and they're like, " You got t
 My Iron Man suit was not out flying that day. I promise.
 
 [00:31:09] Evan Narcisse:  
-But yeah, so it's just like, oh, okay, there are new summits to access. Right? There's like not to sound all like corny and poetic about it, but yeah like, okay, I wrote a comic book featuring my favorite comic book character. What's next? Right. Like, and that's come that's coming in pretty like well I the rarity of me getting to do that does not escape me, and but the problem is, and then you have the hunger, right? It's like okay, well, what am I going to do next? And I'm lucky that I'm getting to do some really cool things. But there's other stuff, my own, what we call in comic creator owned ideas, like there's like finding the cycles, the bandwidth cycles to work on that stuff.
+But yeah, so it's just like, oh, okay, there are new summits to access. Right? There's like not to sound all like corny and poetic about it, but yeah like, okay, I wrote a comic book featuring my favorite comic book character. What's next? Right. Like, and that's come - that's coming in pretty like well I the rarity of me getting to do that does not escape me, and but the problem is, and then you have the hunger, right? It's like okay, well, what am I going to do next? And I'm lucky that I'm getting to do some really cool things. But there's other stuff, my own, what we call in comic creator owned ideas, like there's like finding the cycles, the bandwidth cycles to work on that stuff.
 
 [00:32:09] Adam:  
 Oh, yeah.

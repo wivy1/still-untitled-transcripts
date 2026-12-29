@@ -215,7 +215,7 @@ You're absolutely right.
 A modern revenge flick.
 
 [00:03:34] Will:  
-You mean like a Liam Neeson style taken or
+You mean like a Liam Neeson style Taken or
 
 [00:03:37] Adam:  
 Taken?

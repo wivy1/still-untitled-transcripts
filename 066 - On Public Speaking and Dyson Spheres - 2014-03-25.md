@@ -761,7 +761,7 @@ Yeah. Required by TV, yeah. Uh, yeah. And on stage, I've been watching tapes of 
 But that might that that that might not be the Adam Savage that people have come to expect.
 
 [00:22:54] Adam:  
-Look the performer in me has always reviewed old material and sort of augmented and modified to get a certain effect and to make sure that. I'm communicating what I want to communicate. You know that I'm. That's it. Yeah, that I'm communicating what I want to communicate. And when I see extraneous stuff, or that I'm moving too fast, or burning through past a concept too quickly. I definitely take note and slow it down. I mean, literally write notes like don't touch your face.
+Look the performer in me has always reviewed old material and sort of augmented and modified to get a certain effect and to make sure that I'm communicating what I want to communicate. You know that I'm. That's it. Yeah, that I'm communicating what I want to communicate. And when I see extraneous stuff, or that I'm moving too fast, or burning through past a concept too quickly, I definitely take note and slow it down. I mean, literally write notes like don't touch your face.
 
 [00:22:54] Will:  
 Yeah,

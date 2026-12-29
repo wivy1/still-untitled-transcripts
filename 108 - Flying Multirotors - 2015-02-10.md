@@ -44,7 +44,7 @@ Hey, this morning.
 Yes.
 
 [00:01:34] Adam:  
-A rare occurrence. I woke up and heard the. Shh. Shh. Of the garbage truck,
+A rare occurrence. I woke up and heard the shh, shh of the garbage truck,
 
 [00:01:34] Will:  
 Uh-huh.

@@ -971,7 +971,7 @@ What's that?
 'Not Elena Christensen'.
 
 [00:26:13] Adam:  
-And then, sorry, I'm. It's a Mike Binder film.
+And then, sorry, I'm - it's a Mike Binder film.
 
 [00:26:17] Will:  
 Okay.

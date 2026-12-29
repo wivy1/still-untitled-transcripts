@@ -905,7 +905,7 @@ Hilary Swank, and um uh uh yeah, I mean I like the just to be clear, I really li
 [Will] It's, um. [Norm] no, no, no.
 
 [00:21:21] Norm:  
-What are you talking about? Will
+What are you talking about, Will?
 
 [00:21:24] Will:  
 Who plays the old guy? Who plays the anyway? It like they knew exactly what they were.

@@ -641,7 +641,7 @@ No, and you know when I'm busy, if someone Is gonna just be quick about it. That
 Yeah,
 
 [00:20:44] Adam:  
-Available. But I could also see that it made him nervous because he's Peter Gabriel, and he's been meeting people he doesn't know for decades. And I remember every aspect of meeting him because he's so important to me. I remember that. Look on his face and my response to it when I meet people who I know that I represent something to them. However, on whatever level and whatever scale I represent, I recognize that I'm representing something to them, and it's just it's made me more bold and more reserved when I meet people that I admire. And I it's a fascinating thing because these people do stuff you admire. They're really busy. They're also
+Available. But I could also see that it made him nervous because he's Peter Gabriel, and he's been meeting people he doesn't know for decades. And I remember every aspect of meeting him because he's so important to me. I remember that look on his face and my response to it when I meet people who I know that I represent something to them. However, on whatever level and whatever scale I represent, I recognize that I'm representing something to them, and it's just it's made me more bold and more reserved when I meet people that I admire. And I it's a fascinating thing because these people do stuff you admire. They're really busy. They're also
 
 [00:21:26] Will:  
 It's an awkward transaction for everyone involved. I mean, just to be clear,

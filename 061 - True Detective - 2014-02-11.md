@@ -1211,7 +1211,7 @@ But the opening credits, which are incredible composites of faces and the landsc
 It's like silhouettes of their faces with shots of Louisiana against it.
 
 [00:22:48] Norm:  
-And there's particularly one shot where you have some character. I don't know who, if they've revealed this character yet in the show, but It's like the highways across his face, and looks like snakes twisting, wrapping around his face. The show is this like like television shows a writer's medium. It's the vision of one writer. He wrote all eight episodes.
+And there's particularly one shot where you have some character. I don't know who, if they've revealed this character yet in the show, but it's like the highways across his face, and looks like snakes twisting, wrapping around his face. The show is this like like television shows a writer's medium. It's the vision of one writer. He wrote all eight episodes.
 
 [00:23:08] Adam:  
 Oh, really?

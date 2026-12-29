@@ -293,7 +293,7 @@ But it's true.
 People like Gene Hackman and Dustin Hoffman who weren't classically handsome. Cassavetes has a lot of responsibility for that awesome aspect of our culture of people becoming famous simply because they were excellent at their craft, rather than they were just preternaturally beautiful and excellent at their craft.
 
 [00:18:21] Norm:  
-And this isn't a movie he directed. He just stars in it, right? But if that's a movie, I think is it is an important film. It is on Criterion Collection, and I think in the U.S. there's a website where you can stream it for free. I'll put a link. Let's we'll talk about that next week. I did get I did watch it, and I will say it's yeah,
+And this isn't a movie he directed. He just stars in it, right? But if that's a movie, I think is it is an important film. It is on Criterion Collection, and I think in the U.S. there's a website where you can stream it for free. I'll put a link. Let's we'll talk about that next week. I did get - I did watch it, and I will say it's yeah,
 
 [00:18:40] Will:  
 It's intense.

@@ -38,7 +38,7 @@ He really does. It's that. Well, I mean, he's a radio producer, and he has been 
 15 20 years.
 
 [00:01:56] Adam:  
-Yeah. So he it's not only the tone, but he actually is able to speak in the type of sentences. That that NPR that that that radio requires. He
+Yeah. So he it's not only the tone, but he actually is able to speak in the type of sentences that that NPR that that that radio requires. He
 
 [00:02:09] Will:  
 Doesn't have the verbal tics. He's trained himself away from the verbal tics that everyone else has. The ums and the ahs and.

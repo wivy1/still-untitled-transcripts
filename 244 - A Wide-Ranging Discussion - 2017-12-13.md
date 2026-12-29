@@ -2063,7 +2063,7 @@ Yeah like start
 Read the medium posts because it's not even just about his process. It's about creative process in general.
 
 [00:51:18] Will:  
-It's about their process and how they did. Why they did it and why it was good? I think. I mean, I read that and I understood more about why it was good than watching 10 hours of those videos.
+It's about their process and how they did, why they did it and why it was good, I think. I mean, I read that and I understood more about why it was good than watching 10 hours of those videos.
 
 [00:51:27] Adam:  
 I also really appreciated his field testing, his failure testing of YouTube's algorithms for how to put clips of movies into your video essay without getting the DMCA takedown.

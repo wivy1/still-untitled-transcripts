@@ -32,7 +32,7 @@ The balls are in the air.
 Yeah. I'm also. I'm also. Yeah. I'm. I'm teaching my son how to drive a stick this afternoon.
 
 [00:00:59] Will:  
-So. So I took a test drive. I did a. Long test drive
+So. So I took a test drive. I did a long test drive
 
 [00:01:02] Adam:  
 Yeah.

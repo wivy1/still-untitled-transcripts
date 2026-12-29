@@ -1553,7 +1553,7 @@ Because batteries are easy to find and you can have multiple ones of them, but L
 I have to say I love a good headlamp. Like a headlamp is a.
 
 [00:51:07] Adam:  
-I'm a recent. Convert to headlamp.
+I'm a recent convert to headlamp.
 
 [00:51:08] Will:  
 Yeah, the headlamp is essentially a third arm when you're working on stuff, whether it's camping or even like working on the digging around under my desk to find a cable or building a PC or whatever. Getting that, having that ability to aim that light without doing the weird shoulder thing and having both hands free still is really good.
