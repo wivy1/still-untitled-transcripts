@@ -116,7 +116,7 @@ And does it have a lidar spinner on top of its head?
 It doesn't have a lidar spinner on top of its head. Some of their bots do. Spot Mini is using a different kind of machine vision, and I don't actually know its specifics. I just know that there wasn't a big spinning thing on its head.
 
 [00:03:10] Norm:  
-Okay. But the visualization of what it sees in terms of on the stage, because that's a clip I think I saw on Twitter.
+Okay. But the visualization of what it sees in terms of it on the stage, because that's a clip I think I saw on Twitter.
 
 [00:03:16] Adam:  
 Yeah.
