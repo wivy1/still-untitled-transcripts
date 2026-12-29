@@ -452,7 +452,7 @@ Yes. Yeah.
 The older guy with the little girl - they're so awesome.
 
 [00:22:31] Norm:  
-Yes. Yeah. So a lot of the movie just came out, and definitely I saw three. I think old man Logans, Wolverines, which were very cool.
+Yes. Yeah. So a lot of the movie just came out, and definitely I saw three, I think, old man Logans, Wolverines, which were very cool.
 
 [00:22:40] Adam:  
 It's opening up a whole new spectrum for older cosplayers.

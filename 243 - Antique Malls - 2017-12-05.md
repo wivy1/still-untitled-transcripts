@@ -275,7 +275,7 @@ For me, it's the pies. Like I love the pies. The pumpkin pie is the most Thanksg
 That's really cool.
 
 [00:17:18] Norm:  
-One of the great things that I got to do over Thanksgiving is on one of our free days, we went to visit an antique market, indoor antique market. So it's like a flea market, and I'd never been to one of these before, but a three story building where it's like there are basically stalls, but it's not as it all looks like one really set decorated space, but essentially the like 10 by 10 cubicles of people who bring all their stuff and everything is tagged, and I you know spend like two hours in there just wandering, and everything has every stall has almost its own theme because whatever that collector or whatever that person has accumulated, whatever their specialty is at, and it was basically empty the day after Thanksgiving and wandering through that was
+One of the great things that I got to do over Thanksgiving is on one of our free days, we went to visit an antique market, indoor antique market. So it's like a flea market, and I'd never been to one of these before, but a three story building where it's like there are basically stalls, but it's not as - it all looks like one really set decorated space, but essentially the like 10 by 10 cubicles of people who bring all their stuff and everything is tagged, and I you know spend like two hours in there just wandering, and everything has every stall has almost its own theme because whatever that collector or whatever that person has accumulated, whatever their specialty is at, and it was basically empty the day after Thanksgiving and wandering through that was
 
 [00:18:08] Will:  
 Oh, yeah.
