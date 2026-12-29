@@ -353,7 +353,7 @@ Look,
 Look. Sometimes these things happen, Adam. It's fine. We get. It's important to be honest with each other. Norm rode in a tiny boat.
 
 [00:10:28] Norm:  
-One of the best days ever. So Ryan, actually on our team, had dug up a Facebook video, something that was shared widely, and he's like, " You got to check this out. This guy is making a kit to build. Oh, build, build your own boat. Yeah.
+One of the best days ever. So Ryan, actually on our team, had dug up a Facebook video, something that was shared widely, and he's like, " You got to check this out. This guy is making a kit to build - you can build your own boat." Yeah.
 
 [00:10:43] Will:  
 We tried that once.

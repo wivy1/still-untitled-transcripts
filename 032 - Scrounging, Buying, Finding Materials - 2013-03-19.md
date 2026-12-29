@@ -584,7 +584,7 @@ Yes. Yeah. Absolutely. You can buy nice small amounts of most things at the hobb
 Mm-hmm.
 
 [00:16:48] Adam:  
-That's where, and actually, when it comes to buying cyanoacrylate glue, I used to buy it in big bottles, and it took me years before I realized these bottles are going bad. They're like drying out. So I now buy the smallest bottles possible, and that means I'm never wasting glue because I throw, I'm done with the bottle, throw it out, pick up another bottle. And that's also the least expensive way. In buy it for, you know, a couple bucks for a CA glue.
+That's where, and actually, when it comes to buying cyanoacrylate glue, I used to buy it in big bottles, and it took me years before I realized these bottles are going bad. They're like drying out. So I now buy the smallest bottles possible, and that means I'm never wasting glue because I'm done with the bottle, throw it out, pick up another bottle. And that's also the least expensive way. Buy it for, you know, a couple bucks for a CA glue.
 
 [00:17:15] Will:  
 Yeah, or you buy a 100 pack of the little tiny things.

@@ -281,7 +281,7 @@ They're total touchstones. And you, I gave the commencement address at Sarah Law
 Yeah.
 
 [00:11:02] Adam:  
-You will have more intimate relationships than people like this here, but these people will know you in a specific way because they knew you when you were forming. And that same thing about, you know, the movies that came out when we were 12 and 13. For me, it's Raiders and Star Wars and Close Encounters and things like that. Those were so primordially important to just the whole way that I think from a cultural level and from the fantasy life that I enjoy.
+"You will have more intimate relationships than people like this here, but these people will know you in a specific way because they knew you when you were forming." And that same thing about, you know, the movies that came out when we were 12 and 13. For me, it's Raiders and Star Wars and Close Encounters and things like that. Those were so primordially important to just the whole way that I think from a cultural level and from the fantasy life that I enjoy.
 
 [00:11:29] Will:  
 Do you think that those movies? Because see, the thing that's interesting to me is you're just a few years older than I am. I think like five or six years older than I am.

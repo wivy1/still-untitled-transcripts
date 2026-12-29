@@ -575,7 +575,7 @@ Well, and the other one is to really make a qualifying assessment of what the be
 Yeah.
 
 [00:18:25] Adam:  
-And you in so many corporations, you end up with this battle between the PR department, which really does understand how to reach out to the fans and how to put everyone under a nice umbrella, and the legal department, which wants nothing to do. Somehow is act is anti the fans.
+And in so many corporations, you end up with this battle between the PR department, which really does understand how to reach out to the fans and how to put everyone under a nice umbrella, and the legal department, which wants nothing to do. Somehow is act is anti the fans.
 
 [00:18:43] Will:  
 Yeah, they're well, not only just anti the fan, anti the good of the company.
