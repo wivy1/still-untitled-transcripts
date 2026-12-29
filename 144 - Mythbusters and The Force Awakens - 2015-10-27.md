@@ -149,7 +149,7 @@ And I don't think you're gonna feel that impact for years. It's. I think in a lo
 Right, Yes
 
 [00:07:23] Norm:  
-, right. And you're not gonna feel that until you know you have guys like Jason Reitman who love MythBusters and informs how they think, critically think, but could be 10, 15 years from now before the next you know batch of astronauts.
+Right. And you're not gonna feel that until you know you have guys like Jason Reitman who love MythBusters and informs how they think, critically think, but could be 10, 15 years from now before the next you know batch of astronauts.
 
 [00:07:36] Adam:  
 Yeah and it's parents come up and we've become sort of. I've said this before, but I think we've become sort of patron saints of autism spectrum disorder. I do the signings at Maker Faire. I'm sorry, I didn't go last year. But whenever I do those signings. There's parents who come up and say your show is the only thing my kid slows down for, and it showed them that there was a possibility. And again, this isn't this is so far outside our original mission that is astonishing. So I love this show. I love making this show. I will miss making it. I really am excited about the next stage. And one of the great things about the Twitter feed, my Twitter responses is a lot of people are saying exactly what I'm thinking, which is they're saying can't wait to see what happens on Tested next year,
@@ -1082,7 +1082,7 @@ One of the reasons Star Wars endures is that it's a classic hero's journey.
 Yeah
 
 [00:33:09] Norm:  
-, and I think that if J J's gonna pay tribute to anything. It is gonna be the hero's journey,
+And I think that if J J's gonna pay tribute to anything, it is gonna be the hero's journey,
 
 [00:33:15] Adam:  
 Mm-hmm.
@@ -1187,7 +1187,7 @@ Yeah, and soundtrack. It is fabulous.
 All right
 
 [00:35:10] Will:  
-, really, really worth watching.
+Really, really worth watching.
 
 [00:35:12] Norm:  
 I will totally do that
@@ -1229,7 +1229,7 @@ It probably won't be next week.
 Yep
 
 [00:35:40] Will:  
-, because I hope we're going to record another one after this, but I don't think we have time now.
+Because I hope we're going to record another one after this, but I don't think we have time now.
 
 [00:35:43] Adam:  
 I don't think we have time now.

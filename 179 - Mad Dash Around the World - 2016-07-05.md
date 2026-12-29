@@ -230,7 +230,7 @@ armor for Lord of the Rings,
 Exactly.
 
 [00:05:11] Will:  
-And our host ,
+And our host -
 
 [00:05:16] Adam:  
 Yeah, and our host was Richard Taylor, who runs Weta Workshop, and Richard, childhood friends with Peter Jackson, ran the workshop all through all of Peter's films, including Lord of the Rings. And very specifically runs it and says this is not an effects shop. That's just one of the things we do. We also do public art. We also do performance. We do films, of course. We do commercials, but it's a like the artisans get a chance to apply their craft in almost every way that that craft could be applied. At one point, we're talking to one of their lead sculptors. We're in the sculpting room, which is like you are looking around at the tops of the topi shelves in the sculpting room. You are like. It's oh, and it's oh, it's like freaking you out. And the guy says, he started at Weta right out of college after working in the art department on a couple of projects. They had some downtime, and he said he wanted to learn how to sculpt. And so Richard put him on the payroll for a couple months to learn how to sculpt.

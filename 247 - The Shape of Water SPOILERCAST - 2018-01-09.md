@@ -878,7 +878,7 @@ There's another aspect that we can talk about before spoiling, doing spoilery di
 War of the Planet of the Apes.
 
 [00:20:19] Adam:  
-War of the Planet of the Apes , which is amazing, and
+War of the Planet of the Apes, which is amazing, and -
 
 [00:20:22] Will:  
 I haven't seen it.

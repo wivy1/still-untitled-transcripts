@@ -890,7 +890,7 @@ So his other two films are Whiplash and La La Land
 La La Land
 
 [00:20:41] Adam:  
-, and this as a huge departure, it would seem.
+And this as a huge departure, it would seem.
 
 [00:20:47] Norm:  
 And the first film that he didn't write, he just directed. First Man, of course, we're talking about the Neil Armstrong biopic,

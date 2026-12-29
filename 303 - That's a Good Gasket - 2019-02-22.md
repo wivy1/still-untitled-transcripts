@@ -791,7 +791,7 @@ It's called Apollo 11. It's like
 How did it come up with that?
 
 [00:25:11] Kishore:  
-, guys. But okay,
+Guys. But okay,
 
 [00:25:13] Adam:  
 I am. We're gonna put this up today?

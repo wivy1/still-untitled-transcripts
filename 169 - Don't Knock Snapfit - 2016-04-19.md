@@ -1100,7 +1100,7 @@ Human spaceflight.
 Yeah.
 
 [00:23:01] Norm:  
-, where it can be as routine as launching a satellite in space.
+Where it can be as routine as launching a satellite in space.
 
 [00:23:06] Adam:  
 It was amazing. So I think that's a great

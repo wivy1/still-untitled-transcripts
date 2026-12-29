@@ -608,7 +608,7 @@ Yeah, it's like if you when you it's funny because you go through the filmograph
 No,
 
 [00:19:16] Will:  
-he did St., St. Elmo’s Fire. He made the Lost Boys, which is my favorite vampire movie. Flatliners, which like was the, I like I was in high school when that came out. I think I saw it three times in the theaters because it's such a weird movie, and I didn't like you didn't know what was going on.
+he did St. Elmo’s Fire. He made the Lost Boys, which is my favorite vampire movie. Flatliners, which like was the, I like I was in high school when that came out. I think I saw it three times in the theaters because it's such a weird movie, and I didn't like you didn't know what was going on.
 
 [00:19:33] Adam:  
 It's such a weird movie where is Death a hockey player? Is that how that works?

@@ -1226,7 +1226,7 @@ And that's a just to be, it's a really hard like.
 Oh, I know.
 
 [00:27:01] Will:  
-Look at the history of fur and start with. I mean, it didn't start getting good until Monsters Inc., and even that's still kind of fuzzy and looks like a bad acrylic carpet.
+Look at the history of fur and start with - I mean, it didn't start getting good until Monsters Inc., and even that's still kind of fuzzy and looks like a bad acrylic carpet.
 
 [00:27:08] Adam:  
 And that's a long time after Mighty Joe Young,
