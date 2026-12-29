@@ -473,7 +473,7 @@ The weather was such a nightmare.
 We had all these you have all this planning and timelines and when you're going to do shoots, and then just it poured for like three months straight at the beginning of the year.
 
 [00:24:13] Adam:  
-It poured, and we should let you know that you'll notice that I'm rarely in a t-shirt for the first five or six episodes, and that's because it was freaking cold in that shop, like so cold. We would have like cheese as a snack, like one afternoon, and then we just leave it on the table because we were basically working in a refrigerator.
+It poured, and we should let you know that you'll notice that I'm rarely in a t-shirt for the first five or six episodes, and that's because it was freaking cold in that shop, like so cold. We would have like cheese as a snack, like one afternoon, and then we'd just leave it on the table because we were basically working in a refrigerator.
 
 [00:24:34] Jen Schachter:  
 Yes, yeah.
