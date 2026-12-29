@@ -356,7 +356,7 @@ Philip Seymour, the Master. I - lots of people. The Master was a very polarizing
 It was Amy Adams and Philip Seymour Hoffman, right?
 
 [00:06:46] Adam:  
-Amy Adams, Philip Seymour Hoffman, Joaquin Phoenix. It's a very polarizing movie. There are people that absolutely hated it. I personally thought that it was a masterpiece from so many perspectives. I felt like Joaquin Phoenix's performance was on a level of watching Brando in * Streetcar*, like that level of
+Amy Adams, Philip Seymour Hoffman, Joaquin Phoenix. It's a very polarizing movie. There are people that absolutely hated it. I personally thought that it was a masterpiece from so many perspectives. I felt like Joaquin Phoenix's performance was on a level of watching Brando in *Streetcar*, like that level of
 
 [00:07:05] Will:  
 Just seething.

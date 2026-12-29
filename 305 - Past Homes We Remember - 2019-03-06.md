@@ -542,7 +542,7 @@ That's what that was my reaction.
 Understood.
 
 [00:15:20] Norm:  
-There's only been recently two films: the Coen Brothers' one, * Ballad Buster Scruggs*, and * Roma*, were Netflix films. I wish
+There's only been recently two films: the Coen Brothers' one, *Ballad Buster Scruggs*, and *Roma*, were Netflix films. I wish
 
 [00:15:29] Adam:  
 That you’d seen on the theater.

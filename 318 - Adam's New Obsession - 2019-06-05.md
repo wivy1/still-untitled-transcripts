@@ -1142,7 +1142,7 @@ It was maybe the first Neil Gaiman novel I read, and I was just like, it was the
 Yeah,
 
 [00:28:19] Norm:  
-And the way it's made reminds me of like * Lemony Snicket* series * Unfortunate Events* that Netflix show has a lot of whimsy to it, like * Pushing Daisies*. And while comic book fans know Neil probably most for * Sandman*, and that's been kind of In the works for a very long time.
+And the way it's made reminds me of like *Lemony Snicket* series *Unfortunate Events* that Netflix show has a lot of whimsy to it, like *Pushing Daisies*. And while comic book fans know Neil probably most for *Sandman*, and that's been kind of In the works for a very long time.
 
 [00:28:34] Will:  
 An impossible project.

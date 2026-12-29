@@ -209,7 +209,7 @@ It kind of balances out.
 What's that?
 
 [00:05:40] Norm:  
-Balances out * Jupiter Ascending*.
+Balances out *Jupiter Ascending*.
 
 [00:05:41] Adam:  
 I can't wait to see that.
@@ -227,7 +227,7 @@ I think it's in IMAX still, even.
 All right,
 
 [00:05:54] Norm:  
-Take your kids to see that. You're not planning on taking them to see * Kingsman*, are you?
+Take your kids to see that. You're not planning on taking them to see *Kingsman*, are you?
 
 [00:05:59] Adam:  
 I’ve heard Kingsman’s amazing.
