@@ -428,7 +428,7 @@ Right. Exactly.
 Have you seen any costumes here this weekend that have blown you away so far?
 
 [00:12:33] John Scalzi:  
-I have seen. Well, I saw a Big Hero Six costume, which I just loved. Baymax. Yeah, Baymax, and it was just super large. And there's two things that hit me. Was one authenticity just looked perfect. Second of all, that person walking around here, somebody's got to be holding their hand.
+I have seen. Well, I saw a Big Hero Six costume, which I just loved. Baymax. Yeah, Baymax, and it was just super large. And there's two things that hit me was, one, authenticity just looked perfect. Second of all, that person walking around here, somebody's got to be holding their hand.
 
 [00:12:33] Adam:  
 Right.

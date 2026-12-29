@@ -137,7 +137,7 @@ I appreciate that. There's a way in which there's a unity to the social behavior
 I feel you need to work on the poetry a little bit, Adam. I think you're you know. We're Rome wasn't burned in a day.
 
 [00:11:43] Adam:  
-We're talking about a tested t-shirt based on something I said, where the t-shirt just says, " Rhetorically, I'm a mess."
+We're talking about a tested t-shirt based on something I said, where the t-shirt just says, "Rhetorically, I'm a mess."
 
 [00:11:50] Will:  
 That seems right. That seems good.

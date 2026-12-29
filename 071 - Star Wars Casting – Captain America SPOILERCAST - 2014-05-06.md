@@ -1181,7 +1181,7 @@ Well,
 And I was good. Like I had all I needed.
 
 [00:29:27] Adam:  
-And Winter Soldier has a couple of really nice, graceful pauses in the film where things slow way down. And you know, my favorite example of that is a great movie, Midnight Run, with Charles Grodin and Robert De Niro, which, if you haven't seen it, one of the great road comedies of all time. And it includes in the middle. I won't spoil it. It includes in the middle a movie-stopping sequence. Of Robert De Niro's character confronting his past, that totally has nothing to do with the plot of the movie, and is magically, perfectly placed to kind of pull you out of the plot and then put you back.
+And Winter Soldier has a couple of really nice, graceful pauses in the film where things slow way down. And you know, my favorite example of that is a great movie, Midnight Run, with Charles Grodin and Robert De Niro, which, if you haven't seen it, one of the great road comedies of all time. And it includes in the middle. I won't spoil it. It includes in the middle a movie-stopping sequence of Robert De Niro's character confronting his past, that totally has nothing to do with the plot of the movie, and is magically, perfectly placed to kind of pull you out of the plot and then put you back.
 
 [00:30:07] Will:  
 It’s like a little one act play in the middle of the film. Yeah,

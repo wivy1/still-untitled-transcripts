@@ -182,7 +182,7 @@ I work seven days a week.
 Wow!
 
 [00:04:33] Melissa:  
-So it might have explained a little bit to some people. I don't know. A lot of people aren't aware, but there is the music center company that my sisters and I run. So that's kind of like my daytime life. From we, I wake up start at seven. The company, the music school, in Queens, that's family business. The family, my sisters and I, we are there from. From morning until maybe eight PM, but in between then, I also try to find time to work on Lumecluster, and so then I might work. Oops, sorry. I might work on that maybe till midnight or three.
+So it might have explained a little bit to some people. I don't know. A lot of people aren't aware, but there is the music center company that my sisters and I run. So that's kind of like my daytime life. From we, I wake up start at seven. The company, the music school, in Queens, that's family business. The family, my sisters and I, we are there from morning until maybe eight PM, but in between then, I also try to find time to work on Lumecluster, and so then I might work. Oops, sorry. I might work on that maybe till midnight or three.
 
 [00:05:05] Adam:  
 Wow. You're obsessed.

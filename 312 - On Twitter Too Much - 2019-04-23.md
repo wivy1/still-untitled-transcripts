@@ -602,7 +602,7 @@ Right.
 And so you had to. You know, machine it down into into fitting those things, and now it's kind of like you know - is this a joke? Is it a Saturday Night Live sketch? Is it an epic poem? Is it a web series? Well, I’m fine. Is it a movie? Is it a mini? Is it who knows what it is?
 
 [00:25:50] Adam:  
-I find myself wondering if you might write a scene and then go, " Oh, I wrote a scene for the feature version, but I - have more time.
+I find myself wondering if you might write a scene and then go, "Oh, I wrote a scene for the feature version, but I - have more time."
 
 [00:25:55] Michael Green:  
 No, you definitely have that. I mean, I've written television scripts. I'm like, all right, that's that. You can't put that many short scenes in television script because you just need time in spaces for two people to talk.

@@ -722,7 +722,7 @@ Which is something that is throughout this entire second movie. There are two fa
 You spend the whole movie wondering who you should be rooting for, or feeling like I want to root for them. Oh, now they're together. Oh, I don't know who to root for, and you. It's that tension is very real in the film
 
 [00:15:31] Norm:  
-Because we're spoiling the very end of the movie. You realize the humans are peripheral. To the story of the movie, it is not a story about human survival.
+Because we're spoiling the very end of the movie. You realize the humans are peripheral to the story of the movie, it is not a story about human survival.
 
 [00:15:40] Adam:  
 No, we all know where the story is going.

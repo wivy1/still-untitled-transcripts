@@ -611,7 +611,7 @@ Right. Yeah. Yeah. And so there are things.
 Beautiful one.
 
 [00:29:22] Sam Farrell:  
-Yeah. And. And that's one of the collectibles now. You who'd have thought it - the things that are going up in value. So, Rolex is from the '60s and '70s. Who'd have thought? But they're now worth ridiculous sums of money. In fact, we saw one. Sorry.
+Yeah. And that's one of the collectibles now. You who'd have thought it - the things that are going up in value. So, Rolex is from the '60s and '70s. Who'd have thought? But they're now worth ridiculous sums of money. In fact, we saw one. Sorry.
 
 [00:29:36] Adam:  
 Yeah, go ahead.

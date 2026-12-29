@@ -335,10 +335,10 @@ We tried to build a puzzle, but I had to give up at the sky. It was like a vast 
 So I've been
 
 [00:22:27] Adam:  
-The only one, and I was the only one in the house working on the puzzle. And at a certain point, I was like, " I gotta pack this puzzle up."
+The only one, and I was the only one in the house working on the puzzle. And at a certain point, I was like, "I gotta pack this puzzle up."
 
 [00:22:34] Will:  
-Slackasses. We've gone the other way. We did. We had a couple of 1,000-piece real nightmare puzzles with like all streets that wind in opposite directions and other and like and we've gone. I was looking at a site that just does puzzles that are gradients. It's just a straight vertical gradient from like blue to orange. I was like, " Oh, this looks good."
+Slackasses. We've gone the other way. We did. We had a couple of 1,000-piece real nightmare puzzles with like all streets that wind in opposite directions and other and like and we've gone. I was looking at a site that just does puzzles that are gradients. It's just a straight vertical gradient from like blue to orange. I was like, "Oh, this looks good."
 
 [00:22:53] Adam:  
 Have you ever seen what real puzzlers do to practice? They'll take two white puzzles, join them together, and then have to complete the pair of them.

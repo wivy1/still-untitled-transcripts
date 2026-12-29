@@ -719,7 +719,7 @@ And I can bring in a welder, and I can bring in people that help in the Explorat
 This is some kind of performance art that you're doing the assembly of this on site.
 
 [00:21:33] Adam:  
-And can I tell you, I don't like working when people are watching me. Well, I mean, I it's not that I it's just a yeah. Come on in. It's disconcerting. It can be disconcerting because I get self conscious, right? I mean I'm solving problems. I haven't figured them all out, and it's I'm putting I'm making myself a little vulnerable, and so that's also part of the stress. Is I'm not sure. I'm literally not sure how this is going to go, right?
+And can I tell you, I don't like working when people are watching me. Well, I mean, I it's not that I it's just a yeah. Come on in. It's disconcerting. It can be disconcerting because I get self conscious, right? I mean I'm solving problems. I haven't figured them all out, and it's I'm putting I'm making myself a little vulnerable, and so that's also part of the stress, is I'm not sure. I'm literally not sure how this is going to go, right?
 
 [00:22:03] Norm:  
 And it speaks to how you build.

@@ -857,7 +857,7 @@ For the Cloverfield paradox? And we're calling that a direct to video. Direct to
 It was going to be a direct to video movie. Like it bounced around, and they didn't have a release date for it, and they had one, and they didn't, and they did.
 
 [00:20:03] Norm:  
-What a fascinating world where they can drop a. Big quote unquote big budget movie the day. It was Lemonade for movies.
+What a fascinating world where they can drop a big quote unquote big budget movie the day. It was Lemonade for movies.
 
 [00:20:10] Adam:  
 Wow yep

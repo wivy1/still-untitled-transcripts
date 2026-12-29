@@ -41,7 +41,7 @@ Birdman,
 Birdman.
 
 [00:01:34] Will:  
-Then we will give you a clear delineation in several minutes. At which point the spoilers will start. We won't give the people who haven't seen the movie and don't want to spoil it a. We won't bone you completely.
+Then we will give you a clear delineation in several minutes, at which point the spoilers will start. We won't give the people who haven't seen the movie and don't want to spoil it a. We won't bone you completely.
 
 [00:01:44] Adam:  
 That chick in The crying game is a man.

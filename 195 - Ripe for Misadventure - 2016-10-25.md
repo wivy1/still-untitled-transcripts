@@ -191,7 +191,7 @@ To do,
 And to do that we will be doing that we could only do in VR, or we'd have to. I guess. I mean, we could do this one in the real world, but it's still going to be fun.
 
 [00:04:29] Norm:  
-And for people in the audience to see that type of performance and to see it projected on screen is something that, as I've read in many VR publications, is exciting. Is a thrilling adventure.
+And for people in the audience to see that type of performance and to see it projected on screen is something that, as I've read in many VR publications, is exciting, is a thrilling adventure.
 
 [00:04:41] Will:  
 We have done this once before. We did it at XOXO last month, and people from The Verge to upload VR and a bunch of other places seem to be really excited about it. So

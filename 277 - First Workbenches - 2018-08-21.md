@@ -368,7 +368,7 @@ Oh, he talked, Jack talked extensively about how much better that made the shows
 And at that point,
 
 [00:14:45] Adam:  
-Without people sitting there holding this up, he said people would come up to him after the show and be like, " Oh, I got I got to know my neighbors, and then we all danced together. I felt so much more present.
+Without people sitting there holding this up, he said people would come up to him after the show and be like, "Oh, I got I got to know my neighbors, and then we all danced together. I felt so much more present."
 
 [00:14:53] Kayte Sabicer:  
 The engagement level was really there. He said the what the biggest Problem was people didn't know what time it was. No one wears a watch.

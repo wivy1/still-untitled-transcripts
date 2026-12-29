@@ -509,7 +509,7 @@ Not. It's not. And what I didn't know, " Mind of a Chef" was a PBS series that A
 Yeah, they also wrote the Momofuku cookbook.
 
 [00:21:52] Norm:  
-Yes, they did. They did. They are the two leads of the show, and they, with their other chef friends, go and different. Guests, all every episode talk about. For example, the first episode is about pizza, and then very popular topic. And then they talk about all the different ways you can approach pizza and philosophies and what it means. But really, as all great food shows are, it's really a culture show.
+Yes, they did. They did. They are the two leads of the show, and they, with their other chef friends, go and different guests, all every episode talk about. For example, the first episode is about pizza, and then very popular topic. And then they talk about all the different ways you can approach pizza and philosophies and what it means. But really, as all great food shows are, it's really a culture show.
 
 [00:21:52] Will:  
 Yeah,

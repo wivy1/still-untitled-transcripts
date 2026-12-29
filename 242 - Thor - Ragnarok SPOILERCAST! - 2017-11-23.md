@@ -251,7 +251,7 @@ I think that was for comic book fans, right? A little bit of how the sausage was
 I didn't know that.
 
 [00:13:52] Norm:  
-So they have to do and like Mark Ruffalo has talked about how he wishes there was a standalone Hulk film. So they had to find a way to tie it in, and they the characters they don't make sense. Like you can't it doesn't make sense to have a Hulk movie and like a Hawkeye movie. They're just two different. Power characters,
+So they have to do and like Mark Ruffalo has talked about how he wishes there was a standalone Hulk film. So they had to find a way to tie it in, and they the characters they don't make sense. Like you can't it doesn't make sense to have a Hulk movie and like a Hawkeye movie. They're just two different power characters,
 
 [00:14:09] Unknown speaker (Norm or Will):  
 Right?

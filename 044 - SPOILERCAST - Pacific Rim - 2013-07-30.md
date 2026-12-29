@@ -1070,7 +1070,7 @@ That's great. Yeah, that's great. So yeah, that's it for the show this week. We'
 See you next week.
 
 [00:29:50] Will:  
-Next Tuesday with another episode of Still Untitled. bye,
+Next Tuesday with another episode of Still Untitled. Bye.
 
 [00:29:52] Norm:  
 Bye,

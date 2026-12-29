@@ -77,7 +77,7 @@ It goes so far beyond them.
 It's a cover.
 
 [00:02:03] Adam:  
-What they have recording. I don't even want to spoil it for you. It's basically just repeatedly throughout the podcast. Roman says, " So I guess that's it." And is told, " Nope, actually, there's a precursor."
+What they have recording. I don't even want to spoil it for you. It's basically just repeatedly throughout the podcast. Roman says, "So I guess that's it." And is told, "Nope, actually, there's a precursor."
 
 [00:02:15] Will:  
 Wow, it's like peeling an onion.

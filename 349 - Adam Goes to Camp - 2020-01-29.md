@@ -245,13 +245,13 @@ And Don emailed me or texted me a couple of weeks before and said, " Are you bri
 Which one,
 
 [00:07:02] Adam:  
-Spaceman Don? I brought the A7L. And then when it came time to put up talks, I literally wrote, " I brought a spacesuit." And 60 people showed up. I helped five, four or five people try on the spacesuit in the course of an hour. Kjell and Don both came, and actually did a significant amount of talking about what it's like to wear spacesuits.
+Spaceman Don? I brought the A7L. And then when it came time to put up talks, I literally wrote, "I brought a spacesuit." And 60 people showed up. I helped five, four or five people try on the spacesuit in the course of an hour. Kjell and Don both came, and actually did a significant amount of talking about what it's like to wear spacesuits.
 
 [00:07:24] Will:  
 Well, so this is the beautiful thing: is often you'll put something up that you're like moderately interested in, or you know a little bit about, and somebody with true expertise will be there and be like, " Okay, well," and then you just do the session together, right? So it's like a total communal grow-your-own conference.
 
 [00:07:39] Adam:  
-So there was this one point at which someone I love exactly this specific intersection of that kind of crowd who doesn't know the Playtex ILC Dover soft versus hard one size fits all versus custom bespoke story of the NASA. Spacesuit, and I love telling that story to a crowd that doesn't know it because it's a lot of oohs and ahs, right? And I am halfway through the story, and I am like, " Tell me if I am getting anything wrong." And Don Pettit goes, " No, it's good."
+So there was this one point at which someone I love exactly this specific intersection of that kind of crowd who doesn't know the Playtex ILC Dover soft versus hard one size fits all versus custom bespoke story of the NASA. Spacesuit, and I love telling that story to a crowd that doesn't know it because it's a lot of oohs and ahs, right? And I am halfway through the story, and I am like, "Tell me if I am getting anything wrong." And Don Pettit goes, "No, it's good."
 
 [00:08:08] Will:  
 Well, and but the funny thing that came out of that was the women in the audience. You guys, I wasn't in the session; I was someplace else doing something else. But you apparently started talking about how the spacesuits on the station are one size fits all, and Cady Coleman is a small person. Kjell Lindgren is pretty big guy.

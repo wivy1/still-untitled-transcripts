@@ -143,7 +143,7 @@ Absolutely. Why
 Didn't you tell me you had a magic leap?
 
 [00:04:03] Adam:  
-And he watches our videos and said, " What he would love us to do is to pull every time I have a little tip, like, 'Oh, hey, step drills are really neat for this.' He'd love us to come through a bunch of our old videos and put together a compendium of just little tips. And I think that's a great idea.
+And he watches our videos and said, "What he would love us to do is to pull every time I have a little tip, like, 'Oh, hey, step drills are really neat for this.' He'd love us to come through a bunch of our old videos and put together a compendium of just little tips." And I think that's a great idea.
 
 [00:04:20] Will:  
 It's one of those things we had talked about ages and ages ago. I think maybe because Kevin brought it up five years ago, as hey, every time, yeah we need a bucket. You need a, but not we. You need a bucket of tips.

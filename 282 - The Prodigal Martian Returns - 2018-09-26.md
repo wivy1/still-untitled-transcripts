@@ -479,7 +479,7 @@ Figure out how to slice share slice some time on it? But like as a space, it was
 Ah.
 
 [00:11:30] Will:  
-But it was 20 different people's worth of stuff. So there was like it was it just felt really organic and neat, and it's the kind of place I could have spent three or four hours just walking around and asking, " Hey, what's this? Hey, what's this?
+But it was 20 different people's worth of stuff. So there was like it was it just felt really organic and neat, and it's the kind of place I could have spent three or four hours just walking around and asking, "Hey, what's this? Hey, what's this?"
 
 [00:11:41] Adam:  
 Fantastic!

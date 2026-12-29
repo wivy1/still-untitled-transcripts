@@ -260,10 +260,7 @@ Oh no, 100%.
 It is a wonderful thing.
 
 [00:04:53] Adam:  
-I'm purchasing the buy it now button -
-
-[00:04:55] Adam:  
-On Amazon. Constantly.
+I'm purchasing the buy it now button on Amazon. Constantly.
 
 [00:04:57] Will:  
 Yeah.

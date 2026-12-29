@@ -383,7 +383,7 @@ Yeah, that's right. So my yeah, YouTube is still my first love, and I've pushed 
 Yeah,
 
 [00:12:11] Mark Rober:  
-Honestly, several one or two emails a week where it's like, " Hey, let's take what you do on YouTube, only let's put it on TV."
+Honestly, several one or two emails a week where it's like, "Hey, let's take what you do on YouTube, only let's put it on TV."
 
 [00:12:20] Adam:  
 Sure.
@@ -557,7 +557,7 @@ Right? As opposed to that, just doesn't feel right.
 Exactly.
 
 [00:17:31] Mark Rober:  
-Yeah, I already prepared them for this. I was like, " Look, I'm not going to be. I'm really good at working with people. Uh, I'm not going to be a micromanager, but I'm probably going to spend a lot of time in the edit bay on the first one. And Jimmy's like, " Do not apologize. Don't ever apologize for that. You need to feel proud of this.
+Yeah, I already prepared them for this. I was like, "Look, I'm not going to be. I'm really good at working with people. Uh, I'm not going to be a micromanager, but I'm probably going to spend a lot of time in the edit bay on the first one. And Jimmy's like," Do not apologize. Don't ever apologize for that. You need to feel proud of this.
 
 [00:17:46] Adam:  
 Totally.
@@ -611,7 +611,7 @@ Yeah, and so it's like you know I see this thing that YouTubers do sometimes. Th
 Yeah. Mm-hmm.
 
 [00:19:17] Mark Rober:  
-And it's like, for what? Like, what is your goal? If that's like really what you're going for, then you could. But it, to me, it's the equivalent of like cranking up the treadmill. It's exciting at first; you get to do these things. But at some point, the dopamine wears off, and now you're sprinting at this really fast pace, and like that's the definition of burnout. When you're running really fast and you're not, you're putting all this input in, and you're not getting the same output you were getting. So I'm like very protective about like I have a really small team. Like I just hired my first full time person, and because I like this, like I'm protecting that little flame of creativity. And people are like, " Oh, you should write a book and do a podcast and go on tour." With respect, I know you've done.
+And it's like, for what? Like, what is your goal? If that's like really what you're going for, then you could. But it, to me, it's the equivalent of like cranking up the treadmill. It's exciting at first; you get to do these things. But at some point, the dopamine wears off, and now you're sprinting at this really fast pace, and like that's the definition of burnout. When you're running really fast and you're not, you're putting all this input in, and you're not getting the same output you were getting. So I'm like very protective about like I have a really small team. Like I just hired my first full time person, and because I like this, like I'm protecting that little flame of creativity. And people are like, "Oh, you should write a book and do a podcast and go on tour." With respect, I know you've done.
 
 [00:20:02] Adam:  
 I'm currently doing all three of those things, but yes,
@@ -1097,7 +1097,7 @@ It's a mixed bag.
 Jimmy though, he's like the real like exactly like you like walking up to his office and stuff. He knows all the security guards. He's fist bumping all of them. He's talking about their families. He's just like the real deal.
 
 [00:34:07] Adam:  
-Well, the thing I liked was the White House Press Correspondent Dinner is totally surreal. It's totally bizarre. The number of weird famous people from all these different avenues of the world. And so when I said to him I was there when you hosted it, he was like, " Oh, cool." And then you could see him think about it, and he goes. Wasn't it weird?
+Well, the thing I liked was the White House Press Correspondent Dinner is totally surreal. It's totally bizarre. The number of weird famous people from all these different avenues of the world. And so when I said to him I was there when you hosted it, he was like, "Oh, cool." And then you could see him think about it, and he goes. Wasn't it weird?
 
 [00:34:26] Mark Rober:  
 Even for him.

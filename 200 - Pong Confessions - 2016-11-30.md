@@ -563,7 +563,7 @@ Frankly, look, there's a most people in the rest of the country don't realize, b
 Am I right? You’re saying We have a chip on our shoulder.
 
 [00:19:36] Adam:  
-Yeah, I'm saying San Francisco has a chip on their…. Most San Franciscans are like, oh, L.A., L.A. I hate L.A. And I'm just here to say, L.A. is a gorgeous, beautiful, vibrant, wonderful city. I love both cities for totally different. Reasons, you're not.
+Yeah, I'm saying San Francisco has a chip on their…. Most San Franciscans are like, oh, L.A., L.A. I hate L.A. And I'm just here to say, L.A. is a gorgeous, beautiful, vibrant, wonderful city. I love both cities for totally different reasons, you're not.
 
 [00:19:51] Simone:  
 Yeah.

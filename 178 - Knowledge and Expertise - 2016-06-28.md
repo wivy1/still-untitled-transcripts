@@ -326,7 +326,7 @@ I love buying stuff. I'm. Yeah, you're. I get an endorphin rush. I try and keep 
 How much of a hoarder are you?
 
 [00:10:16] Adam:  
-I am not. I'm not a hoarder in the traditional sense. That I'm afraid to get rid of stuff. I am happy to get rid of stuff. In fact people, friends of mine who visit this shop will attest that I love giving stuff away. I'll be like, " Oh, you're interested in that? I've got one upstairs," and I'll, I like hand it over. Like I don't mind getting rid and dumping whole amounts of stuff in my old in my storage space over and elsewhere in the mission. I got rid of five truckloads of stuff just three months ago.
+I am not. I'm not a hoarder in the traditional sense that I'm afraid to get rid of stuff. I am happy to get rid of stuff. In fact people, friends of mine who visit this shop will attest that I love giving stuff away. I'll be like, " Oh, you're interested in that? I've got one upstairs," and I'll, I like hand it over. Like I don't mind getting rid and dumping whole amounts of stuff in my old in my storage space over and elsewhere in the mission. I got rid of five truckloads of stuff just three months ago.
 
 [00:10:42] Simone:  
 Oh wow!

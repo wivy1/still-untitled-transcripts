@@ -995,7 +995,7 @@ Well, they didn't want to make the Green Lantern mistake.
 Well, I wanted more more space stuff.
 
 [00:19:54] Adam:  
-I thought it was okay. I thought that pacing was fine. You know i was very relieved that there weren't large chunks of the movie that made me go like that.
+I thought it was okay. I thought that pacing was fine. You know I was very relieved that there weren't large chunks of the movie that made me go like that.
 
 [00:20:05] Will:  
 So what didn't you like, Norm?

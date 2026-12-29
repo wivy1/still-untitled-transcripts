@@ -224,7 +224,7 @@ No, and my son found this out. I gave him an old jacket a few years ago, and he 
 And it makes the world think about your favorite pair of shoes or your favorite shirt and why it's your favorite shirt. It's probably because it fits well and because you think you look good in it. That feeling is kind of priceless. And when you think like you can turn any shirt or any piece of clothing that you get off the rack and make it feel like that, the $15 is worth it.
 
 [00:07:29] Will:  
-Well, it's the same thing for shoes. There's a cobbler down just down the street from here. Again, this is one of the benefits of living in a big city. If you live in a smaller town, someplace you may not have quite accessible. Yeah, but but like I have a pair of shoes that I really love, and they had gotten damaged, and I took them down. He was like, " Yeah, okay, it'll be like three days, and it's going to be $15 to fix what was a $200 pair of shoes.
+Well, it's the same thing for shoes. There's a cobbler down just down the street from here. Again, this is one of the benefits of living in a big city. If you live in a smaller town, someplace you may not have quite accessible. Yeah, but but like I have a pair of shoes that I really love, and they had gotten damaged, and I took them down. He was like, "Yeah, okay, it'll be like three days, and it's going to be $15 to fix what was a $200 pair of shoes."
 
 [00:07:37] Adam:  
 Amazing.

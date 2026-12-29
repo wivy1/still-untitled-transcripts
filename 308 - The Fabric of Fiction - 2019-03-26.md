@@ -89,7 +89,7 @@ Well, I got very lucky that when I got I sort of started coming to game conferen
 I was there.
 
 [00:02:45] Max:  
-You were on that episode, and I remember watching that. Was I didn't really know what Giant Bomb was because I wasn't from the video game world, and I remember watching that video, and then it just exploded. And I was like, " Who are these guys?
+You were on that episode, and I remember watching that. Was I didn't really know what Giant Bomb was because I wasn't from the video game world, and I remember watching that video, and then it just exploded. And I was like, "Who are these guys?"
 
 [00:02:56] Will:  
 " We sold out Amazon of cards before.

@@ -1079,7 +1079,7 @@ Belongs there. Yeah, his language alone would push it into R territory, but that
 Well, and that's one of the things that also feels genuinely real about it is that when you understand Watney's particular character quirks that make him the ideal member of the crew to go through this ordeal on a whole host of levels. Did you try any of stuff like this? Like, did you try growing potatoes or eating them for a bunch of days?
 
 [00:42:25] Andy Weir:  
-No, no, no, I didn't. Although what's funny is there is a There's a YouTube video online out there. R.C. Bray, who did the audio book, who is the narrator of the audio book,
+No, no, no, I didn't. Although what's funny is there's a YouTube video online out there. R.C. Bray, who did the audio book, who is the narrator of the audio book,
 
 [00:42:38] Adam:  
 Who does a wonderful, wonderful job.

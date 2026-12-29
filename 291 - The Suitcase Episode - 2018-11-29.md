@@ -1175,7 +1175,7 @@ That is a show that that deeply loves even its worst humans.
 Yeah, everyone is represented accurately for the like the character portrayals are true and the characters are deeply internalized and it's really good.
 
 [00:35:45] Adam:  
-I also think that Andy Samberg gave my favorite Emmy speech ever when he unexpectedly won Best Actor in a Comedy Series for the Emmys. He didn't expect to win, and he got up and he kind of improvisationally skewered Emmy speeches where he's like, " Well, this is awesome. Oh, I got. I guess I got to thank my team. My team is great. Oh boy. And I mean, it was one thing after the other, and meanwhile, you kept cutting to his fellow actors, and they were just like pissing themselves at this amazing skewering of the Emmy speech. God bless him.
+I also think that Andy Samberg gave my favorite Emmy speech ever when he unexpectedly won Best Actor in a Comedy Series for the Emmys. He didn't expect to win, and he got up and he kind of improvisationally skewered Emmy speeches where he's like, "Well, this is awesome. Oh, I got. I guess I got to thank my team. My team is great. Oh boy." And I mean, it was one thing after the other, and meanwhile, you kept cutting to his fellow actors, and they were just like pissing themselves at this amazing skewering of the Emmy speech. God bless him.
 
 [00:36:20] Norm:  
 Not everyone has that note in their pocket.

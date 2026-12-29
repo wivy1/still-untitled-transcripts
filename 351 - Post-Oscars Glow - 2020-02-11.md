@@ -1055,7 +1055,7 @@ Right? That's
 The kind of context I didn't know I wanted.
 
 [00:28:02] Adam:  
-I know. I read that, and I am like, " How did I not know this fact before?"
+I know. I read that, and I am like, "How did I not know this fact before?"
 
 [00:28:05] Will:  
 Well, they rode the train to someplace in Virginia, like Newport News or something, then took a,

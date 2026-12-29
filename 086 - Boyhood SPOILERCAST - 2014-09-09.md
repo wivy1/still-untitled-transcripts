@@ -191,7 +191,7 @@ It was originally supposed to be one.
 Yeah, that was the original pitch, right?
 
 [00:04:00] Adam:  
-Right. So it was a single like four plus hour movie. With an intermission,
+Right. So it was a single like four plus hour movie with an intermission,
 
 [00:04:05] Will:  
 And but and some acts, some bits cut out from both movies, right?

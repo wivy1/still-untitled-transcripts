@@ -386,7 +386,7 @@ No Tesla coils.
 It's called Volta. They had to have Tesla coils.
 
 [00:11:54] Norm:  
-I know. Sometimes they bring their own power too, but I think they do shore power from the city for this one, and a lot of you know a lot of electronic stuff, but the. The fact that they can pack it up in two days, and deploy and play in new city in two weeks is
+I know. Sometimes they bring their own power too, but I think they do shore power from the city for this one, and a lot of you know a lot of electronic stuff, but the fact that they can pack it up in two days, and deploy and play in new city in two weeks is
 
 [00:12:10] Adam:  
 Just

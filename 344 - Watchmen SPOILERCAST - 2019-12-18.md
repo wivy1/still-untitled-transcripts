@@ -1406,7 +1406,7 @@ So apparently. So remember, Jason Segel is fully frontal nudity at the beginning
 There's a fine line.
 
 [00:42:28] Adam:  
-There's a fine line, and the way he described it was like I was thinking to myself, like, " Wow, I okay, um, you're, you're, I have more questions than you've answered." And then this article came out about this prosthetics guy who apparently makes flaccid prosthetic dongs for actors for scenes in which they don't want to embarrass themselves on a cold movie set.
+There's a fine line, and the way he described it was like I was thinking to myself, like, "Wow, I okay, um, you're, you're, I have more questions than you've answered." And then this article came out about this prosthetics guy who apparently makes flaccid prosthetic dongs for actors for scenes in which they don't want to embarrass themselves on a cold movie set.
 
 [00:42:51] Will:  
 I can't imagine.

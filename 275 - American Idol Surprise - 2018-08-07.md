@@ -425,7 +425,7 @@ Oh, that’s so good.
 That's so good.
 
 [00:10:11] Adam:  
-One of them, two things that were noteworthy. The first was that as we're backstage, about to come out, I remembered something, and I'm really glad I remembered because it helped contextualize. I turned to the kids, and I was like, " Okay, I just remembered this now. We're going to go out on that stage, and this is the one of the worst audiences you will ever perform for. They there's they are all professionals sitting at laptops, filing stories while we're talking. It's not their fault that they're a terrible audience, but they're concentrating on the data that we're speaking. So probably no one's going to clap. Very few people are going to laugh at any joke. It’s just going to be a really cold room.
+One of them, two things that were noteworthy. The first was that as we're backstage, about to come out, I remembered something, and I'm really glad I remembered because it helped contextualize. I turned to the kids, and I was like, "Okay, I just remembered this now. We're going to go out on that stage, and this is the one of the worst audiences you will ever perform for. They there's they are all professionals sitting at laptops, filing stories while we're talking. It's not their fault that they're a terrible audience, but they're concentrating on the data that we're speaking. So probably no one's going to clap. Very few people are going to laugh at any joke. It’s just going to be a really cold room."
 
 [00:10:54] Norm:  
 This is why Apple populates its keynotes with employees. Yeah.

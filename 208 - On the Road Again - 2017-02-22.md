@@ -41,7 +41,7 @@ Right.
 Neck buds.
 
 [00:01:52] Norm:  
-I always when I see people wear those, they always remind me of like big. Spoilers on cars, like a handle.
+I always when I see people wear those, they always remind me of like big spoilers on cars, like a handle.
 
 [00:02:01] Adam:  
 Wow, that doesn't bode well.

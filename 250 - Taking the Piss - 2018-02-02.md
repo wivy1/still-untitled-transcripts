@@ -476,7 +476,7 @@ But they also don't like an American taking the piss out of them. So I noticed s
 Because Beyond the company that ran MythBusters that produced MythBusters is Australian company.
 
 [00:13:43] Adam:  
-They are, and I got to see my old director Alice and one of my cameramen Timmy, and I had lunch with Michael Borglund from Beyond. So that's again more of my extended family. Listen, Australia is such a beautiful New Zealand and Australia both incredible countries. Perth, I love Perth. Nobody gets to Perth. Perth is a really beautiful. Place.
+They are, and I got to see my old director Alice and one of my cameramen Timmy, and I had lunch with Michael Borglund from Beyond. So that's again more of my extended family. Listen, Australia is such a beautiful New Zealand and Australia both incredible countries. Perth, I love Perth. Nobody gets to Perth. Perth is a really beautiful place.
 
 [00:14:04] Will:  
 It's on the west coast, right?

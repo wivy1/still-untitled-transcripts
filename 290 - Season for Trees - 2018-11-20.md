@@ -392,7 +392,7 @@ It's amazing
 Yeah
 
 [00:11:07] Will:  
-Yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, " Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've just been cutting down big trees in Northern California my entire life. It's what I do. Wow, very cool.
+Yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, "Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've just been cutting down big trees in Northern California my entire life. It's what I do." Wow, very cool.
 
 [00:11:57] Adam:  
 Yeah, I love watching specialized crafts people like that
@@ -995,7 +995,7 @@ Yeah.
 Really was in terms of you know this is about helping. This is about them working together.
 
 [00:33:19] Will:  
-Gina Gina started watching that, and I said, " Look, I don't. I don't. I don't need Gordon Ramsay yelling at small children. That seems not okay.
+Gina Gina started watching that, and I said, "Look, I don't. I don't. I don't need Gordon Ramsay yelling at small children. That seems not okay."
 
 [00:33:26] Adam:  
 What a pussy cat!

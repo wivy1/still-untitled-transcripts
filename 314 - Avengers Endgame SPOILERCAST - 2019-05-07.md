@@ -1136,7 +1136,7 @@ But he, yeah, it's he's done with that life. He burned pepper too many times, an
 Well, she says,
 
 [00:26:59] Will:  
-and she's like, " You have to do it.
+and she's like, "You have to do it."
 
 [00:27:00] Adam:  
 Well, and again, that's that last thing, that bit in Infinity War that's so intense. Is when he calls her,
@@ -1562,7 +1562,7 @@ Triggered in the psychotherapy sense, right? Not in common vernacular,
 Yeah, yeah.
 
 [00:37:28] Norm:  
-And he confidently takes his hand off of him, and then uses his words to say, " You help me in a time of need. I’m gonna, let’s help each other.
+And he confidently takes his hand off of him, and then uses his words to say, "You help me in a time of need. I’m gonna, let’s help each other."
 
 [00:37:37] Adam:  
 Yeah,

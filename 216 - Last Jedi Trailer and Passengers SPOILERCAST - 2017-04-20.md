@@ -977,7 +977,7 @@ It was a hard sci-fi. Like the script as I read it was a really hard science fic
 You're never gonna see another person. You're gonna die,
 
 [00:25:31] Norm:  
-And you had the Martian. The same thing of him trying to work the problem, going through all the different. Possible solutions,
+And you had the Martian. The same thing of him trying to work the problem, going through all the different possible solutions,
 
 [00:25:31] Will:  
 Right?

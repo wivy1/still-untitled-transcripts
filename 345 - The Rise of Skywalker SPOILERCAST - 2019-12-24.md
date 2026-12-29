@@ -431,7 +431,7 @@ Okay.
 And we will.
 
 [00:09:40] Adam:  
-And we will. I also thought more and more and more these big tentpole films, even if they're terrible, they're beautiful, and that's something this film also is in spades, like. It used to be you'd see the Ralph McQuarrie paintings of Star Wars, and then you see what they shot. And you'd be like, " Wow, they they got as close as they could for 1977 or 81 or 83."
+And we will. I also thought more and more and more these big tentpole films, even if they're terrible, they're beautiful, and that's something this film also is in spades, like. It used to be you'd see the Ralph McQuarrie paintings of Star Wars, and then you see what they shot. And you'd be like, "Wow, they they got as close as they could for 1977 or 81 or 83."
 
 [00:10:04] Unknown speaker:  
 Mm-hmm.
@@ -908,7 +908,7 @@ Barrels along.
 Yeah,
 
 [00:22:26] Norm:  
-Martin Scorsese criticized Marvel films and called them not cinema, and then said, " Oh, what he meant was that they're theme park rides." And this leans into literally being a theme park ride.
+Martin Scorsese criticized Marvel films and called them not cinema, and then said, "Oh, what he meant was that they're theme park rides." And this leans into literally being a theme park ride.
 
 [00:22:37] Adam:  
 Yeah it's funny that he says that. I had a real problem with his letter and his explanation of that whole thing because I still feel like there are ways in which he's talking to 1980s Steven Spielberg. He's talking about the second Raiders film with like that

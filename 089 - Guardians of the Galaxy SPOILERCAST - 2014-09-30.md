@@ -707,7 +707,7 @@ Yeah.
 Anyway, back to Guardians.
 
 [00:17:57] Will:  
-So, the A movie was much funnier than I expected. Like it was a It was less of a superhero movie and more. It's kind of what I would want a Han Solo movie to be, right? Like less kind of cynical and gritty than you'd expect a you know pre-episode four Han Solo movie to be.
+So, the A movie was much funnier than I expected. Like it was less of a superhero movie and more. It's kind of what I would want a Han Solo movie to be, right? Like less kind of cynical and gritty than you'd expect a you know pre-episode four Han Solo movie to be.
 
 [00:18:17] Adam:  
 But it wasn't. But it was also clear, like when you had comic relief, like Michael Rooker's character.

@@ -215,7 +215,7 @@ No, it was probably a $100 Walkman. Walkmans were having bought. I bought one fo
 Aww.
 
 [00:05:35] Adam:  
-And I burned it onto a cassette, and I bought a Walkman, and I gave it to her and Said, " This is a time machine.
+And I burned it onto a cassette, and I bought a Walkman, and I gave it to her and Said, "This is a time machine."
 
 [00:05:41] Will:  
 Recorded it on a cassette. That's really cool,

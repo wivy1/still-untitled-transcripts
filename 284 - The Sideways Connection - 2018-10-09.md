@@ -293,7 +293,7 @@ We walked around for an hour and a half. She got there a little bit early for yo
 Really, every single person.
 
 [00:16:07] Kishore:  
-Like nearly everyone that was in costume. She taking photos. Yeah, she would take photos, and she immediately knew the. I'm going to ask permission before I take their photos. Like it was really delightful, but seeing it through those eyes, it was suddenly like it doesn't matter what people are dressed up like. She somehow kept stopping people that I would look at their costume and be like, " Oh, I love this costume.
+Like nearly everyone that was in costume. She taking photos. Yeah, she would take photos, and she immediately knew the. I'm going to ask permission before I take their photos. Like it was really delightful, but seeing it through those eyes, it was suddenly like it doesn't matter what people are dressed up like. She somehow kept stopping people that I would look at their costume and be like, "Oh, I love this costume."
 
 [00:16:27] Adam:  
 You know what? I'm going to get her to send me some of her photos. We should do a tested gallery of my mom's Comic Con photos.
