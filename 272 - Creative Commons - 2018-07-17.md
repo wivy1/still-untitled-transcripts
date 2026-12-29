@@ -419,7 +419,7 @@ Well, so if you're tuning in for an hour of comedy jokes, you will be disappoint
 Interesting, a deconstruction.
 
 [00:11:37] Adam:  
-A deconstruction, and it's also a. Deeply emotional monologue about intersectionality and marginalized communities.
+A deconstruction, and it's also a deeply emotional monologue about intersectionality and marginalized communities.
 
 [00:11:49] Unknown speaker (Will, Norm and Adam boundaries):  
 The thing. Interesting. It’s.

@@ -518,7 +518,7 @@ Yeah, and you can hit two dozen garage sales on a Saturday morning, easy if you'
 Absolutely.
 
 [00:20:04] Will:  
-And you find such a weird variety of stuff here from like art that you would hang on the wall that you'll pay $3 for. All the way down to like metalworking tools. And random weird stuff.
+And you find such a weird variety of stuff here from like art that you would hang on the wall that you'll pay $3 for, all the way down to like metalworking tools. And random weird stuff.
 
 [00:20:12] Adam:  
 Absolutely, absolutely. I've picked up a whole portions of my shop back when I was starting out at garage sales. Some somebody's dad passed away, and I got their compressor and table saw and chop saw.

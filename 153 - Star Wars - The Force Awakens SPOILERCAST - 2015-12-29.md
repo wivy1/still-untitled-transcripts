@@ -1469,7 +1469,7 @@ And even the story. When you talk about clones and not clones, and she says, you
 Yeah,
 
 [00:38:56] Norm:  
-Like she could have been one a leader, a commando of stormtroopers. Make them make the stormtroopers badass by having her lead them, and two, she gets turned into a joke, like her. Bit her payoff is the trash compactor. Chewie tackles her. Make that a fight. Give her some some physical presence.
+Like she could have been one a leader, a commando of stormtroopers. Make them make the stormtroopers badass by having her lead them, and two, she gets turned into a joke, like her bit, her payoff is the trash compactor. Chewie tackles her. Make that a fight. Give her some some physical presence.
 
 [00:39:14] Adam:  
 There could be. I liked. I enjoyed that joke immensely. Is there a trash compactor? Yeah. Yeah, there is. And that was a nice callback to the sanitation work.

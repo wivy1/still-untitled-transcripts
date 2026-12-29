@@ -503,7 +503,7 @@ The ASMR tactile feel.
 For me, it's tin foil milk bottle tops, which we used to get. Remember, on the top in the back of your teeth. We used to challenge each other because with really crappy fillings, which probably you guys of your youth, specifically my generation, we got those terrible amalgam fillings, and you chew on a piece of tin foil.
 
 [00:38:48] Adam:  
-So I, when I was a kid, the Spy Who Loved Me was the first James Bond film I saw, and I came home and I took a pack of Wrigley's gum, which came in the silver foil, each. Piece of gum, and I took a silver foil, and I sculpted it on my upper teeth. I took a piece of foil, sculpted on my bottom teeth, and I'm like, I just, ah, and then I literally started to shriek as the tin foil and my fillings, and it was basically like filling your mouth full of nine volt batteries.
+So I, when I was a kid, the Spy Who Loved Me was the first James Bond film I saw, and I came home and I took a pack of Wrigley's gum, which came in the silver foil, each piece of gum, and I took a silver foil, and I sculpted it on my upper teeth. I took a piece of foil, sculpted on my bottom teeth, and I'm like, I just, ah, and then I literally started to shriek as the tin foil and my fillings, and it was basically like filling your mouth full of nine volt batteries.
 
 [00:39:13] Richard Taylor:  
 Yes, exactly.

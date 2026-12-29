@@ -893,7 +893,7 @@ So the premise is there is a superhero team. It's all set in America, New York, 
 And you also have a building they live in, which is like Stark Tower, exactly, middle of New York.
 
 [00:26:37] Norm:  
-And then, but the premise is the the boys. The name of the show is a reference to a covert team, in this case run by Billy Butcher, played by Karl Urban, that in the comic book was commissioned by the CIA to take the superheroes down a notch to. Put them in their place because they've been running reckless. And in the TV show, it's adapted where they have more of a vendetta with the superhero team. So they are working underground to try to break the system and show the world that these superheroes aren't as perfect because they're not.
+And then, but the premise is the the boys. The name of the show is a reference to a covert team, in this case run by Billy Butcher, played by Karl Urban, that in the comic book was commissioned by the CIA to take the superheroes down a notch to put them in their place because they've been running reckless. And in the TV show, it's adapted where they have more of a vendetta with the superhero team. So they are working underground to try to break the system and show the world that these superheroes aren't as perfect because they're not.
 
 [00:27:07] Will:  
 It's like Lex Luthor's ultimate plan in every Superman ever, basically.

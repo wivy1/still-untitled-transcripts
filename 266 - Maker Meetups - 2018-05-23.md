@@ -410,7 +410,7 @@ And they started out with a thing that was glued together plexiglass, and now th
 Actually, some little girl at my autograph signing, she was like, "I have made some robots." I was like, "Oh, have you made any robots recently?" And she's like, "Nah, just an underwater one."
 
 [00:14:20] Will:  
-Yeah, yeah. Like the things that the these kids are exposed to. Shapes the way they view the world, and like
+Yeah, yeah. Like the things that the these kids are exposed to shapes the way they view the world, and like
 
 [00:14:20] Unknown speaker (Adam or Will):  
 And what's possible

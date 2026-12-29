@@ -113,7 +113,7 @@ When I'm working with a new material, there's frequently like when I start to wh
 Yeah. Did what did you do? Did you take a break that night and come back fresh the next morning?
 
 [00:09:54] Jen:  
-A little bit of that, a little bit of I pulled a lot off. Like I had it was all pinned, so I just yanked everything off. I tried attaching it in different ways. I think there was one point I talked about this too, and I think about this a lot with. Builds like this, where there's lots of texture and layers, is like there's a point when you can go too far. You can put too much detail and too much texture, and it doesn't. Nothing reads.
+A little bit of that, a little bit of I pulled a lot off. Like I had it was all pinned, so I just yanked everything off. I tried attaching it in different ways. I think there was one point I talked about this too, and I think about this a lot with builds like this, where there's lots of texture and layers, is like there's a point when you can go too far. You can put too much detail and too much texture, and it doesn't. Nothing reads.
 
 [00:10:17] Adam:  
 It starts to go gray. It starts to go yeah.

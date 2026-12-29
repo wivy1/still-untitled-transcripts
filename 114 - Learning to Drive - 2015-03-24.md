@@ -131,7 +131,7 @@ Just making sure
 He will. He will in fact be be driving my Fiat Abarth.
 
 [00:03:48] Will:  
-Okay, that's a pretty peppy car for a kid. Like I learned to drive on a. Brown, 1984 Ford, no label station wagon. It was a year between names.
+Okay, that's a pretty peppy car for a kid. Like I learned to drive on a brown, 1984 Ford, no label station wagon. It was a year between names.
 
 [00:03:57] Adam:  
 Wow!
