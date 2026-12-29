@@ -1055,7 +1055,7 @@ Who?
 Venkat Kapoor, Indian, and they changed to Vincent Kapoor.
 
 [00:34:11] Norm:  
-And then Mindy Park, they kept her name, but then brought in the actress from * Halt and Catch Fire*, who I like a lot.
+And then Mindy Park, they kept her name, but then brought in the actress from *Halt and Catch Fire*, who I like a lot.
 
 [00:34:17] Adam:  
 I thought she was great.

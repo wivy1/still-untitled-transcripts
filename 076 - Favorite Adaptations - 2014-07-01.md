@@ -392,7 +392,7 @@ And I will tell you, I do have a favorite adaptation.
 Okay.
 
 [00:12:22] Adam:  
-Which is the original six-hour BBC adaptation of Jane Austen's * Pride and Prejudice*, starring Jennifer Ehle and Colin Firth.
+Which is the original six-hour BBC adaptation of Jane Austen's *Pride and Prejudice*, starring Jennifer Ehle and Colin Firth.
 
 [00:12:32] Will:  
 Wow!
@@ -416,10 +416,10 @@ This is the role that defined him, and in fact, it's the reason he plays Mister 
 Yeah.
 
 [00:12:49] Adam:  
-Modernized, but the BBC version of that film is so great. I can't recommend it enough. I've actually sat through it twice. And it's worth it. It's Jennifer Ehle, who you might remember playing one of the scientists from * Contagion*, Steven Soderbergh's film. She plays the scientist in the lab wearing the biohazard suit. She's just, she's an incredible actress, and she's beautiful, and also clearly really, really brilliant. And that comes across in her portrayal of the lead in * Pride and Prejudice*.
+Modernized, but the BBC version of that film is so great. I can't recommend it enough. I've actually sat through it twice. And it's worth it. It's Jennifer Ehle, who you might remember playing one of the scientists from *Contagion*, Steven Soderbergh's film. She plays the scientist in the lab wearing the biohazard suit. She's just, she's an incredible actress, and she's beautiful, and also clearly really, really brilliant. And that comes across in her portrayal of the lead in *Pride and Prejudice*.
 
 [00:13:24] Will:  
-What do you think makes a good adaptation? Like you look at things like * Hitchhiker's Guide to the Galaxy*, which should be a slam dunk adaptation,
+What do you think makes a good adaptation? Like you look at things like *Hitchhiker's Guide to the Galaxy*, which should be a slam dunk adaptation,
 
 [00:13:33] Adam:  
 Right?

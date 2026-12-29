@@ -1106,7 +1106,7 @@ Well, I did.
 [unclear: do?] That's not the cool way to do it, but you know he'd notice.
 
 [00:24:20] Adam:  
-He was in John Landis's last movie, *Burke and Hare*and John gave me contact information for Andy so that I because I wanted to ask him if he was going to be at Comic Con. Did he want to come on stage and sing " I Will Survive" with me as a duet as Gollums because I can do the Gollum voice.
+He was in John Landis's last movie, *Burke and Hare* and John gave me contact information for Andy so that I because I wanted to ask him if he was going to be at Comic Con. Did he want to come on stage and sing " I Will Survive" with me as a duet as Gollums because I can do the Gollum voice.
 
 [00:24:38] Will:  
 That's amazing.

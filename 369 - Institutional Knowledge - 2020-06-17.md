@@ -683,7 +683,7 @@ Oh well. Lee is the literally.
 I know Lee is the high bar.
 
 [00:36:09] Adam:  
-The god of academia of * The Shining*. Right? He is the guy with all where all the bodies are buried.
+The god of academia of *The Shining*. Right? He is the guy with all where all the bodies are buried.
 
 [00:36:15] Norm:  
 Yeah.

@@ -5,7 +5,7 @@
 Episode URL: https://www.youtube.com/watch?v=rI-jpUn4_a4
 
 [00:00:25] Will:  
-Welcome to * Still Untitled*, the Adam Savage Project. I'm Will.
+Welcome to *Still Untitled*, the Adam Savage Project. I'm Will.
 
 [00:00:27] Adam:  
 I'm Adam,
@@ -32,7 +32,7 @@ It's a it's going to be a right. It's going to be a for me an intense couple of 
 Yeah, next week.
 
 [00:00:46] Adam:  
-Till next week, but we went and saw a preview screening of * The Martian* last night.
+Till next week, but we went and saw a preview screening of *The Martian* last night.
 
 [00:00:50] Norm:  
 Yay,

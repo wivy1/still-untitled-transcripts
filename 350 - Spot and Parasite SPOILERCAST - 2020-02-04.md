@@ -1004,7 +1004,7 @@ And that scene lasts like 10 times longer than I could take.
 So long.
 
 [00:27:59] Adam:  
-It is like the basement scene from * Inglourious Basterds*. That's what it's like.
+It is like the basement scene from *Inglourious Basterds*. That's what it's like.
 
 [00:28:03] Will:  
 Yeah,
