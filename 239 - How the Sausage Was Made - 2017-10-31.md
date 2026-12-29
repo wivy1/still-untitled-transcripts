@@ -506,7 +506,7 @@ and I went to cancel that event, and firefighters and community members said, " 
 Amazing,
 
 [00:19:06] Kishore:  
-And a science theme version where we. Got wrestlers to play act as famous scientific figures and have it out. So we had like Tyson versus Nye, Edison versus Tesla, where we built a cage
+And a science theme version where we got wrestlers to play act as famous scientific figures and have it out. So we had like Tyson versus Nye, Edison versus Tesla, where we built a cage
 
 [00:19:19] Adam:  
 My, oh wow.
