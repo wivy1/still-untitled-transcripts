@@ -329,7 +329,7 @@ Yes, the car. I'm literally as you guys are listening to this. Wow. I'm probably
 So what are you taking this year?
 
 [00:07:20] Norm:  
-Uh, well, it's all all secret.
+Uh, well, it's all secret.
 
 [00:07:20] Will:  
 What? You're not going to even tell me?

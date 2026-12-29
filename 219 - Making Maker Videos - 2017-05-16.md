@@ -686,7 +686,7 @@ Alameda.
 Alameda. That is a giant. Give yourself three hours.
 
 [00:34:36] Laura Kampf:  
-Perfect. Yeah, we want to do that, and then. Hopefully, we get to work together.
+Perfect. Yeah, we want to do that, and then, hopefully, we get to work together.
 
 [00:34:41] Adam:  
 Yeah, we're gonna build something together. I'm sorry, Simone. I'm gonna build something with Laura while you're gone.

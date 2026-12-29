@@ -1076,7 +1076,7 @@ Yeah. I have one of those. I lost the remote. I can't increase the power.
 I didn't know there was a remote. Mine is all dials.
 
 [00:27:09] Norm:  
-Mine does not have a dial. Has a power button. just run
+Mine does not have a dial. Has a power button. Just run
 
 [00:27:12] Will:  
 Does it not have an app?

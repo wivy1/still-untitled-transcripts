@@ -791,7 +791,7 @@ Played on an Xbox accessory.
 Yeah, the accessory disc. No.
 
 [00:25:05] Norm:  
-No, I chose wrong the wrong format.
+No, I chose the wrong format.
 
 [00:25:07] Adam:  
 So, Super Drive won't play that.

@@ -410,7 +410,7 @@ Fascinating.
 I know
 
 [00:10:22] Adam:  
-That's we've talked about Ferris Bueller's Day Off, right?
+That's - we've talked about Ferris Bueller's Day Off, right?
 
 [00:10:24] Will:  
 Wait, no.

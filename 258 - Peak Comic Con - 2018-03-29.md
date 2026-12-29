@@ -152,7 +152,7 @@ It's just so much better than Siri.
 Well, what I'm saying, Siri is the low bar.
 
 [00:03:37] Norm:  
-In General, none of them are fast enough.
+In general, none of them are fast enough.
 
 [00:03:38] Adam:  
 Okay, so I we were delighted last night. We were like, " Hey, Alexa, play the latest episode of Pod Save America." Boop! It's up. Like so, 10 seconds later,

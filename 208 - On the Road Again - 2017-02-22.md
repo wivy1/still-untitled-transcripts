@@ -710,7 +710,7 @@ Oh, fabulous!
 Really cool to watch.
 
 [00:38:06] Will:  
-Did you see the one they did for Rogue One? It was a couple weeks ago now, but they did the break the scene breakdowns on Rogue One and showed what was real, what was composited. It's fascinating.
+Did you see the one they did for Rogue One? It was a couple weeks ago now, but they did the scene breakdowns on Rogue One and showed what was real, what was composited. It's fascinating.
 
 [00:38:16] Adam:  
 Oh, I have. Okay, I'm gonna watch that right after this.

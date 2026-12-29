@@ -1244,10 +1244,10 @@ But those videos are on the site
 And on a budget, on a genuinely cool budget.
 
 [00:30:48] Will:  
-I popped into Ken Plume's a bit of a chat podcast this week.
+I popped into Ken Plume's A Bit of a Chat podcast this week.
 
 [00:30:51] Adam:  
-Yes, I saw the I saw your avatar on his Twitter feed.
+Yes, I saw your avatar on his Twitter feed.
 
 [00:30:54] Will:  
 Yes, we talked about virtual reality and the Legend of Zelda: Breath of the Wild.

@@ -1271,7 +1271,7 @@ And Hadfield's Hadfield said, " You got to listen to it." Hadfield's wife, sorry
 Audio book.
 
 [00:40:00] Adam:  
-The audio book is fantastic. Apparently, so I'm gonna download it and listen to it. Okay.
+The audio book is fantastic, apparently, so I'm gonna download it and listen to it. Okay.
 
 [00:40:05] Will:  
 Who? Yeah, I don't.

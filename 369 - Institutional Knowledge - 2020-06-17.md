@@ -544,7 +544,7 @@ Oh God, no, no, no! There's a whole bunch of Cassavetes films I've never seen, w
 [00:28:49] Will:  
 Well, bad news, Adam.
 
-[00:28:49] Adam:  
+[00:28:55] Adam:  
 Yeah, no. Everybody has gigantic dumb gaps in there. You know, a few years ago, I decided to remedy one of my gaps and watch Casablanca, which I had never seen.
 
 [00:29:06] Will:  
