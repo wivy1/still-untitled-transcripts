@@ -338,13 +338,13 @@ Oh,
 I finally saw it, and I don't think we ever talked about it.
 
 [00:18:25] Norm:  
-We talked very briefly about it. Adam said, " I mean, if I recall, Adam, you said you had two minds about it, and also the group that you saw it with informed what you thought about it."
+We talked very briefly about it. Adam said - I mean, if I recall, Adam, you said you had two minds about it, and also the group that you saw it with informed what you thought about it.
 
 [00:18:38] Adam:  
 No, but I, I, no, because I really enjoyed it. But what I found was, among seven people, we had seven totally different reactions to the film, from people really liking it to people being like, " Meh." I loved it. I thought it was amazing.
 
 [00:18:57] Will:  
-Yeah, I was astounded that they had a movie with that kind of budget, that that kind that spent that kind of time and energy on like the nuts and bolts of you know video linguistics, movie linguistics. I thought was really neat.
+Yeah, I was astounded that they had a movie with that kind of budget, that that kind that spent that kind of time and energy on like the nuts and bolts of you know video linguistics, movie linguistics. I thought it was really neat.
 
 [00:19:13] Adam:  
 If anything, I thought that several people in my party thought that they did not explicate that section enough that they did not earn the leap from holding up cards to now we're conversing.

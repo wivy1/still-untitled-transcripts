@@ -1013,7 +1013,7 @@ Yeah. You mentioned DragonCon, and by the time this podcast comes out, it will b
 Are you heading there? Are you going?
 
 [00:32:10] Bill:  
-Sure, am every year until the Hyatt stops letting me reserve my room one year in advance. I'll be there.
+Sure am. Every year until the Hyatt stops letting me reserve my room one year in advance. I'll be there.
 
 [00:32:16] Adam:  
 That's fantastic.
@@ -1022,7 +1022,7 @@ That's fantastic.
 Anything special at DragonCon you'll be unveiling, or things you’ll be waiting to see?
 
 [00:32:22] Bill:  
-We have a couple of small things we might be able to put together. We have five days to do it, so unlikely. We've been very overwhelmed with our shop move. We're looking just excited to have fun, take some time off from our shop, and just just let DragonCon wash over you,
+We have a couple of small things we might be able to put together. We have five days to do it, so unlikely. We've been very overwhelmed with our shop move. We're just excited to have fun, take some time off from our shop, and just just let DragonCon wash over you,
 
 [00:32:41] Adam:  
 Which it totally does. Yeah, it's a wave.

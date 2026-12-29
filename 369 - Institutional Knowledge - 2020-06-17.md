@@ -365,7 +365,7 @@ Both of them.
 Both of them got it. Got it. They're both. They came up in a. I'm. I'm. I'm watching CNN did a eight part documentary series on the history of film. One episode like two hours for each decade of film, which still feels like it's like a visual Wikipedia page, right? It's satisfying the same way in that you know the interviews they have all the directors talk about their favorite films. They show the great clips. You're. It's like I could spend two hours watching a great film, which I would love to do. But sometimes you're in this in the mood to watch a documentary, hearing people talk about film, and then they had both Ridley Scott. Uh, well, James Cameron wasn't in this one, but Ridley Scott talk about Aliens and passing the torch on to Jim Cameron for making that.
 
 [00:18:32] Adam:  
-It's a stunning sequel, and it's so good. And they're both such. They're both so wonderfully scary, and neither of them lets up.
+It's a stunning sequel, and it's so good. And they're both such - they're both so wonderfully scary, and neither of them lets up.
 
 [00:18:42] Will:  
 I mean, there, there's that, there's the quiet bit in the middle of Aliens that you need the thing that's amazing about Aliens is when they land on the planet and you expect the monsters to come out and start, start attacking them immediately, and then you have like a 20 minute sequence where they don't, there's no monsters, right? Like, it's, yeah, in the middle of what should be the scariest part of the movie, they just let it breathe, and it's such an unusual, it's interesting because, I mean, obviously both that the sequel isn't really the same genre movie as the, as
@@ -440,7 +440,7 @@ Performative conversation.
 Performative conversation, exactly. And I one of the things that I love doing is both bringing all of like the overwrought intellectualism I like to bring to film analysis in the middle of a rowdy bunch of comedians slagging off on movies is really fun. And then I also don't ever mind taking the super contrarian position that a hot dog is a sandwich. I'm always happy to be the villain that Gotham needs rather than the hero that they want.
 
 [00:23:25] Will:  
-That sounds awesome. Hey, thanks to everybody. A few weeks ago, I asked about CAD programs, and a bunch of people recommended Fusion 360, which I spent. I've watched a lot of YouTube videos over the last three weeks, and finally on Friday afternoon at like five o'clock, I had that moment where everything started clicking, and all of a sudden, all the stuff that I kind of understood. But didn't really get just slotted into place, and I managed to get, like millimeter precise mounting holes and stuff like that for a bunch of electronics parts on the things that I'm working on. And the advice that everybody gave on Twitter was hugely, hugely helpful. So thank you all.
+That sounds awesome. Hey, thanks to everybody. A few weeks ago, I asked about CAD programs, and a bunch of people recommended Fusion 360, which I spent. I've watched a lot of YouTube videos over the last three weeks, and finally on Friday afternoon at like five o'clock, I had that moment where everything started clicking, and all of a sudden, all the stuff that I kind of understood, but didn't really get, just slotted into place, and I managed to get, like millimeter precise mounting holes and stuff like that for a bunch of electronics parts on the things that I'm working on. And the advice that everybody gave on Twitter was hugely, hugely helpful. So thank you all.
 
 [00:24:03] Adam:  
 Nice.

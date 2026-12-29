@@ -428,7 +428,7 @@ And yet, everyone wants this open concept.
 And so do I. I love an open concept kitchen. I want to bust down that wall between my dining room and my kitchen. I want more room in there, of course.
 
 [00:29:52] Jen:  
-It's we have it's a big open loft space here, but it's a rental, so I can't you know I can't do anything major to it. But trying to create like how do you create this is a separate. Ambiance and delineation between spaces and functions and moods in a space that has no walls. It's like that's an interesting challenge.
+It's we have it's a big open loft space here, but it's a rental, so I can't you know I can't do anything major to it. But trying to create like how do you create this is a separate ambiance and delineation between spaces and functions and moods in a space that has no walls. It's like that's an interesting challenge.
 
 [00:30:09] Adam:  
 Yeah, I'll bet. I'll bet.

@@ -44,7 +44,7 @@ What?
 Yeah.
 
 [00:00:56] Norm:  
-Ah. Wow. What's in Golden, Colorado? If you can say
+Ah. Wow. What's in Golden, Colorado? If you can say.
 
 [00:01:00] Adam:  
 In Golden, Colorado is one of the... is a very prestigious, lovely engineering school called the Colorado School of Mines. We talked about them.

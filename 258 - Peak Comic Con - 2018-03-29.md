@@ -713,7 +713,7 @@ Speaking of films that are weird and interesting for maybe bad reasons, did you 
 Mm hmm.
 
 [00:17:37] Adam:  
-Only the first. 15 minutes,
+Only the first 15 minutes,
 
 [00:17:39] Norm:  
 Which is all you need to watch, really.

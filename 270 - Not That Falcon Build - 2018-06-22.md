@@ -542,7 +542,7 @@ It reminded me of the train jam, which is a thing that happens in the springtime
 It’s a great train ride.
 
 [00:13:59] Will:  
-Was just an exceptional.
+It was just an exceptional.
 
 [00:14:01] Adam:  
 Yeah, I've done it from Emeryville to Chicago, but not the other way.

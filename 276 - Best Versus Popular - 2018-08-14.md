@@ -779,7 +779,7 @@ But that's not a $1 billion movie. No,
 No, it can't just be money. It
 
 [00:21:52] Will:  
-Can't. Well, I mean, it can. Let's how the Grammys work,
+Can't. Well, I mean, it can. That's how the Grammys work,
 
 [00:21:55] Adam:  
 Right?
