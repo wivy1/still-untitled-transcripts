@@ -830,7 +830,7 @@ Go. We're now going to talk full spoilers for the entire series, including the s
 We should. We should have a blue light here.
 
 [00:22:43] Adam:  
-Oh, so you can fast forward to.
+Oh, so you can fast forward to -
 
 [00:22:45] Will:  
 We can just make noises the whole time, so people know we're in spoiler time.
@@ -842,7 +842,7 @@ Here we go.
 Go ahead, Adam.
 
 [00:22:50] Adam:  
-I have loved Lady Trieu as a brand new character whose position within the cosmology of heroes and villains is unknown until now, and I thought the actress was so amazing in that role, so weirdly believable, like. Just perfection in terms. Wait, actually, even more believable as a genius gazillionaire than Jeremy Irons.
+I have loved Lady Trieu as a brand new character whose position within the cosmology of heroes and villains is unknown until now, and I thought the actress was so amazing in that role, so weirdly believable, like, just perfection in terms - wait, actually, even more believable as a genius gazillionaire than Jeremy Irons.
 
 [00:23:23] Norm:  
 Yes, yes, 100%. Use her, the confidence that she had, the wryness of her delivery, and the lines they gave her, and especially in the finale, because you do have a flashback to the first time she confronts Jeremy Irons and reveals his legacy, her lineage. The turn where she goes from playing naive to be lured in and a fan of his to saying, " Well, that's just a rerun," is wonderful acting.

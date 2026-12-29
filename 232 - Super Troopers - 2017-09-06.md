@@ -617,7 +617,7 @@ But this is not to say that Jordan Vogt Roberts cannot brook any criticism
 Right
 
 [00:19:05] Adam:  
-He is a friend acquaintance of mine I know him and I know I'm close with a couple of people who are close with him and he's a delightful person who's like deeply introspective and is totally happy to make fun of himself
+He is a friend acquaintance of mine. I know him, and I know I'm close with a couple of people who are close with him, and he's a delightful person who's like deeply introspective and is totally happy to make fun of himself.
 
 [00:19:19] Norm:  
 Mm-hmm.
@@ -632,7 +632,7 @@ And so he actually did this Screen Junkies video series with Honest Trailers and
 I love Honest Trailers
 
 [00:19:29] Norm:  
-It’s great and he actually Honest Trailers wasn't the one he had any problem with he actually did a video with them to critique his own film and poke fun of it yes like and he said out front the director is always going to be the harshest critic themselves
+It’s great, and he actually Honest Trailers wasn't the one he had any problem with. He actually did a video with them to critique his own film and poke fun of it. Yes, like, and he said out front, the director is always going to be the harshest critic themselves.
 
 [00:19:29] Adam:  
 Right

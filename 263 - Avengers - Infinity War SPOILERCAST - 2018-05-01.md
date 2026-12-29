@@ -509,7 +509,7 @@ And calling my buddy Davey and I said he's like what did you think and I was lik
 Gina and I literally walked left the IMAX for that and turned around and went and bought tickets and went back and watched it again
 
 [00:15:22] Adam:  
-And this so I really enjoyed the spit out of watching this movie like sitting through it as a viewer holy hell it does not let up it is a rare case where it really is significant that you know what's what has gone before it
+And this, so I really enjoyed the spit out of watching this movie, like sitting through it as a viewer. Holy hell, it does not let up. It is a rare case where it really is significant that you know what's what has gone before it.
 
 [00:15:37] Norm:  
 Yeah and I think

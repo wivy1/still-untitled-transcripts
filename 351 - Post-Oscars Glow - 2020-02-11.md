@@ -995,7 +995,7 @@ Yeah. Yeah. Yes. Yeah, and that is actually going up this Thursday. So the next 
 That's the cool thing, right?
 
 [00:25:59] Norm:  
-Yeah. Incredibly cool thing, and that is also another project where. Because of the complexity of the thing that needed to be built, a lot of it was done on weekends and in time lapse, and so we're finding interesting ways to show that.
+Yeah. Incredibly cool thing, and that is also another project where, because of the complexity of the thing that needed to be built, a lot of it was done on weekends and in time lapse, and so we're finding interesting ways to show that.
 
 [00:26:11] Adam:  
 Oh my God, this build for Spot that that is going up on Thursday, I was so ecstatic about it. I would go home every night and ogle pictures on my phone of the build.

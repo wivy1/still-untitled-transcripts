@@ -278,7 +278,7 @@ The Wright-Patterson Air Force Base Museum, which is one of the great museums of
 I didn't know that
 
 [00:07:42] Will:  
-People would die and stuff would get donated to this to the city or the town or the county or whatever, and it seemed like it was more in the Southwest and the West. But like in Bishop, there's this county museum for whatever county Bishop, California is in, and this is in the Eastern Sierras, kind of between the Nevada border and the mountains. And it's just crazy stuff. So there's like old dentist tools from the turn of the century in the late 1800s from when they initially settled. There's train locomotives.
+People would die and stuff would get donated to the city or the town or the county or whatever, and it seemed like it was more in the Southwest and the West. But like in Bishop, there's this county museum for whatever county Bishop, California is in, and this is in the Eastern Sierras, kind of between the Nevada border and the mountains. And it's just crazy stuff. So there's like old dentist tools from the turn of the century in the late 1800s from when they initially settled. There's train locomotives.
 
 [00:08:07] Unknown speaker:  
 Yeah, yeah.

@@ -230,7 +230,7 @@ Yeah,
 But it oh, go ahead, Norm.
 
 [00:12:57] Norm:  
-No, I’m, I completely agree that I mean it's we try to think of films as purely art pieces and collaborative pieces between creative people, but it's also collaboration between the business people too, and that's the producers and their jobs is to keep it on schedule, on budget, and those are you know the constraints of money and time are very real things for any type of creative endeavor.
+No, I’m, I completely agree that, I mean, it's we try to think of films as purely art pieces and collaborative pieces between creative people, but it's also collaboration between the business people too. And that's the producers and their jobs is to keep it on schedule, on budget. And those are, you know, the constraints of money and time are very real things for any type of creative endeavor.
 
 [00:13:21] Adam:  
 Also, this is a film where they had a ton of reshoots. They brought in Joss Whedon after Zack Snyder had to leave, and I'm sure there were. I mean, I'm sure the. I'm quite positive that the demands on production were exorbitant. That because of Whedon coming in and doing a bunch of reshoots and all the stuff had to be integrated with what they already shot, that there must have been a tremendous amount of people working very hard to get this to meet the deadline.
