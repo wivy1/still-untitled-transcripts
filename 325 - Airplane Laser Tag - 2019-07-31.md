@@ -464,7 +464,7 @@ Right.
 But you guys came back and just were laughing, and it was just such a like a '80s movie moment where like everybody's like, " Yes, it works! Oh my gosh!
 
 [00:20:12] Adam:  
-It was. So exactly like that, and not only that. That, like you said, the golden hour was that like sunlight was dappling through the late afternoon clouds and creating this patchwork of sunlight on the landscape. And part of so part of my producer brain was going, "This is so beautiful." And the other part was going, "There's no way tomorrow's flights are going to match this. We won't be able to intercut." And amazingly, they did.
+It was so exactly like that, and not only that, that, like you said, the golden hour was that like sunlight was dappling through the late afternoon clouds and creating this patchwork of sunlight on the landscape. And part of so part of my producer brain was going, "This is so beautiful." And the other part was going, "There's no way tomorrow's flights are going to match this. We won't be able to intercut." And amazingly, they did.
 
 [00:20:33] Zach:  
 Ah, New Zealand.

@@ -1142,7 +1142,7 @@ Crazy
 Stuff like that. That's the best part, I think, of the season of Game of Thrones.
 
 [00:31:31] Will:  
-I like. I just I look at. I still I never watched the show really, but I watched. I look at the costumes, and you know that even a dress that like somebody wears for a half a scene and is on screen for three minutes has the most amazing embroidery and bead work that you've ever seen on a costume on a piece of costume work. Anyway, sorry, I completely non sequitur there.
+I never watched the show really, but I look at the costumes, and you know that even a dress that like somebody wears for a half a scene and is on screen for three minutes has the most amazing embroidery and bead work that you've ever seen on a costume on a piece of costume work. Anyway, sorry, I completely non sequitur there.
 
 [00:31:49] Adam:  
 No, that's all right.

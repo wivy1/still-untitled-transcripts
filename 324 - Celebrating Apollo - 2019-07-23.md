@@ -314,7 +314,7 @@ Yeah,
 You saw it Tilt over. You saw the cone of flame. It seemed amazing. I'm so sad I didn't get to see it.
 
 [00:11:19] Adam:  
-You realize watching it that they had. You there are a lot of limitations to projecting on a single strip, right?
+You realize watching it that they had - you - there are a lot of limitations to projecting on a single strip, right?
 
 [00:11:27] Will:  
 Yeah, yeah.

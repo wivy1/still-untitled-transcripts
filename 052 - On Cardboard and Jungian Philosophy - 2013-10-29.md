@@ -59,7 +59,7 @@ I'm on the TVs, and I'm very cognizant that when I'm out in public, people are s
 Does that require practice, like in a mirror?
 
 [00:01:42] Adam:  
-Well, I need. I need that. It's just that it's very specific. Like if someone comes up and wants an autograph, and they've been a little, it's weird. People can be weirdly aggressive in a way that you only get if you're standing next to them. Yeah, There's just a thing that happens that some people can be weirdly aggressive. Even though they're asking you for something,
+Well, I need. I need that. It's just that it's very specific. Like if someone comes up and wants an autograph, and they've been a little, it's weird. People can be weirdly aggressive in a way that you only get if you're standing next to them. Yeah, There's just a thing that happens that some people can be weirdly aggressive even though they're asking you for something,
 
 [00:02:02] Will:  
 They don't mean. I don't.
