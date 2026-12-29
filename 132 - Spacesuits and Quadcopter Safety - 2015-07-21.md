@@ -1109,10 +1109,10 @@ Dismantling them all back down to the number of parts they had gone in. So using
 Right like they were sitting up leaned against the wall. Like they were kind of looked like quadruple amputees,
 
 [00:34:04] Adam:  
-Right? With their with their insides facing mostly out to dry off. So cool. And and he says to me, " I left the suits in in a manner that would allow them to dry. That's what we do.
+Right? With their with their insides facing mostly out to dry off. So cool. And and he says to me, " I left the suits in in a manner that would allow them to dry. That's what we do."
 
 [00:34:14] Norm:  
-That's what we do." When he says we, he means NASA.
+"That's what we do." When he says we, he means NASA.
 
 [00:34:18] Adam:  
 I know it's crazy. How awesome! How much fun! Now I want to go. I'm wondering if they'll allow old people to go to space because I'd love to go. I hope Chris gets to go again, and I hope he gets to bring me. I'd like to go to space.

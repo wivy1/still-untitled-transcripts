@@ -446,7 +446,7 @@ I know. Wouldn't that be awesome? Everyone's like, boy, that looks ludicrous.
 Walk us through your thought process as you’re -
 
 [00:07:23] Adam:  
-So, what I think when I see that trailer is, I think he says, " We're going to go someplace you don't expect, which is great. Of course, we want that, but we're going to keep to the conventions that make you feel comfortable in this space. Whoop, whoop, whoop, whoop, whoop, of of the sounds of things.
+So, what I think when I see that trailer is, I think he says, " We're going to go someplace you don't expect, which is great. Of course, we want that, but we're going to keep to the conventions that make you feel comfortable in this space." Whoop, whoop, whoop, whoop, whoop, of of the sounds of things.
 
 [00:07:38] Will:  
 And they did it for both people who like the original trilogy and the prequels.
