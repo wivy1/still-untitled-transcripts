@@ -430,9 +430,6 @@ All of them terrible.
 [00:12:22] Will:  
 All of them awful. And then the second time. The second time we spent slightly more money on mannequins, also terrible.
 
-[00:12:24] Unknown speaker:  
-All of them terrible.
-
 [00:12:24] Adam:  
 Yep.
 

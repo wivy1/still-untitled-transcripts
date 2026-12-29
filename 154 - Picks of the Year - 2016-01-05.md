@@ -467,7 +467,7 @@ The Three Body Problem.
 It's uh, it's been it's. I don't know if it's my favorite book of the year, but it's definitely the we've talked about the other books. We talked about Seveneves at length.
 
 [00:13:40] Adam:  
-Seveneves at length, and I mentioned Elizabeth Gilbert, the signature of all things. I
+Seveneves at length, and I mentioned Elizabeth Gilbert, The Signature of All Things. I
 
 [00:13:44] Will:  
 Think it's next. Yeah,

@@ -917,7 +917,7 @@ And there's a pause. She bangs again. The door opens up. Jeff Bridges opens the 
 Nice. Is that the wrong room? Wrong room, wrong floor.
 
 [00:23:52] Adam:  
-He’s eating a tortilla chip. And she goes, " Oh, hi. I I guess I have the wrong room." And he goes, " I guess you do." She goes. Bye, and he goes. Have a good one.
+He’s eating a tortilla chip. And she goes, "Oh, hi. I guess I have the wrong room." And he goes, "I guess you do." She goes, "Bye," and he goes, "Have a good one."
 
 [00:24:03] Will:  
 Wow, I thought that was going to be the start of a completely different kind of story.

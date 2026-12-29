@@ -398,7 +398,7 @@ I agree too.
 They were these interludes that happened as kind of a just a almost a sidebar story.
 
 [00:15:38] Adam:  
-Before you continue, I just would like to call out that your segue there was, I think, Norm's greatest. segue.
+Before you continue, I just would like to call out that your segue there was, I think, Norm's greatest segue.
 
 [00:15:43] Will:  
 It was the best segue he's ever done.

@@ -311,7 +311,7 @@ Or somebody who changed the way we understand something about the deep mind or. 
 Yeah,
 
 [00:11:03] Will:  
-And that's intense to come up and be like, " Well, I like dressing up. like aliens."
+And that's intense to come up and be like, " Well, I like dressing up like aliens."
 
 [00:11:06] Adam:  
 I'm glad to have been first. Yeah, no, I'm glad to have been first on this front. My talk will go up soon. I don't know exactly the date yet. We will link to it on Tested. The third,

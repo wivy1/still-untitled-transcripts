@@ -977,7 +977,7 @@ Really? Now, the framing of those two films, with Apollo 13 and the Right Stuff,
 Well, that's exactly the process. It's an incredibly personal film in which that leaps forward in time, sometimes abruptly five years, but each of those leaps is not done by oh, see how far they've gone in the Apollo program. Each of those leaps involves Armstrong's family. And in that, it is a very quiet. If you are going expecting either right stuff or Apollo 13, this isn't either of those. It's a very quiet and personal film.
 
 [00:23:20] Will:  
-It's more reminiscent of From Earth to the Moon, the HBO docu series from like 20 years ago now, probably, where they each episode told the story of like one small part of the program. And I thought it was like it wasn't at all what I was expecting going into the theater. I went in expecting Apollo 13 and the big, you know, the trailers sold a. Here is the story of Apollo 11, and here is the tense moment right before the as Buzz and Neil are approaching the landing.
+It's more reminiscent of From Earth to the Moon, the HBO docu series from like 20 years ago now, probably, where they each episode told the story of like one small part of the program. And I thought it was like it wasn't at all what I was expecting going into the theater. I went in expecting Apollo 13 and the big, you know, the trailers sold a, "Here is the story of Apollo 11, and here is the tense moment right before the - as Buzz and Neil are approaching the landing."
 
 [00:23:47] Norm:  
 Which they have.

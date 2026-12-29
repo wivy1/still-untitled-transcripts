@@ -374,7 +374,7 @@ What gets me excited about what's happening with television now, where even more
 Well, Fargo, and
 
 [00:11:28] Will:  
-Well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style. Of those books,
+Well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style of those books,
 
 [00:11:28] Adam:  
 Oh, that's great.

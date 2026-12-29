@@ -446,7 +446,7 @@ Right? No.
 Oh yeah, I've been on TV for last 13 or 14 years. No big deal.
 
 [00:15:44] Adam:  
-There was a wonderful essay on politeness that came out about a year and a half ago, and the author whose name escapes me is a terrific article. I'll see if I can find it so we can link to it. Talks about two conversational gambits about being polite that I really like. One is see how long you can go before the question of what each of you does for a living comes up. Like really work at Staying away from that question, and the other thing is, when someone tells you what their job is, immediately say, " That sounds really hard."
+There was a wonderful essay on politeness that came out about a year and a half ago, and the author whose name escapes me is a terrific article. I'll see if I can find it so we can link to it. Talks about two conversational gambits about being polite that I really like. One is see how long you can go before the question of what each of you does for a living comes up. Like really work at staying away from that question, and the other thing is, when someone tells you what their job is, immediately say, " That sounds really hard."
 
 [00:16:23] Will:  
 Okay,

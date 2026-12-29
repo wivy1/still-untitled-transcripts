@@ -581,7 +581,7 @@ I've seen Citizen Kane dozens of times. Never the commentary.
 His comment. It was on the 50th anniversary DVD, I think, and it was exceptional. It's really good. I didn't know he did one for Casablanca.
 
 [00:30:23] Adam:  
-So a couple of times ago, when we went to Weta Workshop, Norm, I sat on the plane to New Zealand next to John Gaeta effects director of the Matrix films and a bazillion other things, right? Just a god of academe, of effects directing, right? And We knew we've known each other peripherally. I mean, I worked for him on the Matrix sequels, but like he didn't know me from Adam back then. But we are professionally friendly. But this is the first time we'd had the chance to really sit and talk. And so I got to ask him about my favorite DVD commentary, which is the commentary for the Matrix. I don't know if I've talked about it on the podcast.
+So a couple of times ago, when we went to Weta Workshop, Norm, I sat on the plane to New Zealand next to John Gaeta effects director of the Matrix films and a bazillion other things, right? Just a god of academe, of effects directing, right? And we knew we've known each other peripherally. I mean, I worked for him on the Matrix sequels, but like he didn't know me from Adam back then. But we are professionally friendly. But this is the first time we'd had the chance to really sit and talk. And so I got to ask him about my favorite DVD commentary, which is the commentary for the Matrix. I don't know if I've talked about it on the podcast.
 
 [00:31:05] Unknown speaker:  
 No.

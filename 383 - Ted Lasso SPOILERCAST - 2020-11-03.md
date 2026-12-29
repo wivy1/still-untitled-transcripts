@@ -212,7 +212,7 @@ Yes.
 Played in the he's one of the best. Like he's at one point, everyone had posters of him in their room. He's like that kind of legend.
 
 [00:14:45] Norm:  
-That's right, and he's clearly at the end of his career, and he's distanced himself from everything. He's above it all. But I love there's an episode where you know he's with his niece and he's reading a book and he's reading a Wrinkle in Time, and the hard ass the smooth transition from hard ass to loving uncle is so funny.
+That's right, and he's clearly at the end of his career, and he's distanced himself from everything. He's above it all. But I love there's an episode where you know he's with his niece and he's reading a book and he's reading A Wrinkle in Time, and the hard ass the smooth transition from hard ass to loving uncle is so funny.
 
 [00:15:11] Adam:  
 Well, it's not quite loving uncle because he's reading her Madeleine L’Engle, and he finishes this part of the book that's about leadership, but he realizes it's about him and sitting with seven year old niece. He goes, " Fuck!"
