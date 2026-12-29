@@ -874,10 +874,10 @@ And it's bad, but it's still better than almost anything else.
 [00:17:19] Adam:  
 So speaking of West Wing, I'm there are some they're finally getting better at the ads on YouTube, or at least that I'm now actually watching some of them. You know, the ones you can click through the ad in five seconds.
 
-[00:17:19] Norm:  
+[00:17:31] Norm:  
 Sure,
 
-[00:17:19] Adam:  
+[00:17:32] Adam:  
 There are some that I'm going past, and one of them is the masterclass series.
 
 [00:17:35] Will:  

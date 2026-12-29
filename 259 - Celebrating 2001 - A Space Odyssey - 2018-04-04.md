@@ -877,8 +877,8 @@ There's also the fact that all the beautiful flat screen computer screens in 200
 [00:21:57] Norm:  
 Yeah,
 
-[00:21:57] Adam:  
-Just they didn't realize that you could have windows within windows. All the displays were primary displays with no secondary sub displays. Let's see what else. I love the iPads on the table, but so
+[00:22:05] Adam:  
+Which is - they didn't realize that you could have windows within windows. All the displays were primary displays with no secondary sub displays. Let's see what else. I love the iPads on the table, but so
 
 [00:22:16] Norm:  
 FaceTime and video calls.

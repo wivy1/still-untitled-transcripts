@@ -568,11 +568,11 @@ The stuff you have to chase down and the people you've got to communicate and th
 [00:17:12] Ryan Kiser:  
 Every single day. I mean just when he thinks people like, well, again, what's a day like for you? And I'm like, who knows? Who knows? I'm like, depends on if Adams in or not, because that's going to change. You don't know who's going to be able to walk in. You don't know what you're building. You know what I mean? Like, it's we have no clue what's going to happen. And you know, the way we work is we have most of everything we do is a front-attested. So a lot of things are like, hey, tomorrow, can we find out two hours? We kill two hours to go like do something, and we figure that out, and that it's really exciting. And but yes, people ask all the time. They're like, what do you? I don't know. I don't know. Sometime in the morning we get there. Sometime in the afternoon there's a lot that happens. It's
 
-[00:17:12] Adam:  
+[00:17:52] Adam:  
 Yeah quite interesting.
 
 [00:17:53] Norm:  
-Now I also wanted to talk about something was on the internet recently, we talk about movies a lot on the podcast. Ah, yes. Sometimes are critical of movies. We love movies. There's, for example, can't wait for Shape of Water. Have you seen the reviews for that?
+Now I also wanted to talk about something that was on the internet recently, we talk about movies a lot on the podcast. Ah, yes. Sometimes are critical of movies. We love movies. There's, for example, can't wait for Shape of Water. Have you seen the reviews for that?
 
 [00:18:07] Adam:  
 Totally. I'm actually not watching any trailers or any reviews of it right now.
