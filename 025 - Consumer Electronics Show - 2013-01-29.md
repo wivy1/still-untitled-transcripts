@@ -335,7 +335,7 @@ And here's the secret.
 Because it makes everything look like a Lakers game.
 
 [00:06:29] Norm:  
-Don't buy a new TV if you bought a TV two years ago. What you can do? Pay a specialist a couple hundred dollars or maybe just $100 to tune your TV to the right settings and just have your movie presets and your live TV presets, and you will enjoy that experience, looks, that much -
+Don't buy a new TV if you bought a TV two years ago. You know what you can do? Pay a specialist a couple hundred dollars or maybe just $100 to tune your TV to the right settings and just have your movie presets and your live TV presets, and you will enjoy that experience, looks, that much -
 
 [00:06:47] Will:  
 I have, infinitely better.

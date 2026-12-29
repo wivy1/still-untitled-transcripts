@@ -185,7 +185,7 @@ Yeah.
 And it's like that's what's going to happen. You're going to lose things while you go. You're going to break things. You're going to strip things.
 
 [00:06:29] Will:  
-Well, it definitely adds stress if you know you have you know maybe maybe 30% more material than you need, and you have one day to do whatever cutting or whatever work. You rent a tool, you borrow something from someone, you have a limited amount of time to do stuff, and then you reach the end of that, and you're like, "Oh shit, I cut this one a quarter inch short. I'm going to have to do it over." Yeah, and then you have to play some sort of mental jigsaw puzzle to figure out where you can get the extra piece from without messing up your whole project. Or having to spend more time and more money, and -
+Well, it definitely adds stress if you know you have you know maybe 30% more material than you need, and you have one day to do whatever cutting or whatever work. You rent a tool, you borrow something from someone, you have a limited amount of time to do stuff, and then you reach the end of that, and you're like, "Oh shit, I cut this one a quarter inch short. I'm going to have to do it over." Yeah, and then you have to play some sort of mental jigsaw puzzle to figure out where you can get the extra piece from without messing up your whole project. Or having to spend more time and more money, and -
 
 [00:06:56] Adam:  
 Yeah, or you've made a wrong cut. You have to figure out how to scab two pieces together to be the one piece you need, which I've done countless.
@@ -509,7 +509,7 @@ Then all of a sudden, you, in order to explain it to them, you have to under- yo
 Right.
 
 [00:23:08] Will:  
-And that you can't under underestimate the value of that.
+And that you can't underestimate the value of that.
 
 [00:23:12] Adam:  
 Also, the other thing that I would say is it's never about intelligence. There are lots of things that are difficult to learn, depending upon your ability to understand something like complex mathematics or quantum physics or you know -
