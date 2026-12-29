@@ -188,7 +188,7 @@ Exactly. That sometimes are built, or to have physicalised digital things, but i
 And you can totally understand why, because the vernacular of effects and film today is in that world, and it's not. I've never really seen it as a competition. It's the right solution for the particular challenge, and I like the fact that we can complement Weta Digital and other companies as they do us,
 
 [00:09:00] Adam:  
-And to be able to talk to each other because you're doing stuff that has to match. I love the fact that in I am Mother the robot actor, our friend and your wonderful colleague Luke Hawker, also built the costume, worked on the team that built the costume, so he had to get bolted into this. We shot a Tested video about this, watching him get bolted into this robot costume, which is not trivial for anyone, but made much easier by the fact that he helped design.
+And to be able to talk to each other because you're doing stuff that has to match. I love the fact that in I Am Mother, the robot actor, our friend and your wonderful colleague Luke Hawker, also built the costume, worked on the team that built the costume, so he had to get bolted into this. We shot a Tested video about this, watching him get bolted into this robot costume, which is not trivial for anyone, but made much easier by the fact that he helped design.
 
 [00:09:27] Richard Taylor:  
 Oh yeah, sure, and he's got no grounds for complaint. He's going to have to suffer if he designed and built it along with the team.
@@ -350,7 +350,7 @@ Do you know that very thing? Yeah, that's partially what got me the job here bec
 Well, and this is the thing: is that a lot of people who are doing what they might think of as crafting at home - a word I hate - where they're look, a lot of beginning makers begin with recapitulation. They make something that they've seen and they want it, and they think that cheapens what they've done because they made an imitation. In fact, that's the very thing that makes them valuable.
 
 [00:28:16] Johnny Fraser-Allen:  
-I learned how to sculpt from remaking Hoggle, and I chose Hoggle because I knew I'd never be satisfied until I got my favorite character right. But if I was sculpt, and if I was sculpting a goblin, there was no point. Like my version of a goblin, at any point that could have been it - that's my version of a goblin. But I would - I'd push myself further than I would have because I was trying to capture something that meant a lot to me, and I became a better sculptor for it. And it also just awoken this demon for sculpting in me because I enjoyed the process so much.
+I learned how to sculpt from remaking Hoggle, and I chose Hoggle because I knew I'd never be satisfied until I got my favorite character right. But if I was sculpting a goblin, there was no point. Like my version of a goblin, at any point that could have been it - that's my version of a goblin. But I would - I'd push myself further than I would have because I was trying to capture something that meant a lot to me, and I became a better sculptor for it. And it also just awoken this demon for sculpting in me because I enjoyed the process so much.
 
 [00:28:43] Adam:  
 Yeah, I want to say is in terms of encouraging people to work, it was really lovely on Saturday when you picked me up. We came by here and we did a sweep through the shop to just say hi to whoever was here, and there was about 10 or 12 people in various parts of the shop, and many of them were working on their own projects. Many of them were working on their own cosplays,
