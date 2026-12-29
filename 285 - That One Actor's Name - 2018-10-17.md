@@ -1247,7 +1247,7 @@ Well. And they capture that perfectly.
 Yes, like that's the thing. The film constantly shows you just how tenuous the barriers between them and total destruction.
 
 [00:30:12] Will:  
-Even, even, like the especially on the Gemini stuff and X-15 stuff, it's a little bit softened on the shift to Apollo because it feels like third generation. We kind of finally started figuring out how to build that stuff a little bit more reliably or a little bit more polished. But yeah, it was it especially like and it was really sold by the cinematography in the film where when he's in a high G situation in the X-15, the close up the shot that you're seeing is from the astronaut's perspective always. So you see his face. You feel it's a really tight lens. You feel how small that space is and how cramped he is in the
+Even, even, like the especially on the Gemini stuff and X-15 stuff, it's a little bit softened on the shift to Apollo because it feels like third generation. We kind of finally started figuring out how to build that stuff a little bit more reliably or a little bit more polished. But yeah, it was really sold by the cinematography in the film where when he's in a high G situation in the X-15, the close-up, the shot that you're seeing is from the astronaut's perspective always. So you see his face. You feel it's a really tight lens. You feel how small that space is and how cramped he is in the
 
 [00:30:48] Norm:  
 Rickety. It sounds rickety. Yeah, looks rickety.

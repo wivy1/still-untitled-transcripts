@@ -950,7 +950,7 @@ That would have been a fun thing to live stream into. Oh man! Just walking in.
 And then you recently did that again with a cardboard helmet, right?
 
 [00:30:10] Adam:  
-Yes, this last year at TED, I did a workshop in helmet building with your beautiful design. It was lovely. So that was really cool because when you're working with foam, you're playing with the same thing that I got my start in, which is planar forms like paper, easy things, and realizing that that foam is the same as carpentry, is the same as sewing, as welding, and the cardboard thing was how to build a compound curve, like something that goes over your head, using a non-compound bendable material like corrugated cardboard, and repeatedly that day, I kept on watching people make that first like the bend that brought it together, and heard, oh, yeah, it's really really cool.
+Yes, this last year at TED, I did a workshop in helmet building with your beautiful design. It was lovely. So that was really cool because when you're working with foam, you're playing with the same thing that I got my start in, which is planar forms like paper, easy things, and realizing that that foam is the same as carpentry, is the same as sewing, as welding. And the cardboard thing was how to build a compound curve, like something that goes over your head, using a non-compound bendable material like corrugated cardboard. And repeatedly that day, I kept on watching people make that first like the bend that brought it together, and heard, oh, yeah, it's really really cool.
 
 [00:30:57] Bill:  
 That was really fun, but I did that all in Pepakura.
