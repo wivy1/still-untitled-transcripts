@@ -1001,7 +1001,7 @@ At any rate,
 Yeah,
 
 [00:29:09] Adam:  
-The boys crackles along. Ooh. I really, there's not a dull moment, and the way in which the boys kind of reveals layers of its reality to you, is also wonderful. For instance, there's one of the supers they call them soops. One of the supers, you wonder for the first few episodes if he is bad, and then when you start to learn what his true character is like, that still takes several episodes to sink into you the depth of his character.
+The boys crackles along. Ooh. I really, there's not a dull moment, and the way in which the boys kind of reveals layers of its reality to you, is also wonderful. For instance, there's one of the supers, they call them Supes. One of the supers, you wonder for the first few episodes if he is bad, and then when you start to learn what his true character is like, that still takes several episodes to sink into you the depth of his character.
 
 [00:29:42] Will:  
 That's really when you see character development that comes across at that kind of pace. It's really fun.

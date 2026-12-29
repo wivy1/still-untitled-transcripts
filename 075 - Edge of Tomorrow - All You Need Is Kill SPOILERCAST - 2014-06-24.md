@@ -1294,7 +1294,7 @@ How did I miss that?
 [00:29:23] Norm:  
 Rian Johnson rewarded for directing Looper by directing Star Wars eight and nine.
 
-[00:29:23] Will:  
+[00:29:27] Will:  
 That’s fantastic. Isn’t that great?
 
 [00:29:29] Adam:  

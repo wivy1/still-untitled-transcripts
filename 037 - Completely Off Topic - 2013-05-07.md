@@ -401,7 +401,7 @@ And that's where the fun begins.
 Ooh.
 
 [00:07:50] Adam:  
-Because when you're listening to it I don't want to make anyone look bad here because it's just clear that they didn't really get along very well. Not Gaeta and Moss, but the editor and Gaeta, like. The editor was really - I think it was the editor. I don't want to say it was the editor. I can't remember the crew position, but the guy who was one of the key crew people - he was trying to move things forward. So at one point, there's a - when the shot when Neo takes the pill and you go into his mouth and everything, and the editor says to Gaeta, "John, I think you might want to talk about the visual style here that you guys chose to do this." And Gaeta literally goes, "What?" He literally - you hear him totally do that -
+Because when you're listening to it I don't want to make anyone look bad here because it's just clear that they didn't really get along very well. Not Gaeta and Moss, but the editor and Gaeta. Like, the editor was really - I think it was the editor. I don't want to say it was the editor. I can't remember the crew position, but the guy who was one of the key crew people - he was trying to move things forward. So at one point, there's a - when the shot when Neo takes the pill and you go into his mouth and everything, and the editor says to Gaeta, "John, I think you might want to talk about the visual style here that you guys chose to do this." And Gaeta literally goes, "What?" He literally - you hear him totally do that -
 
 [00:08:39] Norm:  
 And that made the cut.

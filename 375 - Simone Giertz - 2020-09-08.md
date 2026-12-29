@@ -380,7 +380,7 @@ Ideally, I would have, but there's just it's just there's just too many things g
 I you said that the video you're about to release is a musical instrument. Is there a point at which we're going to see different compositions from this musical instrument?
 
 [00:29:30] Simone:  
-Now it's packed up in boxes, so but yeah, maybe later I will happily send it to somebody with more musical talent than me, and they can play on it. It doesn't sound great, and it looks really eerie, but I think it's fun. Yeah, I like it. Yeah,
+I know it's packed up in boxes, so but yeah, maybe later I will happily send it to somebody with more musical talent than me, and they can play on it. It doesn't sound great, and it looks really eerie, but I think it's fun. Yeah, I like it. Yeah,
 
 [00:29:48] Adam:  
 You've been giving me little hints of the build as it's been going. I can't wait to see the finished thing. The finished thing.

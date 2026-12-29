@@ -644,15 +644,15 @@ You should ask him if they're thinking about building a wall. You know, it might
 I did make some joke about taking a shot of maple syrup.
 
 [00:14:40] Will:  
-That's good. Canadians like that kind of that, and the A's and the boots.
+That's good. Canadians like that kind of that, and the ‘ehs’ and the ‘aboots’.
 
 [00:14:43] Adam:  
 I sent him an EDC one bag.
 
-[00:14:43] Norm:  
+[00:14:45] Norm:  
 Yes,
 
-[00:14:43] Adam:  
+[00:14:46] Adam:  
 And hilariously, it got tied up in customs.
 
 [00:14:48] Norm:  

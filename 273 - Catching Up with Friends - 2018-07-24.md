@@ -248,7 +248,7 @@ I love the kids in a superhero costume,
 Yeah, and the supportive parents. That's the best one. The supportive parents who build a costume that matches their kids, and they're just like, yeah.
 
 [00:06:58] Adam:  
-I saw a Wonder Woman and a little girl Wonder Woman and a little boy Aquaman and they weren't doing anything except like arguing in the street. But it was so just like a family might do, but it was super cute. Right? Like, no, you have to go this way. I don't. I know. It's like all little Wonder Woman.
+I saw a Wonder Woman and a little girl Wonder Woman and a little boy Aquaman and they weren't doing anything except like arguing in the street. But it was so just like a family might do, but it was super cute. Right? Like, no, you have to go this way. I don't know. It's like all little Wonder Woman.
 
 [00:07:15] Simone:  
 Aquaman, you have great responsibilities.

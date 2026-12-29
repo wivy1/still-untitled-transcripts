@@ -887,7 +887,7 @@ Yeah,
 They ran out of storage.
 
 [00:25:48] Will:  
-Well, and then the hard drives start failing, and you know the nothing that we build. This is occasionally we get talked to folks who work at Long Now on the 10,000 year clock, and like when people build something to last for a long time, now it lasts for 20 years or 100 years. Thinking about stuff on the scale of you know five millennia is terrifying. Frankly, it's beyond our ability to comprehend. So I really like I found the book wonderful. I hope that there's a TV series or something that continues..
+Well, and then the hard drives start failing, and you know, nothing that we build. This is occasionally we get talked to folks who work at Long Now on the 10,000 year clock, and like when people build something to last for a long time, now it lasts for 20 years or 100 years. Thinking about stuff on the scale of you know five millennia is terrifying. Frankly, it's beyond our ability to comprehend. So I really like I found the book wonderful. I hope that there's a TV series or something that continues..
 
 [00:26:19] Norm:  
 I think it would be like a movie, you know, a three movie. But even as a movie, the tone and what the first two books you know is this combination of Interstellar and Gravity and The Martian. It's so tonally different than the third book. It's the third part of the book that to make that into some type of popular media would be very difficult.

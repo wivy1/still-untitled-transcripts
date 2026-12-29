@@ -1070,7 +1070,7 @@ Right, right, right.
 I'll have to get some of that. I want to try that out.
 
 [00:37:43] Kevin:  
-Yeah. Another one is cordless Dremel. We all know Dremels. Now that they're cordless, is like, why do why would you buy one that wasn't?
+Yeah. Another one is cordless Dremel. We all know Dremels. Now that they're cordless, it's like, why would you buy one that wasn't?
 
 [00:37:52] Adam:  
 I have an issue with this one.
@@ -1079,7 +1079,7 @@ I have an issue with this one.
 Okay.
 
 [00:37:56] Adam:  
-I just had my second cordless Dremel in two years. Crap out on me.
+I just had my second cordless Dremel in two years crap out on me.
 
 [00:38:00] Kevin:  
 Okay. Well, there.
@@ -1087,10 +1087,10 @@ Okay. Well, there.
 [00:38:01] Adam:  
 And I so I always have a corded one,
 
-[00:38:01] Kevin:  
+[00:38:05] Kevin:  
 Right?
 
-[00:38:01] Adam:  
+[00:38:06] Adam:  
 And I've been a Dremel user for 30 years. I mean, it's just a totally indispensable model making tool with all the different bits and saws and sanders and flap sanders. It's just gotten better and better and better. And now they have real cordless Dremels with genuine good batteries. The old ones, the first iteration, was not that good. But I'm a moderate user. I mean, when I use it, I use it. But I'm a moderate user, and I've had two failures in the last.
 
 [00:38:32] Kevin:  
@@ -1840,16 +1840,16 @@ Great.
 [00:58:25] Kevin:  
 Yeah, those are cool tools. So,
 
-[00:58:25] Kevin:  
+[00:58:30] Kevin:  
 Do you want to keep going?
 
 [00:58:31] Will:  
 I think we're good. I think we have fantastic. Oh my god! I think this is a wonderful list, and I mean, as always, we'd love to hear suggestions from you guys for stuff that we've forgotten.
 
-[00:58:31] Adam:  
+[00:58:39] Adam:  
 Oh yeah, totally.
 
-[00:58:31] Will:  
+[00:58:40] Will:  
 Obviously we left out stuff like hammers are hammers at a certain level.
 
 [00:58:44] Adam:  

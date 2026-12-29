@@ -845,7 +845,7 @@ We assume it's either a Tatooine or Jakku. I think it would maybe be a little bi
 Look, it's an infinite universe.
 
 [00:16:00] Norm:  
-I know, I know, but the way Star Wars sets up, like Star Wars is interesting, right? Because the planets are like they're. If you are a desert planet, the whole planet is a desert. If you are an ice planet, yeah, they're all the whole planet, right? Right. So we've seen we've had two desert planets. I think it would be a stretch for them to introduce a yet another third, more complicate the situation.
+I know, I know, but the way Star Wars sets up, like Star Wars is interesting, right? Because the planets are like they're. If you are a desert planet, the whole planet is a desert. If you are an ice planet, yeah, they're all the whole planet, right? Right. So we've seen we've had two desert planets. I think it would be a stretch for them to introduce a yet another third, more complicated—complicate the situation.
 
 [00:16:21] Will:  
 Jakku was originally a paradise that was destroyed by a battle between the Republic and the Empire.

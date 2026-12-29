@@ -233,7 +233,7 @@ Actually, last night in Austin. Oh my gosh! I'll have to. My sister My assistant
 Oh man!
 
 [00:10:15] Adam:  
-Picture five of us on the bus. We are on this bus: five men and one woman. And Chelsea, the my assistant on the tour, female, was off in the theater taking care of some stuff. So it was five of us guys. The brisket arrived, and we stood around the table with forks and just ate meat almost without talking for about 25 minutes. It was pretty frigging bestial.
+Picture five of us on the bus. We are on this bus: five men and one woman. And Chelsea, my assistant on the tour, female, was off in the theater taking care of some stuff. So it was five of us guys. The brisket arrived, and we stood around the table with forks and just ate meat almost without talking for about 25 minutes. It was pretty frigging bestial.
 
 [00:10:45] Will:  
 Was it Salt Lick or something like that? Do you know? We'll have to find out and put in the notes.
