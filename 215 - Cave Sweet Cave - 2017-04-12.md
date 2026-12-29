@@ -965,24 +965,24 @@ As
 I'm going to -
 
 [00:27:16] Will:  
-Aren't they all?
+Look, aren't they all?
 
 [00:27:18] Adam:  
 And I am going to take them to task for this because Ghost in the Shell was not only it was disappointing, it was beautiful.
 
-[00:27:18] Norm:  
+[00:27:27] Norm:  
 Yep,
 
-[00:27:18] Adam:  
+[00:27:28] Adam:  
 Absolutely lovely. But I don't even know where to begin with my problems with it. Let's talk about whitewashing for one second.
 
 [00:27:34] Norm:  
 Well, do you want to talk about the story? I mean, there's there's a whole meta story around it because obviously there was the controversy, the fan disappointment with the casting.
 
-[00:27:34] Adam:  
+[00:27:44] Adam:  
 Yep.
 
-[00:27:34] Norm:  
+[00:27:44] Norm:  
 But all of this was before people had seen the movie, and the story can make all the difference.
 
 [00:27:49] Adam:  

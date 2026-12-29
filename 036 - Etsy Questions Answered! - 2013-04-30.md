@@ -500,7 +500,7 @@ Because of the way we shoot the show, it's very seat of the pants, and it works 
 So this is a little maybe we'll ask him later if he's around. But Calliope Designs wants to know what Jamie thinks of Etsy. If you know,
 
 [00:17:03] Adam:  
-I what Jamie thinks of anything is a mystery to him. He'll probably go, ah, sure.
+What Jamie thinks of anything is a mystery to him. He'll probably go, ah, sure.
 
 [00:17:12] Will:  
 Etsy.

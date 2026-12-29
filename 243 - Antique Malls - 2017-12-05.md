@@ -386,7 +386,7 @@ Actually, the General Tso’s was the best thing they had.
 Wow.
 
 [00:24:31] Adam:  
-It was like a when you have like a sweet barbecue pizza, but the meat's cut up really small. That was that's sort of similar to what it was a little bit like.
+It was like when you have like a sweet barbecue pizza, but the meat's cut up really small. That was that's sort of similar to what it was a little bit like.
 
 [00:24:43] Will:  
 Okay, that makes sense.

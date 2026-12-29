@@ -1073,7 +1073,7 @@ I get that part.
 Yeah.
 
 [00:24:24] Will:  
-I. This is why it's a paradox. You absolutely flummoxed me today, sir. We're gonna go get the big drill out in a minute, and we're gonna get some tennis balls and beach balls. We’re drilling right through a ball.
+I. This is why it's a paradox. You've absolutely flummoxed me today, sir. We're gonna go get the big drill out in a minute, and we're gonna get some tennis balls and beach balls. We’re drilling right through a ball.
 
 [00:24:33] Norm:  
 Yes.
