@@ -143,7 +143,7 @@ Let's do it.
 The three-body problem. You mentioned it last week on the podcast. I went and bought it at the bookstore in the airport on my way to Los Angeles last week. I plowed through it. It is phenomenal.
 
 [00:02:37] Will:  
-I couldn’t. It's what I wanted ready Player One to be.
+I couldn’t. It's what I wanted Ready Player One to be.
 
 [00:02:40] Adam:  
 This is a deep science fiction. It's Chinese. It's translated. There is a lot to get to know about Chinese culture that is footnoted in the book.
@@ -182,7 +182,7 @@ That's right. 23rd or twenty, yeah, 23rd. Yeah,
 Liu Cixin, I think is right. I don't know people. Nobody corrected my pronunciation last time, so I assume that was
 
 [00:03:48] Norm:  
-Three body problem
+Three Body Problem
 
 [00:03:49] Will:  
 And it is it's the first in a series. I haven't read the second one. It may go to hell, and the third one comes out this August.

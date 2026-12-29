@@ -1115,7 +1115,7 @@ See, hateful eight. I’m gonna see it again. Let's bookmark this and talk about
 Sounds good.
 
 [00:27:09] Norm:  
-Next week we are going to talk about the three body problem.
+Next week we are going to talk about The Three Body Problem.
 
 [00:27:09] Adam:  
 Yes.

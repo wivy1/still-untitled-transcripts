@@ -110,7 +110,7 @@ It just jumped. Maybe that's the one that changed it.
 He's a drifter. He's walking. He runs into the bad sheriff within five minutes, and things are rolling within ten.
 
 [00:02:07] Will:  
-Is first blood the first Rambo?
+Is First Blood the first Rambo?
 
 [00:02:09] Unknown speaker:  
 Mm-hmm.

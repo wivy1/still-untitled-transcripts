@@ -143,7 +143,7 @@ That's something we mentioned last week. Another thing we mentioned last week wh
 Yes.
 
 [00:06:54] Norm:  
-And in reading about the gravitational waves, it was very strange. You both read New York or New York Times articles about that while also reading what we're talking about this week, the three body problem.
+And in reading about the gravitational waves, it was very strange. You both read New York or New York Times articles about that while also reading what we're talking about this week, The Three Body Problem.
 
 [00:07:04] Adam:  
 I, so, you finally read it.
@@ -341,7 +341,7 @@ Beyond a certain point
 Different answer,
 
 [00:14:17] Norm:  
-Which goes back to the gravitational waves. This is like those are the fundamental. You know, when we talk about large Hadron Collider
+Which goes back to the gravitational waves. This is like those are the fundamental. You know, when we talk about Large Hadron Collider
 
 [00:14:17] Unknown speaker:  
 Nice, well done, yeah.

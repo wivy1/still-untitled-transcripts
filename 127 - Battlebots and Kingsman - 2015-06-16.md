@@ -1097,7 +1097,7 @@ You also mentioned Man from Uncle.
 I’ve never seen that coming out.
 
 [00:32:31] Norm:  
-The guy Ritchie, who is
+The Guy Ritchie, who is
 
 [00:32:31] Adam:  
 What?

@@ -197,7 +197,7 @@ We can talk about what we're doing, what we did at New Zealand. We visited Weta.
 We visited Weta.
 
 [00:04:27] Norm:  
-Weta workshop.
+Weta Workshop.
 
 [00:04:28] Adam:  
 Yeah, no, and like to say we visited Weta, we had two days there, and I think we could have spent a week and a half,
@@ -209,7 +209,7 @@ Oh, easily,
 Without ever crossing over the same material. Weta is this like Rabbit Warren of shops, filled with some of the most vibrant, awesome, funny, dedicated craftspeople in the world.
 
 [00:04:51] Norm:  
-Right, and we have to clarify: this is Weta workshop, because that's where we were embedded.
+Right, and we have to clarify: this is Weta Workshop, because that's where we were embedded.
 
 [00:04:56] Adam:  
 Right.

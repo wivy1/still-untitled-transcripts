@@ -17,7 +17,7 @@ Hey, let's start. Oh, wait! No, it's not that one.
 You blew it out.
 
 [00:00:09] Will:  
-Welcome to Still Untitled, the Adam Savage project. I am Will.
+Welcome to Still Untitled, the Adam Savage Project. I am Will.
 
 [00:00:15] Adam:  
 I am Adam,
@@ -494,7 +494,7 @@ She's so lovely.
 Oh yeah, and okay.
 
 [00:14:20] Adam:  
-I mean, they didn't do a full true detective on her, which is the worst haircut that's ever been perpetrated on an actress in history. But sorry, go ahead.
+I mean, they didn't do a full True Detective on her, which is the worst haircut that's ever been perpetrated on an actress in history. But sorry, go ahead.
 
 [00:14:27] Norm:  
 Amazing era-appropriate pants is what my fiancée says.
@@ -728,7 +728,7 @@ I think so.
 And you look at Michael Keaton, who was originally a comic. Right. Remember when he was cast to play Batman? It was like, oh man, there's no way this Joker can play Batman. Yeah, it's long history of that. Yeah,
 
 [00:20:11] Adam:  
-And I think that there's also it's very interesting to me that McKay uses some of his knowledge of comic timing to get great moments out of the big short, but he also uses those same skills to pull great drama out of this super complicated story.
+And I think that there's also it's very interesting to me that McKay uses some of his knowledge of comic timing to get great moments out of The Big Short, but he also uses those same skills to pull great drama out of this super complicated story.
 
 [00:20:29] Will:  
 This should be the darkest of comedies, right?

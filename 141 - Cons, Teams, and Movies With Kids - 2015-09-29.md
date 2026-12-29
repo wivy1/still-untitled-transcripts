@@ -212,7 +212,7 @@ Oh, I understand. Oh,
 Yes, yeah.
 
 [00:04:11] Adam:  
-Dragon con. I will say there is a. I mean, it's costume. It's hardcore cosplay.
+Dragon Con. I will say there is a. I mean, it's costume. It's hardcore cosplay.
 
 [00:04:18] Norm:  
 That's right.

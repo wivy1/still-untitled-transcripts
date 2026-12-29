@@ -1364,7 +1364,7 @@ Hard to say that they would do it any differently,
 Right? Because they hadn't introduced him before. If there was a whole Spider-Man before, yeah, and they brought him back.
 
 [00:32:47] Will:  
-If only we knew how he got his powers and what his relationship with his aunt May was like.
+If only we knew how he got his powers and what his relationship with his Aunt May was like.
 
 [00:32:52] Norm:  
 Well, they just didn't give a chance for him to build relationships with any of the characters. Right.

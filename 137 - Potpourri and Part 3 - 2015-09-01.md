@@ -29,7 +29,7 @@ I think. I think. I like. I like. I mean, Still Untitled came out of
 For better or worse.
 
 [00:01:04] Will:  
-My love, our shared love. Actually, one of the first things we realized as a group was that we all love almost famous.
+My love, our shared love. Actually, one of the first things we realized as a group was that we all love Almost Famous.
 
 [00:01:10] Adam:  
 Yes,
