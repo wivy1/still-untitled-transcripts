@@ -659,7 +659,7 @@ It's a dark time for the fandom. I
 know we all grew up with Star Wars and loved it as children, and I feel like we all went through the prequels together, and we went through the trauma that was the first you know episodes one, two, and three. And
 
 [00:12:45] Norm:  
-this is after the dark times,
+This is after the dark times,
 
 [00:12:46] Jeremy:  
 Realizing that yeah. Oh, you mean the remakes, the special editions.
@@ -1313,7 +1313,7 @@ She's in the trailer. Yeah, but I mean that's going to be the hug to send off.
 Yeah, yeah,
 
 [00:24:00] Norm:  
-and for that effect, whatever they did to, it looks like they took unused footage and they put on a new environment background and they added you know a different ring or something like some and then and they probably for the reverse shot shot that new for Rey hugging her, but it looks good from what we saw. Yeah, and very emotional part of the trailer.
+And for that effect, whatever they did to, it looks like they took unused footage and they put on a new environment background and they added you know a different ring or something like some and then and they probably for the reverse shot shot that new for Rey hugging her, but it looks good from what we saw. Yeah, and very emotional part of the trailer.
 
 [00:24:17] Will:  
 I just I don't I feel like, I mean knowing what we know after Attack of the Clones or or after Revenge of the Sith about Anakin and Vader, I that made me think that the redemption at the end of Return of the Jedi was bogus, right? Because after after Anakin goes in and kills a bunch of kid Jedi's, it's pretty hard to have a redemptive arc for him at that point,

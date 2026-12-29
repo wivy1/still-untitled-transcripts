@@ -1058,7 +1058,7 @@ Well, that used to happen more often too for kind of big, yes,
 It's true. Like a movie like Jaws would stick around in theaters for 6 to 10 months. Yeah. But. I will tell
 
 [00:28:48] Adam:  
-the book,
+The book,
 
 [00:28:49] Norm:  
 The paperback book.

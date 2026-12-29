@@ -680,7 +680,7 @@ That I kind of feel like I need to go back and watch it at least once more, mayb
 No, me too.
 
 [00:20:10] Will:  
-to kind of be able to pay attention to costumes and stuff. Because I like a lot of the costume design. Obviously, builds on the work from the previous 17 movies in the franchise. There were no obvious CG. Like if you think about Ultron, that opening sequence was really spectacularly bad CG. The one where they're attacking the castle and taking out the last Hydra.
+To kind of be able to pay attention to costumes and stuff. Because I like a lot of the costume design. Obviously, builds on the work from the previous 17 movies in the franchise. There were no obvious CG. Like if you think about Ultron, that opening sequence was really spectacularly bad CG. The one where they're attacking the castle and taking out the last Hydra.
 
 [00:20:34] Adam:  
 Several shots in that they're like

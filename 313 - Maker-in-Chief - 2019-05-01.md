@@ -890,7 +890,7 @@ Everything from like a tool lending library where everybody chucks in some tools
 It's all look the. Whatever the future holds, it's going. We'll be better off if we have raised a great generation of digital natives who know how to manipulate the incredible inventions and tools that we've built,
 
 [00:37:47] Steph:  
-and want to do that for good,
+And want to do that for good,
 
 [00:37:48] Adam:  
 and want to do that for good. Indeed, no giving guns to robots.

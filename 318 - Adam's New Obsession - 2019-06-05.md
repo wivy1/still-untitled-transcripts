@@ -77,7 +77,7 @@ I was in New York. I did Marvel's Mightiest podcast
 Ooh.
 
 [00:01:27] Adam:  
-at the Marvel building. It's a podcast they have. It was really fun. We'll put a link under the, in the comments here
+At the Marvel building. It's a podcast they have. It was really fun. We'll put a link under the, in the comments here
 
 [00:01:33] Will:  
 Oh, yeah. Did they kill somebody at the end of the show?

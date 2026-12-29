@@ -455,7 +455,7 @@ It's a famous part of the writing process. Is there's a scene in which Frances M
 Right.
 
 [00:16:09] Adam:  
-right when we blink this dot, and you, and then you can watch the scene they shot.'
+Right when we blink this dot, and you, and then you can watch the scene they shot.'
 
 [00:16:57] Michael Green:  
 Right, that's fantastic. That makes me so happy. Yeah, there's always things where you're like, I will stand over this piece with a samurai sword, and anyone who dares try, and then you're in the editing room going like, Get that shit out of here. What are you doing? Because you're a different person in the editing room. Is when you're writing. It's funny. I realize we're talking about Blade Runner, and I might be one of the least qualified people to talk about 2049 because when you're done with something, like there comes a point of psychological disenfranchisement with it, where like right now, I have so many active stories in my head of things I'm working on right now that are just those are the problems my brain's trying to solve.
@@ -938,7 +938,7 @@ Yeah, I just couldn't. I mean, I think I turned on TV and like a Smallville epis
 That's a really great axiom
 
 [00:37:38] Michael Green:  
-too. So like I always chide my staff writers for if I see them on Twitter because I'm like, oh, you're on Twitter? Are you? Where's the scene I'm expecting? Or where's that book that you said you wanted to read, or the movie? You keep telling me you want to write a pilot. You could. It's a you know is but if you told me that being on Twitter, like okay, I for me, my excuse is, I get out my political anxiety, and it frees me for the rest of the day to not think about it.
+Too. So like I always chide my staff writers for if I see them on Twitter because I'm like, oh, you're on Twitter? Are you? Where's the scene I'm expecting? Or where's that book that you said you wanted to read, or the movie? You keep telling me you want to write a pilot. You could. It's a you know is but if you told me that being on Twitter, like okay, I for me, my excuse is, I get out my political anxiety, and it frees me for the rest of the day to not think about it.
 
 [00:38:05] Adam:  
 Yeah,

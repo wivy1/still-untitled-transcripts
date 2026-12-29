@@ -80,7 +80,7 @@ It is. It's true.
 But I'm also here
 
 [00:01:32] Adam:  
-from the frying pan into the fire.
+From the frying pan into the fire.
 
 [00:01:35] Melissa:  
 Jump right in, but I'm also here to do a few more shoots because I'm also revealing a few more armor components I haven't revealed at all yet. So I actually have. You probably don't even know either. No, I have multiple gauntlet styles. You only saw the preview.
@@ -404,7 +404,7 @@ Especially when I was working on MythBusters and I had this space, I got here fo
 Yep.
 
 [00:19:04] Adam:  
-just based on my consciousness, and it has nothing to do with where the shop actually is. It has to do with the respect with which I treat this space, with which I treat myself, and with which I treat my family and the people that I love, and the attention I give to all three of those things.
+Just based on my consciousness, and it has nothing to do with where the shop actually is. It has to do with the respect with which I treat this space, with which I treat myself, and with which I treat my family and the people that I love, and the attention I give to all three of those things.
 
 [00:19:18] Norm:  
 And it goes back to like the disconnect you have, and when in a space that you are sharing,

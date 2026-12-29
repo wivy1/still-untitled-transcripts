@@ -821,7 +821,7 @@ But that ultimately people will figure out a way to do the right thing, and it's
 This is one of the things that Scalzi's new trilogy, or I suppose the trilogy series, the Collapsing Empire books, deals with because it's basically a society that is very fragile and is faced up against what seems to be a society-ending calamity, and the whole series seems to be about how they're approaching this problem, how the society is, and there
 
 [00:24:32] Max:  
-is there a Netflix thing that Scalzi wrote that's out now?
+Is there a Netflix thing that Scalzi wrote that's out now?
 
 [00:24:35] Will:  
 Love, love, death, and robots.
@@ -848,7 +848,7 @@ It is a series of vignettes produced by David Fincher.
 Oh,
 
 [00:24:54] Will:  
-that are all animated. It's kind of like the Animatrix in that each seems to have their own unique art style. It's unclear to me so far if they live in the same world, and the tone has varied dramatically from like Game of Thrones, not not exactly sexposition, but kind of like early Game of Thrones, uncomfortable violence and nudity.
+That are all animated. It's kind of like the Animatrix in that each seems to have their own unique art style. It's unclear to me so far if they live in the same world, and the tone has varied dramatically from like Game of Thrones, not not exactly sexposition, but kind of like early Game of Thrones, uncomfortable violence and nudity.
 
 [00:25:15] Adam:  
 It's love, sex, and robots. Officially,

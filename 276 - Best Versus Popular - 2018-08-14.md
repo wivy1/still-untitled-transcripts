@@ -56,7 +56,7 @@ I've always been jealous of people.
 I admire the people who want to work in there are people who want to write books, and books are great. But I love the periodical.
 
 [00:01:14] Adam:  
-So at one point, I said to Adam Rogers, " We're hanging out, and I was like, you know, I love Adam.
+So at one point, I said to Adam Rogers... We're hanging out, and I was like... You know, I love Adam.
 
 [00:01:19] Will:  
 Wired's Adam Rogers, just for people who don't know.

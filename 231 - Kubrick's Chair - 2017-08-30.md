@@ -662,7 +662,7 @@ Dude.
 Now,
 
 [00:14:40] Norm:  
-but it was amazing just to meet. There are plenty of tested fans there,
+But it was amazing just to meet. There are plenty of tested fans there,
 
 [00:14:46] Norm:  
 but also it's anime, right? And people who love Japanese culture and manga and. I think what you were to say is yeah, plenty of cosplayers, but it was incredibly diverse.

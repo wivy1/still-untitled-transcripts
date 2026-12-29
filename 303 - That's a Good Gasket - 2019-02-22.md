@@ -83,7 +83,7 @@ This is the first item I bought after watching a Tested video
 Oh!
 
 [00:01:42] Kishore:  
-reviewing an item. Yeah.
+Reviewing an item. Yeah.
 
 [00:01:42] Will:  
 Oh. Yeah, we're a gateway drug for all sorts of thermal mug aficionados.

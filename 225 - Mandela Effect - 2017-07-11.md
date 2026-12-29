@@ -821,7 +821,7 @@ It goes in and out.
 Yeah, he's
 
 [00:26:16] Adam:  
-terrible. Everyone in it's earnest. Everyone in it's working really hard. And I mean, because it's a Chinese production, it's like when there's 10,000 extras. There's 10,000 extras. This is like it is. The battle scenes are incredible. The costumes are amazing. The sets are gorgeous. The monsters are okay.
+Terrible. Everyone in it's earnest. Everyone in it's working really hard. And I mean, because it's a Chinese production, it's like when there's 10,000 extras. There's 10,000 extras. This is like it is. The battle scenes are incredible. The costumes are amazing. The sets are gorgeous. The monsters are okay.
 
 [00:26:33] Norm:  
 No, okay, yes,

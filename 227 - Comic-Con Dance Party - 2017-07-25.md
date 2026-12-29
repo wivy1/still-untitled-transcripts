@@ -221,7 +221,7 @@ Mm-hmm.
 Panning, yeah,
 
 [00:06:03] Adam:  
-like this in front of you,
+Like this in front of you,
 
 [00:06:05] Norm:  
 Yeah.

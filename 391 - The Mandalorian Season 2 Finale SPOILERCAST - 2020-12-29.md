@@ -188,7 +188,7 @@ Yeah,
 You've seen him
 
 [00:09:17] Norm:  
-a great sinister performance which gives you that Imperial perspective, and we got a little bit of that as we'll talk about the rescue in the opening of the rescue as well.
+A great sinister performance which gives you that Imperial perspective, and we got a little bit of that as we'll talk about the rescue in the opening of the rescue as well.
 
 [00:09:28] Adam:  
 The name of the actor that plays Krennic in Rogue One, Mendelsohn, Ben Mendelsohn.

@@ -35,7 +35,7 @@ Yeah.
 Yeah. Feels like a lot has been
 
 [00:00:39] Will:  
-stuff happened.
+Stuff happened.
 
 [00:00:40] Norm:  
 Stuff has happened.
@@ -50,7 +50,7 @@ Oh my god, where should we start?
 Well, so I do want to point out that it's going to be a couple weeks before the next
 
 [00:00:48] Norm:  
-podcast.
+Podcast.
 
 [00:00:48] Adam:  
 Before the next podcast.
@@ -548,7 +548,7 @@ Yeah, so I had a lot of space to play super hot, except that I used it all. And 
 Yep,
 
 [00:16:32] Will:  
-your Siri's going.
+Your Siri's going.
 
 [00:16:33] Adam:  
 Oh, sorry, Siri.
@@ -560,7 +560,7 @@ That yeah, that happens.
 Yeah, you get your merit badge. Yeah,
 
 [00:16:39] Adam:  
-my glasses got all fogged up.
+My glasses got all fogged up.
 
 [00:16:41] Will:  
 Look, one time when we were doing prototypes, I was setting up in a hotel room to demo to some very wealthy people who were potential investors. And as I was testing out the space, punched a wall, prototype controller exploded everywhere. It was literally a $1,000 hotel room that I had for just the afternoon to do this demo.
@@ -632,7 +632,7 @@ I actually had an underhanded hit with a wine bottle, hit a guy square in the ch
 Oh man,
 
 [00:18:18] Adam:  
-yeah. So I found the limit to that too.
+Yeah. So I found the limit to that too.
 
 [00:18:29] Will:  
 Wow, nice job, Adam.
@@ -674,7 +674,7 @@ I oh here's a feature I want. I want to be able to use that ashtray to deflect a
 That's a different game,
 
 [00:19:22] Adam:  
-is it?
+Is it?
 
 [00:19:22] Will:  
 It's not. It's not on Quest, but there's a game that's like that on.
@@ -725,10 +725,10 @@ yeah. Finish a level, and you're now 16 feet away, looking from a different angl
 Well, that's not procedurally generated. That’s all bespoke.
 
 [00:20:27] Norm:  
-designed. Yeah,
+Designed. Yeah,
 
 [00:20:28] Will:  
-yeah.
+Yeah.
 
 [00:20:28] Adam:  
 But, sorry, the environment's not procedurally generated, but behavior of your environment is.
@@ -788,7 +788,7 @@ John Wick. That game is is it's a puzzle game that feels like a shooter. It's a 
 And I yeah, I loved it. I loved. So one thing that I have a difficulty with is the 3D
 
 [00:21:42] Will:  
-audio. Sound. Yeah.
+Audio. Sound. Yeah.
 
 [00:21:43] Adam:  
 My hearing is bad enough, but I also have yet to find what I really need is a. Do we have this? At Tested, a one-foot aux cable?
@@ -812,7 +812,7 @@ It does, but it ends up that ends up. It's much better with headphones on.
 Okay,
 
 [00:22:05] Adam:  
-but my problem with headphones is all my aux cables, even when I tie them up, or like they're beating against my face. It also gets really hot with headphones on.
+But my problem with headphones is all my aux cables, even when I tie them up, or like they're beating against my face. It also gets really hot with headphones on.
 
 [00:22:05] Will:  
 Yeah.
@@ -1187,10 +1187,10 @@ Floor by floor, the recommendation I wanted to give has nothing to do with marti
 Yeah,
 
 [00:30:13] Norm:  
-and I don't know if you've seen this, but Jon Favreau did a movie called Chef,
+And I don't know if you've seen this, but Jon Favreau did a movie called Chef,
 
 [00:30:17] Adam:  
-which is a wonderful little movie.
+Which is a wonderful little movie.
 
 [00:30:18] Norm:  
 It's so delightful. It's about you know a very successful traditional you know French style cooking chef who then goes on a road trip with his son.
@@ -1256,7 +1256,7 @@ Well, it's revisiting. Like, Jon Favreau turns out after he made that film, he s
 Yeah.
 
 [00:32:49] Norm:  
-and he built out a great kitchen. It's filmed in his home kitchen, and so remember when we had Traci come over years ago and make the omelet.
+And he built out a great kitchen. It's filmed in his home kitchen, and so remember when we had Traci come over years ago and make the omelet.
 
 [00:32:56] Adam:  
 Yeah,
@@ -1379,13 +1379,13 @@ I just I love it when he says when she says in the second to last episode she sa
 It's um
 
 [00:37:09] Adam:  
-oh it's so good
+Oh it's so good
 
 [00:37:12] Will:  
-so,
+So,
 
 [00:37:13] Adam:  
-and what love for its characters it demonstrates with that ending with the ending of the series.
+And what love for its characters it demonstrates with that ending with the ending of the series.
 
 [00:37:19] Will:  
 Well, it was true.
@@ -1523,7 +1523,7 @@ Mm-hmm.
 Although Boo could be
 
 [00:40:43] Norm:  
-a nickname.
+A nickname.
 
 [00:40:44] Will:  
 The guinea pig gets a nickname.
@@ -1556,7 +1556,7 @@ Having never been through a divorce personally. I don't know what that experienc
 Yeah,
 
 [00:41:13] Will:  
-you know,
+You know,
 
 [00:41:22] Adam:  
 He's a wonderful look. Every performance in it. But again, I'm really curious about. I have yet to cough up a structure in my head about why some characters get names and others don't.
@@ -1829,7 +1829,7 @@ I'm going to stop the podcast here before we leak any more info.
 Yeah, See you all
 
 [00:47:42] Adam:  
-next week. Bye, guys.
+Next week. Bye, guys.
 
 [00:47:43] Norm:  
 Bye.
