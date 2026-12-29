@@ -550,13 +550,13 @@ I'm Very pleased with the topic. Yeah. I’m very pleased with the message. Ther
 [00:14:16] Norm:  
 We talk about like performance before and in comedy but it's amazing what the disconnect there is between what resonates universally across audiences nationwide when you go on tour and how unfamiliar you are with that and where that can come from, you don't realize that that is the thing that resonates.
 
-[00:14:16] Adam:  
-Well, we also don't know what's going to resonate I mean I'm so I'm I've been amazed reading all the tweets since South by of sound bites of things I said either during the talk or during the interview with you or in the blogging room or in interviews after the things that stuck are not things I expected like I'm there on stage with you and we're talking about feeling like a fraud and I said, "Getting notoriety for what you do only increases your feeling like a fraud," and I got no response from the audience, right? I could see I'm like not getting a response, and I thought, "Okay, let me develop this a second. Oh, only you know how truly lazy you are." And that got the response I was looking for, and I was like, "This is great." I love talking about this in public because everybody who gets notoriety for what they do feels it.
+[00:14:32] Adam:  
+Well, we also don't know what's going to resonate. I mean I've been amazed reading all the tweets since South by of sound bites of things I said either during the talk or during the interview with you or in the blogging room or in interviews after the things that stuck are not things I expected like I'm there on stage with you and we're talking about feeling like a fraud and I said, "Getting notoriety for what you do only increases your feeling like a fraud," and I got no response from the audience, right? I could see I'm like not getting a response, and I thought, "Okay, let me develop this a second. Oh, only you know how truly lazy you are." And that got the response I was looking for, and I was like, "This is great." I love talking about this in public because everybody who gets notoriety for what they do feels it.
 
-[00:14:16] Will:  
+[00:15:17] Will:  
 Yeah,
 
-[00:14:16] Adam:  
+[00:15:18] Adam:  
 It is a universal human emotion, and it's almost never ever talked about.
 
 [00:15:22] Will:  
