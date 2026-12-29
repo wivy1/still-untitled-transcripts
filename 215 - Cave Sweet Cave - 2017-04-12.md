@@ -1421,7 +1421,7 @@ Yeah. Okay.
 But again, we were you were talking about Sicario. Sicario's master shots talk about giving you a sense of place. Yeah. Even besides Benicio del Toro doing his " Welcome to Juarez," but those master shots
 
 [00:39:09] Norm:  
-- that's all you. Those shots do.
+You can make the argument that's all you - those shots do.
 
 [00:39:12] Adam:  
 And Villeneuve is maybe like the greatest master shot maker now. Oh, yeah. Filming films, and I hope that people will watch that and take that as like, oh, if I - I don't need to spend $20 million on my master shots. I can actually spend 4 million and get a lot more out of them just by making sure someone's asking at the top of this pyramid. How does this push our plot forward?

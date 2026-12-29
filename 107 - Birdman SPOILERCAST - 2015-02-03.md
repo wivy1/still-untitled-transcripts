@@ -140,7 +140,7 @@ Yes, but before we talk about Birdman, two recommendations. One is on Amazon str
 Okay.
 
 [00:03:22] Norm:  
-So Amazon commissions a bunch of pilots, which TV networks typically do. Also, but many you don't ever see because they greenlight the ones they know have so many to put on the schedule. Amazon commissions pilots and then puts them all online. They call it pilot season, and
+So Amazon commissions a bunch of pilots, which TV networks typically do also, but many you don't ever see because they greenlight the ones they know have so many to put on the schedule. Amazon commissions pilots and then puts them all online. They call it pilot season, and
 
 [00:03:36] Adam:  
 That's so far out.

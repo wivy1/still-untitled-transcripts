@@ -479,7 +479,7 @@ NASA booth is the best. They have the SOFIA mission, which I'll just go on forev
 The K2SO is amazing. The paper one?
 
 [00:25:42] Kishore:  
-Yeah, I just started seeing K two S Os recently going to cons. I it is so phenomenal because it just is the least humanoid shape possible with how it like cuts in at the thorax. So seeing those people out there together in that way,
+Yeah, I just started seeing K two S Os recently going to cons. It is so phenomenal because it just is the least humanoid shape possible with how it like cuts in at the thorax. So seeing those people out there together in that way,
 
 [00:25:57] Adam:  
 Totally. And the one that we covered recently on tested that you saw at Frank's prop party at the RPF prop party at Frank's shop. I've been following that build, and it is a build I would love to do at some point because K2SO is such a great character, and to do it in that Bunraku style - is that the way to describe it?

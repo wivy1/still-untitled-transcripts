@@ -1196,7 +1196,7 @@ And you, I think I don't know if it's with you. I spent the first 20% of the mov
 Well, I spent half the movie.
 
 [00:26:35] Norm:  
-I spent about first 20% of the movie whenever an ape is on screen. That looks like really good CG. Like trying to pick out the CG
+I spent about the first 20% of the movie whenever an ape is on screen. That looks like really good CG. Like trying to pick out the CG
 
 [00:26:41] Will:  
 So were you first three rows?

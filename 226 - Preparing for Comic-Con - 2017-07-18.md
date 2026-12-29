@@ -919,11 +919,11 @@ Yeah.
 [00:23:46] Adam:  
 And I watch for 30 minutes. I watch a craftsman assemble one.
 
-[00:23:46] Will:  
+[00:23:50] Will:  
 Oh, that’s fun.
 
-[00:23:46] Adam:  
-Things like he's using these tiny little jeweler's screwdriver with a magnet to pick up this screw and then hold it carefully, and it's just like. Oh my God! It's so satisfying.
+[00:23:51] Adam:  
+And it is things like he's using these tiny little jeweler's screwdriver with a magnet to pick up this screw and then hold it carefully, and it's just like. Oh my God! It's so satisfying.
 
 [00:24:00] Will:  
 Have you ever seen the competitions of the guys that that rebuild mechanical watches, like race? No.

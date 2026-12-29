@@ -134,7 +134,7 @@ We've done spoiler casts of two of the frontrunners, the two frontrunners for Be
 Boyhood, and Birdman. And I thought one of the reasons coming leading up to these Oscars, it will be at least the most one of the more interesting Oscars in recent memory was because it was such a top toss up.
 
 [00:03:39] Will:  
-Yeah, I was really surprised. So I watched. I still haven't seen Boyhood, which makes me a bad person. I know, but I watched Birdman this weekend, and I was. Maybe at the end of this, let's do a brief addendum to the Birdman spoiler cast because I want to talk about it a little bit with you guys.
+Yeah, I was really surprised. So I watched—I still haven't seen Boyhood, which makes me a bad person. I know, but I watched Birdman this weekend, and I was. Maybe at the end of this, let's do a brief addendum to the Birdman spoiler cast because I want to talk about it a little bit with you guys.
 
 [00:03:55] Adam:  
 But I also realized when Patricia Arquette won, I felt a pang because ah, Emma Stone's performance was so good. Emma Stone's going to win a couple of Oscars.
