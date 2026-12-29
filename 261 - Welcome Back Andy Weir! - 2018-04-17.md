@@ -167,7 +167,7 @@ And so, this what I did was I put it on a back burner, is what I told myself. Bu
 Is that, do will any parts of that end up in any future work?
 
 [00:04:33] Andy:  
-Yeah, I plan on salvaging it for parts. Basically, there are a bunch of elements in there, things I came up with for the story that I think are really solid, and I could really build a story around. And actually, that's my next book. I'm just getting started on that now, and I'm going to use elements of Jacques from it.
+Yeah, I plan on salvaging it for parts. Basically, there are a bunch of elements in there, things I came up with for the story that I think are really solid, and I could really build a story around. And actually, that's my next book. I'm just getting started on that now, and I'm going to use elements of Zhek from it.
 
 [00:04:52] Norm:  
 Do ideas come to you fully formed in terms of all the acts, and then you’re just fleshing out scenes?
@@ -179,13 +179,13 @@ Oh yeah, it's really easy. The whole story comes fully formed. There's no effort
 So, I mean, is it an idea that kicks off a book? What's your process?
 
 [00:05:06] Andy:  
-Usually, an idea that kicks off a book. Yeah, it's like in the case of Artemis, for instance, it was like I started off saying like I want to think about what would humanity's first city that's not on Earth be like. And the first thing I had to do was come up with an economic model that worked, and so on. With Jacques, what really kicked it off was I said like I want to come up with interstellar travel in a plausible way.
+Usually, an idea that kicks off a book. Yeah, it's like in the case of Artemis, for instance, it was like I started off saying like I want to think about what would humanity's first city that's not on Earth be like. And the first thing I had to do was come up with an economic model that worked, and so on. With Zhek, what really kicked it off was I said like I want to come up with interstellar travel in a plausible way.
 
 [00:05:34] Norm:  
 Right, right. Time dilation and everything.
 
 [00:05:36] Andy:  
-Well, actually, I ended up saying like, well, I want faster than light travel, and that's because I was going the soft sci fi route at the time. I said I want faster than light travel, so I'll try to come up with something that breaks as few rules as possible. But anyway, that's not one of the elements that I would steal from Jacques. I have these other ideas for how aliens would work and stuff.
+Well, actually, I ended up saying like, well, I want faster than light travel, and that's because I was going the soft sci fi route at the time. I said I want faster than light travel, so I'll try to come up with something that breaks as few rules as possible. But anyway, that's not one of the elements that I would steal from Zhek. I have these other ideas for how aliens would work and stuff.
 
 [00:05:58] Adam:  
 That one of my favorite authors of all time is Raymond Chandler, who famously got his start writing for Black Mask and other pulp fiction magazines, and then his first books, actually, I think, yeah, his first few books have big chunks of his early short stories lifted whole cloth and put in. And when I was first reading Chandler, I was I'm a completist, so I devoured everything. And now I actually can't read those original stories because I prefer the final form of the novel.
