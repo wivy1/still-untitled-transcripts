@@ -221,7 +221,7 @@ Yeah, and you do something from a dramatic standpoint. You know, when you are re
 Yeah, but I hesitate. Like this isn't a science movie, right? I mean, it is a science movie, but it's a. It stands alone. The science is what makes it plausible and believable, and gives it weight that makes it feel like the greatest adventure story of mankind's ever had, rather than, you know, a science fiction like tale of survival, right? Like there's a difference between a movie like Wild, which is about a harrowing human story, and the pulpy kind of tales of survival from the '50s. You know what I mean. And this feels more like something that that is real that could happen to a real person.
 
 [00:07:46] Norm:  
-Yeah, it's then straight up science fiction.
+Yeah, it's then straight up science fiction -
 
 [00:07:46] Will:  
 Yeah,
@@ -641,7 +641,7 @@ Oh, you're probably totally right.
 I mean, it was very similar to it. If it wasn't it,
 
 [00:21:26] Adam:  
-I did laugh at the. There is a point in the movie in which he figures it out, and this thing comes up on his screen.
+I did laugh at the. There is a point in the movie in which he figures it out, and this thing comes up on his screen -
 
 [00:21:31] Will:  
 Oh my god!

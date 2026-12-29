@@ -536,7 +536,7 @@ I um.
 I will. I couldn't get Thursday.
 
 [00:19:21] Adam:  
-I will still be on tour.
+I will still be on tour -
 
 [00:19:23] Norm:  
 Oh

@@ -467,10 +467,10 @@ What a plum job that must be.
 He's a wonderful guy, and he loves film so much. I interviewed Guillermo del Toro for him for the Criterion.
 
 [00:13:38] Norm:  
-I don't think it's a plum job. I think it's a stressful as heck job because.
+I don't think it's a plum job. I think it's a stressful as heck job because -
 
 [00:13:42] Adam:  
-But he gets to.
+But he gets to -
 
 [00:13:42] Norm:  
 It's so subjective, and all I'm sure nothing, everything here is like, "Why isn't this film in there?"

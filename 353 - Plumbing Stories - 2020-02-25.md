@@ -647,7 +647,7 @@ Themes and big houses that
 Crazy rich people, big houses, bad things happen.
 
 [00:13:43] Norm:  
-It's always fun to come up with good pairings of movies that don't always feel like they would.
+It's always fun to come up with good pairings of movies that don't always feel like they would -
 
 [00:13:46] Will:  
 One of my favorite games
