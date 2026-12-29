@@ -797,7 +797,7 @@ Yeah , Peter Sagal, the NPR host, bears a somewhat of a resemblance to John Saxo
 I will never be able to listen to the show the same way again.
 
 [00:20:22] Will:  
-I read something the other day that was awesome. The Max Landis has done a run of a Superman. I guess it's a side story, right? The American Alien thing.
+I read something the other day that was awesome. Max Landis has done a run of a Superman. I guess it's a side story, right? The American Alien thing.
 
 [00:20:33] Norm:  
 I haven't seen. I haven't read it.

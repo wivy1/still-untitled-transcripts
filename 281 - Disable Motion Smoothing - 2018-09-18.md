@@ -632,7 +632,7 @@ Well, that's what I want to discuss. Like, what is where do we draw a line to sa
 Before we go on, I want to make sure that we know it's it wasn't HBO that chose that, like the studio hands the streaming service the version that they want them to display. So presumably, somebody at HBO could have said, "Hey, this isn't the right version of this film."
 
 [00:22:53] Norm:  
-Look, I'm advocating going to theaters.
+But I'm advocating going to theaters.
 
 [00:22:54] Will:  
 Yes,

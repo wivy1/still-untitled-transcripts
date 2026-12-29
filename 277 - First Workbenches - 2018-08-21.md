@@ -95,7 +95,7 @@ I was just about to say. I am very proud to say that I 100% was working on him a
 Machinist. He's done work with me here in the shop.
 
 [00:03:23] Kayte Sabicer:  
-Yeah, yeah, he's great. And so somebody actually came in while I happened to be working on him, so it was not the fake okay, just act like you're pointing at something and just smile, like I was working on him.
+Yeah, yeah, he's great. And so somebody actually came in while I happened to be working on him, so it was not the fake, "Okay, just act like you're pointing at something and just smile," like I was working on him.
 
 [00:03:34] Adam:  
 There's an early Cinefex, and I can't remember what movie it is in, but somebody at ILM is working on like a rebel cruiser, and they're holding in their hands a rivet gun and a blowtorch. Here's something about Cinefex that I'm going to say I think publicly for maybe the first time I've ever seen, which is [unclear: as big block must.] So Cinefex comes out quarterly.

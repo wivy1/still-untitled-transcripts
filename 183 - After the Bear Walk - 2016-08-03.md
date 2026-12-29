@@ -1316,10 +1316,10 @@ It's a big book, better better make it two.
 And the other thing we want to talk about next time you're here is Stranger Things.
 
 [00:32:39] Will:  
-Well, but next time we're here is probably going to be in about five minutes now for us. Next week, So, three two weeks from now we'll talk about Stranger Things.
+Well, but next time we're here is probably going to be at about five minutes now for us. Next week, So, three two weeks from now we'll talk about Stranger Things.
 
 [00:32:45] Adam:  
-Stranger Things, yeah, because I'm super excited. I just finished it. Your two episodes in right now.
+Stranger Things, yeah, because I'm super excited. I just finished it. You're two episodes in right now.
 
 [00:32:51] Will:  
 It's amazing.
