@@ -1031,7 +1031,7 @@ Right? We still don't know. Do we know? Like Angela's story of her leaving Vietn
 Yeah,
 
 [00:23:56] Adam:  
-Yeah, and that I noticed that a couple of episodes ago. Of like, something's not quite like. There's a piece of the story.
+Yeah, and that I noticed that a couple of episodes ago, of like, something's not quite like. There's a piece of the story.
 
 [00:24:02] Will:  
 Well, The nostalgia episode has a little bit of that.
