@@ -278,7 +278,7 @@ Which was an intense thing. It turns out
 How long does that take?
 
 [00:06:45] Adam:  
-Well I average. A pretty good average of 25 pages an hour.
+Well, I average, a pretty good average of 25 pages an hour.
 
 [00:06:51] Will:  
 Okay.

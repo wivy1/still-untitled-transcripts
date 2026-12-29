@@ -122,10 +122,10 @@ No, just letter B and credibility. No space or anything.
 Oh, bookcase credibility. There we go. Follow.
 
 [00:09:04] Will:  
-Have they found anybody who does? Who has like an obviously a bunch of books that were purchased just to look nice on shelves?
+Have they found anybody who does, who has like an obviously a bunch of books that were purchased just to look nice on shelves?
 
 [00:09:14] Norm:  
-Well, there's the encyclopedia, the standard. Here's your encyclopedia Britannica bookcase.
+Well, there's the encyclopedia, the standard. Here's your Encyclopaedia Britannica bookcase.
 
 [00:09:20] Adam:  
 Yeah,

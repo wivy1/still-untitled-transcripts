@@ -173,7 +173,7 @@ Yes.
 Not the theatrical version.
 
 [00:04:46] Adam:  
-And it's slightly different than the theatrical. Than the U.S. theatrical version.
+And it's slightly different than the theatrical - than the U.S. theatrical version.
 
 [00:04:49] Will:  
 Okay.
@@ -188,7 +188,7 @@ Right?
 And it includes, if I'm not incorrect, a scene where Mr. Helpmann comes onto the truck to tell Sam that he's mucked things up for good here.
 
 [00:05:03] Will:  
-I don't remember that, but I remember the it was definitely a dark ending.
+I don't remember that, but I remember the - it was definitely a dark ending.
 
 [00:05:07] Adam:  
 It is a dark ending, and I mean, obviously, Brazil not only is a really important movie and it's amazing, but the story of how it got released, which is Terry Gilliam's protracted, nearly year or yeah, over a year long battle with Sid Sheinberg from Universal about the release of the film, which included him sneaking it into a film to a film festival and it winning.

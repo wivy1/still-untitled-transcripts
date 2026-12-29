@@ -809,7 +809,7 @@ I'd actually counter that. I think that the thrust at the end of season three is
 I haven’t watched all of season three.
 
 [00:23:54] Adam:  
-That. There are some bad eggs,
+That there are some bad eggs,
 
 [00:23:56] Will:  
 Okay,

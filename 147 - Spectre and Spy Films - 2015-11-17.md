@@ -737,7 +737,7 @@ So much fun. Tom Cruise is having fun. The director is having fun. The writer di
 Yeah.
 
 [00:17:11] Norm:  
-And no one is having fun. in Spectre.
+And no one is having fun in Spectre.
 
 [00:17:14] Will:  
 If you go back to Casino Royale, the thing that I liked about it is just like he's he he's a misogynist and he's horrible, just like he kind of always has been. But it acknowledges it in a way that makes it okay. I think that I don't think that flies anymore.

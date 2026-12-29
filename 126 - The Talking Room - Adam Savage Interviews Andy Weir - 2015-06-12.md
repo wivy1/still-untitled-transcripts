@@ -692,10 +692,10 @@ So you had posited the crew and posited Watney, and the book is I guess four or 
 Yeah.
 
 [00:29:28] Adam:  
-Did you know that you were going to do that narratively, or did you come to that? Kind of like I want to talk about what's happening on Earth. How NASA would respond to such a thing.
+Did you know that you were going to do that narratively, or did you come to that? Kind of like I want to talk about what's happening on Earth, how NASA would respond to such a thing.
 
 [00:29:36] Andy Weir:  
-Exactly. Well. My original plan was, as I started, I didn't really have a full like outline or layout. When I started, my plan was just he's gonna we're gonna see his log entries from the start all the way to the end, like and it's just gonna be everything from his point of view.
+Exactly. Well, my original plan was, as I started, I didn't really have a full like outline or layout. When I started, my plan was just he's gonna - we're gonna see his log entries from the start all the way to the end, like and it's just gonna be everything from his point of view.
 
 [00:29:54] Adam:  
 Right.

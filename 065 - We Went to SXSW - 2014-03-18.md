@@ -785,7 +785,7 @@ That's great. Like that, and it was great. We raised, I think, we raised more mo
 That's fantastic.
 
 [00:17:30] Adam:  
-It was really.really fun.
+It was really, really fun.
 
 [00:17:31] Will:  
 It's always the bar.
@@ -821,7 +821,7 @@ It was an Amazon thing, so I was like, " Great, $40, I'll buy it."
 Done,
 
 [00:17:56] Adam:  
-And I'll figure it's going to come and it's going to look like a David Byrne sort of like. Wait, it was cut. Beautifully,
+And I'll figure it's going to come and it's going to look like a David Byrne sort of like. Wait, it was cut beautifully.
 
 [00:18:01] Will:  
 Really,

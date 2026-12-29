@@ -77,7 +77,7 @@ Tonight is garbage night in my neighborhood.
 So I have forgotten to put my garbage out before, but I feel like sometimes they do two passes.
 
 [00:02:03] Will:  
-Well, they in my house they do a compost pass, a recycling pass, and a trash pass all in the same night.
+Well, they - in my house, they do a compost pass, a recycling pass, and a trash pass all in the same night.
 
 [00:02:09] Adam:  
 Yeah, they do. But here in my neighborhood, I think that the trash pass - how does this work? I think one of them happens at like six a.m.
@@ -113,7 +113,7 @@ That's no.
 It's like an extra $30 or something. I don't even know how much it is.
 
 [00:02:43] Will:  
-When I lived in Tennessee in the sub in the deep suburbs in the real suburbs, not like toy suburbs like we have here where it's dense. But I one morning I woke up and I heard the trash go, and I did I chased him down the street with the cans.
+When I lived in Tennessee in the deep suburbs in the real suburbs, not like toy suburbs like we have here where it's dense. But one morning I woke up and I heard the trash go, and I did - I chased him down the street with the cans.
 
 [00:02:43] Adam:  
 Nice,

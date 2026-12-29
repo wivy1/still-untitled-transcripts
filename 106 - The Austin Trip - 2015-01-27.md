@@ -854,7 +854,7 @@ And it really feels like that, like a great city with real character. It's a rea
 They're spending money on museums, which is exciting,
 
 [00:24:51] Adam:  
-And they've got a great. Donor culture there. I met a lot of the people intrinsic to the up and coming art scene there, and it's just it's really exciting to be part of that.
+And they've got a great donor culture there. I met a lot of the people intrinsic to the up and coming art scene there, and it's just it's really exciting to be part of that.
 
 [00:25:01] Will:  
 I think we should also take a moment to acknowledge some privilege, in your dealing with John Q. Law.

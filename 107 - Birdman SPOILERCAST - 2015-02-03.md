@@ -122,7 +122,7 @@ I will agree that that is an event movie in the same way that that
 Boyhood.
 
 [00:02:57] Adam:  
-Boyhood, but also Gravity. Would be right, like you can tell somebody the whole plot of Gravity
+Boyhood, but also Gravity would be, right? Like you can tell somebody the whole plot of Gravity
 
 [00:03:03] Will:  
 It doesn't matter. Yeah, she dies at the end. It's cool.

@@ -338,7 +338,7 @@ Newman, sorry, Newstrom. I don't know where I get Newstrom from, but and she lik
 It's not just pilots.
 
 [00:09:23] Adam:  
-I have a High school diploma. What about my package design classes from the School of Visual Arts?
+I have a high school diploma. What about my package design classes from the School of Visual Arts?
 
 [00:09:26] Will:  
 That's probably that's pretty good. You used to be a professor. That counts. Do you have an honorary doctorate?

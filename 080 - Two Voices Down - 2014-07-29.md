@@ -671,7 +671,7 @@ Sorry, I’m passing right in front of you.
 Later on this year and hang out with them because they just do such beautiful work. And frankly from the genius Shane Mahan all the way and Matt Winston all the way down, they're all again a bunch of super enthusiastic making geeks.
 
 [00:20:39] Norm:  
-Yeah. Yeah. It's not just original stuff, and we there was a ton of original stuff. DC's booth has had all the Joker masks from the Dark Knight.
+Yeah. Yeah. It's not just original stuff, and we - there was a ton of original stuff. DC's booth has had all the Joker masks from the Dark Knight.
 
 [00:20:46] Will:  
 It had all the masks from Batman. All all the Batman.
@@ -716,7 +716,7 @@ I still contend that there are six or seven different comic cons. There's the to
 There's the artist alley.
 
 [00:21:41] Will:  
-Artist’s alley. Yeah, it's. I mean, it's just it never stops. And then there's all the stuff that happens around it that you don't have to go for to go to the con for.
+Artist’s alley. Yeah, it's - I mean, it's just - it never stops. And then there's all the stuff that happens around it that you don't have to go for to go to the con for.
 
 [00:21:51] Adam:  
 Yeah.

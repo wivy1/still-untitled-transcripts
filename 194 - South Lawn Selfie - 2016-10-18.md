@@ -431,7 +431,7 @@ It you know, it, we were it took everybody. It ended up taking the effort of abs
 Oh, that's so good!
 
 [00:15:17] Norm:  
-And I we have to give a proper shout out to Jen, who worked on the design for that. I was making sure I got her info right. We have been in touch with her to bring her to the Cave.
+And we have to give a proper shout out to Jen, who worked on the design for that. I was making sure I got her info right. We have been in touch with her to bring her to the Cave.
 
 [00:15:27] Adam:  
 She's going to come and make something. Jen is an amazing find. I'm so glad to have met her. She took the construction of this sign. I've said this before. I can only build something when I put it in my head,
@@ -440,7 +440,7 @@ She's going to come and make something. Jen is an amazing find. I'm so glad to h
 Yeah.
 
 [00:15:40] Adam:  
-And she came up with a simple yet complicated way to build this sign that she managed and totally worked. And there was some always stuff to fix at the last minute, and we didn't quite have enough materials, and didn't quite have the right tools, and yet we totally made it work. She was completely. Perfect collaborator on this, and that's not the end of our collaboration.
+And she came up with a simple yet complicated way to build this sign that she managed and totally worked. And there was some always stuff to fix at the last minute, and we didn't quite have enough materials, and didn't quite have the right tools, and yet we totally made it work. She was completely perfect collaborator on this, and that's not the end of our collaboration.
 
 [00:16:04] Norm:  
 Right, and she also has a project called We the Builders, which I want to give a shout out to. It's a 3D printing project where she designs and sculpts a model, and then they get people from all over the country to contribute a chunk of it to make it into a statue, 3D printed chunk. So this year it's Rosie the Riveter as the beautiful sculpture, and

@@ -44,7 +44,7 @@ And he, yeah, he said, " I said, you know, I'm leaving tomorrow morning. Can you
 Yeah. No, it's fine.
 
 [00:01:53] Adam:  
-So we thought Joey that we'd have you on and talk about. We've been doing a ton of travel. We've all been doing a bunch of travel for Tested, but you and I just got back from a week in Budapest. Hungary.
+So we thought Joey that we'd have you on and talk about. We've been doing a ton of travel. We've all been doing a bunch of travel for Tested, but you and I just got back from a week in Budapest, Hungary.
 
 [00:02:04] Joey Fameli:  
 Yeah, someone asked me yesterday, how was the travel to where? Which one? Arctic?

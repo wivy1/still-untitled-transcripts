@@ -236,7 +236,7 @@ Okay,
 [unclear: let’s just a little younger than me. Fine / Let’s just, I’m, it’s fine],
 
 [00:06:14] Adam:  
-Yeah. But of an age where. It must have been crazy to get the call to write Blade Runner 2049.
+Yeah. But of an age where it must have been crazy to get the call to write Blade Runner 2049.
 
 [00:06:22] Michael Green:  
 Oh yeah, we're jumping into that.
