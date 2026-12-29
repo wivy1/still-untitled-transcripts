@@ -473,7 +473,7 @@ Is Donald Logue still in it, or was he only in the first season?
 I think he was just what a character.
 
 [00:14:52] Adam:  
-I don't know what characters. I mean, a big bearded. I guess they're all big bearded dudes.
+I don't know what character he's - I mean, a big bearded. I guess they're all big bearded dudes.
 
 [00:14:57] Norm:  
 But the framing the show, it's a History Channel show, so it's not just the dramatic portrayal. Is that correct? That it's mixed between that and some historical narration.

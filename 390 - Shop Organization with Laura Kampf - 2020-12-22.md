@@ -215,7 +215,7 @@ It's finite.
 Finite. Finite. And I kind of lost overview of what I have and where I have it. And I think by reorganizing, like what are the empty boxes? Those are the screws that I use most often. I should have more stock on them. I kind of understand what's the screws that I like to work with. What are the dimensions that I need? Do I like the inbus heads or the you know flat heads? Or it's really interesting because I understand my own work by taking inventory of what's gone. If that makes sense, I think I'm sorry. I made such a deep dive. I'm too too deep into it.
 
 [00:12:59] Adam:  
-I'm so right there with you because I realize that when we organize in our shop, we're not actually when we're organizing anything in our shop correctly. That's a second step because the first step is that we had to figure out what the organization scheme was in here first.
+I'm so right there with you because I realized that when we organize in our shop, we're not actually when we're organizing anything in our shop correctly. That's a second step because the first step is that we had to figure out what the organization scheme was in here first.
 
 [00:13:18] Laura:  
 Yeah,

@@ -344,7 +344,7 @@ Now, do any of you guys have any experience with the Clone Wars? I've never seen
 It's one of these things. Like with every episode of The Mandalorian that passes, I feel like it's another invitation to go dive back into watching Clone Wars because I need that backstory, and Wikipedia is not sufficient.
 
 [00:22:28] Joey:  
-And I don't know if I like that about the show, or I do not like that about the show. But we yeah, we can go back to that later.
+And I don't know if I'd like that about the show, or I do not like that about the show. But we yeah, we can go back to that later.
 
 [00:22:34] Adam:  
 You know what we might need? We might need some fans who are listening to help us curate what to watch of the Clone Wars, rather than moving our way through however many seasons it was. Because it's beautiful looking. I literally haven't watched I think a single episode. And Dave Filoni was a key part of it. Am I right about that?
