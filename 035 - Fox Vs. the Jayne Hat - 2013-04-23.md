@@ -371,7 +371,7 @@ Yeah,
 And, well,
 
 [00:09:29] Will:  
-So part of the, but part of the problem. Sorry, yeah, no, I apologize for interrupting. But part of the problem is that they have to, in order to protect their copyrights, right? Theoretically,
+So part of the - but part of the problem - sorry, yeah, no, I apologize for interrupting. But part of the problem is that they have to, in order to protect their copyrights, right? Theoretically,
 
 [00:09:40] Adam:  
 On one sense, yes, a copyright isn't a copyright unless you demonstrate that you're willing to protect it.

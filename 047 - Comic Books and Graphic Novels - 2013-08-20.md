@@ -788,7 +788,7 @@ I should really go watch Buffy, shouldn't I?
 They pick up where Buffy left off. They take Buffy to places that no one would ever spend the money to do on television.
 
 [00:21:43] Norm:  
-So he also wrote Joss Whedon writes wrote a lot of comics before. Yeah. It was kind of his downtime before doing Avengers and stuff. And he did a long X Men run that they kind of - they took for X Men three, but it kind of gave him that huge credibility.
+So he also wrote - Joss Whedon writes, wrote a lot of comics before. Yeah. It was kind of his downtime before doing Avengers and stuff. And he did a long X Men run that they kind of - they took for X Men three, but it kind of gave him that huge credibility.
 
 [00:21:58] Adam:  
 Yeah.

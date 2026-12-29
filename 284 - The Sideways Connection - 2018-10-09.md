@@ -251,7 +251,7 @@ And you got to walk and look at things.
 Yeah.
 
 [00:12:50] Norm:  
-So anything catch your eye? You only had one eye exposed.
+So anything catch your eye? Because you only had one eye exposed.
 
 [00:12:53] Adam:  
 We only had one eye exposed. And frankly, the Deathstroke mask that I had was a left eye open, which is difficult for me because I'm right eye dominant. So my I kept on banging into people, and I kept on apologizing. People were very nice. They were like, "It's I was like, sorry." They’re like, "It’s Comic Con." Look, I continue. I noticed that New York this year. I noticed that New York has a much stronger superhero theme. There's a lot more focus on superheroes specifically over San Diego Comic Con, but there's also a lot of great superhero mashups. I saw a couple of female M'Bakus, which I thought was a really great a great mashup there, a gender gender bent costume. I love the really weird like I love the pink Darth Vaders. I love you know that kind of stuff.

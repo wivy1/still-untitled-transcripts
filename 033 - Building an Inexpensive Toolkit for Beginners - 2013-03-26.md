@@ -527,7 +527,7 @@ I take no responsibility for what happens.
 This is not an advice podcast.
 
 [00:14:30] Adam:  
-When it comes to saws if you had to choose just a few saws, I would say get the a hacksaw. It's a was a. It tends to be a long time in between that I use a hacksaw, but I used one recently, and I was reminded how freaking useful they are.
+When it comes to saws if you had to choose just a few saws, I would say get a hacksaw. It's a - was a - it tends to be a long time in between that I use a hacksaw, but I used one recently, and I was reminded how freaking useful they are.
 
 [00:14:48] Will:  
 Well, you can get a bunch of different blades.

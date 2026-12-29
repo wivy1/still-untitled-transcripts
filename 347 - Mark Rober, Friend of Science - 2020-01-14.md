@@ -398,7 +398,7 @@ That's what's amazing about going out with Kimmel. That's really, really a terri
 That's right.
 
 [00:12:34] Adam:  
-Because I think they have a lot of deep know-how storytelling, but also dealing with networks.
+I think they have a lot of deep know-how storytelling, but also dealing with networks.
 
 [00:12:39] Mark Rober:  
 Yeah, that's right, and also like I was able to get executive producer. But even with Jimmy there's been a few things already that I'm like, Jimmy, I think it should be this way, and he's like, Yeah, of course, and he'll send an email, and yea, verily, it becomes that way, right? So having him in my corner is someone like a champion, and he gets it, like that makes it a little bit different. So it'll be exciting for me just to like see how it works. But again, YouTube is my first love. I plan on making my monthly videos still just as much because I plan mine out. Like I have all my videos for 2020, like really planned out.
