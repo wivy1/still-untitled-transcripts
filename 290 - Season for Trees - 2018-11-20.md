@@ -986,7 +986,7 @@ I know. I know. I will say that per your discussion of American Ninja Warrior fo
 It's great.
 
 [00:33:10] Adam:  
-Is was one of our North Stars while making MythBusters Junior.
+Was one of our North Stars while making MythBusters Junior.
 
 [00:33:10] Will:  
 Yeah.

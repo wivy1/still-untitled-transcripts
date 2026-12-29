@@ -785,7 +785,7 @@ Family station wagons always brown?
 They don't like brown cars anymore.
 
 [00:19:35] Adam:  
-Mine were Always brown.
+Mine were always brown.
 
 [00:19:36] Will:  
 It had wood paneling sticker on the side. It wasn't even wood paneling. And then the first car I bought though was a Ford pickup truck, a Ranger, a 1985 Ranger.

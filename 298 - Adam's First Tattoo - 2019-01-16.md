@@ -428,7 +428,7 @@ Well, and I'll go deeper on that. And I was thinking about that earlier, and a l
 Right? Right.
 
 [00:14:48] Norm:  
-And he didn't fulfill. Those spaces in between the panels.
+And he didn't fulfill those spaces in between the panels.
 
 [00:14:52] Adam:  
 Interesting, I hadn't thought of that.

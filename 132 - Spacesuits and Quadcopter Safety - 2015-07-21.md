@@ -791,7 +791,7 @@ It's a changing, and that was a big complaint that you know Ralph Garman and Kev
 Yeah,
 
 [00:22:39] Norm:  
-And fear is what. Defines his character.
+And fear is what defines his character.
 
 [00:22:53] Adam:  
 Yeah, no, it's ridiculous, ridiculous. So I'm worried that Batman v Superman will have a couple. I mean, and even Man of Steel has the. Look, I get the I'm not sure what Batman's running towards in the Batman v Superman film, except I can only imagine it might be the crumbling city that's crumbling as Batman and Superman, General Zod. Sorry, Superman and General Zod are destroying a city with their fist fight.

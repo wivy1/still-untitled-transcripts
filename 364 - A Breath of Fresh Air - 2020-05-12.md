@@ -692,7 +692,7 @@ Okay.
 That's correct. Yeah.
 
 [00:44:53] Will:  
-Huh. It's been a long time since I need to watch that again. It's a fabulous film.
+Huh. It's been a long time since - I need to watch that again. It's a fabulous film.
 
 [00:44:56] Adam:  
 Yeah, it's true. It's true. We should watch it again.
