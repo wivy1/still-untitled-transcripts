@@ -725,7 +725,7 @@ I want to visit the Millennium Falcon. I want to stand on the Millennium Falcon.
 I'm coming with you when you do that.
 
 [00:18:24] Adam:  
-When I was in New Zealand talking to Peter Jackson, he was like, " So yeah, I was in London and I went to. I was standing in the Millennium Falcon talking to J. J. Abrams, and I was like, "
+When I was in New Zealand talking to Peter Jackson, he was like, " So yeah, I was in London and I went to. I was standing in the Millennium Falcon talking to J. J. Abrams," and I was like -
 
 [00:18:34] Frank:  
 Oh man,
@@ -734,7 +734,7 @@ Oh man,
 Oh boy,
 
 [00:18:34] Frank:  
-That's cool."
+That's cool.
 
 [00:18:38] Adam:  
 Tell J. J. Abrams, I have Ackbar. If they need some Calamarians for the new movie, I've got the cast. Frank's got the mold. J. J., we will send you the mold. You can just use it.

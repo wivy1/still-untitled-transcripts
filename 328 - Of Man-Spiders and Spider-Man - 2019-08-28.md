@@ -1112,7 +1112,7 @@ Yeah,
 And puts enough into it both as a director and an actor that it brings this whole new dimension.
 
 [00:28:08] Norm:  
-He does in Homecoming too. There's a whole thing where he's in the insecurity of Favreau, even though he is the best friend and the right hand guy. For Tony Stark, he's like he went. He wanted to be head of security. Wanted to be in like a equipment management
+He does in Homecoming too. There's a whole thing where he's in the insecurity of Favreau, even though he is the best friend and the right hand guy for Tony Stark. He's like he went. He wanted to be head of security. Wanted to be in like a equipment management
 
 [00:28:21] Will:  
 It’s password,

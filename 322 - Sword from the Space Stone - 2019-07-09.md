@@ -1019,7 +1019,7 @@ I'm going to DC to be participating in a couple of different live stage events. 
 Of Apollo 11, specifically.
 
 [00:25:17] Adam:  
-Excuse me, Apollo 11. Yeah, and then there's one on the 20th at the Kennedy Center. There's also a dinner. There's also Jen Schachter and I are going to be assembling Project Egress. 44 makerspaces contributed parts to this Microsoft product division. Jimmy DiResta, Kate Nevelin, and Bill Doran, all sorts of friends of ours from all across the world, have been building parts for the last month for Project Egress, which is a multiple makerspace calico, exquisite corpse assemblage of the escape hatch from the Apollo command capsule.
+Excuse me, Apollo 11. Yeah, and then there's one on the 20th at the Kennedy Center. There's also a dinner. There's also Jen Schachter and I are going to be assembling Project Egress. 44 makerspaces contributed parts to this. Microsoft's product division, Jimmy DiResta, Kate Nevelin, and Bill Doran, all sorts of friends of ours from all across the world, have been building parts for the last month for Project Egress, which is a multiple makerspace calico, exquisite corpse assemblage of the escape hatch from the Apollo command capsule.
 
 [00:25:17] Unknown speaker (Adam or Will):  
 Uh,

@@ -920,7 +920,7 @@ Wow.
 It's an it's about Cultural revolution and epic, and people finding each other, and it's super depressing and sad, but still sentimental.
 
 [00:26:19] Will:  
-Love in the Time of cholera.
+Love in the Time of Cholera.
 
 [00:26:21] Norm:  
 And then he did a new movie I watched over the weekend called Shadow.
@@ -1013,7 +1013,7 @@ Yeah.
 He's a wonderful filmmaker.
 
 [00:27:38] Will:  
-So I had to make a single night trip to L.A. this week, which... but spent a lot of time driving on the five. It turns out, which is nice because I got to listen to about 12 hours of fall.
+So I had to make a single night trip to L.A. this week, which... but spent a lot of time driving on the five. It turns out, which is nice because I got to listen to about 12 hours of Fall.
 
 [00:27:49] Adam:  
 Yeah.

@@ -641,7 +641,7 @@ In our timing,
 Theater of lies.
 
 [00:24:48] Adam:  
-That at the moment, Michael Giacchino played the second of the two fanfares he'd written for NASA. The new one is called Advent, and it's so beautiful that at the moment in the video that supports it, Neil steps on the moon is 50 years to the minute from the moment he stepped on the moon, and it was. It was such a thrilling performance to be a part of Herbie Hancock, Pharrell, Natasha Bedingfield, Meredith Vieira.
+That at the moment, Michael Giacchino played the second of the two fanfares he'd written for NASA. The new one is called Advent, and it's so beautiful that at the moment in the video that supports it, Neil steps on the moon is 50 years to the minute from the moment he stepped on the moon, and it was. It was such a thrilling performance to be a part of. Herbie Hancock, Pharrell, Natasha Bedingfield, Meredith Vieira.
 
 [00:25:13] Norm:  
 LeVar Burton,

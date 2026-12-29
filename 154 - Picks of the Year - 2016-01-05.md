@@ -245,7 +245,7 @@ I saw it up there in Seattle that same day. I hung out with Chris Young for a wh
 Yeah, he's Chris was down. He’s super super interesting guys. Really really smart. And they came out of a lot of those folks came from the Modernist Run and the stuff that Nathan like. There's a lot of good that comes out of IV. There's also a lot of bad, and we don't need to get into that here. We've talked about it before.
 
 [00:07:07] Adam:  
-But I really Chris is. I definitely want to do some coverage of Chris. for Tested, because he's doing some really cool stuff.
+But I really Chris is. I definitely want to do some coverage of Chris for Tested, because he's doing some really cool stuff.
 
 [00:07:14] Will:  
 Yeah, we. I mean, we did the we did a run up there a few months ago, and I think Norm, you should continue that. Or you know, if you want, I can run up. Send me a trip to Seattle. I'm always around. We've got a lot of stuff to talk about. I want to say something.
