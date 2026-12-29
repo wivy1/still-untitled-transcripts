@@ -398,13 +398,13 @@ It was a great show, by the way.
 It was a really great show. It was a lot of fun to do. It was also a huge amount of fun to watch. Yeah, I really enjoyed the spit out of it.
 
 [00:14:17] Norm:  
-And I want to thank Kishore, who I know isn't just part of the team, but he listens to the podcast. Who show-runs it - Who show-ran the show.
+And I want to thank Kishore, who I know isn't just part of the team, but he listens to the podcast, who show-runs it - who show-ran the show.
 
 [00:14:17] Adam:  
 Yeah.
 
 [00:14:17] Norm:  
-It was great. That festival still going on. It's we didn’t know if we were going to record a podcast this week, but it's Halloween. It's very it was very festive out on the Castro. Also,
+It was great. That festival's still going on. We didn’t know if we were going to record a podcast this week, but it's Halloween. It's very it was very festive out on the Castro. Also,
 
 [00:14:34] Adam:  
 It was you're right. So I walked out of the Castro. This was Friday night. No Saturday.

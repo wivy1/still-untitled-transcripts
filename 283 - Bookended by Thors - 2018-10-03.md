@@ -1292,13 +1292,13 @@ Yeah.
 But also, I think the arc of... Again, like these movies live and die by their characters. And the arc that Yondu gets in the second one is so good. Like you realize that these guys, these Ravagers, are the outcasts, and that Quill didn't just grow up with some guys who are you know galactic dicks, but the dicks of the galactic dicks, and like it sets up a whole world that you didn't know was there. But I like the second one a lot.
 
 [00:34:30] Adam:  
-Look, I I I really I'm sad about what happened to James Gunn.
+Look, I really I'm sad about what happened to James Gunn.
 
-[00:34:30] Will:  
+[00:34:36] Will:  
 Yes.
 
-[00:34:30] Adam:  
-And I I look forward to more films from him, and hopefully Marvel will come back and realize that they should have him be part of the MCU directors' cadre.
+[00:34:37] Adam:  
+And I look forward to more films from him, and hopefully Marvel will come back and realize that they should have him be part of the MCU directors' cadre.
 
 [00:34:48] Will:  
 I think Marvel feels like that. Maybe Disney doesn't. Is the word on the street? Well,

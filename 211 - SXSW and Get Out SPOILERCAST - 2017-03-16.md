@@ -83,13 +83,13 @@ Are you kidding?
 No, I’m not kidding.
 
 [00:05:30] Will:  
-Holy hell, dude! It looks like something we could put together in a basement someplace. Okay, not not the end. Like by the time they get to the third and fourth seasons, then it they're clearly spending a ton of money. But like in that first season, when it's when the guests are all people that you haven't heard about heard of, and then like Edgar Bergen shows up toward the end.
+Holy hell, dude! It looks like something we could put together in a basement someplace. Okay, not not the end. Like by the time they get to the third and fourth seasons, then they're clearly spending a ton of money. But like in that first season, when the guests are all people that you haven't heard about heard of, and then like Edgar Bergen shows up toward the end.
 
-[00:05:30] Adam:  
+[00:05:49] Adam:  
 Oh yeah,
 
-[00:05:30] Will:  
-It's like it's real. Like it's before they do the open. They had the opening with all the Muppets where they green screen the million Muppets into the big shot. Like before they have that one. They do that same thing, but only with like two rows of Muppets, and it wasn't green screen. It looked like it was practical. It's just it's fascinating to go back and watch that and see like it. It's a time capsule, right?
+[00:05:50] Will:  
+It's like it's real. Like it's before they do the open. They had the opening with all the Muppets where they green screen the million Muppets into the big shot. Like before they have that one. They do that same thing, but only with like two rows of Muppets, and it wasn't green screen. It looked like it was practical. It's just it's fascinating to go back and watch that and see like it was a time capsule, right?
 
 [00:06:13] Adam:  
 Yeah. No, and you know now some of those guys are friends of mine, and listening to them sit around a dinner table and reminisce about how much fun it was and how goofy Jim Henson was, and how much camaraderie and love and I mean the crazy stories they have traveling all around the world doing performances at the Royal Albert Hall and you know movie openings and premieres and just it was a really really fun evening. That Muppet film premiered on Monday this week, and they did a panel with Dave Goelz and Frank Oz and other wonderful Muppeteers, and the panel was moderated by, of all people, Austin's own Robert Rodriguez.

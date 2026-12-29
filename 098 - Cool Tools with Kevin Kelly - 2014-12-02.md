@@ -1859,7 +1859,7 @@ Well, every tool can be a hammer.
 Every tool can be a hammer, but there are other things like scissors. You need a really good like a Gingher scissors for fabric that you own for fabric.
 
 [00:58:56] Adam:  
-That's it. I would recommend having two pairs of scissors. One that's labeled I label mine fabric or die, and then scissors for everything else.
+That's it. I would recommend having two pairs of scissors. One that's labeled - I label mine "Fabric or die" - and then scissors for everything else.
 
 [00:59:06] Kevin:  
 Yeah, I have actually tied a red string, a red yarn around the handle of the fabric scissors.

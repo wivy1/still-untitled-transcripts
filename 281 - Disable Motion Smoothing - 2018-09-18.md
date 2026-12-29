@@ -410,10 +410,10 @@ Well, and the other problem while we're talking about Emmy stuff is that we're l
 Yeah,
 
 [00:12:40] Adam:  
-And I feel like this is something that we dealt with on MythBusters, and this isn't sour grapes. It's just you know talk about it. Like there are like seven different genres of reality television, and many times the roster of nominees in our category would be like five different types of show, and they have reality competition, they have reality scripted and unscripted, but even still, like within fiction and nonfiction television. I there are far more categories, and I'm not saying you have to accommodate every single one, but right now it feels like they're very limited.
+And I feel like this is something that we dealt with on MythBusters, and this isn't sour grapes. It's just you know talk about it. Like there are like seven different genres of reality television, and many times the roster of nominees in our category would be like five different types of show, and they have reality competition, they have reality scripted and unscripted, but even still, like within fiction and nonfiction television, there are far more categories, and I'm not saying you have to accommodate every single one, but right now it feels like they're very limited.
 
 [00:13:13] Will:  
-Well, it's a Golden Globe problem of the you know the Martian as best comedy or musical.
+Well, it's a Golden Globe problem of the you know The Martian as best comedy or musical.
 
 [00:13:18] Adam:  
 So at one point, the head of Discovery PR was lobbying for new categories for reality television, and the Emmy Academy member she was talking to said, "Well, let me ask you this: Is MythBusters more Candid Camera or Wild Kingdom?" And she was like, "Both of those shows are more than 40 years old. Maybe maybe we should have some more recent cultural markers."

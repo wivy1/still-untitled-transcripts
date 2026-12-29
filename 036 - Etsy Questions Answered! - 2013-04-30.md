@@ -413,7 +413,7 @@ Over Christmas, my wife and I made a really elaborate mole
 A sauce.
 
 [00:12:10] Adam:  
-Yeah, a mole sauce is a chocolate. What's effectively a chocolate sauce. It's a Mexican cooking. Requires many, many, many, many steps. Many like dozens and dozens of ingredients. All that had to be ground and prep. And we have little mortar and pestle, and we've got a some good blenders and stuff like that. Oh yeah, I've got stuff in my pockets. And -
+Yeah, a mole sauce is a chocolate - what's effectively a chocolate sauce. It's a Mexican cooking. Requires many, many, many, many steps. Many like dozens and dozens of ingredients. All that had to be ground and prep. And we have little mortar and pestle, and we've got some good blenders and stuff like that. Oh yeah, I've got stuff in my pockets. And -
 
 [00:12:33] Will:  
 I'm a terrible distracting left and right.

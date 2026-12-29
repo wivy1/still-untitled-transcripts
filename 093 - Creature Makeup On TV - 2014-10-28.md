@@ -86,7 +86,7 @@ The cool thing is that Frank, you're going to be talking, and Len has a lot of p
 Yes.
 
 [00:01:20] Adam:  
-Oh,
+Uh-oh.
 
 [00:01:20] Will:  
 There will be a lot more of this. So, what are we talking about today?
