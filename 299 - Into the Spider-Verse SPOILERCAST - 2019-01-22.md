@@ -788,7 +788,7 @@ I want to hear these notes.
 No, like it's.
 
 [00:14:44] Norm:  
-Where do these notes come from? As a writer, as a comic fan,
+Where do these notes come from? As a writer, as a comic book fan?
 
 [00:14:48] Ben:  
 As a guy, I guess, as a writer, I guess. As a guy who's more interested in characters interacting than stuff interacting with characters, I guess ultimately, like for me, the most satisfying stuff is I have a point of view, I have a point of view, and we are in a thing about it, right? And so it builds to this climax where the kingpin is punching people, and that's like for me, the kingpin is a character like Don Corleone who's good enough at his thing to not have to punch people. He's got Tombstone, Tombstone's invulnerable. Tombstone is a Wile E. Coyote ass guy who can take a licking and give it. So, like at the start, when Kingpin steps on Peter Parker Spider Man, Chris Pine Spider Man, it's like okay, I guess, but you've got your guy who does that. You've got your Button Man right there. Tell him to do it. Keep your suit clean and go have a nice. Dinner, and then in the end, have this invulnerable guy fighting all the Spider Men.

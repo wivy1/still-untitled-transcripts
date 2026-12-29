@@ -1562,7 +1562,7 @@ and also, it's when they're working late. It's also well, the death of the origi
 Right. Well, and she misses something important too. Isn't isn't she missing like her boyfriend's over for dinner or something? Like there's an important thing. Her family's riding her ass because they want her to be there for something important. She's like, I have to work. I'm a working. That's what I do.
 
 [00:35:13] Adam:  
-I'll tell you something really. I met a friend of mine directed that episode.
+I'll tell you something really... A friend of a friend of mine directed that episode.
 
 [00:35:13] Norm:  
 Okay.
