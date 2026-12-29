@@ -158,7 +158,7 @@ A little bit different. We're
 Talking about another show, like that that whole like that's something you didn't get to do last time. Yeah, because both of you were just deep wells of knowledge.
 
 [00:10:01] Adam:  
-Yeah, it's, and the show is really really really fun. I mean, last night was the first execution of it, and it did not feel like a first execution of a show. I know that it's going to change over the next couple of weeks as we start to refine our way into it and get more comfortable with the material, and I just can't wait. We left Fayetteville last night on our buses. It's only a three hour drive to Richmond, Virginia, so we pulled in about four in the morning. I briefly woke up as the bus parked and went back to sleep, and I've got the next 48 days out here on the road.
+Yeah, it's, and the show is really really really fun. I mean, last night was the first execution of it, and it did not feel like a first execution of a show. I know that it's going to change over the next couple of weeks as we start to refine our way into it and get more comfortable with the material, and I just can't wait. We left Fayetteville last night on our buses. It's only a three hour drive to Richmond, Virginia, so we pulled in at about four in the morning. I briefly woke up as the bus parked and went back to sleep, and I've got the next 48 days out here on the road.
 
 [00:10:40] Will:  
 Wow,

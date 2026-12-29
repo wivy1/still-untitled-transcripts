@@ -626,7 +626,7 @@ Yeah.
 Make it into your daily use. Spartan's got a bunch of them. Spartan's got a whole bunch of them.
 
 [00:13:07] Will:  
-He's just by him, by himself?
+He's just by him - by himself?
 
 [00:13:08] Adam:  
 Just Val by himself, and it's kind of a surrealist masterpiece. At one point, he starts to assert that Mamet doesn't actually do any of the directing; that his 13-year-old daughter does all the directing. And the reason these night shots are stupid and shitty is because she had to go to bed and so couldn't direct them.

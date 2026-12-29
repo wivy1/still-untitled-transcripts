@@ -626,7 +626,7 @@ Yeah, absolutely. You are totally right.
 And part of the documentary is a history of how some of the characters were created and some of the weird ways in which the origins of the characters were just from their back and forth.
 
 [00:18:51] Adam:  
-I loved hearing Frank talk about the variegated history of Miss Piggy, how two different puppeteers voiced her until she found her voice. That Grover just came out fully formed, and how Frank Oz said he's like, I don't know where Grover came from. He goes, but I do. I can't tell you how I get into Grover, and it's a sound. He goes, " Hmm." He's like, and then Frank did the set, and he did. I'm doing it not well.
+I loved hearing Frank talk about the variegated history of Miss Piggy, how two different puppeteers voiced her until she found her voice. That Grover just came out fully formed, and how Frank Oz said he's like, "I don't know where Grover came from." He goes, "But I do. I can't tell you how I get into Grover, and it's a sound." He goes, " Hmm." He's like, and then Frank did the set, and he did. I'm doing it not well.
 
 [00:19:18] Will:  
 It's more of a Yoda when you do it, but it's close.
