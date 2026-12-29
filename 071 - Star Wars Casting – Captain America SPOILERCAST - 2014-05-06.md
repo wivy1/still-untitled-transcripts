@@ -1042,7 +1042,7 @@ No,
 [00:26:03] Norm:  
 And a lot of people in both times I watched it, a lot of the people who don't read comics, it was a genuine surprise, and I thought they did a good job with the Smithsonian having the exhibit,
 
-[00:26:03] Adam:  
+[00:26:12] Adam:  
 Right?
 
 [00:26:13] Norm:  

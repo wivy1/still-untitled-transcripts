@@ -481,7 +481,7 @@ Oh no.
 [00:15:25] Will:  
 But I mean, the in all of the stuff that I've done that involves building something or repairing something or whatever, the mistakes that are the costly ones are always, almost always. I won't say always, but almost always, the oh man, I gotta be someplace in 20 minutes. Oh man, I got to be someplace in 20 minutes. I better hurry. I gotta hurry up and finish this.
 
-[00:15:25] Adam:  
+[00:15:42] Adam:  
 Yeah,
 
 [00:15:42] Will:  

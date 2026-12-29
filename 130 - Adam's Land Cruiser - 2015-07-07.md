@@ -112,7 +112,7 @@ You enjoyed it immensely.
 [00:02:59] Will:  
 It's not a good movie. I'm going to get that out front.
 
-[00:02:59] Adam:  
+[00:03:02] Adam:  
 It's visually lovely.
 
 [00:03:03] Will:  

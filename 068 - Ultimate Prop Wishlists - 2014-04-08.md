@@ -907,7 +907,7 @@ And it originated at the Boston Museum of Science in Boston, which means it's pr
 [00:18:59] Norm:  
 And it’s done the international tour. And in San Jose, it was a final stop, the 20th stop.
 
-[00:18:59] Adam:  
+[00:19:04] Adam:  
 Oh,
 
 [00:19:05] Norm:  
