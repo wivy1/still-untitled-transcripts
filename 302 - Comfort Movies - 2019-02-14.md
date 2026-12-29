@@ -1139,7 +1139,7 @@ A guy named Ford Lincoln Mercury.
 Look, Ford Prefect is one of the greatest characters in modern fiction. So,
 
 [00:30:39] Norm:  
-But you're right. The Postman had a lot of potential. That that kind of post-apocalypse, what it takes to rebuild. The idea of America, yeah, in that world.
+But you're right. The Postman had a lot of potential. That kind of post-apocalypse, what it takes to rebuild the idea of America, yeah, in that world.
 
 [00:30:46] Adam:  
 So it's interesting that as we're thinking of unfulfilled premises, we keep thinking of these giant films that were science fiction with films, right? So inherently difficult to make if the film, the original failed. I think that like if we really want to indulge in this exercise, and I'm not saying that we're ready to do this, but it's worth talking about. If we really want to indulge in this exercise, we should look for films like small dramas with unfulfilled premises because those would be much easier to remake.
