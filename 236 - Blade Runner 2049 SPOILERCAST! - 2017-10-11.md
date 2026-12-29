@@ -542,7 +542,7 @@ No, no. It was Adam. By then, had already seen it, and Joey and Adam went to the
 Yeah, very, very wonderful of Alcon to invite Joey and I and our wives to the premiere. It was really stunning. Oh
 
 [00:15:45] Norm:  
-Man. The Dolby Cinema in L. A. , and so. Both in both of Joey was at New York Comic Con as well. So Tuesday, Wednesday, when we saw everyone, and Thursday, they were like
+Man. The Dolby Cinema in L. A., and so. Both in both of Joey was at New York Comic Con as well. So Tuesday, Wednesday, when we saw everyone, and Thursday, they were like
 
 [00:15:59] Will:  
 They couldn't stop.

@@ -440,7 +440,7 @@ Where did you go?
 Just L A. I.
 
 [00:09:04] Will:  
-Just you?. If that was Muni, I would have been really disappointed.
+Just you? If that was Muni, I would have been really disappointed.
 
 [00:09:05] Norm:  
 Danica and I went down to L A. A 12-hour train ride. We did, we bought our tickets on Friday.
@@ -557,7 +557,7 @@ By far. Oh yes, yeah, yes. A lovely gentleman we met, Eric, who's a school teach
 This was the last ride.
 
 [00:11:36] Norm:  
-I went on the last ride on the car.,
+I went on the last ride on the car.
 
 [00:11:37] Will:  
 Oh, that's awesome!

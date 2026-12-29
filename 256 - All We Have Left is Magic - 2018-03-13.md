@@ -446,7 +446,7 @@ Is it storytelling?
 You're breathless.
 
 [00:12:23] Adam:  
-I am. I actually got a little choked up when I started to talk about the framework of it. 70 minutes, six magic tricks. I've seen it three times now. It played for the longest time at the Geffen in L. A. , then it moved off Broadway where it's been repeatedly extended, and it's playing through August
+I am. I actually got a little choked up when I started to talk about the framework of it. 70 minutes, six magic tricks. I've seen it three times now. It played for the longest time at the Geffen in L. A., then it moved off Broadway where it's been repeatedly extended, and it's playing through August
 
 [00:12:23] Will:  
 Something.

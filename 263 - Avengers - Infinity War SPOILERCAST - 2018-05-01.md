@@ -872,7 +872,7 @@ Yeah, where people are like, oh, that's it for Iron Man. That's it for right. Wh
 Right?
 
 [00:26:18] Norm:  
-Spider Man, that heartfelt. What's going on? Mr. Stark.? All the
+Spider Man, that heartfelt. What's going on? Mr. Stark? All the
 
 [00:26:21] Will:  
 Guys with new movie deals.

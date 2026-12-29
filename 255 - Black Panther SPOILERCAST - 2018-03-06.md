@@ -587,7 +587,7 @@ Now. So the moment that they fly through the force field and see like Wakanda Ci
 Yeah.
 
 [00:16:41] Will:  
-I was just like, oh right, okay, this is not at all what I was going to,. I was expecting this. This is. This is. There's something really different happening here, and I was really thrilled. Like it was an exciting moment. The theater gasped when I was in there like. And you don't get that in movies.
+I was just like, oh right, okay, this is not at all what I was going to - I was expecting this. This is. This is. There's something really different happening here, and I was really thrilled. Like it was an exciting moment. The theater gasped when I was in there like. And you don't get that in movies.
 
 [00:16:58] Adam:  
 No, you don't. You don't. And I mean, even so, I'm two and a half weeks behind. The audience clapped at the end of the screening I saw in the middle of the day.
