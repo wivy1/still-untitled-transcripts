@@ -968,7 +968,7 @@ Yeah.
 Not a.
 
 [00:21:43] Adam:  
-You know these guys. Yeah, that's the life, and it's pretty cool there, and it's a - In the same way that the film industry attracts a certain level of problem-solving professionals, so does the touring industry, and so there's a lot of simpatico.
+You know these guys. Yeah, that's the life, and it's pretty cool there, and it's a - in the same way that the film industry attracts a certain level of problem-solving professionals, so does the touring industry, and so there's a lot of simpatico.
 
 [00:21:56] Will:  
 Cool. So you're on tour now. We recorded this before you left, obviously.

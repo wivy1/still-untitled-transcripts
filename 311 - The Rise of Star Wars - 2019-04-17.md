@@ -1841,7 +1841,7 @@ The Mandalorian. This is produced by Jon Favreau. They showed a behind-the-scene
 Which we couldn't see,
 
 [00:35:22] Norm:  
-Which was not part. The live streamers
+Which was not part... The live streamers
 
 [00:35:24] Will:  
 We absolutely could not see. If

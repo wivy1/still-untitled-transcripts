@@ -704,7 +704,7 @@ He has a little George Clooney in that look.
 There's a little George Clooney.
 
 [00:20:41] Will:  
-The thing about the thing that's funny about Affleck to me being Batman is that a decade ago I would have been really really pissed if Affleck was playing Batman and potentially directing a Batman film. But now I'm excited.
+The thing about - the thing that's funny about Affleck to me being Batman is that a decade ago I would have been really really pissed if Affleck was playing Batman and potentially directing a Batman film. But now I'm excited.
 
 [00:20:53] Adam:  
 Seen movies that he's directed. He's a great director.

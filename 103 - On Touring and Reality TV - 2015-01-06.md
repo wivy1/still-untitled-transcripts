@@ -1052,7 +1052,7 @@ Right.
 They’re horrible.
 
 [00:26:39] Adam:  
-Right, and they can be really exhausting. I know Traci Des Jardins talked about being on different versions of them, and they're rough on the contestants. But I like the ones that show craft. Face Off is one that that that it puts craft center
+Right, and they can be really exhausting. I know Traci Des Jardins talked about being on different versions of them, and they're rough on the contestants. But I like the ones that show craft. Face Off is one that - it puts craft center
 
 [00:26:53] Frank Ippolito:  
 It does. But watching the Master Chef Junior, I was just like, oh my god, those kids - they're just ruined for the rest of their life.

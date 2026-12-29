@@ -1790,7 +1790,7 @@ Yeah, it's all out there. And that'll do it for us today, I suppose. I think we'
 I really think we've talked about it  enough.
 
 [00:43:54] Will:  
-I feel like we've covered it. You should. Okay, you shouldn't have listened to this if you haven't read the book yet. But you'll still
+I feel like we've covered it. You should - okay, you shouldn't have listened to this if you haven't read the book yet. But you'll still
 
 [00:44:00] Adam:  
 Enjoy the spit out of it.

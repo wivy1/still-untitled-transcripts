@@ -1235,7 +1235,7 @@ The New Zealand show was their last show before going home, and he said, " When 
 That's awesome. That is awesome. I don't think there's a better place to leave it than that.
 
 [00:39:09] Adam:  
-No, I think so. Oh wait, I want to mention. I read a crap ton of books while I was on the trip. And a bunch of great ones.
+No, I think so. Oh wait, I want to mention, I read a crap ton of books while I was on the trip. And a bunch of great ones.
 
 [00:39:17] Will:  
 Can we do a podcast about it?

@@ -68,7 +68,7 @@ I find her manner so particularly weirdly off-putting. It's very mannerist.
 I don’t think that's accidental.
 
 [00:02:11] Adam:  
-No, but I mean, it's she's it's like she's always in a play, and we're just all everyone in the world is an audience.
+No, but I mean, it's - she's - it's like she's always in a play, and we're just all - everyone in the world is an audience.
 
 [00:02:18] Will:  
 Her life was a play.

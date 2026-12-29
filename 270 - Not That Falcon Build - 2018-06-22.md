@@ -358,13 +358,13 @@ But there was no kind of hey, here is the safe legal. Like non, not you're not g
 [00:08:07] Adam:  
 And it's not that no one's, and it's also not that no one's doing this. Maker spaces across the country are seeking to share their best practices with each other and are building, building books, theoretical books of knowledge about what they're doing, and they're dying to share it. And they have been. We're just looking to help that conversation happen on a national level. So, 400 people convened on Santa Fe to talk about what are the important issues with us for us all around making, and it was really, it was super inspiring. Jen Schachter was there. I helped her build a six and a half foot tall Rosie the Riveter out of 2,600 separate bricks printed by over 700 maker spaces on six continents.
 
-[00:08:07] Will:  
+[00:08:50] Will:  
 Yeah.
 
-[00:08:07] Norm:  
+[00:08:50] Norm:  
 Wow,
 
-[00:08:07] Adam:  
+[00:08:51] Adam:  
 Totally amazing.
 
 [00:08:52] Will:  
@@ -664,10 +664,10 @@ That's awesome.
 [00:16:44] Adam:  
 Yeah, it's really great. So, uh, yeah, NOMCON was really inspirational, and again, the confluence of different people from all over the world. I met some kids from the Navajo Nation and their makerspace and stuff that they're doing was really inspiring. Actually, some of the folks I met there were. We're actively donating tools to MythBusters Junior, and I got to see them again this week as they were setting some of those rapid prototyping tools up on our set.
 
-[00:16:44] Norm:  
+[00:17:14] Norm:  
 Oh, awesome!
 
-[00:16:44] Adam:  
+[00:17:14] Adam:  
 Yeah, it's it feels like we are gen. It feels like we're at the beginning of a wonderful long-term community, beneficial set of relationships. That's what it felt like.
 
 [00:17:29] Will:  

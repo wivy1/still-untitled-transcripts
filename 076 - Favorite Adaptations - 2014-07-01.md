@@ -500,7 +500,7 @@ Hey, I just found out
 Robin Hood adaptation.
 
 [00:15:56] Adam:  
-I just found out that the actor that plays the preacher on Serenity. Was also Sergeant Dietrich from Barney Miller?
+I just found out that the actor that plays the preacher on Serenity was also Sergeant Dietrich from Barney Miller.
 
 [00:16:03] Will:  
 What's Barney Miller?

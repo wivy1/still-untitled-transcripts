@@ -577,10 +577,10 @@ Absolutely.
 [00:19:48] Will:  
 But every once in a while, you'd be like you should get these cables. They're gold plated and they're going to carry the bits better. And it's a digital cable. And you're like, probably not. You don't need to spend $60 on that. That's a $3 cable, buddy. And I used to tell people, I used to like not not a confrontation, but just be like, hey, you know, that cable doesn't. You can buy the cheapest one that they have, or just go to the internet and buy an even cheaper one. You'll be fine. And the sales guy caught me doing it one time, and he was a viewer. He had seen tested videos. This was, I think, before we were even involved with you.
 
-[00:19:48] Adam:  
+[00:20:19] Adam:  
 Yeah.
 
-[00:19:48] Will:  
+[00:20:20] Will:  
 He was like, "Hey, you know, I appreciate you doing that." He was very cool about it, but he also he was kind of broken and sad. And I was like, "Oh, I made this person feel really, really bad." But also, he was kind of scamming a nice old lady.
 
 [00:20:32] Adam:  
@@ -938,13 +938,13 @@ Memorable for sure.
 Exactly, and that's actually one of the things that I delight so much in. A great British Bake Off is how much the show itself works to encourage the best from its contestants. It does not work to inhibit them; it works to augment them.
 
 [00:31:36] Kayte:  
-And they all try to help each other. If somebody's running behind, the other one's like, " What can I do? How can I help you?
+And they all try to help each other. If somebody's running behind, the other one's like, "What can I do? How can I help you?"
 
 [00:31:36] Adam:  
 Oh, I know.
 
 [00:31:41] Kayte:  
-" And you're just like, " Oh, humanity!"
+And you're just like, "Oh, humanity!"
 
 [00:31:42] Adam:  
 No, so I said this back when I first saw. I watched the whole season a couple years ago, a whole season on a flight back from England, and somewhere around the third episode, I burst into tears, and it really was because I was confronted with what I was the most loving television I had ever watched.

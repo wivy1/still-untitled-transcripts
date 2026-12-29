@@ -1130,7 +1130,7 @@ And I really appreciate the different. it didn’t occur to me for the longest t
 I remember when we started, we used to have conversations about, hey, is it okay to show? Like, do we have to record voiceover for all of the stuff that you are doing so that we can show it, or can we? And like, we couldn't decide what to do.
 
 [00:34:56] Max:  
-There is more stuff in the build videos that doesn't work as well. I mean, you get some of that on TV, but in general, the momentum of TV is like we tried it; it worked; it was successful. But whereas on the builds, like you are genuinely in suspense of you are like, we're gonna try it. I don't know, and then sometimes it does, and sometimes it doesn't work.
+There is more stuff in the build videos that doesn't work as well. I mean, you get some of that on TV, but in general, the momentum of TV is like, "We tried it; it worked; it was successful." But whereas on the builds, like you are genuinely in suspense of you are like, we're gonna try it. I don't know, and then sometimes it does, and sometimes it doesn't work.
 
 [00:35:14] Adam:  
 So I am pleased to say that again. And I am sorry I keep teasing the show without telling you guys its title or its release date, but I will have those things soon.

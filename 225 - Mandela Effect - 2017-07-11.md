@@ -716,10 +716,10 @@ You were getting into.
 Did you watch in theaters?
 
 [00:20:29] Adam:  
-No, then why? I once ran into a guy at a party just after Con Air came out, and he went, " I saw that piece of shit. Oh, it's terrible." And I said, quite honestly, what I say, I've said this on the podcast before. I've told this story, but I said, " How, how, what, what did you think you were getting into?" I am sorry, but Con Air delivered precisely what it promised in the trailers, and
+No, then why? I once ran into a guy at a party just after Con Air came out, and he went, " I saw that piece of shit. Oh, it's terrible." And I said, quite honestly, what I say, I've said this on the podcast before. I've told this story, but I said, " How, how, what, what did you think you were getting into?" I am sorry, but Con Air delivered precisely what it promised in the trailers.
 
 [00:20:49] Norm:  
-One of our listeners
+And one of our listeners
 
 [00:20:49] Adam:  
 And the Great Wall, really, what you saw in the trailer, if you were like, " Mmm," that's precisely what. That is the movie is exactly what you think you're going to get from watching the trailers.

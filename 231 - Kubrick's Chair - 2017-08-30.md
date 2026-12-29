@@ -1067,10 +1067,10 @@ Oh yeah, yeah, yeah. We totally will. I'm making one for another fellow Kubrick 
 That'd be awesome.
 
 [00:28:17] Will:  
-Do you that feeling of feeling bad when you don't make the video for the thing that you're making? Like, do you feel like that's a new thing for you? I assume. I mean, it's four or five years old at this point. It's
+Do you that feeling of feeling bad when you don't make the video for the thing that you're making? Like, do you feel like that's a new thing for you? I assume. I mean, it's four or five years old at this point.
 
 [00:28:27] Adam:  
-As old as tested.
+It's as old as Tested.
 
 [00:28:28] Will:  
 Tested. Yeah.

@@ -1322,7 +1322,7 @@ Oh Japanese stationery stores.
 Yeah,
 
 [00:26:24] Adam:  
-The stationery store in Japan Town.
+The stationery store in Japantown.
 
 [00:26:29] Norm:  
 There are two of them.

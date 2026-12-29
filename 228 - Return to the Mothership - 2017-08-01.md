@@ -716,7 +716,7 @@ Totally, totally.
 Yeah, that'd be fun to have one of those mobile chairs.
 
 [00:22:44] Norm:  
-Yeah. just a robot chair,
+Yeah. Just a robot chair,
 
 [00:22:44] Simone:  
 Just for your house.

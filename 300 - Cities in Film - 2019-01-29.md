@@ -929,7 +929,7 @@ No,
 Fascinating.
 
 [00:31:37] Norm:  
-Yeah, I think the book was so successful. Like some company did just just made their own film.
+Yeah, I think the book was so successful. Like some company did just... just made their own film.
 
 [00:31:37] Adam:  
 Yeah.
@@ -938,7 +938,7 @@ Yeah.
 Version, but I don't think it's the one we want. I don't think that movie that that book adapts well.
 
 [00:31:48] Adam:  
-I. A giant sprawling novels like that are. It's very difficult to boil them into a couple of hours or even three or four hours.
+I... A giant sprawling novels like that are... It's very difficult to boil them into a couple of hours or even three or four hours.
 
 [00:31:57] Norm:  
 Very heady heady concepts.

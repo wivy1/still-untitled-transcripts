@@ -581,7 +581,7 @@ Theatrical feel, yeah. And to be clear, when we talk about * Children of Men*, w
 I mean, I have to imagine just the story, storyboarding and previs stuff for this is unbelievable. Right?
 
 [00:13:00] Adam:  
-Well, they rehearsed. Apparently, they rehearsed for weeks, and the actors. Actor, it's clear from the press junkets that actors love working with Iñárritu.
+Well, they rehearsed. Apparently, they rehearsed for weeks, and the actors - actor - it's clear from the press junkets that actors love working with Iñárritu.
 
 [00:13:10] Will:  
 Emmanuel Lubezki,
@@ -782,7 +782,7 @@ I am yes. I am like Vanilla Sky, dreamlike.
 Um. Yeah, not quite. Not not very far off of that. Where like the standard rules don't apply, and he's so good with the technical aspect that you totally go along for it.
 
 [00:21:10] Will:  
-So. I'm interested for people out there who watched the movie. How many of them got this, and if they got it during the film, they didn't know going in. Oh, like what, what, where that where it became obvious?
+So, I'm interested for people out there who watched the movie: how many of them got this? And if they got it during the film, they didn't know going in - oh, like what, where that where it became obvious?
 
 [00:21:23] Adam:  
 I'd be interested if anyone didn't know before and then went in and found that because I knew about it a long time ago, and then once I knew about it, it was happening all over the place.

@@ -593,7 +593,7 @@ We this we had some people commenting that they wanted to hear more about it, bu
 We'll do a - We should do it. At some point, we should do a video with like that and a couple of other small like things that maybe don't have a lot of depth.
 
 [00:13:09] Norm:  
-But the idea was that yeah, as I was holding it, we were talking about what are the things that are on your all time wish list for props from movies or TV shows to own.
+But the idea was that yeah, as I was holding it, we were talking about, what are the things that are on your all time wish list for props from movies or TV shows to own?
 
 [00:13:22] Will:  
 Because this was immediately added to your list when you knew it existed.

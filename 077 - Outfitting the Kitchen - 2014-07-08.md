@@ -491,7 +491,7 @@ Um,
 And it's that simple. Sorry, but that's a fry cutter, and because I love that food, I'm happy to have that thing. I store it in the basement.
 
 [00:15:48] Will:  
-But that's the kind of thing that if you once you start cooking, you'll quickly learn what you use frequently.
+But that's the kind of thing that if you - once you start cooking, you'll quickly learn what you use frequently.
 
 [00:15:53] Adam:  
 Yes,

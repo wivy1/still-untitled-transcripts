@@ -359,7 +359,7 @@ You're working on makeup, like prosthetic makeup in high school.
 Yeah.
 
 [00:08:26] Adam:  
-What was the tipping point? What was the thing that? I mean, that's a pretty directed thing to get to in high school.
+What was the tipping point? What was the thing that - I mean, that's a pretty directed thing to get to in high school.
 
 [00:08:35] Frank:  
 I liked I like monster movies. I grew up watching horror movies and sci fi movies with my dad, and I just wanted to build this stuff. And it was you know things like the making of Thriller. Like

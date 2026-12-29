@@ -565,7 +565,7 @@ Because I went with Alan Eustace.
 [00:14:11] Norm:  
 Oh, awesome! Yeah. Who did the jump, the world record breaking? So we watched this via streaming, and I think NASA does a fantastic job with their mixing of produce or their video production of Communicating what's going on in this event because a lot of the awareness for this and they had over 0.5 million people watching is in those like few days right like most of people don't know didn't know what insight was or maybe they followed it a couple months ago but like now they're getting reinvigorated and they did a fantastic job with the commentary with building up the anticipation and I was really curious what it was like did they have that commentary in the same room you were in
 
-[00:14:11] Adam:  
+[00:14:47] Adam:  
 Yes so so we were getting that same feed and then above the control room they had the you can see here they had the list of things that it was doing and a timeline moving past them that was intensely accurate
 
 [00:15:01] Will:  
