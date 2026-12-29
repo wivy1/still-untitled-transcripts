@@ -344,7 +344,7 @@ Because I got precisely what I paid my $10 for. Con Air was exactly as advertise
 And great casting.
 
 [00:08:32] Will:  
-It's but it's if you if it's not like the trailers for this movie depicted a touching love story and a tale of personal growth and development over a tragic setting of a war against some sort of undisclosed monsters. This is a movie about giant robots beating the shit out of giant monsters.
+But it's not like the trailers for this movie depicted a touching love story and a tale of personal growth and development over a tragic setting of a war against some sort of undisclosed monsters. This is a movie about giant robots beating the shit out of giant monsters.
 
 [00:08:49] Norm:  
 Yes, yes. In interesting ways,

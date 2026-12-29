@@ -1361,13 +1361,13 @@ Exactly. And we'll be back next Tuesday with another episode. Bye-bye. See you g
 Yeah.
 
 [00:33:58] Will:  
-See that - that's - that is to me as Cheers is to as to Norm as Cheers is to me, the sitcom that you were too young for.
+See that - that's - that is to me as Cheers is to - as to Norm as Cheers is to me, the sitcom that you were too young for.
 
 [00:34:06] Adam:  
 Ah.
 
 [00:34:06] Will:  
-And for you, it's probably what like Mary Tyler Moore.
+And for you, it's probably what, like Mary Tyler Moore?
 
 [00:34:10] Adam:  
 Yeah, Mary Tyler Moore

@@ -815,7 +815,7 @@ Well, sometimes - something - sometimes you find something that's kind of life c
 It's the best thermos.
 
 [00:18:17] Will:  
-Because you can, the - it's Japanese, so it's from people that normally make rice cookers, and you press the button, and the little lid flops open, so you don't pour coffee on yourself while you're trying to get the coffee in the little cup while you're driving with your knee and nice and like that's the kind of thing that like is a slam dunk. It's $20. You jam it in everybody's stocking.
+Because you can - the - it's Japanese, so it's from people that normally make rice cookers, and you press the button, and the little lid flops open, so you don't pour coffee on yourself while you're trying to get the coffee in the little cup while you're driving with your knee and nice and like that's the kind of thing that like is a slam dunk. It's $20. You jam it in everybody's stocking.
 
 [00:18:33] Norm:  
 $36.

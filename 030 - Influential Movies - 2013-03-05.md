@@ -410,7 +410,7 @@ It feels like life and death.
 Everything is the end of the world when you're 15 years old.
 
 [00:13:17] Adam:  
-This is actually, I'm going to segue from movies to television and briefly talk about Joss Whedon's brilliance with Buffy. In that the brilliance of Buffy, and this was this I read this in an essay by an old friend of my wife's named Joshua Clover. I think it's his essay about how the fact that Buffy takes those feelings of life and death and makes them actually life and death.
+This is actually - I'm going to segue from movies to television and briefly talk about Joss Whedon's brilliance with Buffy. In that the brilliance of Buffy, and this was this I read this in an essay by an old friend of my wife's named Joshua Clover. I think it's his essay about how the fact that Buffy takes those feelings of life and death and makes them actually life and death.
 
 [00:13:41] Will:  
 I've got to watch Buffy. I've never watched Buffy. My confession.
