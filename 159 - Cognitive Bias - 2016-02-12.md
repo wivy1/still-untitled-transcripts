@@ -500,7 +500,7 @@ That's true. Yeah,
 Yeah,
 
 [00:12:18] Norm:  
-Right. And the alternatives for that is that if you don't live in interesting times, quote unquote, is that you are insignificant. The reality
+Right. And the alternatives for that is that if you don't live in "interesting times," quote unquote, is that you are insignificant. The reality
 
 [00:12:26] Unknown speaker (Adam or Will):  
 You have to confront the fact that you are insignificant.

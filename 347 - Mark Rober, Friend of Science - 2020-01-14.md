@@ -1199,7 +1199,7 @@ Oh, just like to decompress.
 I guess after the firehose of production when I finished MythBusters, Paget Brewster told me that I was going to become unhinged. She was like, I was on a show for six years, and when I stopped, like the whole world changed, and I wasn't ready for it. And so this is one production cycle, but. Still at the end of it, you're going to be like, so like plan a trip away somewhere or give yourself some time off.
 
 [00:37:35] Mark Rober:  
-Well, For MythBusters, then was it like how many months were you on and then off?
+Well, for MythBusters, then was it like how many months were you on and then off?
 
 [00:37:40] Norm:  
 It was just nonstop.

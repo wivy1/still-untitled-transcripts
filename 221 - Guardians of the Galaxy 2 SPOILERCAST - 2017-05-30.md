@@ -455,7 +455,7 @@ Yes
 That that yeah I mean
 
 [00:12:49] Norm:  
-I mean the name of the I mean it's obviously inspired based on a Marvel comic but it's called Guardians of the Galaxy so I think a lot of the mainstream audience at least in the first film had an expectation of what does it mean that this is a quote unquote super team that Saves the galaxy, but that's not what it's all about at all. The saving of the galaxy is merely incidental. They don't intend. They don't set out to do that.
+I mean the name of the I mean it's obviously inspired based on a Marvel comic but it's called Guardians of the Galaxy so I think a lot of the mainstream audience at least in the first film had an expectation of what does it mean that this is a quote unquote super team that saves the galaxy? But that's not what it's all about at all. The saving of the galaxy is merely incidental. They don't intend. They don't set out to do that.
 
 [00:12:49] Adam:  
 Right.

@@ -326,7 +326,7 @@ I remember.
 John Knoll is the head. It's his face in all the X-wings.
 
 [00:09:45] Adam:  
-Oh, He is every X-wing pilot there. That is membership has its privileges, right?
+Oh, he is every X-wing pilot there. That is membership has its privileges, right?
 
 [00:09:51] Will:  
 That’s good, right? Yeah.

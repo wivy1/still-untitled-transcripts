@@ -26,7 +26,7 @@ Welcome back to the podcast, and welcome back to San Francisco. This is going up
 This is. So we are all back from the Thanksgiving holiday. If you're in the states, of course. I think Canadians had it what a month ago, or something like that.
 
 [00:00:19] Adam:  
-Yeah, They have a different type of Thanksgiving, but yeah, it was about a month ago.
+Yeah, they have a different type of Thanksgiving, but yeah, it was about a month ago.
 
 [00:00:23] Norm:  
 And so the trees are going up now. That's traditionally

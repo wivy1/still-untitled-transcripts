@@ -62,7 +62,7 @@ The Truman Show?
 No,
 
 [00:00:29] Norm:  
-No. Oh, The podcast.
+No. Oh, the podcast.
 
 [00:00:29] Adam:  
 I'm just talking about the beginning of this podcast.
@@ -1538,4 +1538,4 @@ And we’ll see you all coming soon. Bye
 Bye.
 
 [00:34:15] Will:  
-Oh, We don’t have to wave because the camera’s off. Oh, sorry, the camera is off. That was my bad. See you guys next week.
+Oh, we don’t have to wave because the camera’s off. Oh, sorry, the camera is off. That was my bad. See you guys next week.

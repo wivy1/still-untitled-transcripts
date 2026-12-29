@@ -143,7 +143,7 @@ Is that what they're calling it? Is that what the kids call it? TROS?
 Maybe TROS. TROS. The Rise of Skywalker.
 
 [00:01:56] Adam:  
-TROS. It rises, So we just got back from it.
+TROS. It rises. So we just got back from it.
 
 [00:02:01] Will:  
 We literally went to [unclear: a talk / a hot / an all-night] show.

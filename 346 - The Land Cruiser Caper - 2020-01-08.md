@@ -1445,7 +1445,7 @@ Right?
 And you're never prepared for it, and so when suddenly they're being shot at. It's it's like a slap punch.
 
 [00:33:18] Adam:  
-Oh, That's really cool.
+Oh, that's really cool.
 
 [00:33:19] Will:  
 Sounds like the inverse of the Thin Red Line, right? Where it's just a bunch of sitting around talking, and then all of a sudden somebody gets shot out of nowhere, and then they go back. They're like, oh well.

@@ -29,7 +29,7 @@ We missed you. Welcome, everyone. Yeah, welcome all back.
 I feel like I missed a couple episodes there, but I watched one of them and it was really great.
 
 [00:00:29] Adam:  
-Well, The other one's so much better.
+Well, the other one's so much better.
 
 [00:00:30] Will:  
 Okay, which one? Which one? Which one's the good one?

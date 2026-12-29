@@ -437,7 +437,7 @@ Have you not seen it?
 We'll have to agree to disagree.
 
 [00:08:23] Norm:  
-Well, It's fantastic.
+Well, it's fantastic.
 
 [00:08:23] Will:  
 No, I haven't seen it.

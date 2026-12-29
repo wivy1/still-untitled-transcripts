@@ -302,7 +302,7 @@ And then fear of public speaking are usually tied for one and two.
 Yeah, and I don't suffer from a fear of public speaking.
 
 [00:04:59] Will:  
-Well, You do a lot of it at this point.
+Well, you do a lot of it at this point.
 
 [00:04:59] Adam:  
 I do a lot of it.

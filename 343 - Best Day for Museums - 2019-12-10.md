@@ -1034,7 +1034,7 @@ Yeah,
 Yeah, and that I noticed that a couple of episodes ago, of like, something's not quite like. There's a piece of the story.
 
 [00:24:02] Will:  
-Well, The nostalgia episode has a little bit of that.
+Well, the nostalgia episode has a little bit of that.
 
 [00:24:03] Adam:  
 Yeah.

@@ -221,7 +221,7 @@ So I didn't see Twelve Years a Slave, but I watched Gravity again on Saturday ni
 Yeah, it's. And
 
 [00:03:56] Norm:  
-Whether that's on IMAX, Or not on IMAX.
+Whether that's on IMAX, or not on IMAX.
 
 [00:04:09] Will:  
 Whether that's an IMAX thing, I think it's actually that it's story beats that I wasn't expecting going in.
@@ -428,7 +428,7 @@ Steve McQueen, and we were all laughing. We were laughing about it. And I was li
 It's pronounced Jif, Adam.
 
 [00:07:40] Norm:  
-No, It's GIF.
+No, it's GIF.
 
 [00:07:41] Adam:  
 GIF. GIF. GIF.

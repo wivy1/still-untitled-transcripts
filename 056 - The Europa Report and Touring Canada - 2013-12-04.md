@@ -341,7 +341,7 @@ The first two thirds is fantastic.
 I've heard about that.
 
 [00:17:31] Will:  
-Yeah, It's worth watching the first two thirds.
+Yeah, it's worth watching the first two thirds.
 
 [00:17:33] Norm:  
 It's a movie that I think like Europa Report kind of borrows a little from in terms of trying to be a realistic, large crew long distance mission.

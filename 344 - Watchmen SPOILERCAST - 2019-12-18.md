@@ -272,7 +272,7 @@ What?
 Yeah,
 
 [00:05:49] Adam:  
-Yeah, He has a cameo.
+Yeah, he has a cameo.
 
 [00:05:51] Norm:  
 He's. I mean. He's the lawyer.
@@ -320,7 +320,7 @@ Oh, and I remember watching American Werewolf in London, and I was such an adept
 Yeah.
 
 [00:06:38] Will:  
-Oh, You should see Knives Out. It's really good.
+Oh, you should see Knives Out. It's really good.
 
 [00:06:41] Adam:  
 I will. I will. I will. I am. We don't get out to the movies a lot, and also I've been watching a crap ton of television.

@@ -326,7 +326,7 @@ That was. I can't wait for season three.
 Okay,
 
 [00:08:51] Norm:  
-What a nice. I mean. It is a show that does not. It starts off with a premise, and I know we talked about the show a bunch. It starts off with a premise, but does not stick just with that one premise.
+What a nice. I mean, it is a show that does not. It starts off with a premise, and I know we talked about the show a bunch. It starts off with a premise, but does not stick just with that one premise.
 
 [00:09:00] Adam:  
 No, we’re now on, we're now on a third premise.

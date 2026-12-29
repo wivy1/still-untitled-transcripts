@@ -512,7 +512,7 @@ Of the Force Awakens, seems to be one create a satisfying sequel,
 Right.
 
 [00:12:13] Norm:  
-And this isn't just a prequel. This is actually a sequel, which I think is even harder to do than a prequel. A satisfying sequel for the fans of the original, of which there are legion, and two create a new story that for someone who's maybe six years old or seven years old or eight years old, who's watching this movie for the first time, this can be their " quote unquote" Star Wars, the trilogy, the original trilogy for them.
+And this isn't just a prequel. This is actually a sequel, which I think is even harder to do than a prequel. A satisfying sequel for the fans of the original, of which there are legion, and two create a new story that for someone who's maybe six years old or seven years old or eight years old, who's watching this movie for the first time, this can be their quote unquote "Star Wars," the trilogy, the original trilogy for them.
 
 [00:12:38] Adam:  
 And yet, does not pander to a bunch of kids buying toys. It doesn't give us Shia LaBeouf as Indiana Jones's son kind of bullshit. And also, let me just say. Like when I say the paragons of clever cinema, I mean I love Star Wars and I love Empire for two totally different reasons. I mean, Star Wars is a hungry little movie, and I and aesthetically, forget about it. But Empire is wonderful, and I love. I sorry, I'm just gonna. But I loved Kasdan’s, Kasdan’s writing. This is one of the best screenplays he's written in a long time, I think. And I just I loved hearing Han Solo's voice come out of Harrison Ford so well.

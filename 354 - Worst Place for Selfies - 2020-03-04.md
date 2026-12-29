@@ -113,7 +113,7 @@ Oh yeah, you know. The best content is one where you're just like I never even k
 Well, like the early episodes, a lot of them were about San Francisco. Like the San Francisco stairs one is like yeah the epitome of an early 99 PI episode.
 
 [00:03:16] Adam:  
-The circles, The brick circle cisterns.
+The circles, the brick circle cisterns.
 
 [00:03:19] Will:  
 I love that one. Yeah. Because it's like I've seen these brick circles on the ground in San Francisco for the 20 years I've lived there.

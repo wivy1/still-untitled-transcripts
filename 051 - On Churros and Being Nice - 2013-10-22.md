@@ -566,7 +566,7 @@ Yes, in New York, but that's all because we've all agreed not to shoot each othe
 Fair enough.
 
 [00:13:53] Norm:  
-We got to that point, We're ready.
+We got to that point. We're ready.
 
 [00:13:54] Adam:  
 But in your car, you totally do it. Yeah.
