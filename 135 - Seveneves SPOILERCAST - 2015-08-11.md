@@ -1202,7 +1202,7 @@ It's a lovely
 that secret between us.
 
 [00:35:01] Will:  
-It's funny. I love like I have loved many many Neal Stephenson books over the years: Diamond Age, Snow Crash, Cryptonomicon. I even like the Baroque stuff, which is a little. And I love Anathem. I love Reamde.
+It's funny. I have loved many many Neal Stephenson books over the years: Diamond Age, Snow Crash, Cryptonomicon. I even like the Baroque stuff, which is a little. And I love Anathem. I love Reamde.
 
 [00:35:14] Adam:  
 Super wonderful.
