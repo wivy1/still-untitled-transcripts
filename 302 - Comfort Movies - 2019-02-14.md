@@ -197,7 +197,7 @@ This was very much that, and very much look, Fresh Air is a it's a terrific mach
 But it's fun, like having heard a lot of people interview you over the years. Like it's fun when they ask questions that are both new questions or new brand new questions or questions that approach from a different angle than you've ever heard before.
 
 [00:05:31] Adam:  
-He asked a specific question, which was, " What is it about you that drove Jamie crazy?" And a lot of people don't ask that.
+He asked a specific question, which was, "What is it about you that drove Jamie crazy?" And a lot of people don't ask that.
 
 [00:05:37] Will:  
 You always hear the other one. Why do you and Jamie not like each other?

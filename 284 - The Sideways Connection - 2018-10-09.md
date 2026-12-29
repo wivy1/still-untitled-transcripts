@@ -56,7 +56,7 @@ The thing that confirmed it, because I know your gait, I know your hat, but that
 Yeah, yeah.
 
 [00:02:28] Norm:  
-And I went through the neurotic, even though I was 99% sure it was you. I didn't want the 1% that it wouldn't be until I saw the helmet bag, and I was like, " Wait, 100%! I can tap you on the shoulder now."
+And I went through the neurotic, even though I was 99% sure it was you. I didn't want the 1% that it wouldn't be until I saw the helmet bag, and I was like, "Wait, 100%! I can tap you on the shoulder now."
 
 [00:02:39] Adam:  
 So yeah, I made a custom helmet bag out of an old airbag and some quilted broadcloth, which I didn't even know was a thing. Quilted broadcloth is something Ryan Nagata just introduced me to as a way to fill out spacesuits or other costume-type stuff. I didn't know you could buy it pre-quilted. So I bought a few yards and I finished the ACES helmet behind us here. Both of these last Wednesday, and then Wednesday afternoon I had an extra three hours. So I made a helmet bag with an aluminum bottom that was a 14-inch baking pan, and that's how I hand carried the helmet all the way to New York and back.
@@ -218,7 +218,7 @@ Yeah,
 Big shout outs to Alicia and our handlers Matt and yeah,
 
 [00:11:04] Adam:  
-Amazing, wonderful, wonderful folks. Can't wait to see them next year. So as I'm leaving, they were like, " Do you have a car waiting for you?" I'm like, " No." They're like, " You're just going to walk out there in the street?" I'm like, " Yeah." And the thing that I've learned, and maybe I shouldn't give this away, is that no one's looking for me leaving the place. If everyone's leaving and I'm leaving with them, people aren't looking to see who's next to them. So frequently, as I'm leaving, every time I’m leaving New York Comic Con, it’s happened all three years, I'll be like a block and a half away walking with a group of people, and one of them will turn around and be like, " Whoa!"
+Amazing, wonderful, wonderful folks. Can't wait to see them next year. So as I'm leaving, they were like, "Do you have a car waiting for you?" I'm like, "No." They're like, "You're just going to walk out there in the street?" I'm like, "Yeah." And the thing that I've learned, and maybe I shouldn't give this away, is that no one's looking for me leaving the place. If everyone's leaving and I'm leaving with them, people aren't looking to see who's next to them. So frequently, as I'm leaving, every time I’m leaving New York Comic Con, it’s happened all three years, I'll be like a block and a half away walking with a group of people, and one of them will turn around and be like, "Whoa!"
 
 [00:11:38] Kishore:  
 And this con is timed right for those special New York nights where it's like beautiful out. It's real walkable weather. It was like 70 degrees. We're walking down the street at like 11, 12.
@@ -254,7 +254,7 @@ Yeah.
 So anything catch your eye? You only had one eye exposed.
 
 [00:12:53] Adam:  
-We only had one eye exposed. And frankly, the Deathstroke mask that I had was a left eye open, which is difficult for me because I'm right eye dominant. So my I kept on banging into people, and I kept on apologizing. People were very nice. They were like, " It's I was like, sorry." They’re like, " It’s Comic Con." Look, I continue. I noticed that New York this year. I noticed that New York has a much stronger superhero theme. There's a lot more focus on superheroes specifically over San Diego Comic Con, but there's also a lot of great superhero mashups. I saw a couple of female M'Baku's, which I thought was a really great a great mashup there, a gender gender bent costume. I love the really weird like I love the pink Darth Vaders. I love you know that kind of stuff.
+We only had one eye exposed. And frankly, the Deathstroke mask that I had was a left eye open, which is difficult for me because I'm right eye dominant. So my I kept on banging into people, and I kept on apologizing. People were very nice. They were like, "It's I was like, sorry." They’re like, "It’s Comic Con." Look, I continue. I noticed that New York this year. I noticed that New York has a much stronger superhero theme. There's a lot more focus on superheroes specifically over San Diego Comic Con, but there's also a lot of great superhero mashups. I saw a couple of female M'Baku's, which I thought was a really great a great mashup there, a gender gender bent costume. I love the really weird like I love the pink Darth Vaders. I love you know that kind of stuff.
 
 [00:13:43] Kishore:  
 Does any part of you get jaded after going to so many Comic Cons about just like the wealth of costumes?
@@ -407,7 +407,7 @@ And it was awesome because there was a moment when I was going to take a photo o
 You pointed out the scarf was really well thought through and draped,
 
 [00:23:32] Adam:  
-and actually every last bit of her costume - from the bullet belt to the leather jacket and the way it was tucked in - you're absolutely right. She had crawled over every last detail, and that that just it never gets old. I met Jane. I met one of my favorite humans. I met Jenny Slate. In the green room upstairs, you might know Jenny Slate from Marcel the Shell. My wife and I are big fans of a film she made a few years ago called Obvious Child. A really amazing. If you want, if you think the romantic comedy is dead because, well, we haven't had a good one in a long time, I would exhort you to watch Obvious Child. It is a an affecting, and intense, and beautiful, and really sweet romantic comedy. And I got to see her and say, " I love you. I think you're amazing. All success to you. Okay, bye." I didn't even ask for a selfie.
+and actually every last bit of her costume - from the bullet belt to the leather jacket and the way it was tucked in - you're absolutely right. She had crawled over every last detail, and that that just it never gets old. I met Jane. I met one of my favorite humans. I met Jenny Slate. In the green room upstairs, you might know Jenny Slate from Marcel the Shell. My wife and I are big fans of a film she made a few years ago called Obvious Child. A really amazing. If you want, if you think the romantic comedy is dead because, well, we haven't had a good one in a long time, I would exhort you to watch Obvious Child. It is a an affecting, and intense, and beautiful, and really sweet romantic comedy. And I got to see her and say, "I love you. I think you're amazing. All success to you. Okay, bye." I didn't even ask for a selfie.
 
 [00:24:24] Kishore:  
 I wonder, does she have like a project that's like in the Comic Con realm?

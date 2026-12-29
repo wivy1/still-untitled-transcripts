@@ -254,7 +254,7 @@ Mario. Sorry, Han Han. I you know. Oh my god. I'm indifferent.
 This is Jeff all over again.
 
 [00:07:29] Adam:  
-Jef. It's pronounced Jef. Jef. Jef. So this Mario comes over, and I'm like, " Wow, Mario is really committed." And Mario leans into me and goes, " Remember the Albert Hall in London?" And I'm like, " What?" And it turns out it's Benny Wong, the actor,
+Jef. It's pronounced Jef. Jef. Jef. So this Mario comes over, and I'm like, "Wow, Mario is really committed." And Mario leans into me and goes, "Remember the Albert Hall in London?" And I'm like, "What?" And it turns out it's Benny Wong, the actor,
 
 [00:07:49] Norm:  
 Benedict Wong,
@@ -311,7 +311,7 @@ That's so good.
 Yeah. It's so good. I don't think you troll enough with your incognitos, Adam.
 
 [00:09:09] Adam:  
-I think you are right. No, I watched that and I was like, " Man, I need to step up my game." Mark Hamill just schooled me.
+I think you are right. No, I watched that and I was like, "Man, I need to step up my game." Mark Hamill just schooled me.
 
 [00:09:14] Will:  
 You got a Cheeto next year.
@@ -587,7 +587,7 @@ Beautiful,
 Modeled in ZBrush. But then there were some really creative takes on them. One was a porg island, like
 
 [00:16:24] Adam:  
-Oh my god, with animatronic porgs that like yelled. And then one that was facing you, and you were like, " What happens to that porg?" And he turns all the way around, and it's a roasted porg.
+Oh my god, with animatronic porgs that like yelled. And then one that was facing you, and you were like, "What happens to that porg?" And he turns all the way around, and it's a roasted porg.
 
 [00:16:33] Norm:  
 Yeah.
@@ -911,7 +911,7 @@ It's too bad. It's too bad you couldn't get something good.
 Name
 
 [00:23:37] Adam:  
-By Ben Acker. Yeah, Ben Acker came up with the title * Farewell to Arms*, and we all laughed, and then we were like, " No, really, that's a great title. We should go with it." And then Norm was like on the phone, like, " Yeah, let's do it. Let's put it in the cut."
+By Ben Acker. Yeah, Ben Acker came up with the title * Farewell to Arms*, and we all laughed, and then we were like, "No, really, that's a great title. We should go with it." And then Norm was like on the phone, like, "Yeah, let's do it. Let's put it in the cut."
 
 [00:23:48] Norm:  
 Half hour before it was shown at Comic Con, we came. The name came in,

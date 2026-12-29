@@ -83,7 +83,7 @@ Yeah,
 On the finish. But no, I had to bow out on that one.
 
 [00:01:33] Adam:  
-I remember once having it wasn't food poisoning. I was just hungover. But I went into work at ILM, and I was so hungover, I kept having to visit the bathroom to throw up. And at one point, I think Danny Wagner said to me, " You know, we can put your workbench in the bathroom." Clearly, they yeah they were all smiling as I came out.
+I remember once having it wasn't food poisoning. I was just hungover. But I went into work at ILM, and I was so hungover, I kept having to visit the bathroom to throw up. And at one point, I think Danny Wagner said to me, "You know, we can put your workbench in the bathroom." Clearly, they yeah they were all smiling as I came out.
 
 [00:01:58] Norm:  
 There's an old Chinese saying: " Lazy people are full of shit and pee shooting." Yeah. Because they use the bathroom so often as a way to get out of doing their work.
@@ -560,7 +560,7 @@ He made the pickup truck from Squidbillies. It was maybe seven feet long, and hi
 Right?
 
 [00:14:58] Bill:  
-So he said, " I'm going to throw it away." Went to the hotel and said, " Look, I'm just going to throw this in your dumpster." And they said, " No, you can't do that." And he's like, " Very well." And he took it out into the street and parked it in a parking spot, and walked away.
+So he said, "I'm going to throw it away." Went to the hotel and said, "Look, I'm just going to throw this in your dumpster." And they said, "No, you can't do that." And he's like, "Very well." And he took it out into the street and parked it in a parking spot, and walked away.
 
 [00:15:13] Adam:  
 Wow! Amazing.
@@ -638,7 +638,7 @@ And I think that goes to the idea that maybe you undervalued your work.
 Oh yeah, but I definitely did.
 
 [00:19:25] Adam:  
-But I also kind of went to school on other people's dime. Like one of the earliest, actually, one of the earliest deals that I regularly made. So San Francisco in the early '90s, big theater town, and theaters are famous for never having any dough. So they'd be like, " Could you make us a bucket that looks like it's full of water for maybe $75? You know, it'd be like dirt cheap." So one of the things I would do with a lot of smaller theaters that were even smaller than that is I would say, " I'll build your prop for free if you pay for materials," and then and I get to keep the prop when it's done. So I invest in it because I want to make something that I want. I get materials for my shop, and the labor is. I'm just having fun.
+But I also kind of went to school on other people's dime. Like one of the earliest, actually, one of the earliest deals that I regularly made. So San Francisco in the early '90s, big theater town, and theaters are famous for never having any dough. So they'd be like, "Could you make us a bucket that looks like it's full of water for maybe $75? You know, it'd be like dirt cheap." So one of the things I would do with a lot of smaller theaters that were even smaller than that is I would say, " I'll build your prop for free if you pay for materials," and then and I get to keep the prop when it's done. So I invest in it because I want to make something that I want. I get materials for my shop, and the labor is. I'm just having fun.
 
 [00:20:04] Bill:  
 Oh yeah, I still have. We did the District Nine gun three or four years ago,
@@ -689,7 +689,7 @@ I had this recently. I hired a young designer to do the patches for my EDC bag, 
 Yeah.
 
 [00:21:18] Adam:  
-So I called up. There's a wonderful designer who's been riding Jack at Twitter really hard for the last few months, Mike Monteiro. He's an amazing designer, and he writes a lot on design and how to deal with clients, how to charge. So I called him up, and I was like, " Hey, this young designer." And Mike gave me counsel in that, and I have given others, as I'm sure you guys both have, about like what is X worth? What is this thing that I do for a living worth? Because yeah, at the beginning, you have no idea. I remember making a prototype for Galoob, and they were like, " We've got $ 1,800 to pay for this prototype," and I was like, " What a score!" And I like barely broke even on that thing.
+So I called up. There's a wonderful designer who's been riding Jack at Twitter really hard for the last few months, Mike Monteiro. He's an amazing designer, and he writes a lot on design and how to deal with clients, how to charge. So I called him up, and I was like, "Hey, this young designer." And Mike gave me counsel in that, and I have given others, as I'm sure you guys both have, about like what is X worth? What is this thing that I do for a living worth? Because yeah, at the beginning, you have no idea. I remember making a prototype for Galoob, and they were like, " We've got $ 1,800 to pay for this prototype," and I was like, "What a score!" And I like barely broke even on that thing.
 
 [00:21:58] Bill:  
 I did a Kickstarter a few years ago. I designed a space gun kit, and I think it made like $30,000, which was astonishing.
@@ -740,7 +740,7 @@ What happened to all of it?
 Kickstarter success.
 
 [00:22:44] Adam:  
-Yeah. So back in the day, I had a loft space, and a guy I knew who was a television producer called me up, and he goes, " Hey, um, I need to build some flats. Could I rent your space to build some flats?" And I said, " Yeah." And he's like, " Cool, I'm willing to pay this." And I was like, " Cool, all right, $200 a day to rent my thing." And he's like, " Now I'm hoping that you can do the building." And I was like, " What?" He's like, " No, I'm willing to pay. I'm willing to pay." And it was a full room set, a full room as a set. And I think he wanted to pay me like $9,000 or something like that. No, wait, yeah, something like that. And to me, that sounded like an absolute Midas King's ransom worth of money. But I called up my friend Todd Bright. Was an experienced scenic artist, and I was like, " Todd, what's wrong with this picture?" And he's like, " Oh, they're totally screwing you. That is easily a $20,000 job, and not even forget about the show. They are totally screwing you, given the who it was and what they were doing it for, because it was for a big corporate job." And he's like, " And thank God he counseled me through negotiating a reasonable price for this."
+Yeah. So back in the day, I had a loft space, and a guy I knew who was a television producer called me up, and he goes, "Hey, um, I need to build some flats. Could I rent your space to build some flats?" And I said, "Yeah." And he's like, "Cool, I'm willing to pay this." And I was like, "Cool, all right, $200 a day to rent my thing." And he's like, "Now I'm hoping that you can do the building." And I was like, "What?" He's like, "No, I'm willing to pay. I'm willing to pay." And it was a full room set, a full room as a set. And I think he wanted to pay me like $9,000 or something like that. No, wait, yeah, something like that. And to me, that sounded like an absolute Midas King's ransom worth of money. But I called up my friend Todd Bright. Was an experienced scenic artist, and I was like, "Todd, what's wrong with this picture?" And he's like, " Oh, they're totally screwing you. That is easily a $20,000 job, and not even forget about the show. They are totally screwing you, given the who it was and what they were doing it for, because it was for a big corporate job." And he's like, "And thank God he counseled me through negotiating a reasonable price for this."
 
 [00:23:52] Norm:  
 Wow. Yeah.
@@ -794,7 +794,7 @@ Back when I was freelancing, I took on both Jamie Hyneman and Industrial Light a
 Yep.
 
 [00:25:22] Adam:  
-And again, it sounds like a lot of money when you think, " Wow, I'm going to charge someone $2,000 for something that takes me four days." That sounds like a lot because I've never been paid $1,000 a day to do anything or $500 a day to do anything. And in the end, you will find you're not rolling in the dough
+And again, it sounds like a lot of money when you think, "Wow, I'm going to charge someone $2,000 for something that takes me four days." That sounds like a lot because I've never been paid $1,000 a day to do anything or $500 a day to do anything. And in the end, you will find you're not rolling in the dough
 
 [00:25:40] Norm:  
 Because you're not working necessarily
@@ -1253,13 +1253,13 @@ So much fun.
 How to actually make this short film.
 
 [00:38:10] Adam:  
-Bucket list day. We're on. We're out there shooting, and they're like, " Okay, Richard Taylor and Peter Jackson have arrived. What do you want to do with them?"
+Bucket list day. We're on. We're out there shooting, and they're like, "Okay, Richard Taylor and Peter Jackson have arrived. What do you want to do with them?"
 
 [00:38:18] Norm:  
 Yeah, oh, they're going to actually direct? Wow. Okay.
 
 [00:38:22] Adam:  
-Joey and Norm and I are all like, " Okay, what do we do?" Play cool. Be cool. Be cool.
+Joey and Norm and I are all like, "Okay, what do we do?" Play cool. Be cool. Be cool.
 
 [00:38:25] Norm:  
 And then also the video of the assembly you did with our friend Jen Schachter at NomCon, making the Rosie statue. That's going to go up this week as well.

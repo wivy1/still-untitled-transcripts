@@ -188,7 +188,7 @@ They're like, if I have to explain how you poop on the ISS one fucking more time
 So you would never see them do that, though. And Adam, he doesn’t want to be the greatest guitarist on Earth, off Earth. Off Earth, yes, exactly. I think it's he set the high bar.
 
 [00:05:06] Adam:  
-You, when you talk about the pooping, last year I was at Johnson Space Center. I was at both Kennedy and Johnson, but it was Johnson that I was hanging out with Kjell Lindgren at the Neutral Buoyancy Lab, and he took me into the shuttle mockup and showed me just how tiny the living quarters are on the shuttle. It's terrifying. It's like smaller than an Econo van. Yeah. And he's like, and here's the toilet, and you just get this curtain, and you have to use this video camera to aim the suction cup. You literally and there's this pause, and he goes, " Yeah, you get to know yourself better than you ever wanted to."
+You, when you talk about the pooping, last year I was at Johnson Space Center. I was at both Kennedy and Johnson, but it was Johnson that I was hanging out with Kjell Lindgren at the Neutral Buoyancy Lab, and he took me into the shuttle mockup and showed me just how tiny the living quarters are on the shuttle. It's terrifying. It's like smaller than an Econo van. Yeah. And he's like, and here's the toilet, and you just get this curtain, and you have to use this video camera to aim the suction cup. You literally and there's this pause, and he goes, "Yeah, you get to know yourself better than you ever wanted to."
 
 [00:05:43] Norm:  
 Yeah, That's a different type of out-of-body experience that not many people want.

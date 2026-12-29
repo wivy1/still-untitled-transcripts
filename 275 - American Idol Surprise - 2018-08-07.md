@@ -116,7 +116,7 @@ Remember once. Oh my god! Here's how tidy Jamie Hyneman is about, and how unsent
 A plow essentially.
 
 [00:01:22] Adam:  
-Yeah, the plow. And so when it came time to do it again, I was like, " Well, so you've got the files, right?" And he's like, " No, I threw them out."
+Yeah, the plow. And so when it came time to do it again, I was like, "Well, so you've got the files, right?" And he's like, "No, I threw them out."
 
 [00:02:21] Will:  
 I wish I could be that. I wish I could do that. Like 80 k
@@ -452,7 +452,7 @@ And then one of the kids was asked during one of the interviews, " Why kids? Why
 Man, that's awesome.
 
 [00:11:36] Adam:  
-I was like, " Holy cow!"
+I was like, "Holy cow!"
 
 [00:11:41] Will:  
 How old?
@@ -677,7 +677,7 @@ You're right. You're right.
 Yeah, because why would you not put on the show six times a week if you can?
 
 [00:17:58] Adam:  
-So what we did was we faked a phone call while we were watching American Idol, the penultimate episode. We faked a phone call, which I had to go to L. A. The following, and we couldn't watch it. And the boys were like, " No," and I was like, " Okay, wait. Why don't you guys come with us?" And then you can watch it in the hotel room, and I'll make it right after the meeting. And I'm like, " Oh, great, great, great. Okay, cool." So we go to stay at the Biltmore around the corner.
+So what we did was we faked a phone call while we were watching American Idol, the penultimate episode. We faked a phone call, which I had to go to L. A. The following, and we couldn't watch it. And the boys were like, " No," and I was like, "Okay, wait. Why don't you guys come with us?" And then you can watch it in the hotel room, and I'll make it right after the meeting. And I'm like, "Oh, great, great, great. Okay, cool." So we go to stay at the Biltmore around the corner.
 
 [00:18:22] Norm:  
 Yeah, susceptible.
@@ -902,7 +902,7 @@ Well, and there's
 Entertainment value.
 
 [00:22:40] Adam:  
-That was the loveliest thing about becoming friends with Hodgman was I remember him and my wife and I eating at a restaurant, and towards the end of the meal, all three of us were like, " It's delightful to to spend time with someone who takes television as seriously as we do."
+That was the loveliest thing about becoming friends with Hodgman was I remember him and my wife and I eating at a restaurant, and towards the end of the meal, all three of us were like, "It's delightful to to spend time with someone who takes television as seriously as we do."
 
 [00:22:55] Will:  
 Wow. Well, so then you also need somebody who's willing to stir the pot. You need somebody who's going to be kind of a pain in the ass and who's going to make the principal decision. Yeah,
@@ -1346,7 +1346,7 @@ And the right moment in time, and with internet,
 When the last time we saw him do stand up, he was like, " Man, that sketch has just ruined my life." He's like, " I walk down the street with my kids, and people keep calling. Maybe you could refrain from calling me bitch in front of my kids."
 
 [00:30:52] Will:  
-Yeah, it's like the Eddie Murphy bit when he when he starts at the beginning of I can't remember which of the stand up specials, but he's like, " If you expect me to put on the buckwheat win, you are going to be really disappointed." Take your kids and get the fuck out right now.
+Yeah, it's like the Eddie Murphy bit when he when he starts at the beginning of I can't remember which of the stand up specials, but he's like, "If you expect me to put on the buckwheat win, you are going to be really disappointed." Take your kids and get the fuck out right now.
 
 [00:31:06] Adam:  
 I will say, I heard a lovely thing from a friend of mine who's a comedy writer in LA, who said that Eddie Murphy. You'll be happy to know, even though he doesn't do stand up and isn't interested in doing stand up, is still the funniest guy you've ever met.

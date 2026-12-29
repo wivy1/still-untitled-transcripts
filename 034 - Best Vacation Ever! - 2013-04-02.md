@@ -143,7 +143,7 @@ Yeah,
 With three feet in the ground.
 
 [00:02:23] Adam:  
-If anybody, so it's clearly a manufactured item. They didn't just make this for the movie. So if anyone knows where we can get this movie was shot in. Sorry, tho-those scenes weren't shot in Switzerland. I can't remember where they were exactly filmed,
+If anybody, so it's clearly a manufactured item. They didn't just make this for the movie. So if anyone knows where we can get this movie was shot in. Sorry, those scenes weren't shot in Switzerland. I can't remember where they were exactly filmed,
 
 [00:02:35] Will:  
 But it was shot in like 2000, 2002?

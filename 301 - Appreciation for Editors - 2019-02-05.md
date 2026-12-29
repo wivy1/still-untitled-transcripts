@@ -425,7 +425,7 @@ No, I mean, you know, what else can you do?
 Yeah.
 
 [00:14:10] Adam:  
-You got. We got to talk about it because otherwise, we end up with people denying that things like mansplaining exists, and then you're just like, " What? There's no. How can you even start a discussion? "
+You got. We got to talk about it because otherwise, we end up with people denying that things like mansplaining exists, and then you're just like, "What? There's no. How can you even start a discussion?"
 
 [00:14:20] Will:  
 Well, I mean, so there's a conference, there's a festival in Portland every once in a while called XOXO. I think Norm, Norm, we've all been.
@@ -602,7 +602,7 @@ Layer in all that super graphics, and it added so much dimensionality. That stuf
 It's one of the reasons that like shows like No Reservations when Bourdain was doing was so good because they took that very seriously and every episode was like edited and shot differently and they experimented with the formats.
 
 [00:23:42] Adam:  
-And you felt the Guillermo del Toro. I asked him, " How do you run a an art department with 75 people? How do you tell each one of them what to draw? How is that possible? " And he said, " You got to give everyone a completely free rein within a very narrow bandwidth. " And it's a great way to talk about working with a team because you want people's ideas. You want them to bring their creativity and their point of view to your project. It's going to make it better when you have that diversity, all those diverse viewpoints.
+And you felt the Guillermo del Toro. I asked him, "How do you run a an art department with 75 people? How do you tell each one of them what to draw? How is that possible?" And he said, "You got to give everyone a completely free rein within a very narrow bandwidth." And it's a great way to talk about working with a team because you want people's ideas. You want them to bring their creativity and their point of view to your project. It's going to make it better when you have that diversity, all those diverse viewpoints.
 
 [00:24:17] Will:  
 It's funny. There was a post yesterday. I wish I could remember who did it, but basically they said, " Look. We all know that * Phantom Menace* is a terrible movie, but it's a terrible movie with incredible art direction. And if you look at like the diversity of the sets, like when you... and then they posted a series of stills, and it was like Naboo above water, Naboo below water, Coruscant, all the different places. You know, the Senate Chambers, which is the first place you saw that. Natalie Portman's costumes and like it is there. If you look at those stills, you're like, " Good God, man! This movie is amazing."
@@ -1250,7 +1250,7 @@ This is people shouldn't live here. This is not a good place. Of course, everybo
 Right.
 
 [00:40:19] Will:  
-" Ah, it's not that bad. It's you know, it's a little colder than normal right now, but it's not that. " And like you sneak up on them when they're talking to each other, like, " Jeez, it's so effing cold. I can't. Why? Why does anybody live here? This is terrible. " Anyway, stay safe.
+" Ah, it's not that bad. It's you know, it's a little colder than normal right now, but it's not that. " And like you sneak up on them when they're talking to each other, like, "Jeez, it's so effing cold. I can't. Why? Why does anybody live here? This is terrible." Anyway, stay safe.
 
 [00:40:33] Adam:  
 Stay safe.

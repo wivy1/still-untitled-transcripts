@@ -218,7 +218,7 @@ And then we ratified that friendship at a Wootstock.
 We did.
 
 [00:03:47] Ben:  
-Where. You said hello, and I said hello. You said I said we met at the thing. I have had pizza at your clubhouse, and you said, " Do you want to see the replica of a T Rex skull I just got?" And I said, " Of course I do." And we were like kids at a slumber party, best friends ever since.
+Where. You said hello, and I said hello. You said I said we met at the thing. I have had pizza at your clubhouse, and you said, "Do you want to see the replica of a T Rex skull I just got?" And I said, "Of course I do." And we were like kids at a slumber party, best friends ever since.
 
 [00:04:09] Adam:  
 Indeed.
@@ -629,7 +629,7 @@ I was going to try to, and I never made it out.
 Ah, okay.
 
 [00:11:31] Will:  
-But yeah, no, it was. I was. I saw it the opening weekend, and I was just utterly shocked at what I took my kid. I was like, " Let's go see Spider Man. This will be fun."
+But yeah, no, it was. I was. I saw it the opening weekend, and I was just utterly shocked at what I took my kid. I was like, "Let's go see Spider Man. This will be fun."
 
 [00:11:40] Adam:  
 How did she like it?
@@ -764,7 +764,7 @@ Okay. I mean, it was
 Call in.
 
 [00:13:46] Will:  
-Yeah. Don't worry. They'll let us know in the comments. I was really blown away, and and she looked over. My my six year old was like, " This movie looks really cool, Dad." And she was sitting on the edge of the seat, clapping. People were cheering when like different Spider Mans would appear. When Spider Gwen popped up for the first time, like the audience blew up. I was really really surprised. Like it's not a San Francisco movie audiences. I don't know if you've seen a lot of movies here, Ben.
+Yeah. Don't worry. They'll let us know in the comments. I was really blown away, and and she looked over. My my six year old was like, "This movie looks really cool, Dad." And she was sitting on the edge of the seat, clapping. People were cheering when like different Spider Mans would appear. When Spider Gwen popped up for the first time, like the audience blew up. I was really really surprised. Like it's not a San Francisco movie audiences. I don't know if you've seen a lot of movies here, Ben.
 
 [00:13:46] Ben:  
 I haven't.
@@ -860,7 +860,7 @@ That that
 No.
 
 [00:18:38] Will:  
-Well, I was just saying the thing about that movie is you watch it, and the whole time I was watching it in the theater, all I was thinking was, " How the hell did they get Sony to make this movie like over and over again?" Because Sony doesn't take chances like that on movies traditionally.
+Well, I was just saying the thing about that movie is you watch it, and the whole time I was watching it in the theater, all I was thinking was, "How the hell did they get Sony to make this movie like over and over again?" Because Sony doesn't take chances like that on movies traditionally.
 
 [00:18:51] Adam:  
 Right?
@@ -920,7 +920,7 @@ I laughed out loud when they had Venom's motivation.
 What?
 
 [00:19:57] Norm:  
-Venom's motivation on screen. Oh, there is a moment. I am going to go Spider Verse spoilers. Spider Man in general spoilers. Venom is a symbiote, and they have a you know relationship, right? As a character, and you try to define Venom as having its own personality in conflict with Eddie Brock having personality, and so it gets to a point of why does this Venom character care? Why does Venom character become an antihero in this world? And Venom literally says, " Because I am a loser, like you."
+Venom's motivation on screen. Oh, there is a moment. I am going to go Spider Verse spoilers. Spider Man in general spoilers. Venom is a symbiote, and they have a you know relationship, right? As a character, and you try to define Venom as having its own personality in conflict with Eddie Brock having personality, and so it gets to a point of why does this Venom character care? Why does Venom character become an antihero in this world? And Venom literally says, "Because I am a loser, like you."
 
 [00:20:29] Ben:  
 And then Venom plays, and then the credits roll. Yeah.
@@ -953,7 +953,7 @@ Patriot Act.
 Patriot Act, and it made me feel old because while I appreciate his wonderful charisma and terrific writing, it just had a tonality and a speed that made me feel ancient because I had no interest in watching that. I get that it's quality; it's just not for my generation. And I was a little afraid of Spider Verse that it might because it is at so many times at this frenetic pace that sometimes can initiate that. And yet, I also thought there was all this great quietude in it, all these great breaths that gave you time to reset before the next big thing happened.
 
 [00:21:36] Ben:  
-Walking into it, I was a little. I was like, " How do you do?" The great thing about Miles Morales's origin in the comics is that Peter Parker, Spider-Man, is his uncle Ben. Right.
+Walking into it, I was a little. I was like, "How do you do?" The great thing about Miles Morales's origin in the comics is that Peter Parker, Spider-Man, is his uncle Ben. Right.
 
 [00:21:36] Adam:  
 Oh, right.
@@ -1184,7 +1184,7 @@ You sent me into a three. Oh, I'm sorry. We should have started with where I saw
 Okay.
 
 [00:26:57] Ben:  
-And so coming out of it, this guy was like, " You sent me into a 3D picture without the glasses." And and the ticket taker was just like, " Yeah, okay."
+And so coming out of it, this guy was like, "You sent me into a 3D picture without the glasses." And and the ticket taker was just like, "Yeah, okay."
 
 [00:27:07] Norm:  
 Imagine that though.
@@ -1202,7 +1202,7 @@ True.
 It would.
 
 [00:27:17] Will:  
-I really - it's the first movie in a really long time I walked out of was like, " Man, I kind of wish I'd seen that in 3D."
+I really - it's the first movie in a really long time I walked out of was like, "Man, I kind of wish I'd seen that in 3D."
 
 [00:27:23] Adam:  
 I don't think we needed it.
@@ -1529,7 +1529,7 @@ Pretty good Spider Man. Yeah, he's the water guy,
 Doctor Wave.
 
 [00:36:20] Will:  
-Yeah, they're missing one. Yes, Doctor Wave. Sorry, they. He told me about the time a friend of his was like, " Hey, you need to go see this movie, Akira. It's a $2 billion live action movie that's animated." And that was the feeling I had walking out of this movie. Like this movie is a movie that is going to change the way people approach animation, just because of the way it's astounding how it was shot.
+Yeah, they're missing one. Yes, Doctor Wave. Sorry, they. He told me about the time a friend of his was like, "Hey, you need to go see this movie, Akira. It's a $2 billion live action movie that's animated." And that was the feeling I had walking out of this movie. Like this movie is a movie that is going to change the way people approach animation, just because of the way it's astounding how it was shot.
 
 [00:36:40] Ben:  
 Didn't they invent new form, like do ways to animate? Didn't they like patent?
@@ -1631,7 +1631,7 @@ All right.
 Uh oh. What I mean, there's so much to talk about potentially.
 
 [00:38:09] Will:  
-I really wish I had seen this less than a month ago. I can't remember. I remember walking out thinking, " Oh God, there's like 20 things I want to talk about."
+I really wish I had seen this less than a month ago. I can't remember. I remember walking out thinking, "Oh God, there's like 20 things I want to talk about."
 
 [00:38:15] Adam:  
 Um.

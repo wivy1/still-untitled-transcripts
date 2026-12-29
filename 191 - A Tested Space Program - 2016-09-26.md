@@ -596,7 +596,7 @@ It was gorgeous. The wind was really, really blustery. So at intermission, they 
 Wow.
 
 [00:22:18] Adam:  
-Because during the performance, so the screen is obviously rigged and to a to a truss work and it's it's roped on top and on the bottom it's also roped. But when the wind's blowing really strong, you don't want it to be perfectly secured because then you put too much stress on the framework.
+Because during the performance, so the screen is obviously rigged and to a truss work and it's roped on top and on the bottom it's also roped. But when the wind's blowing really strong, you don't want it to be perfectly secured because then you put too much stress on the framework.
 
 [00:22:18] Unknown speaker:  
 Yeah, yeah.

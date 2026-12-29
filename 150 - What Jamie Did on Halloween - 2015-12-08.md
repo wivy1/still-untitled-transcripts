@@ -551,7 +551,7 @@ Let's see. One, two, three, four.
 It would be each one of these stacks is $2,000 because it looks like they're 20.
 
 [00:11:37] Adam:  
-Well, no, no, no. So the that's $10,000 right there. Those are $100 chips. Yeah. So I've got 6 and 12, and there's 100. So I have 1,200 of these chips in all the denominations that they are in the movie Rounders, the greatest poker movie. I love it. It doesn't reflect. I look. It's it's poker. It's it's poker philosophy is a little off, but it's a brilliant, dramatic film. I love it.
+Well, no, no, no. So the that's $10,000 right there. Those are $100 chips. Yeah. So I've got 6 and 12, and there's 100. So I have 1,200 of these chips in all the denominations that they are in the movie Rounders, the greatest poker movie. I love it. It doesn't reflect. I look. It's poker. Its poker philosophy is a little off, but it's a brilliant, dramatic film. I love it.
 
 [00:12:01] Will:  
 Yes.

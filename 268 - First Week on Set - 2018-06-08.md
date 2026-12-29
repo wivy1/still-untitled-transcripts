@@ -71,7 +71,7 @@ Right.
 I'm kind of outing Norm here. We all have our proclivities, but yeah, like having somebody that he can having somebody that can guide him along the way is good for him.
 
 [00:02:04] Kayte:  
-I always try to be very like. Sort of non-confrontational, or like I ease people through things. I never want to be like, " This is how you do it," and I am going to show you what you don't know. It's like, " Hey, I am going to do this thing. You could ride along with me, and maybe you'll pick up a few things."
+I always try to be very like. Sort of non-confrontational, or like I ease people through things. I never want to be like, " This is how you do it," and I am going to show you what you don't know. It's like, "Hey, I am going to do this thing. You could ride along with me, and maybe you'll pick up a few things."
 
 [00:02:20] Will:  
 You know, it's funny
@@ -335,7 +335,7 @@ I bumped into someone walking around Maker Faire and I was like oh hey I wonder 
 So it feels like you're just slipping right back into your old routine
 
 [00:09:07] Adam:  
-No not the old routine there's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, " That worked. That one, we we need to figure out better ways to think about that one." And you know,
+No not the old routine there's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, "That worked. That one, we we need to figure out better ways to think about that one." And you know,
 
 [00:09:46] Will:  
 Do you sit down with the kids for that stuff too?
@@ -461,13 +461,13 @@ It was a very interesting experience. Monkeys ruled the train stations. The toil
 I just want to pause on that phrase. Monkeys ruled the train stations.
 
 [00:12:51] Kayte:  
-They rule it. There was a whole section where I was like, " Why isn't anybody standing there down there? Everybody's standing over here." So I start to walk further down the platform, and you just see them all start to come out from up above, and they're hanging off of railings, and they look mean,
+They rule it. There was a whole section where I was like, "Why isn't anybody standing there down there? Everybody's standing over here." So I start to walk further down the platform, and you just see them all start to come out from up above, and they're hanging off of railings, and they look mean,
 
 [00:13:05] Adam:  
 Like orcs from Moria.
 
 [00:13:07] Kayte:  
-Exactly. So I just sort of like quickly walked backwards towards my friends. I'm like, " Okay, I'm not gonna do this."
+Exactly. So I just sort of like quickly walked backwards towards my friends. I'm like, "Okay, I'm not gonna do this."
 
 [00:13:12] Adam:  
 Wow. Wow. Well, no, we're taking a different train.
@@ -848,7 +848,7 @@ Yeah, yeah. For sure,
 You can. It's Marion when Marion goes down and looks up. Oh, she's holding half of her shoe. That's the one where you can see the that all this reflection going on.
 
 [00:24:04] Kayte:  
-You know when you made the comment about Harrison Ford and all the shots that they show of him, like in the throes of zeal. I was at that screening with my friend, and it wasn't like as soon as the lights came up, she just turned to me and was like, " I think that's Harrison Ford's hottest movie ever." And I think it's like it's the culmination of all those shots of like close up of him, just like so excited about everything.
+You know when you made the comment about Harrison Ford and all the shots that they show of him, like in the throes of zeal. I was at that screening with my friend, and it wasn't like as soon as the lights came up, she just turned to me and was like, "I think that's Harrison Ford's hottest movie ever." And I think it's like it's the culmination of all those shots of like close up of him, just like so excited about everything.
 
 [00:24:27] Will:  
 Well, he's kind of sweaty and grimy the whole movie.

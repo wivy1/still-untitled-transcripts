@@ -968,7 +968,7 @@ Let’s. I mean, look. Okay. But they like those puzzles are designed to break p
 Yeah.
 
 [00:32:27] Will:  
-And like when you watch the Bake Off, and somebody gets frustrated and chucks their cake in the trash, and Mary Berry and Paul Hollywood were like, " Oh, I'm so sorry you threw it in the trash. "
+And like when you watch the Bake Off, and somebody gets frustrated and chucks their cake in the trash, and Mary Berry and Paul Hollywood were like, "Oh, I'm so sorry you threw it in the trash."
 
 [00:32:38] Kayte:  
 Yeah.
@@ -1022,22 +1022,22 @@ He's actually such a sweetheart.
 Really?
 
 [00:33:41] Kayte:  
-Where he's like, " There's no screaming. There's no yelling. "
+Where he's like, "There's no screaming. There's no yelling."
 
 [00:33:43] Adam:  
 But there's still some nut jobs that he has to dress down.
 
 [00:33:46] Kayte:  
-But a lot of times it's him just being like, " Hey, let's try and get your business back on track. "
+But a lot of times it's him just being like, "Hey, let's try and get your business back on track."
 
 [00:33:50] Adam:  
-Well, it's the Paris one with the entitled young woman. I feel oh totally okay to say that the entitled young woman trying to run a vegan restaurant in downtown Paris, right? Which is in and of itself with a cook who doesn't think that salt is okay to use. And Ramsay shows up and he like fires their bad chef, teaches them how to make a quiche and serve it repeatedly, and brings in this young Irish woman who's like 19 and she's just lightning in a bottle. And you can see how much Gordon appreciates her. And thinks she's great, and sets her up, and gives her this these recipes for success, and pun intended. And then when he checks back in six weeks later, the restaurant's shut down, and he's sitting on the steps of the restaurant with the young chef, and she's like, " Yeah, you know, she stopped listening to what you said, and it just deteriorated, and then they closed the doors." And Ramsay says, " Right, well, if they don't know what they've got in you here, I know what I've got in you, so I'm going to bring you to London and set you up in one of my kitchens."
+Well, it's the Paris one with the entitled young woman. I feel oh totally okay to say that the entitled young woman trying to run a vegan restaurant in downtown Paris, right? Which is in and of itself with a cook who doesn't think that salt is okay to use. And Ramsay shows up and he like fires their bad chef, teaches them how to make a quiche and serve it repeatedly, and brings in this young Irish woman who's like 19 and she's just lightning in a bottle. And you can see how much Gordon appreciates her. And thinks she's great, and sets her up, and gives her this these recipes for success, and pun intended. And then when he checks back in six weeks later, the restaurant's shut down, and he's sitting on the steps of the restaurant with the young chef, and she's like, "Yeah, you know, she stopped listening to what you said, and it just deteriorated, and then they closed the doors." And Ramsay says, "Right, well, if they don't know what they've got in you here, I know what I've got in you, so I'm going to bring you to London and set you up in one of my kitchens."
 
 [00:34:54] Will:  
 It's, I mean, that that kind of stuff is it's great. Yeah, it's like that's what reality TV should be.
 
 [00:34:59] Adam:  
-I also met I also have a friend who worked with Ramsay recently and told me, " Oh no, no, he his team loves him. He is he is the real deal. He's really great. He's awesome, and you'd love it."
+I also met I also have a friend who worked with Ramsay recently and told me, "Oh no, no, he his team loves him. He is he is the real deal. He's really great. He's awesome, and you'd love it."
 
 [00:35:10] Will:  
 Well, it's funny because it's one of those things we talked about. I think with you talked about with Dave Chang during the talking room, maybe about how the culture of kitchens has changed, and that kind of screaming and yelling behavior was if not tacitly approved, but kind of expected in a lot of cases, and it seems like that's maybe not as much the case anymore, at least in most kitchens.

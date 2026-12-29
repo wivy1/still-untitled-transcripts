@@ -107,7 +107,7 @@ And there are multiple. There's no right way, right? Like so. After you and Joey
 The video is on the site. You should go check it.
 
 [00:04:31] Adam:  
-Yeah, it's really worth seeing because it's a level of narrative storytelling that I think you indulged in, and I don't mean indulge in any bad sense. I mean in a really deeply important and awesome sense that connected me to your experience in a way that I found invigorating. And I was just this morning showing somebody Joey's cut of his trip where he cuts to himself narrating. Which, by the way, is one of my pet peeves of YouTube is people filming themselves narrating, and yet Joey made it work, and I was like, " How did you do that? What magic have you wrought?" So, again, like both of you, after doing your jobs and cutting together what you wanted to get from that trip, found a completely new story each of you to tell from your own vantage point,
+Yeah, it's really worth seeing because it's a level of narrative storytelling that I think you indulged in, and I don't mean indulge in any bad sense. I mean in a really deeply important and awesome sense that connected me to your experience in a way that I found invigorating. And I was just this morning showing somebody Joey's cut of his trip where he cuts to himself narrating. Which, by the way, is one of my pet peeves of YouTube is people filming themselves narrating, and yet Joey made it work, and I was like, "How did you do that? What magic have you wrought?" So, again, like both of you, after doing your jobs and cutting together what you wanted to get from that trip, found a completely new story each of you to tell from your own vantage point,
 
 [00:05:14] Norm:  
 And wanted to do it, and wish we could start at the beginning immediately after we finished.
@@ -206,7 +206,7 @@ It's there's no thing that you can do with it. It just is.
 Yeah.
 
 [00:08:31] Adam:  
-Right. So, and just in the same way, it was a revelation when someone explained to me. I was having a fight with my then girlfriend. This is 30 years ago. I was having a fight with his girlfriend, and a friend said, " Well, that's what it is when you share a life with someone. You share all the good stuff and all the bad stuff. So you you get dark and crappy and feel awful sometimes, and that's part of the life you're sharing with someone." And I was like, " Oh yeah, so it is. So there's no way to turn it around." I left here. I dutifully cleaned the shop. That felt like I was achieving something, and then I went home and I I went upstairs onto the deck of the back of our house. My wife was out there, and she took one look at my face and she went hard day. She could totally see it, and I was like, oh yeah, man, I just totally screwed something up. Ah, it was so awful, just spinning my wheels. Thought I'd get a lot more done, didn't get it done, and then we figured out what we were gonna have for dinner. And within a couple of hours, I felt pretty fine. And then, literally at like one o'clock that morning, I was like, oh, two different types of aluminum, you dummy.
+Right. So, and just in the same way, it was a revelation when someone explained to me. I was having a fight with my then girlfriend. This is 30 years ago. I was having a fight with his girlfriend, and a friend said, " Well, that's what it is when you share a life with someone. You share all the good stuff and all the bad stuff. So you you get dark and crappy and feel awful sometimes, and that's part of the life you're sharing with someone." And I was like, "Oh yeah, so it is. So there's no way to turn it around." I left here. I dutifully cleaned the shop. That felt like I was achieving something, and then I went home and I I went upstairs onto the deck of the back of our house. My wife was out there, and she took one look at my face and she went hard day. She could totally see it, and I was like, oh yeah, man, I just totally screwed something up. Ah, it was so awful, just spinning my wheels. Thought I'd get a lot more done, didn't get it done, and then we figured out what we were gonna have for dinner. And within a couple of hours, I felt pretty fine. And then, literally at like one o'clock that morning, I was like, oh, two different types of aluminum, you dummy.
 
 [00:09:41] Will:  
 Well, I mean, but like that cleaning the shop is a key thing there, right? Like when I have a day that I spend all day doing something, and then I get to the end and it doesn't work out, and I feel like I wasted an entire day, which is like on my scale of worst feelings, it's like something bad happens to my kid, and then that one, right?
@@ -236,7 +236,7 @@ Well, also it's changing the scope of what your world is because in the moment i
 This is why getting bogged down in the news feels so bad.
 
 [00:10:42] Adam:  
-Well, it's that grace of doing something in service. Frankly, whenever I get pissed off and I realize that I'm angry at different people for all sorts of different things, I realize the asshole is me, number one. But then I also think the way out of that for me is always like. You know, if I'm mad at everybody, it's not because everyone's being a jerk. And often the way through that to me is thinking about how I can be of service to the people around me. And cleaning the shop is absolutely part of that. Because at the end of that day, my shop was like, I was like, " F you, shop! You have not you've not lived up to my expectations today." And by you, I mean me. And I didn't want to clean up, but I was like tomorrow, future you is going to feel like you did the right thing by doing this. So just spend another eight minutes and put all these tools away. Yeah. And that, yeah, that started me back towards feeling a little better. Yeah, this happens to everybody. I mean, this is it's we don't talk about it enough.
+Well, it's that grace of doing something in service. Frankly, whenever I get pissed off and I realize that I'm angry at different people for all sorts of different things, I realize the asshole is me, number one. But then I also think the way out of that for me is always like. You know, if I'm mad at everybody, it's not because everyone's being a jerk. And often the way through that to me is thinking about how I can be of service to the people around me. And cleaning the shop is absolutely part of that. Because at the end of that day, my shop was like, I was like, "F you, shop! You have not you've not lived up to my expectations today." And by you, I mean me. And I didn't want to clean up, but I was like tomorrow, future you is going to feel like you did the right thing by doing this. So just spend another eight minutes and put all these tools away. Yeah. And that, yeah, that started me back towards feeling a little better. Yeah, this happens to everybody. I mean, this is it's we don't talk about it enough.
 
 [00:11:52] Will:  
 I mean, we should we I feel like we do a good job showing it, but as a society, we don't talk about stuff like this.
@@ -293,7 +293,7 @@ It's one of the when I so
 She said that she laid out this beautiful talk, and I want to link to put on
 
 [00:14:36] Will:  
-Yeah, yeah. the site. I'd love to watch that. When I started at Ars Technica a long time ago, I was working for a bunch of people who went to Harvard Divinity School, and their stated goal when we started that website was, " Hey, we don't want to ever publish a mistake, right? " And it's the web, right? It's the web in like 1998, so you could edit pages.
+Yeah, yeah. the site. I'd love to watch that. When I started at Ars Technica a long time ago, I was working for a bunch of people who went to Harvard Divinity School, and their stated goal when we started that website was, "Hey, we don't want to ever publish a mistake, right?" And it's the web, right? It's the web in like 1998, so you could edit pages.
 
 [00:14:40] Adam:  
 Yeah,
@@ -638,7 +638,7 @@ I, speaking of people who can't make decisions, I've gotten all the way through 
 Yeah.
 
 [00:28:10] Will:  
-And I'm waiting for Gina to catch up now to watch season three. That. You guys were right. You guys were right to say, " Hey, you should probably go watch more of this. It's good."
+And I'm waiting for Gina to catch up now to watch season three. That. You guys were right. You guys were right to say, "Hey, you should probably go watch more of this. It's good."
 
 [00:28:18] Adam:  
 Yeah.
@@ -932,7 +932,7 @@ I didn't see him, but I heard that he was here.
 Two ships passing in the night.
 
 [00:35:44] Adam:  
-Chris DiBona reached out and said, " Hey, I'm going to go see Scalzi read. "
+Chris DiBona reached out and said, "Hey, I'm going to go see Scalzi read."
 
 [00:35:47] Norm:  
 Ah. There you go. And if you are doing something fun for Halloween or have a costume you are in the process of making,

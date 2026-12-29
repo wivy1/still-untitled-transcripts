@@ -44,7 +44,7 @@ Yeah, absolutely. My wife and I are going on a Christmas trip starting early nex
 I mean, you both had just finished the Star Child from 2001: Space Odyssey, and you guys had so much fun. I could tell working on that. That this, and I had seen this sitting on your shelf, Adam, for years, taunting, kind of taunting you,
 
 [00:01:40] Adam:  
-Super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually. There's an anonymous human who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, " I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
+Super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually. There's an anonymous human who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, "I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
 
 [00:02:19] Norm:  
 You had your own deep throat.
@@ -275,7 +275,7 @@ Yes, yes, and that was honestly what I was looking forward to the entire time. I
 Like you've made any progress, right?
 
 [00:13:23] Kayte:  
-You're doing so much, especially on something with internal and the lighting and the wiring, and you just feel like you're in the slog. But once you get to that weathering and the painting pass, it changes miles. People who had seen this blimp every single day would suddenly come in and go, " Oh, that looks really good." All I needed was some oil washes and some powder weathering pigments, and oh, it was great.
+You're doing so much, especially on something with internal and the lighting and the wiring, and you just feel like you're in the slog. But once you get to that weathering and the painting pass, it changes miles. People who had seen this blimp every single day would suddenly come in and go, "Oh, that looks really good." All I needed was some oil washes and some powder weathering pigments, and oh, it was great.
 
 [00:13:48] Adam:  
 And, sorry.
@@ -425,7 +425,7 @@ I gave a whole bunch to Jack White's crew when he came and visited the cave, and
 Fits very appropriately.
 
 [00:22:11] Adam:  
-I want someone to at some point come to me and go, " Dude, did you used to make televisions?" And I would go, " Yes, I did."
+I want someone to at some point come to me and go, "Dude, did you used to make televisions?" And I would go, "Yes, I did."
 
 [00:22:18] Norm:  
 Or just like do a double take.
@@ -542,7 +542,7 @@ It really is. I agree.
 Yeah. So share what you've made this year. We'd love to see.
 
 [00:26:32] Adam:  
-Please share what you've made. Yeah, we love seeing that. We love putting together those galleries of things. We love highlighting wonderful makers. I love my Twitter feed. Whenever I post something like about Machination Studios or some of those guys, I get extra tweets from people going, " Do you know about these guys? Do you know about these guys? Do you know about this person?" And it's just the best.
+Please share what you've made. Yeah, we love seeing that. We love putting together those galleries of things. We love highlighting wonderful makers. I love my Twitter feed. Whenever I post something like about Machination Studios or some of those guys, I get extra tweets from people going, "Do you know about these guys? Do you know about these guys? Do you know about this person?" And it's just the best.
 
 [00:26:51] Kayte:  
 Well, and hearing from, I know that we've done a few garage kit builds this year, and hearing about the plight of some of them, the guys who make them, who a lot of people are making copies and recasting, and this is their livelihood. So it's been really nice to be able to buy the kits straight from these guys, put them together, showcase it and help them get some more business as well.

@@ -536,7 +536,7 @@ Yep.
 Oh, wow.
 
 [00:14:43] Adam:  
-Right. So Chris Evans was like, " Wow, I can wear this all day." He's like, he had full motion in the suit, even though it looks like it's ballistic nylon.
+Right. So Chris Evans was like, "Wow, I can wear this all day." He's like, he had full motion in the suit, even though it looks like it's ballistic nylon.
 
 [00:14:51] Will:  
 It's so funny because this was like I remember this being a conversation that happened on the second Tim Burton Batman movie when they did the first Puma Puma neck Puma cowl.
@@ -782,7 +782,7 @@ Yep. And the thing that they do, pairing the artists with the people who can tur
 Yeah, that's where so much of that cost is is figuring that out, and it's all original IP, right? It's all stuff that just hits our buttons for like this is the coolest thing ever.
 
 [00:22:15] Adam:  
-And frankly, if you look around the world and you think about the mass production of everything, and including shipping, which means that you can no longer find what you need in a store, right? You can no long no one stocks anything. I sent Freddie over to Best Buy a couple weeks ago and said, " Can you get me a waterproof case for my iPhone? I am going to do this kayaking." And he came back and was like, " They don't have any." What?
+And frankly, if you look around the world and you think about the mass production of everything, and including shipping, which means that you can no longer find what you need in a store, right? You can no long no one stocks anything. I sent Freddie over to Best Buy a couple weeks ago and said, "Can you get me a waterproof case for my iPhone? I am going to do this kayaking." And he came back and was like, "They don't have any." What?
 
 [00:22:43] Will:  
 Well, Prime Now, Adam.
@@ -809,7 +809,7 @@ Totally. Yeah. Yeah, and I think people - it's shocking, like the fact that you 
 Yeah, I mean, look, this is why I prefer to buy my garage kits and that kind of stuff on in Etsy over eBay. And don't get me wrong; there are still some shitbirds on Etsy who are cheating and stealing, but for the most part, you can reach out and contact the seller directly on Etsy, and that means you can build a relationship and you can be confident of that relationship.
 
 [00:23:46] Will:  
-I mean, just in general, even even with computer hardware, somebody the other day sent me a link. It was like, " Hey, is this the RAM I need for my computer?" And it was an eBay link. I was like, " Dude, do not." Buy computer hardware on eBay, like especially RAM, because it's like if you're buying a piece of RAM, you're buying like a high-end, high latency high-end, low latency, expensive memory. It's really easy to peel those stickers off and print some new ones and stick the expensive RAM stickers on.
+I mean, just in general, even even with computer hardware, somebody the other day sent me a link. It was like, "Hey, is this the RAM I need for my computer?" And it was an eBay link. I was like, "Dude, do not." Buy computer hardware on eBay, like especially RAM, because it's like if you're buying a piece of RAM, you're buying like a high-end, high latency high-end, low latency, expensive memory. It's really easy to peel those stickers off and print some new ones and stick the expensive RAM stickers on.
 
 [00:24:12] Norm:  
 That's burned out mining Bitcoin.
@@ -1733,7 +1733,7 @@ Not Martian.
 I apologize in advance.
 
 [00:42:47] Adam:  
-Someone's just gonna wear a Martian costume, and they're all gonna be like Adam, and he's gonna be like, " No, he's not done yet."
+Someone's just gonna wear a Martian costume, and they're all gonna be like Adam, and he's gonna be like, "No, he's not done yet."
 
 [00:42:52] Will:  
 This one, it's gonna take people a long time to figure out it's you on this one. I think it

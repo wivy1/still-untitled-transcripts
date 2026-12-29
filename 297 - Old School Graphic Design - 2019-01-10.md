@@ -797,7 +797,7 @@ Yeah.
 Like that's how measured those guys can be in the face of the worst adversity.
 
 [00:26:06] Norm:  
-I think the whole time we're watching, like the question we're asking is, " Who's filming this? Who's filming this?" And like. They're filming it.
+I think the whole time we're watching, like the question we're asking is, "Who's filming this? Who's filming this?" And like. They're filming it.
 
 [00:26:12] Adam:  
 I have a theory. I don't think that they were filming when the hutch broke. I think that they added that footage because Chin knew that they needed some footage of like ah, the thing broke.
@@ -1079,7 +1079,7 @@ Yeah. Well, so then there's all the design guides like the New York City subway,
 The NASA ones,
 
 [00:33:34] Adam:  
-The bicentennial. I was hanging out with a graphic designer the other day who was asking me, " Do you have this one? Do you have this one? Do you have this one? " All those design guides put. I mean, and the New York City subway is maybe one of the most beautiful examples, but also the London Tube design is a masterpiece, and for different reasons with different executions, all that stuff is really great to dive into.
+The bicentennial. I was hanging out with a graphic designer the other day who was asking me, "Do you have this one? Do you have this one? Do you have this one?" All those design guides put. I mean, and the New York City subway is maybe one of the most beautiful examples, but also the London Tube design is a masterpiece, and for different reasons with different executions, all that stuff is really great to dive into.
 
 [00:33:56] Will:  
 Like, one of the things that I always love is finding out how. Like that, the how of the mechanics of things that you're super familiar, like how things work behind the scenes in ways that you don't usually get exposed to.

@@ -1355,7 +1355,7 @@ That's what the money's for.
 Yeah. Oh yeah. Oh yeah.
 
 [00:33:26] Adam:  
-I ended up meeting the director of that episode. She's a friend of a friend of mine, and you always seek some sort of commonality. And so I was like, " Oh, you know what one of my favorite episodes was?" And I mentioned that. She's like, " I directed that one." So I got to hear stories of what it's like to be on set because apparently, when Jon Hamm and Elisabeth Moss get on set together, they do what they will do in the best way. They unpack parts of those characters that the writers didn't expect, and they do things that are really amazing. And apparently, it's it was electric when they had scenes together.
+I ended up meeting the director of that episode. She's a friend of a friend of mine, and you always seek some sort of commonality. And so I was like, "Oh, you know what one of my favorite episodes was?" And I mentioned that. She's like, "I directed that one." So I got to hear stories of what it's like to be on set because apparently, when Jon Hamm and Elisabeth Moss get on set together, they do what they will do in the best way. They unpack parts of those characters that the writers didn't expect, and they do things that are really amazing. And apparently, it's it was electric when they had scenes together.
 
 [00:33:58] Will:  
 Well, I mean, that whole show works because the characters are awful and fascinating and so well realized.
@@ -1448,13 +1448,13 @@ Harry Crane. Yeah. Right.
 Right. Like
 
 [00:36:06] Adam:  
-So, my dad was in that era, and my dad, I remember him telling me about getting hired in the mid to late '50s for I think N. W. Ayer as a quote television art director, and just like Harry. Is on the show. It's super accurate. My dad was like, " They hired me with that job title, and no one knew what that was or what I was supposed to do."
+So, my dad was in that era, and my dad, I remember him telling me about getting hired in the mid to late '50s for I think N. W. Ayer as a quote television art director, and just like Harry. Is on the show. It's super accurate. My dad was like, "They hired me with that job title, and no one knew what that was or what I was supposed to do."
 
 [00:36:28] Will:  
 Yeah,
 
 [00:36:29] Adam:  
-Because television was nascent. We were all sort of figuring it out as we went along. I was like, " Do I have an office?" And they're like, " Maybe." And he's like, " I went in and found an office. Like, this is my office." And they're like, " Great!"
+Because television was nascent. We were all sort of figuring it out as we went along. I was like, "Do I have an office?" And they're like, "Maybe." And he's like, "I went in and found an office. Like, this is my office." And they're like, "Great!"
 
 [00:36:38] Norm:  
 It's like being a webmaster in the late '90s,

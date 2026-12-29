@@ -449,7 +449,7 @@ I can't believe they can maintain it.
 Yeah,
 
 [00:12:14] Adam:  
-I mean that's the thing. And John Tessier, showrunner on Mythbusters Junior, was telling me, " Oh no, you have a lot to look forward to. They really do maintain it." Because the first three episodes felt like I'd watched two whole movies.
+I mean that's the thing. And John Tessier, showrunner on Mythbusters Junior, was telling me, "Oh no, you have a lot to look forward to. They really do maintain it." Because the first three episodes felt like I'd watched two whole movies.
 
 [00:12:27] Norm:  
 Yeah, yes, and it's tense. It's in the same way that Breaking Bad. It's tense throughout because it's a how how how is he going to get himself out of this mess? That show is very much a how are these this family? How is this couple going to get themselves out of this mess in this episode?
@@ -737,7 +737,7 @@ I think one, we as a public should hold not hold that list as you know. You make
 Oh, you can absolutely do that.
 
 [00:20:28] Adam:  
-I think that I had a theory when I read that, and the internet had this, and Twitter had its way with the Academy of saying things like, " Oh yeah, what about the category of best movie no one under 43 has seen?"
+I think that I had a theory when I read that, and the internet had this, and Twitter had its way with the Academy of saying things like, "Oh yeah, what about the category of best movie no one under 43 has seen?"
 
 [00:20:40] Will:  
 Yeah, I liked. I liked. Let's see, least popular movie, which is what they're going to rename best unpopular movie, which they're going to rename the new
@@ -1730,13 +1730,13 @@ Guardians One's way better than Guardians Two.
 Oh no, I love Guardians Two. I've actually watched that like four times already.
 
 [00:37:56] Will:  
-So okay, here's the thing about Winter Soldier. Yeah. Every scene in Winter Soldier, I'm going to describe a scene. You're going to say, " Oh man, that is my favorite scene in the movie."
+So okay, here's the thing about Winter Soldier. Yeah. Every scene in Winter Soldier, I'm going to describe a scene. You're going to say, "Oh man, that is my favorite scene in the movie."
 
 [00:37:56] Adam:  
 Oh no, no.
 
 [00:37:56] Will:  
-Remember when Cap when he's in the elevator and he says, " We want to do this now."
+Remember when Cap when he's in the elevator and he says, "We want to do this now."
 
 [00:37:56] Adam:  
 Yeah,
@@ -1853,7 +1853,7 @@ The thing I will say is that I don't know what the Academy ballots look like, bu
 And fundamentally, I think the awards in general are too focused, and the people who watch awards and care about awards are too focused on crowning a winner than celebrating the field. And I know the Oscars wants to celebrate the field. I think as people who enjoy movies enjoy, like thinking about movies and watching movies, we want to celebrate achievements in filmmaking, not necessarily crown a winner.
 
 [00:41:23] Will:  
-But as the great sage Ricky Bobby said, " If you're not first, you're last." Norm. So.
+But as the great sage Ricky Bobby said, "If you're not first, you're last." Norm. So.
 
 [00:41:29] Norm:  
 There you go. That's a perfect.

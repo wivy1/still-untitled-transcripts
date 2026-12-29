@@ -407,7 +407,7 @@ Yeah, yeah.
 And they started out with a thing that was glued together plexiglass, and now they have like they have a they have an underwater robot that goes fast enough that the pool that they've been bringing for 10 years isn't big enough to accelerate to full speed, and they can actually fight currents and rivers and stuff like that and take that thing to places they've never been able to go before.
 
 [00:14:11] Adam:  
-Actually, some little girl at my autograph signing, she was like, " I I have made some robots." I was like, " Oh, have you made any robots recently?" And she's like, " Nah, just an underwater one."
+Actually, some little girl at my autograph signing, she was like, "I I have made some robots." I was like, "Oh, have you made any robots recently?" And she's like, "Nah, just an underwater one."
 
 [00:14:20] Will:  
 Yeah, yeah. Like the things that the these kids are exposed to. Shapes the way they view the world, and like
@@ -713,7 +713,7 @@ They're both
 Level. you’re
 
 [00:23:10] Will:  
-Good. I asked him how long it takes him to set up the track, and he's like, " Well, we used to do it with sawhorses and shims, and that was bad. This is this is this still takes a long time, but it's a lot better." So,
+Good. I asked him how long it takes him to set up the track, and he's like, "Well, we used to do it with sawhorses and shims, and that was bad. This is this is this still takes a long time, but it's a lot better." So,
 
 [00:23:20] Norm:  
 And then the second train group, I just fell in love with. This is the European Train Enthusiasts, the Bay Area Garden Railroad Society. Big shout out to them. They are the ones inside the big expo hall, and they're the ones who build the miniatures, the electric trains.
@@ -779,10 +779,10 @@ What they want to give you is the experience of engaging with the droid.
 Yeah,
 
 [00:24:50] Adam:  
-Like what could be? When I built the R2, my best friend was like, " Dude, you're making a happiness machine. Because if R2 is in your house, how could you be sad?"
+Like what could be? When I built the R2, my best friend was like, "Dude, you're making a happiness machine. Because if R2 is in your house, how could you be sad?"
 
 [00:24:56] Will:  
-And that's exactly it. Like like they're little kids and they see him and they're shy at first and they kind of look and then they're like, and then they walk up to him, look at him. He turns and looks and beeps at them and they're like, " Yeah, exactly." It's it is
+And that's exactly it. Like like they're little kids and they see him and they're shy at first and they kind of look and then they're like, and then they walk up to him, look at him. He turns and looks and beeps at them and they're like, "Yeah, exactly." It's it is
 
 [00:24:56] Adam:  
 Awesome.
@@ -1034,7 +1034,7 @@ The, actually the IC chip. It was just a port. It was just a port. I'm like, we'
 [unclear: There’s a socket. I’m like, let’s just solder it on / You have to solder it on / There’s a socket. Oh my God. There’s a socket. You have to solder it on]?
 
 [00:29:52] Norm:  
-It's not in the bag, or it was in the mag. So I'm like, what do we do? Oh, this this shoot is a bust. So we look at the instructions, and the person who made the kit has his contact phone number on there, an email, and says, " Call me if you run into problems." I'm like, no way. Like, first of all, is this a kit that was made like 10 years ago? No way, right? Like, it wasn't. It was like two years ago or whatever.
+It's not in the bag, or it was in the mag. So I'm like, what do we do? Oh, this this shoot is a bust. So we look at the instructions, and the person who made the kit has his contact phone number on there, an email, and says, "Call me if you run into problems." I'm like, no way. Like, first of all, is this a kit that was made like 10 years ago? No way, right? Like, it wasn't. It was like two years ago or whatever.
 
 [00:29:52] Adam:  
 Yeah.
@@ -1070,7 +1070,7 @@ And that he and he tested. We tested there. And then I hung out for like half an
 Oh wow! There you go. So I know what you're doing next month.
 
 [00:30:58] Will:  
-So yeah, I was gonna say this is the other thing about Maker Faire is if you're into something weird and you have a heart, like you don't have the time to go drill down through 3,000 forum posts to figure out how you meet other people who are into this weird thing. Yeah. I was talking to some tiny houses people at Maker Faire, and I'm not super into tiny houses, but like it's an interesting topic. And I was like, " How did you get into this?" Well, actually, we came to Maker Faire last year. There were some tiny houses people here, and you’re like that's the power of getting all these people in the same place. That's super cool. Yeah.
+So yeah, I was gonna say this is the other thing about Maker Faire is if you're into something weird and you have a heart, like you don't have the time to go drill down through 3,000 forum posts to figure out how you meet other people who are into this weird thing. Yeah. I was talking to some tiny houses people at Maker Faire, and I'm not super into tiny houses, but like it's an interesting topic. And I was like, "How did you get into this?" Well, actually, we came to Maker Faire last year. There were some tiny houses people here, and you’re like that's the power of getting all these people in the same place. That's super cool. Yeah.
 
 [00:31:28] Norm:  
 I was blown away.

@@ -188,7 +188,7 @@ Centimeters. Yeah.
 And the design of this - did you do the design yourself?
 
 [00:05:55] Adam:  
-No, the tattoo artist and I sat and made sketches for the first hour. I don't know if this is true of all tattoo artists, but there's definitely a little bit of island time to stepping into a tattoo parlor. It's not like you're going to go in and get your thing and get out. It's there's a whole interaction, and I like that. I want to collaborate. I don't necessarily just want to go in and say, " Make me this."
+No, the tattoo artist and I sat and made sketches for the first hour. I don't know if this is true of all tattoo artists, but there's definitely a little bit of island time to stepping into a tattoo parlor. It's not like you're going to go in and get your thing and get out. It's there's a whole interaction, and I like that. I want to collaborate. I don't necessarily just want to go in and say, "Make me this."
 
 [00:06:18] Norm:  
 Right, right.
@@ -419,7 +419,7 @@ There's a thing in there which I really dug because I had seen. I mean, you coul
 Right.
 
 [00:14:13] Adam:  
-And I really agree with that. When I finally read an article that sort of explicated that in that beautiful, articulate way, I was like, " That is it. That's it."
+And I really agree with that. When I finally read an article that sort of explicated that in that beautiful, articulate way, I was like, "That is it. That's it."
 
 [00:14:21] Norm:  
 Well, and I'll go deeper on that. And I was thinking about that earlier, and a lot of that is because, and maybe Zack Snyder, because like his films, 300, Watchmen, and to some extent Batman v Superman, he used the graphic novels, used the comic books as his storyboards, right? And in comics, the spaces in between the panels are very important and happen in your imagination,

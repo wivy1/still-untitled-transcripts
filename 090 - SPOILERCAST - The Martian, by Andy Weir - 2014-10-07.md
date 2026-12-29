@@ -653,7 +653,7 @@ Like where does he find the actual physical area to grow mathematically enough f
 It's really every bit of it is thrilling. Even having read it and listening to it only a month later, I'm just On the edge of my seat. I've been listening to it every time I've been driving over the past week.
 
 [00:17:31] Will:  
-Well, and so then the other thing that I thought was wonderful is the there's a period of time where there where there's no contact. He doesn't know that they know he's alive, which actually I thought was one of the problems with the book. I wouldn't have imagined - I would imagine that if like he explains it away, I feel like if NASA had lost somebody on the surface, the first thing they're going to do is bring the overhead. If they have any kind of satellite that can do overhead photography, they're going to look at the site of the accident.
+Well, and so then the other thing that I thought was wonderful is the there's a period of time where there's no contact. He doesn't know that they know he's alive, which actually I thought was one of the problems with the book. I wouldn't have imagined - I would imagine that if like he explains it away, I feel like if NASA had lost somebody on the surface, the first thing they're going to do is bring the overhead. If they have any kind of satellite that can do overhead photography, they're going to look at the site of the accident.
 
 [00:17:57] Adam:  
 But they were  looking at the site.

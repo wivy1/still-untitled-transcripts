@@ -254,7 +254,7 @@ Yeah, yes. Makeup is heavily credited, but it is the combination.
 It's so funny, right? Like when we made Episode One, and Lucas was making all the talk show circuits, talking about how much of this film was CG. He was really proud of it, and it was the selling point. Like we got rid of all the models, and he kept on showing these shots of models. Right. So every time, I guarantee you, every time there was a shot, a sequence where he was like, " Yeah, we did this whole thing CG," they would show a crashing pod racer, and all of the pod race explosions were practical.
 
 [00:06:29] Will:  
-Well, and it's amazing because after people saw that movie, the thing that they said was, " Yeah, we we would like less CG next time, probably." Right. Like the reaction from audiences was universally, " Oh, you made a whole character out of CG." I mean, did you ever stop to think whether that was a good idea or not? And it seems like yeah, maybe not.
+Well, and it's amazing because after people saw that movie, the thing that they said was, "Yeah, we we would like less CG next time, probably." Right. Like the reaction from audiences was universally, " Oh, you made a whole character out of CG." I mean, did you ever stop to think whether that was a good idea or not? And it seems like yeah, maybe not.
 
 [00:06:47] Adam:  
 Yeah.
@@ -512,7 +512,7 @@ Or an immersive theater.
 Like, just to be clear, I think I really like Hotel Artemis. I felt rewarded at the end for pushing through. Right. Okay. I had the same moment early on when Sofia Sofia. Boutella is talking to Charlie Day in the bar. Like these, these characters are all bad. Everybody here is bad,
 
 [00:11:53] Adam:  
-And it's almost like they're wearing cards that go, " I'm bad."
+And it's almost like they're wearing cards that go, "I'm bad."
 
 [00:11:56] Will:  
 Yeah. Well, I mean, they are.
@@ -530,7 +530,7 @@ Wonderful.
 He plays a different. It's a little more nuanced role than he.
 
 [00:12:08] Adam:  
-What she calls him fatty, and he's like, " I'm not fat."
+What she calls him fatty, and he's like, "I'm not fat."
 
 [00:12:13] Will:  
 He it's you guys should watch the movie. I like. I think we should talk about it more.
@@ -710,7 +710,7 @@ And Giacchino's score is yeah phenomenal. Okay, but we're not talking about that
 Zachary Quinto is in Hotel Artemis as well.
 
 [00:17:28] Adam:  
-Oh, actually, and the line that made me laugh out loud on the plane was when Kirk offers the Romulans a safe harbor, and Zachary Quinto goes, " What are you doing?" And he said, " I'm showing compassion. I thought you'd like that. It's logical." And Zachary Quinto goes, " No, not really."
+Oh, actually, and the line that made me laugh out loud on the plane was when Kirk offers the Romulans a safe harbor, and Zachary Quinto goes, "What are you doing?" And he said, "I'm showing compassion. I thought you'd like that. It's logical." And Zachary Quinto goes, "No, not really."
 
 [00:17:45] Will:  
 Sorry, Norm. I'm going to break you for one more second. But I watched Tag. I did
@@ -1100,7 +1100,7 @@ So,
 Gus Grissom.
 
 [00:26:29] Adam:  
-Julia kept on turning. My wife kept on turning to me, going, " Who was it? Who was that?" And she's like, " I only know the right stuff." So, who was that in the right stuff? I was like, " Fred Ward played him in the right stuff." So, I am doing all this cross comparison.
+Julia kept on turning. My wife kept on turning to me, going, "Who was it? Who was that?" And she's like, "I only know the right stuff." So, who was that in the right stuff? I was like, "Fred Ward played him in the right stuff." So, I am doing all this cross comparison.
 
 [00:26:40] Will:  
 It was so funny because one of the things that I realized is that they cast people who looked like the people who played these people in the right stuff. I think maybe more than the people who were the actors, the actual people.
@@ -1220,7 +1220,7 @@ Oh.
 And I think exhausting is good. We describe the three main flight sequences because the way that Damien Chazelle and his cinematography cinematographer works on this is makes you feel like you're in the cockpit, in the space. It's very claustrophobic.
 
 [00:28:46] Adam:  
-I will have to tell you in a tiny way in which I've been lucky enough in my life to sit in devices that I have built to do ridiculous things. The movie is full of these little moments of camaraderie between naturally untalkative astronauts. These moments where Two people and who are excellent at their jobs stop and are like, " Wow, like, right?" And I connected with that moment because I've been there with Hyneman.
+I will have to tell you in a tiny way in which I've been lucky enough in my life to sit in devices that I have built to do ridiculous things. The movie is full of these little moments of camaraderie between naturally untalkative astronauts. These moments where Two people and who are excellent at their jobs stop and are like, "Wow, like, right?" And I connected with that moment because I've been there with Hyneman.
 
 [00:28:46] Will:  
 Yeah,
@@ -1499,7 +1499,7 @@ Excuse me. Yeah, so delightful.
 Snap right into place.
 
 [00:40:18] Adam:  
-My wife turned to me and she's like, " Good sound effects."
+My wife turned to me and she's like, "Good sound effects."
 
 [00:40:20] Will:  
 Chik chik chink. You need a foley guy in here all the time when you're putting the suits on.

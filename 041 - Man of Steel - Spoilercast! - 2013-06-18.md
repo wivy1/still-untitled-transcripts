@@ -200,7 +200,7 @@ Makes perfect sense.
 Yeah.
 
 [00:03:59] Norm:  
-Exactly. And speak-speaking of that movie -
+Exactly. And speaking of that movie -
 
 [00:04:01] Adam:  
 Speaking of that movie, that, this is one of the best segues ever.

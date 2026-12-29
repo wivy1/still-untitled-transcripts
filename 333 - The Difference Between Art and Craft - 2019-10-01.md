@@ -719,7 +719,7 @@ Yeah,
 Skinner.
 
 [00:24:01] Will:  
-He, it's it's really, I was because it's on the DC network only, like their special thing. It's not at all what I was expecting, and it's really like there's some really interesting characterizations. There's like the suit, the powers are weird. Brendan Fraser plays a completely stoic robot man. He's like his he dies in a car crash,
+He, it's really, I was because it's on the DC network only, like their special thing. It's not at all what I was expecting, and it's really like there's some really interesting characterizations. There's like the suit, the powers are weird. Brendan Fraser plays a completely stoic robot man. He's like his he dies in a car crash,
 
 [00:24:23] Norm:  
 Yeah,

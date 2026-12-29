@@ -68,7 +68,7 @@ That sounds like your life for the past 15 years. Final build days upon final bu
 Precisely.
 
 [00:01:18] Norm:  
-Yeah, we're so glad you're here, Jen. Every time you visited, the moment you leave, we talk to ourselves and go, " We wish you were here permanently." And it is so delightful to have you here.
+Yeah, we're so glad you're here, Jen. Every time you visited, the moment you leave, we talk to ourselves and go, "We wish you were here permanently." And it is so delightful to have you here.
 
 [00:01:36] Jen:  
 I'm really excited to be here.
@@ -131,7 +131,7 @@ The Marina Inn.
 Yep.
 
 [00:03:58] Adam:  
-That's the first place I stayed in San Francisco for my brother's wedding in '88, and I remember thinking, this is the most beautiful city in the world. And like Gough and Lombard is a Shitty, terrible corner. I mean, that's okay. It's not a terrible corner, but it's not a great corner. It's not like anybody's taking pictures there and going, " This is classic San Francisco." But it wasn't until I moved here that I really started to understand how beautiful the city is in so many layers.
+That's the first place I stayed in San Francisco for my brother's wedding in '88, and I remember thinking, this is the most beautiful city in the world. And like Gough and Lombard is a Shitty, terrible corner. I mean, that's okay. It's not a terrible corner, but it's not a great corner. It's not like anybody's taking pictures there and going, "This is classic San Francisco." But it wasn't until I moved here that I really started to understand how beautiful the city is in so many layers.
 
 [00:04:22] Jen:  
 Yeah, I've had. There's a place that my uncle took us to years ago, City Lights Bookstore, which I love. And in the basement of that bookstore, there's a door in between shelves, so it's just bookshelves right up to the edge of this door, and the door is painted, and it says, " I am the door," and I loved that, and I went back home when I was probably like 16 or 17, and I painted it on my bedroom door. So my bedroom door back home where I grew up has this.
@@ -149,7 +149,7 @@ That's fantastic.
 I think I do envy tourists. I envy that ephemeral nature of like their visit and the perspective they see. I know when a lot of people travel, they want to live like a local, but it never is the case, right? Like I read the online blogs and like how to live not the touristy part of town, get an Airbnb, but still it's still the facsimile of the experience, because my eyes are still kind of wide open and I'm still I'm pursuing the experience a little differently than I would be.
 
 [00:05:23] Adam:  
-Well, and there's also so much of San Francisco to take in. If you're going to stay in an Airbnb in the Mission, that's one experience. Glen Park is another. Pacific Heights is another. Laurel Village. I mean, all of these different places would give you completely different impressions of the city. I talked to a Kiwi in New Zealand a few months ago who had visited San Francisco, and they had walked the length of Polk Street because the hotel they got online was on Polk, and they walked up and down Polk Street, and they were like, " San Francisco is the ugliest city I've ever seen."
+Well, and there's also so much of San Francisco to take in. If you're going to stay in an Airbnb in the Mission, that's one experience. Glen Park is another. Pacific Heights is another. Laurel Village. I mean, all of these different places would give you completely different impressions of the city. I talked to a Kiwi in New Zealand a few months ago who had visited San Francisco, and they had walked the length of Polk Street because the hotel they got online was on Polk, and they walked up and down Polk Street, and they were like, "San Francisco is the ugliest city I've ever seen."
 
 [00:05:53] Norm:  
 There are parts.
@@ -674,10 +674,10 @@ Yeah. Vegan sushi. The idea does not appeal to me.
 Yeah.
 
 [00:24:23] Adam:  
-However, however, if I served this to you and I did not tell you, after like 10 minutes, you go, " What is this?" Because it'd be like, " This is delicious sushi," and yet everything, it's just, it tells you that what sushi is about is not about the fish; it's about the texture in each bite and the flavor profile of the umami and the sweet and sour and the acid in each bite. And Shizen is world class sushi that just happens to not have fish.
+However, however, if I served this to you and I did not tell you, after like 10 minutes, you go, "What is this?" Because it'd be like, " This is delicious sushi," and yet everything, it's just, it tells you that what sushi is about is not about the fish; it's about the texture in each bite and the flavor profile of the umami and the sweet and sour and the acid in each bite. And Shizen is world class sushi that just happens to not have fish.
 
 [00:24:52] Jen:  
-Hmm. Yeah, I definitely want to look into that. People have been telling me about it, but I haven't had an opportunity to be like, " Oh, let me go get vegan sushi."
+Hmm. Yeah, I definitely want to look into that. People have been telling me about it, but I haven't had an opportunity to be like, "Oh, let me go get vegan sushi."
 
 [00:24:58] Adam:  
 Well, here's the best part: is when you eat a full meal of it and you're like stuffed, you don't feel awful.

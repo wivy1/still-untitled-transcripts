@@ -188,7 +188,7 @@ Um -
 He was hanging out there with Eric Roberts,
 
 [00:05:36] Adam:  
-and we were. My wife and I were lying in bed, and I was like I was thinking, ah, it's bedtime. I'm going to take off my glasses and go to sleep. And I took off my glasses, and she's like, " What time is it?" I'm like, " Oh my god, it's 11:58. Let's go get a timer and figure out when midnight is." And she's like, " Or we could just listen."
+and we were. My wife and I were lying in bed, and I was like I was thinking, ah, it's bedtime. I'm going to take off my glasses and go to sleep. And I took off my glasses, and she's like, "What time is it?" I'm like, "Oh my god, it's 11:58. Let's go get a timer and figure out when midnight is." And she's like, "Or we could just listen."
 
 [00:05:58] Will:  
 Yeah.
@@ -209,7 +209,7 @@ Surround sound.
 And then you say you start to hear the fireworks and the gunshots, and then I I was asleep by 12:05. It was a super super chill New Year's.
 
 [00:06:19] Will:  
-We so this was the year my daughter asked to stay up. Like previous, this is the first year she's been aware that it's a thing, and she's like, " Can I stay up late and ring in the New Year?" I'm like, " Yeah, sure." And about 10:55, she was starting to fade, and my wife looked over and she said, " Hey, you know, it's almost midnight, isn't it?" I said, " No, it's like five till 11 because I'm a dope." Oh. But she was asleep. She was totally zonked, so she completely missed. I was like, " Oh no, no, it's it's five minutes." So we went outside in the backyard and started blowing the horns and stuff at 11 o'clock, and. Thankfully, two people in my neighborhood had must have had a similar situation because they rang in the Denver New Year at 11 p.m. with a couple of fireworks. She was like I kind of expected there to be more fireworks, and then she went right to sleep. Didn’t.
+We so this was the year my daughter asked to stay up. Like previous, this is the first year she's been aware that it's a thing, and she's like, "Can I stay up late and ring in the New Year?" I'm like, "Yeah, sure." And about 10:55, she was starting to fade, and my wife looked over and she said, "Hey, you know, it's almost midnight, isn't it?" I said, "No, it's like five till 11 because I'm a dope." Oh. But she was asleep. She was totally zonked, so she completely missed. I was like, "Oh no, no, it's it's five minutes." So we went outside in the backyard and started blowing the horns and stuff at 11 o'clock, and. Thankfully, two people in my neighborhood had must have had a similar situation because they rang in the Denver New Year at 11 p.m. with a couple of fireworks. She was like I kind of expected there to be more fireworks, and then she went right to sleep. Didn’t.
 
 [00:07:02] Norm:  
 Nice,
@@ -593,7 +593,7 @@ The thing that I loved about that little doco about free solo was the filmmakers
 Yeah, the doco is called " What If He Falls."
 
 [00:15:15] Adam:  
-It's super intense, and I really appreciate that they made that part of the dialogue about the film. And apparently, it's discussed within the film itself because as Alex Honnold spent two years prepping for the climb and repeatedly climbing El Cap and learning how he was going to do it, he came up with like, " Oh, here's a spot that's really, really tough." I don't want all the camera people are also top world class climbers. He's they're all his friends. Yeah, he's like I don't want my friends to watch me die, and I don't want to be thinking about my friends watching me dying. So in this particular difficult part of the climb, I needed to be remote cameras.
+It's super intense, and I really appreciate that they made that part of the dialogue about the film. And apparently, it's discussed within the film itself because as Alex Honnold spent two years prepping for the climb and repeatedly climbing El Cap and learning how he was going to do it, he came up with like, "Oh, here's a spot that's really, really tough." I don't want all the camera people are also top world class climbers. He's they're all his friends. Yeah, he's like I don't want my friends to watch me die, and I don't want to be thinking about my friends watching me dying. So in this particular difficult part of the climb, I needed to be remote cameras.
 
 [00:15:50] Norm:  
 Is that the funny thing? Like he's less afraid of death, even though he's death is something to be afraid of. Less afraid of death than he is to die while his friends are watching.
@@ -683,7 +683,7 @@ So I don't get Science Channel as I discovered last night as a Hulu TV subscribe
 Yeah.
 
 [00:21:38] Will:  
-But when I added it to my DVR and went to look for it last night at 10 o'clock, I was like, " I'm going to watch this show now." It's going to be on, I think, Discovery on the fifth.
+But when I added it to my DVR and went to look for it last night at 10 o'clock, I was like, "I'm going to watch this show now." It's going to be on, I think, Discovery on the fifth.
 
 [00:21:48] Adam:  
 Yeah.
@@ -704,7 +704,7 @@ That's it, Science Go. I'm really proud of this show. It's been.
 It's so good. It's so fun.
 
 [00:22:05] Adam:  
-It's so delightful last night to live watch it with Twitter and hear the real time responses. You know, a lot of what we were afraid is that people would be like, " I used to like MythBusters, but I don't want to watch a kids show."
+It's so delightful last night to live watch it with Twitter and hear the real time responses. You know, a lot of what we were afraid is that people would be like, "I used to like MythBusters, but I don't want to watch a kids show."
 
 [00:22:19] Norm:  
 Not a kids show.
@@ -767,7 +767,7 @@ Okay.
 Nice. I see what you did there.
 
 [00:25:05] Adam:  
-This is coming out, so it's half instructional, half autobiographical. It's subtitle is " Life is What You Make It," and it's about my history of making. The title " Every Tool's a Hammer" comes from one of my old ILM colleagues, the sadly late Mark Buck, was the best motorcyclist I ever knew. He got killed on his motorcycle a few years back, tragically. I believe at an intersection on 19th Avenue, side side blindsided. But Mark used to say, " In every tool, there is a hammer." And it's to me one of the greatest maker axioms there there is. You can always use a tool for a purpose it was not intended in a pinch. And so that comes out on May 7.
+This is coming out, so it's half instructional, half autobiographical. It's subtitle is " Life is What You Make It," and it's about my history of making. The title " Every Tool's a Hammer" comes from one of my old ILM colleagues, the sadly late Mark Buck, was the best motorcyclist I ever knew. He got killed on his motorcycle a few years back, tragically. I believe at an intersection on 19th Avenue, side side blindsided. But Mark used to say, "In every tool, there is a hammer." And it's to me one of the greatest maker axioms there there is. You can always use a tool for a purpose it was not intended in a pinch. And so that comes out on May 7.
 
 [00:25:57] Will:  
 Oh, awesome!
@@ -1061,7 +1061,7 @@ from Vsauce. So I'm sitting there, like my wife is watching me watch these video
 And
 
 [00:31:53] Adam:  
-She's like, " Are you like getting breathless about geometry?" And I'm like, " Yes, baby, I am."
+She's like, "Are you like getting breathless about geometry?" And I'm like, "Yes, baby, I am."
 
 [00:31:58] Norm:  
 That's so good. That's awesome. Netflix also has a new show about it's like their version of Hoarders. It's called Tidying Up.

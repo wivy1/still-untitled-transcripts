@@ -794,7 +794,7 @@ I watched the second episode.
 Okay, you have.
 
 [00:24:19] Will:  
-Yeah, the second episode. Like, there's more narrative struggle. There's, there's the stakes are real now. It's bringing more to it. It's giving me hope that it's going to continue building.
+Yeah, the second episode. Like, there's more narrative struggle. There's the stakes are real now. It's bringing more to it. It's giving me hope that it's going to continue building.
 
 [00:24:30] Norm:  
 All right.

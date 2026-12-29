@@ -122,7 +122,7 @@ As a tangential note to that, I was making a commercial with we did Jamie and I 
 Yeah.
 
 [00:04:10] Adam:  
-And it was super. The Corning was an amazing company to work for. They're an amazing company, full stop. Right, like it was an easy yes for a giant corporate client. And the we brought in Drew Takahashi, who used to be one of the owners of Colossal Pictures, my old boss, and he directed the crap out of this thing. It was stunning, and the edit was great. And I said to a friend of mine who's a longtime commercial director, " Is it ever this great?" He's like, " Yeah, occasionally it's this great." And I'm like, " How do you keep that going?" And he's like, " You can't." And I was like, " Really? Like even if this client hired me again?" And he goes, " Here's the thing: when a commercial is really good, and working on it is really good, and then it like goes on to be good and win awards, if you do another commercial for the same company, all of a sudden everyone now wants in on the success train, and they will jump in with their opinions, and there'll be all of these cooks in the kitchen, and it will be shit."
+And it was super. The Corning was an amazing company to work for. They're an amazing company, full stop. Right, like it was an easy yes for a giant corporate client. And the we brought in Drew Takahashi, who used to be one of the owners of Colossal Pictures, my old boss, and he directed the crap out of this thing. It was stunning, and the edit was great. And I said to a friend of mine who's a longtime commercial director, " Is it ever this great?" He's like, "Yeah, occasionally it's this great." And I'm like, "How do you keep that going?" And he's like, "You can't." And I was like, "Really? Like even if this client hired me again?" And he goes, " Here's the thing: when a commercial is really good, and working on it is really good, and then it like goes on to be good and win awards, if you do another commercial for the same company, all of a sudden everyone now wants in on the success train, and they will jump in with their opinions, and there'll be all of these cooks in the kitchen, and it will be shit."
 
 [00:05:06] Norm:  
 Because by virtue of you doing a commercial and working for someone in the first place as work for hire,
@@ -146,7 +146,7 @@ But so let's say you do it because no one's paying attention. I mean, we did the
 Yeah.
 
 [00:05:15] Adam:  
-Right? That just doesn't happen anymore. And so he's like, he's done many commercials where it was like the agency wasn't super on him. They kind of let him do what he wanted to do. He did a great commercial, and they're like, " We got to do that again." And they went and did it again. The second one always terrible.
+Right? That just doesn't happen anymore. And so he's like, he's done many commercials where it was like the agency wasn't super on him. They kind of let him do what he wanted to do. He did a great commercial, and they're like, "We got to do that again." And they went and did it again. The second one always terrible.
 
 [00:05:34] Will:  
 Have, having done a handful of commercial shoots, some of which you guys know about, some which we haven't, we can't talk about. Like the difference, a lot of it is on the agency partner and how, like how much they trust the creative team and also kind of how much they keep the creative team in check. Because sometimes, sometimes people on our side get a lot out of control.
@@ -419,7 +419,7 @@ And I feel like this is something that we dealt with on MythBusters, and this is
 Well, it's a Golden Globe problem of the you know the Martian as best comedy or musical.
 
 [00:13:18] Adam:  
-So at one point, the head of Discovery PR was lobbying for new categories for reality television, and the Emmy Academy member she was talking to said, " Well, let me ask you this: Is MythBusters more candid camera or Wild Kingdom?" And she was like, " Both of those shows are more than 40 years old. Maybe maybe we should have some more recent cultural markers."
+So at one point, the head of Discovery PR was lobbying for new categories for reality television, and the Emmy Academy member she was talking to said, "Well, let me ask you this: Is MythBusters more candid camera or Wild Kingdom?" And she was like, "Both of those shows are more than 40 years old. Maybe maybe we should have some more recent cultural markers."
 
 [00:13:43] Will:  
 Well, I mean, the Simpsons.
@@ -431,10 +431,10 @@ This is about 10 years ago. I don't want to cast aspersions.
 As with anything, there's a Simpsons joke for this, which is that you know the Simpsons variety album is up in the best new hip hop or comedy album category, right? So look, I mean, they could introduce the most popular TV show category. That seems like a thing that's happening right now. Well,
 
 [00:14:05] Norm:  
-It's also a thing that I. Like as we've talked about before, the public we want a number one. We want one thing. Like we would not be happy as a public if the Emmys or the Oscars said, " Here is the best five of the year."
+It's also a thing that I. Like as we've talked about before, the public we want a number one. We want one thing. Like we would not be happy as a public if the Emmys or the Oscars said, "Here is the best five of the year."
 
 [00:14:17] Adam:  
-And what's funny about that wanting wanting the number one? I was at a small cocktail party on Saturday night where someone asked me, " What's your favorite movie?" And I said, " There is at least 30 movies in my top 10." My standard line, and I said, " What?" And we talked about some of my favorite movies, and I said, " What's your favorite movie?" And like no, he didn't have a ready answer. None of us do. There is no way you can. I just don't think there is any way you can reasonably. Most people can reasonably say this one thing is the best for of all for me.
+And what's funny about that wanting wanting the number one? I was at a small cocktail party on Saturday night where someone asked me, " What's your favorite movie?" And I said, "There is at least 30 movies in my top 10." My standard line, and I said, "What?" And we talked about some of my favorite movies, and I said, " What's your favorite movie?" And like no, he didn't have a ready answer. None of us do. There is no way you can. I just don't think there is any way you can reasonably. Most people can reasonably say this one thing is the best for of all for me.
 
 [00:14:50] Will:  
 Right now, my favorite movie is Thor: Ragnarok.
@@ -533,10 +533,10 @@ Look, I totally agree. So a friend of mine teaches film at State, and he had Wal
 Murch is
 
 [00:18:53] Adam:  
-Walter Murch, the amazing sound designer for the Conversation, director of Return to Oz, and. Yeah, he did direct Return to Oz. Amazing, legendary, legendary film guy, and he would not watch his film on the projector they had at state because it was too overscan. He's like, " This isn't this isn't the movie I made. Oh, I we will not watch it on this medium."
+Walter Murch, the amazing sound designer for the Conversation, director of Return to Oz, and. Yeah, he did direct Return to Oz. Amazing, legendary, legendary film guy, and he would not watch his film on the projector they had at state because it was too overscan. He's like, "This isn't this isn't the movie I made. Oh, I we will not watch it on this medium."
 
 [00:19:17] Will:  
-Well, so motion smoothing is the latest in a long line of features that TV manufacturers have turned on to make their TV look awesome when it's on the wall at Best Buy and you are sitting there going, " Well, this one looks a little bit brighter than that one. I should that you know." And that's how people make their decision sometimes. And to
+Well, so motion smoothing is the latest in a long line of features that TV manufacturers have turned on to make their TV look awesome when it's on the wall at Best Buy and you are sitting there going, "Well, this one looks a little bit brighter than that one. I should that you know." And that's how people make their decision sometimes. And to
 
 [00:19:34] Adam:  
 Be clear, often the ones on the wall are way over tuned to
@@ -554,7 +554,7 @@ Demo mode 100% of the time.
 Yeah,
 
 [00:19:40] Will:  
-When you try to, in fact, actually most of the time when you buy a new TV and turn it on, now it says, " Hey, is this for the showroom or is this for your house?"
+When you try to, in fact, actually most of the time when you buy a new TV and turn it on, now it says, "Hey, is this for the showroom or is this for your house?"
 
 [00:19:46] Adam:  
 Oh, does it really?
@@ -632,7 +632,7 @@ So what are you advocating for?
 Well, that's what I want to discuss. Like, what is where do we draw a line to say, and that line is always changing.
 
 [00:22:39] Will:  
-Before we go on, I want to make sure that we know it's it wasn't HBO that chose that, like the studio hands the streaming service the version that they want them to display. So presumably, somebody at HBO could have said, " Hey, this isn't the right version of this film."
+Before we go on, I want to make sure that we know it's it wasn't HBO that chose that, like the studio hands the streaming service the version that they want them to display. So presumably, somebody at HBO could have said, "Hey, this isn't the right version of this film."
 
 [00:22:53] Norm:  
 Look, I'm advocating going to theaters.

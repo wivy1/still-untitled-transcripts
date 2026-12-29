@@ -1085,7 +1085,7 @@ We know people? We know people who know Will.
 Really?
 
 [00:23:55] Will:  
-Yeah, because our friend Gary wrote his la-last movie.
+Yeah, because our friend Gary wrote his last movie.
 
 [00:23:58] Adam:  
 I think Will Smith is a - I think you know he's a genuine movie star, and I think he's a fantastic actor from Six Degrees. He's genius.

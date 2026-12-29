@@ -41,7 +41,7 @@ Yes. Mister Big is in my hands.
 That's like a rite of passage for filmmakers and people who work in the effects business, isn't it?
 
 [00:00:50] Kayte Sabicer:  
-Oh, totally. Well, and it's always great when it's a complete surprise. Basically, I always said, " Oh, I want to look at this new, um, Cinefex. It just came out." And you said, " Oh, I have a copy."
+Oh, totally. Well, and it's always great when it's a complete surprise. Basically, I always said, "Oh, I want to look at this new, um, Cinefex. It just came out." And you said, "Oh, I have a copy."
 
 [00:00:59] Norm:  
 Did you have no rumblings at all?
@@ -485,7 +485,7 @@ And then I ended up moving away from stained glass a little more, and I set up I
 That's that process of watching the watcher, of monitoring your own usage patterns. Yes, it's constantly ongoing, isn't it?
 
 [00:22:13] Kayte Sabicer:  
-It is 100%. Every time I think I get a handle on it, I mean, I'm sure you see that because I'm seeing you. I come in and I go, " Oh, this shop is perfect and it's perfectly organized," and yet I'll come in days and you'll have changed a bunch of things, and I'm thought, " Well, that wasn't necessary, was it?" Until I go, " Oh, no, this is much better. I didn't even know it could be better."
+It is 100%. Every time I think I get a handle on it, I mean, I'm sure you see that because I'm seeing you. I come in and I go, " Oh, this shop is perfect and it's perfectly organized," and yet I'll come in days and you'll have changed a bunch of things, and I'm thought, " Well, that wasn't necessary, was it?" Until I go, "Oh, no, this is much better. I didn't even know it could be better."
 
 [00:22:31] Norm:  
 It's all informed by the work.
@@ -497,7 +497,7 @@ Exactly.
 The work has a mind of its own.
 
 [00:22:34] Adam:  
-And taking that time to like, when people say, " What do you do when you can't think of what to make?" and I'm like, " I make a new sorter."
+And taking that time to like, when people say, "What do you do when you can't think of what to make?" and I'm like, "I make a new sorter."
 
 [00:22:42] Kayte Sabicer:  
 Yeah.
@@ -581,7 +581,7 @@ So opaque projectors are expensive. Used ones start at like $150, and you know t
 They are.
 
 [00:26:07] Adam:  
-So Michael Frassinelli brought in this opaque projector. It was old and beautiful. And I was like, " Where did you get that?" And he's like, " Urban Ore." I'm like, " No way! Do they have another one?" He's like, " They have two more. One of them is missing a lens, and the other one has the lens. So maybe you can get them to give to sell you both for a deal, something like that." Yeah. So I go in and I'm like, " Do you guys have any opaque projectors?" And he goes, " The guy goes, 'No.'" And I'm like, " No, I happen to know that you have them, and they're upstairs." And he's like, " I don't think so." And I'm like, " No, my friend was just here the other day." And he goes, " All right," and he walks me upstairs, and there's these two opaque projectors. And he goes, " I can't sell you either of these. This one doesn't have a lens." And I'm like, " No, but you could take the lens out of this one and sell that one to me." And he goes, " No, it doesn't have a lens." And I said, " My friend told me it didn't have a lens." And then he looks at me and he goes, " Did your friend steal the lens?" And I'm like, " Okay, this has gotten way farther than I thought it was going."
+So Michael Frassinelli brought in this opaque projector. It was old and beautiful. And I was like, "Where did you get that?" And he's like, "Urban Ore." I'm like, "No way! Do they have another one?" He's like, "They have two more. One of them is missing a lens, and the other one has the lens. So maybe you can get them to give to sell you both for a deal, something like that." Yeah. So I go in and I'm like, "Do you guys have any opaque projectors?" And he goes, " The guy goes, 'No.'" And I'm like, "No, I happen to know that you have them, and they're upstairs." And he's like, "I don't think so." And I'm like, "No, my friend was just here the other day." And he goes, " All right," and he walks me upstairs, and there's these two opaque projectors. And he goes, "I can't sell you either of these. This one doesn't have a lens." And I'm like, "No, but you could take the lens out of this one and sell that one to me." And he goes, "No, it doesn't have a lens." And I said, "My friend told me it didn't have a lens." And then he looks at me and he goes, "Did your friend steal the lens?" And I'm like, "Okay, this has gotten way farther than I thought it was going."
 
 [00:26:58] Kayte Sabicer:  
 Like, can I please just buy these for you?
@@ -668,7 +668,7 @@ This week. On the site, as the podcast is coming out, we are finally able to rel
 Ah, and I love Johnny so much.
 
 [00:29:17] Norm:  
-When we went to Weta now two years ago, he showed us he was just a guy in their sculpting department, and I think they were working on Ghost in the Shell at that point. We were doing interviews there. He goes, " Oh, I want to show you something, Adam." And he had this thing in their sculpting. It's a room like this is their physical sculpting department, and on the in the back of the room, he pulled out this maze, and right around that time is right after you had finished your hedge maze for The Shining, and this was a miniature maze that Johnny had made for the board game Labyrinth. It was a labyrinth maze.
+When we went to Weta now two years ago, he showed us he was just a guy in their sculpting department, and I think they were working on Ghost in the Shell at that point. We were doing interviews there. He goes, "Oh, I want to show you something, Adam." And he had this thing in their sculpting. It's a room like this is their physical sculpting department, and on the in the back of the room, he pulled out this maze, and right around that time is right after you had finished your hedge maze for The Shining, and this was a miniature maze that Johnny had made for the board game Labyrinth. It was a labyrinth maze.
 
 [00:29:53] Kayte Sabicer:  
 Whoa!

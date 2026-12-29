@@ -41,13 +41,13 @@ I was thinking as I passed you guys recording your podcast the other day, and ma
 You just got to get it out of your system.
 
 [00:01:05] Norm:  
-It's all dad jokes. It's like when you start working with someone new. Like you work at a company for X number of years, and you work with someone new, you are like, " Oh, I can use all my jokes again. I got a new audience."
+It's all dad jokes. It's like when you start working with someone new. Like you work at a company for X number of years, and you work with someone new, you are like, "Oh, I can use all my jokes again. I got a new audience."
 
 [00:01:17] Kishore:  
 No,
 
 [00:01:17] Adam:  
-We were telling. I was telling stories on the MythBusters Junior set, and one of the young MythBusters said, " Boy, you certainly have a lot of stories, Mister Adam." And I was like, in my head, I was like, " I am not sure how to take that."
+We were telling. I was telling stories on the MythBusters Junior set, and one of the young MythBusters said, "Boy, you certainly have a lot of stories, Mister Adam." And I was like, in my head, I was like, "I am not sure how to take that."
 
 [00:01:29] Kishore:  
 Are they calling you Sir as well?
@@ -182,7 +182,7 @@ It was delightful. Also, I tell you, I had this thought watching Raiders. I have
 I had never seen Raiders in a theater,
 
 [00:07:18] Adam:  
-So I kept on thinking, " Wow, we're already at this part." That was the thing I kept on happening in my. Oh, we're already at this part.
+So I kept on thinking, "Wow, we're already at this part." That was the thing I kept on happening in my. Oh, we're already at this part.
 
 [00:07:24] Norm:  
 It moves. It, yeah, really moves
@@ -929,7 +929,7 @@ Absolutely. Actually, yes, and that's informed by. I made a joke a couple of wee
 Dave Goldberg, yeah.
 
 [00:35:55] Adam:  
-Sorry, Dave Goldberg, and I accidentally called him Ken Goldberg, who's a friend of mine that runs part of the robotics department at Cal. And I met Ken through my friend Michael Joaquin Grey, who's the creator of Zoob, a toy company that I was director of R and D of in the '90s. And Michael, in the late '80s, made a perfect replica of Sputnik. And this was before the wall came down. He found engineers from Russia to help him replicate the radio. And Sputnik was a pressurized canister, and he literally every nut and bolt he replicated and displayed it with its long antenna. In a gallery, on a long strip of, I think, black velvet, and the sculpture's title was " My Sputnik," and the moment I saw that, I was like, " I know, I know, I get it, I got it, I got it." And so, when I was first working on the Maltese Falcon talk, which was the first big talk that went up on the TED site that got me attention, I my guiding principle in that was my Maltese Falcon, and that was part of a rhetorical flourish that I ended up removing from that talk because it was unnecessary. But yeah, it is exactly that. It's my Maltese Falcon, not the Maltese Falcon. All this, I am sure, to some folks, this is like this is a level of specificity that is completely unnecessary and ridiculous, and I totally agree with that.
+Sorry, Dave Goldberg, and I accidentally called him Ken Goldberg, who's a friend of mine that runs part of the robotics department at Cal. And I met Ken through my friend Michael Joaquin Grey, who's the creator of Zoob, a toy company that I was director of R and D of in the '90s. And Michael, in the late '80s, made a perfect replica of Sputnik. And this was before the wall came down. He found engineers from Russia to help him replicate the radio. And Sputnik was a pressurized canister, and he literally every nut and bolt he replicated and displayed it with its long antenna. In a gallery, on a long strip of, I think, black velvet, and the sculpture's title was " My Sputnik," and the moment I saw that, I was like, "I know, I know, I get it, I got it, I got it." And so, when I was first working on the Maltese Falcon talk, which was the first big talk that went up on the TED site that got me attention, I my guiding principle in that was my Maltese Falcon, and that was part of a rhetorical flourish that I ended up removing from that talk because it was unnecessary. But yeah, it is exactly that. It's my Maltese Falcon, not the Maltese Falcon. All this, I am sure, to some folks, this is like this is a level of specificity that is completely unnecessary and ridiculous, and I totally agree with that.
 
 [00:37:24] Kishore:  
 But that's why they come to this podcast.

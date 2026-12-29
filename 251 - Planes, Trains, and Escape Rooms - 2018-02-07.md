@@ -506,7 +506,7 @@ Right,
 Which was the flagship standout car in the Coast Starlight.
 
 [00:10:19] Adam:  
-Viewing observation deck or anything? like that?
+Viewing observation deck or anything like that?
 
 [00:10:21] Norm:  
 I'll show you some photos. I'll actually post some. It has the it is like the equivalent of the viewing deck on most of these cars. Most trains have a car where it's like the Mule car

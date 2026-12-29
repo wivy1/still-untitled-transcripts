@@ -437,7 +437,7 @@ Terrific movie. Louise Fletcher, Cliff Robertson. Terrific movie. Actually direc
 After this. He did the special effects
 
 [00:10:25] Adam:  
-After he did, and he can continue to do visual effects. But at one point in Brainstorm, it's about Natalie Wood. She's a designer, industrial designer, married to a scientist played by a very young Chris Walken, and she's having flashbacks to the life of their marriage at one point in the film. And there's this one point at which he's in their backyard, and there's this giant satellite dish back there, and it's literally like 20 feet in diameter. And he goes, " You can put flowers all around it. I don't know what you're so upset about." That is the worst Christopher Walken impression I know. I made it sound like Bernie Sanders.
+After he did, and he can continue to do visual effects. But at one point in Brainstorm, it's about Natalie Wood. She's a designer, industrial designer, married to a scientist played by a very young Chris Walken, and she's having flashbacks to the life of their marriage at one point in the film. And there's this one point at which he's in their backyard, and there's this giant satellite dish back there, and it's literally like 20 feet in diameter. And he goes, "You can put flowers all around it. I don't know what you're so upset about." That is the worst Christopher Walken impression I know. I made it sound like Bernie Sanders.
 
 [00:11:00] Will:  
 That was exceptionally bad.
@@ -518,7 +518,7 @@ That's right.
 And she's in a hotel in Detroit when Clooney sits down at her table. And this is the first time since they were locked together in the trunk of a car that they've met, and they've both been kind of obsessed with each other. Bear with me if you haven't seen this movie. The premise is totally messed up, and the execution is incredible.
 
 [00:12:22] Will:  
-It is. It's a movie that I saw, and I was like, " Oh, okay. Well, I guess I'm watching every movie that this guy ever makes again."
+It is. It's a movie that I saw, and I was like, "Oh, okay. Well, I guess I'm watching every movie that this guy ever makes again."
 
 [00:12:29] Adam:  
 Right. Right. So.
@@ -692,7 +692,7 @@ Yeah, turns out they're working. They're working. There's gonna be some prequels
 It's like Star Wars.
 
 [00:15:26] Will:  
-Like I saw it, and I watched the first maybe 15 minutes, and I had to pause it and look, and I was like, " Is this directed by Steven Soderbergh?"
+Like I saw it, and I watched the first maybe 15 minutes, and I had to pause it and look, and I was like, "Is this directed by Steven Soderbergh?"
 
 [00:15:35] Adam:  
 Well, this is the thing you said it's not a Soderbergh film, and I submit actually it is because they effectively copied Ocean's Eleven almost shot for shot, like sequence for sequence.

@@ -1037,7 +1037,7 @@ I mean, yeah, and one of the ways you kind of ensure that is by having life-size
 Here's one other last question: Is, uh, no, no, I think that's it.
 
 [00:32:11] Will:  
-Maybe, maybe you, maybe you put maybe instead of saying, " Hey, click this donate link to get the plans," or " Don't donate" if you want to see what people make with the plans. Maybe you put the plans out there and say, " Hey, you know, I'm going to take these for free, but I promise to share photos of what I build with it with you at the end." Right? Maybe you see the product of this thing
+Maybe, maybe you, maybe you put maybe instead of saying, " Hey, click this donate link to get the plans," or " Don't donate" if you want to see what people make with the plans. Maybe you put the plans out there and say, "Hey, you know, I'm going to take these for free, but I promise to share photos of what I build with it with you at the end." Right? Maybe you see the product of this thing
 
 [00:32:32] Adam:  
 And make that part of the transaction. I'd rather it be voluntary.
@@ -1046,7 +1046,7 @@ And make that part of the transaction. I'd rather it be voluntary.
 Well, I think it's always voluntary.
 
 [00:32:37] Norm:  
-Right, right. That's the customer service thing. I went to the Natural History Museum and the Brooklyn Museum when I was in New York, and those are both optional. You pay what you think it's worth to you, but you don't just walk in. You still have to wait in line and go up to a counter, and the person says, " How much would you like to donate?" And if you ask them how much do people usually donate, they don't answer. They say, " How much is it worth to you? How much time you think you'll spend here?" You have to think about it, and then and look the person in the eye.
+Right, right. That's the customer service thing. I went to the Natural History Museum and the Brooklyn Museum when I was in New York, and those are both optional. You pay what you think it's worth to you, but you don't just walk in. You still have to wait in line and go up to a counter, and the person says, "How much would you like to donate?" And if you ask them how much do people usually donate, they don't answer. They say, "How much is it worth to you? How much time you think you'll spend here?" You have to think about it, and then and look the person in the eye.
 
 [00:33:04] Adam:  
 That's amazing.
@@ -1253,7 +1253,7 @@ Yeah,
 Because he was like, right in traffic.
 
 [00:37:48] Will:  
-We were walking down 6th Street, and just all of a sudden, I was like, " What's that weird sound?" And then all of a sudden, millions of them rambling by,
+We were walking down 6th Street, and just all of a sudden, I was like, "What's that weird sound?" And then all of a sudden, millions of them rambling by,
 
 [00:37:56] Adam:  
 Amazing.

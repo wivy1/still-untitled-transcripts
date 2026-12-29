@@ -434,7 +434,7 @@ I have a two year old now, so I'm in the window for watching Babe again. Yeah,
 No, Babe is a masterpiece.
 
 [00:11:50] Will:  
-So I love everything you look at has a rich backstory that they don't tell you. Like you look at characters walking through the desert who have nothing to do with the race, and there is very clearly they're up to something. George knows what it is. Yeah, we don't. I'm I I love having that kind of it's the same kind of backstory that like the Millennium Falcon had in Star Wars.
+So I love everything you look at has a rich backstory that they don't tell you. Like you look at characters walking through the desert who have nothing to do with the race, and there is very clearly they're up to something. George knows what it is. Yeah, we don't. I love having that kind of it's the same kind of backstory that like the Millennium Falcon had in Star Wars.
 
 [00:12:13] Adam:  
 Every piece of the world has a long

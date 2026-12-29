@@ -404,7 +404,7 @@ But we're not machining beryllium at most shops.
 We’re not machining beryllium, and we're not creating you know like 500 of something. Yeah, this is really like home hobbyists working with small amounts of the material at a time. It's hard on that level. It's hard to get into too much trouble. Too much trouble.
 
 [00:15:57] Will:  
-Cool. Let’s see. We talked about screws before when we talked about your Sorti-Sortimos.
+Cool. Let’s see. We talked about screws before when we talked about your Sortimos.
 
 [00:16:02] Adam:  
 Yes.

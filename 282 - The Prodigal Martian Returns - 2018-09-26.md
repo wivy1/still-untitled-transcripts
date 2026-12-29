@@ -149,7 +149,7 @@ Yes, yes. When we first shot it, we were in his first tiny little shop, and now 
 Mm-hmm.
 
 [00:02:03] Will:  
-The last time I went to visit him, I actually rolled in and I pulled up to the one of the old shops, and I was like, " Hey, I'm banging on the door. Nobody's here." And texted him, and he was like, " Where are you? Nobody's banging on the door." And then I had to drive someplace else, so that was great.
+The last time I went to visit him, I actually rolled in and I pulled up to the one of the old shops, and I was like, "Hey, I'm banging on the door. Nobody's here." And texted him, and he was like, "Where are you? Nobody's banging on the door." And then I had to drive someplace else, so that was great.
 
 [00:02:21] Adam:  
 Well, it was awesome. It was great to he Frank. His shop is very busy. He's got a whole bunch of employees working full time. He's been working on a bunch of really cool projects. And there are hundreds of pieces to this costume.
@@ -779,7 +779,7 @@ Yeah,
 Like the very distinct look of a 3D printed part with all those print lines. From that to once the primer goes on, the filler goes on, the bondo goes on, and then it just it's magic.
 
 [00:21:43] Adam:  
-as a prop maker and you're making when you're building stuff you learn these techniques that are all fall under the category of called what I call hiding crimes. So if you have a surface, let's say you have a prop gun like this, and you have a surface on it that you've sculpted, so it's not quite perfect. You're under the gun; you don't have enough time, so you can't sit there and make it. Perfectly smooth. So what do you do? You machine an aluminum disc, which has got some detail on it, and you glue it to that surface. And then your eye looks at that and says, " That is a perfect surface because it sees a perfect thing that's shiny on it." And to a certain extent, while in the beginning I thought of 3D prints as incredibly rough because of the filament layers and stuff like that, the fact is that they're bilaterally perfectly symmetrical. If that's what you want, if that's what your drawing is, it makes your eye see this thing as much more perfect than it feels like it will be when you first handle one of those rough prints.
+as a prop maker and you're making when you're building stuff you learn these techniques that are all fall under the category of called what I call hiding crimes. So if you have a surface, let's say you have a prop gun like this, and you have a surface on it that you've sculpted, so it's not quite perfect. You're under the gun; you don't have enough time, so you can't sit there and make it. Perfectly smooth. So what do you do? You machine an aluminum disc, which has got some detail on it, and you glue it to that surface. And then your eye looks at that and says, "That is a perfect surface because it sees a perfect thing that's shiny on it." And to a certain extent, while in the beginning I thought of 3D prints as incredibly rough because of the filament layers and stuff like that, the fact is that they're bilaterally perfectly symmetrical. If that's what you want, if that's what your drawing is, it makes your eye see this thing as much more perfect than it feels like it will be when you first handle one of those rough prints.
 
 [00:22:44] Norm:  
 You get precision.
@@ -791,7 +791,7 @@ Yeah,
 Symmetry. You get
 
 [00:22:48] Adam:  
-So I've been showing pictures to people of the stuff on my workbench, which will be the New York Comic Con costume, and they're like, " That's not 3D printed," and it's like, " No, it is." We one of my techniques for priming stuff is, I take a can of filler primer. I'm always trying different new types of filler primers. This is they have high amounts of particulate in them, so they go into the small valleys of the filament. So I will, at the end of a day, unload an entire can of filler primer onto a prop, and then the next morning it's sandable. It needs that much time to flash off and to dry, and then I'll do the same thing for two days where I've spent relatively little time sanding, a lot of time adding filler.
+So I've been showing pictures to people of the stuff on my workbench, which will be the New York Comic Con costume, and they're like, " That's not 3D printed," and it's like, "No, it is." We one of my techniques for priming stuff is, I take a can of filler primer. I'm always trying different new types of filler primers. This is they have high amounts of particulate in them, so they go into the small valleys of the filament. So I will, at the end of a day, unload an entire can of filler primer onto a prop, and then the next morning it's sandable. It needs that much time to flash off and to dry, and then I'll do the same thing for two days where I've spent relatively little time sanding, a lot of time adding filler.
 
 [00:23:29] Will:  
 Do you sand until you see the ridges? Is that the kind of goal?

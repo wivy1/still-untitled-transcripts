@@ -47,7 +47,7 @@ We didn't go to family's house because some people had not had their flu shots. 
 And then I realized we had turkey and no sides, so I did the thing that probably shouldn't have been done, but it really made me appreciate the people who don't get enough appreciation, which are the employees of Boston Market on Thanksgiving Day. Because let me tell you, Boston Market on Thanksgiving Day is not a happy place to be for both the people behind the counter and for the 50 to 70 people there was waiting in line.
 
 [00:01:36] Adam:  
-There were like a million tweets and Reddit posts leading up to Thanksgiving, which all said, " If you go shopping on Thanksgiving, please don't try and commiserate with the people who are serving you."
+There were like a million tweets and Reddit posts leading up to Thanksgiving, which all said, "If you go shopping on Thanksgiving, please don't try and commiserate with the people who are serving you."
 
 [00:01:46] Will:  
 Well, so yeah, I had a really good interaction with one of the people who's working my Safeway because like
@@ -56,7 +56,7 @@ Well, so yeah, I had a really good interaction with one of the people who's work
 Yeah, you always need something.
 
 [00:01:52] Will:  
-Having the grocery store open on Safeway on Thanksgiving saved Thanksgiving multiple times for us. And I was like, " Hey, I'm I'm sorry you have to work here today, but thank you so much for being here." I was like, " Hey, man, don't." Don't you don't have to apologize to me because I am getting paid for like three days' worth of work for being here.
+Having the grocery store open on Safeway on Thanksgiving saved Thanksgiving multiple times for us. And I was like, "Hey, I'm I'm sorry you have to work here today, but thank you so much for being here." I was like, "Hey, man, don't." Don't you don't have to apologize to me because I am getting paid for like three days' worth of work for being here.
 
 [00:02:08] Adam:  
 That's great.
@@ -707,7 +707,7 @@ I just look, yeah. I appreciate what he does, but I hope that person isn't Elon 
 70% chance.
 
 [00:19:48] Adam:  
-Because I just imagine him landing on Mars and going, " Suck it, haters."
+Because I just imagine him landing on Mars and going, "Suck it, haters."
 
 [00:19:54] Will:  
 Hey, 420 someplace.
@@ -965,7 +965,7 @@ So the very first, I have to say the sound design is perfect. They really nailed
 Tendon and ligament popping sounds,
 
 [00:28:19] Adam:  
-Microphones, and my wife ran into the bathroom and turned on the shower so that she couldn't hear it. And meanwhile, I'm in the other room going, " Oh no way!"
+Microphones, and my wife ran into the bathroom and turned on the shower so that she couldn't hear it. And meanwhile, I'm in the other room going, "Oh no way!"
 
 [00:28:27] Will:  
 Is this when you turned around and watched again immediately following, or yeah?
@@ -1229,7 +1229,7 @@ Something like that. Escape from Witch Mountain.
 Yeah,
 
 [00:37:13] Adam:  
-And I remember running to my parents because all the ads would say this, and we said, " We got to go see it, Mom, Dad. It's playing at a theater near you." And they laughed, and we didn't know we were being funny.
+And I remember running to my parents because all the ads would say this, and we said, "We got to go see it, Mom, Dad. It's playing at a theater near you." And they laughed, and we didn't know we were being funny.
 
 [00:37:28] Will:  
 There's a there's a beautiful thing that kids at that at like that are like five or six do that is just like they'll take a thing that they hear and they'll repeat it and they'll say it's it's a limited time only, Dad. We've got to go right now. Yeah, it's yeah
@@ -1280,10 +1280,10 @@ But so I turned on regular television, and the kids tell they were like, " This 
 Yeah.
 
 [00:38:37] Adam:  
-And I was like, " Wow, that was instantaneous."
+And I was like, "Wow, that was instantaneous."
 
 [00:39:12] Will:  
-It. My daughter's reaction was similar. At first, she was like, " What is this? What is this thing that's interrupting my TV?" Because she grew up she was watching. We were watching stuff on Netflix, and she didn't see a commercial for probably the first two years she was exposed to TV and movies and stuff.
+It. My daughter's reaction was similar. At first, she was like, "What is this? What is this thing that's interrupting my TV?" Because she grew up she was watching. We were watching stuff on Netflix, and she didn't see a commercial for probably the first two years she was exposed to TV and movies and stuff.
 
 [00:39:12] Adam:  
 Yeah.
