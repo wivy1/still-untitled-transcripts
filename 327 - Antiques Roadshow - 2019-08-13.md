@@ -281,7 +281,7 @@ That's amazing.
 So,
 
 [00:08:16] Norm:  
-and every object has those stories, right? Like when we hear about all the time in the pop culture world, where you know the Death Star model was found in like a piano shop, and some garbage can here, and some person saved it because it was going to be destroyed, and that's so fun.
+And every object has those stories, right? Like when we hear about all the time in the pop culture world, where you know the Death Star model was found in like a piano shop, and some garbage can here, and some person saved it because it was going to be destroyed, and that's so fun.
 
 [00:08:31] Sam Farrell:  
 I mean, that's a great. That happens a lot. That's a great story. This guy, it was his dad's, and his dad had collected these pieces as he had been a, I guess, a model maker, and so on and so forth. And he brought them with him. And my decision, which was one of the hardest decisions, you have all these pieces of the Death Star that had some of which probably had been featured in the film,

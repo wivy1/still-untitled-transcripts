@@ -590,7 +590,7 @@ It occurs to me that using a game like this, probably it's burned for Beat Saber
 How steep your learning curve is
 
 [00:16:09] Will:  
-well, no, because you like that game fundamentally presents your reptile brain with something it's never experienced before, right? Blocks are coming to where and we have to sword them. There's no, you have no kind of parallel for that in your human experience up until the point that you saw that game. So presumably, you could use something like that to quantify, yeah, and say, hey,
+Well, no, because you like that game fundamentally presents your reptile brain with something it's never experienced before, right? Blocks are coming to where and we have to sword them. There's no, you have no kind of parallel for that in your human experience up until the point that you saw that game. So presumably, you could use something like that to quantify, yeah, and say, hey,
 
 [00:16:27] Norm:  
 It really is a killer app for you.

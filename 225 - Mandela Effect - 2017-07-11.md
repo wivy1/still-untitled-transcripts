@@ -26,10 +26,10 @@ Thanks for having me on this show, guys.
 Of course.
 
 [00:00:55] Norm:  
-Is this your first time on this podcast? It
+Is this your first time on this podcast?
 
 [00:00:56] Jeremy:  
-Is. It's my first time on the Smart Person Show.
+It is. It's my first time on the Smart Person Show.
 
 [00:00:58] Norm:  
 Long-time listener.
