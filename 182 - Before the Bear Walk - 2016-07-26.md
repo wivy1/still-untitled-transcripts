@@ -842,7 +842,7 @@ No, no, no, no.
 That's called a furry convention.
 
 [00:32:14] Adam:  
-Regency era. It's going to be a Regency era furry. No, it's there is specifically this Regency era men's costume that I found a picture of that I've had in my files for a few years now that I'm kind of obsessed with because I don't think of it's almost like it could look like an Alexander, it could be an Alexander McQueen or Gaultier outfit because it's so well cut and it's it has so much character and attitude within it. We think of Regency as just being the men in the stiff Mr. Derby Derby jackets and the breeches and things like that. This one is like the high art form of design from that era, and I'd love to replicate that costume. Why? I have no idea, yeah.
+Regency era. It's going to be a Regency era furry. No, there is specifically this Regency era men's costume that I found a picture of that I've had in my files for a few years now that I'm kind of obsessed with because I don't think of it's almost like it could look like an Alexander, it could be an Alexander McQueen or Gaultier outfit because it's so well cut and it has so much character and attitude within it. We think of Regency as just being the men in the stiff Mr. Derby jackets and the breeches and things like that. This one is like the high art form of design from that era, and I'd love to replicate that costume. Why? I have no idea, yeah.
 
 [00:33:00] Simone:  
 But it's No, having no idea is good enough reason. Just so you want to do it

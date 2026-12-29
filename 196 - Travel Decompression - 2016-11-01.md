@@ -263,7 +263,7 @@ I want to say for tested listeners for Still Untitled listeners if you're wonder
 Sorry.
 
 [00:09:47] Adam:  
-A lot of the travel that we've been doing to Australia, New Zealand, and Budapest and other parts of the world have been towards projects that will start coming out on Tested, and the reason that we had to maintain some secrecy will be obvious. As is the reason that there was a long tail from filming to release. And by the way, it's freaking cool.
+A lot of the travel that we've been doing to Australia, New Zealand, and Budapest and other parts of the world have been towards projects that will start coming out on Tested, and the reason that we had to maintain some secrecy will be obvious, as is the reason that there was a long tail from filming to release. And by the way, it's freaking cool.
 
 [00:10:09] Joey Fameli:  
 Yeah,

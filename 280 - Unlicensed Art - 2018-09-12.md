@@ -632,7 +632,7 @@ Gotten their pound of flesh from me over the years.
 Probably.
 
 [00:22:10] Norm:  
-Yeah, what do we stand on that? Like garage kits, right? Like the thing. I'm. I love looking at garage kits online. I love buying them. I love if they're Star Wars kits and they look good. I will buy one. But I also find myself loving a lot of the original stuff. Looking for a lot of original stuff more,
+Yeah, what do we stand on that? Like garage kits, right? Like the thing. I love looking at garage kits online. I love buying them. I love if they're Star Wars kits and they look good. I will buy one. But I also find myself loving a lot of the original stuff. Looking for a lot of original stuff more,
 
 [00:22:27] Will:  
 Like the cosmonaut that you guys did a few years ago.

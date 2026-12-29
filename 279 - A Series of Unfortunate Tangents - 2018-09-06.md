@@ -839,7 +839,7 @@ Oh, Helen Bonham Carter. Yes, yeah, really, really enjoyable. Awkwafina is amazi
 Yeah, she's great in Crazy Rich Asians.
 
 [00:18:41] Adam:  
-Also, just chews the scenery, but like * Hells Bells*, I would hire Rihanna to chew the scenery anywhere. She's super compelling.
+Rihanna chews the scenery, but like * Hells Bells*, I would hire Rihanna to chew the scenery anywhere. She's super compelling.
 
 [00:18:47] Norm:  
 One of the best things I love about those films is a lot of like the tech conceit and like they have more money than they stole to do these heists. So much of it's like the woman who made the dress. Is in on the heist, like these public figures? But it's about outsmarting. It's outsmarting the viewer and letting the viewer feel like they're catching up to the story, and then saying, "We let you do that. That was on purpose."

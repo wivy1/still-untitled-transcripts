@@ -593,7 +593,7 @@ Oh, this is good.
 Right? And I'm like giving my peace sign, " Hey, how's it going?" And then get to them, and I'm like, " Adam Savage from MythBusters." And they're like, " Okay, absolutely." And they start looking. No. They start calling on the radios. No, they're looking. Meanwhile, I'm looking at the crowd. Now the crowd's making enough noise along the red carpet. The red carpet is for press, so lining the red carpet are about 30 different news cameras with interviewers, and they're all on satellite feed and recording. Now they hear the crowd and it's empty, so they don't have anything else to do. They start looking over and they see me. Now here's the best part about MythBusters is we started as crew, and all the LA crews and around the world know that Jamie and I are crew in our hearts. So the crews turn around and start to see us, and they start waving. And now I'm waving to the camera crews and the interviewers on the red carpet line, and the girls are still looking at the list. And finally, one of the cameramen yells, " Let him the fuck - in!" And all the cameramen start going, " Let him in! Let him in!" And the crowd starts whooping. And the girl just closes her thing and goes, " Go ahead."
 
 [00:15:48] Will:  
-Oh, that’s crazy. That’s great.
+Oh, that’s amazing. That’s great.
 
 [00:15:48] Adam:  
 And that’s I walked in, and I walked in. The first person I saw was Amy Berg, my friend, who’s a wonderful writer, -
