@@ -332,7 +332,7 @@ The most surprising, I figure we're getting to that. But that's one of the most 
 Oh, well, I really enjoy doing research. I enjoy doing the science and sitting down doing the math. It's like that's fun to me.
 
 [00:12:52] Adam:  
-Okay, but in looking to the history of NASA, are you is your reference library like 20 books, or 100 books, or 500 books?
+Okay, but in looking to the history of NASA, are you - is your reference library like 20 books, or 100 books, or 500 books?
 
 [00:13:00] Andy Weir:  
 It's one computer. So

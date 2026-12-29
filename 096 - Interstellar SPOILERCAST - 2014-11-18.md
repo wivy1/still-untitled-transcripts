@@ -458,7 +458,7 @@ The cast of this movie is full stop incredible, incredible. It's the one time in
 And True Detective was unbelievable.
 
 [00:10:21] Norm:  
-Yes. So this movie suffers from I think True Detective being so good, and also Matthew McConaughey. Then after that, doing the Lincoln commercials, where he's all he's doing, driving a truck, and there are literally shots.
+Yes. So this movie suffers from, I think, True Detective being so good, and also Matthew McConaughey then after that doing the Lincoln commercials, where he's - all he's doing, driving a truck, and there are literally shots.
 
 [00:10:32] Unknown speaker:  
 When my day, we had a thing with an engineer.

@@ -620,7 +620,7 @@ No, Firm, gentle hands. Yeah. They also had firm, gentle hands. Okay. Good. Yeah
 Good. Good. Good.
 
 [00:14:00] Adam:  
-It was a lovely, lovely evening. He's a genuinely lovely man, and. a real science nerd. I mean, that's the most fun, right? We just literally talked about science nerdy stuff for a couple of hours.
+It was a lovely, lovely evening. He's a genuinely lovely man, and a real science nerd. I mean, that's the most fun, right? We just literally talked about science nerdy stuff for a couple of hours.
 
 [00:14:14] Norm:  
 That's so good. Did he wish he was at the Olympics?

@@ -1619,7 +1619,7 @@ The pairing, it's very good. They pair the right people together.
 Yeah.
 
 [00:38:17] Adam:  
-Tilda Swinton. I mean, just being where he's like, " No, I'm going to take it." She's all like, " Let me explain what power looks like."
+Tilda Swinton. I mean, just being where he's like, "No, I'm going to take it." She's all like, "Let me explain what power looks like."
 
 [00:38:23] Norm:  
 Push you to the astral plane, and then she does the Doc Brown chalkboard explanation of the timeline.

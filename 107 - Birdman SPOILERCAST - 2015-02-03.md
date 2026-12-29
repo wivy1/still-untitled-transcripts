@@ -806,7 +806,7 @@ I mean, in that famous shot in Children of Men, I didn't realize it until. So th
 Yeah.
 
 [00:22:12] Adam:  
-And it was almost an afterthought. It's like that's just my film brain kicking in and being like, I don't think I've seen a cut in a long time.
+And it was almost an afterthought. It's like that's just my film brain kicking in and being like, "I don't think I've seen a cut in a long time."
 
 [00:22:20] Will:  
 Yeah, well, but that's the kind of thing that subconsciously really, like I said, it makes me very tense.

@@ -1409,10 +1409,10 @@ Character in Master of None,
 And I love that character. He's weird, and he's not necessarily the nicest guy. He's kind of an asshole, but you also really like him.
 
 [00:30:41] Will:  
-Show's really good. It's
+Show's really good.
 
 [00:30:42] Adam:  
-An impressive, impressive mix. But goddamn, Francesca!
+It's an impressive, impressive mix. But goddamn, Francesca!
 
 [00:30:45] Norm:  
 I’m going to leave it at that. You can watch the show.

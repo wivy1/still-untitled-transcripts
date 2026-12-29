@@ -110,7 +110,7 @@ I believe it might be.
 Yeah,
 
 [00:03:02] Adam:  
-And her work in Boyhood is amazing. I also thought Emma actually that category Best Supporting Actress super crowded with amazing performances.
+And her work in Boyhood is amazing. I also thought Emma - actually, that category, Best Supporting Actress, super crowded with amazing performances.
 
 [00:03:12] Will:  
 Yeah, the Emma Stone she was nominated for Birdman, right?
@@ -1070,7 +1070,7 @@ Yes, Feast the other Disney short won best animated short.
 Is that from the Paperman? The same folks that made Paperman?
 
 [00:25:43] Norm:  
-Well, everyone at Disney works on either. Okay, they work on both, and so small teams, small. It's they usually just like Pixar pet project.
+Well, everyone at Disney works on either. Okay, they work on both, and so small teams, small - it's - they usually just like Pixar pet project.
 
 [00:25:52] Will:  
 Was that the short that came before Big Hero Six?

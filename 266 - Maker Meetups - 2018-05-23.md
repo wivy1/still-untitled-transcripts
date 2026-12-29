@@ -541,19 +541,19 @@ Yeah
 [00:17:21] Will:  
 And then there's a magnet that just rotates around the inside of a cylinder on the inside of the screw that rides it back up to the top of the thing and they designed it they worked on it enough so that like it's 3D printed the angle of the slope was right so that the magnet wouldn't catch the ball on the way down
 
-[00:17:21] Norm:  
+[00:18:19] Norm:  
 Right
 
-[00:17:21] Will:  
+[00:18:19] Will:  
 But it was obviously strong enough to hold it on the way up
 
-[00:17:21] Norm:  
+[00:18:22] Norm:  
 Wow
 
-[00:17:21] Will:  
+[00:18:22] Will:  
 And it was it's like it's just somebody was like I want to make this thing I think it's going to be really cool and then they spent the time to figure it out and like they solved it's a problem that didn't exist. There's no obvious Like it's not a, it's not, it's neat, right?
 
-[00:17:21] Norm:  
+[00:18:37] Norm:  
 Yeah.
 
 [00:18:37] Will:  

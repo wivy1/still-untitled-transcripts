@@ -1181,7 +1181,7 @@ Oh yeah,
 And put them in one of those frames that has the 16 different pictures. Collage frames, yeah.
 
 [00:24:51] Adam:  
-Another great one is the books printed. Printed books like from Apple, which is probably it's you're almost close to too late now to be able to order them when we're recording this, let alone when this is playing.
+Another great one is the books, printed books like from Apple, which is probably - it's - you're almost close to too late now to be able to order them when we're recording this, let alone when this is playing.
 
 [00:25:03] Will:  
 Oh,

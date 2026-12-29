@@ -452,7 +452,7 @@ See, I know of I know all of my Six Million Dollar Man knowledge, much like my B
 Wow.
 
 [00:11:54] Will:  
-And on that on weekday afternoons, instead of showing cartoons or whatever they used to show then. They would put on Six Million Dollar Man and Buck Rogers and
+And on that on weekday afternoons, instead of showing cartoons or whatever they used to show, then they would put on Six Million Dollar Man and Buck Rogers and
 
 [00:12:02] Adam:  
 Far out. I didn’t realize that.
@@ -1067,7 +1067,7 @@ See, I knew that the Winter Soldier was Bucky Barnes, and I'm not, but I'm, and 
 I didn’t know.
 
 [00:26:36] Will:  
-But I like I thought that the villain was the I thought he was the worst part of the movie. Like not not through any fault of his own.
+But I like - I thought that the villain was the - I thought he was the worst part of the movie. Like, not through any fault of his own.
 
 [00:26:42] Adam:  
 Yeah,

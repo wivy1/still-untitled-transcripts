@@ -580,10 +580,10 @@ And what do they do to shoot the crowds one day in the well?
 [00:13:59] Adam:  
 So what they did was they managed to grab five to seven minute slots between bands at these festivals, where the actors would go out and the cameras would get those key shots. They would sing the song, they get those key shots, and then after the festival closed, they'd keep the sets up for a day or two and get all their reverse angles.
 
-[00:13:59] Unknown speaker (Will or Norm):  
+[00:14:19] Unknown speaker (Will or Norm):  
 Yeah,
 
-[00:13:59] Adam:  
+[00:14:19] Adam:  
 Right. Brilliant, brilliant, brilliant. But even more than that, apparently the sound ops were running like 30 separate signals all at once, mixing, grabbing all the ambient sound, and they had a way that they had. You know how in CG, John Knoll I think pioneered this technique of bringing out the silver ball that they put in the middle of the set, and that allows them to extrapolate.
 
 [00:14:42] Norm:  

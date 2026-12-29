@@ -914,7 +914,7 @@ Right. Oh, and I didn't think much of Jared Leto's Joker.
 I like Jared Leto's Joker. That's a tough thing to walk into.
 
 [00:25:44] Adam:  
-It is. It is totally. I would be remiss if I didn't. I wanted to cover this. My the 2001 suits that Hadfield and I wore at Comic Con. People wanted to know where they came from and what their provenance is. The helmets and silver soft suits.
+It is. It is totally. I would be remiss if I didn't - I wanted to cover this. My - the 2001 suits that Hadfield and I wore at Comic Con. People wanted to know where they came from and what their provenance is. The helmets and silver soft suits.
 
 [00:26:04] Will:  
 I was gonna say usually we do a full video.
@@ -1166,7 +1166,7 @@ What do you think Chris's answer would have been to the question you were posed 
 Oh gosh, okay, so yeah, io9, Annalee, and Charlie Jane Anders, Annalee Newitz, and Charlie Jane Anders, two of my favorite writers, were on the red carpet. It was so awesome to run into them, and they had some wonderful questions. But most wonderful of all was Enterprise versus Millennium Falcon. Who would win? And they
 
 [00:35:37] Norm:  
-Produced a video where throughout their entire Comic Con experience, they everyone they talked to, every celebrity, asked that question, and they build that into this montage. You can find it on Tested and on their site. And they save you for last.
+Produced a video where throughout their entire Comic Con experience, they - everyone they talked to, every celebrity - asked that question, and they build that into this montage. You can find it on Tested and on their site. And they save you for last.
 
 [00:35:51] Adam:  
 They did.

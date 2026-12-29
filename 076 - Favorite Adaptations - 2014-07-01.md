@@ -317,7 +317,7 @@ Also it is a dramatically different ending
 I think better
 
 [00:09:57] Adam:  
-Look I. One of the things that I think often gets lost is that it's really the amount of material that happens in a full-length novel is a ton more than happens in your full-length movie.
+Look, I - one of the things that I think often gets lost is that it's really the amount of material that happens in a full-length novel is a ton more than happens in your full-length movie.
 
 [00:10:11] Will:  
 Yeah,
@@ -428,7 +428,7 @@ Right?
 But then when you actually look at it, a lot of the stuff that makes *Hitchhiker's Guide* clever and smart are kind of written gags that may not translate to film.
 
 [00:13:42] Adam:  
-So I think that there's one. There's a respect for understanding what can and can't translate to film. But I also think, I don't think there's anything special about adaptations that make them more or less difficult to make than movies, because,
+So I think that there's one - there's a respect for understanding what can and can't translate to film. But I also think, I don't think there's anything special about adaptations that make them more or less difficult to make than movies, because,
 
 [00:13:55] Will:  
 Yeah,
@@ -974,7 +974,7 @@ Nobody writes better dialogue. Nobody writes better dialogue, and even with miss
 Oh,
 
 [00:29:47] Adam:  
-And it is so bad. I mean, it's so bad. It's like it's oh, it's insultingly bad. It doesn't make any sense at all. And Elmore Leonard even said it's a terrible adaptation from my book.
+And it is so bad. I mean, it's so bad. It's like - it's - oh, it's insultingly bad. It doesn't make any sense at all. And Elmore Leonard even said it's a terrible adaptation from my book.
 
 [00:29:59] Will:  
 Don't watch this one. I mean, I think that's.

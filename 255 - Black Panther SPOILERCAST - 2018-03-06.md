@@ -179,7 +179,7 @@ I see a, DVR, DVR.. I see a bunch of shots clearly from the shining, and I go, "
 We did the same thing.
 
 [00:04:45] Adam:  
-I gotta, I'm sorry, but I think I actually didn't even respond. I was like, " It's already happening. It's starting. I don't need to have this argument because we're about to watch something from the shining," and it turned out to be for
+I gotta, I'm sorry, but I think I actually didn't even respond. I was like, " It's already happening. It's starting. I don't need to have this argument because we're about to watch something from The Shining," and it turned out to be for
 
 [00:04:58] Norm:  
 The Academy Museum. Yeah, they're opening.

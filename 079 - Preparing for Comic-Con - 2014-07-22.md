@@ -287,7 +287,7 @@ This is - it's really interesting because as veterans of Comic Con, we - it is s
 I didn't know this.
 
 [00:05:28] Norm:  
-Hmm. They did this with a collaboration with the University of San Diego, so students kind of try to they tasked them with creating an exhibit that would define their city, the culture of their city. They chose Comic Con as the theme.
+Hmm. They did this with a collaboration with the University of San Diego, so students kind of try to - they tasked them with creating an exhibit that would define their city, the culture of their city. They chose Comic Con as the theme.
 
 [00:05:40] Adam:  
 Yeah. Sure.
@@ -524,7 +524,7 @@ Okay, so every year at Comic Con there is the party to go to, and it's on a Satu
 Entertainment Weekly.
 
 [00:11:32] Adam:  
-Entertainment Weekly throws this party, and it is it's crazy what it's like inside the Entertainment Weekly party. It's everyone you've ever seen in movies, and there that's all who is there.
+Entertainment Weekly throws this party, and it is - it's crazy what it's like inside the Entertainment Weekly party. It's everyone you've ever seen in movies, and there that's all who is there.
 
 [00:11:43] Will:  
 I always kind of assume it's like a post Oscar party, but more casual.

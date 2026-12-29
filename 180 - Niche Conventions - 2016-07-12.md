@@ -535,7 +535,7 @@ As soon as I changed this geometry, the whole thing just started moving beautifu
 [00:13:12] Unknown speaker:  
 Nice.
 
-[00:13:12] Adam:  
+[00:13:17] Adam:  
 I didn't think it could hold my weight, so I put a chariot behind it so I could steer, so I could drive it, and then at the appearance at the Exploratorium that night, Thursday night, I got up on it, which apparently scared the crap out of everybody.
 
 [00:13:30] Rebecca:  

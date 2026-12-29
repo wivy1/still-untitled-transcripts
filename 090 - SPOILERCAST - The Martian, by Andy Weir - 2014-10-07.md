@@ -743,7 +743,7 @@ So now it's a decades old. He doesn't actually ever give you the year that this 
 No, it's an indeterminate period of time in the future. It seemed like at most 30 years in the future.
 
 [00:19:52] Adam:  
-But he also doesn't. Let's make this really clear. There's nothing in the book where he leaps towards an impossible, a technology that's currently impossible.
+But he also doesn't. Let's make this really clear. There's nothing in the book where he leaps towards an impossible - a technology that's currently impossible.
 
 [00:20:01] Will:  
 There's no Deus Ex Machina.

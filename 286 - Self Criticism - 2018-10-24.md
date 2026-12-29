@@ -802,10 +802,10 @@ Sounds terrifying.
 [00:32:49] Adam:  
 Oh no, no, no. Okay, so Errol Morris is up there with Werner Herzog as to me, one of the great documentary filmmakers in history. And he, if you'll notice, his documentaries, his subjects are always staring right down the camera. And what Errol does is he has built a box called the Interrotron that is that uses a two-way mirror in front of the camera lens to project his face there. So he is the interviewer talking to his subject, and they are staring him in the eyes. Right down the camera barrel, and every now and then you'll hear Errol Morris ask a question. Did that upset you? You'll hear from the background because he's yelling all the way around,
 
-[00:32:49] Will:  
+[00:33:31] Will:  
 Yeah, yeah.
 
-[00:32:49] Adam:  
+[00:33:32] Adam:  
 so that they can hear him. But it's how he interviewed Robert McNamara for Fog of War, which is a mind blowing documentary. So to me, I love that. Like I don't mind hearing Errol Morris call out from behind the Interrotron
 
 [00:33:44] Norm:  

@@ -568,10 +568,10 @@ Well I was just in New Zealand with our mutual friend Richard Taylor, and he was
 [00:25:02] Kevin:  
 Yes. So China has been innovating in the area of excellence, like the Japanese, where you kind of like how we take something, we'll try to perfect it in incremental, and they have done that well. And so people have things manufactured [unclear: ∅ / They’ve manufactured] in China not because it's the cheapest, but because it's the best. It actually is the world best manufacturing. But they're going to move to actually make up new things. And the thing that they have been holding back culturally was, on average, again, this is a stereotypical broad view, but on average, they did not embrace failure as much as, say, the West or Silicon Valley has, and they didn't question authority. And both of those two attributes are essential to have a culture that's innovative. You've got to embrace and tolerate failure, as we were just talking, and you have to question authority.
 
-[00:25:02] Adam:  
+[00:25:54] Adam:  
 Yeah.
 
-[00:25:02] Kevin:  
+[00:25:54] Kevin:  
 And they're beginning to learn that they basically they came to the American gurus of innovation and they said how do we become more innovative? The gurus gave them a long list of things and the Chinese are just going down the list. Oh, you need science fairs, okay, we'll have science fairs. You need to have makerspaces, okay, we'll make those, and they're just going down the list.
 
 [00:26:12] Adam:  
@@ -815,7 +815,7 @@ I know. I know.
 At the workshop,
 
 [00:34:59] Adam:  
-Yeah, having she's having her own adventure there. I cannot wait to see the result of that.
+Yeah, she's having her own adventure there. I cannot wait to see the result of that.
 
 [00:35:04] Norm:  
 Thank you so much, Kevin.

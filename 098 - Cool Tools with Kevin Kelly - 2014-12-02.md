@@ -50,7 +50,7 @@ So I have an awesome Kevin Kelly story.
 Okay.
 
 [00:01:49] Adam:  
-A few years ago, I'm at a. Oh, I have two, but the main one is I'm at this event that IDEO does called Quickies, where people get up and talk about stuff that they're working on. I know.
+A few years ago, I'm at a - oh, I have two, but the main one is I'm at this event that IDEO does called Quickies, where people get up and talk about stuff that they're working on. I know.
 
 [00:02:05] Will:  
 Okay, that's not what I was expecting.

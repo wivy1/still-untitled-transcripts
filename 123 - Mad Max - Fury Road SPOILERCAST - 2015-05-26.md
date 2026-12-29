@@ -1010,7 +1010,7 @@ And by by by setting her up, that character so high up by saying she's a badass,
 Yeah,
 
 [00:27:18] Norm:  
-And this movie doesn't do that. She Furiosa is respected. She's a good driver, but she's not perfect. But it's she's not held up to that high standard.
+And this movie doesn't do that. She - Furiosa is respected. She's a good driver, but she's not perfect. But it's - she's not held up to that high standard.
 
 [00:27:26] Adam:  
 Right. I'm really really pleased with this movie. I know that Tom Hardy was apparently difficult on set and has apologized publicly to both George Miller and Charlize Theron for being difficult. I'm curious about it. Might have been a very stressful shoot.
