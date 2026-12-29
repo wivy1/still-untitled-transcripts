@@ -1334,7 +1334,7 @@ Only if he wears the Penguin mask.
 Can we bring the penguin?
 
 [00:31:15] Will:  
-I felt like he was a little sad after. Like he was. Everybody had their cobblepot experience, and then there was like 20 minutes at the end where he's like, " Well, I'm just a guy in a in a cobblepot costume. Nobody wants to talk to me. I'm all alone. I'm
+I felt like he was a little sad after. Like he was. Everybody had their Cobblepot experience, and then there was like 20 minutes at the end where he's like, " Well, I'm just a guy in a in a Cobblepot costume. Nobody wants to talk to me. I'm all alone. I'm
 
 [00:31:27] Adam:  
 Creeping people out.
