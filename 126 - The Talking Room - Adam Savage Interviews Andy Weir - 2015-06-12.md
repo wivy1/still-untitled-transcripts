@@ -1157,10 +1157,10 @@ You're dead. Yeah. You need. You will either freeze to death or just not have en
 So one of the problems I found most surprising in Watney's execution of a solution was the dust storm. Mostly it was there's a problem coming. I now understand what the problem is. I'm exhausted. It's been however many hundreds of days on Mars so far, and yet even despite the exhaustion, it was so astronaut like him to leave the monitors of the atmosphere 80 kilometers apart to be able to determine which direction the storm was moving in. That is the kind of solution that only a deeply inculcated astronaut of like this is only one solution, only one way to figure this out, and it's going to take me three days of staying in the same place. That was shocking to me,
 
 [00:45:22] Andy Weir:  
-Right? Because the whole point is like, forward progress, forward progress, and now he's like, " God,
+Right? Because the whole point is like, forward progress, forward progress, and now he's like, " God!"
 
 [00:45:26] Adam:  
-Yes, yeah." And he has to backtrack for days in order to figure out which whether or not he's making the right forward progress. That's, I mean, are there is there a history of a certain mission from NASA that helped really inspire or guide your thinking?
+Yes, yeah. And he has to backtrack for days in order to figure out which whether or not he's making the right forward progress. That's, I mean, are there is there a history of a certain mission from NASA that helped really inspire or guide your thinking?
 
 [00:45:43] Andy Weir:  
 Obviously, Apollo 13.

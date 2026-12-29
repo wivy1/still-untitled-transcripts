@@ -1061,7 +1061,7 @@ No. The front runner would kick it down the stairs and take its lunch money.
 Okay.
 
 [00:34:06] Adam:  
-The front runner is phenomenal political. The so actually the front runner definitely is of a piece of the Robert Redford film, The Candidate, written by Jeremy Lawler Larner. Terrific, both terrific films about American politics. The Candidate is fictional, starring Robert Redford. The front runner with Hugh Jackman is. I don't know if you've seen it.
+The front runner is phenomenal political. So actually the front runner definitely is of a piece of the Robert Redford film, The Candidate, written by Jeremy Lawler Larner. Terrific, both terrific films about American politics. The Candidate is fictional, starring Robert Redford. The front runner with Hugh Jackman is. I don't know if you've seen it.
 
 [00:34:06] Jen:  
 No.

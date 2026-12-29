@@ -533,10 +533,10 @@ Mm-hmm.
 But the salient point is that back in 2008, I had I bought a Land Cruiser. I had it restored, except for the engine. I had the body restored, and I drove it around a bunch, and I really enjoyed it. Then I moved here into the Mission, where parking was much more at a premium, and I had it stored for a while. And I pulled it out of storage a couple months ago. I had it mechanically fixed back up again with the idea that I was going to sell it because
 
 [00:12:36] Will:  
-You have said multiple times, " Hey, it doesn't make sense for me to have this car. I'm never going to drive it. It's not a good San Francisco car. Can't take it on the freeway. Yada yada
+You have said multiple times, " Hey, it doesn't make sense for me to have this car. I'm never going to drive it. It's not a good San Francisco car. Can't take it on the freeway. Yada yada."
 
 [00:12:43] Adam:  
-Yada yada yada." And I thought, I'll sell it. It's worth a bunch. You know, the dough would be great. I started driving it around and fell totally back in love.
+Yada yada yada. And I thought, I'll sell it. It's worth a bunch. You know, the dough would be great. I started driving it around and fell totally back in love.
 
 [00:12:52] Will:  
 I've never driven a right hand car in a right in a left hand car country.

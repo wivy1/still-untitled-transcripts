@@ -148,10 +148,10 @@ And this started in the last administration, so this is not a partisan issue. No
 [00:02:51] Adam:  
 No, no, no. The Obama administration fought this tooth and nail.
 
-[00:02:51] Will:  
+[00:02:54] Will:  
 Yeah,
 
-[00:02:51] Adam:  
+[00:02:55] Adam:  
 And because the implications to them are anathema. They the implication is that they're going to have to actually enact genuine policies to immediately start lowering the temperature.
 
 [00:03:09] Will:  

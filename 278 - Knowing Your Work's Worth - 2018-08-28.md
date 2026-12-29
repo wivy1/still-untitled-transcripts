@@ -587,7 +587,7 @@ So, no, I hear where you're going, and I actually think the answer is the revers
 The texture on one side.
 
 [00:16:02] Adam:  
-And you're buying the material in multiple thicknesses, and you're losing time and glue to laminate and all that. Whereas if you can buy inch and a half thick EVA, all of a sudden you're saving time because you can do things that would normally take you multi steps, and then even when you're laminating, you have finish problems on edges? Am I right?
+And you're buying the material in multiple thicknesses, and you're losing time and glue to laminate and all that. Whereas if you can buy inch and a half thick EVA, all of a sudden you're saving time because you can do things that would normally take you multi steps, and then even when you're laminating, you have finish problems on edges. Am I right?
 
 [00:16:21] Bill:  
 Absolutely.
