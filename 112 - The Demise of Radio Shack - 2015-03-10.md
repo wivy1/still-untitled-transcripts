@@ -386,7 +386,7 @@ Yeah, it's true.
 I'd love to hear from people who maybe work at or don't go to or own not a Radio Shack, but there are a bunch of electronic stores, mom and pop ones. There's one in San Rafael. It's amazing. But what has their business been like over the past 10 years? And how do they keep themselves afloat? What are the things they do?
 
 [00:19:20] Will:  
-Well, and when you look at the threat, I mean, because at this point, Amazon is has gone from being the internet underdog to being the Walmart killer,
+Well, and when you look at the threat, I mean, because at this point, Amazon is - has gone from being the internet underdog to being the Walmart killer,
 
 [00:19:31] Adam:  
 Right?

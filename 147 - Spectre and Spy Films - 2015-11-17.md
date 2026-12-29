@@ -203,7 +203,7 @@ The reviews kind of trashed it.
 Yeah,
 
 [00:06:11] Will:  
-Yeah. that happens with Guy Ritchie movies sometimes.
+Yeah. That happens with Guy Ritchie movies sometimes.
 
 [00:06:12] Norm:  
 Did you see Spectre? I mean, did you see the trailer for Spectre?

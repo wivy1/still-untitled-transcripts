@@ -839,7 +839,7 @@ I’m impressed.
 For studios back then. I mean, there was no one unified structure. You had producers who championed their projects, directors who had their vision, and but Kevin Feige of Marvel is the guy who has had the vision since Iron Man, the first Iron Man with Jon Favreau, and you credit both those guys for being fans who had the foresight to seed in the things then then to explore and tap into you know rich tapestry of characters.
 
 [00:20:54] Will:  
-But I thought that all the I thought that the great Avengers initiative, not the one in the movie, but the thing that resulted in Thor and Captain America and then Avengers, and then I thought that was all a result of the massive success of Iron Man. I thought that I thought the massive success of Iron Man made this what seemed like at the time an insane multi-year plan.
+But I thought that all the - I thought that the great Avengers initiative, not the one in the movie, but the thing that resulted in Thor and Captain America and then Avengers, and then I thought that was all a result of the massive success of Iron Man. I thought that - I thought the massive success of Iron Man made this what seemed like at the time an insane multi-year plan.
 
 [00:21:12] Adam:  
 Well, Iron Man was a slow burner. The studio didn't think it was a low,
@@ -1217,7 +1217,7 @@ Yeah.
 And you go watch this movie. You'll enjoy it.
 
 [00:29:54] Adam:  
-Yeah, the ensemble. You find yourself wondering after seeing the trailer when you're in the film. How are these guys going to start to work together? It's they're setting it up as very very opposed to each other all over the place, and yet it ends up being a very natural progression.
+Yeah, the ensemble. You find yourself wondering after seeing the trailer when you’re in the film, "How are these guys going to start to work together?" It’s - they’re setting it up as very very opposed to each other all over the place, and yet it ends up being a very natural progression.
 
 [00:30:10] Will:  
 I mean, that's a wonderful point because the first time they meet each other on the planet of Glenn Close. They're literally all trying to kill each other,

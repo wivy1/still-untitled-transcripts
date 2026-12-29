@@ -203,7 +203,7 @@ When he does it, it looks beautiful.
 Yeah,
 
 [00:04:58] Will:  
-it looks. You didn't look graceful and beautiful. I'm sorry.
+It looks... You didn't look graceful and beautiful. I'm sorry.
 
 [00:05:01] Adam:  
 No, I didn't. I didn't. Yeah, but it's hard to learn a skill in five minute increments,

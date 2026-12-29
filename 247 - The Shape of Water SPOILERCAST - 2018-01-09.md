@@ -77,7 +77,7 @@ Yeah, yeah,
 A book that you're excited about reading but you haven't read yet,
 
 [00:01:41] Will:  
-Like this shrink-wrapped. Pile of shame.
+Like this shrink-wrapped pile of shame.
 
 [00:01:43] Norm:  
 Yes, that's exactly it.

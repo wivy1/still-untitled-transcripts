@@ -269,7 +269,7 @@ Wow.
 By the brazing compound, right? And it's like so we think we tend to think as we progress that whatever we progress to is much better than the other thing, and it's not better; it's just different.
 
 [00:13:21] Will:  
-Well, the end result may be better, but the process is completely different. Is the point? Right.
+Well, the end result may be better, but the process is completely different is the point, right?
 
 [00:13:26] Adam:  
 This is so. This is really germane that you bring this up, Will, about that institutional knowledge, because right now I've fallen back in love with the ACES helmet, the orange shuttle suit, the whole suit and the helmet, and it's never one I thought was amazing until I replicated it, and then I fell totally in love with it.

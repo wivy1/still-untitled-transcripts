@@ -113,10 +113,10 @@ It was a fascinating interview. But like, just in the mechanics of interviewing 
 Yeah.
 
 [00:03:33] Will:  
-And like, apparently, somebody passed him a note or something that George could see, and George's like, " What?" He was in the middle of a story. He's on a roll. He's just dead stop. What? And Krasny's like, " I've I've got to go. We've got to throw to the fundraiser.
+And like, apparently, somebody passed him a note or something that George could see, and George's like, " What?" He was in the middle of a story. He's on a roll. He's just dead stop. What? And Krasny's like, " I've I've got to go. We've got to throw to the fundraiser."
 
 [00:03:46] Norm:  
-Oh no, the short episode."
+Oh no, the short episode.
 
 [00:03:47] Will:  
 And I was like, " Oh, oh, oh, Mike Krasny, this is so. This I feel so bad. This is such the this is such the unpleasant moment for you. This is so hard.

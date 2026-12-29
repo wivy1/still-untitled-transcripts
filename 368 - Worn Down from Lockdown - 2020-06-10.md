@@ -479,7 +479,7 @@ I don't think people understand that current bench is like cobbled to. It's beau
 Funnily enough, it also turns out that my grandfather, who was a maker, my grandfather was a surgeon who had a home shop and did a lot of his own repair. And actually, my grandfather had a remote control for the volume on his television in the '70s that he built. And I am going to purchase a television and replicate this as a one-day build, so you guys can see the cleverness of my. Wonderful, strange.
 
 [00:31:16] Will:  
-Did he design it too, or was it like a popular mechanics kit or something like that?
+Did he design it too, or was it like a Popular Mechanics kit or something like that?
 
 [00:31:20] Adam:  
 This it was not electronic; it was entirely mechanical.

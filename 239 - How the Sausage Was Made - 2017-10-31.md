@@ -767,7 +767,7 @@ Incredible, incredible, incredible. I mean, just it's so heartfelt and so sweet 
 Just honest.
 
 [00:27:31] Adam:  
-Angela Bassett is a goddess. And then we also showed her New York. I love you. And when you realize that these three shows exist on a continuum of a single show in 20 episodes.
+Angela Bassett is a goddess. And then we also showed her New York, I Love You. And when you realize that these three shows exist on a continuum of a single show in 20 episodes.
 
 [00:27:42] Norm:  
 Yeah.

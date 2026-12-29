@@ -65,7 +65,7 @@ Yeah, the large men with the wooden wooden sticks.
 Hey, I brought a piece of new technology into my house.
 
 [00:01:18] Will:  
-Ooh, this is always a big thing for you. Hold on, let me can I guess? Did you get an instant pot?
+Ooh, this is always a big thing for you. Hold on, let me can I guess? Did you get an Instant Pot?
 
 [00:01:26] Adam:  
 No.

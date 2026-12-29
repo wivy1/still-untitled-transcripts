@@ -110,7 +110,7 @@ In a single shot, it's not a single shot, but there are some extremely
 Long sequences.
 
 [00:02:17] Will:  
-I don't know if I would watch that again. Like, I love the movie the first time; it was amazing. But I feel like I got sometimes I just feel like I have everything I need out of that first viewing.
+I don't know if I would watch that again. Like, I love the movie the first time; it was amazing. But I feel like I got - sometimes I just feel like I have everything I need out of that first viewing.
 
 [00:02:26] Adam:  
 I know that you. I also kind of felt like that for the longest time, but I was on a plane on a cross country flight, and I had the time, so I watched it. And I must tell you, it's not as brutal. It's not as brutalist as I remembered from the first time, and Chiwetel Ejiofor is amazing.

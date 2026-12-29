@@ -133,7 +133,7 @@ Yeah, that was a great fun project, and that came out of Halo. We were working o
 [00:03:31] Unknown (Adam or Will):  
 Right, right.
 
-[00:03:31] Greg:  
+[00:05:56] Greg:  
 He's from that era. He's got the DNA. He's got the bone structure.
 
 [00:05:58] Will:  

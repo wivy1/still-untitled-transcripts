@@ -866,7 +866,7 @@ I think Pulp Fiction lost.
 I think Pulp Fiction lost to something equally tepid, but I don't remember what it was. I was really pleasantly surprised to see movies that I actually that actually spoke to me.
 
 [00:20:21] Adam:  
-This was a rare year in which I'd seen almost all of the contenders. Also, we did not watch this on television. We live streamed this from ABC's website, and it worked pretty great. So here's what happened. First, it goes watch the Oscars now. I click on the Oscars, and I get the nightly news.
+This was a rare year in which I'd seen almost all of the contenders. Also, we did not watch this on television. We live streamed this from ABC's website, and it worked pretty great. So here's what happened. First, it goes, "Watch the Oscars now." I click on the Oscars, and I get the nightly news.
 
 [00:20:38] Will:  
 That sounds great.

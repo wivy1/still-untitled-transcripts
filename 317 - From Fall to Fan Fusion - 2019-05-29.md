@@ -161,7 +161,7 @@ Yeah, we can get Solo two next year.
 It's an easy thing to screw up.
 
 [00:04:50] Norm:  
-Well, and I. That's a fundamental difference.
+Well, and I... That's a fundamental difference.
 
 [00:04:53] Adam:  
 I'm not saying that I know why Lucasfilm screwed up. I don't know if they got in the way or got way too out of the way. Like, and that might not be a knowable thing.

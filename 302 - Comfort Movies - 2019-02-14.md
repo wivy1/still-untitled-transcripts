@@ -236,12 +236,12 @@ Exactly. How do you make them comfortable in this dance? To the person who their
 Interviewing other people professionally is real. Interviewing other people is hard. It is. It's difficult work. I spend most of my time terrified my brain is going to draw a complete blank when it's time for another question, and it gave me a lot of sympathy and it gave me a lot of empathy for my interlocutors when I encounter them.
 
 [00:07:22] Will:  
-Well but at the same time, it's really fun to prepare for those interviews. Like when you were doing Talking Room, and Norm and I would help you. You were still shooting MythBusters, you didn't have time to go back and watch six movies or you know read every interview with Jason Reitman that had been published in the last five years, so you could figure out what people had asked and what they hadn't, where they hadn't gotten to, and it was really, really fun. Like normally, the stuff that Norm and I were doing, we would know, we would have the background information, and then we would ask some questions of the PR people or the technical people or whatever before we do an interview. But it was really, really fun. But kind of there wasn't a lot of time to do deep prep,
+Well but at the same time, it's really fun to prepare for those interviews. Like when you were doing Talking Room, and Norm and I would help you. You were still shooting MythBusters, you didn't have time to go back and watch six movies or you know read every interview with Jason Reitman that had been published in the last five years, so you could figure out what people had asked and what they hadn't, where they hadn't gotten to, and it was really, really fun. Like normally, the stuff that Norm and I were doing, we would know, we would have the background information, and then we would ask some questions of the PR people or the technical people or whatever before we do an interview. But kind of there wasn't a lot of time to do deep prep,
 
-[00:07:23] Adam:  
+[00:07:55] Adam:  
 Right?
 
-[00:07:23] Will:  
+[00:07:56] Will:  
 And getting to do deep prep, like they do on a show like Fresh Air, is super duper fun.
 
 [00:08:00] Adam:  

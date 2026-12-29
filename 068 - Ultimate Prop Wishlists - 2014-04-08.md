@@ -1055,7 +1055,7 @@ How am I painting it?
 Yeah, are you going to paint it by hand?
 
 [00:22:56] Adam:  
-Yeah, yeah, yeah. I’m going to paint it with airbrush paints, and I’m going to weather it with the techniques I know from industrial Light Magic.
+Yeah, yeah, yeah. I’m going to paint it with airbrush paints, and I’m going to weather it with the techniques I know from Industrial Light Magic.
 
 [00:23:01] Will:  
 You’re going to roll back to ILM days.

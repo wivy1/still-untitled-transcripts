@@ -650,7 +650,7 @@ Right.
 You went through this whole process, and you started off with a pretty big box, and just kept cutting it down, cutting it down, cutting it down, until all of a sudden we had the right size box for Winston, and the TSA, and everybody was happy.
 
 [00:23:37] Adam:  
-And I'm comfortable with that kind of process. I like sort of. I know that there's a lot of people, and they do really wonderful work by drawing everything out in advance. But I need the materials to speak to me while I'm working.
+And I'm comfortable with that kind of process. I like sort of - I know that there's a lot of people, and they do really wonderful work by drawing everything out in advance. But I need the materials to speak to me while I'm working.
 
 [00:23:48] Will:  
 Well, the downside of doing it that way is you tend to waste some materials.

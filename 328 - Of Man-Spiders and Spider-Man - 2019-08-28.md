@@ -164,7 +164,7 @@ We were burning on it for a solid week and a half, and the costume came out way 
 Well, first of all, volume one Star Lord, and we see a lot of like Infinity War Star Lord, the short jacket. You like the long jacket.
 
 [00:03:20] Adam:  
-I so I had managed to the Star Lord's costume is what I guess I'd call a slow burn costume. It wasn't one that I was driven to make right away, but I going through the RPF and I have to post over to the RPF and ask who sold me this coat because I went back through my DMs and I couldn't find where I got this coat. But this coat came up. I did enough cursory research on it to realize it was highly accurate, and I hadn't seen a lot of really accurate long volume one coats, so I grabbed it.
+I... so I had managed to... the Star-Lord's costume is what I guess I'd call a slow burn costume. It wasn't one that I was driven to make right away, but I going through the RPF and I have to post over to the RPF and ask who sold me this coat because I went back through my DMs and I couldn't find where I got this coat. But this coat came up. I did enough cursory research on it to realize it was highly accurate, and I hadn't seen a lot of really accurate long volume one coats, so I grabbed it.
 
 [00:03:53] Will:  
 You'd been working. You got the coat. It was a while ago.

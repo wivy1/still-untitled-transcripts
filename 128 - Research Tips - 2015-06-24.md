@@ -749,7 +749,7 @@ Oh, I did really cool.
 Learning how to airbrush.
 
 [00:27:04] Will:  
-I made. I did two horrible things to Neil Winn sculptures. I did one really nice thing to another sculpture. So we'll see in a couple weeks. See you guys next week. Thanks for listening.
+I made - I did two horrible things to Neil Winn sculptures. I did one really nice thing to another sculpture. So we'll see in a couple weeks. See you guys next week. Thanks for listening.
 
 [00:27:13] Adam:  
 Bye guys.

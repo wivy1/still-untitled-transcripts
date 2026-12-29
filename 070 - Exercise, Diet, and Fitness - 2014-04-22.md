@@ -344,7 +344,7 @@ Yeah.
 What's the Leftovers?
 
 [00:06:04] Adam:  
-Leftovers is Damon's new series that he's written and producing. And he's writing all the episodes for. It's directed by Peter Berg, and it basically takes place effectively now except that two years ago, this is where the show opens. Two years ago, 2% of the world's population disappeared.
+Leftovers is Damon's new series that he's written and producing. And he's writing all the episodes for - it's directed by Peter Berg, and it basically takes place effectively now except that two years ago, this is where the show opens. Two years ago, 2% of the world's population disappeared.
 
 [00:06:25] Will:  
 Got ruptured. They were raptured. So it's like the Kirk Cameron thing.

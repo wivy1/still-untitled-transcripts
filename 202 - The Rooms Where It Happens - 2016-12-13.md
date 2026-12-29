@@ -1313,10 +1313,10 @@ Custom toilet. Yeah. Water still for two days.
 Toilet. I don't know why you're obsessed with a toilet.
 
 [00:36:12] Will:  
-Like it has to look like a toilet at least. How many golf balls do you put in to make sure that it works? That's the question I
+Like it has to look like a toilet at least. How many golf balls do you put in to make sure that it works? That's the question I have.
 
 [00:36:19] Adam:  
-Have. All right, thank you guys.
+All right, thank you guys.
 
 [00:36:21] Will:  
 Bye guys. Thanks for listening to the podcast.

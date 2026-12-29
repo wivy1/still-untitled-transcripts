@@ -230,7 +230,7 @@ Yeah, no, it's not.
 Hey, there were good callbacks too.
 
 [00:04:55] Will:  
-Yeah, it's so so. The thing about this film is. Like they said, they were going to put a bow on the whole MCU up to this point,
+Yeah, it's so so. The thing about this film is, like they said, they were going to put a bow on the whole MCU up to this point,
 
 [00:05:04] Adam:  
 And they really did.
@@ -251,7 +251,7 @@ Almost very self aware of that.
 Yeah.
 
 [00:05:15] Adam:  
-And Also, like I really approve. So we'll get to spoilers. We're still talking impressions, but I thought that the way in which they put a bow on the entire MCU, all 21 films plus this one, was really well done. And I know the word the phrase " fan service" gets bandied around both as an explanatory phrase, but also as an insulting phrase. Sometimes, I thought this was a great example of them. I could see them sitting around in a room, Feige and his team, going, "All right, well, we really want to we want to hit these marks, but we don't want it to feel like we're just hitting them just to hit them." And it really didn't. It really felt like
+And Also, like I really approve. So we'll get to spoilers. We're still talking impressions, but I thought that the way in which they put a bow on the entire MCU, all 21 films plus this one, was really well done. And I know the word the phrase "fan service" gets bandied around both as an explanatory phrase, but also as an insulting phrase sometimes. I thought this was a great example of them. I could see them sitting around in a room, Feige and his team, going, "All right, well, we really want to we want to hit these marks, but we don't want it to feel like we're just hitting them just to hit them." And it really didn't. It really felt like
 
 [00:05:52] Norm:  
 There were culminations. They were earned.

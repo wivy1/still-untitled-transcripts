@@ -869,7 +869,7 @@ And this was pre Wayne's World, so it's the pinnacle of public access television
 Yeah. I mean, it's amazing.
 
 [00:22:29] Adam:  
-Well, This is an entire television station that they're allowing like two people to run with whoever they want doing whatever they want,
+Well, this is an entire television station that they're allowing like two people to run with whoever they want doing whatever they want,
 
 [00:22:36] Will:  
 Right, and crazy -

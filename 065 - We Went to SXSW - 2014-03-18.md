@@ -466,10 +466,10 @@ Is it when he's eating ribs?
 [00:08:35] Adam:  
 They're both. They are both. Holy shit! Moments. Did you just see what happened? I cannot believe what I'm seeing. Yeah. And then there's one that where I was like this, ah, ah, ah. I can't look. I don't want to tell me when it's over.
 
-[00:08:35] Will:  
+[00:08:54] Will:  
 Wow.
 
-[00:08:35] Adam:  
+[00:08:55] Adam:  
 You know the one I mean?
 
 [00:08:56] Norm:  

@@ -944,7 +944,7 @@ Well, but interesting. More interesting than that is it solves what I think is t
 Yes, that's right.
 
 [00:32:15] Will:  
-Good Villain. Yeah.
+Good villain. Yeah.
 
 [00:32:16] Norm:  
 Like the people who are complaining that we don't get we're not going to get a Snoke backstory that Snoke oh it was wasted.

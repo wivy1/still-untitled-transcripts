@@ -1034,7 +1034,7 @@ To be fair, this is - we ate it freeze-dried. We didn't infuse it with water.
 We did not. We did not.
 
 [00:23:18] Norm:  
-Astronauts, actually one of their favorite foods - they've told the as feedback - is cocktail, a shrimp cocktail, and that is the freeze-dried shrimp with some cocktail sauce.
+Astronauts, actually one of their favorite foods - they've told as feedback - is cocktail, a shrimp cocktail, and that is the freeze-dried shrimp with some cocktail sauce.
 
 [00:23:27] Adam:  
 And when they infuse it with water, do they put water in and then let it sit for an hour or something?

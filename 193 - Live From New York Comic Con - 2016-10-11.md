@@ -149,7 +149,7 @@ But I'm going to store him up. Because he's
 Because.
 
 [00:04:07] Adam:  
-Yeah, it's like a happiness machine. How can you ever be sad? if Totoro is standing in your house waiting for you to get home.
+Yeah, it's like a happiness machine. How can you ever be sad if Totoro is standing in your house waiting for you to get home?
 
 [00:04:12] John Scalzi:  
 This is a very very good question.
