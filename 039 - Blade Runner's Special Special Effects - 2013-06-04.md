@@ -461,7 +461,7 @@ So, sorry to get back to our terms: in-camera effects like a glass matte or a mo
 And we've had blue screen stuff since the '70s pretty much, right?
 
 [00:13:58] Adam:  
-Absolutely, for a long - even longer than that. And Star Wars made extensive use of blue screen for the spaceship stuff. And the thing is, is that it's just a fact that if you can expose everything at once in camera. It's going to look better. It's really going to look better. It's going to look deeper. It's going to look crisper. It's going to have more texture to it. And Blade Runner is one of the very few science fiction films in which almost all of the shots in Blade Runner are in-camera effects.
+Absolutely, for a long - even longer than that. And Star Wars made extensive use of blue screen for the spaceship stuff. And the thing is, is that it's just a fact that if you can expose everything at once in camera, it's going to look better. It's really going to look better. It's going to look deeper. It's going to look crisper. It's going to have more texture to it. And Blade Runner is one of the very few science fiction films in which almost all of the shots in Blade Runner are in-camera effects.
 
 [00:14:32] Will:  
 Really?

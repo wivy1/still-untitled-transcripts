@@ -281,7 +281,7 @@ Sucker Punch had a great trailer, but not a great movie. Watchmen -
 That is such an understatement.
 
 [00:05:29] Will:  
-So kind. Not a great movie is the nicest thing anyone's ever said about - I'm going to put that in the back of the DVD box. Norman Chan, Tested.com. Not a great movie.
+So kind. "Not a great movie" is the nicest thing anyone's ever said about - I'm going to put that in the back of the DVD box. Norman Chan, Tested.com: "Not a great movie."
 
 [00:05:38] Adam:  
 That's the best one they can get.

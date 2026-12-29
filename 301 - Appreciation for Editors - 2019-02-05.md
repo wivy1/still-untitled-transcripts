@@ -1130,7 +1130,7 @@ Pelican Brief, phenomenal.
 With Julia Roberts,
 
 [00:37:48] Adam:  
-Wonderful movie with Denzel Washington and Julia Roberts and Sam Shepard. I believe plays the professor that dies in the beginning. Spoilers.
+Wonderful movie with Denzel Washington and Julia Roberts, and Sam Shepard, I believe, plays the professor that dies in the beginning. Spoilers.
 
 [00:37:57] Will:  
 Yeah, those are the only three John Grisham books worth reading.
@@ -1196,7 +1196,7 @@ On the radiators from the coldest part of the country right now.
 Yeah,
 
 [00:39:10] Norm:  
-To fake heat..
+To fake heat.
 
 [00:39:11] Will:  
 And so, it just to be clear, it was cold when I was there. It's really, really cold now. It's throw some water, boiling water, up in the air, and it turns into snow.

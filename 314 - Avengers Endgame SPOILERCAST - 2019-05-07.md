@@ -2126,7 +2126,7 @@ Yeah. We gotta jump to the end. Tony Stark sacrifices himself.
 Oh, The relay, that relay where they hand off through the whole history of Marvel of the MCU, and it goes from let's see, the when they when they're getting the glove to whoever needs to whoever it ends up with.
 
 [00:48:41] Norm:  
-Hawkeye has it, and then Black Panther comes in and goes, " Clint, give it to me." It's a callback to when. Black Panther didn't even know Clint's name from the past movie,
+Hawkeye has it, and then Black Panther comes in and goes, " Clint, give it to me." It's a callback to when Black Panther didn't even know Clint's name from the past movie,
 
 [00:48:49] Will:  
 Yeah,
@@ -2390,7 +2390,7 @@ Okay.
 Thanks, guys.
 
 [00:53:39] Will:  
-. Bye. You're ready. Thanks for watching.
+Bye. You're ready. Thanks for watching.
 
 [00:53:40] Norm:  
 Bye. Thanks for listening this week. We'll see you next week.

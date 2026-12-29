@@ -692,7 +692,7 @@ So, and it was nice. I mean, yeah, we all had the best summer ever. I gained six
 That's awesome.
 
 [00:18:36] Adam:  
-That's what it feels like. The World Maker Faire, by the way, we talked about that already. World Maker Faire, holy cow! What a another again totally different than San Mateo Maker Faire and really cool.
+That's what it feels like. The World Maker Faire, by the way, we talked about that already. World Maker Faire, holy cow! Another, again totally different than San Mateo Maker Faire and really cool.
 
 [00:18:46] Will:  
 I really want to go to World Maker Faire one time as like Tommy Lee Jones from Men in Black. Like I think that there's not a lot of cosplay Maker Faires usually, but I feel like this is an appropriate one.

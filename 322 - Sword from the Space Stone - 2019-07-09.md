@@ -1193,7 +1193,7 @@ Yeah,
 and but this is the sad thing about retail. It's really it's getting harder and harder for traditional retail to be able to cover its expenses, especially when everything's available online by tomorrow. And they're finding that's a real difficult needle to thread.
 
 [00:33:08] Will:  
-But at the same time, like one of the first things that norm one of the first challenges Norm and I had when we started tested almost 10 years ago now was we were building the first MakerBot, the cupcake.
+But at the same time, like one of the first things that norm one of the first challenges Norm and I had when we started Tested almost 10 years ago now was we were building the first MakerBot, the cupcake.
 
 [00:33:18] Adam:  
 Yeah,
@@ -1238,10 +1238,10 @@ and anytime I needed a printer I needed a specialized computer or a plotter some
 yeah there was a bunch of them before Kinkos ate them all
 
 [00:34:37] Will:  
-yeah you could rent time on those computers and stuff like that and it seems like there should be I mean it's kind of what Tech Shop tried to be but it seems like there could be something like that for things like sewing machines like the tools that I need twice a year and don't want to have in my house right the other 363 days anyway
+Yeah, you could rent time on those computers and stuff like that. And it seems like there should be I mean it's kind of what Tech Shop tried to be but it seems like there could be something like that for things like sewing machines like the tools that I need twice a year and don't want to have in my house right the other 363 days anyway
 
 [00:34:54] Adam:  
-so I'm very it's sad news to me that they're closing down in August I really hope they're able to find a space and open up again because they fill a small but really important need
+so I'm very it's sad news to me that they're closing down in August. I really hope they're able to find a space and open up again because they fill a small but really important need
 
 [00:35:06] Norm:  
 God it was the only place you'd buy small to medium rattle cans

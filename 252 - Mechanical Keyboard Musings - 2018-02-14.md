@@ -710,7 +710,7 @@ Nothing's wrong.
 Nothing’s wrong, Your car’s cool though. It's not your car.
 
 [00:15:51] Adam:  
-But I have been watching the high. I've been watching a lot of the snowboard highlights on Deadspin. That's what I've been seeing. Yeah,
+But I've been watching a lot of the snowboard highlights on Deadspin. That's what I've been seeing. Yeah,
 
 [00:15:57] Will:  
 I mean, turns out the highlights are really all I want. Right, I want to watch like the five minutes of the best and the worst, and the mediocre I can take or leave.
