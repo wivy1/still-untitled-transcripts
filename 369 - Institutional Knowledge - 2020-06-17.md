@@ -638,10 +638,10 @@ It turns out now you can watch together on Plex and it will sync up everybody's 
 Prime Prime.
 
 [00:33:40] Will:  
-So there's. Prime and Plex also.
+So there's Prime and Plex also.
 
 [00:33:42] Adam:  
-There's a there's an ILM a group of ILMers that's been getting together and having Zoom parties, and I joined in one weekend a couple of weeks ago. And I was thinking, you know, this would be fun maybe to bring in an, a, an effects guy, one of my old colleagues, as part of one of these unauthorized commentaries, to add some real perspective. Because it was like, I was in the model shop, and we didn't talk a lot about the shows that we worked on. But when you hang out with the effects directors and art directors of those movies, that's all you end up talking about. There's all this really awesome, extra stuff around who first drew that piece and when the director came up with this and how this bit got added in. It's like there's really cool history.
+There's a group of ILMers that's been getting together and having Zoom parties, and I joined in one weekend a couple of weeks ago. And I was thinking, you know, this would be fun maybe to bring in an, a, an effects guy, one of my old colleagues, as part of one of these unauthorized commentaries, to add some real perspective. Because it was like, I was in the model shop, and we didn't talk a lot about the shows that we worked on. But when you hang out with the effects directors and art directors of those movies, that's all you end up talking about. There's all this really awesome, extra stuff around who first drew that piece and when the director came up with this and how this bit got added in. It's like there's really cool history.
 
 [00:34:25] Will:  
 Well, and it's stuff like I can't remember where I learned it, but it might have been on Blank Check the podcast when they did the Phantom Menace episodes. But I didn't appreciate how much of that like all those ships are practical, and I had I, I assume when you see the shiny metal ones that they're all CG and like.

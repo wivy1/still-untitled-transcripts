@@ -440,10 +440,10 @@ I don't. We'll go.
 We'll go into.
 
 [00:10:22] Adam:  
-Yeah, we should go into that a little bit because there are places in which, to me, it is picking nits off of the most lovely framework. I mean, I grant that there are some problems with the film. I think the script is at times gets a little obvious, but I absolutely will give it up for it. But yeah, well, we should talk about those.
+Yeah, we should go into that a little bit because there are places in which, to me, it is picking nits off of the most lovely framework. I mean, I grant that there are some problems with the film. I think the script at times gets a little obvious, but I absolutely will give it up for it. But yeah, well, we should talk about those.
 
 [00:10:42] Will:  
-So the jetpack was the first is the first thing because Clooney was flying around like he was the rocketeer,
+So the jetpack is the first thing because Clooney was flying around like he was the rocketeer,
 
 [00:10:49] Adam:  
 Right?
