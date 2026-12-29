@@ -137,13 +137,13 @@ How did you celebrate?
 Happy birthday!
 
 [00:04:49] Will:  
-We so we were talking about food, and like Gina was like, " Hey, what do you want me to make you for your birthday dinner?" Then I said, " You know, like a nice thick grilled homemade cheeseburger sounds ah, perfect,
+We so we were talking about food, and like Gina was like, " Hey, what do you want me to make you for your birthday dinner?" Then I said, " You know, like a nice thick grilled homemade cheeseburger sounds ah, perfect."
 
 [00:05:01] Adam:  
 Dude.
 
 [00:05:01] Will:  
-" And she said, " I can do that. We can do that." And I said, " Okay." And she said, " What do you think about French fries?" And I said, " You know, this is the longest in my adult life I've ever gone without having a fried potato." And she said, " Well, let's make some French fries." We made, we took Kenji's French fry recipe from Serious Eats, and we made those and did the full like two day prep. Cut them the day before, put them in the freezer, fried them, put them in the freezer, the whole thing. And holy hell, man, they were the best potatoes I think I've ever had in my life. So,
+And she said, " I can do that. We can do that." And I said, " Okay." And she said, " What do you think about French fries?" And I said, " You know, this is the longest in my adult life I've ever gone without having a fried potato." And she said, " Well, let's make some French fries." We made, we took Kenji's French fry recipe from Serious Eats, and we made those and did the full like two day prep. Cut them the day before, put them in the freezer, fried them, put them in the freezer, the whole thing. And holy hell, man, they were the best potatoes I think I've ever had in my life. So,
 
 [00:05:33] Adam:  
 I A/B tested a number of solutions for sweet potato fries.
