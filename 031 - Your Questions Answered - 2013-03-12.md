@@ -395,7 +395,7 @@ Well, there -
 But in a limited, in a smart way, so that he has a lot of freedom to do other stuff.
 
 [00:12:04] Adam:  
-I like to think that I do the same thing. I think about things for a while and then I jump in and I tackle them, and I, I. I don't get upset about procrastinating if I'm thinking that I know I'm going to tackle this. I know I'm gestating this. The there's not enough people out there who work hard. We've talked about this. We talked about work ethic. So working hard is really great, and working hard, work like busting your ass, really has its place and its main place is at the beginning of your career in doing anything. Like you should just be killing yourself.
+I like to think that I do the same thing. I think about things for a while and then I jump in and I tackle them, and I don't get upset about procrastinating if I'm thinking that I know I'm going to tackle this. I know I'm gestating this. The there's not enough people out there who work hard. We've talked about this. We talked about work ethic. So working hard is really great, and working hard, work like busting your ass, really has its place and its main place is at the beginning of your career in doing anything. Like you should just be killing yourself.
 
 [00:12:41] Will:  
 Well, figuring out what your career is.
@@ -473,7 +473,7 @@ The smell of European polymer chains being slowly destroyed by the sun.
 This is a cologne you need to get.
 
 [00:15:36] Adam:  
-And I learned to work on cars on that car. That that was the car that taught me. That was what the Wired article was about. I have a car which has been fully restored. It's a 1982 BJ42 short wheelbase Land Cruiser.
+And I learned to work on cars on that car. That was the car that taught me. That was what the Wired article was about. I have a car which has been fully restored. It's a 1982 BJ42 short wheelbase Land Cruiser.
 
 [00:15:52] Will:  
 Oh, cool!

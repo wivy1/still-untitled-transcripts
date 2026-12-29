@@ -605,7 +605,7 @@ Yes, absolutely.
 I know I'm going to eat. Three meals a day, maybe have time for a snack.
 
 [00:17:58] Adam:  
-I'll tell you, when we were in London, we stayed, we ate at this place called Trinity, which was fantastic. And later on, when we ate at one of Gordon Ramsay's restaurants, we got respect from the staff because we'd been to Trinity. There's like clearly these guys are interested in food if they went all the way to Clapham for a meal. And you it's a travel to me is all about that kind of like the relaxing and the eating well. more more lately, my wife and I are inclined to do staycations. Actually, we like just you know vegging and completely not doing anything.
+I'll tell you, when we were in London, we stayed, we ate at this place called Trinity, which was fantastic. And later on, when we ate at one of Gordon Ramsay's restaurants, we got respect from the staff because we'd been to Trinity. There's like clearly these guys are interested in food if they went all the way to Clapham for a meal. And you it's a travel to me is all about that kind of like the relaxing and the eating well. More lately, my wife and I are inclined to do staycations. Actually, we like just you know vegging and completely not doing anything.
 
 [00:18:34] Will:  
 Yeah,

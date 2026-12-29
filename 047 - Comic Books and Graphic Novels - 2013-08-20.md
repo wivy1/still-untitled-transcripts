@@ -179,7 +179,7 @@ I did not know that.
 The bald.
 
 [00:04:34] Will:  
-Yeah, yeah.  that makes sense now.
+Yeah, yeah. That makes sense now.
 
 [00:04:36] Adam:  
 Now, Dmitri, Dmitri, one of our commanders went funny in the head. That whole, that's all Peter Sellers.
@@ -296,7 +296,7 @@ And that led me to. I have in my collection everything Frank Miller has ever wri
 Even the new Holy War one.
 
 [00:08:25] Adam:  
-No, I am. I am. Holy Terror? I updated about every about every year.
+No, I am. I am. Holy Terror? I updated about every year.
 
 [00:08:30] Will:  
 Okay.

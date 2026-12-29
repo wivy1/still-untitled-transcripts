@@ -98,7 +98,7 @@ And they bought me the blue.
 Well, they wanted to bring out the color in your eyes.
 
 [00:03:34] Adam:  
-I'm not sure what they were thinking, but I - I've used them ever since. They're darn good. These are way better than Beats.
+I'm not sure what they were thinking, but I've used them ever since. They're darn good. These are way better than Beats.
 
 [00:03:42] Will:  
 Of course, naturally, yes. The next question is from Nelson Gill, and he wants to know, "What was your biggest maker failure, and what did you learn with it?" So the biggest failure is a tough question because I know there's a lot of, you get that asked that a lot, but...
