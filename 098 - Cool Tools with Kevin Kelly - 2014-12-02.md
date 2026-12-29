@@ -926,7 +926,7 @@ But the way to do it again is get 100 of them.
 Right. Right. Right. Right. Right.
 
 [00:33:27] Kevin:  
-Okay. And then keep them charged, and then you always have you always can reach for one that's ready to go.
+Okay. And then keep them charged, and then you always can reach for one that's ready to go.
 
 [00:33:32] Adam:  
 I came up with a need for C batteries recently.
