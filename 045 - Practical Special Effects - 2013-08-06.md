@@ -572,7 +572,7 @@ It was one of those like so
 So
 
 [00:18:52] Adam:  
-And so that made me want to go in, and I through eBay and Amazon went and slowly completed the entire.
+And so that made me want to go in, and I, through eBay and Amazon, went and slowly completed the entire -
 
 [00:18:59] Will:  
 Well, I have bad news for you, Adam.
@@ -683,7 +683,7 @@ Yeah.
 There's pictures. Norm has a ton of photos on the site of it, I'm sure by now.
 
 [00:24:15] Adam:  
-And I there will be other monsters in the future. I someday I'm going to walk around in this alien costume once I get the animatronics of the head finished.
+And there will be other monsters in the future. Someday I'm going to walk around in this alien costume once I get the animatronics of the head finished.
 
 [00:24:23] Will:  
 Why not?

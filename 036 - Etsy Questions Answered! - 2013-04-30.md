@@ -1034,10 +1034,10 @@ Tautology.
 Oh my god, my brain is fried today. But when - taxonomy - when all you have in your brain is a taxonomy of the things you're supposed to memorize, cross referencing between them gets - it's not natural. What is natural for cross reference is when you really understand why something works. So, to me, the other thing that MythBusters has to do with education is getting your hands dirty. Neither of us has training in science. I've got a high school diploma. Jamie's got a degree in Russian linguistics. But we're interested in what the big question is, and we're interested in how to answer it for ourselves to our satisfaction. And we are genuinely interested in that. We make up the shooting of MythBusters every single day, and I think that narrative is an honest one. It's one we're proud of, and one we stand behind. And to me, kids getting their hands dirty and learning their own intuition and learning how to ask questions that they can figure out how to answer is the soul of a good education.
 
 [00:41:24] Will:  
-I think that's that. Yeah, I there's nothing to add.
+I think that's that. Yeah, there's nothing to add.
 
 [00:41:28] Adam:  
-That's those are great questions. One more reason to love Etsy.
+Those are great questions. One more reason to love Etsy.
 
 [00:41:33] Will:  
 So this is our special Etsy answer special.

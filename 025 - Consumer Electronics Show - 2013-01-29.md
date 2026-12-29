@@ -695,10 +695,10 @@ Yeah, because, like your 32-gig SD card, it's gonna run out real fast.
 Yeah, yeah, yeah.
 
 [00:13:13] Will:  
-And even with the new GoPros, Joey's found that the, that you have to have a pretty good SD card in order to record to that at 4K.
+And even with the new GoPros, Joey's found that you have to have a pretty good SD card in order to record to that at 4K.
 
 [00:13:20] Adam:  
-No, I was looking at my new Sony camera has a I got a FS700, and it's 3K compatible. I have to upgrade it to 3K with a firmware update, and then among the drives that you have to choose from that can take that signal, they can cost up to $20,000.
+No, I was looking at - my new Sony camera has a - I got a FS700, and it's 3K compatible. I have to upgrade it to 3K with a firmware update, and then among the drives that you have to choose from that can take that signal, they can cost up to $20,000.
 
 [00:13:35] Will:  
 Oh yeah, yeah. Well, it's like -

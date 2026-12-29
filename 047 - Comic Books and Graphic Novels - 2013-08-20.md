@@ -248,7 +248,7 @@ Okay, so Chris Sarandon played King Humperdinck, Prince Humperdinck, in The Prin
 Okay.
 
 [00:06:40] Adam:  
-And Michael Nouri is the love interest from Flashdance, and if you actually look through their filmographies, where they play bosses and dads and older boyfriends, they are almost always playing roles that could, either actor could grid right onto it. So they have a fight as to who does that one role better.
+And Michael Nouri is the love interest from Flashdance, and if you actually look through their filmographies, where they play bosses and dads and older boyfriends, they are almost always playing roles that either actor could grid right onto it. So they have a fight as to who does that one role better.
 
 [00:06:59] Will:  
 That's perfect. Yeah. I miss that internet. That was a fun internet.
