@@ -233,7 +233,7 @@ But they're not like close-ups, and you don't get different focal lengths, and y
 Yeah.
 
 [00:09:30] Norm:  
-But it definitely changes when you have a DSLR, and we're in exhibit. Like I'm spending three times as much time at each item object to photograph, then to absorb, and then to rephotograph, and then to move on.
+But it definitely changes when you have a DSLR, and we're in an exhibit. Like I'm spending three times as much time at each item object to photograph, then to absorb, and then to rephotograph, and then to move on.
 
 [00:09:44] Adam:  
 Do you think that there's a reticence to spend that amount of time with just an iPhone at the same place? Because I personally, I feel like if I'm on a random street, like I was in the place we are staying now, I was walking back from dinner last night, and I just taking pictures down each of the streets. But I also thought, I would love to have my DSLR right now because I would spend more time really sculpting these shots, whereas with an iPhone, I feel like a little bit like an asshole.

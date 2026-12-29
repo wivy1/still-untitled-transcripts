@@ -152,7 +152,7 @@ Which is not to say we didn't also do what we did last time and cover some of th
 Yeah, we revisited our friend Johnny Fraser Allen and his incredible creations, and holy cow, has have things developed on that front? But under this rubric, we had a lot of fun playing with Weta on Weta's level, and oh my god, did we all three, you, me, and Joey, have all watched all three Lord of the Rings films since
 
 [00:03:45] Norm:  
-I was? I was going to say, did you do the thing where we independently?
+I was just about to say, did you do the thing where we independently?
 
 [00:03:47] Will:  
 You have a flight, right?
