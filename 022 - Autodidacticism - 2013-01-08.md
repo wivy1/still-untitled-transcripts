@@ -203,7 +203,7 @@ Yeah.
 But we're getting into minutia here. So I'm at this stage in my life where I can kind of apply lots of my skills to new things that I'm learning in order to fudge them and learn how to do them, make them look better than maybe my skill can get them. But when I was beginning, it was much more like a few years ago when I wanted to learn more about real stand-up comedy, standing in front of an audience and telling jokes.
 
 [00:07:31] Will:  
-Which is a terrifying. I mean, we both stand in front of cameras and stuff all day.
+Which is a terrifying - I mean, we both stand in front of cameras and stuff all day.
 
 [00:07:35] Adam:  
 Yeah.
@@ -218,7 +218,7 @@ It is.
 Yeah.
 
 [00:07:38] Adam:  
-And I've even I've spoken in front of I spoke for 250,000 people on the Mall in Washington with Stephen Colbert and Jon Stewart, and that stuff doesn't make me nervous.
+And I've even - I've spoken in front of - I spoke for 250,000 people on the Mall in Washington with Stephen Colbert and Jon Stewart, and that stuff doesn't make me nervous.
 
 [00:07:49] Will:  
 Yeah.
