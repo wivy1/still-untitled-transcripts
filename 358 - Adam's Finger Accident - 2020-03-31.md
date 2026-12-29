@@ -881,7 +881,7 @@ Yeah, yeah. Let us know what you're reading. We'll talk about it next week, and 
 Club and finally do that third episode of the Three Body Problem.
 
 [00:44:54] Norm:  
-Hey, that's right. Oh, Dark Forest and.
+Hey, that's right. Oh, Dark Forest and -
 
 [00:44:57] Will:  
 I don't know if I can make it through 1,000 pages of Cixin Liu.
