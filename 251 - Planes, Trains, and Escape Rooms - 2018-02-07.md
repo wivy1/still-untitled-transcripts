@@ -59,7 +59,7 @@ You mean just because it's still so cheap to make that?
 That type of buckle, as opposed, and we could have much better buckles, but
 
 [00:01:28] Adam:  
-What would make them better? Like I don't have any problem with airplane buckles per se.
+What would make them better? Like I don't have any problem with airplane buckles.
 
 [00:01:31] Norm:  
 Well, you think about what we have in cars, right? The cars are the buttons, and
