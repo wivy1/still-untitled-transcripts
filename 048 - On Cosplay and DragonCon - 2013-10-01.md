@@ -266,10 +266,10 @@ And I think that Dragon Con regulars think of Comic Con as amateur night,
 Or cosplayers in general think of Comic Con maybe as the warm up.
 
 [00:07:49] Adam:  
-Well, it is a warm up certainly certainly because of Comic Con's saturation culturally. People bring their A game. I don't mean to say that the costumes at DragonCon are far better than the ones at ComicCon because they're not. There's just a whole bunch more of them, and at DragonCon, everybody has come to play.
+Well, it is a warm up certainly certainly because of Comic Con's saturation culturally. People bring their A game. I don't mean to say that the costumes at DragonCon are far better than the ones at Comic Con because they're not. There's just a whole bunch more of them, and at DragonCon, everybody has come to play.
 
 [00:08:11] Norm:  
-It's almost expected. You feel more out of place if you're not wearing a costume, whether it's just you know a simple tunic or something, than you would at ComicCon, where you can wear a t-shirt and walk around.
+It's almost expected. You feel more out of place if you're not wearing a costume, whether it's just you know a simple tunic or something, than you would at Comic Con, where you can wear a t-shirt and walk around.
 
 [00:08:23] Adam:  
 Totally, totally. And I mean, so DragonCon, you're walking around, and it's not like there's a convention hall at DragonCon.
