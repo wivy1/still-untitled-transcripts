@@ -119,7 +119,7 @@ Well, I mean, there are places where winter is more and less beautiful. Like whe
 You mean like riding a bus and looking at the rain swirling around the glass?
 
 [00:02:50] Adam:  
-Well done, Norm. Norm has done a segue. Wow, it took me. It was the dramatic. Pause you took after to made me look to you and see that smile on your face that I just stole some apple pie Jeff Sessions little glint in your eye
+Well done, Norm. Norm has done a segue. Wow, it took me. It was the dramatic pause you took after to made me look to you and see that smile on your face that I just stole some apple pie Jeff Sessions little glint in your eye
 
 [00:03:07] Will:  
 Oh how dare you

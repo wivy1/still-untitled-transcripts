@@ -977,7 +977,7 @@ And it says a lot about the music. Just like
 Yeah, yeah, Duel of the Fates is incredible,
 
 [00:31:06] Adam:  
-John. John Williams is just the master. The master. It's like when you start to make a list of iconic movie soundtrack themes, and you realize they're all John's. I mean, but they-
+John Williams is just the master. The master. It's like when you start to make a list of iconic movie soundtrack themes, and you realize they're all John's. I mean, but they-
 
 [00:31:19] Will:  
 the knock against John Williams is they kind of all sound the same.

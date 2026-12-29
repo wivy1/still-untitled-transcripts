@@ -44,7 +44,7 @@ They are
 Maybe maybe
 
 [00:00:50] Norm:  
-One and the same. And we had you at Silicon Valley Comic Con because you had just helped organize the March for Science in San Francisco in the Bay Area, and in the fall, you have run for the past seven years the Bay Area Science. Festival.
+One and the same. And we had you at Silicon Valley Comic Con because you had just helped organize the March for Science in San Francisco in the Bay Area, and in the fall, you have run for the past seven years the Bay Area Science Festival.
 
 [00:01:05] Kishore:  
 Yeah, I have a science festival that's a first grader now. That's how old it is.

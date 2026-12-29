@@ -1538,7 +1538,7 @@ Well, I mean, but Marvel's earned that.
 Well, yeah.
 
 [00:42:57] Adam:  
-Marvel has earned it time and time again by hiring good directors, and I know Joss. Whedon talk has talked extensively about how hard he fought to keep the Hawkeye farmhouse scene in Civil War, and he's 100% right. That movie is so importantly better
+Marvel has earned it time and time again by hiring good directors, and I know Joss Whedon talk has talked extensively about how hard he fought to keep the Hawkeye farmhouse scene in Civil War, and he's 100% right. That movie is so importantly better
 
 [00:43:16] Will:  
 In Avengers two.
