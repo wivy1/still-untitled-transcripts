@@ -1184,7 +1184,7 @@ Exactly. But he's totally excited about everybody making Strandbeest. Oh, that's
 And 3D printed ones, he sees it as the viral, the meme nature of it. These are how they self propagate.
 
 [00:25:15] Will:  
-We, at some point, we should do an episode about pieces of art that exist because of the limitations, and talk about this and jaws and all because like there’s an interesting talking to a lot of creative people lately,
+We, at some point, we should do an episode about pieces of art that exist because of the limitations, and talk about this and jaws and all because like there’s an interesting - talking to a lot of creative people lately,
 
 [00:25:26] Adam:  
 Yeah.

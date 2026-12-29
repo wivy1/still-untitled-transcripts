@@ -800,7 +800,7 @@ And when we were talking about this, we wanted to try something different. And s
 Oh, I can't wait to see that.
 
 [00:28:34] Adam:  
-That was really awesome because we presented ourselves with the same challenge. It's a totally different way of philosophically looking at the story. And when we were talking about it, realized there's no downside to this. If we nail it. Well, that's awesome. But if we don't, and we look, we got this second beat. We can go and try his version and see how that works.
+That was really awesome because we presented ourselves with the same challenge. It's a totally different way of philosophically looking at the story. And when we were talking about it, realized there's no downside to this. If we nail it, well, that's awesome. But if we don't, and we look, we got this second beat. We can go and try his version and see how that works.
 
 [00:28:52] Will:  
 And it leans on the expertise you've built over the last 12 years.

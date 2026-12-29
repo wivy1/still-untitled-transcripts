@@ -647,7 +647,7 @@ And we appreciate it.
 None of it's not appreciated. All that information is great.
 
 [00:20:55] Will:  
-If anything, it makes you feel better that we got probably 200 different responses, and they were all a little bit different. So you were close. Noah says, " I'm a high school student who's looking at careers." And I'm very interested in making things, especially props. I'd like to go into hard edge model making. What kind of degree and overall advice do you recommend?
+If anything, it makes you feel better that we got probably 200 different responses, and they were all a little bit different. So you were close. Noah says, "I'm a high school student who's looking at careers, and I'm very interested in making things, especially props. I'd like to go into hard edge model making. What kind of degree and overall advice do you recommend?"
 
 [00:21:13] Adam:  
 Oh, man, that is tough. That is tough, especially because
@@ -671,13 +671,13 @@ Film stuff.
 Is that work that you could do and learn? Would that give you the skill to do something that's more in demand?
 
 [00:22:07] Adam:  
-Well, the it's. I'm not even sure. The play the place in which you would get into that you know you'd almost be doing it from an art direction standpoint like there is making props which when you say oh I'd like to make props for a living there's making props in which if you want to do that you can do it for theater all day long theater always needs props and you know you're going to get $10 and three days to make something really complex but it's a great training ground if you want to make props for movies, um, well you could try and get hired by a prop shop but again work is going to be tight. It's not going to be constant but you're going to get more work if you turn out to also be a great designer
+Well, the it's. I'm not even sure. The play the place in which you would get into that you know you'd almost be doing it from an art direction standpoint like there is making props which when you say oh I'd like to make props for a living there's making props in which if you want to do that you can do it for theater all day long. Theater always needs props and you know you're going to get $10 and three days to make something really complex but it's a great training ground if you want to make props for movies, um, well you could try and get hired by a prop shop but again work is going to be tight. It's not going to be constant but you're going to get more work if you turn out to also be a great designer
 
 [00:22:52] Will:  
 Okay
 
 [00:22:52] Adam:  
-So to me I would say the intersection for that is to go into design and if you really are interested in the model making and the props clearly that means you're interested also in multidisciplinary skills and in that case I would look for a school that not only had a solid design program. But look for a degree within that design school that gave you access to the largest number of departments in that school.
+So to me I would say the intersection for that is to go into design and if you really are interested in the model making and the props clearly that means you're interested also in multidisciplinary skills and in that case I would look for a school that not only had a solid design program, but look for a degree within that design school that gave you access to the largest number of departments in that school.
 
 [00:23:18] Unknown speaker:  
 Okay.
