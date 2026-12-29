@@ -983,7 +983,7 @@ Yeah, not bad. Yeah.
 Norm agrees. Norm is nodding for those just listening.
 
 [00:27:25] Will:  
-Norm, Norm's poster file, the deep file at home is is filled with lost youth.
+Norm, Norm's poster file, the deep file at home is filled with lost youth.
 
 [00:27:31] Adam:  
 Now I noticed that that people have been talking about almost a tested podcast drinking game in which Will and I interrupt Norm and say, " Sorry, Norm, I'm trying to interrupt Norm less.
