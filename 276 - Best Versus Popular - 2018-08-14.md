@@ -1763,7 +1763,7 @@ Watched Fury be a total badass.
 That car scene,
 
 [00:38:32] Adam:  
-The nurse and the down the hall turns out to be a badass. phenomenal.
+The nurse and the down the hall turns out to be a badass. It's phenomenal.
 
 [00:38:32] Will:  
 Yeah,

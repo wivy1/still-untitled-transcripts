@@ -85,13 +85,13 @@ Oi.
 [00:01:49] Adam:  
 We went to Australia.
 
-[00:01:49] Will:  
+[00:01:51] Will:  
 Yeah.
 
-[00:01:49] Adam:  
+[00:01:52] Adam:  
 And then we went. So we were in Australia for three, four days.
 
-[00:01:54] Will:  
+[00:01:55] Will:  
 I love that. As soon as I quit, you guys pack up and go to Australia.
 
 [00:01:59] Adam:  
