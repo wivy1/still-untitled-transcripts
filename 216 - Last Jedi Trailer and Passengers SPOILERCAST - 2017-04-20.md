@@ -44,7 +44,7 @@ The food robot that you've been seeing pictures of online, and if you didn't kno
 Yeah.
 
 [00:01:04] Will:  
-Also, there I see pop up in. There's two because there's another one that pops up in the dog patch sometimes.
+Also, there I see pop up in. There's two because there's another one that pops up in the Dogpatch sometimes.
 
 [00:01:09] Adam:  
 Yes, right.

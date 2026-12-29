@@ -1429,10 +1429,10 @@ Okay. Okay. What's 2015?
 [00:32:53] Norm:  
 This is the year spotlight one. Okay. Okay. The year spotlight one. Five popular films, highest grossing films: Force Awakens,
 
-[00:32:53] Adam:  
+[00:33:01] Adam:  
 Okay.
 
-[00:32:53] Norm:  
+[00:33:01] Norm:  
 Jurassic World, Age of Ultron,
 
 [00:33:05] Adam:  

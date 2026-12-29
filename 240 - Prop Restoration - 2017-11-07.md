@@ -995,10 +995,10 @@ Is
 I'm losing it. Nope, it's gone.
 
 [00:28:16] Norm:  
-Sorry, eleven, Mike.
+Sorry, Eleven, Mike.
 
 [00:28:19] Tom Spina:  
-Yeah. No, I could have used more eleven in the first five episodes. That's the. I mean, and I don't know where this goes.
+Yeah. No, I could have used more Eleven in the first five episodes. That's the. I mean, and I don't know where this goes.
 
 [00:28:24] Adam:  
 I think that's the right amount of tension. Eleven's so intrinsic to the first series,

@@ -145,7 +145,7 @@ And for context, I've never been there, but you've always recommended going ther
 [00:03:27] Will:  
 So, like it's a tough. I have to imagine. Like I'm sure the conservators can talk about this at length, but like the challenge of what you put at the flagship on the mall, which is a relatively, it's a huge museum,
 
-[00:03:27] Adam:  
+[00:03:38] Adam:  
 Right?
 
 [00:03:38] Will:  
@@ -865,10 +865,10 @@ Yeah,
 [00:32:33] Norm:  
 Yeah. Well, now that you are back for a couple weeks without a ton of travel, I highly recommend go watching some movies. We can talk about some of these movies.
 
-[00:32:33] Adam:  
-Yes,
+[00:32:40] Adam:  
+Yes.
 
-[00:32:33] Norm:  
+[00:32:40] Norm:  
 They're out. I saw yesterday. I will give my thumbs up recommendation.
 
 [00:32:44] Adam:  
