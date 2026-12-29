@@ -857,7 +857,7 @@ I want to give them freedom, and I want to see what their response is. I'm not g
 I've both. I've been an intern, and then I supervised tons of interns over the 10 years I was in magazine publishing. And the thing, including some mutual friends, the thing that we did was we had a set of assigned tasks. Here are the things that you have to do. Like you're required to do these as part of the job,
 
 [00:30:43] Adam:  
-right?
+Right?
 
 [00:30:43] Will:  
 But they were designed to not be, not take the entire day. And this was based, this was modeled off of the internship that I had as a 19 year old on Capitol Hill working for a congressman.
@@ -869,7 +869,7 @@ Nice.
 And there I basically had a set of tasks that ate up, let's say, three or four hours of an eight hour day,
 
 [00:30:43] Adam:  
-right?
+Right?
 
 [00:31:21] Will:  
 And then I had basically a pool of other things I could do with the rest of that time. I could give, if there were constituents in the office, I could give tours. I could go sit in committee meetings and take notes for the congressman, which was always kind of fascinating because you got to see actual government happening in the backroom committee meetings. And so we would do the same thing. So at the magazine you have to do the letters. You have to collect answers for this column or that column or whatever. You have to help carry stuff up and down to photography, and then the rest of the time, you can do what you want. There, here's a stack of products that we have here that we don't have anybody assigned to review.

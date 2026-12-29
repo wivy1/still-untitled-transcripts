@@ -500,13 +500,13 @@ Nice.
 So I came and talked about how the pace of technology is accelerating and actually what that means because we hear that a lot. Nobody knows. People kind of think, oh well, my computer is going to be faster, my video games work better,
 
 [00:13:04] Adam:  
-right?
+Right?
 
 [00:13:04] Will:  
 But beyond that, you don't know what it means. And I kind of broke it down to before the smartphone, you know, everything led up to the smartphone, and then all of the things that branch out from the smartphone,
 
 [00:13:04] Adam:  
-right?
+Right?
 
 [00:13:31] Will:  
 And have become really cheap and really accessible, and the way that they're changing our lives, like quadcopters and VR exist explicitly because smartphones got really cheap, and the components-
