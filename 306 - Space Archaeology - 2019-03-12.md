@@ -332,7 +332,7 @@ Get out the black light?
 I said to the security guard, "So does this really drop down the shaft and get put in?"
 
 [00:23:03] Sarah:  
-I worked with Brendan Fraser on something about five or six years ago, and at one point he turned to me and he just I'm so sorry about the mummy. So sorry. I'm like, no, it was great. It's great. You made a librarian a heroine. Like, my field loves you.
+I worked with Brendan Fraser on something about five or six years ago, and at one point he turned to me and he just, "I'm so sorry about the mummy. So sorry." I'm like, "No, it was great. It's great. You made a librarian a heroine. Like, my field loves you."
 
 [00:23:18] Will:  
 That's true. Yeah.

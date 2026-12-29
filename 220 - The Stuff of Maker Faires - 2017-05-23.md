@@ -521,7 +521,7 @@ Well, certainly is now. With the number of people arriving,
 Yeah.
 
 [00:19:19] Adam:  
-But it was curious to me on those on that regard to compare Maker Faires to Comic Cons. We were thinking along same lines, I guess, because San Diego Comic Con, where we've been going for 10 years now, is amazing. But when we went to New York Comic Con last year for the very first time, I was astonished at the level of diversity of the New York Comic Con. Put every other con I've ever been to shame, and I real and talking to one of the organizers, they're like, because most of the New York Comic Con is coming from the five boroughs. It's coming from one of the most diverse cities in the world, right? So this is they have the large number of locals to draw from, and that's great that New York pulls that, but it's quite a unique. Neat place and yeah, I'm I was looking around the crowd and thinking about how far and wide this group had come from.
+But it was curious to me on those on that regard to compare Maker Faires to Comic Cons. We were thinking along same lines, I guess, because San Diego Comic Con, where we've been going for 10 years now, is amazing. But when we went to New York Comic Con last year for the very first time, I was astonished at the level of diversity of the New York Comic Con. Put every other con I've ever been to shame, and I real and talking to one of the organizers, they're like, because most of the New York Comic Con is coming from the five boroughs. It's coming from one of the most diverse cities in the world, right? So this is they have the large number of locals to draw from, and that's great that New York pulls that, but it's quite a unique, neat place and yeah, I'm I was looking around the crowd and thinking about how far and wide this group had come from.
 
 [00:20:07] Will:  
 We had the same response when we went to New York Maker Faire the first time. I remember walking around thinking, oh, right, clearly there's a lot more robots here because the East Coast tech schools are all around and people bring their projects and you know the high schools have programs that associate with those schools and yeah.
@@ -548,7 +548,7 @@ Thank you.
 All right,
 
 [00:21:36] Adam:  
-Because we need that. It amazed me that coders can go to makers maker faires and still think that they are somehow outside a loop, when they are completely inside the same nucleus that we're all playing around in.
+Because we need that. It amazed me that coders can go to Maker Faires and still think that they are somehow outside a loop, when they are completely inside the same nucleus that we're all playing around in.
 
 [00:21:50] Ian:  
 Most of those projects have code in them at some point, whether it's mechanical code or electronic code. But to your point, we even see this in Orlando in trying to recruit independent gamers or whatever. Is that they feel like they're outside our circle? And we had that originally with artists. We have a call for makers each year where we say, okay, you may now come and apply, and we would get the question, well, when is your call for artists?

@@ -608,7 +608,7 @@ It's a it's prestige television show, right? I think it's in the same family as 
 And they’re being built by wonderful ensembles of writers and directors and actors who are doing some of the best work.
 
 [00:16:28] Norm:  
-And absolutely, and by nature, the story they're telling is about tension not only between the main characters but about these opposing forces that culminates. Like you can feel the last season is about a culmination of the tension, and I will say because I am trying to talk. Around spoilers, the payoff for that specific build-up was 100% worth it.
+And absolutely, and by nature, the story they're telling is about tension not only between the main characters but about these opposing forces that culminates. Like you can feel the last season is about a culmination of the tension, and I will say because I am trying to talk around spoilers, the payoff for that specific build-up was 100% worth it.
 
 [00:16:50] Adam:  
 I totally yeah.
@@ -638,10 +638,10 @@ So, so as opposed to like Breaking Bad, where they spread that moment out over l
 So, it's hard to compare it to Breaking Bad because I think that the last eight episodes of Breaking Bad are the best television I've ever seen.
 
 [00:17:28] Norm:  
-Okay, and that's what I kind of wish. I wish that they knowing that it was going to be the last season of The Americans. I wish it wasn't nine episodes of build-up to essentially one scene with a lot of plot points. Kind of falling by the wayside. I wish they had gone to Breaking Bad.
+Okay, and that's what I kind of wish. I wish that they knowing that it was going to be the last season of The Americans. I wish it wasn't nine episodes of build-up to essentially one scene with a lot of plot points kind of falling by the wayside. I wish they had gone to Breaking Bad.
 
 [00:17:43] Adam:  
-A lot of plot points were left. Sort of hanging chads.
+A lot of plot points were left, sort of hanging chads.
 
 [00:17:46] Norm:  
 I feel like the whole last season could have been the payoff.

@@ -1016,7 +1016,7 @@ Not huggable at all.
 No,
 
 [00:27:03] Adam:  
-It was. So, you get all the way inside a build like this, and you don't have a real clear idea of what its affect is going to be. And I walk out of our New York Comic Con. Is great about giving us a room for our base of operations.
+It was. So, you get all the way inside a build like this, and you don't have a real clear idea of what its affect is going to be. And I walk out of our - New York Comic Con is great about giving us a room for our base of operations.
 
 [00:27:18] Will:  
 That's wonderful.
