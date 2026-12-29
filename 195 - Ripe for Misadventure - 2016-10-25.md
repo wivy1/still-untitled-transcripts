@@ -335,7 +335,7 @@ And also the versatility of finding one prop can work six places.
 Right
 
 [00:08:56] Norm:  
-on screen, it reads as six different things. My question is: the eBay listing, the people selling it, have any connection? They list in any way related to the movie?
+On screen, it reads as six different things. My question is: the eBay listing, the people selling it, have any connection? They list in any way related to the movie?
 
 [00:09:09] Adam:  
 Not at all. Not even remotely. No. No. I'm the first person I think in decades to actually realize to figure this out.

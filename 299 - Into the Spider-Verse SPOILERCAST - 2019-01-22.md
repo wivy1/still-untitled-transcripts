@@ -1154,7 +1154,7 @@ Yeah.
 Good God, he had four lines, and each of them was a banger. But
 
 [00:26:11] Ben:  
-a real bop.
+A real bop.
 
 [00:26:13] Will:  
 Yeah, but they pulled like they changed the back. The movie looked like a comic book in motion.

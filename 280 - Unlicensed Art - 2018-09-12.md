@@ -845,7 +845,7 @@ Well, and a lot of places have very different licensing thresholds. One of the r
 Weyland-Yutani and
 
 [00:28:13] Adam:  
-to Blade Runner were like requiring a massive buy-in just to start. Right, you just had to guarantee them a certain amount of income.
+To Blade Runner were like requiring a massive buy-in just to start. Right, you just had to guarantee them a certain amount of income.
 
 [00:28:21] Norm:  
 Well, it all grew out of the '80s and early '90s when licensing was much bigger because of Star Wars

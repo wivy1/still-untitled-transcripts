@@ -122,7 +122,7 @@ It's 500 people.
 Oh, it's nice, nice and it's nice and intimate,
 
 [00:04:21] Adam:  
-very intimate. And some really radical and beautiful stuff gets exhibited. People come and do wonderful demonstrations and talks, very similar to TED. I got to see a 10-year-old piano prodigy do some of the most remarkable jazz piano I've ever seen, let alone from a 10-year-old kid. Wow. And I took a piece that's in our stage production, a piece where I talk about learning how to juggle, and I rewrote it. I deepened it. I gave it a little more resonance than it needs in our touring show. I sort of reworked it and took a look at it and looked at ways to make it more honest and deepen it. And I performed it there as a small interstitial. Some people do 15 or 18 minute talks. This was a five minute little punch,
+Very intimate. And some really radical and beautiful stuff gets exhibited. People come and do wonderful demonstrations and talks, very similar to TED. I got to see a 10-year-old piano prodigy do some of the most remarkable jazz piano I've ever seen, let alone from a 10-year-old kid. Wow. And I took a piece that's in our stage production, a piece where I talk about learning how to juggle, and I rewrote it. I deepened it. I gave it a little more resonance than it needs in our touring show. I sort of reworked it and took a look at it and looked at ways to make it more honest and deepen it. And I performed it there as a small interstitial. Some people do 15 or 18 minute talks. This was a five minute little punch,
 
 [00:05:13] Will:  
 Like a amuse-bouche.
@@ -953,7 +953,7 @@ Something we haven't talked about yet.
 Yeah, and I put it on the bedside table, and it was there for a couple days. And it was like end of the night. My wife and I, we've watched whatever TV show we like to watch. I'm sitting there just answering final emails. I've got a chocolate chip cookie on my chest. Dogs
 
 [00:26:47] Will:  
-as one does.
+As one does.
 
 [00:26:48] Adam:  
 Bed. I'm. Eating a chocolate chip cookie, surfing the web, big gun on the bedside table, and my wife looks over and she goes, " I'd like you just to take a moment and realize that you, right now, are 10-year-old you's freaking hero, and that it'd be nice to go back in time and tell him that shit gets pretty sweet.

@@ -440,7 +440,7 @@ Anyway,
 And as well as Amazon is doing, there are areas that it doesn't do well. Like
 
 [00:20:49] Will:  
-diapers. They built. They pulled out of the diaper thing
+Diapers. They built. They pulled out of the diaper thing
 
 [00:20:51] Adam:  
 Really?
@@ -491,7 +491,7 @@ First to see how it looks.
 Right. So that when you're doing Skype calls,
 
 [00:21:40] Norm:  
-that's right.
+That's right.
 
 [00:21:40] Adam:  
 That's a beautiful white smile. Would you like cosmetic surgery for your avatar?

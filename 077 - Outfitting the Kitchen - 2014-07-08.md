@@ -272,7 +272,7 @@ Yeah,
 Then you should subscribe to Cook's Illustrated, which is the magazine,
 
 [00:07:29] Adam:  
-which is one of the great magazines ever written. Every time it shows up, I curl up in the bath with it for a good hour and a half and think about stuff to cook.
+Which is one of the great magazines ever written. Every time it shows up, I curl up in the bath with it for a good hour and a half and think about stuff to cook.
 
 [00:07:37] Will:  
 It's so good. It makes you just. It's just nice to read about, and it's not a food porny magazine.

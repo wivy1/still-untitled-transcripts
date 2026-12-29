@@ -383,7 +383,7 @@ Right, they are linear.
 Which ties into the
 
 [00:15:13] Adam:  
-trisolarians.
+Trisolarians.
 
 [00:15:14] Norm:  
 Yeah. The title, the book, which is, I think, the sophons is like the big reveal at the end. The mid-story reveal, which is what the title is alludes to, what how their world differs from our world. I thought was, while not as big an idea, I was more impressed with how that was told.

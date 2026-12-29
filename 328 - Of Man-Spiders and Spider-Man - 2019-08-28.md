@@ -503,7 +503,7 @@ So before we talk about Spider Man,
 Yeah,
 
 [00:10:37] Will:  
-people should go see Booksmart. It's not in theaters anymore. It's out on demand. I think now
+People should go see Booksmart. It's not in theaters anymore. It's out on demand. I think now
 
 [00:10:43] Adam:  
 I'm dying to see it.

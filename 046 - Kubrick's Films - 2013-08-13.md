@@ -1166,7 +1166,7 @@ I think it was an exhibit that popped up in 2004 in Germany.
 Yes,
 
 [00:28:31] Norm:  
-and it kind of started right after he died. I think there was a documentary that his brother in law did.
+And it kind of started right after he died. I think there was a documentary that his brother in law did.
 
 [00:28:36] Adam:  
 Oh, really?
@@ -1175,7 +1175,7 @@ Oh, really?
 About Kubrick came out in around 2001. Jan Harlan, but then they spent eight months going through all his archives and pulling stuff out. I think there is a really great story about the archivist who was in charge of curating the things because you know he had
 
 [00:28:52] Will:  
-his stuff,
+His stuff,
 
 [00:28:52] Norm:  
 Tons and tons of material. But his Kubrick's wife one day went up to him and handed him the Star Child. Like a child, and he cradled it, and then carefully wrapped it, and then and packaged it for shipment.

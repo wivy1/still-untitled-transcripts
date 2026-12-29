@@ -497,7 +497,7 @@ Wow.
 Yeah,
 
 [00:15:19] Norm:  
-and consultations in general for storytelling too. Like, how do you trick an audience to care about this thing?
+And consultations in general for storytelling too. Like, how do you trick an audience to care about this thing?
 
 [00:15:24] Adam:  
 And such a wonderful, wonderful actor. I mean, I love him in the movie Heist. is one of my favorite David Mamet films with Sam Rockwell, Rebecca Pidgeon, Danny DeVito, and Ricky Jay is just is one of their team.
@@ -794,7 +794,7 @@ Is that what you're saying?
 Yes, yeah. It's all about the hype, right? It's all about the drops and the hype and scarcity
 
 [00:26:01] Jeremy:  
-and the amount of disposable income.
+And the amount of disposable income.
 
 [00:26:02] Unknown speaker (Norm then Adam or Norm):  
 And [unclear: yeah, yeah / and yeah],

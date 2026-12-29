@@ -545,7 +545,7 @@ On a shorter list of people who might get to space.
 Yes. And I am going to go ahead and tell you right now: if I had $60 million, I would spend fifty million for two weeks, no question.
 
 [00:11:50] Adam:  
-So I have to tell you when this. All right, so yeah, this won't mess up the auction right now. There is. Freaking Mercury helmet on eBay,
+So I have to tell you when this. All right, so yeah, this won't mess up the auction right now. There is freaking Mercury helmet on eBay,
 
 [00:12:01] Norm:  
 And you collect helmets.

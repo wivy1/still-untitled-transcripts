@@ -407,7 +407,7 @@ I'm giving you more stuff to knoll.
 Over Christmas, my wife and I made a really elaborate mole
 
 [00:12:09] Will:  
-a sauce.
+A sauce.
 
 [00:12:10] Adam:  
 Yeah, a mole sauce is a chocolate. What's effectively a chocolate sauce. It's a Mexican cooking. Requires many, many, many, many steps. Many like dozens and dozens of ingredients. All that had to be ground and prep. And we have little mortar and pestle, and we've got a some good blenders and stuff like that. Oh yeah, I've got stuff in my pockets. And -
@@ -710,7 +710,7 @@ Chopped?
 Chopped up, okay, in an omelet, and it was fantastic. Spectacular. Okay, next sexy Etsy question. Next
 
 [00:26:58] Will:  
-sexy Etsy question. Gina Garvin says, " What advice would you give kids interested in pursuing science and the arts? Do you think science and the arts can be combined?
+Sexy Etsy question. Gina Garvin says, " What advice would you give kids interested in pursuing science and the arts? Do you think science and the arts can be combined?
 
 [00:27:07] Adam:  
 Ah.

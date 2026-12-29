@@ -998,7 +998,7 @@ Where'd you meet Terry at Dragon Con?
 Nice.
 
 [00:21:34] Rebecca:  
-and later we hung out all night. And the next day, Ken Plume told me that Ken took Terry Gilliam to the airport, and on the way, Terry mentioned me and said, " And I quote." She's a pistol.
+And later we hung out all night. And the next day, Ken Plume told me that Ken took Terry Gilliam to the airport, and on the way, Terry mentioned me and said, and I quote, "She's a pistol."
 
 [00:21:50] Adam:  
 You are a pistol.

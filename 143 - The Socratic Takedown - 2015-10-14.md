@@ -467,7 +467,7 @@ Yeah,
 So it's a playing herself, poking fun at Hollywood,
 
 [00:10:23] Adam:  
-poking fun at Hollywood, and narcissism and myopia and the culture of. Yeah, it's very very interesting.
+Poking fun at Hollywood, and narcissism and myopia and the culture of. Yeah, it's very very interesting.
 
 [00:10:31] Will:  
 Like the Matt LeBlanc show,

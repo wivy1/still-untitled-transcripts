@@ -401,7 +401,7 @@ Not, not anything. The kids thing is take the kids thing off the table because t
 But
 
 [00:13:06] Will:  
-on a day to day basis. Nothing has the intensity that everything had when you were in a sophomore in high school.
+On a day to day basis. Nothing has the intensity that everything had when you were in a sophomore in high school.
 
 [00:13:13] Adam:  
 It feels like life and death.

@@ -1055,7 +1055,7 @@ Costco
 Or even a Billy Bass, yeah,
 
 [00:21:36] Norm:  
-the seven foot tall teddy bear from Costco.
+The seven foot tall teddy bear from Costco.
 
 [00:21:38] Will:  
 No, my my father in law when he found out that my wife was pregnant sent one of those. I was like, you you you've never been to our house, so you don't understand. I don't know where I'm going to put a 35 pound teddy bear. It is enormous. My daughter uses it as a chair. It turns out.

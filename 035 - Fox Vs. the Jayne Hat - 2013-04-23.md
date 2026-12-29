@@ -617,7 +617,7 @@ And it has brought more attention to the Etsy sellers
 Right.
 
 [00:19:23] Norm:  
-who want to sell those products now in a different name.
+Who want to sell those products now in a different name.
 
 [00:19:24] Adam:  
 I want to go on Etsy now and buy a Jayne hat, and I'm going to tonight. Damn it, Fox. Whether it's called an apple box or not,

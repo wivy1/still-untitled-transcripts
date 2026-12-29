@@ -512,7 +512,7 @@ Wow. So diversity is one thing, just in terms of the people who make up the acad
 And they do that for sound mixing and sound editing. There's specific technical
 
 [00:12:27] Norm:  
-the technical people who vote.
+The technical people who vote.
 
 [00:12:28] Will:  
 It's a subset of the Academy that votes on the technical stuff.

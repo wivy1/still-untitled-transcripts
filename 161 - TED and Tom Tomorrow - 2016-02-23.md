@@ -224,7 +224,7 @@ Yeah. And this is fine because I already knew the main body of my talk. I knew t
 on the stage
 
 [00:06:53] Adam:  
-on the stage, and it was a shit show. Like I finished, and there was sort of a look of naked panic on Chris's face. One was, " This isn't the talk that you were going to arrive with, and it's not finished. Are we going to be cool?" I don't mean to make him sound that panicked because he was very, very cool with me. He's like, " You're a wonderful storyteller. You just need to find that thing that helps open it and helps close it. What is the idea worth spreading? It's not a bad - it's good.
+On the stage, and it was a shit show. Like I finished, and there was sort of a look of naked panic on Chris's face. One was, " This isn't the talk that you were going to arrive with, and it's not finished. Are we going to be cool?" I don't mean to make him sound that panicked because he was very, very cool with me. He's like, " You're a wonderful storyteller. You just need to find that thing that helps open it and helps close it. What is the idea worth spreading? It's not a bad - it's good.
 
 [00:07:21] Norm:  
 It's a good tag,
@@ -812,10 +812,10 @@ And I imagine, as a storyteller, I mean that. That one strip tells one point of 
 Well, it's each cartoon is sort of a you know how a hologram contains the
 
 [00:29:25] Adam:  
-the multitude
+The multitude
 
 [00:29:26] Dan:  
-the entire thing in each segment of it. If you break it apart or whatever, that's what I feel about these cartoons. They may not obviously represent the entirety of my thinking or whatever, but they tend to represent pretty well. They tend to be a piece of it that represents the larger vision, the larger idea. I mean, I just as I say, I just put out, I just kickstarted this book. We had a very very very happily successful Kickstarter over the summer, so I, I’ve just put out this gigantic thing that is. Finally, just shipping this week, so it's been on my mind. We had to; it's 15 pounds. We had to construct a special box.
+The entire thing in each segment of it. If you break it apart or whatever, that's what I feel about these cartoons. They may not obviously represent the entirety of my thinking or whatever, but they tend to represent pretty well. They tend to be a piece of it that represents the larger vision, the larger idea. I mean, I just as I say, I just put out, I just kickstarted this book. We had a very very very happily successful Kickstarter over the summer, so I, I’ve just put out this gigantic thing that is. Finally, just shipping this week, so it's been on my mind. We had to; it's 15 pounds. We had to construct a special box.
 
 [00:30:07] Adam:  
 Oh my gosh!

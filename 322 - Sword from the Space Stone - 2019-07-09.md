@@ -968,7 +968,7 @@ and Tom's orange is specifically I believe comes from two two places. One is off
 Right? Yeah,
 
 [00:23:58] Adam:  
-he cuts apart Hermès boxes to build other things.
+He cuts apart Hermès boxes to build other things.
 
 [00:24:02] Will:  
 Of course he does. Of course he does. Next
@@ -1004,7 +1004,7 @@ Yeah, the very last minute. Like the suiting up. Like a couple of days ago, it w
 Well, and then because I've pored over so many thousands of photos of this entire period of time for so long, I have mental images in my head of each one of these events that they're tweeting. It's it's
 
 [00:24:51] Will:  
-so cool.
+So cool.
 
 [00:24:52] Adam:  
 It's an amazing thing. It's an amazing thing that we did. It'll be really lovely to celebrate with the nation from our nation's capital this next week.
@@ -1154,10 +1154,10 @@ the Hobby Company on 16th and Geary, is closing after 44 years. I was there yest
 Yeah,
 
 [00:31:37] Adam:  
-but this is literally the last hobby store in the county of San Francisco. We're pretty sure
+But this is literally the last hobby store in the county of San Francisco. We're pretty sure
 
 [00:31:45] Norm:  
-in traditional sense,
+In traditional sense,
 
 [00:31:47] Unknown speaker (Adam or Will):  
 Yes.
@@ -1190,7 +1190,7 @@ Yes, all electronics.
 Yeah,
 
 [00:32:49] Adam:  
-and but this is the sad thing about retail. It's really it's getting harder and harder for traditional retail to be able to cover its expenses, especially when everything's available online by tomorrow. And they're finding that's a real difficult needle to thread.
+And but this is the sad thing about retail. It's really it's getting harder and harder for traditional retail to be able to cover its expenses, especially when everything's available online by tomorrow. And they're finding that's a real difficult needle to thread.
 
 [00:33:08] Will:  
 But at the same time, like one of the first things that norm one of the first challenges Norm and I had when we started Tested almost 10 years ago now was we were building the first MakerBot, the cupcake.
@@ -1229,28 +1229,28 @@ Have to be in both places at once.
 Well, but and then there's also I think that the case to be made is that there should be the equivalent of like a '90s era Kinkos because remember if you think about '90s when I was in college if you I didn't have a printer
 
 [00:34:26] Adam:  
-yeah
+Yeah
 
 [00:34:26] Will:  
-and anytime I needed a printer I needed a specialized computer or a plotter something I could go to a Kinkos or the equivalent which was like the print shop was the one
+And anytime I needed a printer I needed a specialized computer or a plotter something I could go to a Kinkos or the equivalent which was like the print shop was the one
 
 [00:34:35] Adam:  
-yeah there was a bunch of them before Kinkos ate them all
+Yeah there was a bunch of them before Kinkos ate them all
 
 [00:34:37] Will:  
 Yeah, you could rent time on those computers and stuff like that. And it seems like there should be I mean it's kind of what Tech Shop tried to be but it seems like there could be something like that for things like sewing machines like the tools that I need twice a year and don't want to have in my house right the other 363 days anyway
 
 [00:34:54] Adam:  
-so I'm very it's sad news to me that they're closing down in August. I really hope they're able to find a space and open up again because they fill a small but really important need
+So I'm very it's sad news to me that they're closing down in August. I really hope they're able to find a space and open up again because they fill a small but really important need
 
 [00:35:06] Norm:  
 God it was the only place you'd buy small to medium rattle cans
 
 [00:35:08] Adam:  
-yes
+Yes
 
 [00:35:08] Norm:  
-every month
+Every month
 
 [00:35:10] Will:  
 yeah well and stuff like that's hard to ship you like you can't get spray paint the next day because it’s against the law to put it on airplanes or something I don't know you have to get it by via ground that's all I know.
@@ -1262,13 +1262,13 @@ Exactly, and I stopped by Heroes Club by the way.
 Oh, on Clement.? Heroes Club is a it's a boutique high end toy store that basically sells your six scale figures. Oh,
 
 [00:35:32] Adam:  
-they've been there since I've been in San Francisco. They've been there since way since before 1990 when I moved here.
+They've been there since I've been in San Francisco. They've been there since way since before 1990 when I moved here.
 
 [00:35:38] Norm:  
 Clement Clement Clement in right off Park Presidio, exactly. Oh,
 
 [00:35:43] Will:  
-wow, way out there.
+Wow, way out there.
 
 [00:35:43] Norm:  
 Yeah, but basically, the guy builds models and then sells them. Yeah, a lot of the stuff like
@@ -1298,7 +1298,7 @@ It's always been a little disappointing to me. It's a very niche. It's very nich
 Yeah,
 
 [00:36:10] Will:  
-have you guys done a kit bashing video?
+Have you guys done a kit bashing video?
 
 [00:36:12] Norm:  
 Oh yeah,
@@ -1319,7 +1319,7 @@ But have you done? Well, you did the one where you made the spaceship.
 Yeah,
 
 [00:36:17] Will:  
-yeah, and I mean, if you're going to go buy a bunch of model kits, that might be a good. I don't think anybody would say no to more kit bashing.
+Yeah, and I mean, if you're going to go buy a bunch of model kits, that might be a good. I don't think anybody would say no to more kit bashing.
 
 [00:36:25] Adam:  
 You know what? It's definitely in the plans. Actually, my son Thing Two watched one of those and said to me a couple weeks ago, "Hey, I watched that kit bashing video last night. That was awesome."
@@ -1364,7 +1364,7 @@ Okay. Friday night, 10 p.m. airing again the following week, Wednesday at 10 p.m
 It's on Hulu too
 
 [00:37:14] Norm:  
-and YouTube TV.
+And YouTube TV.
 
 [00:37:15] Adam:  
 Yes.

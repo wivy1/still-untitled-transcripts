@@ -557,7 +557,7 @@ Okay.
 And then I managed on Craigslist, and when people hear this, they're going to be mad at me. Somebody on Craigslist was selling issues 1 through 15, and I bought them for $300 for the whole set, which is
 
 [00:18:45] Norm:  
-a single issue is like $300.
+A single issue is like $300.
 
 [00:18:47] Adam:  
 I know it was a crazy steal.

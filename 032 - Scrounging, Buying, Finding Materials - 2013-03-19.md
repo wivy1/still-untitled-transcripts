@@ -815,7 +815,7 @@ I don't know why.
 My dad used to go. They'd say, "Can we have your phone number?" My dad would go, "You don't need that." Like he's using the Force. And I still do that. "You don't need that." Like,
 
 [00:24:43] Will:  
-you don't need my phone number. Anything else?
+You don't need my phone number. Anything else?
 
 [00:24:46] Adam:  
 But sorry, so I just I can't stress enough that if you can get a hold of an old Grainger, Grainger is another place.
