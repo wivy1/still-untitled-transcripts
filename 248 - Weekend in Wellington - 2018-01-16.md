@@ -704,7 +704,7 @@ Like the pulse of just all of their past work still kind of feels alive here, ri
 And we were talking. All three of us have watched all the movies, all the extended versions, all the DVD extras. I mean, you were saying it was like film school for you.
 
 [00:26:52] Joey:  
-Oh yeah, I mean those special features were. I mean that was an insane amount of content that they just gave out. That I think everybody was just amazed at the not only the insight of how they made the film, but also the world of Weta and the world of New Zealand film market, which no one really knew much about at that time.
+Oh yeah, I mean those special features were. I mean that was an insane amount of content that they just gave out that I think everybody was just amazed at the not only the insight of how they made the film, but also the world of Weta and the world of New Zealand film market, which no one really knew much about at that time.
 
 [00:27:07] Adam:  
 And at the risk of like sounding like I'm over, at the risk of being too glowing, I just I will say I cannot believe how much Richard Taylor, as CEO and co-founder of this company, gets done, and yet how calm and sweet he is every time we talk with him, deal with him, dine with him, hang out with him. It's this bizarre dichotomy. Because you know he's directly responsible for hundreds of people working full time, and he travels all over the world all year round, and still this place feels like a great family, as I said before.

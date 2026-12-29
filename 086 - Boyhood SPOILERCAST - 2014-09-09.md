@@ -1139,7 +1139,7 @@ That’s the right thing to happen when you're 17.
 It is. It is. I mean, the first breakup. It is. His dialogue becomes very like 12th grade philosophy.
 
 [00:29:51] Will:  
-Was the boy involved with writing stuff too, or was
+Was the boy involved with the writing stuff too, or was
 
 [00:29:53] Norm:  
 I think they were all contributed.

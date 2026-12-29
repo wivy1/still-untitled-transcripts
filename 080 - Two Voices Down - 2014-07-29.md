@@ -392,7 +392,7 @@ Oh, I know
 Material science.
 
 [00:11:07] Will:  
-I know because Mike Mcmasters was like, Frank knows more about materials than I've ever. Like, he's like, I figure it out eventually, but yeah. So everywhere that was happening on both sides, actually,
+I know because Mike Mcmasters was like, Frank knows more about materials than I've ever - like, he's like, I figure it out eventually, but yeah. So everywhere that was happening on both sides, actually,
 
 [00:11:17] Norm:  
 like I'm building a giant alien style Gatling gun, right? What I'm using smooth cast 65, but it's too heavy. What's something like, you know, that's a little lighter?

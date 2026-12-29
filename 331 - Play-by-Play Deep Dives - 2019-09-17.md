@@ -1484,7 +1484,7 @@ I'll watch it.
 Way more than I know. A lot of you out there probably watched it. We'd love to know about your favorite scenes. But yeah, it's really worth watching. Easily bingeable, and we can come back and do like a second follow-up.
 
 [00:41:26] Will:  
-I would love to watch it and see what - I'm excited. I remember like it's one of those things. I didn't get into comic books until mid 2000s, and the people that we worked with, Norm and I, were working at the same place at the time. The people that we worked with, like. I had some great friends that were like, "Hey, here are 15 things you should read," and it was like Watchmen and Dark Knight and Transmet and I don't think Planetary was out then. Maybe the Daredevil: Born Again, some of the Frank Miller stuff.
+I would love to watch it and see what - I'm excited. I remember like it's one of those things. I didn't get into comic books until mid 2000s, and the people that we worked with, Norm and I, were working at the same place at the time. The people that we worked with, like - I had some great friends that were like, "Hey, here are 15 things you should read," and it was like Watchmen and Dark Knight and Transmet and I don't think Planetary was out then. Maybe the Daredevil: Born Again, some of the Frank Miller stuff.
 
 [00:41:55] Adam:  
 Have you seen
@@ -1556,7 +1556,7 @@ Oh, good.
 Yeah.
 
 [00:43:06] Adam:  
-Can we get on that set? Let's. Hey, hey, The Boys producers, Tested would love to come and embed on your set and cover the amazing storytelling happening with all the artisans on that show. Karl Urban will vouch for me. Yes,
+Can we get on that set? Let's - hey, hey, The Boys producers, Tested would love to come and embed on your set and cover the amazing storytelling happening with all the artisans on that show. Karl Urban will vouch for me. Yes,
 
 [00:43:22] Will:  
 He's good.

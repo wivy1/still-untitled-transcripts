@@ -188,7 +188,7 @@ This is the days before the internet, so it's a fantastic book. It's a wonderful
 But it's dead simple. It's like learn to throw an arc with one ball. Learn to throw an arc with two balls.
 
 [00:07:31] Adam:  
-Well, learn to throw, throw, throw, catch, catch. Learn the learn that rhythm, and then yes, and then it's how that skill and the deepening of that skill taught me how to learn all my other skills, and even there's a little more of a reveal than that, but I don't have to tell the whole routine.
+Well, learn to throw, throw, throw, catch, catch. Learn that rhythm, and then yes, and then it's how that skill and the deepening of that skill taught me how to learn all my other skills, and even there's a little more of a reveal than that, but I don't have to tell the whole routine.
 
 [00:07:48] Will:  
 That is really funny because like I literally like I got that book and the Klutz Learn to Play the Harmonica book at the same time.

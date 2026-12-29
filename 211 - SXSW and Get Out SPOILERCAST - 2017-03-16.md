@@ -221,7 +221,7 @@ So I was talking to a friend a few weeks ago who showed me his AirPods. He was l
 Yeah.
 
 [00:13:25] Will:  
-And I was like, " Okay, that that is a that is a really satisfying like open pop close pop open pop close." Totally. But he said he was complaining he had complained about battery life because what happens is every time you open and close it, they turn on. So it was actually impacting the battery life of the case thing, flipping it open and closed, and he had to go to the Apple store. And anyway, yeah, I was
+And I was like, " Okay, that is a really satisfying like open pop close pop open pop close." Totally. But he said he was complaining he had complained about battery life because what happens is every time you open and close it, they turn on. So it was actually impacting the battery life of the case thing, flipping it open and closed, and he had to go to the Apple store. And anyway, yeah, I was
 
 [00:13:48] Adam:  
 Oh wow,

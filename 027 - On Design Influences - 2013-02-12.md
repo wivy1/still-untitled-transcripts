@@ -767,7 +767,7 @@ Absolutely. And you know, the other thing is I love local design, right? I'm a l
 The shelves in back I think are my favorite thing in this room, and that's really saying something.
 
 [00:21:32] Adam:  
-They're really beautiful and really gorgeous. And again, the local designer made to order, just like absolutely gorgeous, gorgeous aesthetic, really clean. So it's also quite a different aesthetic in my house than in my shop, and that's, that is also by design. Like I like being overwhelmed when I'm working.
+They're really beautiful and really gorgeous. And again, the local designer made to order, just like absolutely gorgeous, gorgeous aesthetic, really clean. So it's also quite a different aesthetic in my house than in my shop, and that is also by design. Like I like being overwhelmed when I'm working.
 
 [00:21:47] Norm:  
 Do you shop online or do you have instead of walking around town?

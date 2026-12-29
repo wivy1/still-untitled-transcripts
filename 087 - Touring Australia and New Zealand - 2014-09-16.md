@@ -1253,7 +1253,7 @@ It's it floored me how much I loved it. I read it in one plane flight.
 It is a super fast read, and I was up until four o'clock in the morning finishing it after starting it at like three o'clock in the afternoon.
 
 [00:39:37] Adam:  
-I'm gonna read it again. Oh, here's what. Here's what I also got to. I saw Chris Hadfield. He happened to be at my hotel.
+I'm gonna read it again. Oh, here's what I also got to - I saw Chris Hadfield. He happened to be at my hotel.
 
 [00:39:45] Norm:  
 Way to bury all the leads.

@@ -848,7 +848,7 @@ It's a company.
 This is a small startup, right?
 
 [00:16:03] Will:  
-Small startup. It's one, one. Well, it started out as one guy who was doing some prototype stuff, and then he raised. He had a big Kickstarter. Yeah. So he, and it's primarily the target right now is game developers.
+Small startup. Well, it started out as one guy who was doing some prototype stuff, and then he raised. He had a big Kickstarter. Yeah. So he, and it's primarily the target right now is game developers.
 
 [00:16:14] Unknown speaker:  
 Hmm.
