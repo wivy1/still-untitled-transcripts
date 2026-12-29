@@ -431,13 +431,13 @@ io9 did a story about
 io9, right? Which is you may not like this movie, but you should support it because it's not a franchise, it's not based on existing material, it's not a remake, and we need to support people as wonderful and brilliant as the Wachowskis doing original material like this because some of it's going to be terrible, some of it's going to be okay, and some of it's going to blow your freaking mind.
 
 [00:09:02] Will:  
-That's kind of where I end up with the Wachowskis, just in general. Like I own, I go see a lot of their movies in theaters, and I probably own the entire run on Blu-ray.
+That's kind of where I end up with the Wachowskis, just in general. Like I own—I go to see a lot of their movies in theaters, and I probably own the entire run on Blu-ray.
 
-[00:09:02] Adam:  
+[00:09:10] Adam:  
 Yeah,
 
-[00:09:02] Will:  
-Because like it. At the very minimum, you can assume that they're going to be visually arresting.
+[00:09:11] Will:  
+Because, like, it—at the very minimum, you can assume that they're going to be visually arresting.
 
 [00:09:17] Norm:  
 Yeah, and three things visually saved this movie for me. One, there was a very nice Brazil homage. In what I'm not going to spoil exactly the sequence, but there's a sequence

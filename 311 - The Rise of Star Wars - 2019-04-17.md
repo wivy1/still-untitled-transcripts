@@ -125,7 +125,7 @@ You have makeup companies do demos transforming actors into creatures and you ha
 So is it a lot of classic monsters or is it
 
 [00:02:46] Norm:  
-Yeah it's a mix yeah so traditionally a lot of classic monsters I think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
+Yeah it's a mix yeah so traditionally a lot of classic monsters I think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that stuff still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
 
 [00:03:23] Will:  
 Does Totoro belong there?
@@ -2123,7 +2123,7 @@ Yeah. Well, but I mean, I think by having them by having the idea of a main seri
 And also not like they put too much pressure on the main series to be yeah a perfect movie.
 
 [00:41:16] Will:  
-Yeah. Well, and also the frankly also those in between movies like just the fact that Solo only made like $1 billion instead of $1.5 billion or $2 billion or whatever makes it a disappointment and that's like that's a tough thing to do if you are going back and you are telling story if you are if your pitch for the movie is, "Hey, what if we explain why the Kessel Run was 12 parsecs instead of a length of time?" You know, it's hard to get people excited about that, I think.
+Yeah. Well, and also the frankly also those in between movies like just the fact that Solo only made like $1 billion instead of $1.5 billion or $2 billion or whatever makes it a disappointment and that's a tough thing to do if you are going back and you are telling story—if your pitch for the movie is, "Hey, what if we explain why the Kessel Run was 12 parsecs instead of a length of time?" You know, it's hard to get people excited about that, I think.
 
 [00:41:43] Norm:  
 Yeah I think there is less pressure on the Mandalorian and people are gonna be more forgiving for it and
