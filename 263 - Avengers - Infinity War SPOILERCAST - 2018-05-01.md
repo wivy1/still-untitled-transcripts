@@ -353,7 +353,7 @@ Oh, oh, yes.
 I didn't get the Deadpool trailer before mine.
 
 [00:11:27] Adam:  
-Oh, it's great. There's here's one of the lines when Cable is like taunting Deadpool. Deadpool goes, " Ooh, dark. Are you sure you're not from the DC universe?
+Oh, it's great. There's here's one of the lines when Cable is like taunting Deadpool. Deadpool goes, " Ooh, dark. Are you sure you're not from the DC Universe?"
 
 [00:11:37] Norm:  
 Oh, that's deep cut

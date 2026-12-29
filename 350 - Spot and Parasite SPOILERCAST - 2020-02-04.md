@@ -980,7 +980,7 @@ It feels like
 You revel in it,
 
 [00:27:16] Adam:  
-And in the same way that a heist film is super thrilling because you just are super excited to see what's right around the corner. This is more like a manners drama in which it has the same tension constantly,
+And in the same way that a heist film is super thrilling because you just are super excited to see what's right around the corner, this is more like a manners drama in which it has the same tension constantly,
 
 [00:27:26] Norm:  
 But and the tension builds up to a point where. It like I am going to describe a scene where they're drinking and they're eating food and they're celebrating, reveling in the success of their plot.

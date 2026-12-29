@@ -1148,7 +1148,7 @@ I have I did this for Ryan Kiser, our production manager, before he went and saw
 Well, and the depth yeah, there is so much to every single song, and it's like, yeah, once you kind of get, oh, there is a lot going on, I actually need to listen to it at that level as opposed to, oh, this is a catchy tune,
 
 [00:36:53] Adam:  
-right? And that Angelica Eliza thing is one of those ones that is actually maybe the least historically accurate in terms of the timelines. Of Hamilton's life, but the most important for understanding the arc of the character and his life.
+right? And that Angelica Eliza thing is one of those ones that is actually maybe the least historically accurate in terms of the timelines of Hamilton's life, but the most important for understanding the arc of the character and his life.
 
 [00:37:06] Zach:  
 Yeah, yeah.

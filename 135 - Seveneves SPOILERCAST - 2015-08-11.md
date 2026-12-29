@@ -500,7 +500,7 @@ One thing I had forgotten is that Pat Rothfuss has one of the loveliest voices o
 I just want him to read stuff to me.
 
 [00:15:58] Adam:  
-I came upstairs during w00tstock. At this year's Comic Con, and I heard Pat reading on stage, and I was like, " Who do we know that has a voice that beautiful?"
+I came upstairs during w00tstock at this year's Comic Con, and I heard Pat reading on stage, and I was like, " Who do we know that has a voice that beautiful?"
 
 [00:16:08] Adam:  
 And then it was him.

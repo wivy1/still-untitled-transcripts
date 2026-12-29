@@ -203,7 +203,7 @@ And that's the wisdom of, or the quote unquote wisdom, but the power of the crow
 Were you at Maximum PC yet when we would play the Google game where you would try to come up with a two-word phrase that had no or only one page of search results?
 
 [00:06:36] Adam:  
-That's so. That's actually a. There's one of Jonathan Lethem's book, Chronic City, includes a character whose goal is to find YouTube searches for which there's only one. Sorry, not YouTube. Google. Google searches for which there's only one return.
+That's so... That's actually a... There's one of Jonathan Lethem's book, Chronic City, includes a character whose goal is to find YouTube searches for which there's only one. Sorry, not YouTube. Google. Google searches for which there's only one return.
 
 [00:06:52] Will:  
 Yeah, like it for a while, probably prior to like 2003 or 2004, it was possible to find a two-word phrase that only had one page of results.

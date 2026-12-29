@@ -404,7 +404,7 @@ Wow, that's an alternate reality.
 Billy Zane was old enough to play Patrick Swayze's character then?
 
 [00:09:08] Adam:  
-In the show, they go. The problem with Billy Zane is that he danced like he learned to dance at his bar mitzvah, and then you cut to a scene of Billy Zane dancing, and it's exactly that.
+In the show, they go, "The problem with Billy Zane is that he danced like he learned to dance at his bar mitzvah," and then you cut to a scene of Billy Zane dancing, and it's exactly that.
 
 [00:09:22] Will:  
 Oh, they had the footage.

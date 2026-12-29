@@ -482,7 +482,7 @@ You had some great TIE Fighter fights in here. The great speeder chase. I mean, 
 I also really appreciated how upsetting it was to watch the Razor Crest get more and more damaged and become more and more like, boop, boop, boop, boop, boop as it's crawling along. So in that episode, when it's fixed and it shows up in the battle and starts doing all those heavy G rolls and awesome dogfighting, that was every bit as satisfying as I was hoping it would be.
 
 [00:30:30] Norm:  
-Totally. And then the Jedi, the second, the most recent episode. This, written and directed by Dave Filoni, takes us to Corvus where. Ahsoka Tano's there. There's so much to say about this episode. Where do you guys want to start?
+Totally. And then the Jedi, the second, the most recent episode. This, written and directed by Dave Filoni, takes us to Corvus where Ahsoka Tano's there. There's so much to say about this episode. Where do you guys want to start?
 
 [00:30:49] Adam:  
 I so actually before that episode aired, I went back and rewatched *Sanjuro*, Kurosawa's sequel to *Yojimbo*. And I don't know how long it's been since I. If you guys have both seen it,
@@ -671,7 +671,7 @@ We've mentioned the Chef Show on the podcast before, and there is an episode, I 
 Oh, that's awesome! I totally
 
 [00:41:19] Norm:  
-So worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching the tragedy.
+So worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching The Tragedy.
 
 [00:41:29] Adam:  
 Here's the thing that I get really excited about watching this show is that I feel like I'm watching characters come to fruition rather than plots coming to fruition. Obviously, there is a plot, and we are participating in it, and there are some bottle episodes and some one offs, etc. But every single episode, I feel like I understand the characters better, and the new characters that I meet are constantly interesting, and even the villains are. I often really like the villains, even if I'm scared of them. You know.

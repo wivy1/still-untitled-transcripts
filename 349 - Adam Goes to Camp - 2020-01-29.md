@@ -575,7 +575,7 @@ Right.
 But he wore it for hours. He was like, it's perfectly comfortable. Once I get it on, it's perfectly comfortable. But said, Don helped a little bit with the donning of the armor as well, which was fun.
 
 [00:17:20] Adam:  
-And Don Don Pettit, who's like, you know, if Jamie Hyneman went to NASA, right, the polymath, who's really good at kind of everything, trying interested in everything,
+And Don Pettit, who's like, you know, if Jamie Hyneman went to NASA, right, the polymath, who's really good at kind of everything, trying interested in everything,
 
 [00:17:33] Norm:  
 Amazing photographer.

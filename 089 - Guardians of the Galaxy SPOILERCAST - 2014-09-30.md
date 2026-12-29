@@ -626,7 +626,7 @@ They made a lot of money.
 They're doing Zack Snyder's Batman vs Superman.
 
 [00:15:58] Norm:  
-Yes, and it's all built. They want to have their big tentpole lead up to their Justice League. And now they're saying that their strategy to be anti Marvel to, or their strategy to counter the Marvel big Marvel Studios is to make serious movies. Is to make sure their superhero movies are gritty and serious.
+Yes, and it's all built. They want to have their big tentpole lead up to their Justice League. And now they're saying that their strategy to be anti Marvel to - or their strategy to counter the Marvel big Marvel Studios is to make serious movies - is to make sure their superhero movies are gritty and serious.
 
 [00:16:19] Will:  
 I mean, that's worked for them. That worked for them with Batman.

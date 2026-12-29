@@ -575,7 +575,7 @@ For half an hour, these guys do it. These guys and girls do it for hours every d
 Even like motivation and stuff like that.
 
 [00:22:25] Adam:  
-Motivation and stuff like that. One of the things I love love love about Comic Con is also I hate to say this hate to say it this way, but it makes sense. The terrible costumes. Like there are some people walking around wearing just like normal clothes and board shorts and just a Iron Man mask.
+Motivation and stuff like that. One of the things I love love love about Comic Con is also I hate to say this - hate to say it this way, but it makes sense - the terrible costumes. Like there are some people walking around wearing just like normal clothes and board shorts and just a Iron Man mask.
 
 [00:22:46] Norm:  
 And they can.

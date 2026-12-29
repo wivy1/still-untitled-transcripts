@@ -893,7 +893,7 @@ Right? And New Zealand is like what 16 million people or something. It's very sm
 Right? I knew it was not many. Off by a factor of four. Nice job, Will. Did you like? I find when I go someplace, when I go back to you know visit family in rural parts of the East Coast, which is still much more dense than that, I kind of have like almost space shock the crush of humanity coming back on me when I come to San Francisco, which isn't a super duper dense city by like northeast standards. Did you have any kind of
 
 [00:27:45] Adam:  
-The culture shock I had coming back was actually just I really found the populace of New Zealand and Australia both from a direct audience interaction point of view, from a meet and greet point of view. We have meet and greets after every every performance, and then from the indirect of just walking through all the cities because we went walking everywhere. We went to really good food. We had great. I'll tell you, the hamburger has been. Brought to a high art form in Australia, and I'm not being facetious. There's some really good food happening in all of the cities we went to.
+The culture shock I had coming back was actually just - I really found the populace of New Zealand and Australia both from a direct audience interaction point of view, from a meet and greet point of view. We have meet and greets after every every performance, and then from the indirect of just walking through all the cities because we went walking everywhere. We went to really good food. We had great - I'll tell you, the hamburger has been brought to a high art form in Australia, and I'm not being facetious. There's some really good food happening in all of the cities we went to.
 
 [00:28:22] Will:  
 Describe the hamburger, the best one.

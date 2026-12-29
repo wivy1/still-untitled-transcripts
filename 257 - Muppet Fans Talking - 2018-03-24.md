@@ -698,7 +698,7 @@ I have no idea.
 Yeah, but like it's very modest compared to what it became in the in you know seasons four five whatever the toward the end. I love the Muppets.
 
 [00:22:38] Adam:  
-It's super inspiring. Go to Muppet Guys Talking. It's great. It's a really wonderful film. And I actually brought out a fan-made puppet of me, and he talked to the camera, and I talked to the camera for a little bit. And Frank goes, " Yeah, we'll call you.
+It's super inspiring. Go to Muppet Guys Talking. It's great. It's a really wonderful film. And I actually brought out a fan-made puppet of me, and he talked to the camera, and I talked to the camera for a little bit. And Frank goes, " Yeah, we'll call you."
 
 [00:22:53] Will:  
 Have we? Have we ever? Have you ever set up like the camera rig? You have everything here you need to do it.

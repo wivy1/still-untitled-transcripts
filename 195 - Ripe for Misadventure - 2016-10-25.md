@@ -1211,7 +1211,7 @@ It encompasses multitudes.
 One would not be surprised.
 
 [00:30:50] Norm:  
-Yeah, I think when Will and I working together, we missed the opportunity for the Green Hornet. Cosplay.
+Yeah, I think when Will and I working together, we missed the opportunity for the Green Hornet cosplay.
 
 [00:30:55] Will:  
 We talked about it when that movie

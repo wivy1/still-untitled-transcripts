@@ -308,7 +308,7 @@ That was awesome. I could tell he was pleased that that bit came to fruition.
 Well, I mean, one of the things that's great about Jack is the people around him are all they're all just as geeky and just as deeply invested in the product and the making and the process as he is, and that's our connection as makers.
 
 [00:12:53] Norm:  
-He without going into specific what you guys are talking about his people definitely acknowledge that when you were talking, it brings out. His obsessions.
+He without going into specific what you guys are talking about his people definitely acknowledge that when you were talking, it brings out his obsessions.
 
 [00:13:03] Adam:  
 Oh, really?

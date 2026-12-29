@@ -302,7 +302,7 @@ Every monochrome of comfort, I will take.
 You mean your thongs?
 
 [00:06:49] Will:  
-Sorry. Yeah, look, we're in America, Adam. I'm a man.. None of that thong business.
+Sorry. Yeah, look, we're in America, Adam. I'm a man. None of that thong business.
 
 [00:06:55] Norm:  
 Unrelated, but in the same vein, not obscure. There is also another article written questioning why. Have you ever tried not taking the napkin, the paper napkin?

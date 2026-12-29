@@ -581,7 +581,7 @@ No, no, no. Let's give it a sec. Because here’s...
 Let's give it a sec.
 
 [00:16:58] Will:  
-The thing that I loved about the movie more than anything else. I saw it on Thursday night. Is that you know where John Wick two came through and explained all of the weird, interesting things that you were curious about, probably didn't actually want explained about the John Wickiverse. Yeah. Blade Runner expanded that universe without explaining things like the mysteries of the initial film.
+The thing that I loved about the movie more than anything else, I saw it on Thursday night, is that you know where John Wick two came through and explained all of the weird, interesting things that you were curious about, probably didn't actually want explained about the John Wickiverse. Yeah. Blade Runner expanded that universe without explaining things like the mysteries of the initial film.
 
 [00:17:18] Adam:  
 They deepened it.

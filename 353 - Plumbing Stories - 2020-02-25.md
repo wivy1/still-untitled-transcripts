@@ -218,7 +218,7 @@ It is warm and fuzzy. And we walk through, and there's all sorts of amazing thin
 I remember one time Norm and I went into a shop, and we just saw a line of heads in various states of exploding for a stop motion thing. Right, right. It's like the same head in frame one, frame two, frame three, frame four. It's like
 
 [00:05:06] Norm:  
-ah. More so than any shop I've been in, and maybe that's, it's not indicative of the shops in the past, because Weta is a very sprawling place.
+Ah. More so than any shop I've been in, and maybe that's, it's not indicative of the shops in the past, because Weta is a very sprawling place.
 
 [00:05:14] Adam:  
 Yeah, it's a rabbit warren.

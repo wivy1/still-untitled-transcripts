@@ -326,10 +326,7 @@ It's very good.
 It looks painful.
 
 [00:10:13] Adam:  
-It does.
-
-[00:10:13] Adam:  
-I want to do this show.
+It does. I want to do this show.
 
 [00:10:15] Norm:  
 Oh, I know, but I want you to say that because like you're campaigning. Clearly,

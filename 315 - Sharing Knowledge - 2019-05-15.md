@@ -281,10 +281,7 @@ Yeah, yeah. And they game them now by just updating that timestamp.
 Oh, do they?
 
 [00:10:11] Norm:  
-So sites.
-
-[00:10:11] Norm:  
-It looks like it was written this past year, but it was probably written five years ago.
+So sites. It looks like it was written this past year, but it was probably written five years ago.
 
 [00:10:16] Kevin:  
 [unclear: Underhanded / That’s underhanded]. [unclear: ∅ / Yeah].

@@ -680,7 +680,7 @@ It's on Criterion. It is like I tried. I did His Girl Friday first, and I wish I
 Oh my God, I'm so excited.
 
 [00:32:15] Norm:  
-I did watch Philadelphia Story first, but His Girl Friday, which is itself is a remake, and I don't want to go too far into it if we're gonna do a spoiler cast about it. But it is - it's perfect for right now.
+I did watch Philadelphia Story first, but His Girl Friday, which itself is a remake, and I don't want to go too far into it if we're gonna do a spoiler cast about it. But it is - it's perfect for right now.
 
 [00:32:25] Will:  
 Excellent. Have you on the weird Cary Grant made a boatload of movies, but one of my favorite obscure weird ones is called Walk, Don't Run, which is like a pure. It's a Kind of farcical comedy where he plays a speed walker who's in the I think 1960 Tokyo Olympics.

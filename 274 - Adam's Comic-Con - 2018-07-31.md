@@ -272,7 +272,7 @@ I will say this: in The Martian, he plays the most accurate depiction of a scien
 Specifically, a JPL guy.
 
 [00:08:22] Adam:  
-A JPL guy, like kind of bored yet willing to take it on. Yeah, it was such a. I felt so such familiarity with that character he portrayed.
+A JPL guy, like kind of bored yet willing to take it on. Yeah, it was such a... I felt so... such familiarity with that character he portrayed.
 
 [00:08:32] Will:  
 It's like Scotty without the ethnic stereotypes and the overexaggeration on timelines.
