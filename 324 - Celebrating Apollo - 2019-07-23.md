@@ -368,7 +368,7 @@ When last night I've been following this Apollo 50th account, which on Twitter, 
 Hasn't it?
 
 [00:13:46] Will:  
-Like they've - they so basically what they've been doing is is posting mostly just transcripts of the communication back and forth between Capcom and the command module and the LM, yeah, and and over the entire run of like in the weeks leading up, it was about training. Once the launch happened, it started being transcripts. And last night they they got to the point where they you know shot theLEM back into the moon,
+Like they've - they so basically what they've been doing is is posting mostly just transcripts of the communication back and forth between Capcom and the command module and the LM, yeah, and over the entire run of like in the weeks leading up, it was about training. Once the launch happened, it started being transcripts. And last night they got to the point where they you know shot theLEM back into the moon,
 
 [00:14:08] Adam:  
 Right.

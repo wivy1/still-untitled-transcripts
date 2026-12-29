@@ -857,7 +857,7 @@ Yeah. Yeah.
 Okay. They promise a composition. They say it’s gonna be this heavy? You, look at the size.
 
 [00:20:38] Adam:  
-There's a lot of people out there hunting meteorites. We we actually we wanted to do the episode where we went out and hunted for them in fields because there are people that have even gone so far as to make their own electromagnetic coils, drag behind trucks to, you know, go through larger to cover larger swaths of land. Unfortunately, it didn't work out that we had we didn't have the time to do that because the I really didn't realize how involved the forging process is. Well, in the episode.
+There's a lot of people out there hunting meteorites. We actually wanted to do the episode where we went out and hunted for them in fields because there are people that have even gone so far as to make their own electromagnetic coils, drag behind trucks to, you know, go through larger to cover larger swaths of land. Unfortunately, it didn't work out that we had we didn't have the time to do that because the I really didn't realize how involved the forging process is. Well, in the episode.
 
 [00:21:07] Will:  
 It's
@@ -1154,7 +1154,7 @@ the Hobby Company on 16th and Geary, is closing after 44 years. I was there yest
 Yeah,
 
 [00:31:37] Adam:  
-but this is literally the last hobby store in the county of San Francisco. We we're pretty sure
+but this is literally the last hobby store in the county of San Francisco. We're pretty sure
 
 [00:31:45] Norm:  
 in traditional sense,

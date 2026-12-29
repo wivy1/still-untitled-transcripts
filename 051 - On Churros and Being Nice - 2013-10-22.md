@@ -752,7 +752,7 @@ Yeah.
 And there are also some really balanced and super intelligent people, and I really absolutely place those at either end of a spectrum. And that's what I mean by diverse. I don't think that it's necessarily racially diverse or age diverse. I don't know what those figures are.
 
 [00:19:39] Will:  
-I just I think one of the things that Reddit has done really well is given. People, the people who are willing to invest the time to make a community good,
+I just I think one of the things that Reddit has done really well is given people, the people who are willing to invest the time to make a community good,
 
 [00:19:47] Adam:  
 Right?

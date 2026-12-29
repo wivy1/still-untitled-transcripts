@@ -164,7 +164,7 @@ Oh, you enjoyed it?
 I also. I too enjoyed the experience. The filmmaking experience.
 
 [00:03:40] Adam:  
-I. I did too. I thought filmmaking wise, it was absolutely gorgeous. Plot wise, I. I. It was a. It felt like a total hot mess. I think that's a perfect descriptor.
+I did too. I thought filmmaking wise, it was absolutely gorgeous. Plot wise, it felt like a total hot mess. I think that's a perfect descriptor.
 
 [00:03:49] Will:  
 It's. It's a Matrix do-over.
@@ -587,7 +587,7 @@ Oh, I would think left. Is it left turns? Probably changing lanes on the interst
 One-way streets and - Yeah.
 
 [00:13:50] Adam:  
-Here's the thing that I found that I really like about it that's different than five years ago. And five years ago, I don't know. I basically what I've been falling back in love with is how analog it is to drive this car. I love my Fiat. And it's a standard too, but modern cars - they're super quiet, they're super comfy. I've got seat heaters; everything's great. My stereo's lovely. I drive to work, but the car is insulating you from the experience of the fact that you're hurtling around the world at 70 miles an hour. This car does not. This car takes all your attention to drive. It is.
+Here's the thing that I found that I really like about it that's different than five years ago. And five years ago, I don't know. I basically what I've been falling back in love with is how analog it is to drive this car. I love my Fiat. And it's a standard too, but modern cars - they're super quiet. They're super comfy. I've got seat heaters; everything's great. My stereo's lovely. I drive to work, but the car is insulating you from the experience of the fact that you're hurtling around the world at 70 miles an hour. This car does not. This car takes all your attention to drive. It is.
 
 [00:14:27] Will:  
 Is it? I assume that the wheels steering's nice and loose, and you're kind of bouncing all over.

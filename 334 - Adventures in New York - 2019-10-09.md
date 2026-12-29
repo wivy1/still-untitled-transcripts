@@ -1250,7 +1250,7 @@ Wow.
 Yeah. Again, whenever you are covering these cosplayers, you are not. Yeah, everybody's finding their own way to these solutions, and then they're sharing them.
 
 [00:34:01] Will:  
-That's the thing that always struck me when we first started talking to cosplay. When we talked to Harrison, even like Harrison Krix of Volpin at the time was doing, I think, the best work out there, and frankly, probably still is on the kind of stuff that he was focusing on. And he was just like, " Yeah, here are the plans for the. It took me 300 hours to put together these Daft Punk helmets, but here is the wiring diagrams, and here is all the stuff, and you can just You know, if you want to make your own, go for it.
+That's the thing that always struck me when we first started talking to cosplay. When we talked to Harrison, even like Harrison Krix of Volpin at the time was doing, I think, the best work out there, and frankly, probably still is on the kind of stuff that he was focusing on. And he was just like, "Yeah, here are the plans for the. It took me 300 hours to put together these Daft Punk helmets, but here is the wiring diagrams, and here is all the stuff, and you can just You know, if you want to make your own, go for it."
 
 [00:34:25] Adam:  
 And when I so I did get to I buried the lead because I got to go to the Saturday Night Live after party Saturday night.

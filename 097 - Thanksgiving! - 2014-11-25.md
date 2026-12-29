@@ -47,7 +47,7 @@ I could be peeling some green beans.
 But you're in the city. You're just at home.
 
 [00:01:46] Will:  
-I'm in. I'm in. I'm in my house.
+I'm in my house.
 
 [00:01:48] Unknown speaker:  
 Okay.

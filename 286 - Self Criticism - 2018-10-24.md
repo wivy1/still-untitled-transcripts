@@ -965,7 +965,7 @@ Yeah.
 You're going to be Ralph
 
 [00:36:05] Will:  
-Kid. Well, I'm I'm trying to get it together. I don't know if I can get big enough. I'm working on bulking up.
+Kid. Well, I'm trying to get it together. I don't know if I can get big enough. I'm working on bulking up.
 
 [00:36:10] Adam:  
 You want to borrow one of my muscle suits?
@@ -1052,7 +1052,7 @@ Yeah, we have a video out this week featuring our friend Darrell Maloney. He wil
 Ah.
 
 [00:37:10] Norm:  
-He's going to walk through the modeling process of a helmet, which is super cool. It's it's not a how to, but it's a like if you want to see the intricacies of 3D modeling for 3D printing purposes, it's worth watching. And the new parts of our arcade cabinet build that Jeremy and Sean did are rolling out every Monday. So the first two episodes are out. Totally worth watching, and you have a couple interviews, final interviews that you did at New York Comic Con are also rolling out.
+He's going to walk through the modeling process of a helmet, which is super cool. It's not a how to, but it's a like if you want to see the intricacies of 3D modeling for 3D printing purposes, it's worth watching. And the new parts of our arcade cabinet build that Jeremy and Sean did are rolling out every Monday. So the first two episodes are out. Totally worth watching, and you have a couple interviews, final interviews that you did at New York Comic Con are also rolling out.
 
 [00:37:35] Adam:  
 Excellent.

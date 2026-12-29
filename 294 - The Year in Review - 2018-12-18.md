@@ -452,7 +452,7 @@ I go to L. A. every year for about a week before Christmas because I used to liv
 Oh,
 
 [00:22:43] Kayte:  
-So I I try to separate birthday and Christmas. So I go.
+So I try to separate birthday and Christmas. So I go.
 
 [00:22:47] Adam:  
 You've suffered your whole life on that one.

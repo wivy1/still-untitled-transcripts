@@ -374,7 +374,7 @@ understandably, that is one of the great benefits of doing this. Now, you asked 
 That sounds so fun.
 
 [00:14:47] Sam Farrell:  
-Used to be we'd we'd say here's our CAD of how you do it in a convention center, and the convention center has to have relatively column free space. That's got to be you know 80 by 200 or something like that.
+Used to be we'd say here's our CAD of how you do it in a convention center, and the convention center has to have relatively column free space. That's got to be you know 80 by 200 or something like that.
 
 [00:14:50] Unknown speaker (Norm or Will):  
 Right.

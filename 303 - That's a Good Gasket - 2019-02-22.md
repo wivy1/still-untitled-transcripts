@@ -986,7 +986,7 @@ And Elizabeth Holmes was the world's youngest self-made. Billionaire, female bil
 Renowned blood expert Henry Kissinger.
 
 [00:31:43] Adam:  
-And yeah, I know. And it it turned out to be and all an absolute a Ponzi scheme, a complete fraud. They never had the technology working. They were using outside machines to do all their testing, even when they were in Walgreens all over California. And the podcast is riveting because they have recordings of actual depositions from lawsuits. They're interviewing lots of the folks that were the whistleblowers and stuff, and it's it's super intense to realize this company went on for like 11 years.
+And yeah, I know. And it turned out to be and all an absolute a Ponzi scheme, a complete fraud. They never had the technology working. They were using outside machines to do all their testing, even when they were in Walgreens all over California. And the podcast is riveting because they have recordings of actual depositions from lawsuits. They're interviewing lots of the folks that were the whistleblowers and stuff, and it's super intense to realize this company went on for like 11 years.
 
 [00:32:13] Will:  
 Wow. Really?

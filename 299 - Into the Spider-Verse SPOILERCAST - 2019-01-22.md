@@ -1184,7 +1184,7 @@ You sent me into a three. Oh, I'm sorry. We should have started with where I saw
 Okay.
 
 [00:26:57] Ben:  
-And so coming out of it, this guy was like, "You sent me into a 3D picture without the glasses." And and the ticket taker was just like, "Yeah, okay."
+And so coming out of it, this guy was like, "You sent me into a 3D picture without the glasses." And the ticket taker was just like, "Yeah, okay."
 
 [00:27:07] Norm:  
 Imagine that though.
@@ -1232,7 +1232,7 @@ Oh wow! That final fight sequence seemed like it was made specifically to make 3
 Which is right. Which is the right thing to do. Good job, you guys.
 
 [00:27:44] Norm:  
-I mean, animated films like like that where they're talking about. In the discrete layers and not necessarily like cinematic effects, like depth of field, can work better in 3D because you don't have to you you don't have convergence problems.
+I mean, animated films like like that where they're talking about. In the discrete layers and not necessarily like cinematic effects, like depth of field, can work better in 3D because you don't have to you don't have convergence problems.
 
 [00:27:57] Will:  
 Yeah, you avoid all the problems of taking two cameras and putting them side by side. Yeah.

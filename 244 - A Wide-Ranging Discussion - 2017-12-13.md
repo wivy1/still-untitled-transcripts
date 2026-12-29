@@ -113,7 +113,7 @@ East Coast Midwest.
 Yeah. So the last two shows were in Charlotte and North Charleston.
 
 [00:02:59] Will:  
-Did you see some of that deep South snow that they never get? But they got a bunch of last week.
+Did you see some of that deep South snow that they never get but they got a bunch of last week?
 
 [00:03:02] Adam:  
 Just a tiny bit. Yeah.

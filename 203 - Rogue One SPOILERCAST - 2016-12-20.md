@@ -32,7 +32,7 @@ This is actually it may be our final new episode of this year.
 Of this year, yes. Well.
 
 [00:01:03] Will:  
-You guys aren't going to come out on Boxing Day and bang one out next week.
+You guys aren't going to come out on Boxing Day and bang one out next week?
 
 [00:01:05] Adam:  
 I'll be in Portland.

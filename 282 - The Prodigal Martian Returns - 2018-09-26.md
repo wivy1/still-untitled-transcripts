@@ -455,7 +455,7 @@ Like super elaborate with like lots of open open forms that look very organic. I
 What does a Queens shop, like a working shop, look like in Queens?
 
 [00:10:42] Adam:  
-Well, so that's actually something that I I don't want to talk about because I think that if we end up covering,
+Well, so that's actually something that I don't want to talk about because I think that if we end up covering,
 
 [00:10:48] Will:  
 You should take cameras there.
@@ -467,7 +467,7 @@ Yeah, it's actually pretty cool and pretty amazing, the setup that that she has,
 We'll have a chance to go back to New York to check it out maybe in like a week and a half.
 
 [00:10:57] Will:  
-I was going to say one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and and you know we
+I was going to say one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and you know we
 
 [00:11:15] Adam:  
 Yeah
@@ -680,7 +680,7 @@ Well, I mean, it's one of those things that I mean, we should have been thinking
 Exactly, exactly.
 
 [00:18:36] Will:  
-And and it's becoming apparent that the cost is is coming to bear on some of those choices that our forebears have made.
+And it's becoming apparent that the cost is is coming to bear on some of those choices that our forebears have made.
 
 [00:18:42] Adam:  
 Yeah.
@@ -1127,7 +1127,7 @@ Do you know how they did that invisibility effect?
 You told me the other day, and I was blown away.
 
 [00:29:09] Adam:  
-It was that that those effects, the invisibility effect specifically, were done by a company called R. Greenberg Associates out of New York, a really high end special effects shop in the '80s. You can read all about them in all sorts of different issues of Cinefex. So if you remember, the effect had this kind of lensing from the outer steps, and and the so they had the actor wear a red predator suit for high contrast to the green forest behind him, and then they optically printed each layer and rotoscoped in each of those layers by hand. It was so painstakingly meticulous. This is the kind of thing you could build a filter for now and just do.
+It was that that those effects, the invisibility effect specifically, were done by a company called R. Greenberg Associates out of New York, a really high end special effects shop in the '80s. You can read all about them in all sorts of different issues of Cinefex. So if you remember, the effect had this kind of lensing from the outer steps, and the so they had the actor wear a red predator suit for high contrast to the green forest behind him, and then they optically printed each layer and rotoscoped in each of those layers by hand. It was so painstakingly meticulous. This is the kind of thing you could build a filter for now and just do.
 
 [00:29:48] Will:  
 Yeah, It takes like 10 seconds.

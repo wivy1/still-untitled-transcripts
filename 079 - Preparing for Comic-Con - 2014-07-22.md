@@ -1106,7 +1106,7 @@ It's all pixelated out right now, but you can see it next Friday.
 It's the first type of thing you've done, and
 
 [00:27:26] Adam:  
-Yeah. So what you should know is that whenever I build something obsessively, which I guess is redundancy, I not only build it, but I have to end up generating all sorts of other material about it to satisfy my obsession. So I'll write about it. I'll open up Evernote and keep notes on my phone and my iPad and my computer, but then I'll also do ancillary materials, like I'll do. Posters that guide you to every part. I'll do informational posters. I'll do drawings just to get it out of my head and onto paper. I've got sketchbooks full of post-build drawings of stuff that I built because I need to keep on sort of.
+Yeah. So what you should know is that whenever I build something obsessively, which I guess is redundancy, I not only build it, but I have to end up generating all sorts of other material about it to satisfy my obsession. So I'll write about it. I'll open up Evernote and keep notes on my phone and my iPad and my computer, but then I'll also do ancillary materials, like I'll do posters that guide you to every part. I'll do informational posters. I'll do drawings just to get it out of my head and onto paper. I've got sketchbooks full of post-build drawings of stuff that I built because I need to keep on sort of.
 
 [00:28:06] Will:  
 It’s emptying the memory palace.

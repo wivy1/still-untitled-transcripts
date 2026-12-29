@@ -422,7 +422,7 @@ Can you go get that cert and start reapplying.
 And divers are on the other side, like there.
 
 [00:31:49] Ariel:  
-Yeah, so so yeah, you so if you go at the same time as divers are going down, and and I did one time, like they'll take a selfie with you and they're underwater and they're just swimming up to you. And what's also really cool about is not only so you get to see the underside of all the sea ice, you get to see all the fish swimming around, you get to see the sea floor, but also there's seals. There's Weddell seals, and they make sounds that sound like Doctor Who sound effects. I kid you not, and you get to hear them with such clarity in that little ob tube. It You're just it's really magical.
+Yeah, so so yeah, you so if you go at the same time as divers are going down, and I did one time, like they'll take a selfie with you and they're underwater and they're just swimming up to you. And what's also really cool about is not only so you get to see the underside of all the sea ice, you get to see all the fish swimming around, you get to see the sea floor, but also there's seals. There's Weddell seals, and they make sounds that sound like Doctor Who sound effects. I kid you not, and you get to hear them with such clarity in that little ob tube. It You're just it's really magical.
 
 [00:32:24] Will:  
 How far? Wait, questions. How thick is the ice at McMurdo?

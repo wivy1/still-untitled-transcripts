@@ -365,7 +365,7 @@ That's terrible.
 It gets better. So, a friend I used to work with, his name is Cundo Rabaudi, and I'm not sure where Cundo's working right now, but Cundo and I were talking about this one day, and he said, "No, I've got it. I figured out the worst possible thing you could do that would cause the most amount of damage and wreck the most amount of dollars of man hours built." And it was when he was working on The Nightmare Before Christmas, and everyone in San Francisco worked on that film. So there's hundreds of model makers working, and people might not realize that it's not stop motion - well, it is stop motion animated, but it's not claymation. Those faces of Jack Skellington, every single one, is a separate sculpt. So every - where he moves his face is a separately sculpted Jack Skellington head that's been sculpted and painted.
 
 [00:26:01] Will:  
-So somewhere there's a room with like thousands and thousands of heads.
+So somewhere there's a room with like thousands and thousands of heads?
 
 [00:26:04] Adam:  
 Precisely, there was a room with thousands of - I don't even remember how many thousands of Jack, but there was Jack and Sally and every other character in this locked room at Skellington Productions, because they were the most important assets. People had spent years making these, and Cundo's idea was, "What if you went into that room with a handful of glitter?"

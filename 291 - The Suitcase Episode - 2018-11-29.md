@@ -56,7 +56,7 @@ Well, so yeah, I had a really good interaction with one of the people who's work
 Yeah, you always need something.
 
 [00:01:52] Will:  
-Having the grocery store open on Safeway on Thanksgiving saved Thanksgiving multiple times for us. And I was like, "Hey, I'm I'm sorry you have to work here today, but thank you so much for being here." I was like, "Hey, man, don't." Don't you don't have to apologize to me because I am getting paid for like three days' worth of work for being here.
+Having the grocery store open on Safeway on Thanksgiving saved Thanksgiving multiple times for us. And I was like, "Hey, I'm sorry you have to work here today, but thank you so much for being here." I was like, "Hey, man, don't." Don't you don't have to apologize to me because I am getting paid for like three days' worth of work for being here.
 
 [00:02:08] Adam:  
 That's great.

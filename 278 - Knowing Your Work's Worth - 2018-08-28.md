@@ -776,7 +776,7 @@ Figuring out what your day rate should be - that was something it took me foreve
 Yeah.
 
 [00:24:41] Bill:  
-Which means some projects are off the board. I just can't say yes to them because there's no way I'm I'm going into the red.
+Which means some projects are off the board. I just can't say yes to them because there's no way I'm going into the red.
 
 [00:24:51] Adam:  
 Yeah.

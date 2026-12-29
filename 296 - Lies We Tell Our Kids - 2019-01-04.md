@@ -92,7 +92,7 @@ Not really.
 No, no.
 
 [00:02:57] Will:  
-Yeah, no. That's the funny thing. Like I, I remember, like I sent my mom a note the morning after Christmas, and I was like, " Mom, I, you know, I just, I never really appreciated how hard you and Dad worked to make like Christmas a thing, because like Gina and I looked up at the end of the night on the 25th, and we're just like, man, I am, I feel like I've been kicked in the head like four or five times today, because you know we were up all night that night before putting stuff together, and and yeah, like like and then making food and having people over and the whole it was it's a lot,
+Yeah, no. That's the funny thing. Like I, I remember, like I sent my mom a note the morning after Christmas, and I was like, " Mom, I, you know, I just, I never really appreciated how hard you and Dad worked to make like Christmas a thing, because like Gina and I looked up at the end of the night on the 25th, and we're just like, man, I am, I feel like I've been kicked in the head like four or five times today, because you know we were up all night that night before putting stuff together, and yeah, like like and then making food and having people over and the whole it was it's a lot,
 
 [00:03:24] Adam:  
 Yeah,
@@ -605,7 +605,7 @@ Is he afraid of death?
 I'm not sure that's an accurate boiling down. I think it's more that he wants to be concerned only with the climb, and on a difficult spot where he starts to realize my friends might watch me die, his mind is not on the climb. So it's not that one is more valuable to him than the other. It's about maintaining a perfect concentration. I think. I think I haven't done. I haven't free soloed El Cap.
 
 [00:16:26] Will:  
-Thinking about the kind of focus and concentration and intensity you would have to do something like this. I mean, I I'm sure I'm not a good climber, but I'm sure that if you spend 10,000 hours climbing, then you get to the point that climbing up the side of a normal mountain is is like walking down the street for one of us, right? Yeah, you just do it, and then you like you said, Norm, you know when you get to the hard part, and you know you need to focus. But I think that there's a level of complexity to this that that that doesn't account for in that you know most of what we do is you know semi evolved primates doesn't involve putting your finger in the wrong place and then dying because of that,
+Thinking about the kind of focus and concentration and intensity you would have to do something like this. I mean, I'm sure I'm not a good climber, but I'm sure that if you spend 10,000 hours climbing, then you get to the point that climbing up the side of a normal mountain is is like walking down the street for one of us, right? Yeah, you just do it, and then you like you said, Norm, you know when you get to the hard part, and you know you need to focus. But I think that there's a level of complexity to this that that that doesn't account for in that you know most of what we do is you know semi evolved primates doesn't involve putting your finger in the wrong place and then dying because of that,
 
 [00:17:07] Adam:  
 right? Yes, it's true. The stakes are not 100%

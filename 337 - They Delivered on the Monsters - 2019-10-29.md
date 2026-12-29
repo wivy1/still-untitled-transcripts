@@ -173,7 +173,7 @@ But you didn't leave feeling with travel FOMO, right?
 Not at all.
 
 [00:06:50] Adam:  
-And in fact, in Rome, we stayed at this wonderful degli Artisti hotel in the sort of northern Rome, just at just like right at the Spanish Steps. We actually so the best thing that we paid for, and it wasn't. Cheap, but it was really significant. Was early access to the Sistine Chapel.
+And in fact, in Rome, we stayed at this wonderful degli Artisti hotel in the sort of northern Rome, just at just like right at the Spanish Steps. We actually so the best thing that we paid for, and it wasn't cheap, but it was really significant, was early access to the Sistine Chapel.
 
 [00:07:14] Will:  
 So you didn't have to camp out overnight?

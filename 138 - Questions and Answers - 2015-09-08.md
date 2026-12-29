@@ -575,7 +575,7 @@ Well, watchmakers do the same thing. So if they lose a tiny little sprocket, the
 So I have usually when I was working in an apartment, I had a towel dedicated to the sanding, and it was great. So I'd sand into the towel, and because it was terry cloth, it held the dust nicely until I took it outside and boom, boom, shook it out. I had a problem with the free floating dust, which meant that I would occasionally wipe down all the surfaces in my office to kind of keep them clean. But Micro-Mark sells this lovely little spray hood, which would be ideal for capturing that free floating dust.
 
 [00:19:50] Will:  
-And do you hook it up to like a shop vac or something like that.
+And do you hook it up to like a shop vac or something like that?
 
 [00:19:52] Adam:  
 I think it's got a little squirrel fan in it, or some kind of computer fan and a filter.

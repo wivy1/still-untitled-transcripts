@@ -80,7 +80,7 @@ Jesus Christ, Will.
 I forgot the one. Forgot to carry.
 
 [00:00:50] Adam:  
-So yeah, I never thought about. I never thought as far as 2018. if you'd asked me in the mid '90s, I would have thought that 2018 might feel a little closer to Blade Runner than it currently does.
+So yeah, I never thought about, I never thought as far as 2018. If you'd asked me in the mid '90s, I would have thought that 2018 might feel a little closer to Blade Runner than it currently does.
 
 [00:01:06] Will:  
 That’s grim, but okay.
@@ -326,7 +326,7 @@ The fastest way is 101, and we were like, " Wow, I guess we got seven and a half
 Yeah,
 
 [00:08:09] Adam:  
-And so we got up really early. I think at like 6:30 in the morning, and yeah, we were home by four. It was great.
+And so we got up really early, I think at like 6:30 in the morning, and yeah, we were home by four. It was great.
 
 [00:08:15] Will:  
 I wish I'd known you were going there. I would have told you. The Tillamook factory is there.

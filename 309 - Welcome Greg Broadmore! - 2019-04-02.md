@@ -719,7 +719,7 @@ And from like three to four p.m., I took this nap, and I could hear. I could hea
 Yeah, that's really nice.
 
 [00:33:12] Adam:  
-And I'm I'm continually I'm coming down there in a couple of weeks, and I'm able to get out a couple times a year, and it always just more and more because like I have family down there.
+And I'm continually I'm coming down there in a couple of weeks, and I'm able to get out a couple times a year, and it always just more and more because like I have family down there.
 
 [00:33:23] Greg:  
 Yeah, that's so cool to hear. Thank you. But that's genuine too, like Richard. That's why Richard is.

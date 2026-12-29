@@ -422,7 +422,7 @@ And there's no traffic.
 I have. I'm shaking my head.
 
 [00:11:53] Adam:  
-I was just. I was so. I don't look. You know. I'm. I'm. You know. I wasn't going to yell at him, and he was doing his job. People have a comfort zone that they're driving in. That was fine, and in the end. I made the flight,
+I was just. I was so. I don't look. You know. I'm. I'm. You know. I wasn't going to yell at him, and he was doing his job. People have a comfort zone that they're driving in. That was fine, and in the end, I made the flight,
 
 [00:12:05] Will:  
 Unbelievable.

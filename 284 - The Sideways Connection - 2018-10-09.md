@@ -479,7 +479,7 @@ So one of the questions we had in the Great Debate is what is the worst sequel? 
 In the superhero realm.
 
 [00:27:23] Adam:  
-In the superhero realm, and somebody said it's it's Spider Man Three because Spider Man Three was so bad they scrapped the series and started renumbering them. I was like, that's that's actually kind of hard to argue with.
+In the superhero realm, and somebody said it's Spider Man Three because Spider Man Three was so bad they scrapped the series and started renumbering them. I was like, that's actually kind of hard to argue with.
 
 [00:27:40] Kishore:  
 That Tango scene, I think about. I think does it in.

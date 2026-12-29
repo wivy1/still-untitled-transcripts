@@ -1184,7 +1184,7 @@ Whoopi Goldberg. But Neil has hosted the Tonys, hosted the Emmys, hosted the Osc
 They can get. They know how to reach him.
 
 [00:27:19] Adam:  
-They got it. I think. I think they should call him. I personally, I'd be happy if Neil hosted everything ever. I want him to come host MythBusters.
+They got it. I think they should call him. I personally, I'd be happy if Neil hosted everything ever. I want him to come host MythBusters.
 
 [00:27:26] Will:  
 There you go.

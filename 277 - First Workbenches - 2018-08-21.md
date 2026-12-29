@@ -437,7 +437,7 @@ Okay.
 What was your first shop? What was your first shop like?
 
 [00:19:21] Kayte Sabicer:  
-My first shop. I mean, my like professionally, because I I grew up with both of my grand my grandfathers were carpenters.
+My first shop. I mean, my like professionally, because I grew up with both of my grand my grandfathers were carpenters.
 
 [00:19:29] Adam:  
 Oh.

@@ -755,7 +755,7 @@ Yeah.
 Wow. Okay.
 
 [00:27:11] Adam:  
-We showed her Thanksgiving. Which is maybe one of the greatest episodes of television I've ever seen. It's like the third time I've seen it.
+We showed her Thanksgiving, which is maybe one of the greatest episodes of television I've ever seen. It's like the third time I've seen it.
 
 [00:27:18] Kishore:  
 That won that actress, the Emmy. I feel like that. That episode, that without a doubt,

@@ -776,7 +776,7 @@ So yeah, that was my weekend. We got back yesterday at about 10 a.m. I slept for
 Yeah, the combat nap's not a bad idea. Yeah, it seems like in this situation,
 
 [00:22:42] Adam:  
-I'm going to have to spend a good portion of this week earning my earning my rest back. Oh, yeah, I'm feeling it too. I'm I'm feeling it. I'm feeling it.
+I'm going to have to spend a good portion of this week earning my earning my rest back. Oh, yeah, I'm feeling it too. I'm feeling it. I'm feeling it.
 
 [00:22:50] Will:  
 High points for Austin meals, because it is like we had some of the best barbecue. We had fancy barbecue one night that was among the nicest. I can't remember the name of the place now.

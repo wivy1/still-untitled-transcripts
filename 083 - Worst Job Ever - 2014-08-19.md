@@ -755,7 +755,7 @@ Frankly. And if I knew more about what I wanted to do, I might have stuck it out
 The attitude the
 
 [00:18:59] Adam:  
-The attitude of like we get whatever we want out of you for this $50, which again, granted, like five years later, when I was much more of a builder and a maker, and knew kind of what I wanted to be interested in instead of just being mystified by everything, I might have stuck it out because I might have had some ambition about the job. But in this case, it was just like a terrible salary for. Ridiculous hours, and it was like half the people were having a good time; the other half weren't.
+The attitude of like we get whatever we want out of you for this $50, which again, granted, like five years later, when I was much more of a builder and a maker, and knew kind of what I wanted to be interested in instead of just being mystified by everything, I might have stuck it out because I might have had some ambition about the job. But in this case, it was just like a terrible salary for ridiculous hours, and it was like half the people were having a good time; the other half weren't.
 
 [00:19:24] Will:  
 What was the best bad job you ever had?

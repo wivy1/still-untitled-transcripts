@@ -311,7 +311,7 @@ That's a really specific and yet diverse selection of options. I don't know if m
 I had one waxed cotton one for years that had a zip out liner that was perfect.
 
 [00:12:21] Adam:  
-Yeah. I don't find. Let's see. I mean, I do drag out different jackets for different things. I've got a light raincoat for most days in San Francisco. It's not really a rain raincoat, but it's like three quarter length and it's nice and light and it's black and I really like the hang of it. I've got some heavier coats for when it gets cold, which is really pretty rare. I got a go to suede that I really like that I bought in Vegas. A couple of years ago maybe Will, what you should do is you should come over, and I'll pull out my jackets.
+Yeah. I don't find. Let's see. I mean, I do drag out different jackets for different things. I've got a light raincoat for most days in San Francisco. It's not really a rain raincoat, but it's like three quarter length and it's nice and light and it's black and I really like the hang of it. I've got some heavier coats for when it gets cold, which is really pretty rare. I got a go to suede that I really like that I bought in Vegas a couple of years ago maybe. Will, what you should do is you should come over, and I'll pull out my jackets.
 
 [00:12:58] Norm:  
 Adam, have you seen that?

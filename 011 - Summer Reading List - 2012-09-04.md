@@ -155,7 +155,7 @@ All because of Raymond Chandler.
 Well, that's where it started for me. That's the seed.
 
 [00:07:18] Norm:  
-So you mentioned Chabon and other writers. You said are influenced by Chandler and even directors. What are good examples of that?
+So you mentioned Chabon and other writers you said are influenced by Chandler and even directors. What are good examples of that?
 
 [00:07:24] Adam:  
 Well, I feel like when I watch any Tarantino film, that he's a big admirer of Chandler. I know that one of my all time favorite writers, Haruki Murakami, is a big Chandler fan. I think the great Sheep Chase is an homage in its entirety to Chandler. And I like I did a talk a few years ago at DragonCon called "One Hundred Wishes," and one of them was I would love someday to sit down over some drinks and talk to Murakami about Chandler. In fact, if I could, I'd go in a time machine and drive through 1950s Los Angeles with him,

@@ -815,7 +815,7 @@ That’s a, that’s exactly, yeah
 Like 13 year old me is like, you got to do what?
 
 [00:33:43] Adam:  
-Yeah, I I engage in that calling across the void between 10 year old, 12 year old me and now all the time.
+Yeah, I engage in that calling across the void between 10 year old, 12 year old me and now all the time.
 
 [00:33:50] Michael Green:  
 Come on.

@@ -782,7 +782,7 @@ The you sculpting equivalent of writing 1,000 words a day or whatever.
 I'm trying. I'm trying, Ringo.
 
 [00:21:33] Norm:  
-It's so funny because when you say, " Oh, you you missed it by 10% too short or something," anyone working digital sculpting today would think that's no problem. That's press a prompt and type a number, and the problem is solved. But when I look over the shelf behind us of the iterations of you have and the other Maltese Falcons that you've seen and collected, like these are all physically sculpted.
+It's so funny because when you say, " Oh, you missed it by 10% too short or something," anyone working digital sculpting today would think that's no problem. That's press a prompt and type a number, and the problem is solved. But when I look over the shelf behind us of the iterations of you have and the other Maltese Falcons that you've seen and collected, like these are all physically sculpted.
 
 [00:21:33] Adam:  
 Yeah,
@@ -869,7 +869,7 @@ Cool.
 I'm so excited.
 
 [00:24:36] Adam:  
-No, me too. Me too. I cannot wait to hold. So we're gonna do we're gonna do a bronze one. That's that's what we're using their foundry at Anderson.
+No, me too. Me too. I cannot wait to hold. So we're gonna do we're gonna do a bronze one. That's what we're using their foundry at Anderson.
 
 [00:24:43] Will:  
 I was just saying one of the things we never did was do the like the lineup and you tell the story this slow way of the Falcons, and it would be a that would be a lovely. We talked about a bunch.
@@ -1742,7 +1742,7 @@ I will tell you that I have not yet found its limit in San Francisco. The first 
 I was going to say, like riding a skateboard across San Francisco, like that would be exhausting.
 
 [00:42:38] Adam:  
-It is. My legs are exhausted. My like ankles fall asleep. I have to take breaks. I mean, it's it's an incredible, it's a game-changing improvement, and it is now a genuine like vehicle of transport.
+It is. My legs are exhausted. My like ankles fall asleep. I have to take breaks. I mean, it's an incredible, it's a game-changing improvement, and it is now a genuine like vehicle of transport.
 
 [00:42:50] Norm:  
 Well, that's why I think you love it so much is because while it's electric powered and it gets you that last mile much more efficiently than if you were walking or running

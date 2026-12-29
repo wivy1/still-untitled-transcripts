@@ -752,7 +752,7 @@ And also yes, and also a lot of the early Robot Wars incredible robots of differ
 If you've seen that Seven Up commercial with the musician Drake and his his whole face explodes like a robot. That is a real animatronic made by
 
 [00:18:09] Adam:  
-Mark Setrakian. Wow, and he's an old friend of mine. I've known him for over 20 years. And last year was it? When did I? When did I do Kylo Ren? Last year.
+Mark Setrakian. Wow, and he's an old friend of mine. I've known him for over 20 years. And last year was it? When did I? When did I do Kylo Ren? Last year?
 
 [00:18:18] Will:  
 It must have been last year.

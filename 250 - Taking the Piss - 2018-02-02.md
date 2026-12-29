@@ -41,7 +41,7 @@ Welcome back.
 Hey guys, uninterrupted podcast flow.
 
 [00:00:19] Adam:  
-Uninterrupted podcast flow. Although time shifted.
+Uninterrupted podcast flow, although time shifted.
 
 [00:00:23] Norm:  
 Yes, a little bit time shifted. We're

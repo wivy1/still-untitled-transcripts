@@ -230,7 +230,7 @@ I didn't ask her, but I think it'll be okay. So your vestibular system, your inn
 right?
 
 [00:06:46] Will:  
-And liquid sloshes around; it hits the hairs inside your ear, and that's that's what determines what how we feel where we feel like the center of the earth is, the point of gravity pulling us down. And if you spin, then what happens? And stop suddenly, then the spinning, the liquid sloshes up when the centripetal force pushes it to the edge of those canals. And then when you stop suddenly, it sloshes. So you know we've all sat in an office chair and spun, right? And then stopped, and you're like, " Oh, I'm dizzy." If you tilt your head down, so that I mean, if you're listening to the audio, if you make your the front of your face parallel with the floor, 
+And liquid sloshes around; it hits the hairs inside your ear, and that's what determines what how we feel where we feel like the center of the earth is, the point of gravity pulling us down. And if you spin, then what happens? And stop suddenly, then the spinning, the liquid sloshes up when the centripetal force pushes it to the edge of those canals. And then when you stop suddenly, it sloshes. So you know we've all sat in an office chair and spun, right? And then stopped, and you're like, " Oh, I'm dizzy." If you tilt your head down, so that I mean, if you're listening to the audio, if you make your the front of your face parallel with the floor, 
 
 [00:06:46] Norm:  
 right?
@@ -461,7 +461,7 @@ I don’t expect you to. He meets a lot of people. John does,
 Yeah, yes, he's a busy man. So what do you guys do while I was freezing my ass off in Chicago?
 
 [00:15:35] Adam:  
-I'm and I'm I'm as I will be for the next several for the next dozen weeks or so. I am I'm still in production on this new project. We are this is airing next week.
+I'm and I'm as I will be for the next several for the next dozen weeks or so. I am I'm still in production on this new project. We are this is airing next week.
 
 [00:15:48] Unknown speaker:  
 Yes,

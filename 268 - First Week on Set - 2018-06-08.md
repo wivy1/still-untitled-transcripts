@@ -335,7 +335,7 @@ I bumped into someone walking around Maker Faire and I was like oh hey I wonder 
 So it feels like you're just slipping right back into your old routine
 
 [00:09:07] Adam:  
-No, not the old routine. There's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, "That worked. That one, we we need to figure out better ways to think about that one." And you know,
+No, not the old routine. There's a lot about that that's familiar but it's a totally different show so we're trying to find out to let this show reveal itself to us. You look at it on the granular level of each build of each piece to camera of each story beat of the desires of each kid of what they're interested in of each of the new MythBusters. It's this whole alchemy, and we're all sort of on the same page and the production team about like getting together at the end of each day and being like, "That worked. That one, we need to figure out better ways to think about that one." And you know,
 
 [00:09:46] Will:  
 Do you sit down with the kids for that stuff too?
@@ -632,7 +632,7 @@ Why are you here? I don't know why everyone's responding so poorly.
 I'm Adam Savage. Who the hell are you?
 
 [00:18:33] Adam:  
-I'm I'm only ever going to say that in a stress dream, where where I feel awful as it's coming out of my mouth.
+I'm only ever going to say that in a stress dream, where where I feel awful as it's coming out of my mouth.
 
 [00:18:40] Will:  
 The list of things that I cannot imagine you saying. I'm Adam Savage. Who the hell are you? Pretty pretty high up.

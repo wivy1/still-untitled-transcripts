@@ -62,7 +62,7 @@ Work the beard. He did. He did the first w00tstock. I went. He read from his chi
 What did you do?
 
 [00:01:45] Will:  
-I just walked up to him. I was like, I I really love like your book is really good. It's the only fantasy I'm not embarrassed to recommend to my friends, and then I just walked away because I was like, "Well, that's done. I can never speak to him again."
+I just walked up to him. I was like, I really love like your book is really good. It's the only fantasy I'm not embarrassed to recommend to my friends, and then I just walked away because I was like, "Well, that's done. I can never speak to him again."
 
 [00:01:59] Adam:  
 Well, that ought to do it.
@@ -1367,7 +1367,7 @@ You could share it to Dropbox.
 I certainly could share it to Dropbox, and I've done screen sharing sometimes, but I've never found that I needed it because my laptop is almost always within six feet of me.
 
 [00:43:19] Max:  
-I something I really like about this organization of the photos, like I I am a procrastinator and I'm a pretty lazy person like and so I a lot of times like if I have a project that needs to get done, I'm kind of Waiting for the spirit to strike, of like, I kind of need to be into it to work on it, and then sometimes I am just like, boy, I hope I feel like working on this before the deadline. And then when that, when the muse strikes, I am like, here we go, it's we're off, I am doing it. I don't want to not be able to find my pen,
+I something I really like about this organization of the photos, like I am a procrastinator and I'm a pretty lazy person like and so I a lot of times like if I have a project that needs to get done, I'm kind of Waiting for the spirit to strike, of like, I kind of need to be into it to work on it, and then sometimes I am just like, boy, I hope I feel like working on this before the deadline. And then when that, when the muse strikes, I am like, here we go, it's we're off, I am doing it. I don't want to not be able to find my pen,
 
 [00:43:48] Adam:  
 Right?
@@ -1679,7 +1679,7 @@ Buy a t-shirt. Buy a t-shirt. Thanks for having me.
 Absolutely.
 
 [00:53:24] Max:  
-This is so. This I I mean I’m barely paying attention. I haven’t listened to a word anyone said. I’m just looking at this cool place.
+This is so. This I mean I’m barely paying attention. I haven’t listened to a word anyone said. I’m just looking at this cool place.
 
 [00:53:31] Will:  
 There’s great stuff on tested this week, as always. We'll see you all next week. I think Norm's probably back for that one.

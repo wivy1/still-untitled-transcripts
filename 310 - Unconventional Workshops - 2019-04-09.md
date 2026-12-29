@@ -209,7 +209,7 @@ Even though I started this like a couple years ago, I don't feel like a lot of p
 Yeah.
 
 [00:05:34] Melissa:  
-But yeah, there's music and art. You know, that's both in my life, and I'm I'm I'm very thankful for that. But it's it can get really tiring.
+But yeah, there's music and art. You know, that's both in my life, and I'm very thankful for that. But it's it can get really tiring.
 
 [00:05:46] Adam:  
 You're reminding me of when I first moved to San Francisco. I was working in theater, and I had a regular gig at a theater called Beach Blanket Babylon, which was I worked about three nights a week on that, and then I did five days a week doing props for Berkeley Repertory Theater, and I was still doing both of those jobs. And like you were just describing, coming back to my shop. This is the benefit. It was you know I was 24, and working sometimes all night long just to go back to work at Berkeley Rep because I didn't find. I mean, when you're younger, you have so much more energy. I remember thinking I'll go out and do an errand these days, and I'll be like, "Wow, that that's my day, that errand." And I'm like, " Wow," and I'm in my 20s. I used to get like four things done in a day, and that that like. I have no regrets about being tired, right? Like that was just this moment of just pure output, just drive to keep on making stuff, to just work all night long, and it was really a delight.

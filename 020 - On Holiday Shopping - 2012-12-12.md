@@ -992,7 +992,7 @@ I'm sure it was all mechanical, like it was all an electrical, some weird. I'd b
 I wonder how it even stored memory.
 
 [00:21:28] Will:  
-It may not have been a Selectric. Is the other thing I wasn't super brand focused at that point in my life. Anyway.
+It may not have been a Selectric, is the other thing. I wasn't super brand focused at that point in my life. Anyway.
 
 [00:21:34] Adam:  
 Anyway, electric typewriter.

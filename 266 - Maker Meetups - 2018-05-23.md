@@ -383,7 +383,7 @@ Yeah. Fight entropy, man.
 Yeah. But also like sharing and listening are the acts, but generosity, which is what you started with, is the motivation.
 
 [00:11:37] Adam:  
-Well, and it's this, and it's the side product. I mean, sitting there and listening to someone else's experience and watching and really engaging. Look, I I recently a few weeks ago I was at dinner with someone who was being a little bit of a blowhard, and I was watching them talk to me, and I was thinking, Wow, this is a little boring. But then I was thinking, how many people have I buttonholed from the other side of this exact equation? How many? Oh my God, so many! I am going to sit here and listen to this guy, and I'm going to ask him more questions about the things he's talking about, and I watched. Him just light up, and I was like, " Right, we all want to be seen and heard, and it's a great practice to listen. And I am not as good at it as I wish I was, and I seek to be better.
+Well, and it's this, and it's the side product. I mean, sitting there and listening to someone else's experience and watching and really engaging. Look, I recently a few weeks ago I was at dinner with someone who was being a little bit of a blowhard, and I was watching them talk to me, and I was thinking, Wow, this is a little boring. But then I was thinking, how many people have I buttonholed from the other side of this exact equation? How many? Oh my God, so many! I am going to sit here and listen to this guy, and I'm going to ask him more questions about the things he's talking about, and I watched. Him just light up, and I was like, " Right, we all want to be seen and heard, and it's a great practice to listen. And I am not as good at it as I wish I was, and I seek to be better.
 
 [00:12:32] Norm:  
 Yeah, I think that's all there to say about it. It's worth totally listening to the videos on the site. But again, if you're listening to the podcast, we’re going to put that at the end of the podcast.
@@ -407,7 +407,7 @@ Yeah, yeah.
 And they started out with a thing that was glued together plexiglass, and now they have like they have a they have an underwater robot that goes fast enough that the pool that they've been bringing for 10 years isn't big enough to accelerate to full speed, and they can actually fight currents and rivers and stuff like that and take that thing to places they've never been able to go before.
 
 [00:14:11] Adam:  
-Actually, some little girl at my autograph signing, she was like, "I I have made some robots." I was like, "Oh, have you made any robots recently?" And she's like, "Nah, just an underwater one."
+Actually, some little girl at my autograph signing, she was like, "I have made some robots." I was like, "Oh, have you made any robots recently?" And she's like, "Nah, just an underwater one."
 
 [00:14:20] Will:  
 Yeah, yeah. Like the things that the these kids are exposed to. Shapes the way they view the world, and like

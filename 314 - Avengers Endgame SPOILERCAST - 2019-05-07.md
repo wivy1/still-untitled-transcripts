@@ -683,7 +683,7 @@ Karen Gillan.
 Karen Gillan. Her performance of Nebula is fantastic, and in both of the films with Nebula and Gamora, their arc is really moving.
 
 [00:17:43] Will:  
-I mean, yeah, they go from a complete, yes, and and this film actually highlights the arc that they have
+I mean, yeah, they go from a complete, yes, and this film actually highlights the arc that they have
 
 [00:17:50] Adam:  
 Mm hmm.

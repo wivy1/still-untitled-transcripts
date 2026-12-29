@@ -926,7 +926,7 @@ I think the world they've built, they love it.
 You're saying this with a little bit of disdain in your voice, so I'm trying to figure out the point.
 
 [00:25:22] Norm:  
-And I I didn't like that
+And I didn't like that
 
 [00:25:22] Will:  
 you didn't like it.
