@@ -422,7 +422,7 @@ No,
 That whole movie. Yeah,
 
 [00:09:41] Adam:  
-And the best part is they actually there's like such a great little narrative bit in it when they see Patrick Swayze. The woman who wrote the movie is like, he's the one, but his resume says no dancing. And she's like, " Shit!" And so they ignore him for a few weeks, and then it turns out that his mother is the biggest dance teacher in Texas, and he grew up doing
+And the best part is there's like such a great little narrative bit in it: when they see Patrick Swayze, the woman who wrote the movie is like, "He's the one," but his resume says "No dancing." And she's like, " Shit!" And so they ignore him for a few weeks, and then it turns out that his mother is the biggest dance teacher in Texas, and he grew up doing
 
 [00:09:59] Will:  
 Ballet,

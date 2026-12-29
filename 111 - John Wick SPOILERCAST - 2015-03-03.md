@@ -443,7 +443,7 @@ Is never been more obvious to me than in John Wick. So it is a movie that knows 
 Right,
 
 [00:08:35] Will:  
-right. You know what's going to happen. Something terrible is going to happen to him, and then he's going to go fucking crazy and kill 1,000 people,
+Right. You know what's going to happen. Something terrible is going to happen to him, and then he's going to go fucking crazy and kill 1,000 people,
 
 [00:08:42] Adam:  
 right?

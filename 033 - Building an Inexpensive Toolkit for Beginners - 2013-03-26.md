@@ -1111,8 +1111,8 @@ With the screw and the thing, yeah.
 [00:33:12] Adam:  
 Just go get four of those. I have like 20, and I use them all the time. There are more expensive ways to clamp stuff, but go ahead and get the cheapest way right now because clamping two pieces together so you cut them the same that's a really useful technique. Clamping something to a table so you can have a you know a grip on it.
 
-[00:33:31] Will:  
-Yeah. Yeah. Well, and the thing about clamps is you can always use more clamps. So
+[00:33:30] Will:  
+A safe surface, yeah. Yeah. Well, and the thing about clamps is you can always use more clamps. So
 
 [00:33:35] Adam:  
 Always use you never have too many clamps.

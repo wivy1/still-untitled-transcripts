@@ -941,7 +941,7 @@ Totally true.
 Yeah.
 
 [00:24:30] Adam:  
-The no face walk was a unique one because it was highly performative. Usually, I'm walking and sometimes talking to people. Judge Dredd like that, and Joker. You move in a Joker way, and there's a lot of different aspects to it. But no face. At this point in the movie, he is desperate and yelling. So I hit the floor. I had a little microphone with a nice loudspeaker mounted to my back, and I did that because I wanted the voice to be slightly disembodied.
+The No-Face walk was a unique one because it was highly performative. Usually, I'm walking and sometimes talking to people. Judge Dredd like that, and Joker. You move in a Joker way, and there's a lot of different aspects to it. But No-Face, at this point in the movie, he is desperate and yelling. So I hit the floor. I had a little microphone with a nice loudspeaker mounted to my back, and I did that because I wanted the voice to be slightly disembodied.
 
 [00:25:01] Will:  
 Mm-hmm.

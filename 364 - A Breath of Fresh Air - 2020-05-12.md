@@ -581,7 +581,7 @@ That is a that's a tough thing to do to an 85 year old broad. Come on,
 That's a tough thing to do. Dave, we've been threatening to do it for four years now, or something. I don't know. It's yeah, no.
 
 [00:37:12] Adam:  
-But we're gonna start with Captain Marvel, and then we’re gonna go from there. And I've also been feeling lately like it's been too long since I've watched the last hour of Endgame, which has been something I've watched the last hour of Endgame I think seven or eight times now.
+But we're gonna start with Captain Marvel, and then we’re gonna go from there. And I've also been feeling lately like it's been too long since I've watched the last hour of Endgame, which has been something - I've watched the last hour of Endgame I think seven or eight times now.
 
 [00:37:26] Will:  
 What Does that last hour start when Hulk does the snap?
