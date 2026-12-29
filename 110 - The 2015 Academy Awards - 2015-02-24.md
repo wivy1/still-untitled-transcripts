@@ -667,7 +667,7 @@ Yeah,
 [00:15:03] Adam:  
 I've seen it twice now, and the second time, actually, I will tell you, the second time it moves along at a faster pace.
 
-[00:15:16] Will:  
+[00:15:09] Will:  
 Did you? Did you? When I was watching Birdman, we didn't take. We like normally when watching movies at home, we end up taking breaks and go make popcorn or something. We tried to watch all the way through without having to stop.
 
 [00:15:18] Adam:  
