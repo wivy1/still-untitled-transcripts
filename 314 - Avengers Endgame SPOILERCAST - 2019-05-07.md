@@ -1457,7 +1457,7 @@ I laughed out loud. Look, Chris Hemsworth is amazing at playing the slightly les
 That's another one of those good. That's another one of those human moments.
 
 [00:35:58] Adam:  
-Yes, so good. So I didn't. I laughed out loud. I thought it was a great arc at the beginning. I thought it was a little. I thought Thor being fat throughout the whole film got a little tiring.
+Yes, so good. So I didn't. I laughed out loud. I thought it was a great arc at the beginning. I thought it was a little... I thought Thor being fat throughout the whole film got a little tiring.
 
 [00:36:10] Norm:  
 Well, I'm glad they used stuff magic weight loss.

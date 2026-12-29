@@ -233,7 +233,7 @@ And I just want to do a shout out, Jen. This has been your baby now for the bett
 Yeah, yeah, almost.
 
 [00:12:14] Adam:  
-And yeah, you came up with the title " Project Egress," which I totally love. I think it's the perfect title for this. And you really brought in all of these spaces and curated this group. The way in which this draws this community close to help celebrate this incredible thing, it moves me. And even more, I cannot wait till next Thursday when we get together and. Assemble all 46 pieces of this thing from all across the globe. We hope it goes okay. We brought a lot of tools and glue and double stick tape and things to fix things that might not have worked. I mean, something's going to go cattywampus at some point.
+And yeah, you came up with the title " Project Egress," which I totally love. I think it's the perfect title for this. And you really brought in all of these spaces and curated this group. The way in which this draws this community close to help celebrate this incredible thing, it moves me. And even more, I cannot wait till next Thursday when we get together and assemble all 46 pieces of this thing from all across the globe. We hope it goes okay. We brought a lot of tools and glue and double stick tape and things to fix things that might not have worked. I mean, something's going to go cattywampus at some point.
 
 [00:12:55] Jen Schachter:  
 Yeah, yeah, and we ran into that with Rosie too. I mean, we're like sawing off edges of 3D prints and packing tape around the arm. I mean well, hopefully it'll be a little step above that for the Smithsonian, but we'll make it work.
