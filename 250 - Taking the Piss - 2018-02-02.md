@@ -839,7 +839,7 @@ Okay,
 Not not but Air New Zealand, without a doubt, full stop. My favorite airline. They have like hundreds and hundreds of movies. Last time I flew them, not this time, but last time they had a category of movies that Bill Murray's in, that was like one of the choices you could make.
 
 [00:27:19] Will:  
-I can't imagine a better cat. Did they have quick change? That's the one you know, the deep cut, I guess.
+I can't imagine a better cat. Did they have Quick Change? That's the one you know, the deep cut, I guess.
 
 [00:27:26] Adam:  
 I love quick change.
@@ -848,13 +848,13 @@ I love quick change.
 It's so good.
 
 [00:27:28] Adam:  
-Such a good movie. That's actually I find it very funny. Quick change has a sorry.
+Such a good movie. That's actually I find it very funny. Quick Change has a sorry.
 
 [00:27:32] Norm:  
 All right, Go ahead. No, no, no.
 
 [00:27:32] Adam:  
-Quick change has a very funny one of my favorite continuity errors in any movie ever. He's supposed to be at a payphone in Brooklyn, and up behind him you can see clearly on the light pole behind him one of the 49 Miles Scenic Drive San Francisco Seagull signs.
+Quick Change has a very funny one of my favorite continuity errors in any movie ever. He's supposed to be at a payphone in Brooklyn, and up behind him you can see clearly on the light pole behind him one of the 49 Miles Scenic Drive San Francisco Seagull signs.
 
 [00:27:53] Norm:  
 Nice.

@@ -1262,7 +1262,7 @@ In the LACMA
 In the LACMA was unbelievable.
 
 [00:32:02] Adam:  
-That exhibition was so beautiful. We you weren't here last week when we talked about it, but
+That exhibition was so beautiful. You weren't here last week when we talked about it, but
 
 [00:32:06] Will:  
 Oh, I'm sorry.
