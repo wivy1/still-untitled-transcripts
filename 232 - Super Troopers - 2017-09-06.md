@@ -323,7 +323,7 @@ Never been in type of a convention.
 How about these kind of crowds?
 
 [00:09:28] Ryan Kiser:  
-I am I'm absolutely amazed. I said this to Norm. I've said it before. Silicon Valley. There was this couple that came in, and they were characters for Galaxy Quest.
+I am I'm absolutely amazed. I said this to Norm. I've said it before. In Silicon Valley, there was this couple that came in, and they were characters for Galaxy Quest.
 
 [00:09:39] Norm:  
 Yes, the aliens,

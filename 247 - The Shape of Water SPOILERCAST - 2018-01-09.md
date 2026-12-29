@@ -1180,7 +1180,7 @@ Great actor. He has his own. He's an artist, and they share this loft space abov
 [00:29:21] Unknown speaker:  
 Yeah.
 
-[00:29:21] Norm:  
+[00:29:32] Norm:  
 Their whole residence. But one thing that in the production that may not get caught is on her wall. There's a mural. Did you know that there is a mural of the Japanese waves?
 
 [00:29:42] Adam:  

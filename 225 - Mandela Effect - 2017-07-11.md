@@ -953,7 +953,7 @@ It's so well done. It's so beautiful.
 That's my recommendation if you haven't seen it.
 
 [00:30:24] Adam:  
-If you're looking for an intro into Chinese cinema, so is it? Yeah, all of that director's films and Hero is not the first one.
+If you're looking for an inroad into Chinese cinema, so is it? Yeah, all of that director's films and Hero is not the first one.
 
 [00:30:34] Norm:  
 I'm digging it up right now.

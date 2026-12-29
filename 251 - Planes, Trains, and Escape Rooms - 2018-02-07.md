@@ -1112,7 +1112,7 @@ It's in the Bay Area at the Palace of Fine Arts. So this is all kind of totally 
 Was.
 
 [00:26:06] Norm:  
-And it was, and it is. One's Houdini themed, one's Roosevelt themed, and one's Thomas Edison themed. We did the Roosevelt themed one, and it is by far no, no. It's a series of puzzles, but the electronics that they built to automate the system and multiple rooms and things that happen with lights and sound was really, really impressive.
+And it was, and it is. One's Houdini themed, one's Roosevelt themed, and one's Thomas Edison themed. We did the Roosevelt themed one, and it is by far no, no. It's a series of puzzles, but the electronics that they built to automate the system in multiple rooms and things that happen with lights and sound was really, really impressive.
 
 [00:26:31] Adam:  
 Oh, cool!

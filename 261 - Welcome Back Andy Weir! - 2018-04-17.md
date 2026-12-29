@@ -512,7 +512,7 @@ Yeah,
 Yeah.
 
 [00:16:28] Norm:  
-Well, with something like the Expanse it's television show; it's longer form.
+Well, with something like the Expanse it's a TV show; it's longer form.
 
 [00:16:32] Andy:  
 Yeah, no. So those the avatars of James Corey are the showrunners.

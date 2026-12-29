@@ -257,7 +257,7 @@ I haven't had that happen yet, but yeah,
 Yeah.
 
 [00:07:13] Adam:  
-And then it's like almost a complete. It's like it's the you know the joke about like changing the oil in a Jaguar requires you to remove the engine. Mac is now Apple is now doing this. So I want a mechanical Bluetooth keyboard I want a mechanical keyboard for
+And then it's like almost a complete. It's like it's the you know the joke about like changing the oil in a Jaguar requires you to remove the engine. Mac is now Apple is now doing this. So I want a mechanical Bluetooth keyboard for
 
 [00:07:30] Norm:  
 Your laptop,
