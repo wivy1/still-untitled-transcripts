@@ -53,13 +53,13 @@ I saw it in theaters, and it came out on video the other day, and I watched it a
 All right.
 
 [00:01:09] Will:  
-You should watch Paddington too.
+You should watch Paddington 2.
 
 [00:01:10] Adam:  
 Okay.
 
 [00:01:11] Norm:  
-You raise the dad quotient.
+You raised the dad quotient.
 
 [00:01:12] Will:  
 It no, no, this isn't a dad business. Look, we talked about Peter Rabbit last week. That's not a good movie.
@@ -92,10 +92,10 @@ I promise.
 There's a sequence. They show the world with Paddington, and then they show the world without Paddington.
 
 [00:01:35] Adam:  
-Oh my gosh! Like Harry in It's a Wonderful Life.
+Oh my gosh! Like Harry in It's a Wonderful Life?
 
 [00:01:38] Will:  
-Think about Shaun of the Dead and Hot Fuzz. Right. It's the same kind of british comedy. Very very well done.
+Think about Shaun of the Dead and Hot Fuzz, right? It's the same kind of british comedy. Very very well done.
 
 [00:01:43] Adam:  
 All right.

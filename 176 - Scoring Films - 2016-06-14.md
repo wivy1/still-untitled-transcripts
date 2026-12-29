@@ -47,7 +47,7 @@ I have to say, I try. I guess somebody gave me a shirt, like a shot shirt, at an
 Oh, okay.
 
 [00:01:56] Will:  
-And I, I I. It was so comfortable. I put it on. I was like, " Wait, I got to see who made it like this." Is I've never felt a shirt like this before.
+And it was so comfortable. I put it on. I was like, "Wait, I got to see who made it. Like, this is - I've never felt a shirt like this before."
 
 [00:02:02] Adam:  
 I did the same thing when I visited Google X. Their shirts are printed on impossibly soft jersey.

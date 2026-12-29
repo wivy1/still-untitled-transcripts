@@ -1282,14 +1282,20 @@ I said last week that it looked like the kind of thing that Neil Patrick Harris 
 [00:36:02] Norm:  
 The other thing I want to give a recommendation to: watch all of The Crown.
 
-[00:36:02] Will:  
+[00:36:06] Will:  
 Oh,
 
-[00:36:02] Norm:  
-Netflix's The Crown, and I enjoyed the hell out of it.
+[00:36:06] Norm:  
+Netflix's The Crown.
 
-[00:36:02] Will:  
-Yeah. Really? Okay. Corgies?
+[00:36:07] Will:  
+Yeah.
+
+[00:36:07] Norm:  
+And I enjoyed the hell out of it.
+
+[00:36:08] Will:  
+Really? Okay. Corgis?
 
 [00:36:10] Norm:  
 Uh, no, no. This is set in the '40s, '50s. This is post-war. This is as Queen Elizabeth is ascending. Yeah.

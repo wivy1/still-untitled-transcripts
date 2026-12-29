@@ -398,7 +398,7 @@ Where actually a key part of the mission is that astronauts pull off a caulking 
 Just to test. Okay.
 
 [00:15:03] Adam:  
-So you're right. You asked before if it takes training. It does take training. And if you want to In San Francisco, this show will be up through January. If you want to participate in space training, up in the front of YBCA, there is Logjam Cafe, which is part of this exhibit. Tom has a coffee truck where you can order lattes and some snacks. But also, Logjam is what Tom calls that bin full of all the unsorted bolts and screws and washers and crap.
+So you're right. You asked before if it takes training. It does take training. In San Francisco, this show will be up through January. If you want to participate in space training, up in the front of YBCA, there is Logjam Cafe, which is part of this exhibit. Tom has a coffee truck where you can order lattes and some snacks. But also, Logjam is what Tom calls that bin full of all the unsorted bolts and screws and washers and crap.
 
 [00:15:31] Will:  
 Okay. Like the catch, the scrap pile.

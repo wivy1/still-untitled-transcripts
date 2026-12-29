@@ -26,7 +26,7 @@ Hello! Thank you for having me.
 I'm sorry that it has been so long. It's dumb, and there's no reason it's been so long except of inertia and time flies.
 
 [00:01:25] Rebecca:  
-That's all right. Let's you know bygones. Let's just move forward with our awesomeness together.
+That's all right. Let's, you know, bygones. Let's just move forward with our awesomeness together.
 
 [00:01:32] Norm:  
 How have things been?

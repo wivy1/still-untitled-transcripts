@@ -919,10 +919,10 @@ Nine Marvel movies and Star Wars.
 [00:22:29] Adam:  
 Well, and a couple of years ago, there was several articles about how we should support Jupiter Rising, even if it's a hot mess, because it's an original film with a lot of energy and money put into it, like Valerian.
 
-[00:22:29] Norm:  
+[00:22:40] Norm:  
 Yes.
 
-[00:22:29] Adam:  
+[00:22:40] Adam:  
 Except here with Shape of Water, it's a truly magnificent, unassailably brilliant movie.
 
 [00:22:46] Will:  
