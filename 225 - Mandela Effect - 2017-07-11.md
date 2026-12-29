@@ -740,7 +740,7 @@ Also, look, I wanted to. There's been a there has been a lot of important debate
 Which is not an American film.
 
 [00:21:53] Adam:  
-It's not an American film. It's a Chinese film with American. So what's been going on over the past? I'm not exactly sure how long - 10, 15 years - is that China's film community of investors has started to really join up with Hollywood, and so there's a lot more. You'll see a lot more Chinese companies listed in the opening producer credits of big movies. There's a lot of money coming from China. There's a lot of cross pollination, and it struck me that the Great Wall was this sort of key moment of a huge Chinese production starring an A-list major American actor. I don't, I wasn't sure whether this was whitewashing or an attempt to join two cultures through a film.
+It's not an American film. It's a Chinese film with American. So what's been going on over the past - I'm not exactly sure how long, 10, 15 years - is that China's film community of investors has started to really join up with Hollywood, and so there's a lot more. You'll see a lot more Chinese companies listed in the opening producer credits of big movies. There's a lot of money coming from China. There's a lot of cross pollination, and it struck me that the Great Wall was this sort of key moment of a huge Chinese production starring an A-list major American actor. I don't, I wasn't sure whether this was whitewashing or an attempt to join two cultures through a film.
 
 [00:22:34] Norm:  
 It's an interesting take on that exchange, that cultural exchange, because the way we typically think of it is that there's an American film made in the Hollywood studio system that maybe has some foreign investment, and for that movie to be successful overseas, then they put in a token character, and that's it happens so often. Token casting.
@@ -791,7 +791,7 @@ As much as good as those are. I decided, yeah, let's watch this. And again, for 
 Yeah.
 
 [00:24:50] Adam:  
-I've always loved the idea that the American Western sort of died in America. Went to Japan, became a whole different genre under Akira Kurosawa, paying homage to it and making it grow up, and then it goes to Italy where Sergio Leone brings it back to America through it. Like so, this idea of cultures moving and appropriating in an artistically reasonable way, parts of each other's culture that help us frame ourselves and understand ourselves. And again, I say this understanding that the debate about what is proper cultural appropriation and what is I can't remember the actual term of art right now is an important debate, and it's a reasonable debate to be having with all of this. And I wanted to see how the Great Wall did it.
+I've always loved the idea that the American Western sort of died in America, went to Japan, became a whole different genre under Akira Kurosawa, paying homage to it and making it grow up, and then it goes to Italy where Sergio Leone brings it back to America through it. Like so, this idea of cultures moving and appropriating in an artistically reasonable way, parts of each other's culture that help us frame ourselves and understand ourselves. And again, I say this understanding that the debate about what is proper cultural appropriation and what is - I can't remember the actual term of art right now - is an important debate, and it's a reasonable debate to be having with all of this. And I wanted to see how the Great Wall did it.
 
 [00:25:40] Unknown speaker:  
 Yep.
