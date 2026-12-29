@@ -428,13 +428,13 @@ The thing. Interesting. It’s.
 And it's incendiary. And I watched it twice in two days.
 
 [00:11:54] Will:  
-So some of my comic friends were talking about this in a Discord or a Slack or something I'm in the other day, and one of them said, " Look, the problem people have with it is they put it in the stand up comedy section. It should be like a one woman show,
+So some of my comic friends were talking about this in a Discord or a Slack or something I'm in the other day, and one of them said, "Look, the problem people have with it is they put it in the stand up comedy section. It should be like a one woman show,"
 
 [00:12:04] Adam:  
 Yeah
 
 [00:12:04] Will:  
-Rather than that.
+"Rather than that."
 
 [00:12:06] Adam:  
 But that's and that's actually the thing. It's actually kind of something she says within the first 10 minutes of the show.

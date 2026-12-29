@@ -824,7 +824,7 @@ Yeah,
 It's a bad job.
 
 [00:19:40] Norm:  
-And then having acting wiping that milk off your face, off your beard, that Mark Hamill does.
+And then have the acting wiping that milk off your face, off your beard, that Mark Hamill does.
 
 [00:19:45] Will:  
 Well, but not only that, like the pure kind of not giving a fuckedness of the way he plays that is just so good.

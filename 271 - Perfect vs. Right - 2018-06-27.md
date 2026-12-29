@@ -722,13 +722,13 @@ Yeah.
 So can that transfer through the plane of the television, and is that as effective? And you saw the same show.
 
 [00:21:52] Kishore:  
-I was blown away by it, and it wasn't so much that I was blown away by the tricks. Again, it was reminiscent of what, in and of itself, did, which was take these magic tricks and surround it by this sort of wrapper of a story that enveloped the crowd. And basically, the conceit of the show, and this isn't spoiling anything, is he gets up there and says, " I'm going to lie to you,
+I was blown away by it, and it wasn't so much that I was blown away by the tricks. Again, it was reminiscent of what, in and of itself, did, which was take these magic tricks and surround it by this sort of wrapper of a story that enveloped the crowd. And basically, the conceit of the show, and this isn't spoiling anything, is he gets up there and says, "I'm going to lie to you,"
 
 [00:22:15] Adam:  
 Right?
 
 [00:22:15] Kishore:  
-And you're going to believe me, and you're going to be totally bought in. And he doesn't reveal the tricks, but he tells people what they're getting into, and they still fall into that trap just because of who we are.
+"And you're going to believe me, and you're going to be totally bought in." And he doesn't reveal the tricks, but he tells people what they're getting into, and they still fall into that trap just because of who we are.
 
 [00:22:29] Adam:  
 Well, I also think that's part of a longer tradition in modern magic of being really clear about. The open about the deceit, and Derren Brown's particular brilliance in my mind is taking classic tricks and doing beautiful and amazing mods. I haven't seen the Netflix special now. I didn't even know it was there. I can't wait to watch it. One of there's a classic old trick called " Out of This World," in which you hand a deck of cards to someone and ask them to mentally to sort the cards into red and blue, red and black, without looking at the cards. So you make two piles blind, and the magician then turns those piles over and shows that you have done it correctly. Right? This is a wonderful reveal. It's a great trick. Watching it in the hands of a good magician is just delightful, and the surprise is incredible. Derren Brown's version of " Out of This World" from years and years ago was he handed you a bunch of photographs and you put them into piles of people you liked and people you didn't like, and when you were done, he turned them over and you could see that all the people you didn't like were deceased. And all the ones you did were alive.

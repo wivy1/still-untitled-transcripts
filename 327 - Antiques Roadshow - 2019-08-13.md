@@ -641,7 +641,7 @@ Yeah, yeah, cloth cape, the vinyl cape. I mean, you know, the difference, and we
 The shiny threads, the cloth or whatever.
 
 [00:31:24] Sam Farrell:  
-Yes, exactly, and so an expert can do that, and somebody on eBay usually can't. And where we are able to help people out is the eye, the human eye, this eye that is bred through hours and hours, countless hours. Sort of Malcolm Gladwell's you know 10,000 hours doesn't do it justice. Of seeing this stuff day in day out, and you know what's right until somebody picks up a piece of supposedly Tiffany favrile glass and says no, it's wrong because it doesn't feel heavy enough.
+Yes, exactly, and so an expert can do that, and somebody on eBay usually can't. And where we are able to help people out is the eye, the human eye, this eye that is bred through hours and hours and hours, countless hours. Sort of Malcolm Gladwell's you know 10,000 hours doesn't do it justice. Of seeing this stuff day in day out, and you know what's right until somebody picks up a piece of supposedly Tiffany favrile glass and says no, it's wrong because it doesn't feel heavy enough.
 
 [00:31:57] Norm:  
 Do experts reach out to you and try to be part of the show? And what do you look for when adding to that group?

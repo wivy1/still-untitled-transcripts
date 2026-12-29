@@ -110,7 +110,7 @@ I so I spent summers going to my grandparents in D.C. and my grandmother would t
 Yeah,
 
 [00:02:17] Will:  
-And went to all of the Smithsonians over multiple times every summer for years and years. And there's such an incredible legacy of knowledge and just like embrace the way they embrace new ways of sharing information across all of those museums is incredible. It gets, it's astounding.
+And went to all of the Smithsonians over multiple times every summer for years and years and years. And there's such an incredible legacy of knowledge and just like embrace the way they embrace new ways of sharing information across all of those museums is incredible. It gets, it's astounding.
 
 [00:02:35] Adam:  
 It really is, and the way and everyone understands the mission is to celebrate more and more human ingenuity, so people can see clearly the nuts and bolts of how we did amazing things. It is a palace of stories. On the very first day, we got to go out to the conservation lab. I got to see a moon rover.
