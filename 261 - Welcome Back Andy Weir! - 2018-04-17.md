@@ -551,7 +551,7 @@ Are you thinking of stories to maybe be adapted for that longer form storytellin
 Absolutely. Yeah. Since the last time I was talking to you guys, I. We made and pitched a TV show. It was going to be. It was called Mission Control, and actually CBS picked it up for a pilot, and we shot the pilot. But then they didn't pick it up for a series, so it got that far.
 
 [00:17:15] Adam:  
-That's a lot farther than most things.
+That's a lot farther than most things get.
 
 [00:17:16] Andy:  
 Yeah, it's a lot farther. It still hurt, though.
