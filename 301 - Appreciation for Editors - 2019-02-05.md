@@ -77,7 +77,7 @@ That's gross.
 It meant that I only wear one layer of pants most days because I'm from California
 
 [00:01:48] Norm:  
-That won’t fly in weather like that..
+That won’t fly in weather like that.
 
 [00:01:48] Will:  
 My ass, like when you're walking around the places where skin is like. Luckily, I have a beard. And I had a hat and I had mittens, but the like the area from the top of my beard to my glasses just felt like knives were stabbing it. And then after you've been outside for about 10 minutes, that also happens to your ass if you are not wearing double pants. Let's see what else. What else did I learn? I learned that if you lay down and make a snow angel when it's that cold, it is almost certainly a mistake, and that it once you get below negative 10, then it's cold enough that your skin doesn't have to be wet to stick to metal. So,

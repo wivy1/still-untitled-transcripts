@@ -128,7 +128,7 @@ Yeah.
 And it's yeah.
 
 [00:05:02] Kevin:  
-If it's so valuable, I could imagine someday maybe. People charge for
+If it's so valuable, I could imagine someday maybe people charge for
 
 [00:05:06] Norm:  
 That's exactly right. Yeah, right, right. Do you want the [unclear: pure / peer] unfiltered? What is the unbiased version of information?
@@ -215,7 +215,7 @@ It is
 [unclear: just like that / And just like that]. It is precious too because at a flip of a switch, could all go away.
 
 [00:07:43] Kevin:  
-Right. So one of, but it's not just in the making world. My point was that even in like the world of science, like if I wanted to find out something very technical, what I look for is a journal club, and a journal club is informal groups of people in the technical world, scientists who share a paper. Every week, so one person decides that they're going to read this paper and they're going to report on that paper to all their other members of their journal club
+Right. So one of, but it's not just in the making world. My point was that even in like the world of science, like if I wanted to find out something very technical, what I look for is a journal club, and a journal club is informal groups of people in the technical world, scientists who share a paper every week, so one person decides that they're going to read this paper and they're going to report on that paper to all their other members of their journal club
 
 [00:08:12] Adam:  
 Via YouTube.
@@ -269,7 +269,7 @@ Right?
 Because then you'll find somebody saying this is a solution, but someone else going, 'Now that didn't work for me,' or 'Yes, that did.'
 
 [00:09:55] Norm:  
-And the forum is the thing that Retains the temporal aspect of the conversation of the information.
+And the forum is the thing that retains the temporal aspect of the conversation of the information.
 
 [00:10:00] Adam:  
 I mean, especially because half of the searches for how to fix Apple products give you Apple links that are between 2 and 10 years old.

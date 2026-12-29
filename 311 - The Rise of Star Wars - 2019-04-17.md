@@ -125,7 +125,7 @@ You have makeup companies do demos transforming actors into creatures and you ha
 So is it a lot of classic monsters or is it
 
 [00:02:46] Norm:  
-Yeah it's a mix yeah so traditionally a lot of classic monsters I think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that Stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
+Yeah it's a mix yeah so traditionally a lot of classic monsters I think classic classic monsters american monsters have a big presence universal monsters your wolfman's your Bride of Frankenstein’s your frankenstein's monsters all of that stuff has still has a big presence. A lot of people with storied histories in those worlds, in the world of zombie makeup, and even like the legacies of the your Karloffs, like their families are there. But you also have the modern takes on monsters. You have some Asian monsters. You have Godzilla is represented pretty well there.
 
 [00:03:23] Will:  
 Does Totoro belong there?
@@ -377,7 +377,7 @@ Right, so there's a we have a bunch of videos coming out in the next two weeks o
 The workshops and stuff like that are always the most. It seemed like they'd be really interesting to me. Like if you want to learn how to get into resin casting or something like that, but are nervous about it for fear you'll you know do something dangerous or burn your house down or something. There are a lot of good sessions at something like Monster. Well,
 
 [00:07:26] Norm:  
-You've talked directly to the manufacturers of these products, so like a lot of the artists have put their names on and work with companies putting out different paints. So if you are looking for a paint for a project and you want something that will work with the material you're working with, whether that's a urethane silicone, whatever rubber, you can talk to the company and they have people there, reps. They give out samples. You can watch the demos, see how the paint works, or even casting materials like Smooth On has a big Booth there, you could talk with the reps and figure out what's right for you. A lot of people experimenting with different molding, mold making materials. I think Joey told me, chatted with a rep for a company that makes a what was it, a gelatin base, a mold making material. So you it will harden, but then when you're done with the mold, if you want to reuse material, you can actually heat it up.
+You've talked directly to the manufacturers of these products, so like a lot of the artists have put their names on and work with companies putting out different paints. So if you are looking for a paint for a project and you want something that will work with the material you're working with, whether that's a urethane silicone, whatever rubber, you can talk to the company and they have people there, reps. They give out samples. You can watch the demos, see how the paint works, or even casting materials like Smooth On has a big booth there, you could talk with the reps and figure out what's right for you. A lot of people experimenting with different molding, mold making materials. I think Joey told me, chatted with a rep for a company that makes a what was it, a gelatin base, a mold making material. So you it will harden, but then when you're done with the mold, if you want to reuse material, you can actually heat it up.
 
 [00:08:15] Will:  
 Wow.
@@ -449,7 +449,7 @@ Wow, that's right.
 It’s what everybody craves.
 
 [00:09:18] Norm:  
-Will Will's in this week to guest on this. Only a test, and so we decided to talk. Save all our Star Wars conversation for Still Untitled, but then we're gonna roll right after recording this into this is only a test. So if you are listening to this on Tuesday, you'll get essentially the second half of this podcast, the second two thirds
+Will Will's in this week to guest on This Is Only a Test, and so we decided to talk. Save all our Star Wars conversation for Still Untitled, but then we're gonna roll right after recording this into This Is Only a Test. So if you are listening to this on Tuesday, you'll get essentially the second half of this podcast, the second two thirds
 
 [00:09:38] Jeremy:  
 On Thursday.
