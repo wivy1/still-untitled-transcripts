@@ -142,10 +142,10 @@ Sure, yeah,
 [00:03:32] Adam:  
 Absolutely. I was hanging out with some comedians. I went and did Janet Varney's Plan Nine from Outer Space reading in Brooklyn.
 
-[00:03:32] Will:  
+[00:03:40] Will:  
 Oh, really?
 
-[00:03:32] Adam:  
+[00:03:40] Adam:  
 Yeah, so with Gilbert Gottfried and John Hodgman, Scott Adsit, Gagliardi, John Hodgman. It was phenomenal. But we're backstage talking to the comedians, and one of them I can't remember who it was said to Hodgman and I, " Have you guys watched the early episodes of, Have you watched Friends recently?" And we're like, " We love Friends," and he's like, " You, you should realize that, like that." Most of the first three quarters of all the shows, like a repeated refrain for comedy, was gay panic.
 
 [00:04:10] Will:  

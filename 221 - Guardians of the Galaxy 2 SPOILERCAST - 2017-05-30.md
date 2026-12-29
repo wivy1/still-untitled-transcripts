@@ -341,7 +341,7 @@ Some of my favorite movies are sequels that are the same story as their predeces
 Yes,
 
 [00:09:21] Norm:  
-I, the I can't believe we're this is pivoting to Transformers talk, but that shot where you know you see Marky Mark do the slow motion and the amazing things tumbles, the CG thing tumbles and happens. That's got to be like film historians 50 years from now, 20 years from now, are going to look back and that's going to be a type of shot and a type of action sequence that is in all of Michael Bay's work. And so, from a history of filmmaking standpoint, like that's going to be like a chapter in a book on
+I can't believe this is pivoting to Transformers talk, but that shot where you know you see Marky Mark do the slow motion and the amazing things tumbles, the CG thing tumbles and happens. That's got to be like film historians 50 years from now, 20 years from now, are going to look back and that's going to be a type of shot and a type of action sequence that is in all of Michael Bay's work. And so, from a history of filmmaking standpoint, like that's going to be like a chapter in a book on
 
 [00:09:21] Will:  
 Well, that's the end of the hard-boiled jump. That's the end of the John. That's the other end of the John Woo jump with the two guns.

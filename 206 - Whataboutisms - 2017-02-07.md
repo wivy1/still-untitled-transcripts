@@ -571,11 +571,11 @@ Yeah. Yeah. And actually, I liked some of the jokes in it. There's one point in 
 [00:21:46] Simone:  
 That's good. Good. Good movies is good. I've been building a lot of stuff.
 
-[00:21:46] Adam:  
-You have.
+[00:21:50] Adam:  
+You have?
 
-[00:21:46] Simone:  
-I took. Yeah, I took three days off because I haven't had a day off in a long time, and I just stayed off the internet and cut shit up.
+[00:21:51] Simone:  
+Yeah, I took three days off because I haven't had a day off in a long time, and I just stayed off the internet and cut shit up.
 
 [00:21:58] Adam:  
 Nice.

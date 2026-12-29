@@ -587,7 +587,7 @@ Yeah. Well, and so the depiction of that was really really neatly done. Like the
 Right in a blank, in a sort of a blank universe, weightless, looking at the screen floating far away from him, which has the tableau of the room in it. So he's like recessed back behind his eyes.
 
 [00:34:20] Will:  
-Exactly. Okay, so he's he wakes up the next morning and there's there's a party. The party is, I think, the key kind of scene in the movie in a lot of ways.
+Exactly. Okay, so he wakes up the next morning and there's there's a party. The party is, I think, the key kind of scene in the movie in a lot of ways.
 
 [00:34:29] Adam:  
 It's the pivot.
