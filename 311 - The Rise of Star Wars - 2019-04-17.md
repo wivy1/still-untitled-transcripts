@@ -1940,7 +1940,7 @@ Okay, but this was different from that.
 Okay, I assumed that this was maybe they're using props or something,
 
 [00:36:56] Jeremy:  
-But I guess Favreau played like he voiced. A Mandalorian,
+But I guess Favreau played like he voiced a Mandalorian,
 
 [00:37:00] Will:  
 In Clone Wars,

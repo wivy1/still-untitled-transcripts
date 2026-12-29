@@ -1073,7 +1073,7 @@ It's funny because when you have a build show, I am doing a build show right now
 Well, it's like running a website about.
 
 [00:31:14] Max:  
-So I totally know what you mean. Maybe that's the answer. But I mean, you just have a higher output. You come up with cool things to do, and you do them, and then you finish them, right? There are not. I do not see. 75 half-finished projects out.
+So I totally know what you mean. Maybe that's the answer. But I mean, you just have a higher output. You come up with cool things to do, and you do them, and then you finish them, right? There are not. I do not see 75 half-finished projects out.
 
 [00:31:28] Adam:  
 Well, I'll show you because on the rack above my table saw is 75 unfinished projects, and I literally put them one level deep on a set of shelves so that they were always looking at me.

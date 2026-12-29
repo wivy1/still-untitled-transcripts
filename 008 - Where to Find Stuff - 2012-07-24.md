@@ -167,7 +167,7 @@ That's exactly right. And I actually I just taught one of my kids to whenever yo
 Yeah.
 
 [00:05:58] Adam:  
-Yeah, and you will find people, and literally, you can find any. How the hell does this work? Will be an entry on one of those forums about that device.
+Yeah, and you will find people, and literally, you can find any - "How the hell does this work?" will be an entry on one of those forums about that device.
 
 [00:06:07] Will:  
 Oh yeah.

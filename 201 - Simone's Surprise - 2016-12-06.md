@@ -599,7 +599,7 @@ Look, that grocery store episode. I apply the lessons learned in that every time
 Which is
 
 [00:16:04] Will:  
-Because the lesson is it's the number of transactions. Not the amount of items. That's what that was one of the takeaways you had at the end of that episode.
+Because the lesson is it's the number of transactions, not the amount of items. That's what that was one of the takeaways you had at the end of that episode.
 
 [00:16:12] Adam:  
 Oh, did I?

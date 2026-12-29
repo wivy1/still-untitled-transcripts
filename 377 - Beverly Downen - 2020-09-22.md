@@ -86,7 +86,7 @@ Yeah. Well I think that with this new tech, well, what, the technology that is v
 Yeah.
 
 [00:05:51] Beverly:  
-Because you don't have to. Because like for me, being in a costume and missing all of the panels maybe I want to hang out at my hotel room in between costumes and attend a panel in between. I don't know what's that going to look like. It's kind of exciting to think about.
+Because you don't have to. Because like for me, being in a costume and missing all of the panels maybe I want to hang out at my hotel room in between costumes and attend a panel in between. I don't know. What's that going to look like? It's kind of exciting to think about.
 
 [00:06:06] Norm:  
 Yeah. Have you participated in the cosplay tracks of virtual cons, the masquerades, or any of those panels?

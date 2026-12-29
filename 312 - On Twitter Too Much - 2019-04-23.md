@@ -824,7 +824,7 @@ Come on.
 It was actually walking onto the covenant set, which was the second time I had met and conversed with Ridley, and having him walk in and go, " Good morning, Adam," and my head exploded.
 
 [00:34:03] Michael Green:  
-I had one of those recently. Harrison Ford knows me by he called me Michael Green, like as if it's one word. Which is, I'm like, as nicknames go, I'm like Harrison Ford knows me. All right, that's pretty good.
+I had one of those recently. Harrison Ford knows me by he called me Michael Green, like as if it's one word, which is, I'm like, as nicknames go, I'm like Harrison Ford knows me. All right, that's pretty good.
 
 [00:34:16] Adam:  
 Have you noticed, by the way, what an amazing impression of Harrison Ford Mark Hamill does?

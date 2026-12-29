@@ -518,7 +518,7 @@ So Park City is one of the places I've been there in the summer and the winter, 
 I totally agree.
 
 [00:15:54] Norm:  
-And where do they film Westworld. Was that that was also Utah?
+And where do they film Westworld? Was that - that was also Utah?
 
 [00:15:58] Adam:  
 That's different. Moab,
@@ -599,7 +599,7 @@ Really, really an amazing movie and super important movie. And when you see it, 
 Are these movies accessible on Netflix or?
 
 [00:18:32] Adam:  
-They are in various places. I was all over the place, so I couldn't tell you which any specific one. I know that like some of these foreign movies, can I stream it? Has no idea what you're talking about.
+They are in various places. I was all over the place, so I couldn't tell you which any specific one. I know that like some of these foreign movies, Can I Stream It? has no idea what you're talking about.
 
 [00:18:42] Norm:  
 The service I always point people to is Fandor.
