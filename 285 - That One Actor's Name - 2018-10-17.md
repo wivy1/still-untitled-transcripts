@@ -449,7 +449,7 @@ He no, it came from Angel
 Oh, that’s right.
 
 [00:10:14] Norm:  
-And Joss the Joss Whedon worlds. He also co-wrote Cabin in the Woods, of course, and Cloverfield. He wrote that as well. So very strong screenwriter
+And the Joss Whedon worlds. He also co-wrote Cabin in the Woods, of course, and Cloverfield. He wrote that as well. So very strong screenwriter
 
 [00:10:24] Adam:  
 Big fans of Drew Goddard here on the podcast,

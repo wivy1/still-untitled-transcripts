@@ -1385,7 +1385,7 @@ I think Rogue One.
 Rogue One.
 
 [00:32:17] Will:  
-I mean, Zootopia. Look, you never know what which way the Academy's going to go.
+I mean, Zootopia. Look, you never know which way the Academy's going to go.
 
 [00:32:21] Adam:  
 Did Zootopia win Best Animated Feature?

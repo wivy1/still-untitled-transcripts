@@ -587,7 +587,7 @@ Because it's like both from the architecture of it all, but just also just like 
 It wasn't on my list.
 
 [00:16:07] Adam:  
-When I lived in New York, I used to go to the Empire State Building once a year. That was the only local that ever did that of my friends, but it is it's truly wonderful, and it's an insane view.
+When I lived in New York, I used to go to the Empire State Building once a year. That was the only local that ever did that of my friends, but it's truly wonderful, and it's an insane view.
 
 [00:16:18] Norm:  
 Okay.

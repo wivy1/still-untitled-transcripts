@@ -581,7 +581,7 @@ I'm going to take to a logical extreme because I think we can all agree motion s
 Getting rid of, if the film was shot with grain and you master the grain out, which is, if you denoise the grain you've done a bad thing.
 
 [00:20:38] Norm:  
-And to be fair, it's not just the TV manufacturers do this. Sometimes it's the studios themselves as they release their remaster versions.
+And to be fair, it's not just the TV manufacturers do this. Sometimes it's the studios themselves as they release their remastered versions.
 
 [00:20:46] Will:  
 Well, it’s the remastering houses

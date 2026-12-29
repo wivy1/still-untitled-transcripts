@@ -1694,7 +1694,7 @@ Like, really, I want. Remember when? Who was it? Topher Grace, or supposedly, or
 Topher Grace
 
 [00:37:51] Will:  
-Did
+Did an edit of—
 
 [00:37:51] Adam:  
 Topher Grace
