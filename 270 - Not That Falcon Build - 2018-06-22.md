@@ -974,7 +974,7 @@ Well, at least you don't have the problem with the arms.
 Yes, you wouldn't. Yeah, right. [unclear: Just feet a little / There’s just be the little].
 
 [00:26:44] Norm:  
-You scale it to your. You scale the. You scale the suit to your arm length.
+You scale it to your. You scale the suit to your arm length.
 
 [00:26:47] Will:  
 You build the Tyrannosaurus to fit your arms.

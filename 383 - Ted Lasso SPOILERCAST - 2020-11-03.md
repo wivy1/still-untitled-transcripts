@@ -542,7 +542,7 @@ I'm a Beskar. I'm a Beskar guy.
 Wow. Okay.
 
 [00:39:24] Adam:  
-Yeah, I prefer the. I prefer the. I prefer the latter half of season one armor.
+Yeah, I prefer the latter half of season one armor.
 
 [00:39:29] Norm:  
 Really? Oh, interesting. I am the opposite. I like the more western look. I

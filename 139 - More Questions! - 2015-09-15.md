@@ -770,7 +770,7 @@ Right. Right.
 Growing potatoes, not mining.
 
 [00:23:08] Adam:  
-I love the. I love the universe. I really, I gravitate immediately towards my favorite writer, Raymond Chandler, and want to be in 1950s Philip Marlowe's Los Angeles.
+I love the universe. I really, I gravitate immediately towards my favorite writer, Raymond Chandler, and want to be in 1950s Philip Marlowe's Los Angeles.
 
 [00:23:18] Will:  
 See, I got to go with Hitchhiker's Guide. Oh, yeah. I would be really a Ford Prefect. Yeah, a stringer for the guide.

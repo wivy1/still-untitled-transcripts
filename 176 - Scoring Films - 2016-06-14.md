@@ -566,7 +566,7 @@ Early '90s.
 Wasn't it? Wasn't it like the dawn of indie?
 
 [00:16:33] Adam:  
-Yeah. Gosh, I'm trying to. I'm trying to remember when Boys on the Side actually came out.
+Yeah. Gosh, I'm trying to remember when Boys on the Side actually came out.
 
 [00:16:37] Will:  
 I feel like I saw that when I was in college in the college theater.
