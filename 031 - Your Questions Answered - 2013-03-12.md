@@ -389,7 +389,7 @@ No, but he works hard.
 He works very hard.
 
 [00:12:01] Norm:  
-Well, there you go.
+Well, there -
 
 [00:12:01] Will:  
 But in a limited, in a smart way, so that he has a lot of freedom to do other stuff.
