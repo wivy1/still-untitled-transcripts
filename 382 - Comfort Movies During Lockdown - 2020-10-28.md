@@ -494,13 +494,13 @@ I've never seen West Wing.
 Yes. Okay. Adam, I would love to talk about that.
 
 [00:33:19] Adam:  
-Just -
+Just know -
 
 [00:33:20] Norm:  
 Speaking of stage,
 
 [00:33:21] Adam:  
-The comfort food of the idea that someone in charge actually gives a shit.
+That it's the comfort food of the idea that someone in charge actually gives a shit.
 
 [00:33:25] Norm:  
 And it ties everything we're talking about together in terms of it being Sorkin written for the stage. It is a modern production. They showed in the special the precautions they took. But to lay it out for people who don't know we're obviously big fans of West Wing. We talk a lot endlessly when Will was on specifically, and it's been off the air for so long. And the cast of they've come together a few times for small little things supporting causes here and there, but this is a full-blown HBO Max produced re. They call it a reading, but basically a performance of one of the famous episodes, Hartsfield's Landing.
@@ -569,7 +569,7 @@ Yes, it's not an impression. There are moments where the character comes out, an
 and also there's like my wife and I were chatting about this because there's a way in which John Spencer always had a kind of I've got the power and I know how to utilize it right. Like he's like the keeper of the keys. And there's a way in which Sterling Brown was like a little more open than Spencer was, but he made that work as that character. It was a fundamentally different approach to that kind of power.
 
 [00:36:35] Norm:  
-Yeah, yeah, yeah. The presence absolutely was there, and the cast he blended in with the cast perfectly well. Even though this is all again chicken soup because it is a series and actors and characters that we've seen for so long. But yeah. It's all done. I mean, it's not one take, right? So even though it's on the stage, they're filming these scenes.
+Yeah, yeah, yeah. The presence absolutely was there, and the cast he blended in with the cast perfectly well. Even though this is all again chicken soup because it is a series and actors and characters that we've seen for so long. But yeah, it's all done. I mean, it's not one take, right? So even though it's on the stage, they're filming these scenes.
 
 [00:36:59] Adam:  
 Oh, they're doing elaborate camera work. They use that that boom camera we saw on Afterlife, where they were getting so much mileage out of this one dolly with like a 40 foot.
