@@ -1078,10 +1078,10 @@ Mad with power now.
 [00:24:21] Norm:  
 Yeah, as post credit was a play on the Spider-Man pointing at Spider-Man meme from the cartoon.
 
-[00:24:21] Will:  
+[00:24:27] Will:  
 Oh, okay.
 
-[00:24:21] Norm:  
+[00:24:28] Norm:  
 And also bringing in Spider-Man 2099.
 
 [00:24:32] Ben:  

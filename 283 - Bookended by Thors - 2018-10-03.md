@@ -661,11 +661,11 @@ Yeah, I think. Yeah,
 [00:17:49] Will:  
 Yeah, yeah. I saw clips from your talk with the MythBusters Junior kids
 
-[00:17:49] Adam:  
+[00:17:54] Adam:  
 At Maker World Maker Faire
 
-[00:17:49] Will:  
-A few weeks ago. They popped up. They started popping up online last week, and those were. Like those kids are super duper smart.
+[00:17:55] Will:  
+A few weeks ago. They popped up. They started popping up online last week, and those were... Like those kids are super duper smart.
 
 [00:18:02] Adam:  
 Are they great?

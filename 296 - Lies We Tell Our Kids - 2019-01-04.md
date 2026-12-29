@@ -1064,7 +1064,7 @@ And
 She's like, "Are you like getting breathless about geometry?" And I'm like, "Yes, baby, I am."
 
 [00:31:58] Norm:  
-That's so good. That's awesome. Netflix also has a new show about it's like their version of Hoarders. It's called Tidying Up.
+That's so good. That's awesome. Netflix also has a new show about... It's like their version of Hoarders. It's called Tidying Up.
 
 [00:32:05] Adam:  
 Oh, it's Oh Marie Kondo. Yeah,

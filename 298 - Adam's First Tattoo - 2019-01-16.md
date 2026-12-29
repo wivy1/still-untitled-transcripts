@@ -686,13 +686,13 @@ Yes, Jason X. Yes, but I'm very excited because he's a very competent writer dir
 Fallout is phenomenal. I want to watch it again. So what else did we say we were going to talk about? Or have we covered almost everything?
 
 [00:24:21] Norm:  
-I think we’ve Covered everything. I mean, Spider Verse is it's just we don't. It's not. We're not going full spoiler cast on it.
+I think we’ve covered everything. I mean, Spider Verse is... it's just... we don't... It's not... We're not going full spoiler cast on it.
 
 [00:24:27] Adam:  
 No,
 
 [00:24:27] Norm:  
-Right now, it’s a wholehearted recommendation. It's one of those things. Definitely. I don't think you need to see it in 3D.
+Right now, it’s a wholehearted recommendation. It's one of those things... Definitely, I don't think you need to see it in 3D.
 
 [00:24:33] Adam:  
 No, it's funny. I watched it in 2D, and there are artifacts. They play around with the look of the red green shift in 3D for background characters in the film.
