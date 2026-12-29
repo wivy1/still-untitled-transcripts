@@ -809,7 +809,7 @@ Awesome.
 Uncomfortable pause. I think that's a reasonable place to stop.
 
 [00:43:06] Norm:  
-All right. We will see you hopefully next week. then. Thanks for everyone's time, and we'll see everyone later.
+All right. We will see you hopefully next week then. Thanks for everyone's time, and we'll see everyone later.
 
 [00:43:15] Will:  
 Have a good morning, guys. I'm gonna go put on pants now.

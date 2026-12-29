@@ -713,7 +713,7 @@ No, no, no. So earlier this week Apple announced and released a case for the iPh
 Not the six plus.
 
 [00:23:31] Norm:  
-Uh, not the six plus, and it's partially maybe to address the concerns that a lot of people have that their iPhone sixes don't have the new ones. Sixes don't last as long. People are obviously using their phones more. It's a crowded market. You can get the Mophie. It's a very popular battery. case.
+Uh, not the six plus, and it's partially maybe to address the concerns that a lot of people have that their iPhone sixes don't have the new ones. Sixes don't last as long. People are obviously using their phones more. It's a crowded market. You can get the Mophie. It's a very popular battery case.
 
 [00:23:46] Adam:  
 There's many, many, many. Yeah,
@@ -1325,7 +1325,7 @@ Right. I know, but I unless someone wants to give me a ticket,
 If we don't get a babysitter, I have a ticket for the 17th.
 
 [00:36:16] Adam:  
-Okay. maybe I’ll go see it as well.
+Okay. Maybe I’ll go see it as well.
 
 [00:36:18] Will:  
 Yeah. It turns out. Let me tell you who thought. Getting a babysitter on Star Wars release day. We put in a request four months ago.
@@ -1430,7 +1430,7 @@ Right.
 That they’ve been making.
 
 [00:38:18] Adam:  
-I made. I saw two Leatherman holsters on the tour that people had made and showed me their versions. of.
+I made. I saw two Leatherman holsters on the tour that people had made and showed me their versions of -
 
 [00:38:23] Norm:  
 People are emailing. So please send us more of those photos.

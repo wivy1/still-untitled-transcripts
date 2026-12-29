@@ -68,7 +68,7 @@ Were influenced by the mecha anime craze in Japan, and I didn't know that there 
 It’s like armor.
 
 [00:01:27] Norm:  
-Right. Right. and then there's also just straight up giant robots. I guess Transformers would be different because
+Right. Right. And then there's also just straight up giant robots. I guess Transformers would be different because
 
 [00:01:32] Adam:  
 Okay,

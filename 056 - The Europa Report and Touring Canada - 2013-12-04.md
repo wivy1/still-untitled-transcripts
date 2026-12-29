@@ -686,7 +686,7 @@ Minneapolis. Minneapolis tonight. Milwaukee tomorrow. I'm not sure where after t
 Are you gonna go get pork buns? What's your food strategy for New York?
 
 [00:24:43] Adam:  
-Oh my goodness, my I haven't even thought about the food strategy for New York. I have so much press and meetings during the day. My only thinking was that I really wanted to get to do a couple of stores that I love while I'm there. The Paul Smith store on 5th Avenue is one of my favorite places in the world. So I haven't even thought of a New York food strategy, and I really need to. Oh, it's time. Yeah, it's time to reach out.  to some folks.
+Oh my goodness, my I haven't even thought about the food strategy for New York. I have so much press and meetings during the day. My only thinking was that I really wanted to get to do a couple of stores that I love while I'm there. The Paul Smith store on 5th Avenue is one of my favorite places in the world. So I haven't even thought of a New York food strategy, and I really need to. Oh, it's time. Yeah, it's time to reach out to some folks.
 
 [00:25:05] Will:  
 It's important. Yeah, that's serious business. Well, have a good rest of your trip, Adam, and we'll talk to you soon. I'm sure.

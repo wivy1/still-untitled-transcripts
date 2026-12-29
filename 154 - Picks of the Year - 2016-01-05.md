@@ -92,7 +92,7 @@ Fourth day,
 Fourth day. I want to build something every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
 
 [00:02:27] Norm:  
-There's a psychology to the streak. of continuing to do something, whether it's for fitness or for creating something or making something. Jerry Seinfeld used to do it. He used to have a big calendar on his wall and mark a big X for every day he wrote right a joke. And then if you don't, once you have that hole there, like your brain doesn't want to. No, what bells against it?
+There's a psychology to the streak of continuing to do something, whether it's for fitness or for creating something or making something. Jerry Seinfeld used to do it. He used to have a big calendar on his wall and mark a big X for every day he wrote right a joke. And then if you don't, once you have that hole there, like your brain doesn't want to. No, what bells against it?
 
 [00:02:45] Will:  
 Yeah. I mean, it's never stopping is an important thing.
@@ -833,7 +833,7 @@ It's that. It's so many little moments in that movie stick with me. When he's dr
 The thing about so. Django, I probably [unclear: I watched Django. I watched in the theater / I watched once. I watched it in the theater]
 
 [00:23:04] Adam:  
-Required that I do that every time. someone says Django.
+Required that I do that every time someone says Django.
 
 [00:23:05] Will:  
 It's good. It's contractual. Sorry, but I didn't. I watched it when it came out on video. I don't know if I want to watch Django anymore.

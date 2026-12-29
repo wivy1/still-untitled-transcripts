@@ -416,7 +416,7 @@ Hey, Jeremy! We had Jeremy on MythBusters this week.
 Really?
 
 [00:15:25] Adam:  
-Yep. We had a project. I can't tell too much about it because it won't air for a little while. But I had a project that needed some Arduino programming. My crew understand that we have had many problems with custom-designed things over the years, especially electronics and metering can be quite devilish. However, trusting Jeremy's prowess, I said I want to use this technology to do this, and everyone tried to talk me out of it, and I was like, No, no, no, no, no! I really think this is possible. It's not too difficult. I'm going to bring in this guy, Jeremy. I'll hook him up with my producer, and they will work this out, and then Jeremy can come in and build this thing for us, and it worked. magnificently.
+Yep. We had a project. I can't tell too much about it because it won't air for a little while. But I had a project that needed some Arduino programming. My crew understand that we have had many problems with custom-designed things over the years, especially electronics and metering can be quite devilish. However, trusting Jeremy's prowess, I said I want to use this technology to do this, and everyone tried to talk me out of it, and I was like, No, no, no, no, no! I really think this is possible. It's not too difficult. I'm going to bring in this guy, Jeremy. I'll hook him up with my producer, and they will work this out, and then Jeremy can come in and build this thing for us, and it worked magnificently.
 
 [00:16:07] Will:  
 Oh, that's so good.

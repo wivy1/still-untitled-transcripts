@@ -155,7 +155,7 @@ It was a place where nomadic people came and met.
 Yeah, and now it's this giant metropolis full of some of the most remarkable architecture I have ever seen.
 
 [00:04:35] Will:  
-I mean, I hear you. when you think about Dubai, you think about enormous.
+I mean, I hear you. When you think about Dubai, you think about enormous.
 
 [00:04:38] Norm:  
 Buildings where cars can fly through one and then through another and through another one.

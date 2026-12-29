@@ -695,7 +695,7 @@ What's that?
 It's just Queer Eye because it can be for anyone.
 
 [00:17:57] Will:  
-Oh. is it still the same premise though? Like people with good taste come in and fashion you up.
+Oh. Is it still the same premise though? Like people with good taste come in and fashion you up.
 
 [00:18:02] Adam:  
 It is yes, it is that and the Fab Five, as they call themselves, are an excellent new mix of a large swath of diverse talents and specialties and personalities, and they're great. I've watched episodes one, two, and three. Episode three involves a Trump voting cop.

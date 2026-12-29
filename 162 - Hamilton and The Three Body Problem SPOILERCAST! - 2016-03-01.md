@@ -29,7 +29,7 @@ Paul is dead on it.
 It's a masterpiece.
 
 [00:01:31] Norm:  
-You haven't seen it live. yet.
+You haven't seen it live yet.
 
 [00:01:32] Adam:  
 I haven't seen it live yet.

@@ -65,7 +65,7 @@ I got it from Etsy. A guy named Let's see, I wrote it down. Dellamorteco. D e l 
 Oh wow, I didn't know.
 
 [00:02:04] Norm:  
-Right, he doesn't sell the whole staff; he just sells. the cane top.
+Right, he doesn't sell the whole staff; he just sells the cane top.
 
 [00:02:06] Adam:  
 No, no, no, he does sell a whole staff, absolutely. But he had one cast in stainless, and I bought one from him. And then I just bought the head because I wanted to turn it.

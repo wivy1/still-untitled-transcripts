@@ -239,7 +239,7 @@ I'm not really. This is not my typical flavor of geek. I appreciate it so much w
 Yeah, yeah,
 
 [00:06:43] Simone:  
-In that way. I mean, it's a lot of cute kids. and you’re like, way to go.
+In that way. I mean, it's a lot of cute kids, and you’re like, way to go.
 
 [00:06:48] Adam:  
 I love the kids in a superhero costume,

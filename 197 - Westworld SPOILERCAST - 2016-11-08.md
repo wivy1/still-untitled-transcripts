@@ -152,7 +152,7 @@ like the Death Star, the Star Destroyer, Super Star Destroyer. When we had dozen
 Your pile is of four or seven, yeah, as opposed to 30, you have a lot of small piles to make, and you can't stack them your way.
 
 [00:03:54] Will:  
-I like the small piles. The small piles are very soothing. to me.
+I like the small piles. The small piles are very soothing to me.
 
 [00:03:57] Adam:  
 We I'll tweet this in a few minutes, but Mrs. Julia and I. This is us at the table last night.
@@ -1274,7 +1274,7 @@ Kind of.
 So they own your
 
 [00:36:01] Will:  
-Well half of it. at least.
+Well half of it, at least.
 
 [00:36:02] Norm:  
 They own your DNA.

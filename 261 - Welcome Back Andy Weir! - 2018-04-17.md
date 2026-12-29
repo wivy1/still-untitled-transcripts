@@ -125,7 +125,7 @@ It feels bad, Adam.
 I am not trying to get you to feel bad.
 
 [00:03:15] Andy:  
-No, no, it was a slow dawning. It's basically the story was having problems. the narrative wasn't moving fast enough. The characters are kind of fighting me. It didn't. It just wasn't working, and I kept trying different things to fix it,
+No, no, it was a slow dawning. It's basically the story was having problems. The narrative wasn't moving fast enough. The characters are kind of fighting me. It didn't. It just wasn't working, and I kept trying different things to fix it,
 
 [00:03:15] Unknown speaker (Andy or Adam):  
 Mm-hmm.

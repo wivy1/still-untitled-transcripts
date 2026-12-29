@@ -59,13 +59,13 @@ It's humane. They have the toilet seat covers that have the plastic thing that g
 Automated ass gasket.
 
 [00:03:09] Norm:  
-Wait, they lay out the paper. automatically?
+Wait, they lay out the paper automatically?
 
 [00:03:11] Will:  
 There is a machine on the back of the toilet seat, and when you wave your hand over the top, the ass gasket is on a track around the ring of the toilet seat, and used ass gasket goes into one side, and new ass gasket comes out of the other side.
 
 [00:03:25] Adam:  
-So every now and then, someone has to come and clear out a whole like bin full of used ass. gasket.
+So every now and then, someone has to come and clear out a whole like bin full of used ass gasket.
 
 [00:03:29] Will:  
 I have to imagine that that is that [unclear: It’s]

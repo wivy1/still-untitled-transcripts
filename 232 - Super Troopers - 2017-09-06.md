@@ -893,7 +893,7 @@ Adam, what have you been working on lately? I know last week we talked about the
 Yes, we are. So we just did a video where we were lathing some wooden bowls with a wonderful maker in the East Bay, and that will go up on Tested. I am finishing. I lathe half of a bowl in on that video. I'm finishing that, so I pulled my wood lathe out. This is hilarious because everyone in the Tested crews has come by the shop today and gone: I didn't know you had a wood lathe.
 
 [00:29:09] Norm:  
-Yeah, no, it's a tool you have not used. yet.
+Yeah, no, it's a tool you have not used yet.
 
 [00:29:12] Adam:  
 You guys have no idea what I have shoved into the corners of this place. Ryan says, " Do you have a laminator?" And I said, " Do you need a little one, or do you want like a whole sheet one?"

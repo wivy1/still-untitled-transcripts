@@ -356,7 +356,7 @@ I for my brother got married last year on the beach. It was a beautiful wedding,
 Yeah, the ocean is a portal to death. Of course, it is.
 
 [00:09:04] Rebecca:  
-Right. And so instead, I ended up quoting Sylvia Earle, the oceanographer who has spent the most amount of time under the ocean over. Like she spent like a full year under the ocean. in her time.
+Right. And so instead, I ended up quoting Sylvia Earle, the oceanographer who has spent the most amount of time under the ocean over. Like she spent like a full year under the ocean in her time.
 
 [00:09:17] Adam:  
 She's an aquanaut.
@@ -704,7 +704,7 @@ Those are great stories. Was there one about you in there?
 No,
 
 [00:18:41] Rebecca:  
-Adam Savage came in one day. You'll never believe. it.
+Adam Savage came in one day. You'll never believe it.
 
 [00:18:43] Adam:  
 I am an Excellent restaurant customer. Um, no, there was this guy who was talking about how much his mother could make any circumstance cringeworthy, and he called her a cringe ninja, a crinja.

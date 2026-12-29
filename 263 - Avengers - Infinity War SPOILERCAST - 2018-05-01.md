@@ -1454,7 +1454,7 @@ Yes.
 You'll. You'll. I love it when Loki's like, "Yeah, but I'm okay, boop," and he's Loki's gone.
 
 [00:40:40] Will:  
-I've been falling for 30 minutes. Such a good like that movie. So much of that movie lands so well, and the like that I don't drink like that whole. Yeah, that's a really fantastic. sequence.
+I've been falling for 30 minutes. Such a good like that movie. So much of that movie lands so well, and the like that I don't drink like that whole. Yeah, that's a really fantastic sequence.
 
 [00:40:50] Adam:  
 Ragnarok is completely. I think the most rewatchable film.

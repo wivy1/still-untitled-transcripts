@@ -1070,7 +1070,7 @@ The Dropout.
 And so it has this one. Tell me if this is something you experience about podcasts because they all use inexpensive music.
 
 [00:33:55] Will:  
-Jingle punks. Jingle punks. SoundCloud. Right. There's a bunch of places you get. royalty free music.
+Jingle punks. Jingle punks. SoundCloud. Right. There's a bunch of places you get royalty free music.
 
 [00:33:58] Adam:  
 And we use it on Tested videos too. But one thing about the music that they choose for this podcast is that it'll end up being I'm listening in my car and I drive my Land Cruiser. It's a noisy car, but like the music's going on in the background and the music is just some little thrum of a kind of a rhythmic beat going on. But in a noisy car, it's a nightmare because what it sounds like is every now and then it'll sound like something on my car is rattling because I hear a tink tink tink or I'll hear a mm, mm. And I'll be like, " Is my phone ringing? Is my phone ringing?

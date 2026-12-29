@@ -146,7 +146,7 @@ Yeah.
 The thing you showed me a prototype of the thing that you built, and it is absolutely gorgeous. I can't wait until more people get to see it. That's rad.
 
 [00:06:45] Adam:  
-Well, I mean one of my folks asked me, " What's our privacy policy?" And I was like, " Oh my god, right? I get to actually write out a paragraph about the fact that if you give me your email address and you say you want to... You want to hear updates, that is all that you will ever get from me, and nothing else will ever happen. Not bankruptcy, not dissolution of my company, will ever let me yield that email address to anyone else for any other reason. " And I love that I get to write that. paragraph.
+Well, I mean one of my folks asked me, " What's our privacy policy?" And I was like, " Oh my god, right? I get to actually write out a paragraph about the fact that if you give me your email address and you say you want to... You want to hear updates, that is all that you will ever get from me, and nothing else will ever happen. Not bankruptcy, not dissolution of my company, will ever let me yield that email address to anyone else for any other reason. " And I love that I get to write that paragraph.
 
 [00:07:11] Will:  
 If you get taken to North Korea and people are pulling out your fingernails, are you going to give up these email addresses, Adam?

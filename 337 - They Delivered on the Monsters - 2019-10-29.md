@@ -1265,7 +1265,7 @@ I'm so excited about going to see that.
 Yes.
 
 [00:40:05] Adam:  
-Oh, also, Karina Longworth, you must remember this. is back now. It's been on hiatus since January, and it's I think like a seven-part series on Disney's Song of the South.
+Oh, also, Karina Longworth, You Must Remember This is back now. It's been on hiatus since January, and it's I think like a seven-part series on Disney's Song of the South.
 
 [00:40:19] Will:  
 Wow,

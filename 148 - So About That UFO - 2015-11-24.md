@@ -317,7 +317,7 @@ Right, right, right. And then you are like, wait a minute,
 For not to be a localized thing was the strangest thing to have the record
 
 [00:07:42] Adam:  
-Because it looked so local. to you.
+Because it looked so local to you.
 
 [00:07:43] Norm:  
 It looked so local,

@@ -290,7 +290,7 @@ And he was probably like, oh, you put the earplug in too far. Yeah, that's probl
 Yeah, we, yeah. So he's like, one of the girl, one of the waiter waitresses that probably has tweezers. We'll just stay here.
 
 [00:09:04] Norm:  
-They're big. guys.
+They're big guys.
 
 [00:09:04] Will:  
 Relax.
@@ -320,7 +320,7 @@ deadmau5 was the special guest
 was playing.
 
 [00:09:26] Adam:  
-And can I just say, not on Dead. Sorry, finish your. story.
+And can I just say, not on Dead. Sorry, finish your story.
 
 [00:09:29] Will:  
 And and he's he's doing this incredibly delicate operation. I'm like one false step. I'm lose hearing in my left ear. I'm trusting a complete random stranger to pull this thing out, so I don't have to go to the emergency room in the middle of my party. So there we go.

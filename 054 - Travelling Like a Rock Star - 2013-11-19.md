@@ -35,7 +35,7 @@ Good morning.
 We were just talking about stuff and things, and you have this reminds me of my youth, actually.
 
 [00:00:23] Adam:  
-It reminds you of because you watched a lot of the Rambo. movies?
+It reminds you of because you watched a lot of the Rambo movies?
 
 [00:00:26] Will:  
 Well, wait. I've never seen. I've never seen Rambo movies. I've never seen.

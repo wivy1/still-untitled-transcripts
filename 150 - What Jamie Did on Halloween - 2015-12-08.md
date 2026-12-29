@@ -98,7 +98,7 @@ People have offered you tickets for the tour.
 Really?
 
 [00:03:13] Norm:  
-Yes. I don't know if you want to take them up on that, but we can discuss it off. podcast.
+Yes. I don't know if you want to take them up on that, but we can discuss it off podcast.
 
 [00:03:16] Adam:  
 Let's discuss this offline because yes is the answer, but I'd be looking at a matinee because

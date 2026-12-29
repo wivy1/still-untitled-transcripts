@@ -920,7 +920,7 @@ Yeah, such good writing.
 Frank Miller is a little crazy too. I mean,
 
 [00:25:02] Adam:  
-Oh. he's a little he's gone a little conservative crazy.
+Oh, he's a little - he's gone a little conservative crazy.
 
 [00:25:05] Will:  
 Well, I think he's always been a little conservative crazy. It's now coming out.

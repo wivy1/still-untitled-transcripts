@@ -974,7 +974,7 @@ Locations.
 Yeah, dream locations.
 
 [00:23:58] Eric Cheng:  
-I mean, the volcano was really.  at the top of my list.
+I mean, the volcano was really at the top of my list.
 
 [00:23:58] Will:  
 Yeah.

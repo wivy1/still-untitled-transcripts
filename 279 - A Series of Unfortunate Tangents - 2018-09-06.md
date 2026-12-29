@@ -113,7 +113,7 @@ And these aren't... It's not like this is seasonal. These are just new modes of 
 Yeah.
 
 [00:02:07] Adam:  
-MythBusters Junior. I was on set for three days out of five every week, and those days changed. the production wrapped. We only went, I think, three or four days over schedule, which is amazing because we really didn't have enough time to make that show. But John Tessier, the showrunner, made it work. And the wrapping was the wrapping it up was super bittersweet. I I'm going to miss these kids so much. I the kids I gave them all black EDC bags.
+MythBusters Junior. I was on set for three days out of five every week, and those days changed. The production wrapped. We only went, I think, three or four days over schedule, which is amazing because we really didn't have enough time to make that show. But John Tessier, the showrunner, made it work. And the wrapping was the wrapping it up was super bittersweet. I I'm going to miss these kids so much. I the kids I gave them all black EDC bags.
 
 [00:02:37] Will:  
 Oh, nice.

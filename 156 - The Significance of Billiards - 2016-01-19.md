@@ -338,7 +338,7 @@ This is what your special lady friends call it
 That’s what it calls it, - the [unclear: mass matrium / masamitorium].
 
 [00:08:10] Adam:  
-That is the best non sequitur. I know it's a sequitur, but it felt like a non. sequitur.
+That is the best non sequitur. I know it's a sequitur, but it felt like a non sequitur.
 
 [00:08:13] Will:  
 I know what this episode is going to be called.
@@ -380,7 +380,7 @@ Thinking through the table, thinking through, yeah,
 Yeah, yeah, and it is like it is a sport. I mean, there's a conversation.
 
 [00:09:39] Adam:  
-There's a physicality to it, right? No, there's a definite physicality. to it.
+There's a physicality to it, right? No, there's a definite physicality to it.
 
 [00:09:42] Will:  
 Muscle control matters, but it is something that anyone can learn. And so he taught me when I was probably 14 years old, 13 years old, and we every time we went over at his house, we would play for a few hours, and I mean, we would actually play until he was kind of sick of playing. He'd be like, " Well, I'm going to go do something else now. You guys can keep playing if you want."
@@ -749,7 +749,7 @@ Yeah, tell me your pool stories.
 Love your family. Have some pie. Go play some pool.
 
 [00:26:19] Will:  
-I have one more pool. story.
+I have one more pool story.
 
 [00:26:21] Adam:  
 I am going to find some pool halls on the road, by the way. So tell me your one more pool. One more thing, your Steve Jobs moment.

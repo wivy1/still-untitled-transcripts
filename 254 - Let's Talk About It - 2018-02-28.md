@@ -17,7 +17,7 @@ And I am Norm.
 Hey guys, how are you all doing this lovely Tuesday morning?
 
 [00:00:37] Adam:  
-Doing really good. Doing really good. Yeah. Having A productive week. A lot of planning and plotting. in the cave this week,
+Doing really good. Doing really good. Yeah. Having a productive week. A lot of planning and plotting in the cave this week,
 
 [00:00:43] Will:  
 That's good.

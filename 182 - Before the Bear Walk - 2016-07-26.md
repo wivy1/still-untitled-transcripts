@@ -863,7 +863,7 @@ Yeah, I'm a sucker for astronauts. I would, yeah, I would feel like a million bu
 Excellent.
 
 [00:33:24] Norm:  
-We'll get that. we’ll get started on that.
+We'll get that. We’ll get started on that.
 
 [00:33:25] Adam:  
 We can make that happen.
@@ -875,7 +875,7 @@ Yes! All right. Well, hope everyone's been out there has been enjoying our Comic
 Norm, I can tell you're a little tired.
 
 [00:33:36] Norm:  
-I'm just a little. bit.
+I'm just a little bit.
 
 [00:33:37] Adam:  
 I can see the edges of your armor.

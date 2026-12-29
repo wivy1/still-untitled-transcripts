@@ -680,7 +680,7 @@ Yeah.
 So you think it's the same team that made Baby Yoda, the Baby Yoda puppet?
 
 [00:15:49] Norm:  
-No, I don't. I don't think it's the same team. but.
+No, I don't. I don't think it's the same team, but -
 
 [00:15:51] Adam:  
 Hey, if you work on the team that made Baby Yoda. Can you... Can you bring Baby Yoda to the cave so we could shoot a video about it?

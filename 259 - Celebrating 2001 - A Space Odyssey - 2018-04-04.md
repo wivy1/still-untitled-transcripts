@@ -860,7 +860,7 @@ In almost every scene that is not specifically, basically, every human based sce
 I mean, the ham sandwich does come into play.
 
 [00:21:14] Adam:  
-The ham sandwiches that Floyd Heywood Floyd eats with his crew on the way to Tycho. Yes, it’s true. And. by the way, I love the fact that on the moon in the future, they like. Well, we called Tycho base, but we've just got the machine. Like,
+The ham sandwiches that Floyd Heywood Floyd eats with his crew on the way to Tycho. Yes, it’s true. And by the way, I love the fact that on the moon in the future, they like. Well, we called Tycho base, but we've just got the machine. Like,
 
 [00:21:28] Will:  
 Like, look! If you look at, it's fascinating to look at like late '60s science fiction, including 2001, the Charlton Heston trio with Planet of the Apes and Omega Man and Soylent Green, and see which of the tiny bits of these films they got right, right? Like, there's they're real close on a lot of stuff, but just you know, the AT and T video phone terminal in the airport,

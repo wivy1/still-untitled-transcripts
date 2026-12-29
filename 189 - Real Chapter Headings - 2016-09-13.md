@@ -1298,7 +1298,7 @@ Like I'm, it's ringing through my head ever since.
 I heard Sammus at XOXO this weekend. She did a little performance during her talk. It's unbelievable, and I listened to all of her albums on the way back and was just blown away. I'll I'll play yeah
 
 [00:33:06] Adam:  
-Awesome. yeah I want to hear
+Awesome. Yeah, I want to hear
 
 [00:33:07] Will:  
 Okay

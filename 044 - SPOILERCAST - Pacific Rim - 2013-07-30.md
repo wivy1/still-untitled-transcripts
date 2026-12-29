@@ -815,7 +815,7 @@ I have no idea.
 Yeah. I saw. I got to see the black armor on the floor at Comic Con. It was in the corner of the Legacy booth, and I mean, it's just up close. Like a lot of times, you see the actual props and they don't hold up, and that stuff is so gorgeous.
 
 [00:23:14] Adam:  
-No, no, no. Those guys, yeah. Again, we spent some time with the guys from Legacy at Comic Con Yeah. because they built that robot for Wired. The detail work that they do, that they put in, like you can't even see, but it really lends out of the corner of your eye just all this perfect industrial veracity to it.
+No, no, no. Those guys, yeah. Again, we spent some time with the guys from Legacy at Comic Con - yeah - because they built that robot for Wired. The detail work that they do, that they put in, like you can't even see, but it really lends out of the corner of your eye just all this perfect industrial veracity to it.
 
 [00:23:32] Will:  
 Well, and yeah, the thing that they said in the video with the robot will be up probably later this week. I would think maybe next week. I can't remember when we have it on the schedule, but like. Their goal is to make it look, make it real, make something that would work if it were real, even if it's a giant robot with a dude inside. So, yeah, it was it's pretty amazing. You should go see the movie. Don't go in. Don't expect you're not going to see. It's not the Citizen Kane.

@@ -1292,7 +1292,7 @@ Oh My God, I love little kids can dress up as Will's avatar. for Halloween.
 Yeah, you could blow it up if you want to get crazy.
 
 [00:35:52] Norm:  
-Wow. I have one of those already. as well. So I’m okay.
+Wow. I have one of those already as well. So I’m okay.
 
 [00:35:56] Will:  
 Is it just sitting in your bedroom looking at you?

@@ -704,7 +704,7 @@ R two D
 Two in R2,
 
 [00:23:09] Adam:  
-You kind of imagine. looking at it-
+You kind of imagine looking at it-
 
 [00:23:13] Norm:  
 There's in the teaser trailer, and I believe in the trailer, there's a brief shot of a fire at night, and you see R2

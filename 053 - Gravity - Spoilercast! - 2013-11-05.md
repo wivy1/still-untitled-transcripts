@@ -668,7 +668,7 @@ Stop breathing so hard. Stop breathing so hard.
 Stop breathing so hard.
 
 [00:16:47] Will:  
-Stop breathing.  so hard.
+Stop breathing so hard.
 
 [00:16:48] Adam:  
 And that's the soundtrack of that 18 minutes. Is her?
@@ -1505,7 +1505,7 @@ Well, he's not going to say.
 Yeah, he's not going to say. So it's whatever you want it to be. I personally want her to survive, so that's the way I accept it. No,
 
 [00:41:35] Will:  
-You reject my reality and make your own. Okay, I see how.  it is.
+You reject my reality and make your own. Okay, I see how it is.
 
 [00:41:38] Adam:  
 Don't use my own catchphrases against me. I actually had to say that to my mom. Mom, don't use my catchphrases. Mom, don't use my own catchphrases against me.

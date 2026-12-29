@@ -230,7 +230,7 @@ They're terrifying
 And much more like a wakeboard or a snowboard, where you're kind of gently carving because the wheel's a little bit underinflated, maybe, and you kind of rock from side to side.
 
 [00:07:37] Adam:  
-It also means that this giant wheel also means that it takes obstacles beautifully. Like I've ridden over stones and pieces of wood and short curbs like an inch. And it you just don't even feel. it.
+It also means that this giant wheel also means that it takes obstacles beautifully. Like I've ridden over stones and pieces of wood and short curbs like an inch. And it you just don't even feel it.
 
 [00:07:48] Will:  
 I assume those handicap ramps with like the texturing stuff, the [unclear: bum bum bum bum bum/bum bum bum bum/bump bump bump bump], that if you hit on a skateboard would be unpleasant. But okay with this,
@@ -980,7 +980,7 @@ Yes, maybe.
 I mean, unless they’re carrying iPads. I don't know. Yeah,
 
 [00:28:59] Norm:  
-I think my only problem structurally, and I love everything in this book, is I wish the third part was just a separate book that he didn't feel bound by the fact that he needed to put everything. in the third.
+I think my only problem structurally, and I love everything in this book, is I wish the third part was just a separate book that he didn't feel bound by the fact that he needed to put everything in the third.
 
 [00:29:09] Adam:  
 Well, but I didn’t want to end after the second part.
@@ -1091,7 +1091,7 @@ I only know in the book the first and last pages. There's one. Weta did drawings
 And the cradle and Izzy are beautiful.
 
 [00:31:50] Norm:  
-These are weta artists, but I don't think there's any other. illustrations.
+These are weta artists, but I don't think there's any other illustrations.
 
 [00:31:54] Adam:  
 Are there prints of those you can buy?

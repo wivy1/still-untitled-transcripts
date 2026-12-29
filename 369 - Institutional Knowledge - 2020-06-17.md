@@ -20,7 +20,7 @@ Hello, gentlemen.
 Hello, gentlemen.
 
 [00:00:07] Will:  
-Hello, Norm. you were wearing the same T-shirt last week.
+Hello, Norm. You were wearing the same T-shirt last week.
 
 [00:00:11] Norm:  
 Ah, shoot! It's my Tuesday T-shirt. Routines are important. Routines are really important these days. That's what I'm finding.

@@ -1343,7 +1343,7 @@ And when everyone said, " Oh, they're doing Civil War the movie. Oh, they have t
 They didn’t use it that way.
 
 [00:32:33] Norm:  
-They didn't because it was more of a cameo role to just bring him. in to even out the sides.
+They didn't because it was more of a cameo role to just bring him in to even out the sides.
 
 [00:32:37] Adam:  
 I think
