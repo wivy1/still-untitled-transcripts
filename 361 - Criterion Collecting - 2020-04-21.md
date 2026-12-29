@@ -152,7 +152,7 @@ That is my IBM Selectric, which is on the fritz right now, and I'm talking to a 
 Is it the one with the macro knob, or is it the secretary model, or is it just the typer?
 
 [00:10:57] Adam:  
-It is a it is the correcting Selectric two.
+It is the correcting Selectric two.
 
 [00:11:02] Will:  
 Oh yeah, that.

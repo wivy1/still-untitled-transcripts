@@ -206,7 +206,7 @@ Right? Yeah.
 Like the Onewheel is the smarter way to get around New York than if you're frustrated by cars.
 
 [00:04:13] Adam:  
-Also, to be clear, I was staying on I was staying in Times Square.
+Also, to be clear, I was staying in Times Square.
 
 [00:04:17] Norm:  
 Yeah.

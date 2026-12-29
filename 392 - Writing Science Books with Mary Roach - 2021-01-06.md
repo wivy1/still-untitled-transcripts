@@ -32,7 +32,7 @@ They wanted us to talk about. I was. I had my suits. They wanted us to talk abou
 I did that. Yeah. That's my fault. That's my fault. I'm. I think because I got excited, I tried to be a maker, and I made a replica. I did my Adam Savage thing. I made a replica of a fecal bag an Apollo era fecal bag, but it was not nearly as high fidelity as had you made an Apollo era fecal bag.
 
 [00:01:00] Adam:  
-But I was just thinking about the other that the other day because I was actually going through my space folder of inspiration, and I have a folder labeled " Things I Might Build One Day," and I found the spatula. I have pictures of the spatula that they use on the shuttle that they used on the shuttle, and it's a normal kitchen spatula that's been attached to a piece of folding aluminum. And it's really easy to build. I'm going to build it as a one day build.
+But I was just thinking about that the other day because I was actually going through my space folder of inspiration, and I have a folder labeled " Things I Might Build One Day," and I found the spatula. I have pictures of the spatula that they use on the shuttle that they used on the shuttle, and it's a normal kitchen spatula that's been attached to a piece of folding aluminum. And it's really easy to build. I'm going to build it as a one day build.
 
 [00:01:31] Mary Roach:  
 Okay, wait, wait, wait.

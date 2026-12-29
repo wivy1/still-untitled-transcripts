@@ -332,7 +332,7 @@ Ronin, I can't give any -
 You don't like Ronin? That's the Mamet film that you don't like?
 
 [00:22:55] Adam:  
-Ronin, Ronin does Ronin commits this. This cardinal sin, which is the I have a friend who can't abide movies that have the title of the movie in the movie.
+Ronin, Ronin does Ronin commits this. This cardinal sin, which is the - I have a friend who can't abide movies that have the title of the movie in the movie.
 
 [00:23:10] Will:  
 Oh,
