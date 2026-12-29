@@ -155,7 +155,7 @@ Yeah, but it's so hard to evenly space the lights.
 Yeah. Like you start wrapping them, and you think that you have enough, and then you get to the top, and it's right, or it's like way too dense at the top.
 
 [00:03:41] Adam:  
-By the time we stopped using real trees, I it took six strings to achieve a level of light satisfied, of me being satisfied with the lighting. And I actually, I this is a whole bit in the book, but the way I would wrapped it up one year is I walked around with a poster tube, wrapping up the lights on the poster tube, and then every other year, all I had to do is walk the opposite direction around the tree at the beginning of the season, and the opposite direction on the at the end of the season, and it was ready to go.
+By the time we stopped using real trees, I it took six strings to achieve a level of light satisfied - of me being satisfied with the lighting. And I actually, I this is a whole bit in the book, but the way I would - I wrapped it up one year is I walked around with a poster tube, wrapping up the lights on the poster tube, and then every other year, all I had to do is walk the opposite direction around the tree at the beginning of the season, and the opposite direction on the at the end of the season, and it was ready to go.
 
 [00:04:10] Norm:  
 Go with the thick poster tubes that you get for like the 24 by 36 posters, four-inch ones. They have a little notch so you can put the plug into the top, and you can fit many strands on that. But you're right; the spacing is tough, especially if you have light strands that are like multi-pattern.

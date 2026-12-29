@@ -911,13 +911,13 @@ I don't know.
 Low, low, low, low price of 885,000.
 
 [00:34:12] Adam:  
-So, yeah, the first film that got Steven - I'm going to tell a story that ties back into this. The first movie that Steven Soderbergh got famous for was * Sex, Lies, and Videotape*, which is a masterpiece and is still a wonderful and weird and intense movie. And it stars Peter Gallagher, Andie MacDowell, Laura San Giacomo, and. Come on, the guy, James Spader. Excuse me. And Spader,
+So, yeah, the first film that got Steven - I'm going to tell a story that ties back into this. The first movie that Steven Soderbergh got famous for was *Sex, Lies, and Videotape*, which is a masterpiece and is still a wonderful and weird and intense movie. And it stars Peter Gallagher, Andie MacDowell, Laura San Giacomo, and... Come on, the guy, James Spader. Excuse me. And Spader,
 
 [00:34:39] Norm:  
 Ultron.
 
 [00:34:39] Adam:  
-Spader, yes. Spader is great. Spader's terrific in this movie. But Soderbergh wrote a book about the making of the movie, and he talked about the rehearsal process with Spader. And one of the things Spader, the actor, told Soderbergh was in the rehearsal process, "Listen, there's going to be a point in this process when the character becomes mine and not yours, and it's the point at which I'm going to be layering in the stuff that that becomes mine as an artist to weave into what you've built." Yeah. And I really loved the consciousness that he had about that, and it is exactly the same place I'm at with the Falcon. There's a point at which this is not a prop replica as much as it is my sculpture about the prop replica. And I know that is a super fine, fine distinction. Adam Rogers from Wired and I were talking about it the other night because it's one of our favorite subjects to sit around and talk about.
+Spader, yes. Spader is great. Spader's terrific in this movie. But Soderbergh wrote a book about the making of the movie, and he talked about the rehearsal process with Spader. And one of the things Spader, the actor, told Soderbergh was in the rehearsal process, "Listen, there's going to be a point in this process when the character becomes mine and not yours, and it's the point at which I'm going to be layering in the stuff that becomes mine as an artist to weave into what you've built." Yeah. And I really love the consciousness that he had about that, and it is exactly the same place I'm at with the Falcon. There's a point at which this is not a prop replica as much as it is my sculpture about the prop replica. And I know that is a super fine, fine distinction. Adam Rogers from Wired and I were talking about it the other night because it's one of our favorite subjects to sit around and talk about.
 
 [00:35:37] Kishore:  
 Does your language change then too? Do you say this is my Falcon as opposed to the Falcon?

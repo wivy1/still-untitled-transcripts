@@ -368,7 +368,7 @@ And everything gets packed. So literally, all I have to do is get out of bed, ta
 Oh, okay. Okay, okay, okay.
 
 [00:11:05] Adam:  
-So I was downstairs in two minutes to find out.
+So I was downstairs in two minutes to find out -
 
 [00:11:07] Will:  
 Brush your teeth, right?
