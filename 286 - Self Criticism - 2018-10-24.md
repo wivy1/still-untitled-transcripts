@@ -793,7 +793,7 @@ And I felt like the filmmakers put themselves into that more than I am comfortab
 [00:32:47] Will:  
 No.
 
-[00:32:47] Norm:  
+[00:32:48] Norm:  
 What's Interrotron?
 
 [00:32:49] Will:  

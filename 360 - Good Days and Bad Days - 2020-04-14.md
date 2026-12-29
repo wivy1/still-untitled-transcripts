@@ -683,7 +683,7 @@ Trolls World Tour is just really, really just - you are gonna Trolls World Tour 
 Will you send a list? I'd love to.
 
 [00:31:40] Norm:  
-I'll send a list. Yeah, I'll send a list, and then we'll also put out there for people if there is something that they want to suggest that they want to hear our thoughts on. They can post in the comments, and we'll have six days to go watch it and then talk about it. Yeah.
+I'll send a list. Yeah, I'll send a list, and then we'll also put out there for people if there is something that they want to suggest that they want to hear our thoughts on, they can post in the comments, and we'll have six days to go watch it and then talk about it. Yeah.
 
 [00:31:54] Will:  
 Did we ever do a? I don't think we were doing spoiler casts for like the earlier MCU movies, were we? Did we? Did we like? Did we do a Winter Soldier spoiler cast? I feel like maybe we
