@@ -479,7 +479,7 @@ Using hard drives, yeah.
 There you go. I'm trying to think. Oh, like so, what about like hardwood and leather and stuff like that? Because that that stuff seems to be pretty regional.
 
 [00:12:51] Adam:  
-It does. It is pretty regional. There are, again, here, you got to do some legwork on that. In San Francisco, I learned from driving around, and this is also some, a weird thing about my personality. Sometimes when I'm bored and I don't have anything to do, I like to drive through industrial areas.
+It does. It is pretty regional. There are, again, here, you got to do some legwork on that. In San Francisco, I learned from driving around, and this is also a weird thing about my personality. Sometimes when I'm bored and I don't have anything to do, I like to drive through industrial areas.
 
 [00:13:11] Will:  
 Okay.
@@ -818,7 +818,7 @@ My dad used to go. They'd say, "Can we have your phone number?" My dad would go,
 You don't need my phone number. Anything else?
 
 [00:24:46] Adam:  
-But sorry, so I just I can't stress enough that if you can get a hold of an old Grainger, Grainger is another place.
+But sorry, so I can't stress enough that if you can get a hold of an old Grainger - Grainger is another place.
 
 [00:24:52] Will:  
 Oh, Grainger's great.

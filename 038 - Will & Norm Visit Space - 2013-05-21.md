@@ -272,7 +272,7 @@ But it's just like LCDs jammed into these places where CRTs used to be.
 Right. So it burns cooler.
 
 [00:06:19] Will:  
-Yeah, it's cooler in there, and they're not hooked up to mainframes or anything anymore. They're all hooked up to PCs. But it is, it's not taking advantage of the form factors that we have available today. So they've designed this new thing called 21MCC. Is that it?
+Yeah, it's cooler in there, and they're not hooked up to mainframes or anything anymore. They're all hooked up to PCs. But it's not taking advantage of the form factors that we have available today. So they've designed this new thing called 21MCC. Is that it?
 
 [00:06:33] Norm:  
 For 21st century -
@@ -389,7 +389,7 @@ I think it's 100. It's even a little bit bigger than that. But yeah, it's so dee
 Right.
 
 [00:08:48] Will:  
-Like it's that, it's kind of super clear. So we talked to him about, about what it's like to dive in the pool because they have a whole team, support team with astronauts when they're training for ISS. What else do we do?
+Like it's that, it's kind of super clear. So we talked to him about what it's like to dive in the pool because they have a whole team, support team with astronauts when they're training for ISS. What else do we do?
 
 [00:08:57] Adam:  
 They have special spacesuits that they wear for those.
@@ -397,11 +397,8 @@ They have special spacesuits that they wear for those.
 [00:08:59] Will:  
 No, no.
 
-[00:09:00] Adam:  
-Same spacesuits.
-
-[00:09:01] Norm:  
-Really? But it is just because -
+[00:09:00] Norm:  
+They thought they did. Really? But it is just because -
 
 [00:09:03] Adam:  
 Oh right, because they're custom made for each of them, so you might as well be wearing your.

@@ -728,13 +728,13 @@ Out of college. Because I mean, odds are you're going to end up doing something 
 And in that case, also we can talk just very briefly about the egregious cost of college, which is ridiculous and angers me every time I think about it.
 
 [00:24:28] Will:  
-Yeah, $60,000 now for
+Yeah, $60,000 now for -
 
 [00:24:29] Adam:  
 Ridiculous. And there's a really good argument to be made for something my wife and a bunch of my friends did, which was go to a really inexpensive school for the first couple of years to figure out what the hell it is that you're somewhat interested in.
 
 [00:24:41] Will:  
-Yeah, or take a year off and get a like find a job and like
+Yeah, or take a year off and find a job and like -
 
 [00:24:45] Adam:  
 That's fantastic to do.

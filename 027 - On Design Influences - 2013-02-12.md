@@ -728,10 +728,10 @@ It took a while for people to learn how to sit back and tackle the problem of do
 And it's happening right now with video.
 
 [00:20:08] Adam:  
-It totally is happening right now with video. So my big influences are like that, and you guys at home can't see the rest of our house, my house, but my wife's and my big influence is the fact that we're living in a mid-century modern as evidenced by the Don Draper couch you guys are sitting on.
+It totally is happening right now with video. So my big influences are like that, and you guys at home can't see the rest of our house, my house, but my wife's and my big influence is mid-century modern as evidenced by the Don Draper couch you guys are sitting on.
 
 [00:20:25] Will:  
-Yeah, there's a, this is, there's a lot of Mad Men here.
+Yeah, there's a lot of Mad Men here.
 
 [00:20:27] Adam:  
 Yes, and we love the clean lines of that. Now I have a friend who is very, very almost sternly attached to that aesthetic to the degree that he doesn't mind a piece of furniture that's not comfortable as long as it's beautiful.
