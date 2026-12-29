@@ -1034,7 +1034,7 @@ Yeah,
 It was so good.
 
 [00:28:05] Adam:  
-Really, really cool. The crushed velvet for the inside of the mouth lent that specular wet look that was really cool. The crushed velvet on the outside, which was slightly brown, made it really look kind of oily in a way that felt terrific. And honestly. If I was going to make this film, this costume for a live action film, there are a bunch of small things I might alter in terms of its internal structure. I might give it more of an internal structure that undulated or moved, but I could not be happier with the effect of this.
+Really, really cool. The crushed velvet for the inside of the mouth lent that specular wet look that was really cool. The crushed velvet on the outside, which was slightly brown, made it really look kind of oily in a way that felt terrific. And honestly, if I was going to make this film, this costume for a live action film, there are a bunch of small things I might alter in terms of its internal structure. I might give it more of an internal structure that undulated or moved, but I could not be happier with the effect of this.
 
 [00:28:34] Will:  
 Yeah, like it seems like there's some stuff you could do at the mechanism that would make it more fiddly for production, but for a walk, but acceptable for production.

@@ -1976,7 +1976,7 @@ I just I was I expected that to be a point that somebody died
 Oh interesting yeah
 
 [00:45:37] Norm:  
-So big fight the big three walk up there's a great little montage which calls back to the first time they fought each other in the forest
+So big fight the big three walk up. There's a great little montage which calls back to the first time they fought each other in the forest
 
 [00:45:44] Adam:  
 Yeah

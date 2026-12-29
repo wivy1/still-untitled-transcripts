@@ -299,7 +299,7 @@ Well you mentioned John Knoll and I wanted to segue quickly the Mandalorian gall
 Oh, it did? Ooh.
 
 [00:08:42] Norm:  
-And the eighth episode might be my favorite because it's called Connections it's all about the hidden Easter eggs and stories about the making and so you hear things like Mark Hamill voiced a robot a droid
+And the eighth episode might be my favorite because it's called Connections. It's all about the hidden Easter eggs and stories about the making and so you hear things like Mark Hamill voiced a robot a droid
 
 [00:08:54] Adam:  
 I heard about that the bartender right

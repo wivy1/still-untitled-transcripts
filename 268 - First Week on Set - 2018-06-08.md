@@ -314,7 +314,7 @@ We still they still have all their hands
 So well done
 
 [00:08:36] Adam:  
-It's really great it's going really really great
+It's really great. It's going really really great
 
 [00:08:38] Will:  
 It's really cool

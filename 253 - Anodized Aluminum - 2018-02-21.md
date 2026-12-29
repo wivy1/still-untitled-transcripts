@@ -1367,7 +1367,7 @@ One of the things I realized is that you people don't sell birch beer on the Wes
 Oh,
 
 [00:35:40] Will:  
-That's a thing that I always had when I was a kid growing up because you got it in DC. It's like a little spicier root beer, right? Like it’s, it’s got a little more nutmeg
+That's a thing that I always had when I was a kid growing up because you got it in DC. It's like a little spicier root beer, right? Like it’s got a little more nutmeg
 
 [00:35:47] Adam:  
 Sarsaparilla is one branch of root beer and birch beer is another branch.

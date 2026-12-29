@@ -1397,7 +1397,7 @@ And they also wrote this knowing, not with no intention to seed another film.
 Of course. Well, yeah, you, they, you say that, but no, no.
 
 [00:39:34] Norm:  
-There’s, there’s very clearly like the bigger world.
+There’s very clearly like the bigger world.
 
 [00:39:37] Adam:  
 I actually could see at least three movies that could come out of this.

@@ -755,7 +755,7 @@ I know that based on your embargo, you can only talk about your emotions. I'm no
 I will. I'm not sure I could replicate it, but I did turn to the person next to me, and both of us had the same. response was that was really great, right? Like you can't, you don't know. Sometimes you don't. Sometimes a movie can be so overwhelming, you don't realize that that the plot had giant holes in it. I've spent a lot of this week sort of unpacking. Like, no, that really works. Okay, that one's weird, but that's cool. And wow, oh, it's so beautiful. Yeah, right, like that. So that's what a lot of us were doing in that screening room.
 
 [00:38:39] Mark:  
-Yeah, there’s, there’s nothing worse than walking out of a movie trying to convince yourself that you like. That you like it, let alone love it.
+Yeah, there’s nothing worse than walking out of a movie trying to convince yourself that you like. That you like it, let alone love it.
 
 [00:38:45] Unknown speaker (Adam or Mark):  
 And I've been there too.

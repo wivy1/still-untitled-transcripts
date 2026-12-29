@@ -1574,7 +1574,7 @@ No.
 You're emulsifying with the immersion blender.
 
 [00:42:01] Will:  
-Go go yeah. Serious eats. I can't leave this one here. People will be upset. Go to Serious Eats. They have a Kenji's quick Hollandaise. Oh. You put the immersion blender in a cup that just barely fits it with your and pour your melted butter in while you're beating the eggs and it's. It's two minutes.
+Go go yeah. Serious eats. I can't leave this one here. People will be upset. Go to Serious Eats. They have a Kenji's quick Hollandaise. Oh. You put the immersion blender in a cup that just barely fits it with your and pour your melted butter in while you're beating the eggs and it's two minutes.
 
 [00:42:17] Adam:  
 Wow!

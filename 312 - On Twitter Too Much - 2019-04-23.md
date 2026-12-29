@@ -128,7 +128,7 @@ That look on your face. Oh my god! So to keep your feet in, because I've said of
 Actually, but if you want to live through it, still the brace position is provably the best way to survive an airplane crash. I used to think it was BS, but then on MythBusters,
 
 [00:03:32] Michael Green:  
-Yeah, I remember you kept dropping the the frame and and everyone banged the crap out of their shins.
+Yeah, I remember you kept dropping the frame and everyone banged the crap out of their shins.
 
 [00:03:37] Norm:  
 Is there high speed footage of from the perspective of being in an ejector seat being ejected?

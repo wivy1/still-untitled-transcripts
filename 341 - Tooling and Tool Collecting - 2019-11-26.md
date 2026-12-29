@@ -182,7 +182,7 @@ So I just texted him and was like, " I'm on your set." He was like, " Who is thi
 That's amazing! Wow,
 
 [00:07:34] Adam:  
-A super productive visit. Really, really lovely. What they're doing for the Expanse universe in season four is going to be really exciting. I don't even i only know one little thing about season five, and it's blowing my mind. Again, I, that's just a tease, and I have to do that. Yeah, I cannot wait for season four. They have some big, big location shifts in season four, as you can see on the trailer. There's a whole bunch that takes place on the surface of an Earth-like planet and I find myself thinking, even though I haven't seen any of the episodes yet, that this is going to be a little like New Caprica during Battlestar Galactica.
+A super productive visit. Really, really lovely. What they're doing for the Expanse universe in season four is going to be really exciting. I don't even I only know one little thing about season five, and it's blowing my mind. Again, I, that's just a tease, and I have to do that. Yeah, I cannot wait for season four. They have some big, big location shifts in season four, as you can see on the trailer. There's a whole bunch that takes place on the surface of an Earth-like planet and I find myself thinking, even though I haven't seen any of the episodes yet, that this is going to be a little like New Caprica during Battlestar Galactica.
 
 [00:08:16] Zach:  
 Yeah,

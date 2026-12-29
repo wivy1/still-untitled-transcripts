@@ -1460,7 +1460,7 @@ yeah.
 Right, like that. That's a lovely thing to do - to give a character that level of complexity.
 
 [00:39:47] Will:  
-And she clearly loves the husband or the the father for for good reasons.
+And she clearly loves the husband or the father for good reasons.
 
 [00:39:52] Adam:  
 Okay, open question.

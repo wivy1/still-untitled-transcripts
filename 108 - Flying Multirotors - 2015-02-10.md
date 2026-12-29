@@ -266,7 +266,7 @@ Right. You wonder what it's going to be like to get them all in the same room.
 Well, and the added layer that they're a rock band, they're a faux rock band, so they could come out and just decide to be dicks during the interview with you because that's the thing that rock bands do.
 
 [00:06:36] Adam:  
-So, in addition to all this, the Nourse is right around the corner from Traci Des Jardins’ restaurant Jardinière, so I offered to buy them dinner, and I really that was pro forma. I didn't think they would accept because I thought these three cranky old guys they've been in show business forever they don't want to go out to dinner with their moderator.
+So, in addition to all this, the Nourse is right around the corner from Traci Des Jardins’ restaurant Jardinière, so I offered to buy them dinner, and I really that was pro forma. I didn't think they would accept because I thought these three cranky old guys they've been in show business forever. They don't want to go out to dinner with their moderator.
 
 [00:06:53] Will:  
 Right. They

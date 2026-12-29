@@ -683,7 +683,7 @@ So what we did was we faked a phone call while we were watching American Idol, t
 Yeah, susceptible.
 
 [00:18:24] Will:  
-This is this is the kind of of parental scheme that is very good.
+This is the kind of parental scheme that is very good.
 
 [00:18:28] Adam:  
 So we go down to the Biltmore, which is classic old Hollywood hotel, amazing hallways. You feel like you're in a Chandler novel.

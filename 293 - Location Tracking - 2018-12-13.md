@@ -230,7 +230,7 @@ Well, it's the same thing for shoes. There's a cobbler down just down the street
 Amazing.
 
 [00:07:37] Will:  
-That is is now better than new because he fixed. He was like, "Oh, I noticed that they that I noticed I'm looking at the insoles." That you were wearing, that you were sliding back and forth on your on the ball of your foot. So I put just a little bit of a of a shim in there to to hold your foot so it doesn't wiggle as much in the front.
+That is is now better than new because he fixed. He was like, "Oh, I noticed that they that I noticed I'm looking at the insoles." That you were wearing, that you were sliding back and forth on your on the ball of your foot. So I put just a little bit of a shim in there to hold your foot so it doesn't wiggle as much in the front.
 
 [00:07:37] Adam:  
 Amazing.
@@ -407,7 +407,7 @@ The white paint?
 No it's totally
 
 [00:14:09] Will:  
-It's the patterns it's basically like what was the razzle dazzle camouflage for your face
+It's the patterns. It's basically like what was the razzle dazzle camouflage for your face
 
 [00:14:09] Norm:  
 Wow.

@@ -857,7 +857,7 @@ Yeah. Yeah.
 Okay. They promise a composition. They say it’s gonna be this heavy? You, look at the size.
 
 [00:20:38] Adam:  
-There's a lot of people out there hunting meteorites. We we actually we wanted to do the episode where we went out and hunted for them in fields because there are people that have even gone so far as to make their own electromagnetic coils, drag behind trucks to, you know, go through larger to cover larger swaths of of land. Unfortunately, it didn't work out that we had we didn't have the time to do that because the I really didn't realize how involved the forging process is. Well, in the episode.
+There's a lot of people out there hunting meteorites. We we actually we wanted to do the episode where we went out and hunted for them in fields because there are people that have even gone so far as to make their own electromagnetic coils, drag behind trucks to, you know, go through larger to cover larger swaths of land. Unfortunately, it didn't work out that we had we didn't have the time to do that because the I really didn't realize how involved the forging process is. Well, in the episode.
 
 [00:21:07] Will:  
 It's
@@ -998,7 +998,7 @@ It is my favorite, Twitter right now,
 dude. It is so intense. Like realizing how much these guys are training for hours and hours every single day, right up to the launch,
 
 [00:24:26] Will:  
-Yeah, the very last minute. Like the suiting up. Like a couple of days ago, it was the suiting up, the the suit, the donning the suit trial and and practice and the egress tests, and like it's amazing.
+Yeah, the very last minute. Like the suiting up. Like a couple of days ago, it was the suiting up, the suit, the donning the suit trial and practice and the egress tests, and like it's amazing.
 
 [00:24:39] Adam:  
 Well, and then because I've pored over so many thousands of photos of this entire period of time for so long, I have mental images in my head of each one of these events that they're tweeting. It's it's
@@ -1007,7 +1007,7 @@ Well, and then because I've pored over so many thousands of photos of this entir
 so cool.
 
 [00:24:52] Adam:  
-It's an amazing thing. It's an amazing thing that we did. It'll be really lovely to celebrate with with the nation from our nation's capital this this next week.
+It's an amazing thing. It's an amazing thing that we did. It'll be really lovely to celebrate with the nation from our nation's capital this next week.
 
 [00:25:00] Will:  
 So for people who don't know, though, because I'm sure there's a lot of people here who have no idea what we're talking about, you're going to DC.

@@ -779,7 +779,7 @@ It was just phenomenal. I was like, "What? Where did this come from?" And obviou
 All space, all the time, 2019.
 
 [00:24:55] Kishore:  
-Like you can see, like the the footage is so good that you can see as a Saturn is going up, you can see that sort of halo ring form around the the central rocket as it's sort of going through the atmosphere.
+Like you can see, like the footage is so good that you can see as a Saturn is going up, you can see that sort of halo ring form around the the central rocket as it's sort of going through the atmosphere.
 
 [00:25:07] Will:  
 That's pretty cool. Do you know what the name of the documentary is?

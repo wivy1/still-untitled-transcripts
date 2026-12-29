@@ -764,7 +764,7 @@ Okay. I mean, it was
 Call in.
 
 [00:13:46] Will:  
-Yeah. Don't worry. They'll let us know in the comments. I was really blown away, and and she looked over. My my six year old was like, "This movie looks really cool, Dad." And she was sitting on the edge of the seat, clapping. People were cheering when like different Spider Mans would appear. When Spider Gwen popped up for the first time, like the audience blew up. I was really really surprised. Like it's not a San Francisco movie audiences. I don't know if you've seen a lot of movies here, Ben.
+Yeah. Don't worry. They'll let us know in the comments. I was really blown away, and she looked over. My six year old was like, "This movie looks really cool, Dad." And she was sitting on the edge of the seat, clapping. People were cheering when like different Spider Mans would appear. When Spider Gwen popped up for the first time, like the audience blew up. I was really really surprised. Like it's not a San Francisco movie audiences. I don't know if you've seen a lot of movies here, Ben.
 
 [00:13:46] Ben:  
 I haven't.

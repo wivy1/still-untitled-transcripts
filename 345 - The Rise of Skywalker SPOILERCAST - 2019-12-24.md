@@ -893,7 +893,7 @@ So, this you have actually alighted on the one problem I had with the film overa
 Yeah.
 
 [00:22:01] Adam:  
-And the studio was against him on that, and. We all agreed after seeing that. I still i watched the movie recently. That's like the most important part of that movie. You need that for that character building and to have that space to recover.
+And the studio was against him on that, and. We all agreed after seeing that. I still I watched the movie recently. That's like the most important part of that movie. You need that for that character building and to have that space to recover.
 
 [00:22:14] Will:  
 They're human. It makes them human.
@@ -1349,7 +1349,7 @@ They only made two of them, Adam.
 I can make another. There is another.
 
 [00:31:01] Norm:  
-I mean, I think of the things you've made recently. Yeah. There are techn technological elements that. Could work well,  Yeah,
+I mean, I think of the things you've made recently. Yeah. There are technological elements that could work well,  Yeah,
 
 [00:31:08] Adam:  
 Indeed. Indeed.

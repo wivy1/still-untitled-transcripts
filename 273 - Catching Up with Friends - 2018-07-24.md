@@ -434,7 +434,7 @@ Yeah, the guy was totally badass, and all this is 1934.
 I didn't know that there was a bladder inside there. You didn't replicate the bladder.
 
 [00:11:56] Adam:  
-I did not. I just did the exterior, Link netting. That's what that term is called when you encase a bladder in in a in a fabric net.
+I did not. I just did the exterior, Link netting. That's what that term is called when you encase a bladder in a fabric net.
 
 [00:12:08] Simone:  
 I wonder what it felt like to wear because it must have been so when the bladder started expanding. It must have been like when they take your blood pressure, but all over your body.

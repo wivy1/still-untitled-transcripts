@@ -1742,7 +1742,7 @@ I will tell you that I have not yet found its limit in San Francisco. The first 
 I was going to say, like riding a skateboard across San Francisco, like that would be exhausting.
 
 [00:42:38] Adam:  
-It is. My my legs are exhausted. My like ankles fall asleep. I have to take breaks. I mean, it's it's an incredible, it's a game-changing improvement, and it is now a genuine like vehicle of transport.
+It is. My legs are exhausted. My like ankles fall asleep. I have to take breaks. I mean, it's it's an incredible, it's a game-changing improvement, and it is now a genuine like vehicle of transport.
 
 [00:42:50] Norm:  
 Well, that's why I think you love it so much is because while it's electric powered and it gets you that last mile much more efficiently than if you were walking or running

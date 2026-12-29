@@ -1130,7 +1130,7 @@ Well, Watchmen's, They're 45 minute episodes or something
 About an hour long. Nine of them.
 
 [00:31:43] Will:  
-They feel each one feels like a movie almost. Like not in the not in that there's like. Opening enclosure of plotting and the storyline.
+They feel each one feels like a movie almost. Like not in the not in that there's like opening enclosure of plotting and the storyline.
 
 [00:31:52] Adam:  
 But it's super cinematic.

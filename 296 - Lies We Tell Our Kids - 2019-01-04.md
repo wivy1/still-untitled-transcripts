@@ -1103,7 +1103,7 @@ I want to see who wins. It's like a movable object. Like no, no,
 No, no, no, no, no, no.
 
 [00:32:24] Norm:  
-I. The the thing is, it is like that that positive take the the queer eye meets hoarders, where the people change their lives,
+I. The thing is, it is like that positive take the queer eye meets hoarders, where the people change their lives,
 
 [00:32:33] Adam:  
 Right.
