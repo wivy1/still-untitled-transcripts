@@ -491,7 +491,7 @@ Yeah.
 I would love to put on one of those suits.
 
 [00:10:23] Will:  
-I we kind of looked at him, and there wasn't even the opportunity to ask. They didn't give you the opening to ask. Hey, can I try on the suit? We got to see from the diapers on up though. They showed the whole thing. That's cool.
+I we kind of looked at him, and there wasn't even the opportunity to ask. They didn't give you the opening to ask, "Hey, can I try on the suit?" We got to see from the diapers on up though. They showed the whole thing. That's cool.
 
 [00:10:37] Adam:  
 You guys got some pictures.
