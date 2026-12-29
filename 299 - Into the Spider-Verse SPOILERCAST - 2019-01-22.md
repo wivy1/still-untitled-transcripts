@@ -875,7 +875,7 @@ Well, yeah, but still, I mean, they - they're the 20 21 Jump Street.
 I think it's because it's animated. Because they feel like with animation, the risk is lower.
 
 [00:19:00] Will:  
-But then they came back and had to ask for more money at the end, and the whole thing like it's it seemed like a project that would have been killed 10 different times along the way.
+But then they came back and had to ask for more money at the end, and the whole thing like it seemed like a project that would have been killed 10 different times along the way.
 
 [00:19:07] Adam:  
 It's so novel. It feels so novel. It feels surprising that it got past studio notes.

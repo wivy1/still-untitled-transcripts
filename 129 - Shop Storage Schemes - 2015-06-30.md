@@ -656,7 +656,7 @@ On the rolling stack?
 On the rolling stack?
 
 [00:24:32] Adam:  
-No, I think it's pretty good. I think it's pretty good. I think that I may I've got I bought a drawer sorter for my sockets, and that is my favorite drawer in this shop because they're all there. I can see when one's missing. It's all in front of me. I don't have one for my ratchet box end wrenches. And I need a couple of drawers for that, so that's the next stage: is to get those all fully organized. And I've got some gaps because I work in five different locations, and some of them have gotten lost. So now it's time to take the existing tool stacks I have and laser cut the interiors because I'm not going to. Once I have a full set of ratcheting box end wrenches, I don't need anymore. There's not that. That will be a complete collection.
+No, I think it's pretty good. I think it's pretty good. I think that I may I've got I bought a drawer sorter for my sockets, and that is my favorite drawer in this shop because they're all there. I can see when one's missing. It's all in front of me. I don't have one for my ratchet box end wrenches. And I need a couple of drawers for that, so that's the next stage: is to get those all fully organized. And I've got some gaps because I work in five different locations, and some of them have gotten lost. So now it's time to take the existing tool stacks I have and laser cut the interiors because I'm not going to—once I have a full set of ratcheting box end wrenches, I don't need anymore. There's not that. That will be a complete collection.
 
 [00:25:17] Will:  
 You’ve filled that hole in your life. That void is now filled with a complete set.

@@ -911,7 +911,7 @@ So I have also heard. Let me just say, I've also heard from friends on the produ
 I wouldn’t surprise me.
 
 [00:22:18] Adam:  
-And one of the reasons I think that he likes it, like when I heard that, I thought, what's unique about this? Oh, that bringing Peter Cushing and putting him in. So Lucas is an innovator. He loves the new, the crazy, the outlandish technology being put into the service of a story. That struck me as something that he was probably very glad that they tried.
+And one of the reasons I think that he likes it, like when I heard that, I thought, what's unique about this? Oh, the bringing Peter Cushing and putting him in. So Lucas is an innovator. He loves the new, the crazy, the outlandish technology being put into the service of a story. That struck me as something that he was probably very glad that they tried.
 
 [00:22:40] Norm:  
 But they didn't do it for the sake of doing it.

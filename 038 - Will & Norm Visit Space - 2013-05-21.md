@@ -659,7 +659,7 @@ The flight test.
 The flight test, and never went to space. But you get to get 10 feet close to it, but you don't get to actually go inside. And the director of the museum there, at the Intrepid in New York, said that he had brought astronauts inside, because who had actually flown into space. And so like it's a very short list. Here we got to go in, and two decks of the space shuttle. So it is a very, very cramped space, and I can't believe they at one point had eight people in there.
 
 [00:14:04] Will:  
-Yeah, it's so you - you've probably seen like an Apollo capsule at museums and stuff over the years. It seems like it's maybe three times the interior volume of that.
+Yeah, so you - you've probably seen like an Apollo capsule at museums and stuff over the years. It seems like it's maybe three times the interior volume of that.
 
 [00:14:14] Adam:  
 Wow.

@@ -191,7 +191,7 @@ There were board games and like unreleased board games and old classic stuff. Li
 So much
 
 [00:05:33] Will:  
-Lego Millennium Falcon that was just set up there that people would kind of sit down and figure out. Like Norm and I have done this a bunch with these big projects. It's hard to divvy that stuff up. Yeah, and the people there would just kind of sit down and spontaneously figure out. Okay, you do this part, I'll do this part. You find some pieces, I'll do some pieces. Yeah, yada yada. A lot of like novel foods to taste. One of a local beekeeper always brings honey that she's collected from all around and all around town, so you can tell like, oh, this is where the lingonberries are, and this is where the grass, this is where the clover is, and all this stuff.
+Lego Millennium Falcon that was just set up there that people would kind of sit down and figure out. Like Norm and I have done this a bunch with these big projects. It's hard to divvy that stuff up. Yeah, and the people there would just kind of sit down and spontaneously figure out, "Okay, you do this part, I'll do this part. You find some pieces, I'll do some pieces." Yeah, yada yada. A lot of like novel foods to taste. One of—a local beekeeper always brings honey that she's collected from all around and all around town, so you can tell like, oh, this is where the lingonberries are, and this is where the grass, this is where the clover is, and all this stuff.
 
 [00:05:33] Norm:  
 Crazy.

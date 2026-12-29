@@ -1469,7 +1469,7 @@ And there's a scene at the end of
 Mission Impossible Three,
 
 [00:28:50] Norm:  
-where they're in I think Shanghai or - Yeah. Some Asian city. Yeah, and he is running to his wife from one place to next. Yeah. And it's like a long take, and the great thing that J. J. Abrams as a director did has this dolly shot where he's across a river and he's tracking Tom Cruise running across the screen across the river with a long lens,
+where they're in I think Shanghai or - Yeah. Some Asian city. Yeah, and he is running to his wife from one place to next. Yeah. And it's like a long take, and the great thing that J. J. Abrams as a director did has this dolly shot where he's across a river and he's tracking Tom Cruise running across the stream, across the river with a long lens,
 
 [00:29:07] Unknown speaker:  
 Yeah.

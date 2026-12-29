@@ -344,7 +344,7 @@ Right. Where you mean like says the title?
 They were the usual suspects,
 
 [00:23:15] Adam:  
-Right? Or and the biggest of the most egregious example of this is Jagged Edge, in which someone says Jagged Edge like six times in the course of the movie. Jagged Edge.
+Right? Or - and the most egregious example of this is Jagged Edge, in which someone says Jagged Edge like six times in the course of the movie. Jagged Edge.
 
 [00:23:27] Norm:  
 There must be a supercut, right? Where,

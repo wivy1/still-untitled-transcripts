@@ -320,7 +320,7 @@ When you think about how much of time I was starting to do the math, and I just 
 A lot of hours, years, yeah,
 
 [00:08:33] Adam:  
-A lot of years. So he's listening to make sure I'm hitting every word. There's a couple of times when I might not use a contraction that's written because the flow is better, but for the most part, it is word for word, and he's helping make sure of that. It's also I've noticed some things about the way I write. Boy, do I like clause-heavy sentences.
+A lot of years. So he's listening to make sure I'm hitting every word. There's a couple of times when I might not use a contraction that's written because the flow is better, but for the most part, it is word for word, and he's helping make sure of that. It's also—I've noticed some things about the way I write. Boy, do I like clause-heavy sentences.
 
 [00:08:52] Will:  
 Oh,

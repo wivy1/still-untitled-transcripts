@@ -419,7 +419,7 @@ And then we got to Qasr Al Sarab Desert Resort, which is really one of the lovel
 Yeah.
 
 [00:13:58] Adam:  
-Or I think we said how long has it been here, and they said more than five years. It's old. And we had asked our concierge to set us up with a reservation here, and I will tell you, I am very famous in the UAE. Just everyone seems to watch Mythbusters. It was very welcoming, and everyone was awesome. But clearly, the concierge had called the Qasr Al Sarab Hotel and said extra special dinner for famous guy. Wow. And so when we got there, instead of having lovely dinner in the air conditioned restaurant, they had basically set us up a table in the sand at the outskirts of the hotel.
+Or I think we said how long has it been here, and they said more than five years. It's old. And we had asked our concierge to set us up with a reservation here, and I will tell you, I am very famous in the UAE. Just everyone seems to watch Mythbusters. It was very welcoming, and everyone was awesome. But clearly, the concierge had called the Qasr Al Sarab Hotel and said, "Extra special dinner for famous guy." Wow. And so when we got there, instead of having lovely dinner in the air conditioned restaurant, they had basically set us up a table in the sand at the outskirts of the hotel.
 
 [00:14:40] Will:  
 Wow.
