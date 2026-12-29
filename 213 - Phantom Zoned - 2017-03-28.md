@@ -544,10 +544,10 @@ You are, and that's actually a beautiful segue to talking about the science marc
 [00:30:50] Norm:  
 That's right. So we just announced yesterday that Adam, you'll be taking part in the Science March, March for Science, in April 22 Earth Day,
 
-[00:30:50] Adam:  
+[00:31:04] Adam:  
 Yeah,
 
-[00:30:50] Norm:  
+[00:31:04] Norm:  
 And you'll be the keynote speaker in San Francisco.
 
 [00:31:07] Adam:  

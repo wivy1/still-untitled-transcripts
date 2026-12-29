@@ -217,10 +217,10 @@ That's I don't know the difference. Yeah, I am not sure.
 [00:06:16] Norm:  
 This stuff has to be, some of it has to be sold back to public for the NASA stuff after a certain time, right? The hardware.
 
-[00:06:16] Adam:  
+[00:06:22] Adam:  
 I don't know
 
-[00:06:16] Norm:  
+[00:06:22] Norm:  
 If they don't use it.
 
 [00:06:23] Adam:  
@@ -238,7 +238,7 @@ Probably not. Might be frowned upon. Hey, speaking of space, Norm,
 [00:06:29] Norm:  
 Yeah,
 
-[00:06:29] Will:  
+[00:06:33] Will:  
 You did some space stuff.
 
 [00:06:33] Norm:  

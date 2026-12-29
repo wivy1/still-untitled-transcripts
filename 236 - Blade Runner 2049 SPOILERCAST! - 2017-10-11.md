@@ -1583,7 +1583,7 @@ Roger Deakins is
 A god.
 
 [00:45:46] Will:  
-Yeah, who has like when I went through and looked, I was like, I gotta see who did the who the DP and the cinematographer were on this, and was like, oh right, Roger Deakins, and I went down the list of movies Roger Deakins has made, and it's basically everything the Coen brothers have done since Hud Sucker, I think, and then like Sam Mendes, so Skyfall, and Sicario, Arrival. Sicario. No, he didn’t do Arrival.
+Yeah, who has like when I went through and looked, I was like, I gotta see who did the who the DP and the cinematographer were on this, and was like, oh right, Roger Deakins, and I went down the list of movies Roger Deakins has made, and it's basically everything the Coen brothers have done since Hudsucker, I think, and then like Sam Mendes, so Skyfall, and Sicario, Arrival. Sicario. No, he didn’t do Arrival.
 
 [00:45:46] Norm:  
 Oh, he didn’t do Arrival.
