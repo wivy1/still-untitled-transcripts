@@ -1010,7 +1010,7 @@ So what were the, I stumbled upon one guy from Sweden with his booth, and he did
 Well, the, so the Liquipel guys were still there.
 
 [00:20:00] Norm:  
-They're still there. They're a little bigger now, but this is a technology that these guys from Utah went to LA. They figured out a nano coating process for anything. So whether it's phones or fabric or anything, they can basically put your phone in a sealed chamber, and after half an hour, they have every, every surface gets a micro-thin nano coating. That phone is now completely water resistant.
+They're still there. They're a little bigger now, but this is a technology that these guys from Utah went to LA. They figured out a nano coating process for anything. So whether it's phones or fabric or anything, they can basically put your phone in a sealed chamber, and after half an hour, every surface gets a micro-thin nano coating. That phone is now completely water resistant.
 
 [00:20:25] Will:  
 Super hydrophobic. So it's essentially like a lipid layer in a cell.

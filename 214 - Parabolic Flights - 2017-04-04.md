@@ -152,13 +152,13 @@ Yeah, this version lets you turn off downloading images so that you can download
 Ah, tell me, how did you like it?
 
 [00:08:39] Norm:  
-Last Thursday, it's the San Francisco, the touring version of Hamilton, the Hamilton tour, and it's the a lot of the cast is actually from the Chicago version of Hamilton. It's exceeded all my expectations.
+Last Thursday, it's the San Francisco, the touring version of Hamilton, the Hamilton tour, and a lot of the cast is actually from the Chicago version of Hamilton. It's exceeded all my expectations.
 
 [00:08:55] Simone:  
 Really, and you had really high expectations as anyone who's ever heard anything about Hamilton.
 
 [00:09:00] Norm:  
-Yeah, yeah, it was the thing where I definitely read some reviews, so I get see some photos of the cast. In the costumes to mentally prepare myself, but there was very little disconnect between the vocalization that I heard on the cast album and the performance. They got every; they brought their own spin to a lot of the songs, which I loved. But it was it did not feel like an imitation at all.
+Yeah, yeah, it was the thing where I definitely read some reviews, so I get see some photos of the cast in the costumes to mentally prepare myself, but there was very little disconnect between the vocalization that I heard on the cast album and the performance. They got every; they brought their own spin to a lot of the songs, which I loved. But it was it did not feel like an imitation at all.
 
 [00:09:27] Adam:  
 Wow!

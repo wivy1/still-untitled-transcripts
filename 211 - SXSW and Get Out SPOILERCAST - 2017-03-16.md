@@ -176,7 +176,7 @@ And they get 10 hours of play.
 Wow!
 
 [00:11:14] Adam:  
-And just like the Quiet Comfort, the noise canceling is out of this world. I put it on here on the bus, and everything goes completely silent. The bass response is lovely. They're just they're excellent. They're the, they're excellent, excellent headphones. And I know that they cost a pretty darn penny.
+And just like the Quiet Comfort, their noise canceling is out of this world. I put it on here on the bus, and everything goes completely silent. The bass response is lovely. They're just they're excellent. They're the, they're excellent, excellent headphones. And I know that they cost a pretty darn penny.
 
 [00:11:37] Will:  
 Yeah, those are not cheap.

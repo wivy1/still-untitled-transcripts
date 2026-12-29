@@ -527,7 +527,7 @@ I love this car. I did a lot of work on it. Did all the carpeting, interior myse
 Headliner and the whole thing.
 
 [00:18:01] Adam:  
-It's beautiful. I've got some great stickers on it. I love it. It's just sitting in a parking lot here in the Mission, waiting for me to find an engine and to send it to go swap out. I'll tell you, and I know this is blasphemous, but since I'm in my mid 40s and like I don't like bending over to tie my shoes anymore because I'm old. I'm, I would almost consider throwing an automatic in it. Now I know there's a bunch of Land Cruiser owners that just clutch their pearls out there, but I wanna, I want a daily driver.
+It's beautiful. I've got some great stickers on it. I love it. It's just sitting in a parking lot here in the Mission, waiting for me to find an engine and to send it to go swap out. I'll tell you, and I know this is blasphemous, but since I'm in my mid 40s and like I don't like bending over to tie my shoes anymore because I'm old. I would almost consider throwing an automatic in it. Now I know there's a bunch of Land Cruiser owners that just clutch their pearls out there, but I want a daily driver.
 
 [00:18:28] Will:  
 Send your angry letters to.
