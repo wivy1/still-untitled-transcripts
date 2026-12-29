@@ -146,7 +146,7 @@ Wow, you're really getting it.
 Well, I'm a well-known dog petter. It turns out so. Hi, Maggie. Hi, Maggie.
 
 [00:04:48] Adam:  
-So I - in terms of learning something, it is it often feels risky to start trying to make something you want with a skill you are just learning while you're doing it.
+So I - in terms of learning something, it often feels risky to start trying to make something you want with a skill you are just learning while you're doing it.
 
 [00:05:02] Will:  
 Yeah.
@@ -299,7 +299,7 @@ So okay, so normally you sit down, do a little bit of research, go get some mate
 Yeah.
 
 [00:11:56] Will:  
-And then. At some point, you have a base level of knowledge. Maybe you're nowhere near where you want to be.
+And then at some point, you have a base level of knowledge. Maybe you're nowhere near where you want to be.
 
 [00:12:04] Adam:  
 Right.
