@@ -1424,7 +1424,7 @@ Right, it’s a Data moment.
 Yeah, it totally. He plays a great wearing a sweater.
 
 [00:33:58] Will:  
-The sweater bit was funny. Is great. Like he walks through the wall wearing the sweater. You are like, oh, okay, I see what this is. So this is another interesting thing. They set up a lot of duos, like duos that are opposed to each other. So Scarlet Witch and Vision.
+The sweater bit was funny. It's great. Like he walks through the wall wearing the sweater. You are like, oh, okay, I see what this is. So this is another interesting thing. They set up a lot of duos, like duos that are opposed to each other. So Scarlet Witch and Vision.
 
 [00:34:10] Adam:  
 Oh, you are right.

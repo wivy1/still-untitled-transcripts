@@ -371,7 +371,7 @@ Right, right.
 It fulfills that itch.
 
 [00:10:48] Adam:  
-It's, it is. What is it? Yeah, I put my glasses up like this. Yeah, I don't know. I and my TED talk that I did back in January, that was one where I listened to myself, and that gave me that last bit of understanding of where I was potentially overselling it - that's my proclivity.
+It's, it is. What is it? Yeah, I put my glasses up like this. Yeah, I don't know. And my TED talk that I did back in January, that was one where I listened to myself, and that gave me that last bit of understanding of where I was potentially overselling it - that's my proclivity.
 
 [00:11:07] Will:  
 Getting the cadence and the rhythm right is the difference between something that people enjoy and is good, and people are like, " Wow, that was an amazing talk."

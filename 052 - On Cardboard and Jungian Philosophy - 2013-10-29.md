@@ -416,7 +416,7 @@ But he's probably about at 90 years old at this point.
 I'm also cognizant of that with my kids. Right, and it's like you, it's very tricky when you have kids that are interested in something because you're tempted, and of course, you need to sometimes use the things they're interested in to punish them to get their attention. But Temple Grandin was very clear about that. Like, you know, if you got a kid and they're really interested in drawing, you never take away the drawing. You never take away their ability to do the thing that they're super interested in.
 
 [00:15:00] Norm:  
-And it's as an adult, you don't see it that way. Like the value that the maker has in what they're making, even if it's something as simple as cardboard, it. You can't get that
+And it's as an adult, you don't see it that way. Like the value that the maker has in what they're making, even if it's something as simple as cardboard, it - you can't get that.
 
 [00:15:10] Adam:  
 Right.
