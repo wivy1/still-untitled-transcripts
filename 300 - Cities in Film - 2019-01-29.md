@@ -83,7 +83,7 @@ They are. These days are long.
 Yep,
 
 [00:01:40] Adam:  
-We are running lean, but it is a phenomenal crew. We are getting tremendous amounts done, and there's so much I want to say, but I really can't say. We just have some amazing collaborators this week. Some extended members of the Tested family are on the show that I’m working on. All will be revealed soon. I turned in. I turned in the final corrected copy of my book yesterday.
+We are running lean, but it is a phenomenal crew. We are getting tremendous amounts done, and there's so much I want to say, but I really can't say. We just have some amazing collaborators this week. Some extended members of the Tested family are on the show that I’m working on. All will be revealed soon. I turned in the final corrected copy of my book yesterday.
 
 [00:02:11] Norm:  
 I want to hear a little bit
