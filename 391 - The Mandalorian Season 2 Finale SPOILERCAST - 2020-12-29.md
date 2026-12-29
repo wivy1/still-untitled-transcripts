@@ -596,7 +596,7 @@ Who could it be? Like you, they draw that out, and you know they drop the clues 
 I was deprived of that. I will say the cloak reveal still made me laugh out loud, like with great satisfaction.
 
 [00:27:46] Joey:  
-I was kind of in the same thing as you, Adam. Like I, but mine is due to Mark Hamill himself. I opened up Twitter that morning on Friday morning and saw Mark Hamill tweet. So what do you guys think of the ending? I'm like, my mind. I'm like, "All right, that - I'm gonna turn off Twitter." I don't think that Mark Hamill would ruin anything, so I'm not gonna believe that. And then I kind of forgot about it, and then when I saw the X-wing show up, I was like. Mark Hamill,
+I was kind of in the same thing as you, Adam. Like I, but mine is due to Mark Hamill himself. I opened up Twitter that morning on Friday morning and saw Mark Hamill tweet. So what do you guys think of the ending? I'm like, my mind. I'm like, "All right, that - I'm gonna turn off Twitter. I don't think that Mark Hamill would ruin anything, so I'm not gonna believe that." And then I kind of forgot about it, and then when I saw the X-wing show up, I was like. Mark Hamill,
 
 [00:28:14] Adam or Joey (uncertain):  
 [unclear: go, skewer/skitter].
