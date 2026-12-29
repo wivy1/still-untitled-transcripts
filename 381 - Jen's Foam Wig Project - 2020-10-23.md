@@ -107,7 +107,7 @@ Ah, the two, the one, the main one that sticks out is there was a point when I h
 When I'm working with a new material, there's frequently like when I start to when I take a look at that first aesthetic assembly, that's when it is so far from what I was intending that I'm like I don't even know where to begin with how crappy I've made this thing. Is that sort of like what you're describing, pulling it in from there?
 
 [00:09:34] Jen:  
-100%. Yeah, when you're starting to see like the layers are on, so you're starting to get an idea of like what's the silhouette, what is the what is this going to be? And it's it was I'm looking at my reference and I'm looking at this thing and I'm like this is not work at all.
+100%. Yeah, when you're starting to see like the layers are on, so you're starting to get an idea of like what's the silhouette, what is this going to be? And it's it was I'm looking at my reference and I'm looking at this thing and I'm like this is not work at all.
 
 [00:09:48] Adam:  
 Yeah. Did what did you do? Did you take a break that night and come back fresh the next morning?

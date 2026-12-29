@@ -653,7 +653,7 @@ All right, well, good to see you, Joey.
 Yeah, good to see you guys.
 
 [00:41:14] Norm:  
-And yeah, we'll reconvene in a month's time and talk about the Mandalorian. And folks out there, if you're listening, let us know what are your comfort movies and shows are. What are the scenes that you always go back to, and the things that you notice, and the favorite movies that we all love and watch.
+And yeah, we'll reconvene in a month's time and talk about the Mandalorian. And folks out there, if you're listening, let us know what your comfort movies and shows are. What are the scenes that you always go back to, and the things that you notice, and the favorite movies that we all love and watch.
 
 [00:41:29] Adam:  
 And Joey, I was just going to say I said this before the podcast, but I always, I keep expecting I'm going to see your face reflected in the mirror behind you in the room there, Joey. That I'm going to end up being unwittingly in a Joey Fameli horror show.

@@ -1403,7 +1403,7 @@ They only had one side of the ship that they could film on for distance stuff.
 [I've already / Avare?] I think did that.
 
 [00:33:38] Adam:  
-Yes, and so what they did was they for any scene that was on the other side of the boat, they had all backwards props and backwards everything was backwards.
+Yes, and so what they did was for any scene that was on the other side of the boat, they had all backwards props and backwards everything was backwards.
 
 [00:33:48] Will:  
 All the signage was backwards.

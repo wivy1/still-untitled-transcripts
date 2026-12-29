@@ -26,7 +26,7 @@ But he doesn't need to do it. He just does. That's his natural speaking voice.
 I'm not positive about that.
 
 [00:00:31] Norm:  
-I've hung out with him off camera. and...
+I've hung out with him off camera, and...
 
 [00:00:32] Adam:  
 I mean, I have hung out, but not enough to analyze his voice. But don't you think he pours the sugar on just a little bit more for the

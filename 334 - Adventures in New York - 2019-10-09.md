@@ -539,7 +539,7 @@ Okay.
 They were fabulous to deal with. I we're really having a great time visiting these big museum institutions.
 
 [00:14:22] Will:  
-I love going, like just going to museums where. And talking to the people who are the most passionate, like if you are talking to somebody who is passionate enough about a topic to devote their entire life to it, you are going to have a fascinating conversation with them. And if they have props, all the better.
+I love going, like just going to museums where - and talking to the people who are the most passionate, like if you are talking to somebody who is passionate enough about a topic to devote their entire life to it, you are going to have a fascinating conversation with them. And if they have props, all the better.
 
 [00:14:35] Adam:  
 Most all of the time, I say yes. I have had the opposite experience a couple of times, but they are the way outliers.
