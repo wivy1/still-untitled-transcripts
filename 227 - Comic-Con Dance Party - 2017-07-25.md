@@ -1322,7 +1322,7 @@ Oh, that's lovely.
 That's one of the amazing movies. I think it's out this summer. If you look at Rotten Tomatoes, and like, oh, a movie should I watch? Well, there are eight movies in the past two months that have 90% or higher on Rotten Tomatoes.
 
 [00:38:58] Adam:  
-The reviews are skewing higher, but I mean we just did that. We just did this piece on some prop store stuff from Spectral, a Netflix. Film
+The reviews are skewing higher, but I mean we just did that. We just did this piece on some prop store stuff from Spectral, a Netflix film
 
 [00:38:58] Norm:  
 Yeah.
