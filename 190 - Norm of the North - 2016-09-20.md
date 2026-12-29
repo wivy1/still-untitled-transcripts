@@ -392,7 +392,7 @@ People who are good at telling stories.
 Oh, nice. What a cool…
 
 [00:09:31] Norm:  
-Yeah, it was a really good concept because what we found out is that most of the people on the ship, that there are scientists and there are expedition leaders who are there doing their research. It's a very expensive trip, so most of the people there are retirees, kind of like a bucket list type trip. Go to Antarctica, go to Georgia, South Georgia, go to the Arctic, and they have a perspective, and many of them are excellent photographers and have seen the world, but they don't have the same audience, and they it's a very exclusive trip.
+Yeah, it was a really good concept because what we found out is that most of the people on the ship, that there are scientists and there are expedition leaders who are there doing their research. It's a very expensive trip, so most of the people there are retirees, kind of like a bucket list type trip. Go to Antarctica, go to Georgia, South Georgia, go to the Arctic, and they have a perspective, and many of them are excellent photographers and have seen the world, but they don't have the same audience, and they - it's a very exclusive trip.
 
 [00:10:03] Will:  
 They don’t have the science-ish background necessarily,

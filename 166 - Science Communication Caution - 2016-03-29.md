@@ -224,7 +224,7 @@ I wish I was going to Japan.
 Panda would be really cool
 
 [00:03:56] Norm:  
-Because one of the things, and we've had friends who do this. There are certain marketplaces in Japan and also in China where you it's very expensive to import those products here. They build them in limited supply, whether it's model kit or specific piece electronics kit. And there's a community there that supports that.
+Because one of the things, and we've had friends who do this. There are certain marketplaces in Japan and also in China where it's very expensive to import those products here. They build them in limited supply, whether it's model kit or specific piece electronics kit. And there's a community there that supports that.
 
 [00:04:14] Adam:  
 We let's just make a commitment. Sometime in the next year, you and I should go to Japan together
