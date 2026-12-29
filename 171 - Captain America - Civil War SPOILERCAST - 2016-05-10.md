@@ -653,7 +653,7 @@ On the Walter Isaacson book. Maybe is that right?
 I don't think it's Walter Isaacson, but they're definitely in the credits. Based on the book by.
 
 [00:14:52] Adam:  
-Years ago at the what do you call it? The Young Scientists Challenge, which is an annual science challenge in D.C.
+Years ago at the what do you call it? The Young Scientist Challenge, which is an annual science challenge in D.C.
 
 [00:15:03] Will:  
 It sounds like that should be like an evil contest, right?
