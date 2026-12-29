@@ -203,7 +203,7 @@ Yeah,
 It's really satisfying.
 
 [00:08:23] Adam:  
-I love the and it rattles. You can hear it. It's actually a really noisy part of the model, and I find it makes me very affectionate. Oh yeah, feel very affectionate towards it.
+I love the and it rattles. You can hear it. It's actually a really noisy part of the model, and I find it makes me very affectionate. Oh yeah, I feel very affectionate towards it.
 
 [00:08:32] Kayte:  
 I actually had these ornaments as a kid that you could plug into your Christmas lights on the tree, and so it was like little elves that were hammering in their workshop, and the sound of that motor going was because when I was a kid, I used to like to go lay by the Christmas tree at night and I'd fall asleep to it, and so the sound of a little motor whirring is just like oh something's working in there and I love it.

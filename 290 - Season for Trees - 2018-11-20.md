@@ -991,8 +991,8 @@ Is was one of our North Stars while making MythBusters Junior.
 [00:33:10] Will:  
 Yeah.
 
-[00:33:10] Adam:  
-Really was in terms of you know this is about helping. This is about them working together.
+[00:33:14] Adam:  
+It really was in terms of you know this is about helping. This is about them working together.
 
 [00:33:19] Will:  
 Gina Gina started watching that, and I said, "Look, I don't. I don't. I don't need Gordon Ramsay yelling at small children. That seems not okay."

@@ -727,10 +727,10 @@ And something always there delights me. So there's like a primer track I do, you
 [00:31:53] Kevin:  
 I like to go into the craft where the sewing.
 
-[00:31:53] Norm:  
+[00:31:57] Norm:  
 Yeah, there's one corner there.
 
-[00:31:53] Kevin:  
+[00:31:58] Kevin:  
 Yeah, yeah, Soft goods are -
 
 [00:32:00] Norm:  

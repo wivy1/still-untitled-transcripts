@@ -839,7 +839,7 @@ Totally, no, absolutely.
 Peter Jackson's World War One restored footage film,
 
 [00:28:26] Norm:  
-And it's about directors who are maybe they're more humanist directors, like they focus more on people and less on the action, or some that focus more on the action because that's what they knew. And this documentary is actually told through Meryl Streep narrates it, but it's told through the perspectives of five modern directors, including Guillermo, 
+And it's about directors who are maybe they're more humanist directors, like they focus more on people and less on the action, or some that focus more on the action because that's what they knew. And this documentary is actually told through... Meryl Streep narrates it, but it's told through the perspectives of five modern directors, including Guillermo, 
 
 [00:28:26] Adam:  
 [unclear: ∅ / Oh].

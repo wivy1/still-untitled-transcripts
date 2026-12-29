@@ -494,7 +494,7 @@ And I want to bring him on the podcast because he was telling me some amazing st
 I never thought of that way, but it is like a touring show almost, yeah, because they have to move from city to city, and it is the same kind of layout, and they have it in these kind of parking lots with an audience.
 
 [00:17:56] Adam:  
-Well, and apparently, one of the shows that he worked on, I can't remember which one, was they were filming six different international versions of the show. At once, they had six different pairs of hosts in different languages.
+Well, and apparently, one of the shows that he worked on, I can't remember which one, was they were filming six different international versions of the show at once. They had six different pairs of hosts in different languages.
 
 [00:18:12] Jen:  
 What?
