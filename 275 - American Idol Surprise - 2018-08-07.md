@@ -325,10 +325,10 @@ Oh, I kept them all.
 [00:07:40] Will:  
 Well, I mean, but like they weren't good enough to keep, if that you know what I mean?
 
-[00:07:40] Adam:  
+[00:07:43] Adam:  
 Yeah, no, I know.
 
-[00:07:40] Will:  
+[00:07:43] Will:  
 But the content was still interesting. It was still good.
 
 [00:07:46] Adam:  

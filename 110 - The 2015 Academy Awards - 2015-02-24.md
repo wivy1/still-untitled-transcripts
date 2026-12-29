@@ -917,7 +917,7 @@ I haven't watched that
 Caesar's performance in that Andy Serkis combined with Weta was an amazing performance,
 
 [00:21:52] Norm:  
-And then a fifth movie I forget which, but they were all. I mean, it was three superhero movies.
+And then a fifth movie, I forget which, but they were all - I mean, it was three superhero movies.
 
 [00:21:56] Adam:  
 They were all fantastic movies, and they were all with some of the best special effects I'd ever seen.

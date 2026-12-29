@@ -806,7 +806,7 @@ And then, honestly, I'm on episode five, and I've loved every bit of it. Now, Ju
 It's dense. It is a dense show, not just in the dialogue and the scenes. Every piece of dialogue seems like it matters, but also in the edits, the way they edit it, and even just the allegories. The piano playing robot is
 
 [00:24:36] Adam:  
-The piano playing robot, the player piano that plays without a program. I mean, all these all of these wonderful wonderful bits. The way that you get to see the characters go through their loops, and you see that while you see the same loop repeatedly in many different scenarios, it's always a little bit different.
+The piano playing robot, the player piano that plays without a program. I mean, all of these wonderful wonderful bits. The way that you get to see the characters go through their loops, and you see that while you see the same loop repeatedly in many different scenarios, it's always a little bit different.
 
 [00:24:55] Will:  
 That's the incredible acting [unclear: chat]. Like, how does Evan Rachel Wood bump into the drop the can? At the same place in the same time. I mean,

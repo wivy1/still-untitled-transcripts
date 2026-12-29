@@ -649,10 +649,10 @@ Well, yeah, but that imagery, like this, that type of presentation, does the sam
 [00:19:10] Adam:  
 Dog, right?
 
-[00:19:10] Will:  
+[00:19:11] Will:  
 Dog, turkey whatever. Yeah, exactly.
 
-[00:19:10] Adam:  
+[00:19:14] Adam:  
 Duck, chicken, monkey.
 
 [00:19:15] Will:  

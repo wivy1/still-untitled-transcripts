@@ -697,10 +697,10 @@ Because it's meant for making sure the pool table is level across its entire wid
 [00:23:02] Will:  
 Well, so the tables are rigid metal, and they just have the bubble levels on each end of each segment,
 
-[00:23:02] Adam:  
+[00:23:06] Adam:  
 Right?
 
-[00:23:02] Will:  
+[00:23:07] Will:  
 So it's the same thing, basically. As long as two bubbles are level,
 
 [00:23:09] Adam:  

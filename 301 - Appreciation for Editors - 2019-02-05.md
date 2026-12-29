@@ -1087,7 +1087,7 @@ Yeah, he's a he's kind of a troll. Yeah. Standing next to Cary Grant or Robert R
 [00:36:45] Norm:  
 And they are both together in the maybe not classic film " Runaway Jury" with John Cusack.
 
-[00:36:45] Adam:  
+[00:36:51] Adam:  
 Wow.
 
 [00:36:52] Will:  

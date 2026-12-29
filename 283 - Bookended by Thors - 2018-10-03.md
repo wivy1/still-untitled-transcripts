@@ -184,10 +184,10 @@ That's great
 [00:04:33] Will:  
 With silly videos on the internet. So you know that's a fun activity for you guys to do later.
 
-[00:04:33] Adam:  
+[00:04:37] Adam:  
 Sure.
 
-[00:04:33] Will:  
+[00:04:38] Will:  
 Yeah.
 
 [00:04:39] Adam:  

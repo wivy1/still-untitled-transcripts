@@ -1579,7 +1579,7 @@ Yeah, yeah. Let's have some scheduling time and let's have some - let's do that 
 [00:38:30] Adam:  
 On the podcast.
 
-[00:38:30] Will:  
+[00:38:36] Will:  
 If you like to hear more scheduled talk, leave us positive notes on iTunes or YouTube, and we'll make sure that happens.
 
 [00:38:40] Adam:  

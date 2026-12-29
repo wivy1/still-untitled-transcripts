@@ -220,10 +220,10 @@ For finding space, and somehow, like it, we, it had me map enough of the room th
 [00:11:35] Greg:  
 I’m glad that worked. I thought you were going to say it's the worst possible space, and it didn't work.
 
-[00:11:35] Will:  
+[00:11:39] Will:  
 No, no, no.
 
-[00:11:35] Greg:  
+[00:11:40] Greg:  
 Send me a bug report.
 
 [00:11:41] Will:  

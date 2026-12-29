@@ -479,7 +479,7 @@ So just knowing what, so now you know what questions to go and Google.
 Yeah, what questions to ask? And I remember that when I started teaching myself, it was really like I did not know what to Google, or I didn't know how to break down a problem into problems I could actually solve. And it's just like googling, like it doesn't work, is not going to generate any good replies. And I think just being able to post the right questions is, I mean, that's the thing you're going to do. I mean, especially when it's a field that's evolving so fast, you're not going to know the answers. You just need to know how to post the questions.
 
 [00:17:38] Adam:  
-I do think it's funny that when I'm having a problem, occasionally I'll be like, " Ah, why isn't this working?" So I'll go to Google and I'll just say something like, " Why does," and it will auto finish. iTunes suck. And I'm like, well, that. Darn it! Everyone else is asking that question. That means it doesn't have an answer.
+I do think it's funny that when I'm having a problem, occasionally I'll be like, " Ah, why isn't this working?" So I'll go to Google and I'll just say something like, " Why does," and it will auto finish, "iTunes suck." And I'm like, well, that. Darn it! Everyone else is asking that question. That means it doesn't have an answer.
 
 [00:17:55] Norm:  
 And I think also if you use Chrome, the autofill is contextual based on the page you're currently on. So it really is like finding a map.
