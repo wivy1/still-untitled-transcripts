@@ -383,13 +383,13 @@ Yeah, of course, but they cut the video and it gets the kind of appropriate. Lik
 Al Gore showed up and schooled every goddamn one of us on what speaking really was about. He gave a barn burner of a speech about global warming. So I met him. Yeah, I met Al Gore.
 
 [00:13:20] Norm:  
-Right. You had the Tuesday eight AM talk, so got it out of the way. It's like having the finals done.
+Right. You had the Tuesday eight AM talk, so got it out of the way. It's like having the finals done -
 
 [00:13:26] Adam:  
 Totally true.
 
 [00:13:26] Norm:  
-On the first day. of finals.
+On the first day of finals.
 
 [00:13:27] Adam:  
 My friends who hadn't gotten their talk done were just like, I can't come out tonight. Got to go back to my room and work on it. Ah.

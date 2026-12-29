@@ -572,7 +572,7 @@ Yep.
 And it made me profoundly uncomfortable after playing those games.
 
 [00:16:26] Adam:  
-Yeah. No, I can totally imagine. Also, by the another main actor that's in the show is Jeffrey Wright.
+Yeah. No, I can totally imagine. Also, by the another main actor that's in the show is Jeffrey Wright -
 
 [00:16:33] Norm:  
 Yeah.

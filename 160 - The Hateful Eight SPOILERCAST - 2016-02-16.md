@@ -212,7 +212,7 @@ It is really, really incredible.
 Okay.
 
 [00:03:29] Will:  
-Definitely worth watching. But I saw the Drafthouse.
+Definitely worth watching. But I saw the Drafthouse -
 
 [00:03:32] Adam:  
 Yeah.
