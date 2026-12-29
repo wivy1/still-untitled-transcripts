@@ -437,13 +437,13 @@ In the Parker Hotel in Palm Springs for three days, and everyone is so.
 It's a good restaurant at the Parker Hotel.
 
 [00:14:15] Adam:  
-It is terrific. The food is great. The staff is great. The conference. Everyone at the conference is so overwhelmed by the intellectual prowess and work incredible work of all the other people at the conference that it feels like a completely level playing field. I was so. Last night, I was enjoying some cigars by the fire pit,
+It is terrific. The food is great. The staff is great. The conference. Everyone at the conference is so overwhelmed by the intellectual prowess and work incredible work of all the other people at the conference that it feels like a completely level playing field. I was - so last night, I was enjoying some cigars by the fire pit,
 
 [00:14:36] Will:  
 As one does in 1997. Adam,
 
 [00:14:38] Adam:  
-And I pointed to the. I point. I was talking to these two female researchers. This one amazing woman from Yale who did a presentation on robotic skins. Literally a like a robot skin the size of a napkin that you wrap around anything soft and it can start to move like an earthworm.
+And I pointed to the - I point - I was talking to these two female researchers. This one amazing woman from Yale who did a presentation on robotic skins. Literally a like a robot skin the size of a napkin that you wrap around anything soft and it can start to move like an earthworm.
 
 [00:14:56] Max:  
 Oh, like the Borg Queen puts on Brent Spiner and starts her First Contact. Right. Yeah.
@@ -1250,7 +1250,7 @@ The Sharpwriter number one, the little yellow shitty ones.
 I mean, Uniball Vision Elite.
 
 [00:39:04] Adam:  
-It's extra fine. It's the one I love, and I buy them by the case. And so I'll so if it's a simple build like oh I'm going to organize a drawer with foam core, I do just jump in and start grabbing. But if it's has any level of complexity to it, I will sit and think about how I want it to. I want the overall structure to be, and so there's I can't begin until I've solved a certain level of the problems, and it may be only 10% of the problems, but I've solved the ones that I know are going to kick my ass mentally. And one of the ways I do that is I just I start drawing the thing, I do sketches of it, and then I start doing sketches of the components. Okay, it's going to require some electronics. Going to try five buttons, which means I got to do a wiring diagram, and then I start to think it through. And in some cases, I have sketches of the same prop in four different sketchbooks over the last eight years.
+It's extra fine. It's the one I love, and I buy them by the case. And so I'll so if it's a simple build like oh I'm going to organize a drawer with foam core, I do just jump in and start grabbing. But if it has any level of complexity to it, I will sit and think about how I want it to - I want the overall structure to be, and so there's - I can't begin until I've solved a certain level of the problems, and it may be only 10% of the problems, but I've solved the ones that I know are going to kick my ass mentally. And one of the ways I do that is I just I start drawing the thing, I do sketches of it, and then I start doing sketches of the components. Okay, it's going to require some electronics. Going to try five buttons, which means I got to do a wiring diagram, and then I start to think it through. And in some cases, I have sketches of the same prop in four different sketchbooks over the last eight years.
 
 [00:39:53] Will:  
 The other thing you do that I think is really interesting is you have that catalog. You like you catalog photos exhaustively, like research materials and photos.
