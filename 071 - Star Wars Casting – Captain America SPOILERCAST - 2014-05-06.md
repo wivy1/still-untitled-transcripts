@@ -1135,7 +1135,7 @@ Yeah,
 [00:27:50] Adam:  
 with way too much ridiculous exposition, right? Literally oh, there's an anomaly. Quick, drive to it. I didn't give up four college credits. Sort of everyone, every character is literally like no dots on a line, explicating who they are and where, how they feel about the situation. It feels so formulaic, exhausted. Whereas Winter Soldier, first 20 lines, which carries you like probably 15 minutes into the movie, the first 20 lines, all of them are great. All of them.
 
-[00:27:50] Will:  
+[00:28:32] Will:  
 Hold on, it starts with like a secret mission or something. Yeah,
 
 [00:28:35] Norm:  
