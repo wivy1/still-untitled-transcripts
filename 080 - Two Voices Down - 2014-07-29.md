@@ -925,7 +925,7 @@ The gallery will be up. Just so much good stuff, and so much of it like deep wit
 [00:27:14] Will:  
 I mean, Norm and I have been doing this for a little bit longer with Tested than you have. But the one thing that I will say about the Tested community is that I am always, always blown away by them. You know, the internet. There's a reputation of the internet that it is a horrible place, full full of angry and sad people who want to destroy all that is good in the world. And every time we're exposed to the tested audience, I'm I am. It warms my heart. From comments on every story on the site, not necessarily on YouTube, yeah, to meeting in person in small groups. Or last night was amazing. You know, it was wonderful. And I we were just super stoked to have the party. I'm glad you guys had fun.
 
-[00:27:14] Norm:  
+[00:27:54] Norm:  
 We had napkins.
 
 [00:27:55] Will:  

@@ -1727,7 +1727,7 @@ But you would like to have a kind of a precise, precise, a precision version.
 Just a little more precise, yeah, yeah. But again, it comes out of that drawer more than almost any other square.
 
 [00:55:11] Kevin:  
-Yeah, yeah. So there's lots of things we could add. One of the things I didn't add, which I, will you reminded me, which is, security bit set. So security means that a lot of your electronic devices these days have screws that have a head that are not your standard slot or Phillips
+Yeah, yeah. So there's lots of things we could add. One of the things I didn't add, which I - Will, you reminded me, which is, security bit set. So security means that a lot of your electronic devices these days have screws that have a head that are not your standard slot or Phillips
 
 [00:55:32] Will:  
 Or Allen.

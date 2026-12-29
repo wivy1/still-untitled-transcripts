@@ -781,7 +781,7 @@ Yeah, yeah.
 [00:25:30] Norm:  
 But they're best friends, and they've been touring, and this is a three-episode mini-series in which they end their tour in New York City, go to the Comedy Cellar, and play Friday night, Saturday night, and Sunday. And every episode is different, one of their nights. And you have... It's a little bit like Comedians of Comedy documentary style, the relationship, how they approach comedy, and then their 30-minute set filled with a lot of guest stars in the audience.
 
-[00:25:30] Unknown speaker:  
+[00:25:54] Unknown speaker:  
 Fascinating.
 
 [00:25:55] Norm:  
