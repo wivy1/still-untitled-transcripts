@@ -131,7 +131,7 @@ Cool pictures, but I can't read it.
 Well, and there's actually the literature in-includes all this very cool stuff of people doing other things with them, like attaching motors or making them activate in other ways or making them motion sensitive, etc.
 
 [00:04:07] Norm:  
-Yeah, I bought a kit at a Maker Faire because Make Magazine also sells some of these kits on their website, and I got one. and they're ever they're evergreen. Like this one, I don't like this one's new, but they have kits that were built or sold several years ago. They still sell them because it's still relevant. Right. And I got a synthesizer, which is very neat.
+Yeah, I bought a kit at a Maker Faire because Make Magazine also sells some of these kits on their website, and I got one. And they're ever they're evergreen. Like this one, I don't like this one's new, but they have kits that were built or sold several years ago. They still sell them because it's still relevant. Right. And I got a synthesizer, which is very neat.
 
 [00:04:24] Adam:  
 Oh, nice
