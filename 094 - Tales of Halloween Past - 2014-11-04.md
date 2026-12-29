@@ -307,7 +307,7 @@ Oh no
 [00:08:10] Will:  
 There's a fabulous Segway tour through my new town, Pacifica.
 
-[00:08:10] Adam:  
+[00:08:15] Adam:  
 Oh, really?
 
 [00:08:16] Norm:  

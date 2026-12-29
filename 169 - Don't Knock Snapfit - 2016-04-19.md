@@ -878,7 +878,7 @@ But you signal with the turn signal?
 If you touch any three of those, does it give back to your control?
 
 [00:17:31] Norm:  
-So if you hold on to the steering wheel, actually, still turns. So it's still.
+So if you hold on to the steering wheel, actually, still turns. So it's still -
 
 [00:17:35] Adam:  
 But you can override.

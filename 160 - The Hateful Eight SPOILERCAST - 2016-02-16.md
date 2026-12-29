@@ -844,11 +844,11 @@ Right, right?
 [00:18:40] Will:  
 Until you realize maybe not so much,
 
-[00:18:40] Adam:  
+[00:18:42] Adam:  
 Yeah.
 
-[00:18:40] Will:  
-It's an interesting,
+[00:18:43] Will:  
+It's an interesting -
 
 [00:18:44] Norm:  
 Yeah. As much as they get along, Kurt Russell and Sam Jackson do their relationship. It's also clear the context of that

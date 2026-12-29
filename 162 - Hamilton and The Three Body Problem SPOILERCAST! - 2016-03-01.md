@@ -593,7 +593,7 @@ or they all freeze to death.
 Yeah.
 
 [00:21:29] Norm:  
-So it's an alien civilization that they are doomed civilization because they live in a system with three suns they are doomed in the sense that they technologically progress very linearly which matches the storytelling of the video game and they now have this opportunity to communicate with Earth and that's where The first interactions between that civilization and Cultural Revolution in China
+So it's an alien civilization that they are doomed civilization because they live in a system with three suns. They are doomed in the sense that they technologically progress very linearly which matches the storytelling of the video game. And they now have this opportunity to communicate with Earth and that's where The first interactions between that civilization and Cultural Revolution in China
 
 [00:21:56] Adam:  
 On both sides shocking that interaction absolutely blew my mind. So she writes back, "

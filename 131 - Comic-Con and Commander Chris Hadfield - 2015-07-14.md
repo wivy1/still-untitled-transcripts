@@ -581,7 +581,7 @@ Right.
 And so for the last 10 minutes, right against your whole skin, you have ice cold water flowing for a while. So after a while, you learn that that it's a really effective way to chill your body down, especially you know on the exposed vessels by the skin.
 
 [00:20:49] Adam:  
-And I'd heard this from the Henson people. They've built cooling suits for like Bear in the Big Blue House. That costume has a cooling system built into it. And when Henson was first experimenting with it, they had trouble with their puppeteers getting hypothermic. And it gets so warm in those costumes. I mean, when the guy who played Godzilla was in the Godzilla suit, he they'd pour out a tea cup of sweat every five minutes he was in the suit. Oh. So you don't even think hypothermia would remotely be possible.
+And I'd heard this from the Henson people. They've built cooling suits for like Bear in the Big Blue House. That costume has a cooling system built into it. And when Henson was first experimenting with it, they had trouble with their puppeteers getting hypothermic. And it gets so warm in those costumes. I mean, when the guy who played Godzilla was in the Godzilla suit, they'd pour out a tea cup of sweat every five minutes he was in the suit. Oh. So you don't even think hypothermia would remotely be possible.
 
 [00:21:15] Chris Hadfield:  
 If we do form a band, it would be good to be the hypothermic puppeteers.

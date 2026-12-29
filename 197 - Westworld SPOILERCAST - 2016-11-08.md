@@ -1036,10 +1036,10 @@ They’re. They’re. They’re. Do you think they all work out together?
 [00:30:52] Will:  
 They’re the 2010s’ Baldwins. Which one's gonna turn out to be a neocon? We'll find out.
 
-[00:30:52] Adam:  
+[00:30:59] Adam:  
 That's great.
 
-[00:30:52] Will:  
+[00:31:00] Will:  
 So. So it's he has he pulls Evan Rachel Wood off by herself and something like clearly foreshadows that something is up with what's happening with her and what he's done
 
 [00:31:13] Adam:  
