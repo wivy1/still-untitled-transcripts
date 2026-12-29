@@ -791,7 +791,7 @@ Yeah, exactly.
 Everybody knows where they stand coming into the opening scene of this film.
 
 [00:36:30] Adam:  
-Well, I mean, you know, it would have required a whole separate character arc where Rosalind Russell's entire the film is ostensibly about her realizing she's a reporter, but a real emotional arc for her would be to really witness that happening and really witnessing what she's willing to give up for that. They make it a screwball comedy, but again, I submit this is an amazing film for David Fincher to make someday. David Fincher, if any of you listening knows David Fincher, call him up and tell him you got to do a serious dark version of His Girl Friday. With Emma Stone and Ryan Gosling, that's what I - that's there's my - that's my pitch.
+Well, I mean, you know, it would have required a whole separate character arc where Rosalind Russell's entire the film is ostensibly about her realizing she's a reporter, but a real emotional arc for her would be to really witness that happening and really witnessing what she's willing to give up for that. They make it a screwball comedy, but again, I submit this is an amazing film for David Fincher to make someday. David Fincher, if any of you listening knows David Fincher, call him up and tell him, "You got to do a serious dark version of His Girl Friday with Emma Stone and Ryan Gosling." That's what I - that's there's my - that's my pitch.
 
 [00:37:12] Norm:  
 I'm doing that a lot now too. I'm watching a lot of the old films on Criterion, and I'm imagining recasting those who would be great today to play those archetypes, those roles with the baggage of the celebrity that they have.

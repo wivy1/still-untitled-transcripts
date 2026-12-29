@@ -629,7 +629,7 @@ Well, I was never there to win. Let's be clear, but I did want to. I did feel li
 I think my favorite part was watching the ASL interpreter try to interpret your talk.
 
 [00:23:11] Adam:  
-I, my talk, yeah, my talk was full of all this fake jargon, which I realized is actually funnier to half scientists than it is to actual scientists, right? Like, if you know too much, it's not funny because it's easy, and if you don't know enough, it's you don't get the joke. And I turned to the ASL interpreter just before I started, and I said, " I am sorry for what I'm about to do to you."
+I, my talk, yeah, my talk was full of all this fake jargon, which I realized is actually funnier to half scientists than it is to actual scientists, right? Like, if you know too much, it's not funny because it's easy, and if you don't know enough, you don't get the joke. And I turned to the ASL interpreter just before I started, and I said, " I am sorry for what I'm about to do to you."
 
 [00:23:35] Kishore:  
 Earn your keep.

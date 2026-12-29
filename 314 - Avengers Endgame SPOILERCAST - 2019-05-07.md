@@ -2336,7 +2336,7 @@ People weren't talking. Usually, people talk at the end of these movies.
 I totally agree with you. Yeah, it was the same. It was a very quiet, quiet exit.
 
 [00:52:55] Norm:  
-I'll leave you one last Easter egg. The credit sequence has so many names because there are so many guest stars that appear in this movie. When they get to the final Avengers, they do it in a really loving and tribute where they have the silhouettes of the characters, and you have the autographs of the actors.
+I'll leave you one last Easter egg. The credit sequence has so many names because there are so many guest stars that appear in this movie. When they get to the final Avengers, they do it in a really loving tribute where they have the silhouettes of the characters, and you have the autographs of the actors.
 
 [00:53:09] Adam:  
 I thought that was really interesting,

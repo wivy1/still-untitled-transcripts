@@ -467,7 +467,7 @@ And this is something that if you put a human through the same course, maybe thr
 So I mean, I way back in the early '90s, I was an assistant. I worked as an assistant for a roboticist named Chico MacMurtrie, who's still operating out of Red Hook, Brooklyn, and is a wonderful robot maker. And we were working on a bipedal robot back then. And from a balance, programming, and movement perspective, just trying to do it through brute force, I have some understanding of just how difficult a technical challenge it is.
 
 [00:15:22] Will:  
-I mean, we talk to people who talk about bipedal robots, and all of the stuff that we take for granted, like the
+I mean, we talked to people who talk about bipedal robots, and all of the stuff that we take for granted, like the
 
 [00:15:28] Adam:  
 From our big toe to our inner

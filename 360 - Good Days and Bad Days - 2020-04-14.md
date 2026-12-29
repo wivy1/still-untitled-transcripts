@@ -287,7 +287,7 @@ Yeah. This all feels like the preamble. I don't feel like we've gotten to the me
 Yeah, what are we talking about today, guys?
 
 [00:16:58] Adam:  
-I want to apologize for being a little late to the podcast. And the world doesn't know this, but you guys waited around for me for about six minutes. I was I got some new parts of the Eaglemoss Ecto-1, and I was building out my. So when I get a kit like that with all those moving parts, I tend to build temporary storage for them so I can move them around and get them out of my way without having to move a ton of little tiny parts and pieces. So I was doing that. Yeah, so I was doing that, getting ready for the build tomorrow because on the live stream I'm going to or today I guess if people are listening to this podcast today.
+I want to apologize for being a little late to the podcast. And the world doesn't know this, but you guys waited around for me for about six minutes. I was - I got some new parts of the Eaglemoss Ecto-1, and I was building out my. So when I get a kit like that with all those moving parts, I tend to build temporary storage for them so I can move them around and get them out of my way without having to move a ton of little tiny parts and pieces. So I was doing that. Yeah, so I was doing that, getting ready for the build tomorrow because on the live stream I'm going to or today I guess if people are listening to this podcast today.
 
 [00:17:36] Will:  
 Yeah.

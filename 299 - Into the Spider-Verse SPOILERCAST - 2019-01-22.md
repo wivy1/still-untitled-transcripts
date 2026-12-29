@@ -1282,16 +1282,16 @@ And
 [00:28:47] Ben:  
 And but it's the easiest way to go. What's the thing of this?
 
-[00:28:47] Norm:  
+[00:28:50] Norm:  
 Right,
 
-[00:28:47] Ben:  
+[00:28:50] Ben:  
 This is that guy bit by a spider. Uncle died. Great responsibility. And when last we left our hero,
 
-[00:28:47] Norm:  
+[00:28:56] Norm:  
 Yeah,
 
-[00:28:47] Ben:  
+[00:28:56] Ben:  
 So you can just start the thing with the story that you are telling, and they did that, and they used it, and they tweaked it, and they like they used every part of that
 
 [00:29:04] Will:  

@@ -671,10 +671,10 @@ Look, I think that you should be watching the film at home with whatever black b
 Well, that's not even always accurate because sometimes the DP would shoot full frame and then they'd mat it in post.
 
 [00:24:45] Adam:  
-Whatever the so you know whatever whatever the filmmaker.
+Whatever the so you know whatever the filmmaker.
 
 [00:24:51] Norm:  
-When I watched the Dark Knight in IMAX scenes, I only see in 16:9, but in IMAX it was more four by three.
+When I watched The Dark Knight in IMAX scenes, I only see in 16:9, but in IMAX it was more four by three.
 
 [00:24:56] Will:  
 But you know that's a good example, though. Like that's a real problem.

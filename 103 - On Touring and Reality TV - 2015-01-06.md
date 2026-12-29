@@ -422,7 +422,7 @@ And it's just dressing rooms as far as the eye can see.
 Yeah, of course, it seats almost 6,000 people in that house, and when you consider that everyone who comes through with a big stadium type show comes through that theater in LA if they're not playing one of the ballparks, the dressing rooms can accommodate all manner of lots of different groups of famous people. So you can imagine American Idol back there; it's got to be pretty cool.
 
 [00:09:01] Norm:  
-Right. You had a typical, very stark dressing room with a private bathroom, with a row of window or mirrors
+Right. You had a typical, very stark dressing room with a private bathroom, with a row of window—or mirrors
 
 [00:09:06] Adam:  
 Yeah.

@@ -929,7 +929,7 @@ Yeah,
 Cinefex also.
 
 [00:23:29] Adam:  
-But it's totally understandable. I don't begrudge that model, but I like the. You sometimes have to read between the lines. Like if you read the issue about making of Titanic, they'll say things like. Well, we decided we needed a model for this, and we did an incredible thing with 120 model makers. We built a 40-foot Titanic in 37 days. I think my numbers are all off, but the fact is, it was clear to me as a modeler looking at that that that was a nightmare.
+But it's totally understandable. I don't begrudge that model, but I like the. You sometimes have to read between the lines. Like if you read the issue about making of Titanic, they'll say things like, "Well, we decided we needed a model for this, and we did an incredible thing with 120 model makers. We built a 40-foot Titanic in 37 days." I think my numbers are all off, but the fact is, it was clear to me as a modeler looking at that that that was a nightmare.
 
 [00:23:55] Will:  
 Oh yeah,

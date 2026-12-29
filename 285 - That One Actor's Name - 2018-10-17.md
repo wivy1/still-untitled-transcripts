@@ -1100,10 +1100,10 @@ So,
 Gus Grissom.
 
 [00:26:29] Adam:  
-Julia kept on turning. My wife kept on turning to me, going, "Who was it? Who was that?" And she's like, "I only know the right stuff." So, who was that in the right stuff? I was like, "Fred Ward played him in the right stuff." So, I am doing all this cross comparison.
+Julia kept on turning. My wife kept on turning to me, going, "Who was it? Who was that?" And she's like, "I only know The Right Stuff." So, who was that in The Right Stuff? I was like, "Fred Ward played him in The Right Stuff." So, I am doing all this cross comparison.
 
 [00:26:40] Will:  
-It was so funny because one of the things that I realized is that they cast people who looked like the people who played these people in the right stuff. I think maybe more than the people who were the actors, the actual people.
+It was so funny because one of the things that I realized is that they cast people who looked like the people who played these people in The Right Stuff. I think maybe more than the people who were the actors, the actual people.
 
 [00:26:51] Adam:  
 I the Apollo 1 fire was so upsetting. By the way,

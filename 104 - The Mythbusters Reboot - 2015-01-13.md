@@ -893,7 +893,7 @@ Yeah. Did you have some STEM episodes people can look forward to? I mean, they'r
 Mythbusters is STEM. Okay. STEAM. Sorry. Mythbusters is STEAM. I mean, we are in of by and for and all about STEM. So yes,
 
 [00:31:02] Will:  
-Do you know what hardware you are using to do? Because it seemed like you were doing some time lapses and motorized time lapses and stuff like that.
+Do you know what hardware you are using to do—because it seemed like you were doing some time lapses and motorized time lapses and stuff like that?
 
 [00:31:09] Adam:  
 Ah, yes, we have a couple of really cool movers now.

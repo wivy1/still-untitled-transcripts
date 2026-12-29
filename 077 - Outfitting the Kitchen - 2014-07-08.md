@@ -1625,13 +1625,13 @@ I’ve got one better.
 Yeah.
 
 [00:41:10] Will:  
-Every recipe that we make that we like, we take a photo of. Or we go to the website and send it to Evernote. Oh, I have an Evernote notebook full of recipes.
+Every recipe that we make that we like, we take a photo of, or we go to the website and send it to Evernote. Oh, I have an Evernote notebook full of recipes.
 
 [00:41:19] Adam:  
 That's really good.
 
 [00:41:20] Will:  
-With the complete everything we've made for the last since I started doing this six months ago, and you can share them with people via email. It's really easy.
+With everything we've made since I started doing this six months ago, and you can share them with people via email. It's really easy.
 
 [00:41:28] Adam:  
 I like that.
