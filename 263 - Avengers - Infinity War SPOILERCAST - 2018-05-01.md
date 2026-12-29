@@ -473,7 +473,7 @@ Doesn't watch trailers
 Like eight years now, probably.
 
 [00:14:15] Adam:  
-And I have stopped watching trailers because at some point last year I was really excited about a movie and I'd watched all the trailers and the movie was such a piece of shit and I can't even remember what it was. I've rejected it out of my brain. That I've stopped watching trailers for movies I'm excited about, and I literally have seen, had seen nothing about Infinity War.
+And I have stopped watching trailers because at some point last year I was really excited about a movie and I'd watched all the trailers and the movie was such a piece of shit (and I can't even remember what it was; I've rejected it out of my brain) that I've stopped watching trailers for movies I'm excited about, and I literally have seen, had seen nothing about Infinity War.
 
 [00:14:34] Will:  
 So I've been doing the no. I'm not. I'm not as like Joey. If you go see a movie with Joey, he puts his head down, covers his ears during the trailers before the movie. I don't go to that quite quite that far, but I came in cold to this as well. And if I see a trailer in the theater, that's great. Otherwise, I kind of just don't seek them out. And it was I was really pleased. It was a good experience.
