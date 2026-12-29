@@ -74,7 +74,7 @@ I deny.
 It's never Will's fault.
 
 [00:00:49] Will:  
-We. Anyway, we talked about feedback from the driving episode,
+We—anyway, we talked about feedback from the driving episode,
 
 [00:00:54] Adam:  
 But we weren't recording, so
@@ -98,7 +98,7 @@ After we talk about what we're going to talk about,
 Right?
 
 [00:00:58] Will:  
-Then there'll be a an audio only bit with all of our feedback on the car episode. Some more tips, your report from driving with thing two, all that stuff.
+Then there'll be an audio only bit with all of our feedback on the car episode. Some more tips, your report from driving with thing two, all that stuff.
 
 [00:00:58] Adam:  
 Yeah.

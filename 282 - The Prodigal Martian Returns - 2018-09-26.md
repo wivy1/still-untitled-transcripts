@@ -1196,7 +1196,7 @@ Searching.
 What’s Searching about?
 
 [00:30:51] Norm:  
-John Cho. It's a screen capture film. So the entire film is told through the a computer screen. What you're looking at in the theater.
+John Cho. It's a screen capture film. So the entire film is told through a computer screen. What you're looking at in the theater.
 
 [00:31:03] Will and Norm:  
 [Will] That's an American Vandal thing too, kind of. There's some shots, but it's a lot of. [Norm] True crime.

@@ -854,7 +854,7 @@ I thought I've heard this before.
 And then, how long did it take?
 
 [00:18:49] Will:  
-About eight minutes. Yeah. You guys really hammered through it. I, plumbing repair, plumbing is one of those things; it's a nightmare. Like you can get into real trouble in no time.
+About eight minutes. Yeah. You guys really hammered through it. Plumbing is one of those things; it's a nightmare. Like you can get into real trouble in no time.
 
 [00:19:01] Adam:  
 Well, the thing is, is that it's deceptively simple, but the stakes are often quite high. The stakes of a mistake.

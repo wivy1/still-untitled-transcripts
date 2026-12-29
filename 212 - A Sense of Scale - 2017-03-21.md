@@ -410,7 +410,7 @@ Yeah, yeah. So it's funny you talk about you. You went to the particle physicist
 Fascinating.
 
 [00:16:30] Will:  
-Dump in the show notes. It was a really it's all it's a good way to learn things. Is is I found and to get people who are really educated is to just have somebody in there being really dumb and asking the dumb question over and over and over again until they explain it. Until you get somebody who's an expert to explain something at a level that anybody can understand.
+Dump in the show notes. It was a really it's all it's a good way to learn things. Is is I found and to get people who are really educated is to just have somebody in there being really dumb and asking the dumb question over and over and over again until they explain it, until you get somebody who's an expert to explain something at a level that anybody can understand.
 
 [00:16:47] Norm:  
 Absolutely.

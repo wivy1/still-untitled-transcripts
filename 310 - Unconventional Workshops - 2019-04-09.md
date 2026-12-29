@@ -46,10 +46,10 @@ I'm always ready to do that.
 [00:00:55] Adam:  
 Okay. Okay, I think it might be time to start on Cain
 
-[00:00:55] Kayte:  
+[00:00:58] Kayte:  
 Yay!
 
-[00:00:55] Adam:  
+[00:00:58] Adam:  
 Because I broke him out the other day. He still needs some machine parts, so maybe. Well, let's just do some business while people listen. We'll get Brett Foxwell in while you're working on it to machine some parts and get it standing better.
 
 [00:01:11] Kayte:  

@@ -401,7 +401,7 @@ They can’t. Yeah.
 Did you feel like this year, lessons from last year had evolved or bore fruit, or...?
 
 [00:11:14] Adam:  
-That's a really good question. I'm not sure I have a direct. I was so on the ground. I mean, I spent three hours on Saturday just talking to attendees out in the hallway, which was super awesome. Everyone brings different. Everyone brings their experience, and the great thing about NomCon is there's space for everyone to learn from each other's experience.
+That's a really good question. I'm not sure I have a direct. I was so on the ground. I mean, I spent three hours on Saturday just talking to attendees out in the hallway, which was super awesome. Everyone brings different—everyone brings their experience, and the great thing about NomCon is there's space for everyone to learn from each other's experience.
 
 [00:11:37] Will:  
 What's the purpose of NomCon? Just for people who don't know.

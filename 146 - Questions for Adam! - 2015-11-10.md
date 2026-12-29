@@ -467,7 +467,7 @@ Yeah. I know this is terrible tantalizing for us to look over the camera at a gr
 It's really gorgeous. It's the nicest thing I've seen so far today. So,
 
 [00:11:46] Norm:  
-And one of the things as you were showing us photos from your trip is before we show the video is his workspace. The thing that you really wanted to point out was you don't need a lot of workspace, a big shop, even a shop this size to build something this amazing.
+And one of the things, as you were showing us photos from your trip, is - before we show the video - is his workspace. The thing that you really wanted to point out was you don't need a lot of workspace, a big shop, even a shop this size to build something this amazing.
 
 [00:12:01] Adam:  
 No, Ryan has a - from what I saw, he's got a couple of folding tables and like a row of cabinets, and that's the entirety of his shop. He keeps a very neat workspace. I know that it can probably get messy like anybody's, but he seems to have a really quite impeccable working process. It's really exciting.

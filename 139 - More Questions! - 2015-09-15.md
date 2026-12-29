@@ -959,7 +959,7 @@ I would go back. I would like if I could go back and do any job, I would be a Mu
 God, that show was so wonderful.
 
 [00:27:11] Will:  
-It's so it is. So much more adult than I remembered it being. Yeah. So much more adult than I remembered.
+It is so much more adult than I remembered it being. Yeah. So much more adult than I remembered.
 
 [00:27:18] Adam:  
 Yeah. Oh my God! What a wonderful thing that was. And now they're rebooting it.

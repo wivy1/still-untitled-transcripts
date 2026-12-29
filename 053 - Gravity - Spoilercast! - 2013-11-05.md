@@ -392,7 +392,7 @@ Do you know? Speaking of this, there's a wonderful, wonderful Buckminster Fuller
 It's fine.
 
 [00:08:44] Adam:  
-He would hold up a two and a half foot diameter aluminum sphere, and he'd say, " The Earth looks like it's got a lot of water. I mean, 70% of its surface is water, and the oceans are pretty deep, right? I mean, two, three, seven miles deep at the deepest part. There's a lot of water." He says, " What if the Earth was the size of this sphere, two and a half feet? How deep is the deepest ocean on Earth?" He says the condensation of my breath on the surface of this sphere is as deep as the Marianas Trench. Yeah, it makes it seem a lot more delicate when you think of it that way.
+He would hold up a two and a half foot diameter aluminum sphere, and he'd say, " The Earth looks like it's got a lot of water. I mean, 70% of its surface is water, and the oceans are pretty deep, right? I mean, two, three, seven miles deep at the deepest part. There's a lot of water." He says, " What if the Earth was the size of this sphere, two and a half feet? How deep is the deepest ocean on Earth?" He says, "The condensation of my breath on the surface of this sphere is as deep as the Marianas Trench." Yeah, it makes it seem a lot more delicate when you think of it that way.
 
 [00:09:19] Will:  
 A little bit of a different perspective.

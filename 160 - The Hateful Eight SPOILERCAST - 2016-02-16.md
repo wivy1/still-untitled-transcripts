@@ -308,7 +308,7 @@ Now, the food service. Do
 You know who I am?
 
 [00:05:14] Norm:  
-Oh no! Oh boy, the food service at these type of theaters is a great part of the experience, and the waitstaff is trained to. They come in at a specific time at the movie, so it's not to distract you. They kind of ninja around.
+Oh no! Oh boy, the food service at these type of theaters is a great part of the experience, and the waitstaff is trained to - they come in at a specific time at the movie, so it's not to distract you. They kind of ninja around.
 
 [00:05:28] Adam:  
 They do it very well.

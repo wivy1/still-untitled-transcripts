@@ -590,10 +590,10 @@ What's that?
 For Thelma Louise?
 
 [00:12:36] Adam:  
-For Thelma Louise. Yeah, because really that was such a breakout moment for him, and so well carried, and still like I just watched Thelma Louise a couple of years ago, and it holds the hell up.
+For Thelma Louise. Yeah, because really that was such a breakout moment for him, and so well carried, and still like I just watched Thelma and Louise a couple of years ago, and it holds the hell up.
 
 [00:12:47] Will:  
-Well, and like I was thinking, I was talking about this with Gina after we were watching the show. I was like, I think Brad Pitt is the first actor that I like went and saw a movie in the theater for the first thing. I was like, oh, that guy was that guy, the guy that was in one scene that could have just been the pretty boy, and you would have never thought about again, was actually really good.
+Well, and like I was thinking, I was talking about this with Gina after we were watching the show. I was like, I think Brad Pitt is the first actor that I like went and saw a movie in the theater for the first thing. I was like, oh, that guy, the guy that was in one scene that could have just been the pretty boy, and you would have never thought about again, was actually really good.
 
 [00:13:02] Adam:  
 Yeah.

@@ -110,7 +110,7 @@ He's playing
 The vicious circle Peter Benchley, not the Jaws author.
 
 [00:02:46] Will:  
-Fair. I just yeah, he's perfect for that. He's the man. He's the man for that.
+Fair. Yeah, he's perfect for that. He's the man. He's the man for that.
 
 [00:02:52] Adam:  
 That's John is totally awesome for that.

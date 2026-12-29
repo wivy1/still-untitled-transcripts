@@ -1349,7 +1349,7 @@ Made a $50,000 film for $6 million.
 That's true. Also, yeah, yeah,
 
 [00:34:12] Will:  
-I was going to say other. I want people to suggest Christmas movies.
+I was going to say other - I want people to suggest Christmas movies.
 
 [00:34:20] Adam:  
 I would love to hear some Christmas movie suggestions. I bought a movie on Amazon that got delivered on DVD and Blu-ray yesterday that I've been wanting to see, and you can't stream it anywhere. For the longest time, Hayao Miyazaki's Spirited Away was the highest-grossing film in Japan's history. It was usurped this year by an anime called Your Name.

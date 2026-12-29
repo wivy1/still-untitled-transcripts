@@ -653,7 +653,7 @@ That is a really, really excellent question. Wow, it was. They all fell into thi
 Yeah,
 
 [00:21:16] Adam:  
-You know, it was lovely to hear one an encomium of you know one of the greatest filmmakers from another one.
+You know, it was lovely to hear an encomium of you know one of the greatest filmmakers from another one.
 
 [00:21:23] Norm:  
 You've interviewed filmmakers from Coppola to Guillermo, who's a friend. Is there a filmmaker you haven't interviewed that you like? Who's your dream interview?

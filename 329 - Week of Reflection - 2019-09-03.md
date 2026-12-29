@@ -53,13 +53,13 @@ Oh, on the way back now.
 It's already back.
 
 [00:01:11] Will:  
-I rented a car last week, and the rental car place had one of the best disclaimers I've ever seen on this on the counter when you were renting the car, and it was basically like, look, we allow you to take your car to Burning these rental cars to Burning Man, but when it comes back, we're going to check the engine compartment and the interior, and if there's any dust, we're going to charge you a $400 detailing fee.
+I rented a car last week, and the rental car had one of the best—the rental car place had one of the best disclaimers I've ever seen on this on the counter when you were renting the car, and it was basically like, look, we allow you to take your car to Burning—these rental cars to Burning Man, but when it comes back, we're going to check the engine compartment and the interior, and if there's any dust, we're going to charge you a $400 detailing fee.
 
 [00:01:32] Adam:  
 Oh, nice.
 
 [00:01:32] Will:  
-And I was just like, that is surprisingly chill. That that like I was expecting them to be like, no, under no circumstances is this car to go on Black Rock Mesa. Yada yada yada.
+And I was just like, that is surprisingly chill. That, like, I was expecting them to be like, no, under no circumstances is this car to go on Black Rock Mesa. Yada yada yada.
 
 [00:01:40] Adam:  
 There's a certain amount of like you just can't stop it.

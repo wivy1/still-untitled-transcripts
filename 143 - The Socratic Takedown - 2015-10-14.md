@@ -161,7 +161,7 @@ So, but you came from a six. You the last iPhone used was probably a five, right
 Yeah,
 
 [00:03:42] Will:  
-Across to Oakland and back. So I was doing a ton of GPS work, and I didn't bring my charger with me. With the six plus, the last gen phone, I didn't really have to plug it in. Like I've driven to L.A. with it on GPS the entire time, and it was fine. 20% left when I got there. With this one, it chews through battery when it's on GPS, and there's been some stuff that's come out
+Across to Oakland and back. So I was doing a ton of GPS work, and I didn't bring my charger with me. With the six plus, the last gen phone, I didn't really have to plug it in. Like I've driven to L.A. with it on GPS the entire time, and it was fine. It had 20% left when I got there. With this one, it chews through battery when it's on GPS, and there's been some stuff that's come out
 
 [00:04:01] Adam:  
 About the processor.
