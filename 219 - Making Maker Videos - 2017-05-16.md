@@ -563,7 +563,7 @@ I posted a picture of Carl, your bathroom duck with the Q-tip sticking out of it
 What do you build for yourself if you weren't going to film it?
 
 [00:29:11] Laura Kampf:  
-No, I mean i do build for myself, but I don't need the product. I just need the build time.
+No, I mean I do build for myself, but I don't need the product. I just need the build time.
 
 [00:29:17] Adam:  
 Yeah, I know exactly what you mean. It is just that the point isn't the final object, which is a lovely byproduct.

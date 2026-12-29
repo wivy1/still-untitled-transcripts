@@ -626,7 +626,7 @@ And they the like I'm watching this show going yeah I get it that's
 That’s me right there
 
 [00:18:10] Will:  
-the parents the you realize the parents are his parents.
+The parents, you realize the parents are his parents.
 
 [00:18:13] Norm:  
 Parents are his parents. Yeah.
@@ -677,7 +677,7 @@ Well, I think Aziz.
 This is the episode where Norm and Adam disagree constantly,
 
 [00:18:53] Norm:  
-And I think the ideas in this. The there are enough ideas manifest.
+And I think the ideas in this, there are enough ideas manifest.
 
 [00:18:59] Adam:  
 Interesting.

@@ -692,7 +692,7 @@ I'll share it with you when you get back to the shop, Adam.
 I can't. I just wrote it down. I was. It's on my list. I'm dying to try that. That sounds amazing.
 
 [00:29:16] Norm:  
-Yeah all of this talk of interesting places. I use Atlas Obscura when we're on the train to find places. But what is Atlas Obscura for? Like science and making.
+Yeah all of this talk of interesting places. I use Atlas Obscura when we're on the train to find places. But what is Atlas Obscura for, like, science and making?
 
 [00:29:25] Will:  
 It’s Atlas Obscura

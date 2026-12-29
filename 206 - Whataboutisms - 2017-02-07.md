@@ -833,7 +833,7 @@ Have you seen my workshop?
 I have not.
 
 [00:30:37] Simone:  
-No, you see my workshop. Yeah, it's actually a pretty solid one. I think you might like it. I feel that I can relate to your workshop organization frenzy in a different way now that I have my own workshop. It's actually the first time that I have one, and that's one thing that's been on my bucket list for a very long time. So I'm getting all over that shit.
+No, you've seen my workshop. Yeah, it's actually a pretty solid one. I think you might like it. I feel that I can relate to your workshop organization frenzy in a different way now that I have my own workshop. It's actually the first time that I have one, and that's one thing that's been on my bucket list for a very long time. So I'm getting all over that shit.
 
 [00:30:57] Norm:  
 So you got really excited about organization.
@@ -845,7 +845,7 @@ Do you clean at the end of every day?
 No, I don't. I but I never clean. But I do have a label maker, and it's the most satisfying thing. I just want to label everything.
 
 [00:31:11] Adam:  
-They're the best. They're the best. And every label carries two, Every label from a label maker carries two messages. One is, " Here's what's in this." The other is, " I have a label maker."
+They're the best. They're the best. And every label carries two, every label from a label maker carries two messages. One is, " Here's what's in this." The other is, " I have a label maker."
 
 [00:31:22] Simone:  
 Yes.

@@ -473,7 +473,7 @@ Well, he's a real writer.
 Yeah,
 
 [00:10:23] Adam:  
-I mean, he's a genuinely real writer. I mean, I love this two things about him being a real writer. One is in one of his compilations, there's a beautiful analysis from him where he reviews Fear and Loathing in Las Vegas.
+I mean, he's a genuinely real writer. I mean, I love this. Two things about him being a real writer. One is in one of his compilations, there's a beautiful analysis from him where he reviews Fear and Loathing in Las Vegas.
 
 [00:10:36] Will:  
 I never saw, I never read that,

@@ -497,7 +497,7 @@ Okay.
 Looking back at his whole oeuvre, and one movie they singled out was a movie actually some friends of mine worked on in New York back in the '80s was the vampire pick, Vampire’s Kiss.
 
 [00:15:26] Norm:  
-Never saw. it.
+Never saw it.
 
 [00:15:27] Adam:  
 With Jennifer Beals.

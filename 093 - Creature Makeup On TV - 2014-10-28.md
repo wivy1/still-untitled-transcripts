@@ -605,7 +605,7 @@ I wish.
 Is this?
 
 [00:15:41] Frank:  
-I don’t know. I mean, nowadays there's this the CG company called Lola. That anytime you see Lola in the end credits, that means that they've touched up makeups or touched up actors. Wow, that company specifically. Fixes makeup and fixes actors.
+I don’t know. I mean, nowadays there's this the CG company called Lola. That anytime you see Lola in the end credits, that means that they've touched up makeups or touched up actors. Wow, that company specifically fixes makeup and fixes actors.
 
 [00:15:56] Adam:  
 We're a long way from the expensive digital fix of thickening Kevin Costner's hair from Waterworld.

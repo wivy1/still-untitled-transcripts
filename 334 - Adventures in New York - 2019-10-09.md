@@ -230,7 +230,7 @@ Yeah. And it's so for our team, it was actually really helpful because I could m
 But do you think those people thought you were an Adam Savage cosplayer? Or do you think they thought? Do you think they
 
 [00:05:12] Adam:  
-No no no no? They would say, "Hey, Adam."
+No, no, no, no. They would say, "Hey, Adam."
 
 [00:05:13] Will:  
 Okay.
@@ -878,7 +878,7 @@ It's actually a different Gerry Anderson show than Thunderbirds.
 Oh, okay, okay.
 
 [00:22:50] Adam:  
-And she went through the whole process of doing cosplay from like hand making the tunic and adding the buttons and lit shoulders epaulets and a helmet with Worbla and trying multiple iterations. Sacha Judd actually, she did a wonderful tweet thread about the build process that I retweeted a couple of days ago. And so I simply brought a casual walkaround costume to walk with her across the floor,
+And she went through the whole process of doing cosplay from like hand making the tunic and adding the buttons and lit shoulders, epaulets and a helmet with Worbla and trying multiple iterations. Sacha Judd actually, she did a wonderful tweet thread about the build process that I retweeted a couple of days ago. And so I simply brought a casual walkaround costume to walk with her across the floor,
 
 [00:23:19] Will:  
 That's awesome.
@@ -896,7 +896,7 @@ With Jack Aubrey's uniform from Master and Commander. So I guess I was the educa
 Okay.
 
 [00:23:28] Norm:  
-And that was the right day to do it because then it was packed. The rest of the days, no face, of course, was the big costume you'd been working on for weeks.
+And that was the right day to do it because then it was packed. The rest of the days, No-Face, of course, was the big costume you'd been working on for weeks.
 
 [00:23:37] Adam:  
 That was Friday.
@@ -905,7 +905,7 @@ That was Friday.
 We had alluded to it many times on this podcast.
 
 [00:23:40] Adam:  
-And do you know that we put up on Twitter a photograph of I workshopped no face's jaw mechanism in foam core before I built it in aluminum, and then I had to build it three more two more times in aluminum. But the once I made the foam core mockup and I saw that I had the right size, I then cut it all apart and threw it on the ground, and we took a picture of the detritus.
+And do you know that we put up on Twitter a photograph of I workshopped No-Face's jaw mechanism in foam core before I built it in aluminum, and then I had to build it three more two more times in aluminum. But the once I made the foam core mockup and I saw that I had the right size, I then cut it all apart and threw it on the ground, and we took a picture of the detritus.
 
 [00:24:04] Will:  
 And somebody sussed it out.
@@ -1202,10 +1202,10 @@ Okay.
 Um. Yes. So this is Beverly also somebody else that we talked to whose name escapes me right now because there was a bunch of folks did this textured pattern on her helmet on this
 
 [00:33:00] Norm:  
-Gold helmet Oh, yes, yes, yes, yes. Regan of Cowboy Crunchies
+Gold helmet. Oh, yes, yes, yes, yes. Regan of Cowboy Crunchies
 
 [00:33:04] Adam:  
-Yes Regan was phenomenal Regan and Scone were a couple they cosplayed together as two different characters and Regan's headdress
+Yes, Regan was phenomenal. Regan and Scone were a couple they cosplayed together as two different characters and Regan's headdress
 
 [00:33:13] Will:  
 This is a Hela headdress or

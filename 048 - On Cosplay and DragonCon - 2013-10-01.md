@@ -485,7 +485,7 @@ It is a form of performance art,
 Yeah,
 
 [00:16:14] Norm:  
-In the entire spectrum of what that word means, that phrase means. Because you have people and expression of creativity. You have people who do weird mashups, and at night I saw this group of cosplayers that had a big flag, and they were dressed as like bros with pop collars, and they were the riders of Brohan, and they would just it would be a dozen of them with you know many polo shirts and glasses standing in a corner holding a big flag like Lord of the Rings Brohan, handing out swag. Wait 15 minutes, and then you moved another part of the room and do the same thing in a different crowd, and then you had people start little dance circles, and
+In the entire spectrum of what that word means, that phrase means. Because you have people and expression of creativity. You have people who do weird mashups, and at night I saw this group of cosplayers that had a big flag, and they were dressed as like bros with pop collars, and they were the riders of Brohan, and they would just it would be a dozen of them with you know many polo shirts and glasses standing in a corner holding a big flag like Lord of the Rings Brohan, handing out swag. Wait 15 minutes, and then you moved to another part of the room and do the same thing in a different crowd, and then you had people start little dance circles, and
 
 [00:16:52] Adam:  
 So there's there is. I've been reading some of. I haven't watched Heroes of Cosplay yet.

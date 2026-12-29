@@ -122,7 +122,7 @@ That was shot on 3rd Street and 22nd
 Here in San Francisco.
 
 [00:03:00] Adam:  
-Yeah, so Colossal Pictures, which was down off of Quint Street, where I worked with Jamie Hyneman in the early '90s, Colossal Pictures in the '80s when they made the right stuff, did all the special effects. And when they needed that long hallway shot, there is that long factory building in Dogpatch on the east side of 3rd Street.
+Yeah, so Colossal Pictures, which was down off of Quint Street, where I worked with Jamie Hyneman in the early '90s, Colossal Pictures in the '80s when they made The Right Stuff, did all the special effects. And when they needed that long hallway shot, there is that long factory building in Dogpatch on the east side of 3rd Street.
 
 [00:03:21] Will:  
 Oh, the American Building is where they shot that?
@@ -173,13 +173,13 @@ They're making the Wachowskis are making the fourth Matrix right now.
 And it's, I know downtown San Francisco.
 
 [00:03:55] Adam:  
-You got to remind me after this podcast. I've got to reach out to the people I know that know the Wachowskis and see if we can't get tested on that set.
+You got to remind me after this podcast. I've got to reach out to the people I know that know the Wachowskis and see if we can't get Tested on that set.
 
 [00:04:02] Norm:  
 We need to figure this out.
 
 [00:04:02] Adam:  
-If you are a tested listener and you are working on this production, I am coming for you. I want to cover all the awesome.
+If you are a Tested listener and you are working on this production, I am coming for you. I want to cover all the awesome.
 
 [00:04:09] Norm:  
 We don't even necessarily need to bring cameras. Yeah, we can bring cameras, or even not bring cameras.

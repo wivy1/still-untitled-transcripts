@@ -821,7 +821,7 @@ And the problem is, is that because some people were actually getting shit tons 
 No, no, absolutely. I mean, but at the same time, at the time we were at a magazine, and I mean, Norm was an intern before he started working at the magazine.
 
 [00:29:08] Adam:  
-Yeah. And that's a great way to actually. It's a great internship. Is a great way to build a farm team
+Yeah. And that's a great way to actually - it's a great - internship is a great way to build a farm team
 
 [00:29:13] Will:  
 In some industries. Definitely, like if you're a programmer and your intern has programming skills and could actually be making real, should just be paid.

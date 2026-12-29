@@ -839,7 +839,7 @@ So to me, it's like watching wrestling.
 When we're reading a lot of news, especially something that's technical, I find that the comments are a great resource.
 
 [00:22:46] Adam:  
-Really,
+Really?
 
 [00:22:46] Norm:  
 Incredible resource because context comes many times in the comments and not in the actual article.
@@ -860,7 +860,7 @@ Yeah.
 I want to know context. I want to know. Yeah. So the internet's packed with that crap.
 
 [00:23:19] Will:  
-Well, because the thing is, it's the thing we've talked about this before. It's the guy who designed the Brooklyn Bridge watches the story in the local news about the Brooklyn Bridge. He's like, these guys, these jackasses got it completely wrong. Yeah. Here's the 15 things that that they didn't get to, and that like being able to get that extra depth and having that like just the act of placing it on the same page as the vaunted editorial written by the gods from the mount.
+Well, because the thing is, it's the thing we've talked about this before. It's the guy who designed the Brooklyn Bridge watches the story in the local news about the Brooklyn Bridge. He's like, these guys, these jackasses got it completely wrong. Yeah. Here's the 15 things that they didn't get to, and that like being able to get that extra depth and having that like just the act of placing it on the same page as the vaunted editorial written by the gods from the mount.
 
 [00:23:41] Adam:  
 Yes.

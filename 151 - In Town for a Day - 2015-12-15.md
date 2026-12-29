@@ -188,7 +188,7 @@ Theater like it's weird to go into a place that you're so so familiar with in on
 Well it feels like home
 
 [00:06:05] Adam:  
-But it does feel like home. And then I'm downstairs and I'm like, “What are you doing putting the pizza in that green room? The pizza goes in the other green room.” But those guys were really fun. Joey and Ken and their crew we had a great time They did the guy who's opening for them Julian Lage also we just it was a whole day of sort of mutual admiration society and hanging out and laughing
+But it does feel like home. And then I'm downstairs and I'm like, “What are you doing putting the pizza in that green room? The pizza goes in the other green room.” But those guys were really fun. Joey and Ken and their crew, we had a great time. They did the guy who's opening for them, Julian Lage, also. We just, it was a whole day of sort of mutual admiration society and hanging out and laughing.
 
 [00:06:24] Will:  
 That's cool
@@ -197,7 +197,7 @@ That's cool
 Were you able to stay in touch with pop culture media news
 
 [00:06:29] Adam:  
-Yes actually I have been this is going to be a longer podcast than most I suspect I spent I just finished last night the 13 episodes of Jessica Jones
+Yes, actually, I have been. This is going to be a longer podcast than most, I suspect. I spent, I just finished last night the 13 episodes of Jessica Jones.
 
 [00:06:38] Norm:  
 Incredible

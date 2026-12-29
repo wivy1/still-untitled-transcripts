@@ -650,7 +650,7 @@ So I have a specific moment of Akira in which I realized that all the rules were
 Okay.
 
 [00:18:32] Adam:  
-And it was so understand to remind you, I grew up with an animator. My dad was an animator and did interstitials for Sesame Street. So I grew up with many animators and understanding deeply the process, cell animation, hand painting. I understood That and I could see that that was the process being used here, and yet these vistas and these moving cityscapes that looked 3D. And it was when the that in the first fight with the clowns when the taillights drag.
+And it was so understand to remind you, I grew up with an animator. My dad was an animator and did interstitials for Sesame Street. So I grew up with many animators and understanding deeply the process, cell animation, hand painting. I understood that. And I could see that that was the process being used here, and yet these vistas and these moving cityscapes that looked 3D. And it was when the that in the first fight with the clowns when the taillights drag.
 
 [00:19:00] Will:  
 Oh yeah.

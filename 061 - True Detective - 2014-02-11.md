@@ -563,7 +563,7 @@ It’s the Kevin Smith problem. Like now that now they're wildly successful beyo
 Yeah, I know. So I'm not sure that. Well, yeah, that's an interesting and open question. I just I think that the dramatic arc of Girls might have been more fitting to the BBC than to American cable, where it's an endless series of seasons.
 
 [00:09:57] Norm:  
-Now that's Great, because there is a trend now for series in America, where the writer can write just one season. Yes, television is a writer's medium, as Vince Gilligan.
+Now that's great, because there is a trend now for series in America, where the writer can write just one season. Yes, television is a writer's medium, as Vince Gilligan.
 
 [00:10:09] Will:  
 There's the segue.

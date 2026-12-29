@@ -209,7 +209,7 @@ Oh no!
 I was very look. I mean I'm not blaming the kid for not knowing that outright, but it was like one of those moments of like you're working at Radio Shack, and that's when for us the tagline became Radio Shack. You've got questions? Well, so do we.
 
 [00:08:15] Will:  
-I we were in a meeting on Thursday, and one of our one of the people we were with spilled water in her laptop
+We were in a meeting on Thursday, and one of the people we were with spilled water in her laptop
 
 [00:08:20] Adam:  
 Oh.

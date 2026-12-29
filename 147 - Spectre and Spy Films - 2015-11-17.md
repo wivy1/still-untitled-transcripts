@@ -266,7 +266,7 @@ I don't. I just don't know how you make Spectre in a post Austin Powers world. L
 Right. So
 
 [00:06:55] Will:  
-Like, i'm going to take over the world.
+Like, I'm going to take over the world.
 
 [00:06:56] Norm:  
 I'm going to presume people out there have seen at least the trailer for Spectre. Which Christoph Waltz is in there. We assume he plays the villain.

@@ -809,7 +809,7 @@ Well, that's the hard thing.
 Well, there's several ways of gift giving, right? Like there's the I really appreciate you gift, which you know I definitely I will give my producers gifts this year. I have some custom gifts for the MythBusters crew. I do those, um, not every Christmas necessarily, but at least once a year, I do do a custom run of something for the MythBusters crew. And then there's the gifts for your loved ones, where you really want to get them something that they wouldn't consider or they didn't know existed. And that's those can be the hardest ones to find.
 
 [00:18:04] Will:  
-Well, sometimes sometimes something something sometimes you find something that's kind of life changing that's really easy. Like a few years ago, a friend of ours introduced us to this. It's a thermos, and it's just a thermos, but it's an amazing thermos.
+Well, sometimes - something - sometimes you find something that's kind of life changing that's really easy. Like a few years ago, a friend of ours introduced us to this. It's a thermos, and it's just a thermos, but it's an amazing thermos.
 
 [00:18:16] Adam:  
 It's the best thermos.

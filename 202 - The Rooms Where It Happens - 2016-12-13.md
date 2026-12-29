@@ -520,13 +520,13 @@ I totally agree.
 [00:15:54] Norm:  
 And where do they film Westworld. Was that that was also Utah?
 
-[00:15:58] Unknown:  
+[00:15:58] Adam:  
 That's different. Moab,
 
 [00:15:59] Will:  
 But that's like Painted Desert type of Utah, not 
 
-[00:15:59] Unknown:  
+[00:15:59] Adam:  
 Monument Valley.
 
 [00:16:02] Unknown:  

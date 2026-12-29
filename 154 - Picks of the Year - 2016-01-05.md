@@ -128,7 +128,7 @@ The emergency sous vide.
 The like who I was sitting there, I was like, I open the I opened the oven two hours before the meat was supposed to be done because I was doing it. It's like you cook it at 150, 170 degrees as low as your oven goes. Yeah, and I opened the door and I stuck my hand in there. I was like, man, it feels a lot cooler than 170 degrees. Wait, it's room to,. Wait, this hasn't cooked at all. What's and it was the full on Christmas emergency. Yeah, and then it worked out, so it was all good. That's we had a really good time. Norm,
 
 [00:03:57] Norm:  
-I was over at a friend's place in Alameda. Some friends have tested. Hung out with Sean Charlesworth, Frank Ippolito, Rebecca Watson, and had a lovely New Year.
+I was over at a friend's place in Alameda with some friends of Tested. Hung out with Sean Charlesworth, Frank Ippolito, Rebecca Watson, and had a lovely New Year.
 
 [00:04:06] Adam:  
 Excellent, yeah. He
