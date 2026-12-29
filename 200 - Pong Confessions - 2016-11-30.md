@@ -308,10 +308,7 @@ No, incredible. So I had a version of pong. I played pong when it first came out
 Yes, because it's so tied to the hardware that it runs on.
 
 [00:11:21] Adam:  
-So the pong isn't coded in software.
-
-[00:11:21] Adam:  
-Pong's operation is hardware.
+So the pong isn't coded in software. Pong's operation is hardware.
 
 [00:11:27] Simone:  
 How does that even?
