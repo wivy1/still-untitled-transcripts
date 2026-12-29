@@ -1019,7 +1019,7 @@ Wow.
 I don't know. I mean, I it's open to. I'm waiting to read more about it to find out those specific details.
 
 [00:29:13] Will:  
-I well, we'll get to Clooney in the Soyuz in a little bit. I loved my favorite part about the ISS sequence was as she's floating down looking for the radio. I guess she's looking for the radio. When she's doing the traversal of the whole module, she's getting ready to go to the Soyuz. You see Chekhov’s fire. So there's a little ball of fire. It's poofing off. It's the tiniest little thing, and that you know that's going to come back and bite her.
+Well, we'll get to Clooney in the Soyuz in a little bit. My favorite part about the ISS sequence was as she's floating down looking for the radio. I guess she's looking for the radio. When she's doing the traversal of the whole module, she's getting ready to go to the Soyuz. You see Chekhov’s fire. So there's a little ball of fire. It's poofing off. It's the tiniest little thing, and that you know that's going to come back and bite her.
 
 [00:29:41] Adam:  
 It's beautifully Done too because it terrifies you. She doesn't see it.

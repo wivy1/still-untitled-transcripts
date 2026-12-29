@@ -94,16 +94,16 @@ So stay tuned after
 [00:00:58] Will:  
 After we talk about what we're going to talk about,
 
-[00:00:58] Adam:  
+[00:01:01] Adam:  
 Right?
 
-[00:00:58] Will:  
+[00:01:01] Will:  
 Then there'll be an audio only bit with all of our feedback on the car episode. Some more tips, your report from driving with thing two, all that stuff.
 
-[00:00:58] Adam:  
-Yeah.
+[00:01:09] Adam:  
+Yep.
 
-[00:00:58] Will:  
+[00:01:11] Will:  
 So now.
 
 [00:01:12] Adam:  

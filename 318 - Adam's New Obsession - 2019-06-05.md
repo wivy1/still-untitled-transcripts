@@ -713,7 +713,7 @@ Oh, nifty.
 And then I'm not also throwing away half used batteries.
 
 [00:17:28] Adam:  
-That was the original batteries that came with. I swapped them out for Duracells. I may have a different result with those. I actually made this will make you laugh, and I'll have to do a show and tell. I actually built a foam core holder for both the Oculus Quest and the Magic Leap One, so that the handsets are all available, chargeable, and hangable all in one location. So a single plug is my output because I had like every plug in my office at home was filled with something charging, and it was driving me crazy because I couldn't ever bring my office to a state of what I felt was clean.
+That was the original batteries that came with. I swapped them out for Duracells. I may have a different result with those. I actually made—this will make you laugh, and I'll have to do a show and tell. I actually built a foam core holder for both the Oculus Quest and the Magic Leap One, so that the handsets are all available, chargeable, and hangable all in one location. So a single plug is my output because I had like every plug in my office at home was filled with something charging, and it was driving me crazy because I couldn't ever bring my office to a state of what I felt was clean.
 
 [00:18:03] Will:  
 Oh, yeah, there’s cables everywhere.

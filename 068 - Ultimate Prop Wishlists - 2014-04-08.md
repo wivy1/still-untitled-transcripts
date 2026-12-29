@@ -1261,19 +1261,19 @@ Things that you can Put on your desk.
 [00:28:44] Adam:  
 I mean, that's the problem for me. Why I've never made an Ark of the Covenant because it's giant and it's just it's way. There's literally nowhere I could put it in here. I achieved the Terminator last year. I definitely want a - Well, there’s also furniture, right? I mean, I’m. I’m. We’re going to do a build on this.
 
-[00:28:52] Will:  
+[00:29:04] Will:  
 Yeah,
 
-[00:28:52] Adam:  
+[00:29:04] Adam:  
 I’m going to make the captain’s chair from Star Trek.
 
-[00:28:52] Will:  
+[00:29:06] Will:  
 Yeah, we wanted we want to. Oh yeah, we’ll make videos of that.
 
-[00:28:52] Adam:  
+[00:29:08] Adam:  
 That’s going to happen, and that’s going to happen on.
 
-[00:28:52] Will:  
+[00:29:10] Will:  
 Camera. And you’re doing the TOS one. I see. I would go with the Picard.
 
 [00:29:14] Adam:  

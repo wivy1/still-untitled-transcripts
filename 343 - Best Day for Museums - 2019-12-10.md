@@ -818,7 +818,7 @@ Did you and Danica dress up?
 I was the time traveling photographer, so in modern day clothing, I was there to document the events. But she did, and it's one of those crowded places you'll be. But it's run by the same people who run ren fairs every year for like five weekends. They set up shop and turn this hangar space into essentially Victorian London, complete with shops and docks and
 
 [00:19:22] Will:  
-Like storefronts and the whole thing, right?
+Performing
 
 [00:19:23] Norm:  
 Halls and storefronts. You can get some great food there from your Yorkshire puddings, your sausages, or you can just watch people carol sing. You can go into Charles Dickens' home and have a Charles Dickens impersonator read you a Christmas Carol.
