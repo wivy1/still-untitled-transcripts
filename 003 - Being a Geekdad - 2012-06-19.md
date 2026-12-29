@@ -17,7 +17,7 @@ I'm Adam Savage. And I had a cold last week, so when I have a cold I'll wake up 
 Can you name that guy?
 
 [00:00:24] Adam:  
-I can. I love those guys. That video they did of all of them together was one of the, my favorite things that I've ever seen.
+I can. I love those guys. That video they did of all of them together was one of my favorite things that I've ever seen.
 
 [00:00:31] Will:  
 I haven't seen. I'll have to find that. The joke at the beginning of Tropic Thunder with the Ben Stiller trailers for that, where it's, "In a world," I don't know.

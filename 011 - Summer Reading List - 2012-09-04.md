@@ -86,7 +86,7 @@ He never published it. It was just an exercise. And then he began developing his
 Okay.
 
 [00:02:31] Adam:  
-If I remember correctly, don't don't punch me if I get this wrong.
+If I remember correctly, don't punch me if I get this wrong.
 
 [00:02:34] Norm:  
 The same one the movie is based on.

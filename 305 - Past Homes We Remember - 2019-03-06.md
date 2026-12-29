@@ -272,7 +272,7 @@ I just started watching it again.
 Oh, it's an April tradition in my house.
 
 [00:07:43] Adam:  
-Oh, so it's a terrific movie. But what's really surprising is it's a wholesome romantic comedy where people say the f word and. Cursing constantly, it's a hard R film 
+Oh, so it's a terrific movie. But what's really surprising is it's a wholesome romantic comedy where people say the f word and. Cursing constantly throughout it, it's a hard R film 
 
 [00:07:43] Will:  
 [unclear: ∅ / Yeah].

@@ -23,7 +23,7 @@ Yeah. Norm also is here. Hello, Norm. Today we are talking about making things a
 Absolutely.
 
 [00:00:25] Will:  
-But over the years, as Norm and I have built stuff, we’ve found that finding finding some stuff is really easy. You can just go to the hardware store and kind of look around. But sometimes when you need something specific, it's hard to find, even if you're in a big city like San Francisco.
+But over the years, as Norm and I have built stuff, we’ve found that finding some stuff is really easy. You can just go to the hardware store and kind of look around. But sometimes when you need something specific, it's hard to find, even if you're in a big city like San Francisco.
 
 [00:00:38] Adam:  
 Absolutely.
@@ -107,7 +107,7 @@ I would go in and I’d go. The hardware store guy would go, "What do you need?"
 Yeah.
 
 [00:03:00] Adam:  
-I'm making this thing, and I need a chrome ring. That's about 10 inches in diameter. Do you have something like that? And he goes, "Well, what are you making?"
+I'm making this thing, and I need a chrome ring that's about 10 inches in diameter. Do you have something like that? And he goes, "Well, what are you making?"
 
 [00:03:10] Will:  
 And then it’s just a -
