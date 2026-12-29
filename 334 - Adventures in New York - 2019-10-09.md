@@ -212,7 +212,7 @@ Also, to be clear, I was staying on I was staying in Times Square.
 Yeah.
 
 [00:04:17] Adam:  
-And Comic Con, so that's like basically 42nd and Broadway. And Comic Con in New York happens at the Javits Center, which is 11th Avenue and 34th Street, give or take. Which is a you can make it on the Onewheel in about five seven minutes.
+And Comic Con, so that's like basically 42nd and Broadway. And Comic Con in New York happens at the Javits Center, which is 11th Avenue and 34th Street, give or take. Which is a - you can make it on the Onewheel in about five seven minutes.
 
 [00:04:33] Norm:  
 Yeah, it's incredible.
@@ -227,7 +227,7 @@ Yeah, make that same trip. I've made that walk before.
 Yeah. And it's so for our team, it was actually really helpful because I could make it to more things with more downtime in between to kind of wrap my head around the next thing that I was doing. So the Onewheel became invaluable. But as I was riding through Times Square, I was just constantly being high fived and said hello to by Comic Con attendees through all of Times Square, which is really really fun.
 
 [00:05:07] Will:  
-But do you think those people thought you were an Adam Savage cosplayer? Or do you think they thought? Do you think they
+But do you think those people thought you were an Adam Savage cosplayer? Or do you think they thought - do you think they -
 
 [00:05:12] Adam:  
 No, no, no, no. They would say, "Hey, Adam."

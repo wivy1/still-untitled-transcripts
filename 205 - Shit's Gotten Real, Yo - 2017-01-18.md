@@ -437,7 +437,7 @@ Absolutely.
 Well, that's where you can make an impact. Right. That's where your work can make a difference.
 
 [00:22:12] Adam:  
-Precisely. And I think you do the same thing. It's like when you're when you manage large projects, you have to limit your focus from all the other things that are trying to drag it away in order to.
+Precisely. And I think you do the same thing. It's like when you manage large projects, you have to limit your focus from all the other things that are trying to drag it away in order to.
 
 [00:22:24] Janet Varney:  
 It sounds like you're saying Andy Richter should stick to the funny.
@@ -560,7 +560,7 @@ That doesn't count.
 No, it does.
 
 [00:26:20] Janet Varney:  
-But we’ve talked about this before because I feel like you know the last time we saw when we saw each other in New York Comic Con, you were in a similar place
+But we’ve talked about this before because I feel like you know the last time we saw each other in New York Comic Con, you were in a similar place
 
 [00:26:26] Adam:  
 Yeah, that was crazy.

@@ -482,7 +482,7 @@ He’s in Star Wars.
 That's like I don't mind famous people you recognize being in Star Wars, but there are certain actors that they have their own persona that just maybe takes over too much.
 
 [00:27:56] Adam:  
-They do have their persona, but I think that look. I think of Woody Harrelson as a genuinely excellent actor, obviously, who I think I get this feeling. This is not based on anything, so take it for what it's worth. But I get the feeling that with a strong and with a strong director who's got a clear vision, Harrelson will just deliver great performances. And if you just count on him doing what he does, he's going to do what he does.
+They do have their persona, but I think that look. I think of Woody Harrelson as a genuinely excellent actor, obviously, who I think I get this feeling. This is not based on anything, so take it for what it's worth. But I get the feeling that with a strong director who's got a clear vision, Harrelson will just deliver great performances. And if you just count on him doing what he does, he's going to do what he does.
 
 [00:28:27] Will:  
 The perfect confluence of that is Ed TV. It's Harrelson being Harrelson, but in exactly the right role.
@@ -533,7 +533,7 @@ No, no, no, no. The animated. We went home and watched the animated version.
 Right.
 
 [00:30:33] Will:  
-Because I don't want to see some live action thing before she sees the real movie. But like, what's your? Sorry, I've been rambling for a little while. But what's your like? How do you guys feel? It feels really weird to me to take these classic animated films and then live action eyes them, even though it's kind of a neat thing.
+Because I don't want to see some live action thing before she sees the real movie. But like, what's your? Sorry, I've been rambling for a little while. But what's your like? How do you guys feel? It feels really weird to me to take these classic animated films and then live-actionize them, even though it's kind of a neat thing.
 
 [00:30:52] Norm:  
 I think it's a good exercise. I think

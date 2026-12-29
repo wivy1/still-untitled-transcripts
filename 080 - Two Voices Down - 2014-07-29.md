@@ -284,7 +284,7 @@ And so many people that we've interviewed, they were all in the same place.
 Oh my god!
 
 [00:09:27] Norm:  
-To meet each other. I mean, Mike McMaster, who built the giant WALL-E robot, was there. Yeah. Chris Reiff and Chris Trevas, the two Star Wars dudes who know all the parts, they do all the books were there. And Fon Davis, John Eblan from ILM Miniature Shop, all all the people from
+To meet each other. I mean, Mike McMaster, who built the giant WALL-E robot, was there. Yeah. Chris Reiff and Chris Trevas, the two Star Wars dudes who know all the parts, they do all the books, were there. And Fon Davis, John Eblan from ILM Miniature Shop, all all the people from
 
 [00:09:43] Adam:  
 Matt Winston and a bunch of folks from Legacy were there.
@@ -485,7 +485,7 @@ But she talked about all the things that she was able. She got this exhibit has 
 Good grief.
 
 [00:13:40] Adam:  
-Nobody knew which was number one until she went to the archives and she said, as the mother. Of this costume looked and remembered, oh, it was this kind of D ring and this kind of zipper, and it could only be this. And the young me who did this movie never would have written that inside the hat, so it can't be this hat. Oh, it's this one. It has to be.
+Nobody knew which was number one until she went to the archives and she said, as the mother of this costume looked and remembered, oh, it was this kind of D ring and this kind of zipper, and it could only be this. And the young me who did this movie never would have written that inside the hat, so it can't be this hat. Oh, it's this one. It has to be.
 
 [00:14:01] Will:  
 Wow.

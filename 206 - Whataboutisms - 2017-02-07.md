@@ -770,7 +770,7 @@ I can get behind that.
 Face for radio, as they say in the halls of NPR.
 
 [00:29:27] Norm:  
-You guys talked to Angus about this about voiceover work.
+You guys talked to Angus about this, about voiceover work?
 
 [00:29:32] Adam:  
 I we haven't.

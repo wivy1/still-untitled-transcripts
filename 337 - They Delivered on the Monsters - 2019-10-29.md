@@ -242,7 +242,7 @@ It's totally incredible.
 It's one of those things that you can't ever experience unless you're there because in a textbook or on the computer screen you lose all of that.
 
 [00:10:14] Adam:  
-And listen, there were also there's we got to see a whole bunch of tours that people do where you go with a tour group. There's like 20 of you, and the tour guide has like a flag,
+And listen, there were also - there's - we got to see a whole bunch of tours that people do where you go with a tour group. There's like 20 of you, and the tour guide has like a flag,
 
 [00:10:24] Norm:  
 Yes.

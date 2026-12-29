@@ -269,7 +269,7 @@ But it's not drinking, but just like sleepy. Yeah. Like any time.
 Yeah. Oh
 
 [00:04:29] Will:  
-Yeah. Like two weeks later, a package comes. You open it what the hell is this? And then it's some taxidermy fish.
+Yeah. Like two weeks later, a package comes. You open it: "What the hell is this?" And then it's some taxidermy fish.
 
 [00:04:33] Adam:  
 Oh well, that happens all the time.

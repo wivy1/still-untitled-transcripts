@@ -512,7 +512,7 @@ It just came out last two months ago.
 No, I don’t.
 
 [00:16:05] Norm:  
-I will make sure get your copy. Is one of my favorite things last year. He does that blog.
+I will make sure get your copy. It was one of my favorite things last year. He does that blog.
 
 [00:16:11] Will:  
 The science fiction,

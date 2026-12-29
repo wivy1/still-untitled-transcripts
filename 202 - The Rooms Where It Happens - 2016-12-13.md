@@ -815,7 +815,7 @@ And you know what? The hype is totally justified. It's gorgeous and very moving 
 Do they do? I mean, I assume the costumes, like when they have a giraffe or an elephant or something on, it's like a giant puppet. It's a puppetry.
 
 [00:26:41] Norm:  
-So puppetry was the focus, the crux of the piece that we did, which will be coming out soon, hopefully. But when we went backstage, the thing that we don't realize is as much choreography goes on backstage as on stage to make it all work, because Adams performed at the Orpheum there's not a lot of backstage.
+So puppetry was the focus, the crux of the piece that we did, which will be coming out soon, hopefully. But when we went backstage, the thing that we don't realize is as much choreography goes on backstage as on stage to make it all work, because Adam's performed at the Orpheum, there's not a lot of backstage.
 
 [00:26:58] Will:  
 No, there's never as much backstage as you would expect there to be backstage. No,

@@ -194,7 +194,7 @@ Oh, I see. Okay,
 We were sitting watching the Oscars last night.
 
 [00:03:34] Adam:  
-Frozen's a big thing. Is that?.
+Frozen's a big thing. Is that?
 
 [00:03:36] Norm:  
 Yeah,
@@ -311,7 +311,7 @@ Yeah yeah.
 I thought it was very funny,
 
 [00:05:52] Will:  
-And like the thing I landed on is like everybody who cares knows what the cinematographer does. If they had done that for like sound editing and sound mixing, then it would have been a bad joke. Yeah, but I thought it was okay for like everybody knows that the DP is the is like responsible, like yeah.
+And like the thing I landed on is like everybody who cares knows what the cinematographer does. If they had done that for like sound editing and sound mixing, then it would have been a bad joke. Yeah, but I thought it was okay for like everybody knows that the DP is like responsible, like yeah.
 
 [00:06:05] Unknown speaker:  
 Yeah.
@@ -338,7 +338,7 @@ He has charm, he's swagger."
 Practically, there wasn't a podium, but if there was, he would have put an elbow on it and leaned on it while chatting about.
 
 [00:06:25] Will:  
-Yeah. So I thought the winners were. I thought they did a reasonably good job. Like I wasn't up. I wasn't filled with rage about any of the categories, which is unusual.
+Yeah. So I thought the winners were - I thought they did a reasonably good job. Like I wasn't up. I wasn't filled with rage about any of the categories, which is unusual.
 
 [00:06:34] Adam:  
 Shout out to Little Women for not netting. Did Little Women win?
