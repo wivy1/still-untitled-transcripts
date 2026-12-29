@@ -32,7 +32,7 @@ Yeah, how was your Labor Day, gentlemen?
 It was quiet.
 
 [00:01:01] Will:  
-Ooh, quiet, it’s nice,
+Ooh, quiet, it’s nice.
 
 [00:01:03] Adam:  
 Quiet. It was very quiet.

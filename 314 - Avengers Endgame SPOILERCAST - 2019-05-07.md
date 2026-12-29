@@ -1043,7 +1043,7 @@ Yeah, I did.
 And then
 
 [00:24:11] Adam:  
-Because but I just watched the Hangover,
+Because but I just watched the Hangover.
 
 [00:24:14] Will:  
 Living your best life, Adam. Yeah.

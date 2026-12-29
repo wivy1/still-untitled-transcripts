@@ -455,7 +455,7 @@ Post- event FOMO.
 Yeah, but look, FOMO is a real FOMO is real. Imposter syndrome also real. But you roll in. The next time I went a couple years later, I made a point to go up and introduce myself to everybody who I thought was interesting, anybody I wanted to meet, and it was a. I mean, both of them were transformative experiences, but that second one, and it's hard to do. Like, yeah, no matter who you are or what you do. It's always like, oh God! I introduced myself to Scalzi again while we were there this weekend. It's like, hey, I met you at Wootstock, and he's like, oh right, yeah, I remember being at Wootstock. But I'm sorry, I was like, that's okay.
 
 [00:15:26] Adam:  
-I don’t expect you to. He meets a lot of people. John does,
+I don’t expect you to. He meets a lot of people. John does.
 
 [00:15:28] Will:  
 Yeah, yes, he's a busy man. So what do you guys do while I was freezing my ass off in Chicago?
@@ -1118,7 +1118,7 @@ As I was saying, is it bookended by Thor’s as well.
 It is not bookended by Thor's. There's a Time to Kill, which is the one that got made into the movie with Sam Jackson, which is amazing.
 
 [00:37:40] Adam:  
-Sam Jackson, Matthew McConaughey, Sandra Bullock, terrific movie,
+Sam Jackson, Matthew McConaughey, Sandra Bullock, terrific movie.
 
 [00:37:43] Will:  
 Exceptional movie. And then the last one is Pelican Brief.

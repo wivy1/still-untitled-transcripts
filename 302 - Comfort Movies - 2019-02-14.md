@@ -281,7 +281,7 @@ Okay.
 So like a couple months ago, I watched Out of Sight.
 
 [00:09:06] Will:  
-That is a fantastic film,
+That is a fantastic film.
 
 [00:09:07] Adam:  
 Dude. It is a perfect movie.
