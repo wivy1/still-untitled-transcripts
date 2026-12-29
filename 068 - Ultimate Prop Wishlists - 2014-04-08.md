@@ -248,7 +248,7 @@ Yeah.
 But again, without watching it, I can't really comment on the process.
 
 [00:05:44] Norm:  
-Yeah, it really feels like they're afraid people are going to get bored and turn it off. It also feels like the type of thing that it's ripe for. Putting on DVD and putting in classrooms
+Yeah, it really feels like they're afraid people are going to get bored and turn it off. It also feels like the type of thing that it's ripe for putting on DVD and putting in classrooms
 
 [00:06:03] Adam:  
 Right.
