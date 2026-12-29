@@ -506,7 +506,7 @@ Part like I look at the paint job that exists on, and I'm like, wow, I feel like
 Yeah.
 
 [00:21:47] Adam:  
-But if to really go in and use some oil paints and some washes to bring out the detail. That's like days and days, if not weeks, of really refined going through and layering in that detail.
+But if to really go in and use some oil paints and some washes to bring out the detail, that's like days and days, if not weeks, of really refined going through and layering in that detail.
 
 [00:22:02] Norm:  
 To change gears for just a little bit, I actually remember

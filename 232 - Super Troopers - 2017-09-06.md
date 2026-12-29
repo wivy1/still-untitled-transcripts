@@ -584,7 +584,7 @@ Yeah,
 Guillermo del Toro's new film. And we don't just love movies; we love making fun even of movies we love.
 
 [00:18:17] Norm:  
-Yeah, absolutely. And then, and we try to, having watched a lot of movies, be constructive in criticism. It's a thought experiment. Where you know we're not filmmakers ourselves, but we can have fun being fans. But there's a little bit of a toxicity in some of the criticism online, and this was brought up recently with
+Yeah, absolutely. And then, and we try to, having watched a lot of movies, be constructive in criticism. It's a thought experiment where you know we're not filmmakers ourselves, but we can have fun being fans. But there's a little bit of a toxicity in some of the criticism online, and this was brought up recently with
 
 [00:18:17] Adam:  
 Shocking
@@ -641,7 +641,7 @@ Right
 The director doesn't need Millions of people, or a big website, or a big podcast, or a big series, telling him or her what they did might have done wrong. They know all these things. Like movies, the only thing they can do is try to make a movie not bad. As no one makes a perfect, you can’t make a perfect film.
 
 [00:20:04] Adam:  
-Sorry, that's what our friend Angus MacLane said. It was lovely. He goes, the whole thing about being a director is your movie wants to be bad. It's trying to be bad. It needs to be bad, and your goal is to subvert that. You got to make it good in spite of itself.
+Sorry, that's what our friend Angus MacLane said. It was lovely. He goes, "The whole thing about being a director is your movie wants to be bad. It's trying to be bad. It needs to be bad, and your goal is to subvert that. You got to make it good in spite of itself."
 
 [00:20:20] Norm:  
 Everything again. Did you see that film, Kong Skull Island?

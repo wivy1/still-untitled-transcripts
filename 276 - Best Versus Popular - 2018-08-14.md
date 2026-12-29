@@ -1427,7 +1427,7 @@ I think it's a better film than Finding Dory. I definitely a better film than Fi
 Okay. Okay. What's 2015?
 
 [00:32:53] Norm:  
-This is the year spotlight one. Okay. Okay. The year spotlight one. Five popular films, highest grossing films: Force Awakens,
+This is the year Spotlight won. Okay. Okay. The year Spotlight won. Five popular films, highest grossing films: Force Awakens,
 
 [00:33:01] Adam:  
 Okay.

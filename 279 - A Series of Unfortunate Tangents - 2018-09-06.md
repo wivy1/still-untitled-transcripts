@@ -1016,7 +1016,7 @@ Well, that's why when it was released, it was two
 Movies take a long time.
 
 [00:24:47] Will:  
-It was two VHS tapes. I have the two V. It's only VHS tape I kept.
+It was two VHS tapes. I have the two VHS. It's only VHS tape I kept.
 
 [00:24:47] Unknown speaker:  
 Wow.

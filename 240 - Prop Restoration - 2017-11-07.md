@@ -143,7 +143,7 @@ It's that's different.
 It lives in between the space of you know home goods and prop replicas, and it's sort of collectible in some cases, and it's sort of functional in other cases. But it's just you know for the most part, we're doing themed home decor, furniture, and sculpture and art.
 
 [00:05:24] Adam:  
-And you're not just doing the you know I remember seeing the very first Han Solo desk, and I was like, I want to meet the guy that pays for that has the disposable income for that kind of folly. It's wonderful. I love that guy. A lot of them are friends of mine.
+And you're not just doing the you know I remember seeing the very first Han Solo desk, and I was like, I want to meet the guy that pays for - that has the disposable income for that kind of folly. It's wonderful. I love that guy. A lot of them are friends of mine.
 
 [00:05:40] Tom Spina:  
 We love them too.
@@ -311,7 +311,7 @@ Oh yeah, no,
 So it's like witness marks.
 
 [00:11:02] Tom Spina:  
-So a lot of times, yeah, no, there there are a lot of times where we're that able to take it take advantage or whatever, capitalize on the knowing these people, where you can say like. Oh, you know what? Jon Berg worked on that, or oh, Rick Baker made this. Like, I'll call Rick up. So, this is not necessarily relating to the restoration, but when we restored Muftak, which is the big furry, four-eyed, as Rick called him, spider guy from Star Wars, with the little sausage snout, so we did that for Bob and Kathy. One of my favorite things I've ever worked on, obviously. I'm a little bit of a cantina nut, if people don't already know this, but I look at the costume, and it's that was in really rough shape. It was like on the verge of if we didn't do this when we did it, he could have just sort of crumbled apart because the foam inside of him it was just a poly foam, but it started to crumble, and the seams on the costume were starting to crumble because he was sort of being supported by the head weight, so the whole weight of the costume was on the neck, and yada yada yada Ah. But so we get the thing, and I look inside, and there's a shirt built into the costume as part of it.
+So a lot of times, yeah, no, there there are a lot of times where we're that able to take advantage or whatever, capitalize on the knowing these people, where you can say like. Oh, you know what? Jon Berg worked on that, or oh, Rick Baker made this. Like, I'll call Rick up. So, this is not necessarily relating to the restoration, but when we restored Muftak, which is the big furry, four-eyed, as Rick called him, spider guy from Star Wars, with the little sausage snout, so we did that for Bob and Kathy. One of my favorite things I've ever worked on, obviously. I'm a little bit of a cantina nut, if people don't already know this, but I look at the costume, and it's that was in really rough shape. It was like on the verge of if we didn't do this when we did it, he could have just sort of crumbled apart because the foam inside of him it was just a poly foam, but it started to crumble, and the seams on the costume were starting to crumble because he was sort of being supported by the head weight, so the whole weight of the costume was on the neck, and yada yada yada Ah. But so we get the thing, and I look inside, and there's a shirt built into the costume as part of it.
 
 [00:12:14] Adam:  
 Yeah.
