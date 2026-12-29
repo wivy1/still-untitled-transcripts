@@ -422,7 +422,7 @@ Everybody in the movie is incredible. Allison Williams is terrific. Bradley Whit
 Unrecognizable.
 
 [00:20:00] Adam:  
-Yeah, Catherine Keener, also one of my favorite actresses for forever, is is also amazing in it. I don't want to tell you more about their performances because I really want everyone to go to this without. So, Norm, we should do a spoiler cast of Get Out because I think it's really worth breaking down some of the film iconography to talk about it.
+Yeah, Catherine Keener, also one of my favorite actresses for forever, is also amazing in it. I don't want to tell you more about their performances because I really want everyone to go to this without. So, Norm, we should do a spoiler cast of Get Out because I think it's really worth breaking down some of the film iconography to talk about it.
 
 [00:20:21] Frank Ippolito:  
 It's very good.
@@ -439,11 +439,11 @@ No,
 [00:20:30] Norm:  
 Logan also fantastic film, and I think it's a perfect fitting end to Hugh Jackman as the Wolverine.
 
-[00:20:30] Frank Ippolito:  
+[00:20:39] Frank Ippolito:  
 No, don't say he's retired.
 
-[00:20:30] Norm:  
-Well, he's saying he's retired for this.
+[00:20:40] Norm:  
+Well, he says he's going to retire after this.
 
 [00:20:43] Frank Ippolito:  
 Do we get a short Wolverine now?

@@ -203,7 +203,7 @@ This whole this is like I don't know 500,000 words or something or more. We copi
 Wow.
 
 [00:10:58] Kevin:  
-And that's the power. It's not so much that it's cheaper because it is cheaper. But it's faster. It's speed that you often get by going out to these sites like Elance or Odesk,
+And that's the power. It's not so much that it's cheaper, because it is cheaper, but it's faster. It's speed that you often get by going out to these sites like Elance or Odesk,
 
 [00:11:09] Will:  
 Right? Right, right.

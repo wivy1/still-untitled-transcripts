@@ -1226,7 +1226,7 @@ Through. So I'm very interested to see what they'll do at other places to lay it
 I didn't get to go unfortunately, but what were you able to see there?
 
 [00:30:35] Adam:  
-So they had things like obviously they had original movie posters, they had costumes and props from the films, but they also had things like Kubrick's handwriting on script pages and re edits and all of this laid out in front of you.
+So they had things like obviously they had original movie posters, they had costumes and props from the films, but they also had things like Kubrick's handwriting on script pages and re-edits and re-re-edits and re-re-re-edits and all of this laid out in front of you.
 
 [00:30:53] Will:  
 Oh wow!

@@ -251,7 +251,7 @@ You know.
 Well, I mean, if it's something you've made and something you put hundreds of hours in, then you look at it and you think it makes you smile every time you look at it.
 
 [00:07:51] Adam:  
-It really does. It really does. So, this question coming from a filmmaker is great because the everyone's making films right now. If you're a young filmmaker and you're in film school or you're you know you find a group of other filmmakers, there's no shortage of people that you can outsource to. And they're all learning as well.
+It really does. It really does. So, this question coming from a filmmaker is great because everyone's making films right now. If you're a young filmmaker and you're in film school or you're you know you find a group of other filmmakers, there's no shortage of people that you can outsource to. And they're all learning as well.
 
 [00:08:09] Will:  
 Yeah.

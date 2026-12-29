@@ -590,7 +590,7 @@ You can get a circular saw for like $20 now too, if you get the cheapo.
 Really, really, wow! I'll tell you, for those electrical tools, the Harbor Freight isn't often the way to go. Those tools, those can be so cheap, cheapy, cheapy that it's not even worth. That's where garage sales can be great.
 
 [00:16:45] Will:  
-So one of the things that I do when I'm working on a project is if I need something that I don't have, I'll either look at renting it, maybe if it's something high dollar like a like say a miter saw or something like that, or if it's something that's a hand tool or something relatively expensive, I would kind of build that into the cost of the project and then add something to my, in addition to building something cool, I also end up with a new tool at the end.
+So one of the things that I do when I'm working on a project is if I need something that I don't have, I'll either look at renting it, maybe if it's something high dollar like, say, a miter saw or something like that, or if it's something that's a hand tool or something relatively expensive, I would kind of build that into the cost of the project and then add something to my - in addition to building something cool, I also end up with a new tool at the end.
 
 [00:17:06] Adam:  
 Well, so when I was a beginning maker, one of the deals I came up with, and I'm not sure if we've talked about this here before.

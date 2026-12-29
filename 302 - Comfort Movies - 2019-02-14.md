@@ -221,7 +221,7 @@ And just like a dance, there’s got to be some improvisation.
 Yeah.
 
 [00:06:19] Adam:  
-So you always write out all your questions, and you write out way more than you need, and then you end up using five ten percent of those questions, but to have them in your head so that when they say something and you have a great follow up, that's what the part of it that feels as fresh as dancing can be.
+So you always write out all your questions, and you write out way more than you need, and then you end up using five ten percent of those questions, but to have them in your head so that when they say something and you have a great follow up, that's the part of it that feels as fresh as dancing can be.
 
 [00:06:39] Norm:  
 And for people who are on the receiving side, the interviewee, there is the range of there is the person who may or may not have been interviewed before, or maybe not be comfortable. And we've all interacted with those people.

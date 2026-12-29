@@ -148,10 +148,10 @@ Well, we got back from Comic Con. We had a lovely time there.
 [00:03:22] Norm:  
 Yeah, and all our content's out by now. The panel is great, actually. One of the things that we had done at the panel that we didn't get to do the panel is get a camera on the audience. And the last person who asked a question built
 
-[00:03:22] Adam:  
+[00:03:35] Adam:  
 Yes.
 
-[00:03:22] Norm:  
+[00:03:35] Norm:  
 A great Oogie Boogie costume.
 
 [00:03:37] Adam:  

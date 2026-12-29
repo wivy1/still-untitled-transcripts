@@ -584,7 +584,7 @@ It's like acting in front of a mirror.
 It's like a black box theater,
 
 [00:11:50] Adam:  
-Right? And it's just it's really pure. And they can, because you don't have 75 people around holding shit up so that everything can happen perfectly. The actors can really concentrate and watch the performances and say, " I want to tweak this one, want to get this better, I want to do this right." And he said that you know that from a collaboration process, the actors found that really liberating.
+Right? And it's just it's really pure. And they can, because you don't have 75 people around holding shit up so that everything can happen perfectly, the actors can really concentrate and watch the performances and say, " I want to tweak this, I want to get this better, I want to do this right." And he said that you know that from a collaboration process, the actors found that really liberating.
 
 [00:12:11] Will:  
 So I mean, the argument for me in favor of making Andy - what Andy Serkis does, and just go ahead and calling it acting,

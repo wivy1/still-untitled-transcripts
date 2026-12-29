@@ -680,7 +680,7 @@ When I watched The Dark Knight in IMAX scenes, I only see in 16:9, but in IMAX i
 But you know that's a good example, though. Like that's a real problem.
 
 [00:25:00] Adam:  
-Actually, it is the... There is the famous thing of the Kubrick note to projectionists for 2001 that, which is still in some dispute as to what is the proper aspect ratio to watch some of these movies,
+Actually, it is the... There is the famous thing of the Kubrick note to projectionists for 2001, which is still in some dispute as to what is the proper aspect ratio to watch some of these movies,
 
 [00:25:12] Will:  
 Right? 2001?

@@ -524,7 +524,7 @@ There's entertainment for the real scientists.
 I see.
 
 [00:17:12] Adam:  
-I see. Bring in the movie people. But I mean, also. We were talking seriously about the virtuous cycle between art and science that has always propelled NASA has always been a heavy driver of the cultural cultural love or dislike for NASA and its its its explorations.
+I see. Bring in the movie people. But I mean, also. We were talking seriously about the virtuous cycle between art and science that has always propelled NASA has always been a heavy driver of the cultural love or dislike for NASA and its explorations.
 
 [00:17:30] Max:  
 Oh, I have a question. I have a question about that. Yeah, am I interrupting your story?

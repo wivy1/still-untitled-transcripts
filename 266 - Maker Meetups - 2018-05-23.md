@@ -688,10 +688,10 @@ Oh, like on a bar
 [00:22:46] Adam:  
 That it's like it’s water filled. It's been a long time since I've seen an ad for one, but they're water filled with Tygon tubing in between the pucks that you could probably extend,
 
-[00:22:46] Will:  
+[00:22:58] Will:  
 Huh?
 
-[00:22:46] Adam:  
+[00:22:59] Adam:  
 Because it's meant for making sure the pool table is level across its entire width.
 
 [00:23:02] Will:  

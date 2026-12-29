@@ -797,7 +797,7 @@ Yeah, I'm doing it with Mike Johnson, my longtime friend and comic collaborator.
 How awesome,
 
 [00:32:55] Michael Green:  
-Yeah, oh, he's great. I mean, he's got shelves of books at your local comic store. And so when they said Blade Runner comics, I said, "Let me call Mike." And so yeah, where you we're having a good time doing those. Just got the second book. I think I just got pencils, and that's always that's the fun. The reason it's doing comics is you write something out you talk about it, and then some artist sends you these beautiful pages.
+Yeah, oh, he's great. I mean, he's got shelves of books at your local comic store. And so when they said Blade Runner comics, I said, "Let me call Mike." And so yeah, we're having a good time doing those. Just got the second book. I think I just got pencils, and that's always that's the fun. The reason it's doing comics is you write something out you talk about it, and then some artist sends you these beautiful pages.
 
 [00:33:17] Norm:  
 It's like a pen pal relationship.

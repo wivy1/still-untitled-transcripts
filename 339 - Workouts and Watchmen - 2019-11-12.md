@@ -1202,7 +1202,7 @@ We were going to talk about so many other things.
 What else were we going to talk about?
 
 [00:32:59] Norm:  
-We're we might be at our time.
+We might be out of time.
 
 [00:33:02] Will:  
 Okay,

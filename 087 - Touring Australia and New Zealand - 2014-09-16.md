@@ -773,7 +773,7 @@ If you give me the pictures, I'll put them up and we can slide. We can watch the
 But I also but yeah. We also then Peter Jackson joined us.
 
 [00:22:08] Norm:  
-What? It makes a lot of sense because the third Hobbit movie is still coming out, so this is interesting.
+What? That makes a lot of sense because the third Hobbit movie is still coming out, so this is interesting.
 
 [00:22:15] Adam:  
 He turns out to be very similar to Guillermo and I in his prop collecting habits, and we went to one of his caves and spent
