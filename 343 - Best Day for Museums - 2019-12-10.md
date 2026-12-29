@@ -557,7 +557,7 @@ Yeah.
 Oh shit! That is one of the great cliffhangers I have ever seen.
 
 [00:11:47] Will:  
-I would love. There's a turn and there's a moment and when you go back and watch that episode again because I watched it twice on the plane on the way back I was like I stopped watching it I was like I gotta watch that again clapping on the plane just to be clear not a normal behavior
+I would love. There's a turn and there's a moment. And when you go back and watch that episode again, because I watched it twice on the plane on the way back, I was like, I stopped watching it. I was like, "I gotta watch that again." Clapping on the plane, just to be clear not a normal behavior
 
 [00:12:03] Adam:  
 No
@@ -611,7 +611,7 @@ The first half,
 Okay.
 
 [00:13:41] Adam:  
-At any rate I've been really enjoying all the serialized television I've been watching between the Mandalorian and the Morning Show, and. Watchmen, and there's something else. His Dark Materials. I'm like every week, I got stuff to keep up with, and that's been really lovely.
+At any rate I've been really enjoying all the serialized television I've been watching between The Mandalorian and The Morning Show, and Watchmen, and there's something else. His Dark Materials. I'm like every week, I got stuff to keep up with, and that's been really lovely.
 
 [00:13:58] Will:  
 But the Mandalorian's not; it's not; it's not serialized. They're all kind of capsule episodes.

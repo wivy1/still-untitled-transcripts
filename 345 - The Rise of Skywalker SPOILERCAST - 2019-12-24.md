@@ -632,7 +632,7 @@ I think we can all agree on that.
 Yeah. Right.
 
 [00:14:46] Will:  
-Well, Chewie too. I mean, between Chewie and Lando. You got both all the everything's represented there.
+Well, Chewie too. I mean, between Chewie and Lando, you got both all the everything's represented there.
 
 [00:14:53] Adam:  
 You know what? And for this, a big shout out to the actor whose name escapes me right now because I'm a terrible person who's took over the mantle.

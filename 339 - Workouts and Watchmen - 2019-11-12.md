@@ -722,7 +722,7 @@ What's the framework for the whole episode?
 And it is a framework that feels so Alan Moore with the black.
 
 [00:18:42] Will:  
-The black freighter.
+The Black Freighter.
 
 [00:18:43] Adam:  
 The black freighter, which is such a weird, dark thing in that issue, right?
@@ -1115,7 +1115,7 @@ Chernobyl,
 Who wrote Chernobyl and Scriptnotes podcast. But very very good.
 
 [00:31:13] Adam:  
-Watchmen is doing a wonderful job. Look, I was complaining last year about TV TV shows like Westworld, where I'd finish a whole season and I felt like I watched 10 or 12 hours of television. I felt like I watched four.
+Watchmen is doing a wonderful job. Look, I was complaining last year about TV shows like Westworld, where I'd finish a whole season and I felt like I watched 10 or 12 hours of television. I felt like I watched four.
 
 [00:31:28] Will:  
 It's like plot? Right, you're just getting plot.

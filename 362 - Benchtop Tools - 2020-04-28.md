@@ -437,7 +437,7 @@ It's funny that stuff happens in such unexpected places. I remember there was, l
 Yeah. Um.
 
 [00:21:34] Norm:  
-Not we're not doing a Mikey and Nicky spoiler cast this week. So I want to -
+We're not doing a Mikey and Nicky spoiler cast this week. So I want to -
 
 [00:21:38] Adam:  
 Because I can't get with the program. I'm so sorry.

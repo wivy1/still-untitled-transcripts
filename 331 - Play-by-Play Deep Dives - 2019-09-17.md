@@ -833,7 +833,7 @@ Yeah.
 And bring in the history at the same time as finding your own solution to the character.
 
 [00:25:19] Will:  
-That was the thing, like the scene in the first Star Trek when he gets in the shuttle when Kirk gets in the shuttle with him. I was like, oh wow, he's doing something really good here.
+That was the thing, like the scene in the first Star Trek when he gets in the shuttle when Kirk gets in the shuttle with him. I was like, "Oh wow, he's doing something really good here."
 
 [00:25:28] Adam:  
 Yeah.

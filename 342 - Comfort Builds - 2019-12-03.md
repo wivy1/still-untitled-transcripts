@@ -287,7 +287,7 @@ I ran into that recently where the screen just would not shut off, or every time
 No.
 
 [00:09:54] Adam:  
-Somebody was telling me that they were getting they got on a plane recently. Maybe it was Will Smith, and the person next to them pulled out an iPad and a roll of blue masking tape, and they taped their iPad
+Somebody was telling me that they got on a plane recently. Maybe it was Will Smith, and the person next to them pulled out an iPad and a roll of blue masking tape, and they taped their iPad
 
 [00:10:03] Jen Schachter:  
 What?
@@ -1130,13 +1130,13 @@ Yeah, I've noticed that sometimes I'll, if I'm procrastinating on something else
 I'm a big believer that that is a huge galvanizer of enthusiasm and energy towards getting something done.
 
 [00:45:07] Jen Schachter:  
-Yeah, and there's like it's lower stress because there's not a deadline and there's not the pressure of I have to do this now. It's like I just want to do this. It's fun because I feel like doing it.
+Yeah, and there's like it's lower stress because there's not a deadline and there's not the pressure of "I have to do this now." It's like, "I just want to do this." It's fun because I feel like doing it.
 
 [00:45:14] Adam:  
 And it reminds you what's fun about using these things we have at the end of our arms.
 
 [00:45:18] Norm:  
-Yeah, Well, it’s a good place to stop.
+Yeah. Well, it’s a good place to stop.
 
 [00:45:20] Adam:  
 That was longer than I thought it was going to be.

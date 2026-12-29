@@ -764,7 +764,7 @@ It's like doing that YouTube search for comedian owns heckler.
 Oh, yes, yes, yes, yes. I would definitely look into that because. Okay. But how did he respond though? Did he respond on a separate?
 
 [00:24:22] Norm:  
-So he had a whole big Twitter rant about the CinemaSins video, and then at the same time, I guess he was already working on this honest trailers collaboration, and that video just came out today where he critiques his own film with the honest trailers.
+So he had a whole big Twitter rant about the CinemaSins video, and then at the same time, I guess he was already working on this Honest Trailers collaboration, and that video just came out today where he critiques his own film with the Honest Trailers.
 
 [00:24:36] Adam:  
 And I like that. I like the fact that he's making it clear. Oh, I'm not above criticism at all. I'm even happy to participate.

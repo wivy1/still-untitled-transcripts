@@ -44,7 +44,7 @@ Wow. This is like you're the second person we know now that I think that have li
 Who's the other person?
 
 [00:00:59] Will:  
-Our friend, a friend of the site, Phil Broughton, who is runs the blog Funranium Labs and makes The Black Blood of the Earth did a winter at the South Pole I think like thing style as a bartender slash staff member
+Our friend, a friend of the site, Phil Broughton, who runs the blog Funranium Labs and makes The Black Blood of the Earth did a winter at the South Pole I think like thing style as a bartender slash staff member
 
 [00:01:13] Ariel:  
 That's pretty awesome.

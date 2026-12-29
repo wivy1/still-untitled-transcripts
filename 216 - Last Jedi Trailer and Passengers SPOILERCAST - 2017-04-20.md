@@ -413,7 +413,7 @@ Like every time I go into one of these big science fiction movies, Get Out, I we
 Right.
 
 [00:10:26] Will:  
-Before the film came out, and like this is a good example of a really well done trailer. There's no plot. There's no character development. There's really Like the only thing that you get is that there's going to be a training montage, which you knew was going to happen anyway.
+Before the film came out, and like this is a good example of a really well done trailer. There's no plot. There's no character development. There's really, like, the only thing that you get is that there's going to be a training montage, which you knew was going to happen anyway.
 
 [00:10:37] Norm:  
 The training could be the whole film. Who knows? And I like the sizzle. I gotta say, I like,

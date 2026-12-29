@@ -14,7 +14,7 @@ I'm Adam.
 And I'm Norm.
 
 [00:00:40] Adam:  
-Okay, so given your, we were all doing radio voices there. I was listening to 99% Invisible last week.
+Okay, so given your... we were all doing radio voices there. I was listening to 99% Invisible last week.
 
 [00:00:48] Will:  
 Roman Mars has a lovely voice.
@@ -380,7 +380,7 @@ Okay, back to the Emmys.
 Yes, back to the Emmys. Emmys like every award show. When we talk about like the Oscars and other awards before, it's a weird institution, right? Because like the validation that a creative team gets, it's critical validation. But who votes for the Emmys? Is it their peers? Is it like the Golden Globes where it's the foreign press?
 
 [00:11:19] Adam:  
-No, no, no. It is small groups of peers for each of the categories in general, and then there are several categories that are voted on by the entire
+No, no, no. It is small groups of peers for each of the categories in general, and then there are several categories that are voted on by the entire...
 
 [00:11:26] Will:  
 The big categories, right?

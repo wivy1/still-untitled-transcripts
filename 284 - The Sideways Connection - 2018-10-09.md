@@ -41,7 +41,7 @@ I had no idea you were on the flight either. And Annalee and I were we didn't ge
 Hilarious.
 
 [00:01:10] Kishore:  
-I saw Annalee only for 30 seconds at this con, but I was stuck in one of those rivers of people being pushed along through the exhibit floor, and I passed by her and I was like, Hi, Annalee! Hi, Annalee!  Like you, like when you’re just caught in a flow.
+I saw Annalee only for 30 seconds at this con, but I was stuck in one of those rivers of people being pushed along through the exhibit floor, and I passed by her and I was like, "Hi, Annalee! Hi, Annalee!" Like you, like when you’re just caught in a flow.
 
 [00:01:26] Adam:  
 [unclear: Well / Oh, well], and when I stepped into, so we were just prior to boarding when I stepped up next to you guys, and we all know what a shit fight it is to fly in the U.S. and that if you're anywhere remotely close to starting to board, everyone just crowds the gate, right? So I tend to try and stay back until the very last second, and so there I was, kind of. Oh, it looks like they're just about to start processing, and I step up, and I notice pink hair to my right, and my scanners, peripheral scanners, go. The peripheral scanners. Are achieving a 70% likelihood that that is Charlie Jane Anders, and then I heard you going, " I think he's in disguise." And you and Annalee were kind of making fun of me, and you tapped me on the shoulder, and I turned around, and it was the three of you.

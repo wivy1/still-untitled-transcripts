@@ -41,7 +41,7 @@ Good.
 We didn't have our normal preamble here because you guys are just humping today.
 
 [00:01:02] Adam:  
-So I'm leaving for Omaha to do a talk tomorrow when we're recording this. So I'm leaving in at three o'clock to go to the airport.
+So I'm leaving for Omaha to do a talk tomorrow when we're recording this. So I'm leaving at three o'clock to go to the airport.
 
 [00:01:02] Norm:  
 Wow.

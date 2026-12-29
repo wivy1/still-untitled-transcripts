@@ -536,7 +536,7 @@ The boys
 That was basically, if you thought the first season was whacked out, the second season's. You're not ready for the second season.
 
 [00:15:27] Will:  
-They're gonna Double down, huh?
+They're gonna double down, huh?
 
 [00:15:28] Norm:  
 Amazon serious, right? Like they're putting a lot of stuff on that service.

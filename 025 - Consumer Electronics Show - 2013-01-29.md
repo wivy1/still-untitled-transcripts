@@ -874,7 +874,7 @@ Okay.
 [00:16:49] Will:  
 And then the screen compensates so that you end up with a real perspective-correct image.
 
-[00:16:49] Unknown speaker:  
+[00:16:53] Unknown speaker:  
 Oh, nice.
 
 [00:16:55] Will:  
@@ -883,10 +883,10 @@ And it was amazing. It was absolutely. I mean -
 [00:16:57] Norm:  
 So you can, yeah, not only when you wear this, you can look around. So you can move your eyes around.
 
-[00:16:57] Unknown speaker:  
+[00:17:01] Unknown speaker:  
 Yeah.
 
-[00:16:57] Norm:  
+[00:17:01] Norm:  
 Looking around your environment.
 
 [00:17:03] Will:  

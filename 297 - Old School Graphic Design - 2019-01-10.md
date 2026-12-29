@@ -56,7 +56,7 @@ Always an unbelievable roster
 It's an un like wow all these good people
 
 [00:01:12] Norm:  
-Sketchfest we talked about before for people you know it's an annual festival run co-run by Janet Varney it's a comedy shows special events it's
+Sketchfest, we talked about before. For people, you know, it's an annual festival run, co-run by Janet Varney. It's a... comedy shows, special events, it's...
 
 [00:01:22] Will:  
 It's kind of variety it's kind of a variety show at this point though it's like live performances of all sorts

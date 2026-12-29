@@ -374,7 +374,7 @@ Early Steven Soderbergh, George Clooney, Jennifer Lopez, Don Cheadle, Steve Zahn
 Was that the first movie he made after Sex Lies and Videotape? Was like the
 
 [00:08:45] Adam:  
-No, the first movie he made after Sex Lies and Videotape was Schizopolis, a Franz Kafka film. Then after that, he made King of the Hill. A coming of age story, which nobody saw.
+No, the first movie he made after Sex Lies and Videotape was Schizopolis, a Franz Kafka film. Then after that, he made King of the Hill, a coming of age story, which nobody saw.
 
 [00:09:02] Will:  
 Well, I’ve never seen either of those. Very weird.

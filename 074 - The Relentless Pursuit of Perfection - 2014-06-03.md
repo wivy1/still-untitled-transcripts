@@ -323,7 +323,7 @@ Woodworking equivalent of doing something while the microwave is going down, rig
 Yes,
 
 [00:10:05] Will:  
-Exactly. But yeah, so the like, how do you When you are working on stuff, because I know, I mean, you are working on a project right now that you've been working on for I think probably years.
+Exactly. But yeah, so the - like, how do you - when you are working on stuff, because I know, I mean, you are working on a project right now that you've been working on for I think probably years.
 
 [00:10:16] Adam:  
 Years, yeah, yeah, 10 years.

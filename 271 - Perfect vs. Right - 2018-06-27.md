@@ -311,7 +311,7 @@ Right, and then she does something like she puts them to her head.
 She goes like this, and then throws one,
 
 [00:10:14] Norm:  
-Something like that. Yeah. Right, right, and in your in, like you said, she's polishing glasses. The question that came up on the internet was, " What is she actually holding? "
+Something like that. Yeah. Right, right, and in your in, like you said, she's polishing glasses. The question that came up on the internet was, "What is she actually holding?"
 
 [00:10:22] Adam:  
 Right.

@@ -623,7 +623,7 @@ Right, no no wallet, no ID, no money, no shoes. And Steadman is the illustrator 
 Yes.
 
 [00:15:58] Will:  
-That everybody associates with us.
+That everybody associates with -
 
 [00:15:59] Adam:  
 So when you look at the cover that you're thinking of in your head of Fear and Loathing in Las Vegas, that's Ralph Steadman.

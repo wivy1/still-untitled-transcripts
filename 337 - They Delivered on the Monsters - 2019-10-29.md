@@ -1124,7 +1124,7 @@ Because, but it's. It's science fiction, like it's far enough future science fic
 Yeah, yeah.
 
 [00:37:00] Will:  
-And it's about two cities that are completely distinct from each other, complete completely separated from each other, but are geographically exactly overlapping with each other. So people in one city don't interact with people in the other city, even though they're sharing the same space.
+And it's about two cities that are completely distinct from each other, completely separated from each other, but are geographically exactly overlapping with each other. So people in one city don't interact with people in the other city, even though they're sharing the same space.
 
 [00:37:14] Adam:  
 Oh,

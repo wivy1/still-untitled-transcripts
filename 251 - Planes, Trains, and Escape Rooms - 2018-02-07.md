@@ -908,10 +908,10 @@ From Taco Bell meet and party with Paulie Shore.
 Yeah, but maybe more relevant to our listeners out there are the movie trailers that came out during Super Bowl. Of course, we got to talk about Solo.
 
 [00:21:25] Adam:  
-I watched the teaser. I haven't watched the full. trailer.
+I watched the teaser. I haven't watched the full trailer.
 
 [00:21:27] Norm:  
-You haven't watched the full trailer.
+You haven't watched the full trailer?
 
 [00:21:29] Will:  
 I am not going to watch anything else.

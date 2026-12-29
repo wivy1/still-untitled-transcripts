@@ -857,7 +857,7 @@ Beautiful,
 Yeah, it's going to be really nice.
 
 [00:23:46] Will:  
-So that's your next. 37 days.
+So that's your next 37 days.
 
 [00:23:48] Adam:  
 That's my holiday season. Oh, we are going to. There is a question of what do you do over Thanksgiving? We're going to Canada, where they don't care about

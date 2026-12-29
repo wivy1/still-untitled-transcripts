@@ -761,7 +761,7 @@ They said as much.
 But like they're announcing the category without announcing the metrics by which it gets decided.
 
 [00:21:11] Norm:  
-The metric, the problem is in the title of the category. Is the word popular? So you're already the subset of films that are qualified. You already taking away the critical aspect, right? You're saying that the it's the only metric, the only thing that qualifies a film to be considered here is that it's successful in a non-critical arena.
+The metric, the problem is in the title of the category, is the word popular. So you're already the subset of films that are qualified. You already taking away the critical aspect, right? You're saying that the it's the only metric, the only thing that qualifies a film to be considered here is that it's successful in a non-critical arena.
 
 [00:21:31] Will:  
 But if you look at like a film like The Big Sick that came out at the end of last year and had a fairly limited run for most of 2017 and then opened up wide in January, like does selling out 500 theaters a week is that popular?

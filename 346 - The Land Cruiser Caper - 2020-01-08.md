@@ -788,7 +788,7 @@ Which apparently all the crowns of all the different shows are all a little bit 
 Oh, how's that strapped in? Because it looks very heavy.
 
 [00:18:05] Adam:  
-It is well. So the earliest crowns were like five pounds. These are now lightweight at two and a half.
+It is. Well, so the earliest crowns were like five pounds. These are now lightweight at two and a half.
 
 [00:18:11] Will:  
 Oh, great! It's still pretty heavy.

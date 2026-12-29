@@ -1136,7 +1136,7 @@ Like we were right there with Abu Dhabi and like places that like
 I've been to Abu Dhabi and that place is no joke. That heat is like opening an oven and walking around in it.
 
 [00:27:56] Will:  
-At one point when I looked up and the nest was like it's 97 degrees in your office. I was like, I don't care how hot it is. I'm turning on the fan just so I feel anything. And I turned on the fan and I immediately turn it off and shut the window because it was literally like standing behind a bus, right? I was just like, this is the worst feeling. Oh, I'm gonna go open the oven up and put my head in there because it's cooler.
+At one point when I looked up and the Nest was like it's 97 degrees in your office. I was like, I don't care how hot it is. I'm turning on the fan just so I feel anything. And I turned on the fan and I immediately turn it off and shut the window because it was literally like standing behind a bus, right? I was just like, this is the worst feeling. Oh, I'm gonna go open the oven up and put my head in there because it's cooler.
 
 [00:28:22] Unknown speaker:  
 Yeah,

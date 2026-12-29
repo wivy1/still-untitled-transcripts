@@ -56,7 +56,7 @@ Let's continue on. This is real life.
 Yes, it’s real life. We are recording at the end of a day because, as we talked about last week, Adam, you have started production on a TV show.
 
 [00:00:44] Adam:  
-A TV show which we still can't announce just yet, but yeah, we were we did a first location shoot today, and it went terribly. We got totally shut out by a very rainy, rainy San Francisco weather, which turned this location we were going to use into a muddy paddock of we had to rescue two production vehicles with a farm tractor today.
+A TV show which we still can't announce just yet, but yeah, we were we did a first location shoot today, and it went terribly. We got totally shut out by a very rainy, rainy San Francisco weather, which turned this location we were going to use into a muddy paddock of... We had to rescue two production vehicles with a farm tractor today.
 
 [00:01:12] Norm:  
 Holy smokes! I can't imagine how stressful that is for not only you but also your showrunner and because

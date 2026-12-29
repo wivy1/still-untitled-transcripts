@@ -638,7 +638,7 @@ Like the tested producer, cameraman, editor Joey Fameli, and I. Like the there's
 Right, right, right.
 
 [00:20:38] Adam:  
-And Each of us bringing ideas, and all of us bringing ideas.
+And each of us bringing ideas, and all of us bringing ideas.
 
 [00:20:41] Mark Rober:  
 Yeah.

@@ -1247,7 +1247,7 @@ But we were stuck in traffic for a lot of hours. Oh yeah, yeah, yeah. She was so
 Yeah, love Kari. I’m, I can’t wait that their White Rabbit project airs very soon.
 
 [00:35:16] Norm:  
-Yeah, there's a trailer for it for on Netflix. So please check that out.
+Yeah, there's a trailer for it on Netflix. So please check that out.
 
 [00:35:20] Adam:  
 I'm very excited about it. I’m, can’t wait to see what those guys have been working on. I really like. I kind of know because you know I know a good portion of their crew and I know them, but I have tried to remain mostly ignorant of the plot of this show because I want to be surprised.

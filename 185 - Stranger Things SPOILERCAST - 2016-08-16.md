@@ -686,7 +686,7 @@ This pilot feels much more contiguous with the other eight.
 Yeah.
 
 [00:18:20] Adam:  
-. Whereas most pilots often feel a little clunky,
+Whereas most pilots often feel a little clunky,
 
 [00:18:22] Rebecca:  
 Yeah, right, and they're usually cringy when you go back and watch just the pilot.
@@ -695,7 +695,7 @@ Yeah, right, and they're usually cringy when you go back and watch just the pilo
 Because over the season, then the actors get into the roles, but they don't have to shoot that way,
 
 [00:18:30] Adam:  
-Yeah. I came across a funny word. I was surfing Reddit posts about terrible restaurant customers because I really enjoy that. stuff.
+Yeah. I came across a funny word. I was surfing Reddit posts about terrible restaurant customers because I really enjoy that stuff.
 
 [00:18:37] Rebecca:  
 Those are great stories. Was there one about you in there?
