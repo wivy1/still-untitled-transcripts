@@ -479,7 +479,7 @@ Yeah. To exercise that new strategy,
 You want to try this. And strategies and sets and runs are. I'm finding some very subtle ones, some really interesting ones.
 
 [00:15:11] Will:  
-Yeah, we played hundreds of games of Seven Wonders and Splendor and games like that, and they're still it's still exceptional every time.
+Yeah, we've played hundreds of games of Seven Wonders and Splendor and games like that, and they're still it's still exceptional every time.
 
 [00:15:18] Adam:  
 So yes, I'm stumping today for the chess websites YouTube channel deep dives into chess games. It is really really fun. I wanted to talk about a TV show.
