@@ -566,7 +566,7 @@ What if you expand it to bank robberies?
 If you expand it to bank robberies, I think one of the best heist films ever made is the recent one with Jason Statham called. What? The heist
 
 [00:17:05] Norm:  
-It’s based on the true one. No, it's true story.
+It’s based on the true one. No, it's a true story.
 
 [00:17:07] Adam:  
 Yeah,

@@ -394,10 +394,10 @@ Oh,
 [00:12:29] Will:  
 And she was like, he's one of the coolest people on the planet.
 
-[00:12:29] Norm:  
+[00:12:33] Norm:  
 Yeah,
 
-[00:12:29] Will:  
+[00:12:34] Will:  
 How can he not?
 
 [00:12:35] Norm:  
@@ -407,7 +407,7 @@ Okay, so
 How does he play this?
 
 [00:12:37] Norm:  
-Yeah, maybe less so because the characterization.
+So I think maybe less so because the characterization.
 
 [00:12:39] Will:  
 Spoilers. This is spoilers now territory. If you haven't seen it, go see the movie. It's in theaters. It's worth your $15. Go.

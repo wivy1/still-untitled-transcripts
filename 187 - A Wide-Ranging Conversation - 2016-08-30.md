@@ -137,10 +137,10 @@ Yeah a tautological cycle, right? It didn't really flying toilet.
 Would you go to space if you had the opportunity to?
 
 [00:09:02] Tom:  
-I don't think I have the right stuff,
+I don't think I have the right stuff.
 
 [00:09:06] Simone:  
-As in the right equipment.
+As in the right equipment?
 
 [00:09:09] Tom:  
 No, I think I'm too nervous. I don't think I'm equipped to do it
