@@ -853,7 +853,7 @@ And I exterior lighted the house for the first time in my life.
 [00:23:45] Norm:  
 Oh, I am curious about your thoughts on exterior lighting of a house because, Will, we were discussing this.
 
-[00:23:45] Will:  
+[00:23:50] Will:  
 Yeah.
 
 [00:23:51] Norm:  

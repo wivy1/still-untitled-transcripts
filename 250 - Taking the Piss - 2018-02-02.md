@@ -595,7 +595,7 @@ John Reyes.
 [00:17:42] Adam:  
 John Reyes, who had sent me the pop vinyl figure that he built of me, showed up at the show and had made these beautiful Indiana Jones and Han Solo four and a half inch action figures of me on the card.
 
-[00:17:42] Norm:  
+[00:17:55] Norm:  
 Wait, what?
 
 [00:17:56] Adam:  

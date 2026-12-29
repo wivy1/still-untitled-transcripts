@@ -1054,10 +1054,10 @@ Sorry, I just was like, that is a non. Oh, right, yeah. This is. I'm going to pu
 [00:29:36] Norm:  
 Do you feel like there was a moment in the first season? The thing, the hook was the first scene playing D and D,
 
-[00:29:36] Tom Spina:  
+[00:29:42] Tom Spina:  
 Right?
 
-[00:29:36] Norm:  
+[00:29:43] Norm:  
 Do you feel like there was a hook like that? I think that they encapsulated perfectly from the '80s.
 
 [00:29:47] Adam:  

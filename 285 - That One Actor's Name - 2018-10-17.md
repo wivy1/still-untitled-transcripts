@@ -1222,7 +1222,7 @@ And I think exhausting is good. We describe the three main flight sequences beca
 [00:28:46] Adam:  
 I will have to tell you in a tiny way in which I've been lucky enough in my life to sit in devices that I have built to do ridiculous things. The movie is full of these little moments of camaraderie between naturally untalkative astronauts. These moments where two people who are excellent at their jobs stop and are like, "Wow, like, right?" And I connected with that moment because I've been there with Hyneman.
 
-[00:28:46] Will:  
+[00:29:15] Will:  
 Yeah,
 
 [00:29:16] Adam:  
