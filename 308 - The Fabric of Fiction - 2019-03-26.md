@@ -449,7 +449,7 @@ And I pointed to the. I point. I was talking to these two female researchers. Th
 Oh, like the Borg Queen puts on Brent Spiner and starts her First Contact. Right. Yeah.
 
 [00:14:59] Adam:  
-So I'm talking to her, and we're chatting, and we're talking about the conference. And I said, "Wait, let's listen to this crowd." About 100 people around the fire pit, and 40 conversations going on, and. I'm realizing, you know, a party where everyone's drinking. Usually, you're hearing a lot of loud stories, a lot of hearty laughter, a lot of posturing, and the sound of this. And it's like 11:30 at night. Is all these people just trading information as fast as they can, all really, really excited, and you can feel that energy. And it was stunning. So last night was the final night of the conference. I interviewed.
+So I'm talking to her, and we're chatting, and we're talking about the conference. And I said, "Wait, let's listen to this crowd." About 100 people around the fire pit, and 40 conversations going on, and. I'm realizing, you know, a party where everyone's drinking. Usually, you're hearing a lot of loud stories, a lot of hearty laughter, a lot of posturing, and the sound of this, and it's like 11:30 at night, is all these people just trading information as fast as they can, all really, really excited, and you can feel that energy. And it was stunning. So last night was the final night of the conference. I interviewed.
 
 [00:15:35] Max:  
 Was Jeff Bezos there?

@@ -503,7 +503,7 @@ That's right. Since I haven't started producing anything yet, it's an open quest
 One of the things we always found on tested is that people respond best to the stuff that is the most real.
 
 [00:14:02] Adam:  
-Yeah, right. Absolutely. And it's difficult for an editor in another building to know what's genuine to me on the ground, and vice versa. So on MythBusters, there is always a lot of discussion between the producers who are writing the episodes back in Sydney, Australia, my co-executive producer Dan in Manchester, and on the ground in San Francisco. What I like to imagine is what I hope is that as a producer I will be able because I love the whole process of the production of production, to really bridge that gap between what's going on on camera and how that's actually applying to the story that's being told. I know it's the most broad, general, possible answer, but
+Yeah, right. Absolutely. And it's difficult for an editor in another building to know what's genuine to me on the ground, and vice versa. So on MythBusters, there is always a lot of discussion between the producers who were writing the episodes back in Sydney, Australia, my co-executive producer Dan in Manchester, and on the ground in San Francisco. What I like to imagine is what I hope is that as a producer I will be able because I love the whole process of the production of production, to really bridge that gap between what's going on on camera and how that's actually applying to the story that's being told. I know it's the most broad, general, possible answer, but
 
 [00:14:54] Will:  
 So you're saying you want to be involved.

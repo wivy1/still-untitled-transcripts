@@ -1409,7 +1409,7 @@ We've covered a lot of ground.
 Yeah. Any other? This is our last chance to talk about Comic Con. So, is there anything else you want to talk about?
 
 [00:42:48] Adam:  
-I. I will say. I. I at the beginning of the party, I spent about 90 minutes talking to a crap ton of Tested Premium members, and I just everybody was so awesome. Not only do I love meeting the fans, but seemingly more often than not they're avid contributors to Tested, to the comments, but also to builds and people who've sent us stuff and people we've covered. That whole cross section was represented at the party, and I just I love talking to everybody. It's one of the great things about having that party is getting to meet the people that are supporting the site.
+I will say, at the beginning of the party, I spent about 90 minutes talking to a crap ton of Tested Premium members, and I just everybody was so awesome. Not only do I love meeting the fans, but seemingly more often than not they're avid contributors to Tested, to the comments, but also to builds and people who've sent us stuff and people we've covered. That whole cross section was represented at the party, and I just I love talking to everybody. It's one of the great things about having that party is getting to meet the people that are supporting the site.
 
 [00:43:23] Will:  
 The costumes that people wore to the party

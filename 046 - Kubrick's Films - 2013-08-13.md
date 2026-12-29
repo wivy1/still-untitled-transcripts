@@ -590,7 +590,7 @@ They totally see everything around them. Well, good cops. In fact, there's a gre
 That's something that was never in The Wire when they're on the rooftops and staring at people.
 
 [00:13:05] Adam:  
-He said, you, you, this, this average pedestrian is walking down the street and is not noticing anything around them, not noticing that there's an entire ecosystem going on of awareness."
+He said, "You, this average pedestrian is walking down the street and is not noticing anything around them, not noticing that there's an entire ecosystem going on of awareness."
 
 [00:13:14] Will:  
 Well, that's a byproduct of like that. That's that is a byproduct of living in cities that are densely packed and monkeys needing to share space with other monkeys.

@@ -296,7 +296,7 @@ So I we're late with the podcast this week
 I know Norm's slacking as always
 
 [00:08:24] Adam:  
-It's me it's all me because I've been in the first week in production on Mythbusters Junior
+It's me. It's all me because I've been in the first week in production on Mythbusters Junior
 
 [00:08:29] Kayte:  
 Heck yeah

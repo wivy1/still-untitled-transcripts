@@ -614,7 +614,7 @@ That's Exciting.
 Those are the things we're talking about.
 
 [00:17:37] Norm:  
-I know so much is going on.
+I know. So much is going on.
 
 [00:17:39] Adam:  
 The Weta party is tonight. That's where we get to hang out. The thing is, is that among the professionals, you end up coming here, and you and your fellow professional friends just sort of whiz by each other between different things.

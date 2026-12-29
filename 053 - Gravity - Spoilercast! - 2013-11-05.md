@@ -647,7 +647,7 @@ What a cut can do is to change perspective, jump forward in time,
 Right?
 
 [00:16:13] Norm:  
-And what this does, being near real time and having protracted shots. Is give you the gravity of their peril,
+And what this does, being near real time and having protracted shots, is give you the gravity of their peril,
 
 [00:16:20] Adam:  
 And it also makes it the degree to which the film is in real time aids the action so much because you know you're going to suffer through the whole trip. You it almost increases the claustrophobia while you're looking at her O2.

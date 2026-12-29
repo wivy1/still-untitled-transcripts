@@ -80,7 +80,7 @@ What did I have? I think I had the beet salad.
 Okay. Okay, that's a valid choice. It's a good second choice. Little feta in there. What else is going on, Norm?
 
 [00:03:54] Norm:  
-So the so this is a well. I want to hear. This is the beginning of your tour, and you talk about you're meeting up with your sister. Are there stops along the way? You've already identified people you're going to see outside of the tour, or places you want to go.
+So the so this is a well. I want to hear. This is the beginning of your tour, and you talk about you're meeting up with your sister. Are there stops along the way you've already identified, people you're going to see outside of the tour, or places you want to go?
 
 [00:04:08] Adam:  
 Absolutely, I'm going to see my friend Sonya Pryor-Jones when I'm going through one of the Ohio cities. I'm going to see Travis McElroy. I'm going to have dinner with my friend Adam Foss in Boston later on. Going to see my mom and my brother in Connecticut. Yeah, I'm building up stops all across the country. I'm going to see people at.

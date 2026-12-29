@@ -581,7 +581,7 @@ Those are this episode and the next episode are the two that Andrew Stanton dire
 Not Wally just finding Finding Nemo Finding Dory and John Carter
 
 [00:18:59] Adam:  
-Right he directed these two episodes I had dinner with him a couple weeks ago and asked what it was like and he said it's so the whole cast and crew of Stranger Things is so surprised to be in the middle of this wonderful maelstrom that they're in they're all so great and it is a deeply like loving family he said it was Absolutely amazing to spend a couple of episodes.
+Right he directed these two episodes. I had dinner with him a couple weeks ago and asked what it was like and he said it's so the whole cast and crew of Stranger Things is so surprised to be in the middle of this wonderful maelstrom that they're in. They're all so great and it is a deeply like loving family. He said it was Absolutely amazing to spend a couple of episodes.
 
 [00:19:22] Tom Spina:  
 So good to hear that. Yeah isn't it?

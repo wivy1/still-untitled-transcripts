@@ -221,7 +221,7 @@ Cultural commentary.
 The one with the voiceover.
 
 [00:04:54] Adam:  
-Any of the cuts are. I think they're looking at. I mean, I know that Philip K. Dick and Ridley Scott fought bitterly. Throughout the course, about what the point of the movie was. And Philip K. Dick did not like the idea, if I remember correctly, that Harrison Ford is a replicant. But it's a central thesis; it's a central central theme of Blade Runner, and the thing that gives the film all of its meaning. So, to me, they're just totally different. They have some superficial comparators, but they're not the same material.
+Any of the cuts are. I think they're looking at. I mean, I know that Philip K. Dick and Ridley Scott fought bitterly throughout the course about what the point of the movie was. And Philip K. Dick did not like the idea, if I remember correctly, that Harrison Ford is a replicant. But it's a central thesis; it's a central central theme of Blade Runner, and the thing that gives the film all of its meaning. So, to me, they're just totally different. They have some superficial comparators, but they're not the same material.
 
 [00:05:24] Will:  
 And like, there's two kind of different kinds of adaptations too. Like that adaptation is just here is the core concept.

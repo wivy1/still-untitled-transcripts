@@ -68,7 +68,7 @@ I think we did like 14 over 31 days.
 Okay. When you tour the U.S., it's like every day or every other day.
 
 [00:01:10] Adam:  
-Yeah. So when I tour this fall, when Jamie and I tour this fall, it'll be. I think it'll be 26 cities in 32 days, or something like that.
+Yeah. So when I tour this fall, when Jamie and I tour this fall, I think it'll be 26 cities in 32 days, or something like that.
 
 [00:01:10] Will:  
 Wow.

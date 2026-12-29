@@ -44,7 +44,7 @@ It is lovely out there. Let me tell you,
 It's a really civilized temperature.
 
 [00:00:57] Will:  
-We like, I was walking down the street on the way here today, and I was like, man. This is like the first day of spring, except for it's really like it's been like this all week.
+We like, I was walking down the street on the way here today, and I was like, man, this is like the first day of spring, except for it's really like it's been like this all week.
 
 [00:01:05] Norm:  
 It's the first day of baseball. Doesn't that count as the first day of spring?

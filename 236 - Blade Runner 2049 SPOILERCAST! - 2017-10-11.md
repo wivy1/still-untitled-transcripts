@@ -662,7 +662,7 @@ It's awful. I tweeted about it, so hopefully someone in IMAX woke up and took ca
 I saw it at the Drafthouse, and it was a lovely presentation in the big theater downstairs.
 
 [00:19:22] Norm:  
-The other difference is because we've both now seen it in a Dolby theater and Dolby Vision and IMAX is the Dolby image. I think looks better too. The HDR of the Dolby
+The other difference is because we've both now seen it in a Dolby theater and Dolby Vision and IMAX is the Dolby image, I think, looks better too. The HDR of the Dolby
 
 [00:19:35] Will:  
 That could have to do with this, like the individual screen, the projection, like that could be a location by location basis.

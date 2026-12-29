@@ -164,7 +164,7 @@ But the Cornell one, Chris Cornell one, with Casino Royale, yeah, the cards and 
 Oh, it's great! The whole animation tells a story, and then there's like,
 
 [00:05:01] Will:  
-Yeah, it's well. Usually the credits. Like pre-sage the entire story. They frequently have told the entire story in the credits,
+Yeah, it's well. Usually the credits, like, presage the entire story. They frequently have told the entire story in the credits,
 
 [00:05:06] Adam:  
 Ish, or they allude, so they allude to the story.

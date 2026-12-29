@@ -2027,7 +2027,7 @@ You talk about Cap.
 Cap. Yes, and then you hear the static. You hear Sam.
 
 [00:46:22] Adam:  
-I'm getting. I'm getting choked up.
+I'm getting choked up.
 
 [00:46:23] Norm:  
 Sam Wilson say, "Cap, Steve, can you hear me?" And then he calls back to the beginning of Winter Soldier, where Cap runs around the in Washington D.C. He goes, " On your left, on your left," and Sam goes, " On your left," and then the circle opens, and I'm getting choked up. It's silhouettes, and it's not a strut. It's not like a hero's out. No, it's a slow walk. It's almost angelic,

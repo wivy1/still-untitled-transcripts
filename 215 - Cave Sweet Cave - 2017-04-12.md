@@ -107,7 +107,7 @@ I when I go away for like three days, I come back and Chloe. There's nobody that
 Maggie has trouble breathing. She's like
 
 [00:03:51] Norm:  
-As a relatively new dog owner. My fear is that there is it would be length of time to go on a trip and come back and the dog will forget who you are.
+As a relatively new dog owner, my fear is that there is it would be length of time to go on a trip and come back and the dog will forget who you are.
 
 [00:03:59] Will:  
 The new dog [unclear: that/that's possible]
@@ -629,7 +629,7 @@ Like it was. It is. I was skeptical when you said, " Hey, this is a thing we sho
 Yeah,
 
 [00:17:54] Will:  
-Because it's so like even when you mess up. You just kind of push on, and I mean, if there's anything that we've learned,
+Because it's so like even when you mess up, you just kind of push on, and I mean, if there's anything that we've learned,
 
 [00:17:59] Adam:  
 Much is fixable.

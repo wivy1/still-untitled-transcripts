@@ -935,7 +935,7 @@ Yeah, very good.
 Perfect casting. Really dark and sweet and beautiful, and they didn't have a script. I remember talking to someone who worked deeply on the production, and they were as shocked as I was that the movie was great.
 
 [00:27:38] Norm:  
-It nailed the landing, and it made the relationship. If you rewatch the first two films, made it stronger.
+It nailed the landing, and it made the relationship, if you rewatch the first two films, made it stronger.
 
 [00:27:45] Adam:  
 And but so going back to the first film, I remember a friend of mine saying, "Oh, Men in Black drags itself out of the muck just enough to make you angry. It's not better."

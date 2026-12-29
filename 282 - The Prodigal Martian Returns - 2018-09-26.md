@@ -335,7 +335,7 @@ I so Norm and I have been. I've been in three, three or four times now. I think.
 Yeah.
 
 [00:05:53] Will:  
-I love. I love how different in tenor and tone New York Maker Faire is from Bay Area Maker Faire,
+I love how different in tenor and tone New York Maker Faire is from Bay Area Maker Faire,
 
 [00:06:00] Adam:  
 And I totally agree with that, and by the same token, how New York Comic Con is radically different from San Diego Comic Con. I mean, it's great to you know to know a thing right. Like we know the San Mateo Maker Faire really well. I know that fair. It's the same way that I know San Diego Comic Con, and then you go to a place where it happens, and it's very culturally different is a real eye opener because it shows you just how how how much more scope there can be to any given thing.

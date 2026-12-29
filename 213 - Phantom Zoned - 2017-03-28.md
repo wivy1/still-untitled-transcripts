@@ -224,7 +224,7 @@ You got to see the dogs, right? See the dogs. See the fam.
 Dogs. Yeah. No. No. No. It's just. It's like this as a run as a single run seven and a half weeks is a it's a long time and it's stressful. So I think if we do it again, which we will do it again, it'll probably be more like there'll be a week break somewhere in the middle there.
 
 [00:09:33] Will:  
-Hmm. Hey, so you've been to some of the great eating cities of North America on this tour. New Orleans, Austin. I was gonna say Jacksonville, but I don't know what you eat in Jacksonville. Have you had any good meals? Especially notably good meals while you've been out this time, Adam.
+Hmm. Hey, so you've been to some of the great eating cities of North America on this tour. New Orleans, Austin. I was gonna say Jacksonville, but I don't know what you eat in Jacksonville. Have you had any good meals? Especially notably good meals while you've been out this time, Adam?
 
 [00:09:50] Adam:  
 Actually, last night in Austin. Oh my gosh! I'll have to. My sister My assistant's bringing some coffee in a minute, and I will ask where the brisket and sausage came from last night. Because last night in Austin, I had some of the best ribs, brisket, and sausage I have ever had in my life as the crew meal at the end of the day.

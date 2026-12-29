@@ -818,7 +818,7 @@ Yeah.
 Did your mom enjoy the episodes?
 
 [00:29:04] Adam:  
-Very much. Yeah, yeah. I mean, they're masterpieces. They're really incredible, and you know, the dinner party, which if you don't remember, ends with effectively six solid minutes, a six minute shot. I think of Aziz saying goodbye to Francesca. All of them in the back of a cab
+Very much. Yeah, yeah. I mean, they're masterpieces. They're really incredible, and you know, the dinner party, which if you don't remember, ends with effectively six solid minutes, a six minute shot, I think, of Aziz saying goodbye to Francesca. All of them in the back of a cab
 
 [00:29:23] Norm:  
 A cab ride home,

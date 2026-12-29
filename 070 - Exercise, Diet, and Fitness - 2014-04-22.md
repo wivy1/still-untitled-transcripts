@@ -278,7 +278,7 @@ Totally.
 It's an amazing hour of TV.
 
 [00:04:57] Adam:  
-It totally sets the bar incredibly high, and that bar is maintained through most of the entire series run. It's an incredible show. So New Caprica season is is absolutely the roughest part of the run.
+It totally sets the bar incredibly high, and that bar is maintained through most of the entire series run. It's an incredible show. So New Caprica season is absolutely the roughest part of the run.
 
 [00:05:09] Will:  
 Well, the first couple of episodes are really strong, and then it got real dull and boring because I think they used all their effects budget, and they were like, " Well, I don't know how we're going to top that."
