@@ -449,7 +449,7 @@ The score. This one's very memorable,
 And this is a case for Sony making this because Sony has the rights and the connections to its library of artists.
 
 [00:16:37] Adam:  
-And it's a lot more obviously. I think it's a lot closer to Black Panther than it is to a standard MCU film. The Chance the Rapper, his album cover with him and that red baseball cap is like front and center in Miles's room for two whole scenes.
+And it's a lot more obviously. I think it's a lot closer to Black Panther than it is to a standard MCU film. Chance the Rapper, his album cover with him and that red baseball cap is like front and center in Miles's room for two whole scenes.
 
 [00:16:50] Norm:  
 That's a fake album, right? That's like a Not released just for that universe

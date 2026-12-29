@@ -896,7 +896,7 @@ Well, I didn't think of it. That comes later.
 Middle aged Cap, Norm.
 
 [00:25:18] Adam:  
-No, I'm happy to be old Cap. So I'm walking. I'm coming down the escalator into the main vendor floor, and I'm one third of the way down the escalator when the guy behind me goes, "Hey, Adam." I got this. I got found about half a dozen more times.
+No, I'm happy to be old Cap. So I'm walking—I'm coming down the escalator into the main vendor floor, and I'm one third of the way down the escalator when the guy behind me goes, "Hey, Adam." I got this. I got found about half a dozen more times.
 
 [00:25:40] Will:  
 You need to build some bad costumes. That's the only way out of this problem.

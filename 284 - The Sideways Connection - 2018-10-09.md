@@ -236,7 +236,7 @@ Let's talk about the experiences.
 So what's interesting, something we did differently this year is, yes, we had your big incognito walk, in which again the video will be out later this week with the ACES costume. But the first day that we were all on the floor there, we decided to let you actually try to experience the floor because, as we know, the incognito walk is its own thing and it was born out of the idea that you would get to actually enjoy the convention. So we put on a Deathstroke mask that Kristen found for you and
 
 [00:12:34] Adam:  
-I was genuinely incognito. No one suspected at all. It was me. Why would it be me?
+I was genuinely incognito. No one suspected at all it was me. Why would it be me?
 
 [00:12:38] Norm:  
 There was no. You were in the Savage Industries t-shirt.

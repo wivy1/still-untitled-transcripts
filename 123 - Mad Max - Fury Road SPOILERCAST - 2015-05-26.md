@@ -506,7 +506,7 @@ I want to start with the fact that it's totally blew me away that Charlize Thero
 But you should have known that because Max is never the main character of the movie.
 
 [00:13:47] Adam:  
-It didn't occur to me. Again, it's a sort of you’re right. You're right. When you look back at the other movies, Max isn't necessarily - Max is your camera. He is your protagonist. He is our eyes. He is our ethos. Actually,
+It didn't occur to me. Again, it's a sort of—you’re right. You're right. When you look back at the other movies, Max isn't necessarily - Max is your camera. He is your protagonist. He is our eyes. He is our ethos. Actually,
 
 [00:14:03] Norm:  
 Even it's just he's just a point of view. Star Wars is Princess Leia's story,
@@ -1067,7 +1067,7 @@ Like there's a lot of world out there for Max to explore.
 Yeah.
 
 [00:28:37] Will:  
-The thing that you guys said that the movie's about survival, and I well, I think that's definitely true. The big conflict for me is that it's survival versus humanity. And these movies always start with Max in an almost feral state. I mean, the first one doesn't, but.
+The thing that you guys said that the movie's about survival, and I well, I think that's definitely true. The big conflict for me is that it's survival versus humanity. And these movies always start with Max in an almost feral state. I mean, the first one doesn't, but—
 
 [00:28:52] Adam:  
 Right, right.

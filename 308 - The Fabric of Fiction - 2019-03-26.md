@@ -650,7 +650,7 @@ About half of the Marvel movies are about the world being put in danger because 
 That's true.
 
 [00:20:27] Max:  
-Is the villain of all of those movies.
+He's the villain of all of those movies.
 
 [00:20:29] Will:  
 Yeah.

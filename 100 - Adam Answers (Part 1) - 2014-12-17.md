@@ -710,7 +710,7 @@ Well, and the other thing that I think is also happening.
 Wow, that is such a good idea. I totally want someone to run and do that.
 
 [00:21:32] Will:  
-I'm cutting this question out. But the other thing that will happen is I think we'll see more. The best films that use practical the CGI and practical effects are merging them to the point that it's really hard to tell what's practical and what's CG. Like the shot in the you mentioned it before the shot in Pacific Rim where the robot or the kaiju punches through the building and it hits the little Newton's cradle, and it starts tapping at the end is a good example of that.
+I'm cutting this question out. But the other thing that will happen is I think we'll see more. The best films that use practical—the CGI and practical effects are merging them to the point that it's really hard to tell what's practical and what's CG. Like the shot in the—you mentioned it before—the shot in Pacific Rim where the robot or the kaiju punches through the building and it hits the little Newton's cradle, and it starts tapping at the end is a good example of that.
 
 [00:21:59] Adam:  
 Absolutely, absolutely.

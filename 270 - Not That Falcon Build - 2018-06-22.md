@@ -658,10 +658,10 @@ But yeah, it's it like the kids would be excluded of that because they're in a w
 [00:16:44] Adam:  
 It's been growing exponentially every single year.
 
-[00:16:44] Will:  
+[00:16:46] Will:  
 That's awesome.
 
-[00:16:44] Adam:  
+[00:16:47] Adam:  
 Yeah, it's really great. So, uh, yeah, NOMCON was really inspirational, and again, the confluence of different people from all over the world. I met some kids from the Navajo Nation and their makerspace and stuff that they're doing was really inspiring. Actually, some of the folks I met there were. We're actively donating tools to MythBusters Junior, and I got to see them again this week as they were setting some of those rapid prototyping tools up on our set.
 
 [00:17:14] Norm:  
