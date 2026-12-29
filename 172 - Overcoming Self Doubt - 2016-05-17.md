@@ -463,10 +463,10 @@ No, we didn't. I do believe the DSM did, but I didn't.
 [00:18:05] Will:  
 There was. If you want to know more about this, the first XOXO, all the talks are online. It was the topic. It ended up. I don't know if they intended for it to be the topic, but it ended up being the topic
 
-[00:18:05] Adam:  
+[00:18:16] Adam:  
 Oh, really?
 
-[00:18:05] Will:  
+[00:18:16] Will:  
 For most of the talks. It's the one that you came in on the last day and spoke at. But a lot of people talked about it, and if you go to the XOXO YouTube channel,
 
 [00:18:22] Adam:  
