@@ -74,7 +74,7 @@ Yeah, yeah, yeah. But that's not the book you should refer to him by.
 I did not like that book very much.
 
 [00:00:56] Adam:  
-No, it's not that good. You have to go back and look at his early canon, like Still Life with a Woodpecker, Jitterbug Perfume, Another Roadside Attraction Even Cowgirls Get the Blues. That quartet are all fantastic, and they all involve - Skinny Legs follows this formula too, just not as well. They all involve the secret to the universe being found in something. In Another Roadside Attraction, it's drumming and mushrooms, like just normal food mushrooms.
+No, it's not that good. You have to go back and look at his early canon, like Still Life with a Woodpecker, Jitterbug Perfume, Another Roadside Attraction, Even Cowgirls Get the Blues. That quartet are all fantastic, and they all involve - Skinny Legs follows this formula too, just not as well. They all involve the secret to the universe being found in something. In Another Roadside Attraction, it's drumming and mushrooms, like just normal food mushrooms.
 
 [00:01:22] Will:  
 Okay. It's an important distinction.

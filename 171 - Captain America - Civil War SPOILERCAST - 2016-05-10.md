@@ -92,7 +92,7 @@ Defense or something.
 I'm getting to, should we?
 
 [00:02:23] Adam:  
-I want to launch into it.
+You want to launch into it?
 
 [00:02:25] Will:  
 Hey,

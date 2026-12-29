@@ -413,7 +413,7 @@ Yeah, maybe less so because the characterization.
 Spoilers. This is spoilers now territory. If you haven't seen it, go see the movie. It's in theaters. It's worth your $15. Go.
 
 [00:12:46] Norm:  
-We should really enjoy it. Let's talk about characterization.
+We should really, like, let's talk about characterization.
 
 [00:12:49] Will:  
 Do you think people should see the 3D?

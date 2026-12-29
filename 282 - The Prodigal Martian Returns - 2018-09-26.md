@@ -1025,7 +1025,7 @@ So, in the past three weeks, seen the Predator.
 How was that?
 
 [00:27:24] Norm:  
-6 6 out of 10.
+6 out of 10.
 
 [00:27:25] Adam:  
 6 out of 10.

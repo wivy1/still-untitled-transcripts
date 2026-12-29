@@ -29,7 +29,7 @@ They're adding lights to your attic. Not a euphemism.
 My loft space, yes, my loft space is getting some fluorescent light to become a more viable storage place, and we'll take a tour up there at some point.
 
 [00:00:26] Norm:  
-I've Never been up there.
+I've never been up there.
 
 [00:00:27] Adam:  
 No, I know. Will went up for the first time today, which yeah, it took your life in your hands.

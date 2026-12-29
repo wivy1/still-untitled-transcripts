@@ -164,7 +164,7 @@ He was in Taken, wasn't he?
 Mission Impossible.
 
 [00:02:54] Norm:  
-Yeah. I don't know if no. I don't think it was in Taken, but he plays like oh, they're going to go to France and they need an inspector.
+Yeah. I don't know if no. I don't think it was in Taken, but he plays like, "Oh, they're going to go to France and they need an inspector."
 
 [00:03:00] Will:  
 Was he in Catch Me If You Can?

@@ -452,7 +452,7 @@ Get feedback, and yeah,
 Exactly. And so I did that for like 10 years, just writing things, posting it up there, and slowly accumulating an audience. And so I had thousands of regular readers by the time I started writing The Martian, which helps a lot because that started this word of mouth thing.
 
 [00:18:23] Adam:  
-These readers, they come back to your site and see updates. You were serializing the writing process.
+These readers, they come back to your site and see updates. You were serializing the writing process?
 
 [00:18:28] Andy Weir:  
 Yeah. So when anybody liked my stuff, they could sign up for my mailing list and stuff like that. A few years back,

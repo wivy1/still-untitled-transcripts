@@ -41,7 +41,7 @@ Especially when they give you like, would you like to, you know, and it's got li
 Well, when I went to see Pacific Rim, I asked for a small, and it wouldn't have been legal for sale in Manhattan six months ago, right? It was enormous. I just want a thimble.
 
 [00:00:45] Norm:  
-There's a Seinfeld Seinfeld bit.
+There's a Seinfeld bit.
 
 [00:00:47] Will:  
 A thimble. But it's the Seinfeld bit is out of date because the sizes have gotten even more ludicrous in the last 15 years.
