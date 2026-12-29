@@ -1070,7 +1070,7 @@ on a murdering rampage.
 I think the audience would stay with me.
 
 [00:25:34] Will:  
-Yeah, I. I really like this movie a lot. I want to know more about how it and also you. I can't say enough about Keanu because his you see the thing that made Keanu great for the Matrix in the efficiency of movement and just the deliberate every aspect of this performance is deliberate on his part. I believe.
+Yeah, I. I really like this movie a lot. I want to know more about how it and also you. I can't say enough about Keanu because his—you see the thing that made Keanu great for the Matrix in the efficiency of movement and just the deliberate—every aspect of this performance is deliberate on his part, I believe.
 
 [00:25:54] Adam:  
 And let's also bring this up that Keanu is both very open about his limitations as an actor, and from people I know that know him, one of the nicest guys alive. He had a stunt crew of I think 17 to 20 guys on the three Matrix films, and they were with him through almost all of that. And he became really close with them, up to and including giving them Ducatis one year for Christmas, like each of them a Ducati motorcycle, and then also cutting them into his profit sharing on the second two Matrix films to the point that I believe. Each of them will make well over $1 million by the end of the matrixes delivering checks for residuals and broadcast. So he clearly finds something really important in working with these guys, and it shows on film that like they're not only terrific fight choreographers but terrific directors. It's just wonderful.

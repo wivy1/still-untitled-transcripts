@@ -128,13 +128,13 @@ Yeah, I didn't realize that when I first moved here.
 Nestled like seven or eight of them or something in our seven by seven space. It's a little ridiculous.
 
 [00:01:56] Will:  
-I I don’t I mean so here's the thing I look at the almond trees and I look at the citrus orchards. And I look at golf courses, frankly, as things that we've already invested tons of water in.
+I don’t—I mean, so here's the thing. I look at the almond trees and I look at the citrus orchards and I look at golf courses, frankly, as things that we've already invested tons of water in.
 
 [00:02:07] Adam:  
 Yeah.
 
 [00:02:07] Will:  
-So, you know, if we're gonna say, hey, these are public use spaces, or whatever it happens to be, what's the best way to use this the water? I don't necessarily think it is getting rid of -. Like I joke about the almonds, but I don't think it necessarily is letting all the almonds die because we've already spent in many cases ten or twenty. I mean, those are trees that will produce for a very long time, take 10, 20 years, and the one gallon per almond is some cost over the life of the tree, not per almond every year.
+So, you know, if we're gonna say, hey, these are public use spaces, or whatever it happens to be, what's the best way to use this the water? I don't necessarily think it is getting rid of—like I joke about the almonds, but I don't think it necessarily is letting all the almonds die because we've already spent in many cases ten or twenty. I mean, those are trees that will produce for a very long time, take 10, 20 years, and the one gallon per almond is some cost over the life of the tree, not per almond every year.
 
 [00:02:36] Adam:  
 Right.
