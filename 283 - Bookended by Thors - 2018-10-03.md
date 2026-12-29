@@ -1076,7 +1076,7 @@ This is
 I feel like Thor is the heart of the MCU. That's what Avengers Infinity War showed us.
 
 [00:30:19] Norm:  
-I think, Thor one, the first Thor was a fish out of water story that was really funny, and I think the Thor movies have all been have been at their best when they're really been lighthearted.
+I think, Thor one, the first Thor was a fish out of water story that was really funny, and I think the Thor movies have all been at their best when they've really been lighthearted.
 
 [00:30:31] Adam:  
 Yeah,

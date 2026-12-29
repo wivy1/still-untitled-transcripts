@@ -320,7 +320,7 @@ Right.
 She's not holding shot glasses.
 
 [00:10:24] Adam:  
-She's not.
+She's not?
 
 [00:10:25] Norm:  
 She's not, and in the script they pulled up the shooting script, and it's written out that what she's holding, and it's a scene that they never shot or they cut out, is that she went out and grabbed two snowballs, and held the snowballs to her head

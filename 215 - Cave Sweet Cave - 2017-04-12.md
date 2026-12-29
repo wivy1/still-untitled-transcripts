@@ -395,7 +395,7 @@ Kishore's listening to this right now.
 He's sitting over there with the yeah.
 
 [00:11:29] Norm:  
-But I was down in the Los Angeles area in Pasadena, and the reason I couldn't make the show is because we were at Monsterpalooza, which we've been to before. It's convention for makeup and special effects artists, and we've been to a bunch of Comic Cons, Wonder Cons, pop culture conventions, and love those shows. But the shows that I love more now are these smaller underground, more industry-based shows, DesignerCon, Monsterpalooza. One of these days, we're gonna make it over to Wonderfest, but it's not not a lot of media coverage, but the artists and the creative people we meet there are just extremely talented.
+But I was down in the Los Angeles area in Pasadena, and the reason I couldn't make the show is because we were at Monsterpalooza, which we've been to before. It's a convention for makeup and special effects artists, and we've been to a bunch of Comic Cons, Wonder Cons, pop culture conventions, and love those shows. But the shows that I love more now are these smaller underground, more industry-based shows, DesignerCon, Monsterpalooza. One of these days, we're gonna make it over to Wonderfest, but it's not not a lot of media coverage, but the artists and the creative people we meet there are just extremely talented.
 
 [00:12:09] Adam:  
 Wow!

@@ -827,13 +827,13 @@ Yeah, because I mean, you're building it, and you're learning so much about the 
 Right, and that's what I love that type of normalization of because it's not like, well I'm sure you get this question of like, " Wow, Simone, you're doing so great! How did you get to? How did you get here?" And of course, the question implies that your life is a linear drive to this moment.
 
 [00:26:21] Simone:  
-But that's the thing; I've been kind of surprised because I mean, I'm really happy with where I'm at now, and it all seems like the steps I've done a lot of very random things that, in some way, directly or indirectly, led up to this. But you can kind of see how a lot of like the different things I've done in my life have contributed into some way in what I'm doing right now.
+But that's the thing; I've been kind of surprised because I mean, I'm really happy with where I'm at now, and it all seems like the steps - I've done a lot of very random things that, in some way, directly or indirectly, led up to this. But you can kind of see how a lot of like the different things I've done in my life have contributed into some way in what I'm doing right now.
 
 [00:26:40] Adam:  
 Right. But it wasn't an overall plan you wrote down when you were 12.
 
 [00:26:43] Simone:  
-And it's like always, I see it kind of like when yeah, but when I was 12, I kind of had. I mean, I had like five year plans for my life. Or when I was 16, I was like, this is how it's all going to go down. And then I realized, I mean, that's just not how it works. And now I've just seen it. I mean, you're just skipping from one stone to another, and you're like, oh, that seems like an interesting place, and you try that, and then you're like, oh, all these other stones opened up. Maybe I can jump there. And I think, yeah, it's definitely not linear or planned or anything like that.
+And it's like always, I see it kind of like when yeah, but when I was 12, I kind of had. I mean, I had like five year plans for my life. For when I was 16, I was like, this is how it's all going to go down. And then I realized, I mean, that's just not how it works. And now I've just seen it. I mean, you're just skipping from one stone to another, and you're like, oh, that seems like an interesting place, and you try that, and then you're like, oh, all these other stones opened up. Maybe I can jump there. And I think, yeah, it's definitely not linear or planned or anything like that.
 
 [00:27:08] Adam:  
 And that's good. And that's okay.

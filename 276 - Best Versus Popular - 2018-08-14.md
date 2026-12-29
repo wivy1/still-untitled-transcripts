@@ -974,10 +974,10 @@ They've aged okay. The effects are rough.
 Yeah.
 
 [00:25:15] Will:  
-But it's very clear that they were all shot on backlots in the same way that the Tim Burton Batman movies were. Which I love and is neat, but they look really old as a result of that. Which
+But it's very clear that they were all shot on backlots in the same way that the Tim Burton Batman movies were, which I love and is neat, but they look really old as a result of that. Which
 
 [00:25:24] Adam:  
-Is funny having been to the been to most of the like New York sets in L.A. It's hilarious how often I spot them in television commercials and everybody shows.
+Is funny having been to most of the like New York sets in L.A. It's hilarious how often I spot them in television commercials and in everybody's shows.
 
 [00:25:34] Will:  
 Well, it's like we've talked about this before, but in Batman Returns, Tim Burton shoots a lot of those fights like down with these Dutch angles,

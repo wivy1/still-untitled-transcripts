@@ -902,7 +902,7 @@ Well, and there's
 Entertainment value.
 
 [00:22:40] Adam:  
-That was the loveliest thing about becoming friends with Hodgman was I remember him and my wife and I eating at a restaurant, and towards the end of the meal, all three of us were like, "It's delightful to to spend time with someone who takes television as seriously as we do."
+That was the loveliest thing about becoming friends with Hodgman was I remember him and my wife and I eating at a restaurant, and towards the end of the meal, all three of us were like, "It's delightful to spend time with someone who takes television as seriously as we do."
 
 [00:22:55] Will:  
 Wow. Well, so then you also need somebody who's willing to stir the pot. You need somebody who's going to be kind of a pain in the ass and who's going to make the principal decision. Yeah,
