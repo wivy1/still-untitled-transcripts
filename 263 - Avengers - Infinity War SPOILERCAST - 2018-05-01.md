@@ -374,7 +374,7 @@ Justice League's run in three days.
 Yeah,
 
 [00:11:55] Norm:  
-So this is an interesting spoiler cast because the movie made $258 million over the three and a half day. Weekend, which at the average ticket price of about $9, that's over 25 million people in the U.S. who saw that, which is like close to a tenth of the population.
+So this is an interesting spoiler cast because the movie made $258 million over the three and a half day weekend, which at the average ticket price of about $9, that's over 25 million people in the U.S. who saw that, which is like close to a tenth of the population.
 
 [00:12:13] Will:  
 Yeah,
