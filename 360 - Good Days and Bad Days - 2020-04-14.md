@@ -665,7 +665,7 @@ That's beautiful
 Whiskers, and it's their, I think, their only official automaton that they've done.
 
 [00:30:46] Will:  
-Wow! So we've been we went we did Lego this weekend too. We went through the pile of shame in the garage that we bought but never built, and did the Simpsons house, which is it's incredible. It's so good.
+Wow! So we've been we went we did Lego this weekend too. We went through the pile of shame in the garage that we bought but never built, and did the Simpsons house. It's incredible. It's so good.
 
 [00:30:58] Adam:  
 Oh, that's awesome!
