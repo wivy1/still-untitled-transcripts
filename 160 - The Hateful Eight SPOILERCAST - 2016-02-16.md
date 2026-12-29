@@ -272,7 +272,7 @@ Right.
 Talking to people. That's pretty much it. It's those two things.
 
 [00:04:38] Norm:  
-And they make custom trailers for these PSAs. If you search on YouTube, they actually have one of these PSAs released online where. They have actual audio recordings of the people who've complained, who've called them.
+And they make custom trailers for these PSAs. If you search on YouTube, they actually have one of these PSAs released online where they have actual audio recordings of the people who've complained, who've called them.
 
 [00:04:38] Will:  
 Really?

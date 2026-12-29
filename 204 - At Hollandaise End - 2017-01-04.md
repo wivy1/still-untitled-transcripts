@@ -1160,7 +1160,7 @@ Like you can't make that movie. Like it's one of those things you think you can'
 Well, and they did it pretty cheaply, if I remember correctly.
 
 [00:30:46] Will:  
-Thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so interested in that I walked out of the theater and was like, how much did that movie cost to make? It was it's like a $5 million thing that they used their own money and didn't do anything else for. And it was a yeah thirty million
+Thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so interested in that. I walked out of the theater and was like, how much did that movie cost to make? It was it's like a $5 million thing that they used their own money and didn't do anything else for. And it was a yeah thirty million
 
 [00:31:02] Adam:  
 Thirty million is almost for free in Hollywood. Well, it’s not quite, but it's really really inexpensive for a movie starring Ryan Gosling and Emma Stone.

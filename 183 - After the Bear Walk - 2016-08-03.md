@@ -743,7 +743,7 @@ Large profile period TV thing. Cool.
 Exactly. Um,
 
 [00:17:03] Adam:  
-What other things came out of Comic Con. I hosted the Expanse panel.
+What other things came out of Comic Con? I hosted the Expanse panel.
 
 [00:17:06] Norm:  
 Oh yeah, yeah, yeah. I didn't get to see that.

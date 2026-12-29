@@ -572,7 +572,7 @@ It was a great debate.
 There wasn't just one question; it was a series of.
 
 [00:28:53] Adam:  
-Oh yeah, series of questions. We had to answer. Orlando Jones is regularly the funniest guy alive, and thus the funniest guy on the panel. Aisha runs that panel with all of her brilliance. She showed up with con voice with this sort of hoarse voice on Sunday. Sunday morning is a rough morning to do a panel because everyone's talking like this. How are you? You've been yelling at a nightclub the night before.
+Oh yeah, series of questions we had to answer. Orlando Jones is regularly the funniest guy alive, and thus the funniest guy on the panel. Aisha runs that panel with all of her brilliance. She showed up with con voice with this sort of hoarse voice on Sunday. Sunday morning is a rough morning to do a panel because everyone's talking like this. How are you? You've been yelling at a nightclub the night before.
 
 [00:29:18] Kishore:  
 This is your last con for a while.

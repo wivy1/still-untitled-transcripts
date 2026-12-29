@@ -398,7 +398,7 @@ It's breathtaking even up close. And so I visited Ryan. So on our way to Mojave 
 Yeah, awesome.
 
 [00:09:38] Adam:  
-And he's it's really like. Just an incredible crafts person. I'm really blown away by his work, and I'm so proud to have added this stuff to my. I mean, he molded these gloves from scratch. These were from a mold he made. All the sewing he does, he weathers everything with Portland with the mixture of acrylic paint and Portland cement, which he then takes back off so that it feels like it's a suit that's been cleaned for museum.
+And he's it's really like just an incredible crafts person. I'm really blown away by his work, and I'm so proud to have added this stuff to my. I mean, he molded these gloves from scratch. These were from a mold he made. All the sewing he does, he weathers everything with Portland with the mixture of acrylic paint and Portland cement, which he then takes back off so that it feels like it's a suit that's been cleaned for museum.
 
 [00:10:05] Will:  
 What one of the things I didn't know about from the Apollo suits is they have this. There's a like an outer covering, and then there's the thin rubber gloves. I assume that that's so that you could actually move your fingers and pick things up.

@@ -164,13 +164,13 @@ Oh yeah, so they can have their own colors.
 They can have whatever colors they want. Also, I would imagine since Sortimo, I think, is out of Germany, I think you should reach out to them, and they could give you like hundreds of boxes for your shop.
 
 [00:10:03] Laura:  
-Yeah, but I I work with Festool, and they have the Systainers, and they have the Sortainer, and that comes with the gray boxes. But thank you.
+Yeah, but I work with Festool, and they have the Systainers, and they have the Sortainer, and that comes with the gray boxes. But thank you.
 
 [00:10:11] Adam:  
 Totally checks out.
 
 [00:10:13] Laura:  
-It was such a good information for me to understand that I can't deal with preset colors. I I cannot. I don't know. I just can't understand the different color codes. I need to make my own. That was a big understanding for me.
+It was such a good information for me to understand that I can't deal with preset colors. I cannot. I don't know. I just can't understand the different color codes. I need to make my own. That was a big understanding for me.
 
 [00:10:28] Adam:  
 I totally get that, and there's a way in which for us as makers, figuring out your point of view, like we're always looking at a piece of furniture and wondering, oh, what's my point of view on this thing that I'm making? But equally importantly, there's a point of view in process and organization. Yeah. And when you come across one of those things of Oh, I can't deal with this.

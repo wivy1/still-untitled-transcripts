@@ -383,7 +383,7 @@ I'm curious to see if they're going to try to tie it into the new series of movi
 A very mastermindy thing for them to do.
 
 [00:07:43] Will:  
-Well, I mean, look, there are people turning knobs and dials. I, I've, I'm kind of. I'm kind of. I feel like the last couple episodes haven't been my favorite on the Mando.
+Well, I mean, look, there are people turning knobs and dials. I've, I'm kind of. I'm kind of. I feel like the last couple episodes haven't been my favorite on the Mando.
 
 [00:07:52] Adam:  
 Oh I still enjoy having such a highly lovely produced fantasy series that's only 30 minutes, 30 40 minutes long. It feels kind of amazing.

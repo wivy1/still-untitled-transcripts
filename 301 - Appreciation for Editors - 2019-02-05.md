@@ -1133,7 +1133,7 @@ With Julia Roberts,
 Wonderful movie with Denzel Washington and Julia Roberts and Sam Shepard. I believe plays the professor that dies in the beginning. Spoilers.
 
 [00:37:57] Will:  
-Yeah, those are the only three. John Grisham books worth reading.
+Yeah, those are the only three John Grisham books worth reading.
 
 [00:37:59] Adam:  
 Great. I think I read another John Grisham movie book that I didn't hate.

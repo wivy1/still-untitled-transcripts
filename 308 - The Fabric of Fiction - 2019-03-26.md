@@ -479,7 +479,7 @@ I'm sure he's aware of that. I don't think you can't be aware of that.
 I mean, I don't know. I know a lot of people who've reached a certain point and then become kind of unaware of the wake that they leave.
 
 [00:16:10] Adam:  
-I have met. A few billionaires in my life, and I will say that Jeff seems like the sanest one, or the most approachable one I have met. But it's also plausible because we're almost the same age. I'm only a couple of years younger than him, and really, it feels like the whole reason this conference exists is to engender conversations between people from different fields and see what things they can collaborate on in the future.
+I have met a few billionaires in my life, and I will say that Jeff seems like the sanest one, or the most approachable one I have met. But it's also plausible because we're almost the same age. I'm only a couple of years younger than him, and really, it feels like the whole reason this conference exists is to engender conversations between people from different fields and see what things they can collaborate on in the future.
 
 [00:16:34] Will:  
 It's the thing Chris Kimball said when I talked to him at the Test Kitchen years ago, which is, " Oh, you do this because you want to meet a bunch of interesting people."
@@ -818,7 +818,7 @@ Okay,
 But that ultimately people will figure out a way to do the right thing, and it's not always in the hands solely of the hero. So, they really do like collective action helps save the day at the end of season three. Spoilers.
 
 [00:24:11] Will:  
-This is one of the things that Scalzi's new trilogy, or I suppose the trilogy series, the Collapsing Empire books, deals with because it's basically a society that is very fragile and is faced up against what seems to be a society. Ending calamity, and the whole series seems to be about how they're approaching this problem, how the society is, and there
+This is one of the things that Scalzi's new trilogy, or I suppose the trilogy series, the Collapsing Empire books, deals with because it's basically a society that is very fragile and is faced up against what seems to be a society-ending calamity, and the whole series seems to be about how they're approaching this problem, how the society is, and there
 
 [00:24:32] Max:  
 is there a Netflix thing that Scalzi wrote that's out now?
@@ -1436,7 +1436,7 @@ Yes. Now on the other side, I am slowly going through the process of archiving e
 Wow.
 
 [00:46:11] Adam:  
-So over the last couple of years, we archived all the costumes to a degree where there is a Google spreadsheet of all 78 completed costumes with all of their component parts, pictures of every single one, where I got it, who made it, how accurate I think it is, whether I want another one, and that I can access on my phone. At any time,
+So over the last couple of years, we archived all the costumes to a degree where there is a Google spreadsheet of all 78 completed costumes with all of their component parts, pictures of every single one, where I got it, who made it, how accurate I think it is, whether I want another one, and that I can access on my phone at any time,
 
 [00:46:32] Max:  
 And where does that live?

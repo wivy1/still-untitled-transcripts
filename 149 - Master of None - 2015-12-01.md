@@ -200,7 +200,7 @@ We're going to talk about the movie again, then we're going to answer like one q
 I like it.
 
 [00:05:32] Adam:  
-So just to be clear, Norm hated Spectre. He was very very upset, and you're hating it made me think about the fact that often movies, the question isn't was that movie good. The question is how much did that movie meet or not meet your expectations?
+So just to be clear, Norm hated Spectre. He was very very upset, and you're hating it made me think about the fact that often movies, the question isn't, was that movie good? The question is how much did that movie meet or not meet your expectations?
 
 [00:05:50] Norm:  
 Absolutely,

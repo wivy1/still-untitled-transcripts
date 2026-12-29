@@ -269,7 +269,7 @@ Maybe I will.
 What else is new, Adam?
 
 [00:10:49] Adam:  
-Well, speaking of autographs, we had quite a renowned guest in the shop yesterday, and I tweeted about it, and he Instagrammed about it. We had Jack White of the White Stripes fame maker extraordinaire an upholsterer, and all-around maker. Enthusiast and a wonderful patron of design.
+Well, speaking of autographs, we had quite a renowned guest in the shop yesterday, and I tweeted about it, and he Instagrammed about it. We had Jack White of the White Stripes fame maker extraordinaire an upholsterer, and all-around maker enthusiast and a wonderful patron of design.
 
 [00:11:09] Kayte Sabicer:  
 Yes,

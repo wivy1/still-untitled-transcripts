@@ -740,7 +740,7 @@ I agree that the climax is there.
 Which is very real to life. And so again, I think Iñárritu. I don't think that I'm saying anything that Iñárritu doesn't actually know. I think he has a very specific way he wants to make a movie. It just happens to leave me, who likes my Aristotelian dramatic arc, feeling a little bit left by the wayside.
 
 [00:19:51] Norm:  
-His interaction, I think, the climax of the movie is his interaction with a the New York Times theater critic in the bar, and I think that's probably his best scene.
+His interaction, I think, the climax of the movie is his interaction with the New York Times theater critic in the bar, and I think that's probably his best scene.
 
 [00:20:00] Adam:  
 I agree, and she's phenomenal.

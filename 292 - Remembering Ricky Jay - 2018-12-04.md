@@ -125,13 +125,13 @@ This is when I was at Industrial Light and Magic. A whole bunch of us, Dave Fogl
 And today, with text messaging and FaceTime, you can't. You can't not pick up those and.
 
 [00:03:09] Adam:  
-Oh well yeah I mean of course not of course it's a partnership you know I back when my boys were really young I would I was working at ILM full time commuting from here in the Mission and when I got home at 6 p.m. I took over the boys until 5 a.m. the next morning I did all the feedings and all the changings for that that was my gig and again the boys were pretty easy sleepers pretty early on they slept like in five or six hour spurts
+Oh well yeah I mean of course not of course it's a partnership you know I back when my boys were really young I would I was working at ILM full time commuting from here in the Mission and when I got home at 6 p.m. I took over the boys until 5 a.m. the next morning I did all the feedings and all the changings for that that was my gig and again the boys were pretty easy sleepers pretty early on. They slept like in five or six hour spurts
 
 [00:03:35] Unknown, possibly Norm or Jeremy:  
 Wow.
 
 [00:03:35] Adam:  
-So that wasn't that bad they were they didn't walk until they were 16 months that was the best like you having them stay put it's incredible this is the joke I made to Kishore the moment they can walk it's like the Cambrian explosion and all hell breaks loose
+So that wasn't that bad they were they didn't walk until they were 16 months. That was the best like you having them stay put it's incredible. This is the joke I made to Kishore. The moment they can walk it's like the Cambrian explosion and all hell breaks loose
 
 [00:03:51] Jeremy:  
 Have you guys decided who is going to hold the rules and lay down the law in your household yet
@@ -698,7 +698,7 @@ I think that the way they built this, it might have been a much bigger coil in t
 Oh my gosh.
 
 [00:23:54] Adam:  
-That kind of thing. Like they pointed the radio at it. Wow. But I'm not. Positive about that.
+That kind of thing. Like they pointed the radio at it. Wow. But I'm not positive about that.
 
 [00:23:59] Jeremy:  
 That's cool.

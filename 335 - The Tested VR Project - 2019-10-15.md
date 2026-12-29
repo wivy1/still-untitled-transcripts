@@ -212,7 +212,7 @@ Yeah, and that height sweet spot is not obvious.
 Right,
 
 [00:15:50] Eric Cheng:  
-Everything is shot essentially at chin level on a medium height person, and I think there are some theories that I've heard talking to friends that in that tall people can bend down to look at stuff, and short people can they don't stand on stools to look at stuff. It's very rare, so it's more likely that a tall person is is used to a this
+Everything is shot essentially at chin level on a medium height person, and I think there are some theories that I've heard talking to friends that in that tall people can bend down to look at stuff, and short people can they don't stand on stools to look at stuff. It's very rare, so it's more likely that a tall person is used to a this
 
 [00:16:08] Adam:  
 Adjusting their height down,

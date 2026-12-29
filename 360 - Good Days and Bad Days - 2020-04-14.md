@@ -248,7 +248,7 @@ On that thread. Are you talking about? Did the Alex Navarro thread about Nick Ca
 By the way, Men in Black is maybe the only franchise in which I think the third movie is better than the other two.
 
 [00:15:35] Will:  
-Is the third one the one with Josh? Not Broden. Broden..
+Is the third one the one with Josh? Not Broden. Broden.
 
 [00:15:39] Norm:  
 Broden. Broden.

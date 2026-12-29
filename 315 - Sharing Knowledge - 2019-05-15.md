@@ -626,7 +626,7 @@ The last mile. Yeah.
 Yes, they have a great parking system for bikes there, and I highly recommend people do that.
 
 [00:26:45] Adam:  
-I'm really looking forward to it. In the meantime, before I get to Maker Faire, I'm speaking in Santa Cruz tonight. I'm in Seattle. Tomorrow and Thursday.
+I'm really looking forward to it. In the meantime, before I get to Maker Faire, I'm speaking in Santa Cruz tonight. I'm in Seattle tomorrow and Thursday.
 
 [00:26:45] Kevin:  
 Oh my God.

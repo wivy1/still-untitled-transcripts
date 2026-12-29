@@ -83,7 +83,7 @@ Really,
 I know that is not what you normally think.
 
 [00:01:17] Adam:  
-No, I I can confirm. I have a fake tree. It goes, it breaks into two halves. Second half plugs into the top, and lights are on both sides, and it boop, it all lights up.
+No, I can confirm. I have a fake tree. It goes, it breaks into two halves. Second half plugs into the top, and lights are on both sides, and it boop, it all lights up.
 
 [00:01:28] Unknown speaker:  
 Oh, wow.

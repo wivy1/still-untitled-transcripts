@@ -230,7 +230,7 @@ The Nikon what FT seven or whatever the manual with the light meter
 Yeah
 
 [00:06:48] Will:  
-Like film camera manual exposure manual focus this is a pinnacle that's a high watermark sorry Norm a lot of people in chat in the comments thought that when you said hey bring a camera and no selfies I think they thought that that meant Don't bring your cell phone. Bring a real camera.
+Like film camera manual exposure manual focus. This is a pinnacle that's a high watermark sorry Norm a lot of people in chat in the comments thought that when you said hey bring a camera and no selfies. I think they thought that that meant Don't bring your cell phone. Bring a real camera.
 
 [00:07:08] Adam:  
 Yeah, no, I heard that too. But we went and checked the way it was worded, and it's been the same the whole time.

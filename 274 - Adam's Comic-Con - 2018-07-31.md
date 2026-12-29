@@ -518,7 +518,7 @@ Just different takes on them.
 So good, and everyone, I mean, that was one of my favorite moments at Comic Con because we all had this shared experience of making this character, most of us in different ways, and then performing that character and seeing its seeing people's response to it, which is it's so invigorating to be in that costume and see people's response.
 
 [00:14:36] Will:  
-How did everybody have the same? A similar kind of setup because I know you have a screen in there so you can see out with the camera.
+How did everybody have the same, a similar kind of setup because I know you have a screen in there so you can see out with the camera.
 
 [00:14:41] Adam:  
 No, Everyone had all sort. There was every manner of different setups. There was FPV goggles with little cameras. There was people who could see through the mouth. There was different constructions of the mouth to see through. Different cameras on top, under the leaf.

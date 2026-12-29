@@ -338,7 +338,7 @@ It was unbelievable
 There are photos on the website
 
 [00:06:39] Will:  
-There are a ton of photos on the website we went there waited in line went in, and you know, I was expecting - like I've seen the Star Wars prop, the original series, the original three episodes traveling. I saw the Star Trek stuff there for the original series in the TNG, and we've talked about it a lot on the cave videos especially, but a lot of times the props look kind of shabby in person.
+There are a ton of photos on the website. We went there waited in line went in, and you know, I was expecting - like I've seen the Star Wars prop, the original series, the original three episodes traveling. I saw the Star Trek stuff there for the original series in the TNG, and we've talked about it a lot on the cave videos especially, but a lot of times the props look kind of shabby in person.
 
 [00:07:01] Adam:  
 Yeah yeah.

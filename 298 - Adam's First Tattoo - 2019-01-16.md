@@ -245,7 +245,7 @@ I mean, what else could there be?
 There could be formulas. One thing I would I don't want to give away my ideas. It's like talking about the name of your children before you name them. It's - No, I don't want anyone else's input on this.
 
 [00:07:48] Norm:  
-But I'm sure you've received lots of messages. You said on social media, people. I think I saw someone respond to you with a tattoo. On their finger, it's also a ruler for sewing.
+But I'm sure you've received lots of messages. You said on social media, people. I think I saw someone respond to you with a tattoo on their finger, it's also a ruler for sewing.
 
 [00:07:59] Adam:  
 Yeah, I've heard that on your non-dominant finger, little marks. I think that's brilliant. I think that's really cool. Again, on areas of high movement, I'm aware that the tattoos can wear away.

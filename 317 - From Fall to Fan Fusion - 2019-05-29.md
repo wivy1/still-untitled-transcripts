@@ -866,7 +866,7 @@ I had the helmet.
 You were walking around.
 
 [00:25:06] Adam:  
-I put it on. I did not. Shave my mustache,
+I put it on. I did not shave my mustache,
 
 [00:25:08] Norm:  
 Okay.

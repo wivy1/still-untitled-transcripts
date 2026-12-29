@@ -569,7 +569,7 @@ So then you would play that, and then the film on another tab, and you'd play th
 That is the biggest workaround. But yeah, okay. But so
 
 [00:18:01] Will:  
-Those people always figure it out. Is the point?
+Those people always figure it out, is the point.
 
 [00:18:02] Adam:  
 I want to go to a thing that Bill Hicks once said. The comedian, famous comedian Bill Hicks, talking about people stealing jokes. He, I'm going to munge this because I don't remember the exact quote, but I think he was defending the idea that you shouldn't worry too much about people stealing your jokes because if you think your career is based on The jokes, you're wrong. What he points out is that the more your jokes are have intimately to do with you, the more you they are. You have the monopoly on being you, and no one else can steal that monopoly from you. And it's a like to me that's a fascinating thing to hold in your head. It's not necessarily like someone selling something in another part of the world is bastardizing your income, even though what they're doing and what they're representing is really like it's awful to see that happening.

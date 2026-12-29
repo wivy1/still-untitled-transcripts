@@ -257,7 +257,7 @@ Yeah. And it's what are the and the increments? You spend more time on the last 
 And yeah, and that’s not -
 
 [00:15:33] Adam:  
-also more money.
+Also more money.
 
 [00:15:34] Norm:  
 Yes, and that's not to discount the like personal value or utility in that last 1%, or in the perceived value because perceived value is a form of value, right? It's just knowing who's making the ask. If the person making the ask is the type of person that really that's what they want. They want to pay the extra because they get a lot from that part of it, then that might be right.

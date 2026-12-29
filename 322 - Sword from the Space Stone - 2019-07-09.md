@@ -353,7 +353,7 @@ But so no one was injured.
 I don't think so.
 
 [00:08:04] Adam:  
-Okay, so that one I don't mind watching, but all I can think when I watch that is. This is someone's worst day.
+Okay, so that one I don't mind watching, but all I can think when I watch that is, "This is someone's worst day."
 
 [00:08:11] Will:  
 Yeah. Oh,

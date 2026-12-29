@@ -161,7 +161,7 @@ I didn't build the dress, but I got. Let's see if I can pull it out, extricate i
 Amazing.
 
 [00:14:26] Jen:  
-But I thought I. I kind of tried to tie in the color scheme, and I felt like I could have gone 18th century with a big hoop dress, but I was like, whatever. I'm going to be doing. I'm going to be doing on Zoom. No one's going to see the bottom part of this, so I need. I need drama at the top, and I thought it'd be a great kind of mashup to do 18th century Versailles with '80s glam rock, and I thought that was a great. That was a great mashup. So that's what I went for.
+But I thought I kind of tried to tie in the color scheme, and I felt like I could have gone 18th century with a big hoop dress, but I was like, whatever. I'm going to be doing. I'm going to be doing on Zoom. No one's going to see the bottom part of this, so I need. I need drama at the top, and I thought it'd be a great kind of mashup to do 18th century Versailles with '80s glam rock, and I thought that was a great. That was a great mashup. So that's what I went for.
 
 [00:14:50] Adam:  
 As Sofia Coppola demonstrated, I think they're closer than most people realize.
@@ -272,7 +272,7 @@ Yeah. What's that?
 Are you going to put the whole thing on a mannequin and dress it up for storage?
 
 [00:19:17] Jen:  
-I just started looking. I mean, I have my two back here. I was like, does does Carmen or April get downvoted, or do I need an additional like? Do I need another mannequin? So I've been looking on Craigslist for another one that that has a head that I can put the wig on and do the full Marie Marie ensemble with. So yeah.
+I just started looking. I mean, I have my two back here. I was like, does Carmen or April get downvoted, or do I need an additional like? Do I need another mannequin? So I've been looking on Craigslist for another one that that has a head that I can put the wig on and do the full Marie Marie ensemble with. So yeah.
 
 [00:19:39] Adam:  
 Norm, do you have any Halloween plans?

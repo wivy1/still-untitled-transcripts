@@ -587,7 +587,7 @@ I will send these to you so you can post them underneath this.
 Love to.
 
 [00:15:29] Adam:  
-It was really really neat. I was also honestly, I just love to point out a lot of women in Mission Control at JPL. That was delightful to see. The folks there. I know a few people at JPL. Obviously Bobak is a friend of the a friend of Tested. Adam Steltzner, Kevin Hand, and they just, they all. So, again, I love saying this like every scientist I know loves their jobs and the folks that I know at JPL man they love their jobs so hard it's just great and we got to see them walking around talking to people at the launch at the landing sorry
+It was really really neat. I was also honestly, I just love to point out a lot of women in Mission Control at JPL. That was delightful to see. The folks there. I know a few people at JPL. Obviously Bobak is a friend of the a friend of Tested. Adam Steltzner, Kevin Hand, and they just, they all. So, again, I love saying this like every scientist I know loves their jobs and the folks that I know at JPL man they love their jobs so hard. It's just great and we got to see them walking around talking to people at the launch at the landing sorry
 
 [00:16:03] Will:  
 It has to be a little like I mean there's a I have to imagine there's a lot of tension that is then followed up by a like a minor celebration which is then followed up by okay time to get to work kind of

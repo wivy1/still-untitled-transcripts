@@ -479,7 +479,7 @@ It's you know it's combination of green screen, but the real like instead of rea
 Right? Uh-huh.
 
 [00:09:46] Norm:  
-And three, that spaceship that they had at the kind of like it's the B characters, but it's like their Star Trek. Where it had the female captain. And the Ganesh like the crew members
+And three, that spaceship that they had at the kind of like it's the B characters, but it's like their Star Trek. Where it had the female captain and the Ganesh like the crew members
 
 [00:09:46] Adam:  
 Right, right.

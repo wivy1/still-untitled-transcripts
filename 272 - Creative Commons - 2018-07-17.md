@@ -209,7 +209,7 @@ Okay,
 Middle Oregon.
 
 [00:06:28] Adam:  
-Okay, it's all a jumble in my head now. After all that research.
+Okay, it's all a jumble in my head now, after all that research.
 
 [00:06:31] Norm:  
 The terrible Shining remake, the TV movie in the '90s was shot.

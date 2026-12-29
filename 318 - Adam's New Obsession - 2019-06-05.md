@@ -980,7 +980,7 @@ Let me explain what a cultural juggernaut Phoebe Waller Bridge is right now.
 She’s writing the new Bond’s.
 
 [00:24:24] Adam:  
-She also did Punch Up on the final script for the 25th Bond film. That's Coming up,
+She also did Punch Up on the final script for the 25th Bond film that's coming up,
 
 [00:24:29] Will:  
 Yeah.

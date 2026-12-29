@@ -158,7 +158,7 @@ I mean, I've done talks about this, but I think the fundamental difference video
 Actually, he was talking about that, and what he was saying was there are now translation services for video that are still really terrible, but they're good enough to go find the things you need to find in the video, and it'll timestamp it. And that's
 
 [00:05:04] Norm:  
-One piece of it, totally. But you are also talking about like. Visual elements too. Like, what if I wanted to say I would love because video is it's a thousand words in every frame.
+One piece of it, totally. But you are also talking about like, visual elements too. Like, what if I wanted to say I would love because video is it's a thousand words in every frame.
 
 [00:05:15] Adam:  
 Yeah.
@@ -881,7 +881,7 @@ Well, I mean, Titanic. Maybe you could argue as an important movie that won.
 I totally agree with that.
 
 [00:23:56] Will:  
-Return of the King, maybe. I don't know if Return of the King is actually an important movie, though. When I look back, on it.
+Return of the King, maybe. I don't know if Return of the King is actually an important movie, though, when I look back on it.
 
 [00:24:00] Adam:  
 What's funny is that I love Return of the King, but it's actually my least favorite of the three movies.

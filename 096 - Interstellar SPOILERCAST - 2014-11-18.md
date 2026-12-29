@@ -119,7 +119,7 @@ To DreamWorks. Obviously, DreamWorks SKG.
 So it's been in the works for 20 years.
 
 [00:01:34] Norm:  
-Uh, not for not exactly for that long. And then Chris Nolan came aboard. Uh, Kip Thorne, I believe, the astrophysicist PhD. He's one. He has a great book just about black holes. I remember reading this in middle school. He's he was one who pitched the idea, executive producer on it, and he brought in. They brought in Chris Nolan.
+Uh, not for not exactly for that long. And then Chris Nolan came aboard. Uh, Kip Thorne, I believe, the astrophysicist PhD. He's one. He has a great book just about black holes. I remember reading this in middle school. He was one who pitched the idea, executive producer on it, and he brought in. They brought in Chris Nolan.
 
 [00:01:53] Will:  
 Which idea did he pitch, though? Did he pitch the relativistic time? Spoilers from this point forward.
@@ -260,7 +260,7 @@ I felt like it went on a little long. So, but then let me just state at the outr
 Will,
 
 [00:04:54] Will:  
-I quite liked the movie despite the giant flaws in the plot, and. I think I'm going to go and tell you. I love Matt Damon. I think Matt Damon is fucking awesome.
+I quite liked the movie despite the giant flaws in the plot. And I think I'm going to go and tell you, I love Matt Damon. I think Matt Damon is fucking awesome.
 
 [00:05:02] Adam:  
 I love Matt Damon.

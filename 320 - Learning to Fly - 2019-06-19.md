@@ -398,7 +398,7 @@ Yeah, they don't need to.
 They can’t. Yeah.
 
 [00:11:05] Norm:  
-did you feel like this year? Lessons from last year had evolved or bore fruit, or
+did you feel like this year, lessons from last year had evolved or bore fruit, or
 
 [00:11:14] Adam:  
 that's a really good question. I'm not sure I have a direct. I was so on the ground. I mean, I spent three hours on Saturday just talking to attendees out in the hallway, which was super awesome. Everyone brings different. Everyone brings their experience, and the great thing about NomCon is there's space for everyone to learn from each other's experience.
@@ -1214,7 +1214,7 @@ Yeah,
 There goes your John Wick connection.
 
 [00:30:38] Adam:  
-And there's Chef the movie has all this wonderful depiction of. Kitchen staff, Bobby Cannavale's in it, and Scarlett Johansson. It's all Favreau's friends,
+And there's Chef the movie has all this wonderful depiction of kitchen staff, Bobby Cannavale's in it, and Scarlett Johansson. It's all Favreau's friends,
 
 [00:30:38] Norm:  
 yeah.

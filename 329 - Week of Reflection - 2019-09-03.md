@@ -680,7 +680,7 @@ They're all taller than all of us now.
 I'm sorry, Norm. I have bad news for you. Um. Yeah. They that that happened. It's funny because we watched the last like the last bit of their adolescence fade away.
 
 [00:20:52] Adam:  
-Yep. Yep. And just and remember, both of you, that at the very moment you will feel at the peak of your professional prowess. You will be completely useless to them.
+Yep. Yep. And just and remember, both of you, that at the very moment you will feel at the peak of your professional prowess, you will be completely useless to them.
 
 [00:21:02] Will:  
 Oh yeah.

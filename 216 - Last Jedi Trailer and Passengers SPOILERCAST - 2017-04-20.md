@@ -788,7 +788,7 @@ Right. Right.
 His conversations with the bartender, and in
 
 [00:20:08] Norm:  
-Which in the film they like they just yeah here it's the shining look at the carpet it's the carpet from the shining it looks just like the shining well, that’s not enough
+Which in the film they like they just yeah here it's the shining look at the carpet it's the carpet from the shining. It looks just like the shining well, that’s not enough
 
 [00:20:15] Will:  
 And Chris Pratt played it a little bit too goofy and a little bit not enough mad which you know who knows whether that's him or direction or whatever but that was the takeaway and I think if you had felt if you had believed that his descent into madness was complete and we were in like a heart of darkness situation

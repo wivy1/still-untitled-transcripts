@@ -317,7 +317,7 @@ Bum bum bum, but like when she's like you know exploring, bum bum bum bum, and I
 It's the coda, yeah.
 
 [00:06:27] Norm:  
-it's the reveals, and because the last film, Last Jedi, did not satisfy for some people in terms of the revelations. Going into this, I think there was an expectation that J.J. Abrams coming in and doing the writing with Chris Terrio would address some of that, and so I couldn't enjoy the film. I feel like in the first viewing as much as I would have wanted to because I was also just waiting for shoes to drop,
+It's the reveals, and because the last film, Last Jedi, did not satisfy for some people in terms of the revelations. Going into this, I think there was an expectation that J.J. Abrams coming in and doing the writing with Chris Terrio would address some of that, and so I couldn't enjoy the film. I feel like in the first viewing as much as I would have wanted to because I was also just waiting for shoes to drop,
 
 [00:06:52] Adam:  
 Right?

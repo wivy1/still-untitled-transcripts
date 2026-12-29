@@ -107,7 +107,7 @@ Of some of his process.
 Okay.
 
 [00:01:54] Norm:  
-And then I went over to Pasadena for the Monsterpalooza, the spring Monsterpalooza. There's two of them there's a fall one called son of Monsterpalooza
+And then I went over to Pasadena for the Monsterpalooza, the spring Monsterpalooza. There's two of them. There's a fall one called son of Monsterpalooza
 
 [00:02:02] Unknown (Will or Jeremy):  
 Whoa.
@@ -233,7 +233,7 @@ Yeah, well, there's a creature makeup scene, so
 Okay.
 
 [00:04:47] Norm:  
-Definitely people in costume. Whether it's things like the It monster, right, the clown from It to
+Definitely people in costume, whether it's things like the It monster, right, the clown from It to
 
 [00:04:56] Will:  
 Pennywise,
@@ -371,7 +371,7 @@ Yeah.
 And you they watch some guy Lon Chaney, gluing some stuff on his face, and they think it's comedy, not not horror.
 
 [00:06:55] Norm:  
-Right, so there's a we have a bunch of videos coming out in the next two weeks or so. Interviews with a lot of these effects artists and a lot of companies from overseas who came maybe their first time in the states to show at Monsterpalooza because they're international audience for creature effects.
+Right, so there's a we have a bunch of videos coming out in the next two weeks or so, interviews with a lot of these effects artists and a lot of companies from overseas who came maybe their first time in the states to show at Monsterpalooza because they're international audience for creature effects.
 
 [00:07:13] Will:  
 The workshops and stuff like that are always the most. It seemed like they'd be really interesting to me. Like if you want to learn how to get into resin casting or something like that, but are nervous about it for fear you'll you know do something dangerous or burn your house down or something. There are a lot of good sessions at something like Monster. Well,
@@ -839,7 +839,7 @@ Yeah, yeah. So it's Rey in some planet, some desert planet.
 Okay.
 
 [00:15:52] Norm:  
-We assume it's either. A Tatooine or Jakku. I think it would maybe be a little bit of a stretch to have it be another desert planet.
+We assume it's either a Tatooine or Jakku. I think it would maybe be a little bit of a stretch to have it be another desert planet.
 
 [00:15:59] Will:  
 Look, it's an infinite universe.
@@ -1445,7 +1445,7 @@ Forest moon,
 Forest moon.
 
 [00:26:50] Norm:  
-I think the presumption is that Endor has like what seven or nine moons. In the extended universe lore,
+I think the presumption is that Endor has like what seven or nine moons in the extended universe lore,
 
 [00:26:56] Will:  
 Didn't know that
@@ -1523,7 +1523,7 @@ Well, I would say Knowhere is the one that really does Asgard. Knowhere don't be
 I'm with Norm. Very blue screeny.
 
 [00:29:55] Norm:  
-Yeah, very, very. Whereas Star Wars, it feels like. They're filming this all around the world. They're going to go to some remote island.
+Yeah, very, very. Whereas Star Wars, it feels like they're filming this all around the world. They're going to go to some remote island.
 
 [00:29:55] Will:  
 That's true.

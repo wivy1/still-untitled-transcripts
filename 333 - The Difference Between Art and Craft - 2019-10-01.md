@@ -284,7 +284,7 @@ Parallel universe. And it was a wonderful day. Was that was really really fun? T
 Well, one of the neat things about the Twitch cosplay community is that a lot of people will show the in progress work. Like they check in and they do like if you're doing this if you have three hours of sewing to do, fire up the stream and do the sewing and answer questions and talk to people as you're building your costumes, and it's amazing.
 
 [00:11:44] Adam:  
-And I I really that interests me in doing that here. Like that is actually we did the live build at the Smithsonian in July, and I really found that differently than a cut video when people are genuinely there watching the process unfold, they're seeing something they don't normally get to see, and I really I like that kind of access.
+And I really that interests me in doing that here. Like that is actually we did the live build at the Smithsonian in July, and I really found that differently than a cut video when people are genuinely there watching the process unfold, they're seeing something they don't normally get to see, and I really I like that kind of access.
 
 [00:12:06] Will:  
 It would be really easy to put together a cart that you have a couple of cameras on some booms,
@@ -383,7 +383,7 @@ It's funny because it's it started to go the other way now too. Like when you go
 Yeah.
 
 [00:16:53] Will:  
-is off the charts, like unbelievable, and I don't think I think if that show had come out 20 years before, you wouldn't have seen that because they would have just banged out a dress, painted on the markings, and been like, " This has only been in the shop for two seconds from 20 feet away."
+Is off the charts, like unbelievable, and I don't think I think if that show had come out 20 years before, you wouldn't have seen that because they would have just banged out a dress, painted on the markings, and been like, " This has only been in the shop for two seconds from 20 feet away."
 
 [00:17:06] Adam:  
 There is some old Matthew Broderick film. I can't remember which one it is, but it's really bad. Godzilla, in which the sword, it’s not even one of them.

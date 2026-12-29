@@ -461,7 +461,7 @@ But every time I think I should, like, I could probably move to LA. It's okay, a
 But so so
 
 [00:13:32] Norm:  
-Yes yes so very well attended super well attended we're gonna have videos all throughout this week on the site about it but I'm gonna call it some highlights we met up with a sculptor named Andrew Freeman who runs Immortal Masks
+Yes yes so very well attended super well attended we're gonna have videos all throughout this week on the site about it but I'm gonna call it some highlights. We met up with a sculptor named Andrew Freeman who runs Immortal Masks
 
 [00:13:34] Unknown speaker:  
 Oh yeah

@@ -473,7 +473,7 @@ Right, he plays so much older.
 Yeah.
 
 [00:11:50] Adam:  
-I totally didn't. You know, this is also like it took me forever to realize that Shepherd Book from Serenity was Sergeant Harris from Barney Miller. It took me a million years to discover that. Louis Gossett Jr. , one of the like truly great actors of my generation, right? Like, not my generation. He's older than me, but like, I grew up with him in Officer and a Gentleman, and all these amazing. Yeah, he's incredible.
+I totally didn't. You know, this is also like it took me forever to realize that Shepherd Book from Serenity was Sergeant Harris from Barney Miller. It took me a million years to discover that. Louis Gossett Jr., one of the like truly great actors of my generation, right? Like, not my generation. He's older than me, but like, I grew up with him in Officer and a Gentleman, and all these amazing. Yeah, he's incredible.
 
 [00:12:14] Norm:  
 It's quite a get for the show. Yeah. Also, did you like the Long Now Clock and the Long Now show? Oh, so now Danny Hillis.
@@ -674,7 +674,7 @@ Playing. Playing.
 I want more of him. What's that? You want more of the monologuing?
 
 [00:21:19] Adam:  
-He is so great. I. I love that guy. I love his films. I love his documentaries. I especially love it when he plays villains.
+He is so great. I love that guy. I love his films. I love his documentaries. I especially love it when he plays villains.
 
 [00:21:27] Will:  
 You. You told me, hey, go watch the first Jack Reacher. Skip the second one.

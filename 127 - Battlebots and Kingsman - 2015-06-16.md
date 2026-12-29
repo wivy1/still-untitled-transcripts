@@ -617,7 +617,7 @@ Match Point, Sam Jackson,
 Strong, Mark Strong,
 
 [00:20:40] Adam:  
-Mark Strong. He's wonderful actor. He's he is a little like a William Fichtner or Aaron Eckhart.
+Mark Strong. He's wonderful actor. He is a little like a William Fichtner or Aaron Eckhart.
 
 [00:20:47] Will:  
 Okay.

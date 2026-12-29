@@ -122,7 +122,7 @@ No, no, they yeah, it's Thursday. They have a Thanksgiving somewhere in October.
 Did you like you did the road crew? Did you guys all have like a turkey dinner that night or anything like that?
 
 [00:06:02] Adam:  
-We did. We have a, an amazing tour manager, the young and incredibly talented Will Brandstetter, and Will. Will organized a beautiful dinner at a restaurant called Moxie's in Calgary, and we had turkey with all the fixings. Ish. It was lovely with the whole crew.
+We did. We have a, an amazing tour manager, the young and incredibly talented Will Brandstetter, and Will. Will organized a beautiful dinner at a restaurant called Moxie's in Calgary, and we had turkey with all the fixings-ish. It was lovely with the whole crew.
 
 [00:06:22] Norm:  
 And then you also had some poutine in Canada. You couldn't leave Canada without having poutine.

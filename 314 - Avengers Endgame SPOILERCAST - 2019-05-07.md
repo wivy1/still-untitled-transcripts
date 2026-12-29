@@ -1328,7 +1328,7 @@ Okay, so yeah, go ahead.
 We'll get to that. We'll get to that. But like all of those moments where you just see the superheroes being people and doing people things are kind of my favorite parts of these movies that are about a lot of punching
 
 [00:31:52] Adam:  
-And well, and you remember that Joss Whedon talked extensively about how hard he fought to keep. The scene in
+And well, and you remember that Joss Whedon talked extensively about how hard he fought to keep the scene in
 
 [00:32:00] Norm:  
 Age of Ultron,

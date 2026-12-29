@@ -1121,7 +1121,7 @@ Less exposition, more showing. It can't be total voiceover. So my guess is that 
 I think that's pretty accurate.
 
 [00:29:26] Adam:  
-I think the movie's going to end up being. Almost like 50-50, if not a little more on Earth,
+I think the movie's going to end up being almost like 50-50, if not a little more on Earth,
 
 [00:29:32] Norm:  
 Because you need the supporting  cast.

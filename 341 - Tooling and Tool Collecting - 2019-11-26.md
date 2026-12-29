@@ -620,13 +620,13 @@ Sure, because every little detent is an undercut.
 Every single det- so the
 
 [00:20:49] Norm:  
-detent's allowed to lock the joints to lock in place.
+Detent's allowed to lock the joints to lock in place.
 
 [00:20:52] Adam:  
 So that just the ball was something like a six piece collet on either side to release the ball on this tool that could do 16 parts. The tooling alone was over $1 million, and at one point, one of the injection molders was holding the tooling hostage, and like a private jet was chartered to fly to the injection molder and take the tooling
 
 [00:21:16] Zach:  
-because yeah, once you build it, like you can't really modify it. I mean, there's some tricks that they sometimes will add a little metal or they can take some metal away, but for the most part, it's like You know you do it once and it's a long process again with that like you know sinking EDM.
+Because yeah, once you build it, like you can't really modify it. I mean, there's some tricks that they sometimes will add a little metal or they can take some metal away, but for the most part, it's like You know you do it once and it's a long process again with that like you know sinking EDM.
 
 [00:21:28] Norm:  
 Well, it's like plates for money,

@@ -497,7 +497,7 @@ If I remember correctly, he wanted it to be a much more surrealistic journey. An
 It's one of the great books of the 20th century.
 
 [00:11:11] Adam:  
-Totally, I you laugh all the way through it is horrifying and amazing and just it's brilliantly written. The other one I remember and this stuck with me forever was he was reviewing newspaper writing in general, which he had very little patience for, and he said,
+Totally, I you laugh all the way through. It is horrifying and amazing and just it's brilliantly written. The other one I remember and this stuck with me forever was he was reviewing newspaper writing in general, which he had very little patience for, and he said,
 
 [00:11:26] Will:  
 And he was a former newspaperman.

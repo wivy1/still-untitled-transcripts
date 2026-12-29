@@ -254,7 +254,7 @@ Oh yeah.
 I would
 
 [00:21:31] Mike Birbiglia:  
-Even you could you you could even you can edit it in here if people want to just see it just to know the context.
+Even you could you could even you can edit it in here if people want to just see it just to know the context.
 
 [00:21:39] Adam:  
 We will totally do that. I saw a picture of you on stage, filled with toys, and then I started watching this special, and it was a blank stage, and I started thinking, how are the toys going to get out there? I know they're coming out. How are they getting out? And when they came out, I was like, " Yes!" I was so happy.

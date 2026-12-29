@@ -518,7 +518,7 @@ It was a house ad for their other book they were publishing.
 I love the idea of someone who specializes in reading indices.
 
 [00:34:40] Mary Roach:  
-Ah, yeah, I love. I, I'm a. I go straight for the index. I mean, it's you know, if it's something, a research type of project, I don't even think about reading the whole book, just straight to the index, and there, and also people who do indexes. What are they? Have index indexers? I guess they're called indexers. Yeah, that's a.
+Ah, yeah, I love. I'm a. I go straight for the index. I mean, it's you know, if it's something, a research type of project, I don't even think about reading the whole book, just straight to the index, and there, and also people who do indexes. What are they? Have index indexers? I guess they're called indexers. Yeah, that's a.
 
 [00:35:04] Adam:  
 And I found myself wondering because they did one for my book, and I didn't even ask them. Did you? Do you guys just run a computer program for common words, and then you
@@ -668,7 +668,7 @@ Yeah, I think we could have done it. Yeah. That way, yeah, cool.
 And it was. I miss. I miss like you. I miss travel. I flew 100,000 miles a year every year for the last 20 years, and.
 
 [00:41:04] Mary Roach:  
-Yeah, no, I, I, there were years when I was on the road for like four months, w- reporting.
+Yeah, no, I, there were years when I was on the road for like four months, w- reporting.
 
 [00:41:09] Adam:  
 Oh my god!

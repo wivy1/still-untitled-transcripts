@@ -485,7 +485,7 @@ It really does
 Right like
 
 [00:17:56] Adam:  
-They really they feel like mom and dad I also love Brooke Gladstone and Bob Garfield's voice they both have these very comforting radio voices
+They really they feel like mom and dad I also love Brooke Gladstone and Bob Garfield's voice. They both have these very comforting radio voices
 
 [00:18:04] Norm:  
 If you're interested in like media and how it works, I also recommend reading or tracking the Nieman Lab for journalism Harvard's journalism lab. They have a blog and they pick apart and talk about trends in media

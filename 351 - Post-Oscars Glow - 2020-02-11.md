@@ -113,7 +113,7 @@ Hollywood Studios was is the movie theme, movie centric theme park in Walt Disne
 Muppets.
 
 [00:01:44] Norm:  
-Muppets, I believe, are there as well. A lot of incredible stuff. Toy Story Land. Yeah, it's pretty good. And Galaxy's Edge, and that's if you're curious about it, is every bit as amazing as everyone who's gone has..
+Muppets, I believe, are there as well. A lot of incredible stuff. Toy Story Land. Yeah, it's pretty good. And Galaxy's Edge, and that's if you're curious about it, is every bit as amazing as everyone who's gone has.
 
 [00:01:57] Will:  
 Have you not been yet?
@@ -128,7 +128,7 @@ Are they really? Are they almost identical?
 I will say that the LA one, for even though there's less square footage in Disneyland because they have like they basically took a parking lot outside Disneyland and turned it into Galaxy's Edge, because it wraps around the top of the park, it feels a little bit more expansive. I think they got stretched it out a little bit more in LA, but they're both amazing places.
 
 [00:02:24] Adam:  
-So I have a business taking me to Orlando in the next couple of months, and I'm certainly planning to head over to Galaxy's Edge..
+So I have a business taking me to Orlando in the next couple of months, and I'm certainly planning to head over to Galaxy's Edge.
 
 [00:02:32] Adam:  
 I've got to go do it. It's like I'm.
@@ -350,7 +350,7 @@ Won best costume.
 Yeah, see, it's a period sure,
 
 [00:06:41] Adam:  
-But like honestly, best adapted screenplay. I love Taika won,, I'm so happy about that. I thought that Little Women got a little short shrift because I loved it.
+But like honestly, best adapted screenplay. I love Taika won, I'm so happy about that. I thought that Little Women got a little short shrift because I loved it.
 
 [00:06:52] Norm:  
 Not even nominated for best director.
@@ -377,13 +377,13 @@ Yeah,
 Norm, you were right.
 
 [00:07:05] Norm:  
-No! I was right..
+No! I was right.
 
 [00:07:05] Will:  
 You were Norm. Did you call her right, Norm?
 
 [00:07:07] Norm:  
-Well, the Academy tweeted out its own predictions, and they were right too.  Did you see this?
+Well, the Academy tweeted out its own predictions, and they were right too. Did you see this?
 
 [00:07:11] Adam:  
 They said he's going to win both the foreign language. Oh.
@@ -437,13 +437,13 @@ No, not anymore.
 Oh, it's not.
 
 [00:08:11] Will:  
-No, they sacked them after the Warren Beatty. After they gave them the wrong envelope..
+No, they sacked them after the Warren Beatty. After they gave them the wrong envelope.
 
 [00:08:13] Adam:  
 Well, they sacked the executives, but not Price Waterhouse.
 
 [00:08:15] Will:  
-I thought PwC was gone after that. I don't know. I could be wrong..
+I thought PwC was gone after that. I don't know. I could be wrong.
 
 [00:08:18] Adam:  
 Could be.
@@ -527,7 +527,7 @@ This is what I've been finding out on Twitter this morning. Is a whole education
 Mother, old boy. I saw the devil.. The good, the bad, the weird.
 
 [00:11:42] Adam:  
-The good, the bad, the weird. That was a title that came across this morning..
+The good, the bad, the weird. That was a title that came across this morning.
 
 [00:11:44] Norm:  
 That is so good.
@@ -737,7 +737,7 @@ Yeah.
 Mm-hmm.
 
 [00:16:09] Will:  
-Yeah.. And Thor Ragnarok. Honestly,
+Yeah. And Thor Ragnarok. Honestly,
 
 [00:16:12] Unknown speaker:  
 Of course.
@@ -983,7 +983,7 @@ You try not to get too rigid on the Onewheel because then it'll pop you right of
 Stay floppy.
 
 [00:25:41] Norm:  
-Yeah. Imagine if you had the thing that we're going to show this Thursday as a build related to spot. Never. I'm just going to go as abstract and as teasing..
+Yeah. Imagine if you had the thing that we're going to show this Thursday as a build related to spot. Never. I'm just going to go as abstract and as teasing.
 
 [00:25:51] Adam:  
 It's all abstract segues for [unclear]..
@@ -1124,7 +1124,7 @@ In four different processes.
 Mm-hmm.
 
 [00:29:56] Adam:  
-Yeah, so there are a lot of technological aspects like that. So it's fascinating to read about the international camaraderie between the enthusiasts of this field, from France to England, to the United States, and how quickly everyone took what the Wright brothers did and ran with it..
+Yeah, so there are a lot of technological aspects like that. So it's fascinating to read about the international camaraderie between the enthusiasts of this field, from France to England, to the United States, and how quickly everyone took what the Wright brothers did and ran with it.
 
 [00:30:10] Will:  
 Were they writing letters? Like, obviously, they didn't have like Yahoo groups or something.

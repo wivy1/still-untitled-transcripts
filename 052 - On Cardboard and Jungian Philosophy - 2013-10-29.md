@@ -221,7 +221,7 @@ He or she went on purpose.
 There's something that you can spend hundreds and hundreds of hours on, but that's not practical for the type of projects that you're going to want these people to work on for the most part.
 
 [00:07:44] Adam:  
-Exactly, and back when I used to interview people to work for me in special effects, you would very much gravitate towards the people who built something like a '57 Chevy, Chevy, instead of someone who built like their dragon that they designed, because the Chevy, I know what that's supposed to look like, so I know how close you got. So we asked people to build something in their house to replicate something in their house. Out of cardboard
+Exactly, and back when I used to interview people to work for me in special effects, you would very much gravitate towards the people who built something like a '57 Chevy, Chevy, instead of someone who built like their dragon that they designed, because the Chevy, I know what that's supposed to look like, so I know how close you got. So we asked people to build something in their house to replicate something in their house out of cardboard
 
 [00:08:09] Will:  
 At a one to one scale.

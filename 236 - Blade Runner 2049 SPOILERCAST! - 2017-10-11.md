@@ -1193,7 +1193,7 @@ And but the same movement, and then he dies.
 I, okay, okay, I can go along with that.
 
 [00:35:12] Norm:  
-Going back to the Joi thing, she says. I love you, early in the film, and he says you don't have to say that because
+Going back to the Joi thing, she says, I love you, early in the film, and he says you don't have to say that because
 
 [00:35:19] Adam:  
 She says I love being here with you or something like that. She doesn’t say I love you
@@ -1469,7 +1469,7 @@ Really
 You know when Mark Dubeau when we were sitting here and Mark was describing that scene and I, the film opened with a teapot I'm like God damn it Mark you're such a nerd
 
 [00:41:46] Adam:  
-Yeah he hadn't even seen it but he was like did they put the film the part in about the teapot that's going when he walks I mean it's literally that whole opening scene was magnificent
+Yeah he hadn't even seen it but he was like did they put the film the part in about the teapot that's going when he walks? I mean it's literally that whole opening scene was magnificent
 
 [00:41:46] Will:  
 It was really good
@@ -2306,7 +2306,7 @@ Okay. Because it helped them hide her.
 I do have to say it's another Ridley Scott produced movie about Jesus of Aliens or Jesus of Replicants or Jesus of AI or yeah so here we go look robot Jesus
 
 [01:09:03] Adam:  
-I think we should finish by I want to talk about my extreme disappointment at its difficult opening weekend that Blade Runner had they were on track they were tracking at 47 million and the film made 31 million domestic
+I think we should finish by I want to talk about my extreme disappointment at its difficult opening weekend that Blade Runner had. They were on track they were tracking at 47 million and the film made 31 million domestic
 
 [01:09:16] Will:  
 So people not show up on Sunday
@@ -2324,7 +2324,7 @@ They show up any [unclear speaker: Norm or Adam] day.
 Really
 
 [01:09:20] Adam:  
-Word of mouth wasn't as strong as they were hoping and it seems like the deep Blade Runner fan base was smaller than anticipated or the knockdown effects of how fervid that fan base might be because the film itself is truly excellent and I wanted it to make a shit ton of money if only because I want more films like this I want more companies with the bravery of Alcon to put together the partnership to give Denis all the resources to make a film this great
+Word of mouth wasn't as strong as they were hoping and it seems like the deep Blade Runner fan base was smaller than anticipated or the knockdown effects of how fervid that fan base might be because the film itself is truly excellent and I wanted it to make a shit ton of money if only because I want more films like this. I want more companies with the bravery of Alcon to put together the partnership to give Denis all the resources to make a film this great
 
 [01:09:52] Will:  
 And look. At this point, Denis has made five films. I guess is this the fifth?
