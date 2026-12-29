@@ -713,7 +713,7 @@ That’s the R2-D2 crate from ILM.
 Wow.
 
 [00:16:32] Adam:  
-It’s actually Annie Leibovitz took some photos of R2 in that crate for Vanity Fair for one of the prequel -
+It’s actually - Annie Leibovitz took some photos of R2 in that crate for Vanity Fair for one of the prequel -
 
 [00:16:38] Will:  
 Oh, that's awesome,
@@ -731,7 +731,7 @@ Andy Serkis.
 In a role yet to be determined.
 
 [00:16:44] Adam:  
-I, you know, the thing that a lot of people fail to understand because Andy Serkis is so amazing as a physical performer, and there's only a few people like that, like Doug Jones, who has been in a million movies as characters you are very familiar with. Andy Serkis is, in addition to being an incredible physical performer, he played King Kong in King Kong. He played Gollum in the Lord of the Rings,
+You know, the thing that a lot of people fail to understand, because Andy Serkis is so amazing as a physical performer, and there's only a few people like that, like Doug Jones, who has been in a million movies as characters you are very familiar with - Andy Serkis is, in addition to being an incredible physical performer, he played King Kong in King Kong. He played Gollum in the Lord of the Rings,
 
 [00:17:08] Norm:  
 Caesar in Planet of the Apes.

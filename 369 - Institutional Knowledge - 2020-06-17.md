@@ -662,7 +662,7 @@ Is there a specific movie in mind that you want to do a commentary for? You thin
 Uh, No, except that I was just thinking that I mean, there. I was thinking about how much institutional knowledge I've built about films that I love, like Alien and Aliens that. That it's something like that is worthwhile, right?
 
 [00:35:48] Will:  
-Like you and Lee Unkrich talking about * Shining*. The * Shining* would be amazing.
+Like you and Lee Unkrich talking about *Shining*. The *Shining* would be amazing.
 
 [00:35:54] Adam:  
 Holy cow, that's totally that's a great one. That's a great one. So I, I we're both such fans, but we've never watched that movie together.

@@ -188,7 +188,7 @@ There's a thread on Twitter waffle tots, where they point out that even when eve
 Yeah.
 
 [00:06:58] Adam:  
-And that's what you want. You want it? You want to reheat them in the microwave for like. 10 minutes, 15 minutes until they're soft and kind of gooey. Then you line them up in a waffle iron and you clamp that thing down and you really let them go for like 15 or 20 minutes. They basically keep saying it's almost impossible to screw it up, and then you have to serve it with syrup chup, which is a one-to-one mixture of ketchup and maple syrup.
+And that's what you want. You want it? You want to reheat them in the microwave for like 10 minutes, 15 minutes until they're soft and kind of gooey. Then you line them up in a waffle iron and you clamp that thing down and you really let them go for like 15 or 20 minutes. They basically keep saying it's almost impossible to screw it up, and then you have to serve it with syrup chup, which is a one-to-one mixture of ketchup and maple syrup.
 
 [00:07:27] Will:  
 No,

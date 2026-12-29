@@ -176,16 +176,16 @@ And on top of that, like you have to be able to find happiness and joy even in o
 I will tell you we found a real happy place this on Friday I think I just spooled up season one episode one of 30 Rock
 
 [00:12:10] Will:  
-Oh I watched that last night
+Oh, I watched that last night.
 
 [00:12:13] Adam:  
-Our best friends have also been burning through it is so it is such dense comedy it's been activating my brain and reminding me of how great it was when it was first airing which was like '07 '08 am I right about that
+Our best friends have also been burning through. It is so, it is such dense comedy. It's been activating my brain and reminding me of how great it was when it was first airing, which was like '07, '08. Am I right about that?
 
 [00:12:27] Will:  
-Yeah that seems right it was when we were at Maximum PC still, back Norm.
+Yeah, that seems right. It was when we were at Maximum PC still, back, Norm.
 
 [00:12:31] Adam:  
-Just the best writing and that's been a very happy place for us
+Just the best writing, and that's been a very happy place for us.
 
 [00:12:36] Will:  
 There's that even that first episode when Like I never, I don't think I watched the first season because I came onto it late. I was a Studio 60 guy, not a 30 Rock guy, at the beginning of the of that weird split.

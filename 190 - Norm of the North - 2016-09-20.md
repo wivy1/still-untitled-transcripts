@@ -83,7 +83,7 @@ So I, uh, yes, I just got back. Look, we're this is somewhat time shifted, as ma
 We'll call this a part two.
 
 [00:01:46] Adam:  
-This is a part two. Yeah. I just got back from the Emmys, or as we affectionately call it, the Schmemmys, which is officially known as the Creative Arts Emmys, which this year. Has had its 88 categories split up between two days on Saturday and Sunday at the Microsoft, formerly the Nokia Theater in Los Angeles.
+This is a part two. Yeah. I just got back from the Emmys, or as we affectionately call it, the Schmemmys, which is officially known as the Creative Arts Emmys, which this year has had its 88 categories split up between two days on Saturday and Sunday at the Microsoft, formerly the Nokia Theater in Los Angeles.
 
 [00:02:08] Will:  
 Nokia,

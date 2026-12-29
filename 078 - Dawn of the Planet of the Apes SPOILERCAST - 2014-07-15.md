@@ -1061,7 +1061,7 @@ And then that's how you know where you want to sit. You want to sit like maybe t
 Yeah.
 
 [00:23:39] Norm:  
-Entertainment presented the movie. Said fewer than 10 people had seen that cut. Of the movie,
+Entertainment presented the movie, said fewer than 10 people had seen that cut of the movie,
 
 [00:23:44] Adam:  
 Okay.

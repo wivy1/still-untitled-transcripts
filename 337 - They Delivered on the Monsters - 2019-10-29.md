@@ -200,7 +200,7 @@ Wow,
 We stood in that room like that was incredible.
 
 [00:08:30] Will:  
-What when the Sistine Chapel was empty? What did it sound like? Does it have a weird room tone? Like sometimes old old buildings, especially.
+What? When the Sistine Chapel was empty, what did it sound like? Does it have a weird room tone? Like sometimes old old buildings, especially.
 
 [00:08:41] Adam:  
 It didn't have any reflectivity in the room tone. The thing that is the most surprising about the Sistine Chapel is the illusion of depth is so much more convincing than you think it's possible to be

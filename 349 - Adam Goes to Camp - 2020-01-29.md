@@ -239,10 +239,10 @@ About two weeks before the conference, there were three astronauts present: Kjel
 Yeah, yeah, yeah.
 
 [00:06:54] Adam:  
-And Don emailed me or texted me a couple of weeks before and said, " Are you bringing your?" Spacesuit, and I was like, " Damn straight, I'm going to bring my spacesuit."
+And Don emailed me or texted me a couple of weeks before and said, "Are you bringing your spacesuit?" And I was like, "Damn straight, I'm going to bring my spacesuit."
 
 [00:07:02] Will:  
-Which one,
+Which one?
 
 [00:07:02] Adam:  
 Spaceman Don? I brought the A7L. And then when it came time to put up talks, I literally wrote, "I brought a spacesuit." And 60 people showed up. I helped five, four or five people try on the spacesuit in the course of an hour. Kjell and Don both came, and actually did a significant amount of talking about what it's like to wear spacesuits.

@@ -989,7 +989,7 @@ Right?
 From electronics to finishing, like you, every bit you added gave you a level of satisfaction to a point where the culmination you’re, you’ve fallen in love with.
 
 [00:33:32] Adam:  
-I am totally in love with this thing, and I'm like walking around the house with it. Again, it's just a lantern that looks like it's got a fire burning in it, but That all of this stuff I bought on Amazon, it's none of it's that cheap. None of it is really difficult from any perspective for a person to implement. So we're going to do a one-day build that you could almost free roll because it's not going to be longer than 90 minutes of construction getting this thing up and running, and all out of plywood and store-bought stuff. Yeah. But I did another project this weekend too.
+I am totally in love with this thing, and I'm like walking around the house with it. Again, it's just a lantern that looks like it's got a fire burning in it, but that all of this stuff I bought on Amazon, it's none of it's that cheap. None of it is really difficult from any perspective for a person to implement. So we're going to do a one-day build that you could almost free roll because it's not going to be longer than 90 minutes of construction getting this thing up and running, and all out of plywood and store-bought stuff. Yeah. But I did another project this weekend too.
 
 [00:34:02] Norm:  
 What was that?

@@ -86,13 +86,13 @@ But they were still in line five p.m. Who needed turkey on Thanksgiving night? A
 And wow!
 
 [00:02:44] Norm:  
-And people were just like, " How?
+And people were just like, "How?"
 
 [00:02:47] Adam:  
-This is this
+This is...
 
 [00:02:47] Norm:  
-Is why didn't you make more?" I am like, " Well, why didn't you make a turkey?"
+"Why didn't you make more?" I am like, "Well, why didn't you make a turkey?"
 
 [00:02:49] Adam:  
 This is you could at the very surface chalk this up to American entitlement, but I think it's almost a bit of online over online culture syndrome of like everything comes to me.

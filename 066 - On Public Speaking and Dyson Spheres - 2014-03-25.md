@@ -706,22 +706,22 @@ It's always a three second lag while the video cues.
 [00:21:21] Adam:  
 Yeah, and it just doesn't work. But I really like. I find that really engaging when people when I see talks like that,
 
-[00:21:21] Will:  
-Animated gifs. Yeah, that's the future.
+[00:21:30] Will:  
+Animated GIFs. Yeah, that's the future.
 
-[00:21:21] Norm:  
+[00:21:32] Norm:  
 In terms of animation,
 
-[00:21:21] Adam:  
+[00:21:34] Adam:  
 They take a gigawatt of power.
 
-[00:21:21] Will:  
+[00:21:35] Will:  
 One one point one gigawatts. Hey,
 
-[00:21:21] Adam:  
+[00:21:39] Adam:  
 Sorry.
 
-[00:21:21] Unknown speaker:  
+[00:21:39] Unknown speaker:  
 I’m -
 
 [00:21:39] Will:  

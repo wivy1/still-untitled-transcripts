@@ -746,7 +746,7 @@ Oh yes, I took pictures of those guys. Those guys were hilarious.
 It’s a slope -
 
 [00:27:41] Adam:  
-When they took the helmets off and they had the.
+When they took the helmets off and they had the -
 
 [00:27:44] Will:  
 Oh, I didn't see the helmets off.
@@ -761,7 +761,7 @@ Was. They're
 Very funny.
 
 [00:27:47] Will:  
-Very funny. Yeah, it's like the walk around costume is good. I always assume anybody that's in a walk around looking costume with just like normal normalish clothes and a mask, but a pretty good mask. Moderately good, maybe not too good. I always assume that's Robert Downey Jr. or Kevin Smith. If they're my size or bigger,
+Very funny. Yeah, it's like the walk around costume is good. I always assume anybody that's in a walk around looking costume with just like normal normalish clothes and a mask, but a pretty good mask, moderately good, maybe not too good - I always assume that's Robert Downey Jr. or Kevin Smith. If they're my size or bigger,
 
 [00:28:04] Adam:  
 I have heard Hayden Christensen also did it that way.
@@ -794,7 +794,7 @@ Yeah, Bryan wearing the Bryan Cranston mask. Oh, I want one of those masks. Can'
 Okay,
 
 [00:28:29] Adam:  
-I mean, it's worth it because it's a beautiful thing that they do. But that's just sorry, I can't afford it. It's just not worth that much.
+I mean, it's worth it because it's a beautiful thing that they do. But that's just - sorry, I can't afford it. It's just not worth that much.
 
 [00:28:37] Will:  
 I'm just I was asking what it is. I don't know.

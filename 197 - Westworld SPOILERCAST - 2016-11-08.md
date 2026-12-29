@@ -65,7 +65,7 @@ Did you guys talk about the show last week?
 We did a little bit talk about the show last week. That was pretty good,
 
 [00:01:51] Will:  
-Norm. I just have to say, I know Joey probably said it,
+Norm, I just have to say, I know Joey probably said it,
 
 [00:01:51] Unknown:  
 I said it too.

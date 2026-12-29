@@ -233,7 +233,7 @@ What was it, WonderCon that used to be here?
 That's right.
 
 [00:05:08] Will:  
-Yeah, Those were good times.
+Yeah, those were good times.
 
 [00:05:11] Adam:  
 But WonderCon started up here.

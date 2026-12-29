@@ -614,7 +614,7 @@ It's Monday morning.  man.
 That's a whole 24 hours.
 
 [00:14:31] Norm:  
-So those shots of Earth, beautiful, still pale, to photos, even like Hasselblad photos of Earth, like and footage the astronauts have shot, because the reality is that. much more.
+So those shots of Earth, beautiful, still pale to photos, even like Hasselblad photos of Earth, like and footage the astronauts have shot, because the reality is that much more.
 
 [00:14:45] Adam:  
 Oh yeah, I can. But the other thing they did throughout Gravity was they took you through a whole bunch of day and night cycles, which I guess are about 90 minutes each,

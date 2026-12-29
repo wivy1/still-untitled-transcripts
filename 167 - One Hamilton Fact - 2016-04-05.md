@@ -512,10 +512,10 @@ Yeah,
 a long time. So I was in San Antonio for a corporate appearance that went really well. Then I flew to New York, where Tom - I happened to arrive the night Tom Sachs was having a big retrospective opening. Not just retrospective, a brand new, wonderful show at the Noguchi Museum in New York, and there was that was the opening night. So I went to that and went to the dinner, and then we were in New York for a few days, my wife and I.
 
 [00:12:34] Norm:  
-What were some of the things at the show? That caught your eye.
+What were some of the things at the show that caught your eye?
 
 [00:12:37] Adam:  
-So the big thing at the show was tea ceremony. It's something Tom's been working on for a while, which is his take on the Japanese tea ceremony. And given that Tom's work is really deeply about the sense of transcendence within the repetition and ritual of a shop, tea ceremony, the Japanese tea ceremony. Absolutely exemplifies that, and he has taken that deeply to heart and really run with it in a way I find. I mean, I'm completely biased here, invigorating and amazing. And this show is beautiful. From my understanding, the Noguchi Museum, which is devoted to Isamu Noguchi's work, has never had a show of an outside artist before.
+So the big thing at the show was tea ceremony. It's something Tom's been working on for a while, which is his take on the Japanese tea ceremony. And given that Tom's work is really deeply about the sense of transcendence within the repetition and ritual of a shop, tea ceremony, the Japanese tea ceremony absolutely exemplifies that, and he has taken that deeply to heart and really run with it in a way I find. I mean, I'm completely biased here, invigorating and amazing. And this show is beautiful. From my understanding, the Noguchi Museum, which is devoted to Isamu Noguchi's work, has never had a show of an outside artist before.
 
 [00:13:26] Unknown speaker:  
 Wow!

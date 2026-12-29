@@ -485,7 +485,7 @@ So that's the material, but your relationship with that film is in the years tha
 I did. I actually took some decent notes, which I rarely do. I'm very lazy about it about journaling. But I I it was so bizarre being on that. Like you went out to Budapest and you saw it, and like I was there in prep before they started filming, and I realized it was like three years to the day from the first time I started pitching on it, and it was very emotional. So I just found myself like I would email myself notes about just what this was, and then when the movie was coming out, I called the studio. I'm like, I might want to like write this up. Do you care? And they're like, we could like to read it first. And they said, sure, publish that. That's great. And yeah, but it's it is it's the process of letting go. And I think after seeing it at that Dolby screening when it was done, I'd seen cuts, I'd seen dailies. I used to watch dailies first thing in the morning. Wake up at like six in the morning. My kids would come down and like it's the most secure movie in the world. And my then seven year old daughter would pop on my lap and go, " What's Robot Boy doing today?" And I'd say, " Remember, just don't tell your friends." But today he's going to shoot some people.
 
 [00:20:19] Adam:  
-You used a turn of phrase when we were talking on Twitter Twitter DMs a few weeks ago where you said I really loved Blade Runner 2049 and you said I'm really happy with how it turned out. And I realized
+You used a turn of phrase when we were talking on Twitter Twitter DMs a few weeks ago where you said... I said, "I really loved Blade Runner 2049," and you said, "I'm really happy with how it turned out." And I realized
 
 [00:20:33] Michael Green:  
 That's that thing.

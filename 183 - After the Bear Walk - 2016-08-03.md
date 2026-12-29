@@ -83,7 +83,7 @@ They don't hum or flicker, and I'm really there's one there in the sink. You can
 Yeah, you were kind of angry at yourself because you had not done it for so long.
 
 [00:02:17] Adam:  
-This happens occasionally. I put the light up over the Sanders, and the moment I turned them on, I got pissed. I was like, " You idiot! You could have been working like this for years.
+This happens occasionally. I put the light up over the Sanders, and the moment I turned them on, I got pissed. I was like, "You idiot! You could have been working like this for years."
 
 [00:02:25] Will:  
 Yeah, I've been in the dark for the last nine months.

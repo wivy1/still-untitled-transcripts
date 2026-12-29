@@ -296,10 +296,10 @@ Good God, no! I don't even think it's more. Frankly, I'm not even sure it's more
 Yeah, sometimes, like if I go to the bathroom and I'm like, " Oh man, I left my phone someplace else."
 
 [00:09:18] Adam:  
-This is the bathroom is some of my highest quality phone time. I
+This is the bathroom is some of my highest quality phone time.
 
 [00:09:21] Will:  
-Know that's what I'm saying is I missed a real opportunity. I'm like, I got to get this over and done with.
+I know, that's what I'm saying is I missed a real opportunity. I'm like, I got to get this over and done with.
 
 [00:09:25] Norm:  
 I bet Google knows exactly where in your house your bathroom is.

@@ -1184,7 +1184,7 @@ You’ve watched a lot of movies, though.
 I've watched a lot of movies. That makes me an expert in watching them. Thus, I will pass judgment on a movie that hasn't been made. I would feel strongly, that a properly done adaptation of this makes sure that you temper the difficulty that Watney goes through with his deeply survivalist sense of humor.
 
 [00:31:57] Norm:  
-Yes. Yeah. Montages of watching the TV shows. There's a great the stuff that's easy to translate is when he's like tending to his potatoes.
+Yes. Yeah. Montages of watching the TV shows. There's a great - the stuff that's easy to translate is when he's like tending to his potatoes.
 
 [00:32:05] Adam:  
 Yeah.

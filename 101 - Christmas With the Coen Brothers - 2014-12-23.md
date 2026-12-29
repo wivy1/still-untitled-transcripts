@@ -140,7 +140,7 @@ Kitsch.
 Or maybe like a Chili's.
 
 [00:02:27] Adam:  
-So, I bought these. I bought these off of eBay. I had this idea for a project, and I thought, " Oh, I need, I need a big fish." And the project involved me wearing the fish on my head in some way, and I needed large fish replicas. And I went on eBay and I bought these two. They were dirt cheap, and they arrived. And I cannot remember what I was planning to do with them. I have no idea what I was originally thinking.
+So, I bought these. I bought these off of eBay. I had this idea for a project, and I thought, "Oh, I need a big fish." And the project involved me wearing the fish on my head in some way, and I needed large fish replicas. And I went on eBay and I bought these two. They were dirt cheap, and they arrived. And I cannot remember what I was planning to do with them. I have no idea what I was originally thinking.
 
 [00:02:49] Norm:  
 What? You're going to put them on your head.

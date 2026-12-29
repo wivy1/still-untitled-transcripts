@@ -434,7 +434,7 @@ I did, but that's manufactured. He wrote that.
 I think he wrote it. Yeah.
 
 [00:19:53] Adam:  
-Yeah, I, I'm pretty sure I'm under. I'm clear that that he totally wrote that.
+Yeah, I, I'm pretty sure I'm under - I'm clear that he totally wrote that.
 
 [00:19:58] Norm:  
 It's pretty good as a piece of writing.

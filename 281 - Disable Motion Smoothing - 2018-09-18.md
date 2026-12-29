@@ -419,7 +419,7 @@ And I feel like this is something that we dealt with on MythBusters, and this is
 Well, it's a Golden Globe problem of the you know the Martian as best comedy or musical.
 
 [00:13:18] Adam:  
-So at one point, the head of Discovery PR was lobbying for new categories for reality television, and the Emmy Academy member she was talking to said, "Well, let me ask you this: Is MythBusters more candid camera or Wild Kingdom?" And she was like, "Both of those shows are more than 40 years old. Maybe maybe we should have some more recent cultural markers."
+So at one point, the head of Discovery PR was lobbying for new categories for reality television, and the Emmy Academy member she was talking to said, "Well, let me ask you this: Is MythBusters more Candid Camera or Wild Kingdom?" And she was like, "Both of those shows are more than 40 years old. Maybe maybe we should have some more recent cultural markers."
 
 [00:13:43] Will:  
 Well, I mean, the Simpsons.

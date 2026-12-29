@@ -782,7 +782,7 @@ Yep. Yep.
 Especially as the ideas get bigger, more complex, I'm more. I'll say one because I'm pretty confident.
 
 [00:24:18] Norm:  
-Well, they want to see the Mark Rober. Implementation of an idea,
+Well, they want to see the Mark Rober implementation of an idea.
 
 [00:24:22] Mark Rober:  
 Yeah, but also you lose if you're not the first to do it. It's harder to make it as impactful.

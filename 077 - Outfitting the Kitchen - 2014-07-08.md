@@ -1397,7 +1397,7 @@ Squeezy ones are fine.
 Oranges.
 
 [00:37:29] Will:  
-I'm trying to think what else. What other stuff? The stuff that I hate is like the you know the one dumb thing that I should hate that's wonderful. You know those things that you jam into the top of a strawberry to get the flower part out, the green part. You can just jam it in there. You can do a pint of strawberries in like 10 minutes with that thing. It is super super dumb.
+I'm trying to think what else. What other stuff? The stuff that I hate is like the - you know, the one dumb thing that I should hate that's wonderful. You know those things that you jam into the top of a strawberry to get the flower part out, the green part? You can just jam it in there. You can do a pint of strawberries in like 10 minutes with that thing. It is super super dumb.
 
 [00:37:47] Adam:  
 Like a cherry pitter too. I felt like such a loser when I realized how great those were, and I'm sitting there.

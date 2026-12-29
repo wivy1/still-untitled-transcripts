@@ -410,7 +410,7 @@ Totally.
 So like it's you know you see the familiar face, but then there's this character that has a really crucial early role that sets a lot of the tone for the rest of that movie, and that's where I was like, oh, this guy's really good. I've seen him before. I wonder where what he was.
 
 [00:12:34] Adam:  
-He is one of those actors that I throw on the list with Don Cheadle and Gene Hackman and Aaron Eckhart. That if they're in a movie, that movie's better because they're there.
+He is one of those actors that I throw on the list with Don Cheadle and Gene Hackman and Aaron Eckhart, that if they're in a movie, that movie's better because they're there.
 
 [00:12:44] Norm:  
 Peter Stormare, William Fichtner.

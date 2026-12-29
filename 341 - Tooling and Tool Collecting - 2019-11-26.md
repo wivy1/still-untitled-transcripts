@@ -50,7 +50,7 @@ Because I don't know if it'll do you any favors. Your rig worked out of the box 
 You've now jinxed every project I'm going to take on from now on.
 
 [00:00:49] Adam:  
-I told you I didn't want to oversell it, but I've never seen that happen. It's such a complex engineering thing. Oh, and also, we were attaching these sensors to priceless. Planes made out of wood and canvas.
+I told you I didn't want to oversell it, but I've never seen that happen. It's such a complex engineering thing. Oh, and also, we were attaching these sensors to priceless planes made out of wood and canvas.
 
 [00:01:01] Zach:  
 It was the one of the scariest things I've done because if we did it wrong, bad things could have happened.

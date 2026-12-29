@@ -452,7 +452,7 @@ Not, not now. Most people -
 I feel like I want to do that.
 
 [00:08:50] Norm:  
-We want to, and it's an, it's a fringe case. But you think about the room conditions. Like, if you want the projectors, are getting bright enough?
+We want to, and it's an, it's a fringe case. But you think about the room conditions. Like, if you want, the projectors are getting bright enough,
 
 [00:08:58] Unknown speaker:  
 Yeah.
