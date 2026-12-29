@@ -326,7 +326,7 @@ Yeah,
 And
 
 [00:05:52] Will:  
-she's right.
+She's right.
 
 [00:05:52] Adam:  
 She says you are an effing nut job, and he says. Really? Because I look around at you and your husband and your sister, and frankly, I feel relatively normal. That's a good one. So I also realized they haven't seen La Femme Nikita.
@@ -581,7 +581,7 @@ And there's a table full of cops.
 Yeah,
 
 [00:12:22] Will:  
-they see everything around them.
+They see everything around them.
 
 [00:12:24] Adam:  
 They totally see everything around them. Well, good cops. In fact, there's a great movie called Something Blue, Blue Line, or something like that. It's written by a cop. It was written for the New Yorker. He's a New York cop, and he writes about what it's like to be a cop. I wish I could remember the name of this book. But he talks about working vice, like you're on the top of a building watching drug deals go down and videotaping them and logging stuff and sending out patrol cars and stuff. And he says, when you work vice, it's great for a cop because you're always going after bad guys instead of wondering if people are bad, right? That's one thing. Said two your average pedestrian is a study in self-absorption.
@@ -962,7 +962,7 @@ There's a scene where Jack Nicholson is in a bedroom, and like the crew is worki
 He's moving around with the axe. You watch him getting ready for the role, and then so what they do with the footage is, you'll actually you start with Jack getting a microphone put on. And flirting with the script lady, and like she's this old Latina, and he's like, " Well, why don't you come back to my room later on tonight? I've got some time between eight and ten." She's like smiling and beaming, and he's like, " Look, I'm just saying it's a place to start talking." And you watch him flirting with everybody, and he's got so much charisma; it's astonishing. And then he walks and they get to the room, and Shelley's there smoking, and the crew is setting up, and then they'll do this, like you said, Jack's getting into the role, and then they'll cut to the shot from the inside of the bathroom from the film,
 
 [00:23:26] Will:  
-yeah,
+Yeah,
 
 [00:23:26] Adam:  
 Of the axe coming through and Shelley unhinged and so terrible, awful watching what's happening to her, just the actress having to do this
@@ -1178,7 +1178,7 @@ About about Kubrick came out in around 2001. Jan Harlan, but then they spent eig
 his stuff,
 
 [00:28:52] Norm:  
-tons and tons of material. But his Kubrick's wife one day went up to him and handed him the Star Child. Like a child, and he cradled it, and then carefully wrapped it, and then and packaged it for shipment.
+Tons and tons of material. But his Kubrick's wife one day went up to him and handed him the Star Child. Like a child, and he cradled it, and then carefully wrapped it, and then and packaged it for shipment.
 
 [00:29:07] Adam:  
 So,
@@ -1445,7 +1445,7 @@ At 17 years old.
 Yeah,
 
 [00:36:50] Will:  
-and were his parents like art, arts, artisans, or craftsmen, or anything like? Do we know?
+And were his parents like art, arts, artisans, or craftsmen, or anything like? Do we know?
 
 [00:36:55] Adam:  
 I don't know. He's from Brooklyn.

@@ -611,7 +611,7 @@ And you would, who's Judy Greer?
 Great Judy Greer is a as a actress who is a wonderful actress. She was on Californication, but she's been oh she played the
 
 [00:12:51] Norm:  
-she's the secretary in Arrested Development.
+She's the secretary in Arrested Development.
 
 [00:12:52] Will:  
 Does she play the girlfriend, the secret girl on Truman Show?
@@ -821,7 +821,7 @@ The Rock.
 You mean the wedding singer or the wedding planner?
 
 [00:18:51] Will:  
-wedding planner? The J Lo movie.
+Wedding planner? The J Lo movie.
 
 [00:18:53] Adam:  
 The J Lo
@@ -1124,7 +1124,7 @@ Dude. Totally.
 I was so bummed that like it was a key part. It's a Small
 
 [00:25:06] Adam:  
-part. I know. No, and she's actually she's a fantastic actress. If you want to see some great acting by a lovely bevy of female actresses, is a wonderful Joan Allen, Kevin Costner movie called The Upside of Anger, which is actually a terrific and serious little movie about a difficult mom and a bunch of daughters, and Kevin Costner plays his signature slotted role. He's been slow cooking forever. That of a washed up sports dude.
+Part. I know. No, and she's actually she's a fantastic actress. If you want to see some great acting by a lovely bevy of female actresses, is a wonderful Joan Allen, Kevin Costner movie called The Upside of Anger, which is actually a terrific and serious little movie about a difficult mom and a bunch of daughters, and Kevin Costner plays his signature slotted role. He's been slow cooking forever. That of a washed up sports dude.
 
 [00:25:35] Will:  
 Oh yeah, that is baseball, hockey.

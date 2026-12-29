@@ -1286,7 +1286,7 @@ No, no, no, no.
 Oh, okay,
 
 [00:25:56] Adam:  
-it was directed by a guy named Friedman. Something Friedman.
+It was directed by a guy named Friedman. Something Friedman.
 
 [00:25:58] Will:  
 There was a period of time that that he was in that wrong period of time when people weren't sure what music videos are they short films.

@@ -923,7 +923,7 @@ Well. That's how. That's how, like the that Sherlock Holmes movie that famously 
 Right, the fight scenes.
 
 [00:20:53] Will:  
-boxing boxing.
+Boxing boxing.
 
 [00:21:03] Norm:  
 Yes, which the slow mo guys, Gavin Free was a camera operator on.

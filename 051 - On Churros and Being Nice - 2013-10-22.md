@@ -755,7 +755,7 @@ And there are also some really balanced and super intelligent people, and I real
 I just I think one of the things that Reddit has done really well is given. People, the people who are willing to invest the time to make a community good,
 
 [00:19:47] Adam:  
-right?
+Right?
 
 [00:19:47] Will:  
 The tools that they need to moderate that community. So there is the popularity vote, popularity contest aspect of Reddit that's great - the upvotes and downvotes - and then there is also another layer of people on top of each subreddit that say, " Hey, we're the ones who are keeping this conversation, the directing this conversation, so it goes the way we want to go." And I think that's really important.
@@ -779,7 +779,7 @@ The most intelligent comment could be buried there because it's not reached that
 If I get -
 
 [00:20:28] Adam:  
-if you are going to go read through the comments, you are going to go read through them. I don't think that. I think there are a lot of different ways to sort, and giving the user a power to sort them in the way that they choose is really good. But I don't think you should. I think what is going to be the most useful comment is going to change. To whoever happens to be reading them, but I do think one of the moderators on Metafilter Cortex. I just remember her posting something in a very passionate discussion, and the passionate discussions on Metafilter happen to be are often things like the gender issues tend to be a very passionately debated subject, and also a place where humor might not be recognized as humor.
+If you are going to go read through the comments, you are going to go read through them. I don't think that. I think there are a lot of different ways to sort, and giving the user a power to sort them in the way that they choose is really good. But I don't think you should. I think what is going to be the most useful comment is going to change. To whoever happens to be reading them, but I do think one of the moderators on Metafilter Cortex. I just remember her posting something in a very passionate discussion, and the passionate discussions on Metafilter happen to be are often things like the gender issues tend to be a very passionately debated subject, and also a place where humor might not be recognized as humor.
 
 [00:21:15] Will:  
 Right.
@@ -902,7 +902,7 @@ Worked up over,
 And at the same time, the people for a fairly long time, I was in the don't read the comments school, which is as somebody who puts video of himself on the internet is a healthy thing to do. I
 
 [00:24:22] Adam:  
-never read the comments about myself. I can, I, you know, what Chris Hardwick calls it, cutting.
+Never read the comments about myself. I can, I, you know, what Chris Hardwick calls it, cutting.
 
 [00:24:26] Will:  
 Well, we don't have somebody has to read the comments, or else they'd just be all Nazi stuff on our site. But the like the fact that I don't remember where I was going with it. Now I'm sorry, I started thinking about cutting myself. I was like, wow! I'd much rather do that than read YouTube comments all day.
@@ -998,7 +998,7 @@ Yeah.
 In their email and in comments on every article that they write, including people posting their home addresses, phone numbers, personal information, identifying information, everything. It's this is that's a totally different thing than what we've been talking about, and this is absolutely stalking abuse,
 
 [00:28:22] Will:  
-monstrous behavior,
+Monstrous behavior,
 
 [00:28:23] Adam:  
 Monstrous behavior, and it's something that's rampant on the web. And when we're talking about people being protected and anonymous, it's it is one of the things that's upsetting me the most these days.
@@ -1010,7 +1010,7 @@ Well, it's the thing when I when Google came out and said, " Hey, if you want to
 Absolutely. Well, this is one of the things I really liked about Twitter at the very beginning, and still do, is that because when I get very few super negative comments or even abusive comments on Twitter,
 
 [00:29:04] Will:  
-and just to be clear, always welcome constructive criticism.
+And just to be clear, always welcome constructive criticism.
 
 [00:29:07] Adam:  
 Always welcome constructive criticism.

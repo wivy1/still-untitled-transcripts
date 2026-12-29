@@ -92,7 +92,7 @@ It's you know the naming a kid thing. I think we've talked about this before, bu
 Oh,
 
 [00:01:12] Will:  
-like there is a lot of pressure to not stick a kid with a bad name. Like you don't want a
+Like there is a lot of pressure to not stick a kid with a bad name. Like you don't want a
 
 [00:01:16] Adam:  
 It's pronounced Ozwipe.
@@ -152,7 +152,7 @@ Because you don't want negative feedback at that point. You have no hesitation.
 We came, so we found out early it was twins. Then we found out they were both boys, and we had one girl's name picked out and two boys' names picked out. Okay. The oh right, so I don't generally say my kids' names on air, so I won't this time. Wow, this that discussion ends up sort of
 
 [00:02:59] Will:  
-yes, pretty short. Hit a wall.
+Yes, pretty short. Hit a wall.
 
 [00:03:02] Adam:  
 One son is named after a famous 1940s film character, and the other is named after Sam Neill's first major television role in the '80s.
@@ -518,7 +518,7 @@ But wait, wait, wait. Where is that going? Oh, Marlowe. Yeah. So Marlowe, Chandl
 Sin City is a is the character he plays in Sin City is Marlowe, right? Maybe a little more violent and a little less thinky, but
 
 [00:16:54] Adam:  
-yeah, yeah, yeah, indeed,
+Yeah, yeah, yeah, indeed,
 
 [00:16:55] Will:  
 Very Marlowe esque. One of the things like. I people I think a lot of times people get upset about adaptations because they don't they change plot points or they change the small details without like I think the mark of a really great adaptation is something that captures the essence of what makes the original source material great not necessarily that at the end the this guy ends up with this girl and the bad guy dies by falling off of the edge of a cliff
@@ -857,7 +857,7 @@ I mean, and. Elektra: Assassin. So Elektra is a character, a girlfriend of Dared
 And to call her a girlfriend of Daredevils is she's is her character,
 
 [00:26:03] Will:  
-not the typical Marvel girlfriend.
+Not the typical Marvel girlfriend.
 
 [00:26:04] Adam:  
 She is one of the most badass of badass comic book characters. And Frank Miller, when he had the power to do whatever he wanted, which is great for the world because he should be able to do whatever he wants, even though he's a Republican nut job. When Frank Miller got power, he was working with all of his favorite illustrators, and he did this unbelievable version of a separate graphic novel of Elektra in eight issues with the amazing illustrator Bill Sienkiewicz, which was one of the first graphic novels that got me into comic books as a high art form, not even a pretender to it. It is an amazing set. Read it; it's wonderful. Her character speaks two words in all of in the entire graphic novel.

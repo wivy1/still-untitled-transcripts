@@ -53,7 +53,7 @@ I have a model kit for making a complete Dr. Theopolis upstairs.
 You missed a window when your sons were younger to make them dress up as Tweety and Dr. Theopolis
 
 [00:00:43] Adam:  
-and Doctor The- Well, so the one thing that I will say about your opening question is I didn't hear anything after the words Erin Gray.
+And Doctor The- Well, so the one thing that I will say about your opening question is I didn't hear anything after the words Erin Gray.
 
 [00:00:51] Will:  
 So it was a formative show for you. It was
@@ -437,7 +437,7 @@ He wrote Chronicle.
 Yes. Uh,
 
 [00:08:07] Adam:  
-right. Max is so Max wrote the secret. He said the secret, untold history of MythBusters is that Adam keeps losing weight and looking younger and getting more hair as the seasons progress. And I was like, " I love you," and he says, " I'm only if -" He's. I won't tell that joke. Anyway. The fact is, yeah, I've I've managed to lose about 30 pounds over the last two. Is it 2014? Yeah. Two and a half years. What's
+Right. Max is so Max wrote the secret. He said the secret, untold history of MythBusters is that Adam keeps losing weight and looking younger and getting more hair as the seasons progress. And I was like, " I love you," and he says, " I'm only if -" He's. I won't tell that joke. Anyway. The fact is, yeah, I've I've managed to lose about 30 pounds over the last two. Is it 2014? Yeah. Two and a half years. What's
 
 [00:08:38] Norm:  
 your one secret trick?
@@ -536,7 +536,7 @@ That's that that that's a tough 10 pounds. Considerable. That's the 10 pounds. T
 Well, 200 was I. I 200 was the heaviest I've been, and I was at 200 for really most of MythBusters. 195, 200. So I worked to get down to 180, and then 180 became like this wall, and I just started really. I started weighing myself every day, again, not with the goal of like achieving something, but just noticing my patterns of what I was eating and what it was doing and changing things
 
 [00:12:33] Norm:  
-after you use the bathroom.
+After you use the bathroom.
 
 [00:12:34] Adam:  
 What's that?
@@ -590,7 +590,7 @@ Well, and also counting calories only helps if you are eating the if you eat the
 secret ingredient, always butter,
 
 [00:14:34] Adam:  
-always butter,
+Always butter,
 
 [00:14:34] Will:  
 But -

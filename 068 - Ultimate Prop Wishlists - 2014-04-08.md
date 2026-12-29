@@ -305,7 +305,7 @@ You haven't watched it yet.
 No,
 
 [00:07:10] Norm:  
-we can't talk about it.
+We can't talk about it.
 
 [00:07:11] Adam:  
 I'll tell you what happened. Is my son Thing One decided to get into Lost, and the last two months he's watched the entire series of Lost, and we sat down and watched the finale. We he said, " Will you watch an episode with me?" And I said, " Where are you?" He said, " I'm in the middle of season two." And I said, " I will watch the season three opener with you, because that is awesome."
@@ -434,7 +434,7 @@ Yes.
 In our conspiracy theory. let it let it
 
 [00:10:34] Adam:  
-wash over you.
+Wash over you.
 
 [00:10:41] Will:  
 Oh, I see. I thought you were going to say that secretly Ferris was was actually really dying, and that was his last day.
@@ -749,7 +749,7 @@ Wow.
 And if I do, I'll just give you the other one
 
 [00:15:51] Norm:  
-because Playmates did sell them. Yeah, $25. Yes, I'll buy one.
+Because Playmates did sell them. Yeah, $25. Yes, I'll buy one.
 
 [00:15:55] Adam:  
 They're functionally they look great and they make great sounds, but the lights are shit.
@@ -779,7 +779,7 @@ The costume.
 Just to be clear, hold on, you already have a DL-44, which is one of
 
 [00:16:17] Norm:  
-yes,
+Yes,
 
 [00:16:17] Will:  
 Like if you're looking at
@@ -833,7 +833,7 @@ And that's not a very expensive kit. Next time I see it in the junkyard, I'll le
 Let me know. But I think that I mean it kind of doubles as a hand prop because it was that great promo still where Tony Stark, Robert Downey Jr. , is holding it,
 
 [00:17:36] Adam:  
-and it's got the grease pencil writing on it. It's wonderful.
+And it's got the grease pencil writing on it. It's wonderful.
 
 [00:17:38] Unknown speaker:  
 Exactly.
@@ -1037,7 +1037,7 @@ Uh, No, they have aged well, and I'm not exactly sure about what that. Okay, I s
 Yeah.
 
 [00:21:41] Adam:  
-and the Enterprise D is that they droop, and you can’t to build tooling to mold a three foot Millennium Falcon is hundreds of thousands of dollars, It's really crazy expensive.
+And the Enterprise D is that they droop, and you can’t to build tooling to mold a three foot Millennium Falcon is hundreds of thousands of dollars, It's really crazy expensive.
 
 [00:22:05] Will:  
 And They'll sell what 5,000 of them at most.
@@ -1097,7 +1097,7 @@ Which is close enough for camera, super lovely, high detailed with a gorgeous pa
 Yeah.
 
 [00:24:23] Adam:  
-ready to shoot tomorrow. But it's not going to match in every single detail, every bit of gear from the you know Tamiya Flakvierling, blah blah blah.
+Ready to shoot tomorrow. But it's not going to match in every single detail, every bit of gear from the you know Tamiya Flakvierling, blah blah blah.
 
 [00:24:31] Norm:  
 Wow. So my question to you is, because you've acquired and you've built so much,
@@ -1304,7 +1304,7 @@ They do, but it's what they sell a. Weta sells a super limited edition, incredib
 Well, because they’re made by their master swordsmith,
 
 [00:29:53] Adam:  
-and they should be. I do not begrudge them that price, but I am not going to spend that.
+And they should be. I do not begrudge them that price, but I am not going to spend that.
 
 [00:29:53] Will:  
 So, Aragorn sword. Okay, go to the rings.

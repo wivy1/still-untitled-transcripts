@@ -701,7 +701,7 @@ True Detective,
 Woody Harrelson and Matthew McConaughey, and it's a they're Southern Louisiana State cops, basically state detectives,
 
 [00:11:54] Adam:  
-state detectives.
+State detectives.
 
 [00:11:56] Will:  
 And it seems like this is the story. I mean, the thing that they're setting up. I've only watched the first episode too. Norm has devoured all three of them. Gina and I watched the first episode, and we hardly ever roll straight into the second, like marathon stuff, just because I like to stretch things out. And you know, the lesson I learned from Jon Hamm is that delayed gratification is much better than instant gratification. So, but we both looked at it.
@@ -1058,13 +1058,13 @@ Really,
 I it felt like okay, so we're inculcating my boys with some really good old movies, and they've watched a good portion of Fincher, and I thought it was time I should watch Seven. I mean, it's really gruesome, but they like the horror movies; they could totally take it, and they totally loved it. Loved it. I mean, was really great to sit and watch their reaction when you know,
 
 [00:19:18] Will:  
-yeah,
+Yeah,
 
 [00:19:19] Norm:  
 Seven is pop Fincher thriller at his perfect moment. You have to introduce your kids to Seven before Zodiac. Cause Zodiac, you need to,
 
 [00:19:27] Adam:  
-oh yeah,
+Oh yeah,
 
 [00:19:28] Norm:  
 Have digested Fincher,
@@ -1082,7 +1082,7 @@ Oh, it's so good. So I had to turn, I had to leave during part of Seven, and it 
 Hear about story
 
 [00:19:45] Adam:  
-and hear that story again and sit through that. And the actors, their actors are all so good. And so I got to the end of True Detectives. Wait, what was the other thing that we watched that was really? Oh, right, we watched Top of the Lake. My wife and I finished all seven episodes of Top of the Lake, which is Jane Campion's series with starring Elisabeth Moss from Mad Men. And it's phenomenal. It's really beautiful. It is gorgeously shot, gorgeously acted. Holly Hunter's incredible in it, and Jane Campion is truly one of the world's great directors. The plot falls apart to such a degree, and like the first three episodes, you're like, " What's going on?" And in the third, second, four episodes, the last four, you're like, it slowly gets worse and worse. And there's some, you're like, " What is going on?" I mean, really, it makes made me mad.
+And hear that story again and sit through that. And the actors, their actors are all so good. And so I got to the end of True Detectives. Wait, what was the other thing that we watched that was really? Oh, right, we watched Top of the Lake. My wife and I finished all seven episodes of Top of the Lake, which is Jane Campion's series with starring Elisabeth Moss from Mad Men. And it's phenomenal. It's really beautiful. It is gorgeously shot, gorgeously acted. Holly Hunter's incredible in it, and Jane Campion is truly one of the world's great directors. The plot falls apart to such a degree, and like the first three episodes, you're like, " What's going on?" And in the third, second, four episodes, the last four, you're like, it slowly gets worse and worse. And there's some, you're like, " What is going on?" I mean, really, it makes made me mad.
 
 [00:20:34] Will:  
 Would the characters start being dumb?
@@ -1127,7 +1127,7 @@ Someone's spitting up blood at Act Four.
 Chekhov's bloody mucus.
 
 [00:21:26] Adam:  
-not a single episode of Law and Order SVU occurs without the words vaginal tearing I'm really convinced that they occur in every single episode.
+Not a single episode of Law and Order SVU occurs without the words vaginal tearing I'm really convinced that they occur in every single episode.
 
 [00:21:26] Norm:  
 or rape kit

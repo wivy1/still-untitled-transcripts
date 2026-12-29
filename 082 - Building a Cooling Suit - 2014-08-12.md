@@ -146,7 +146,7 @@ Yes.
 And we get a lot of feedback on videos, but usually it's all over the place. There's people that are angry with us for something. There's people that like it. On that alien, the alien suit cosplay walk, which was interesting, because the other walk you did, which will be up soon on the site,
 
 [00:03:36] Adam:  
-yes,
+Yes,
 
 [00:03:36] Will:  
 Was a, I think you said one of the more comfortable walks you've ever done.
@@ -701,7 +701,7 @@ Which was my casual walk around on Saturday.
 So, you should explain this
 
 [00:26:28] Adam:  
-after we did the podcast on Saturday. I went and spent about three hours out on the floor by myself. Actually, my kids came with me. Thing one and Thing two were working for us at this year's Comic Con. They were very helpful, but I wanted to really get the feel of the whole floor, so I spent about three hours on the floor.
+After we did the podcast on Saturday. I went and spent about three hours out on the floor by myself. Actually, my kids came with me. Thing one and Thing two were working for us at this year's Comic Con. They were very helpful, but I wanted to really get the feel of the whole floor, so I spent about three hours on the floor.
 
 [00:26:48] Will:  
 Which you do pretty much every year.

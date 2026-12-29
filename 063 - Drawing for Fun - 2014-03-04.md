@@ -101,7 +101,7 @@ I'm not even sure either. Except that there was not a huge terrible musical numb
 Yes, I don't. I can't pronounce it. He sure couldn't. He
 
 [00:01:25] Adam:  
-got him completely wrong. This is the woman who you might have seen her. She plays the girlfriend in Enchanted, but in fact, her her she's amazing because she originated the role of Elphaba in Wicked on Broadway opposite Kristin Chenoweth.
+Got him completely wrong. This is the woman who you might have seen her. She plays the girlfriend in Enchanted, but in fact, her her she's amazing because she originated the role of Elphaba in Wicked on Broadway opposite Kristin Chenoweth.
 
 [00:01:25] Will:  
 Oh, Okay.
@@ -413,10 +413,10 @@ I saw the Bill Murray Harold Ramis thing. I thought that was very sweet.
 That was awesome. And as soon as I saw, and I don't know what's going on between Steve McQueen and his writer, but Steve McQueen did this sort of this
 
 [00:07:18] Will:  
-like a sarcastic old
+Like a sarcastic old
 
 [00:07:19] Adam:  
-boy clap. While yeah, and his the screenwriter of Twelve Years a Slave did not thank
+Boy clap. While yeah, and his the screenwriter of Twelve Years a Slave did not thank
 
 [00:07:24] Norm:  
 Steve McQueen.

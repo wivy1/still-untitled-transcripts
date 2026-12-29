@@ -53,7 +53,7 @@ There are some treasures up there to be sure.
 Yeah,
 
 [00:00:58] Adam:  
-and I grew up with two amazing attics. My grandmother had a pair of crawl spaces. Again, not a euphemism. In her house in Snedens Landing, New York, and my parents had also.
+And I grew up with two amazing attics. My grandmother had a pair of crawl spaces. Again, not a euphemism. In her house in Snedens Landing, New York, and my parents had also.
 
 [00:01:11] Will:  
 So when you say crawl spaces, you mean below the house?
@@ -299,16 +299,16 @@ There is a - We should do an article about this because there are some fairly im
 Its like official funny money,
 
 [00:07:00] Adam:  
-and it's accurate enough that it has been successfully passed many many times. And the Secret Service does not like that. So their film money is undergoes a lot of restrictions, and
+And it's accurate enough that it has been successfully passed many many times. And the Secret Service does not like that. So their film money is undergoes a lot of restrictions, and
 
 [00:07:12] Norm:  
-this is related. But it's a teaser for a video that we have coming up on Tested in a couple of weeks. But we visited a prop place on our way down to Comic Con,
+This is related. But it's a teaser for a video that we have coming up on Tested in a couple of weeks. But we visited a prop place on our way down to Comic Con,
 
 [00:07:20] Unknown speaker:  
 Oh, right,
 
 [00:07:21] Adam:  
-right? Right.
+Right? Right.
 
 [00:07:21] Norm:  
 And they had a room that had a vault behind like bars of just stacks of it must have been several hundred million dollars in fake money wrapped in perfect. And it was just like
@@ -677,7 +677,7 @@ And all of that
 Was that practical?
 
 [00:18:37] Will:  
-yeah that was yeah but the video was on the site.
+Yeah that was yeah but the video was on the site.
 
 [00:18:40] Adam:  
 Excuse me.
@@ -860,19 +860,19 @@ I'm so scared.
 Yeah, that's interesting because the Godzilla stuff was so much of a post World War II, not to get like intellectual and stuff, but like the symbolism,
 
 [00:25:04] Will:  
-criticism,
+Criticism,
 
 [00:25:04] Norm:  
-and and you know and and destruction,
+And and you know and and destruction,
 
 [00:25:08] Will:  
-post nuclear world,
+Post nuclear world,
 
 [00:25:09] Norm:  
 Nuclear war, yeah,
 
 [00:25:09] Adam:  
-yeah,
+Yeah,
 
 [00:25:09] Norm:  
 And it evokes all that stuff, but its celebrated now, and we have all this you know like 9/11 imagery when we talk about Superman and
@@ -908,7 +908,7 @@ Right, they're all plot points.
 So you're Reasonably assured that the city is relatively empty, except for well, when Charlie's running from the
 
 [00:26:08] Norm:  
-and it's like this idea of like you know here's our safe zones and just like the wall, it's a false sense of security. Uh huh. But it's done in a very secure satirical way.
+And it's like this idea of like you know here's our safe zones and just like the wall, it's a false sense of security. Uh huh. But it's done in a very secure satirical way.
 
 [00:26:16] Unknown speaker:  
 Well, it's a metaphor for terrorism.
@@ -992,7 +992,7 @@ I guess that's it. This has been our half-hour total
 We're just gonna talk.
 
 [00:28:08] Adam:  
-rave about Pacific Rim.
+Rave about Pacific Rim.
 
 [00:28:12] Norm:  
 Subscribe to our podcast.

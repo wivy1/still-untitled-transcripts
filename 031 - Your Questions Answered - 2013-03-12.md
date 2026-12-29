@@ -449,7 +449,7 @@ Well, no, the Volvo 245 that I wrote about in Wired last year with clouds all ov
 Really?
 
 [00:15:14] Adam:  
- right? Like that just smell.
+ Right? Like that just smell.
 
 [00:15:16] Will:  
 So, what describe what's the smell?
@@ -575,7 +575,7 @@ To flush it out.
 Wow.
 
 [00:19:13] Adam:  
- which could be awesome. I again,
+ Which could be awesome. I again,
 
 [00:19:14] Will:  
 You'll smell like French fries everywhere you go.
@@ -746,7 +746,7 @@ Yeah, because I was much more prepared to go when I was 19.
 Yeah.
 
 [00:24:49] Will:  
-to manage living by myself than I was 18.
+To manage living by myself than I was 18.
 
 [00:24:51] Adam:  
 Yeah. My wife went to state for two years before figuring out where she wanted to go, and I, we have several friends in the Bay Area who did that. Come go to a community college for a couple of years just to figure it out.

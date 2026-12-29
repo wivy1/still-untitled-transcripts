@@ -20,10 +20,10 @@ And he's Norm again. We are Will-less tonight.
 Yeah. Will had to take care of some some family
 
 [00:00:25] Adam:  
-family business
+Family business
 
 [00:00:26] Norm:  
-business, which is important. But we're podcasting after a short hiatus.
+Business, which is important. But we're podcasting after a short hiatus.
 
 [00:00:31] Adam:  
 After a short... It's been there's been a lot going on.
@@ -569,7 +569,7 @@ A lot of people, when they see cosplayers, whether it's at Comic Con or Dragon C
 Yes, they totally do.
 
 [00:21:24] Norm:  
-or craft, or sell masks and helmets and stuff. Etsy is a great place for that.
+Or craft, or sell masks and helmets and stuff. Etsy is a great place for that.
 
 [00:21:30] Adam:  
 Etsy is a fantastic place for that. You can also buy patterns. You can also download. Often, many people I've been finding when I've been looking up Admiral Nelson's uniform, I found lots of sites devoted to Regency era clothing, in which the sites would have hundreds of clothing patterns you could just download and try sewing yourself with guides and step-by-step directions on how to do it.

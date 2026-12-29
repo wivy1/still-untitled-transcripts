@@ -443,7 +443,7 @@ Yes, no, no, no. They both did. I guess I'm specifically going towards the matte
 He did a ton of matte paintings in the first Batman. I mean, all of Gotham was a matte painting,
 
 [00:15:26] Adam:  
-and I mean, it's also because I also look. The other reason I go to bat for Brazil is while I think Anton Furst is a great production designer, he designed the first Batman film. I think that the design work on Gilliam's Brazil is so much better along the same lines.
+And I mean, it's also because I also look. The other reason I go to bat for Brazil is while I think Anton Furst is a great production designer, he designed the first Batman film. I think that the design work on Gilliam's Brazil is so much better along the same lines.
 
 [00:15:44] Will:  
 Well, Gilliam has a different like. Gilliam shoots stuff that's weird in a way. Even even like when he makes a relatively straight movie like 12 Monkeys. Like that movie is shot in such a spectacularly weird way,

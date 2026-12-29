@@ -41,7 +41,7 @@ And I said that I didn't really have any, but I was wrong. What you're holding,
 You're holding,
 
 [00:00:16] Will:  
-you're holding a thing that I hadn't really appreciated how much I covet, and at what a high level.
+You're holding a thing that I hadn't really appreciated how much I covet, and at what a high level.
 
 [00:00:16] Adam:  
 Here that is my magnesium aluminum alloy bladed Kill Bill sword made by my friend Jason Blakey.
@@ -149,7 +149,7 @@ That is.
 How in the hell was she holding the sword on her back? That's all I want to know.
 
 [00:03:00] Norm:  
-we are I confirm two degrees away from someone who would know absolutely.
+We are I confirm two degrees away from someone who would know absolutely.
 
 [00:03:04] Adam:  
 Okay.
@@ -269,7 +269,7 @@ It makes base even though you've seen the movie, it makes the reveal of the daug
 This is something,
 
 [00:05:52] Will:  
-but she doesn't. She still, she never knows that she's chasing the daughter.
+But she doesn't. She still, she never knows that she's chasing the daughter.
 
 [00:05:52] Adam:  
 No.
@@ -413,7 +413,7 @@ What? Yeah, what does that that mean? Is that a drug thing?
 I don’t know.
 
 [00:09:06] Norm:  
-don't know. What?
+Don't know. What?
 
 [00:09:06] Adam:  
 Freaky cops. It says freaky cops.
@@ -626,7 +626,7 @@ No, no, no,
 Okay,
 
 [00:13:52] Adam:  
-and it's just come out. So, somewhere 2001, 2002, he started making it. I mean, most people must know this story, but he cast a six-year-old boy as the lead, and the film was about him growing up. And so they got together every year for a couple of weeks with a cast that includes Patricia Arquette, Ethan Hawke. And Lorelei Linklater, Richard Linklater's daughter.
+And it's just come out. So, somewhere 2001, 2002, he started making it. I mean, most people must know this story, but he cast a six-year-old boy as the lead, and the film was about him growing up. And so they got together every year for a couple of weeks with a cast that includes Patricia Arquette, Ethan Hawke. And Lorelei Linklater, Richard Linklater's daughter.
 
 [00:14:15] Norm:  
 Oh my! What a revelation!
@@ -848,7 +848,7 @@ Right,
 And then with makeup for the family. But this meta awareness of as you watch it, you realize that these are actors that have done things with their lives, and then also come back and to have the role right into it and to embody those characters immediately. Again,
 
 [00:21:32] Adam:  
-well, I mean, and Patricia Arquette said that was the easy part. She said they understood these characters so deeply, just getting right into them. Plus, watching their bodies and faces change over a you know over a decade, Ethan Hawke does so well at playing cool dad at the beginning and sort of not cool dad anymore at the end.
+Well, I mean, and Patricia Arquette said that was the easy part. She said they understood these characters so deeply, just getting right into them. Plus, watching their bodies and faces change over a you know over a decade, Ethan Hawke does so well at playing cool dad at the beginning and sort of not cool dad anymore at the end.
 
 [00:21:52] Will:  
 Like Dirtbag being a dad.
@@ -968,7 +968,7 @@ He totally does.
 At the one of the final scenes, last scene with him in it, where they have their father to son moment at the rock club, it's so powerful, and
 
 [00:24:40] Adam:  
-and you know it's so powerful, and yet his character is still a little bit full of shit, and yet still saying all this great stuff. Like it's Hawke just plays it as it lays, right? I mean, his body's older; he's not trying to hide that it's older. In fact, he puts on this amazingly terrible haircut that's just fabulous for someone who I'm sure, if you met him, you'd be like, Jesus Christ, that dude is one handsome dude. I mean, he plays it down so nicely.
+And you know it's so powerful, and yet his character is still a little bit full of shit, and yet still saying all this great stuff. Like it's Hawke just plays it as it lays, right? I mean, his body's older; he's not trying to hide that it's older. In fact, he puts on this amazingly terrible haircut that's just fabulous for someone who I'm sure, if you met him, you'd be like, Jesus Christ, that dude is one handsome dude. I mean, he plays it down so nicely.
 
 [00:25:07] Norm:  
 There are two things in the filmmaking I thought that was really smart. One is the music; we had to call that out, and that was probably, I mean, the music was done at the end,
@@ -1145,7 +1145,7 @@ Was the boy involved with writing stuff too, or was
 I think they were all contributed.
 
 [00:29:55] Adam:  
-well? He would ask him about stuff that he was going through, also, and we've built that stuff in so that the kid had some real markers to work from.
+Well? He would ask him about stuff that he was going through, also, and we've built that stuff in so that the kid had some real markers to work from.
 
 [00:30:03] Will:  
 Because I was going to say it's hard. When I was in my mid 20s, I could look back and remember what it was like to be 17 years old through the lens of 10 years of time.
@@ -1193,7 +1193,7 @@ Well, but think of how hard it is to come in,
 Yeah, could you imagine?
 
 [00:31:11] Will:  
-eight years into a 12 year thing, and be like, oh, you're fucking Oliver now, cousin of the Bradys.
+Eight years into a 12 year thing, and be like, oh, you're fucking Oliver now, cousin of the Bradys.
 
 [00:31:17] Norm:  
 The other thing, and I started by saying that his daughter is a revelation. Is watching it, I wanted the same movie from the female perspective because I think that would have been things

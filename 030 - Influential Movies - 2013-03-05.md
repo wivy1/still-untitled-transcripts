@@ -203,7 +203,7 @@ I'm have to go home and show the baby Pulp Fiction. I wonder what she'll think.
 You know, the
 
 [00:06:27] Will:  
-dad of the year.
+Dad of the year.
 
 [00:06:28] Adam:  
 So if I think we should explain that we started out thinking, and this is a segue about in movie influences, because it's a question that came up.

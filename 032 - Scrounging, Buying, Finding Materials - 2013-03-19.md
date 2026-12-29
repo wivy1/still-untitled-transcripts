@@ -128,7 +128,7 @@ Well, or sheets of rubber that other shapes were punched out of scraps of plywoo
 Yeah,
 
 [00:03:00] Adam:  
-because I've been pulled over by the cops, and they're just, it's a boring distraction for them to pull you over and check your ID for wandering around empty parts of town in the middle of the night.
+Because I've been pulled over by the cops, and they're just, it's a boring distraction for them to pull you over and check your ID for wandering around empty parts of town in the middle of the night.
 
 [00:03:11] Will:  
 But you take your ski mask off when they pull you over, right?
@@ -245,7 +245,7 @@ Now there's a danger here.
 Yeah.
 
 [00:06:00] Will:  
-because you can turn into a hoarder if you're not careful.
+Because you can turn into a hoarder if you're not careful.
 
 [00:06:02] Adam:  
 Into a hoarder. I have. I'm a long-term high-functioning hoarder.
@@ -398,7 +398,7 @@ And
 Stale French fries, if you dig deep enough in the seats,
 
 [00:10:15] Adam:  
-stale French fries. But it's a great, great resource for really inexpensive robotic stuff, especially given that save your budget and spend it on a $20 Arduino, and then when you want to power stuff with it, man, you know, that's the place to go.
+Stale French fries. But it's a great, great resource for really inexpensive robotic stuff, especially given that save your budget and spend it on a $20 Arduino, and then when you want to power stuff with it, man, you know, that's the place to go.
 
 [00:10:30] Will:  
 Get a solenoid and a motor for $20.

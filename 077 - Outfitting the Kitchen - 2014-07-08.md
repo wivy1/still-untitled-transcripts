@@ -83,7 +83,7 @@ He wrote a biography of Adams that was the first thing I read by Neil Gaiman whe
 Yeah,
 
 [00:02:02] Will:  
-and. It's called " Don't Panic." It's the story of the BBC radio plays and the books that were written simultaneously, and how that whole thing's. It's a fantastic read. If you want to find out more about Hitchhiker's Guide, first go listen to the radio plays because they're wonderful. You can get them on Audible or Amazon.
+And. It's called " Don't Panic." It's the story of the BBC radio plays and the books that were written simultaneously, and how that whole thing's. It's a fantastic read. If you want to find out more about Hitchhiker's Guide, first go listen to the radio plays because they're wonderful. You can get them on Audible or Amazon.
 
 [00:02:20] Adam:  
 I have never listened to them. I've read all the books twice, but I've never listened to the radio plays.
@@ -266,10 +266,10 @@ A colander is a colander. They're all going to work pretty much the same.
 Well, and a lot of times on the kitchen stuff, you'll see. Like, I know, for example, America's Test Kitchen, who does great kitchen product reviews. People they have a wonderful testing lab. Highly recommend. Like, if you need a resource beyond this podcast, which you do if you want to learn how to cook,
 
 [00:07:25] Adam:  
-yeah,
+Yeah,
 
 [00:07:26] Will:  
-then you should subscribe to Cook's Illustrated, which is the magazine,
+Then you should subscribe to Cook's Illustrated, which is the magazine,
 
 [00:07:29] Adam:  
 which is one of the great magazines ever written. Every time it shows up, I curl up in the bath with it for a good hour and a half and think about stuff to cook.
@@ -338,7 +338,7 @@ And does that apply also to the kitchen where you can do most with the essential
 It's um yeah it's about time management because you really could do almost anything you wanted with a set of measuring spoons, a measuring cup, a few bowls, and some basic utensils
 
 [00:10:19] Will:  
-like and like a skillet and a frying pan, and a pot. Yeah, you can do
+Like and like a skillet and a frying pan, and a pot. Yeah, you can do
 
 [00:10:22] Adam:  
 95% of what you'd need to do with that. And to be clear and to be sure, as you'd expect, my wife and I have bought a lot of kitchen gadgets over the years.
@@ -368,10 +368,10 @@ Parchment and wax paper are both always haves.
 Totally, and a really inexpensive way to make your cleanup really trivial, etc., etc. I personally am addicted to little tiny cups,
 
 [00:11:22] Will:  
-finger cups,
+Finger cups,
 
 [00:11:23] Adam:  
-finger cups for creating the mise en place for a recipe. So the way my wife and I cook, she cooks more than I do. She is the much better cook, and so frequently I will be her prep cook. And the way I prep for her is, she'll hand me a recipe, and I will line up every single ingredient in the order in that it's written, and literally down to the butter, and I'll get it to room temperature, and it's all sitting water, pinch of salt. It's all lined up in little bowls, so all she has to do is dunk, dunk, dunk, dunk, dunk, dunk, dunk, and roll.
+Finger cups for creating the mise en place for a recipe. So the way my wife and I cook, she cooks more than I do. She is the much better cook, and so frequently I will be her prep cook. And the way I prep for her is, she'll hand me a recipe, and I will line up every single ingredient in the order in that it's written, and literally down to the butter, and I'll get it to room temperature, and it's all sitting water, pinch of salt. It's all lined up in little bowls, so all she has to do is dunk, dunk, dunk, dunk, dunk, dunk, dunk, and roll.
 
 [00:11:57] Will:  
 Just to be clear, that's how most restaurants work too. You do all your prep work. The difference is that they have the shared ingredients for all the stuff that they're making in one or two or three stations, but. It lets you work much more efficiently. Like so, I mean, I think the first place to start is a good knife.
@@ -434,7 +434,7 @@ I actually, you know what? I went out and I bought a fry cutter.
 Really, like the
 
 [00:13:59] Adam:  
-one of those, yeah. And it's actually not a brilliant one. It wasn't that expensive. It was not a brilliant one. I actually want to buy a better one because. I did some. We had a top chef style competition fundraiser at our house last year for my kid's school, and I researched a bunch of different methods and tried five different ones to hone in an ideal recipe for sweet potato fries. And the fry cutter is absolutely critical for this
+One of those, yeah. And it's actually not a brilliant one. It wasn't that expensive. It was not a brilliant one. I actually want to buy a better one because. I did some. We had a top chef style competition fundraiser at our house last year for my kid's school, and I researched a bunch of different methods and tried five different ones to hone in an ideal recipe for sweet potato fries. And the fry cutter is absolutely critical for this
 
 [00:14:31] Will:  
 Because you have to have them the same size.
@@ -1058,7 +1058,7 @@ Wow!
 Not just good, but the taste juxtapositions are like a restaurant quality where you are like there’s a little nut and then a little tang on the top of it instead of like what I make, which is all like it's purple and mushy
 
 [00:29:39] Will:  
-salt. Yeah, I can taste salt. Cookbooks are tough, like especially if you are starting out. I think everybody's parents gave them the Better Homes and Gardens, the Red Checkerboard.
+Salt. Yeah, I can taste salt. Cookbooks are tough, like especially if you are starting out. I think everybody's parents gave them the Better Homes and Gardens, the Red Checkerboard.
 
 [00:29:51] Adam:  
 Yeah, yeah,
@@ -1097,10 +1097,10 @@ Absolutely. Now, at the top end, you could go with Thomas Keller.
 Oh yeah,
 
 [00:30:23] Adam:  
-who's incredible at explaining in great detail both the method and the science of what you are doing. So it's not like you have to parse a tremendous amount of like, like I don't know what he means by this. He'll actually tell you. But they're not simple recipes like when his cookbook Ad Hoc at Home, which is supposedly his simple recipes, it's like there’s not a single one of those without 30 ingredients,
+Who's incredible at explaining in great detail both the method and the science of what you are doing. So it's not like you have to parse a tremendous amount of like, like I don't know what he means by this. He'll actually tell you. But they're not simple recipes like when his cookbook Ad Hoc at Home, which is supposedly his simple recipes, it's like there’s not a single one of those without 30 ingredients,
 
 [00:30:43] Will:  
-four days of prep. You have to start by going out to the farm and getting the meat fresh from the cow. Crime. Alice Waters' Art of Simple Food or Art of Simple Cooking, I can't remember, is a it's a classic cookbook. It is the exact opposite of Tom of the Thomas Keller book. It's three, maybe four ingredients per recipe. It's here’s how to poach a piece of salmon and then there’s a lot of it. It's very Berkeley in a lot of ways,
+Four days of prep. You have to start by going out to the farm and getting the meat fresh from the cow. Crime. Alice Waters' Art of Simple Food or Art of Simple Cooking, I can't remember, is a it's a classic cookbook. It is the exact opposite of Tom of the Thomas Keller book. It's three, maybe four ingredients per recipe. It's here’s how to poach a piece of salmon and then there’s a lot of it. It's very Berkeley in a lot of ways,
 
 [00:30:43] Adam:  
 Yeah.
@@ -1502,22 +1502,22 @@ Oh, wow
 I maybe didn't use a big enough pot
 
 [00:39:22] Adam:  
-maybe I think the flexibility of the steel is a key part of this but I'm not positive about that but there's Julia sent me another one the other day of somebody peeling an entire
+Maybe I think the flexibility of the steel is a key part of this but I'm not positive about that but there's Julia sent me another one the other day of somebody peeling an entire
 
 [00:39:22] Will:  
-toilet brush -
+Toilet brush -
 
 [00:39:22] Adam:  
-bucket full of potatoes -
+Bucket full of potatoes -
 
 [00:39:22] Will:  
-yes, I’m gonna bring it up -
+Yes, I’m gonna bring it up -
 
 [00:39:22] Adam:  
 with a toilet brush -
 
 [00:39:22] Will:  
-we have to try it -
+We have to try it -
 
 [00:39:22] Adam:  
 On a drill -
@@ -1550,10 +1550,10 @@ He took a drywall mud bucket and put the put a 10 pounds of potatoes in there
 And filled it with water
 
 [00:39:54] Will:  
-yep and just let her rip
+Yep and just let her rip
 
 [00:39:56] Adam:  
-and with it with a toilet brush on the end of a drill and it's just you could see him cycling and the water was brown at first and then it got cleaner and literally like four minutes they were all perfectly peeled
+And with it with a toilet brush on the end of a drill and it's just you could see him cycling and the water was brown at first and then it got cleaner and literally like four minutes they were all perfectly peeled
 
 [00:40:07] Will:  
 It was amazing I'm gonna try it we'll try it
@@ -1568,7 +1568,7 @@ I think on that note, we're going to.
 Toilet brush is the most and strangest of your kitchen implements, and yet
 
 [00:40:18] Will:  
-twine,
+Twine,
 
 [00:40:19] Adam:  
 Twine, uh huh.

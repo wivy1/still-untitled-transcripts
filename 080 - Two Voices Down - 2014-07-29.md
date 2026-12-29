@@ -296,7 +296,7 @@ Yeah, so it's all these people that, individually, we had met separately and had
 And one,
 
 [00:09:54] Adam:  
-there's a guy we got to put up on the site. Brian Mix, did you get to see him?
+There's a guy we got to put up on the site. Brian Mix, did you get to see him?
 
 [00:09:58] Norm:  
 No,
@@ -590,13 +590,13 @@ I mean, that’s the other thing I love about coming to Comic Con is I get to me
 Yeah,
 
 [00:17:41] Adam:  
-you're doing it for the right reasons. So there, I know there are stars who are really, really big and they come in to do their thing and pump their thing and get the hella back out again, and that's fine, right? There's a whole engine here that's about that.
+You're doing it for the right reasons. So there, I know there are stars who are really, really big and they come in to do their thing and pump their thing and get the hella back out again, and that's fine, right? There's a whole engine here that's about that.
 
 [00:17:55] Will:  
 Well, and I mean, if you're Brad and Angelina, you can't like you get in the normal elevator, you're gonna get killed. So,
 
 [00:17:55] Adam:  
-but I Jamie and I did Jamie and I was were surprise guests on Zach Levi's Nerd HQ mystery panel yesterday, along with some amazing people like Breckin Meyer and Colin Ferguson and Nathan Fillion, and we had so much fun. It was just like a solid hour of just laughing hysterically. And these guys are all guys that love the con, that love the community.
+But I Jamie and I did Jamie and I was were surprise guests on Zach Levi's Nerd HQ mystery panel yesterday, along with some amazing people like Breckin Meyer and Colin Ferguson and Nathan Fillion, and we had so much fun. It was just like a solid hour of just laughing hysterically. And these guys are all guys that love the con, that love the community.
 
 [00:18:26] Norm:  
 So let's talk about the actual convention because you did some walking incognito, and we'll have videos of that. But what were things that you saw that you got to see?

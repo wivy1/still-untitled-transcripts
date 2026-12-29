@@ -335,7 +335,7 @@ They went through customs in L.A. and then got in a plane and flew to San Franci
 Did you? What
 
 [00:09:05] Norm:  
-instructions? They could have left. Dropped off in L.A. and that's it. That's the last few of them. No, no, Become celebrities of their own.
+Instructions? They could have left. Dropped off in L.A. and that's it. That's the last few of them. No, no, Become celebrities of their own.
 
 [00:09:12] Adam:  
 Thing two, knew enough to pull Kevin Mitnick's business card out of his wallet before going through customs in L.A.
@@ -371,7 +371,7 @@ When did you start that? I mean, I don't mean to get into like parenting busines
 When did I start flying them alone? I think the first time they flew by themselves, they flew up to Seattle to see their maternal grandmother, Noni.
 
 [00:10:13] Will:  
-and was
+And was
 
 [00:10:13] Adam:  
 Might have been nine.
@@ -443,7 +443,7 @@ It's very gate to gate and it's very thorough.
 If you have to transfer, they take you as I did this as a child. They took me to a little room someplace where they had cartoons and like 15 different age kids, and we had to wait in limbo. And then when it's time to go board the plane, we went back to the gate and when we were on the next plane,
 
 [00:11:30] Norm:  
-airports don't lose children.
+Airports don't lose children.
 
 [00:11:31] Will:  
 I maybe sometimes, but you think you'd hear it on the news if they did.
@@ -455,10 +455,10 @@ Well, well, so at a certain age, they start to get old enough to fly by themselv
 And it's also depending on the kid too, right? I mean. Like
 
 [00:11:48] Adam:  
-it depends on
+It depends on
 
 [00:11:49] Will:  
-depends on your feeling about your child, right?
+Depends on your feeling about your child, right?
 
 [00:11:51] Adam:  
 Of course, it depends on your parents' feeling about their kids' ability to manage going to the airport. But when thing one had to go to do something, I can't even remember what he had to do. Oh, he was going away for a meditation camp. He does a meditation camp a couple times a year.
@@ -1214,7 +1214,7 @@ And not just for you, but for everybody on the team.
 Exactly.
 
 [00:38:11] Will:  
-because a lot of people.
+Because a lot of people.
 
 [00:38:15] Adam:  
 Exactly. Exactly. I actually got a nice at the end when we met when we saw the Queen show. The tour promoter Paul Dainty, who is the co-promoted the tour with our tour promoter Magic Space down in Australia. Paul brought me back into his office at the end of the Queen show and introduced me to Brian May, which was totally amazing.
@@ -1268,7 +1268,7 @@ You met Elvis after that, right? Jesus.
 And Hadfield's Hadfield said, " You got to listen to it." Hadfield's wife, sorry, Helena, said, " You have to listen to it." The reading of it,
 
 [00:40:00] Norm:  
-audio book.
+Audio book.
 
 [00:40:00] Adam:  
 The audio book is fantastic. Apparently, so I'm gonna download it and listen to it. Okay.

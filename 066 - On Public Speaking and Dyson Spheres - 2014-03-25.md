@@ -500,7 +500,7 @@ Well, the tendency is to write for what you know, not write for what your audien
 And so, frankly, I think that my keynote address at XOXO conference a couple of years ago is an example of a talk where I had a great point, and I just didn't establish it or develop it enough to drive it home. And I plan to work on that.
 
 [00:10:53] Will:  
-it's on the site, by the way. If you want to check it out,
+It's on the site, by the way. If you want to check it out,
 
 [00:11:13] Adam:  
 Yeah, no, I've watched it a couple of times. I think the South by One, while I went through it a little quick, and I think that there are there’s a couple of good reasons for that. One is that halls like that are really dead, and I mean, sound wise, I can't hear the audience at all.
@@ -926,7 +926,7 @@ Know more about this topic.
 Yes,
 
 [00:28:50] Norm:  
-we did shoot premium video.
+We did shoot premium video.
 
 [00:28:50] Will:  
 Yes, Thanks, Norm.
@@ -938,7 +938,7 @@ At South by Southwest an interview right after your immediate response, right af
 It was
 
 [00:28:50] Will:  
-very cool. Raw reactions.
+Very cool. Raw reactions.
 
 [00:29:06] Norm:  
 Raw reactions. It's on the site right now. Just click the link below or in the annotations.

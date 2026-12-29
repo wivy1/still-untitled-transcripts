@@ -134,7 +134,7 @@ Well, all right. So where were we at? You...
 Oh yes, yeah, so there's a...
 
 [00:03:22] Adam:  
-stitching to make a large photograph.
+Stitching to make a large photograph.
 
 [00:03:24] Norm:  
 Yes. It's called the Brenizer method, and this guy invented it to do wedding photography. So if you shoot in manual and you shoot the very low, a wide aperture,
@@ -332,7 +332,7 @@ On what?
 There's only 13 episodes. They're all famous episodes,
 
 [00:07:55] Adam:  
-right? But. This is the episode where Jayne, the warmongering tough guy, gets this goofy hat from his mom or his grandmother.
+Right? But. This is the episode where Jayne, the warmongering tough guy, gets this goofy hat from his mom or his grandmother.
 
 [00:08:03] Will:  
 I can't remember.
@@ -353,7 +353,7 @@ Absolutely, and so I'm, like I said, you know, it has been a craft project since
 Yeah,
 
 [00:08:55] Adam:  
-people have been making them, and recently 20th Century Fox reached out and said to, they started shutting down the Etsy...
+People have been making them, and recently 20th Century Fox reached out and said to, they started shutting down the Etsy...
 
 [00:09:03] Will:  
 Yeah, so they started shutting down the Etsy sellers. They sent, they basically nastygrammed them, so they sent them cease and desists in much the same way that 20th Century. I mean, so...
@@ -485,7 +485,7 @@ But we don't know if there was perhaps one that was doing a much larger scale or
 Contracted through.
 
 [00:15:30] Will:  
-and they're making them in China or something like that. I feel like the whole crafts thing, in that case, it's almost it's borderline folk art when you're dealing with, for example, the person who made the mobile that's hanging above my baby's crib also makes one that has superheroes on it. It has like a little felt sewn Captain America and Hulk. You can get an Avengers one, you can get a Justice League one. I but it's such a one off small volume product. That I feel like it's the kind of thing you'd go to a crafts fair and buy, and it's it should be fair game as a result.
+And they're making them in China or something like that. I feel like the whole crafts thing, in that case, it's almost it's borderline folk art when you're dealing with, for example, the person who made the mobile that's hanging above my baby's crib also makes one that has superheroes on it. It has like a little felt sewn Captain America and Hulk. You can get an Avengers one, you can get a Justice League one. I but it's such a one off small volume product. That I feel like it's the kind of thing you'd go to a crafts fair and buy, and it's it should be fair game as a result.
 
 [00:16:01] Norm:  
 And they don't call it as long as they don't infringe on that trademark, you know, the brand Avengers, and they call you know
@@ -593,7 +593,7 @@ So wake up, legal departments. We know that you guys work hard and that you're s
 Yeah.
 
 [00:18:56] Adam:  
-but you need to understand a little bit more about this before you start sending these nasty grams.
+But you need to understand a little bit more about this before you start sending these nasty grams.
 
 [00:19:03] Will:  
 It's not like people were selling stormtrooper head.

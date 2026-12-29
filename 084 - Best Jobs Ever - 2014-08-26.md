@@ -398,7 +398,7 @@ Yeah, I think it's arbitrary, but it just has to be decided.
 Okay,
 
 [00:12:17] Adam:  
-and then the animator follows that. The shooter follows that. Okay, this goes on top. This goes underneath. And every frame has a set of assembly instructions.
+And then the animator follows that. The shooter follows that. Okay, this goes on top. This goes underneath. And every frame has a set of assembly instructions.
 
 [00:12:29] Will:  
 Wow,
@@ -809,7 +809,7 @@ In college, and that's why I got really bad grades. So,
 But you had a good bank account.
 
 [00:25:57] Norm:  
-but it was a great great learning experience. But yeah,
+But it was a great great learning experience. But yeah,
 
 [00:26:00] Will:  
 But you all, and then your first 20,000.
@@ -860,7 +860,7 @@ He was like this tall
 I couldn't drive
 
 [00:26:45] Will:  
-yeah had to get a ride from his mom to work
+Yeah had to get a ride from his mom to work
 
 [00:26:47] Norm:  
 that was like three years ago cute but you every job teaches you something different
@@ -872,7 +872,7 @@ Absolutely
 You take away because no no managers are the same
 
 [00:26:59] Adam:  
-no managers are the same and everyone has their weaknesses but yeah it's your response to that stuff that really is is important and that's actually something that I try and let my kids know that how you do this now. Is shaping how you'll do it later. So let me tell you from my experience: if you start out making lists with little boxes you can check, boy, you'll be ahead of the game later on.
+No managers are the same and everyone has their weaknesses but yeah it's your response to that stuff that really is is important and that's actually something that I try and let my kids know that how you do this now. Is shaping how you'll do it later. So let me tell you from my experience: if you start out making lists with little boxes you can check, boy, you'll be ahead of the game later on.
 
 [00:27:24] Norm:  
 This is the best thing ever. Working multiple jobs.
@@ -959,7 +959,7 @@ It was, yeah, I did things that were scary.
 When you are immortal, you can do anything,
 
 [00:30:22] Adam:  
-right? God, don't you? It's, I mean, it's particularly the thing with me and my kids being 15. It's like I know you feel like you are immortal. I know you feel like there's just like endless things.
+Right? God, don't you? It's, I mean, it's particularly the thing with me and my kids being 15. It's like I know you feel like you are immortal. I know you feel like there's just like endless things.
 
 [00:30:35] Will:  
 You need to teach them what real pain is. It's the only way to be make them safe. So it's the Paul Muad'Dib thing where you put the hand in the pain box. This is what.

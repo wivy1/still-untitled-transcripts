@@ -1094,7 +1094,7 @@ Mm-hmm.
 Okay - so
 
 [00:27:08] Norm:  
-so yeah, come to our party. And even if you can't make it, we're doing a special offer right now on the site where if you subscribe to membership, you're going to get this really cool art print that Adam designed that's related to something that's going to be unveiled at the party.
+So yeah, come to our party. And even if you can't make it, we're doing a special offer right now on the site where if you subscribe to membership, you're going to get this really cool art print that Adam designed that's related to something that's going to be unveiled at the party.
 
 [00:27:08] Adam:  
 Yeah.

@@ -26,7 +26,7 @@ It looked like you were you know
 Everyone sees my head. Vogue
 
 [00:00:30] Will:  
-done done we can't do any more or the YouTube police come and get us.
+Done done we can't do any more or the YouTube police come and get us.
 
 [00:00:34] Adam:  
 Joey is a Swiss Army knife. That's what Joey is.
@@ -233,7 +233,7 @@ No, we make our buns from scratch, but I will tell you that. And are you thinkin
 Yeah, I'm gonna do. Well, it's 50-50 because we're with all the baby food in the freezer. We're pretty maxed on freezer space right now,
 
 [00:09:02] Adam:  
-right?
+Right?
 
 [00:09:02] Will:  
 So, and it requires a fair amount of freezer because you freeze like 50 buns.
@@ -416,7 +416,7 @@ A lot of people buy a jacket that's one size too big for them,
 Mm-hmm.
 
 [00:15:47] Adam:  
-and that's a terrible , terrible crime. You can't do that.
+And that's a terrible , terrible crime. You can't do that.
 
 [00:15:50] Will:  
 Well, I mean, I have a little bit more around the middle than maybe you guys do. So I've got to be careful that I don't end up looking like the Michelin Man or something if I get too too too snug along the waistline.
@@ -713,7 +713,7 @@ I don't think I've ever seen Beastmaster.
 Oh, see, when I was growing up, and when I was growing up. HBO stood for Hey, Beastmaster’s on,
 
 [00:32:07] Will:  
-isn't all I know about Beastmaster. I know from filching my father's Playboys. If I had to guess, because the girl from - oh, Tanya Roberts - Charlie’s Angels was in it, right? Yeah, that's everything I know about Beastmaster.
+Isn't all I know about Beastmaster. I know from filching my father's Playboys. If I had to guess, because the girl from - oh, Tanya Roberts - Charlie’s Angels was in it, right? Yeah, that's everything I know about Beastmaster.
 
 [00:32:17] Adam:  
 Yeah, Tanya Roberts, the fourth angel, or maybe even the fifth, if I'm not incorrect.

@@ -191,7 +191,7 @@ kind of sets the same kind of hits, but it is a an absolute ride. It starts with
 Oh,
 
 [00:03:46] Will:  
-it's the weather girl
+It's the weather girl
 
 [00:03:47] Adam:  
 to die for.
@@ -863,10 +863,10 @@ Yeah yeah it's totally astonishing. I’ll also say something else I really like
 Like she wasn't wearing a diaper man
 
 [00:24:36] Adam:  
-she wasn't wearing a diaper. Hadfield said you know I don't look nearly that good when I get out of a spacesuit and I totally get that he didn't say that it bothered him very much but you know even though she gets out and she's in shorts and a tank top I won't say that she's not a beautiful woman because she totally is but they didn't make it a T and A shot
+She wasn't wearing a diaper. Hadfield said you know I don't look nearly that good when I get out of a spacesuit and I totally get that he didn't say that it bothered him very much but you know even though she gets out and she's in shorts and a tank top I won't say that she's not a beautiful woman because she totally is but they didn't make it a T and A shot
 
 [00:24:56] Will:  
-oh it was a T and A it was an IMAX 80-foot-tall
+Oh it was a T and A it was an IMAX 80-foot-tall
 
 [00:24:58] Norm:  
 No no no it was
@@ -1505,7 +1505,7 @@ Well, he's not going to say.
 Yeah, he's not going to say. So it's whatever you want it to be. I personally want her to survive, so that's the way I accept it. No,
 
 [00:41:35] Will:  
-you reject my reality and make your own. Okay, I see how.  it is.
+You reject my reality and make your own. Okay, I see how.  it is.
 
 [00:41:38] Adam:  
 Don't use my own catchphrases against me. I actually had to say that to my mom. Mom, don't use my catchphrases. Mom, don't use my own catchphrases against me.
@@ -1733,7 +1733,7 @@ Oh, nice. Always well done. You taught me the secret of IMAX 3D movies.
 Sitting in the back,
 
 [00:46:49] Will:  
-sitting in the back, in the middle.
+Sitting in the back, in the middle.
 
 [00:46:51] Adam:  
 I so here is the thing: this is I am normally a control freak, and Norm said I'll get the tickets, and I was like, I am not going to ask where we're sitting. I know that Norm has this shit wired, and we got there, and you were like, we're second from the back, and I thought, wow, I am going to trust Norm entirely. He knows what's what, and he's looked it up, and it was great. It was really great. I found yes, I have found some IMAX movies like overwhelming, looking like this, and from the back, you are getting. You're getting the whole screen in your vision.

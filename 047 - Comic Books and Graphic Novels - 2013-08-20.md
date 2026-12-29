@@ -23,13 +23,13 @@ It's almost like we've done it 60 or 70 times right now. I wonder how many. I do
 Somebody knows,
 
 [00:00:13] Will:  
-but I'm sure the internet knows. Yeah, it feels like something's real. We were just talking about stuff.
+But I'm sure the internet knows. Yeah, it feels like something's real. We were just talking about stuff.
 
 [00:00:23] Norm:  
 Yes, all our Comic Con videos. I want to tell people are on the site now. So if they're by the time they watch this,
 
 [00:00:29] Will:  
-they'll be there.
+They'll be there.
 
 [00:00:30] Adam:  
 The flash mob,
@@ -161,7 +161,7 @@ Right, right. Jack Ripper goes crazy.
 So he also plays Doctor Strangelove,
 
 [00:04:25] Will:  
-right?
+Right?
 
 [00:04:25] Adam:  
 The German scientist working for the military government, and he also plays Merkin Muffley, the president of the United States.
@@ -293,7 +293,7 @@ Yeah,
 And that led me to. I have in my collection everything Frank Miller has ever written,
 
 [00:08:23] Norm:  
-even the new Holy War one.
+Even the new Holy War one.
 
 [00:08:25] Adam:  
 No, I am. I am. Holy Terror? I updated about every about every year.
@@ -572,7 +572,7 @@ Just like if you watch like a BBC television show they're not going to drag it o
 Three episodes of Sherlock,
 
 [00:15:02] Norm:  
-maybe a year or two, and that's it. And then you can buy the compendium.
+Maybe a year or two, and that's it. And then you can buy the compendium.
 
 [00:15:06] Adam:  
 It's, I will also say that it, I grew up with comics being a key part of my childhood because my dad was obsessed with early American comics, and so I early on was deeply inculcated with things like. Krazy Kat, drawn by George Herriman in the '10s and '20s and '30s, and is one of the most beautiful comics. Super surreal. Herriman spent a ton of time in the American Southwest. They're semi mystical but totally absurdist, almost like surrealist.
@@ -590,7 +590,7 @@ Even before the [unclear: world / one]?
 Long before and totally influenced. I mean, if you talk to Art Spiegelman, you talk to Chris Ware, you talk to Dan Clowes, they would all say Krazy Kat is a primordial and vital influence, just alongside Winsor McCay, Little Nemo, and all of that early early American Sunday Sunday spreads
 
 [00:15:59] Will:  
-pre pre superhero business.
+Pre pre superhero business.
 
 [00:16:01] Adam:  
 Absolutely, yeah. So I grew up with that. I also grew up strangely. One of my dad's best friends when growing up was the art director of the New Yorker, and so I grew up with a lot of New Yorker cartoonists like William Steig and Sempé and Roz Chast and folks like that coming over for dinner. In fact, in one of my parents', in the house I grew up in, for the longest time, in the bathroom, all the art in one of the downstairs bathrooms was birthday cards to my folks from New Yorker cartoonists. It was like the coolest art collection.
@@ -1244,7 +1244,7 @@ Yeah. Well, we read his kids' book.
 Yeah,
 
 [00:30:15] Will:  
-it's like the Good Night Story for the baby every night.
+It's like the Good Night Story for the baby every night.
 
 [00:30:18] Adam:  
 The skeleton book?
@@ -1319,7 +1319,7 @@ Can make
 People do things.
 
 [00:32:26] Will:  
-it's Preacher is supernatural and very gritty and raw, and awful things happen to awful people. It's real good.
+It's Preacher is supernatural and very gritty and raw, and awful things happen to awful people. It's real good.
 
 [00:32:34] Norm:  
 Robert Kirkman. Gotta give a shout out to his stuff. He writes without ends. Like for Robert Kirkman, Walking Dead creator.

@@ -197,10 +197,10 @@ It sputters, and then it just stops running. And the problem is, in a lot of car
 Yeah. so you like burn up seals or something,
 
 [00:03:49] Adam:  
-right? Burn up, it just fries itself, yeah, very quickly too. By the way -
+Right? Burn up, it just fries itself, yeah, very quickly too. By the way -
 
 [00:03:53] Will:  
-yeah,
+Yeah,
 
 [00:03:53] Norm:  
 But it's thrilling. We can't agree. I mean, however bad the practice is, to maximize your mileage,
@@ -428,7 +428,7 @@ I learned to drive in a little Toyota pickup truck.
 Yeah.
 
 [00:09:18] Adam:  
-my dad's pickup truck. There's a one of the highways around Manhattan. You're not allowed to drive trucks on. And my dad was driving into Manhattan, and he forgot, and so he's driving his little Toyota.
+My dad's pickup truck. There's a one of the highways around Manhattan. You're not allowed to drive trucks on. And my dad was driving into Manhattan, and he forgot, and so he's driving his little Toyota.
 
 [00:09:32] Will:  
 Like they don't let you drive pickup trucks on.
@@ -1106,7 +1106,7 @@ Man.
 It’s like, “You almost killed me, you old bastard.” So anyway -
 
 [00:28:11] Adam:  
-you know the for me personally, and I will admit that I had I I had a I had parents that I knew if I was in dire straits would help me out.
+You know the for me personally, and I will admit that I had I I had a I had parents that I knew if I was in dire straits would help me out.
 
 [00:28:11] Will:  
 Yeah.
@@ -1220,10 +1220,10 @@ Yeah, and I mean, look it's funny now that we're talking about terrible jobs. I 
 You've ridden in a supersonic jet before. Yeah, just to just be, haven't been to space yet, but you know,
 
 [00:33:36] Adam:  
-could could have. Yeah all of that being said I recognize that there are some people that have to suffer through those jobs, and that's really that's a rough thing, and I I want to you know I felt like it's important to acknowledge the privilege I had with my parents. I mean, it wasn't we weren't rich growing up, but we were. My mom was very frugal and managed things quite well, so that. We did have a little bit of luxury to work the things we
+Could could have. Yeah all of that being said I recognize that there are some people that have to suffer through those jobs, and that's really that's a rough thing, and I I want to you know I felt like it's important to acknowledge the privilege I had with my parents. I mean, it wasn't we weren't rich growing up, but we were. My mom was very frugal and managed things quite well, so that. We did have a little bit of luxury to work the things we
 
 [00:34:00] Will:  
-and literally the difference between having the bad job and knowing you're going to get out of it and not having a way out is that worst case you could have gone back to your parents' house in Tarrytown and they had a room for you.
+And literally the difference between having the bad job and knowing you're going to get out of it and not having a way out is that worst case you could have gone back to your parents' house in Tarrytown and they had a room for you.
 
 [00:34:00] Adam:  
 Oh, and I did.

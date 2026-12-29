@@ -302,7 +302,7 @@ I mean in the end, it was fascinating. None of us. There's a rare and perfect gr
 When we were kids, That has happened in our lifetime.
 
 [00:07:01] Adam:  
-lifetime.
+Lifetime.
 
 [00:07:01] Will:  
 When we were kids, if somebody called you a nerd or a geek or a dork, it usually was preceded by getting your underwear pulled up over your head.
@@ -557,10 +557,10 @@ I will also be at Maker Faire, speaking on Sunday in the middle of the day. I'm 
 And there'll be details at Maker Faire. If you're at Maker Faire, there'll be details. Where you can find out where you'll be and when,
 
 [00:14:01] Norm:  
-and we'll have
+And we'll have
 
 [00:14:02] Will:  
-and we'll have it on the site.
+And we'll have it on the site.
 
 [00:14:02] Norm:  
 Yes,
@@ -596,7 +596,7 @@ It’s it's it it's -
 It sells out.
 
 [00:14:19] Adam:  
-rivaling Comic Con in the actual size.
+Rivaling Comic Con in the actual size.
 
 [00:14:22] Will:  
 Last year we got we usually get there a couple hours early so that we can because they'll sneak us in we can walk around kind of scout out where we want to shoot and set up times and stuff with people and last year we were there and the part the main parking lot was already almost full by the time you know an hour and a half two hours before the gates opened on Saturday morning it's bananas
@@ -608,19 +608,19 @@ Crazy.
 It's a great event. If you're anywhere near the Bay Area, I think it's like $30 a person. Kids get in cheaper.
 
 [00:14:47] Adam:  
-and I ran into someone recently who asked me oh is it good for my seven or nine year old
+And I ran into someone recently who asked me oh is it good for my seven or nine year old
 
 [00:14:51] Will:  
 Yes.
 
 [00:14:51] Adam:  
-and I was like yes go there really you will blow your children's minds there's no age at which it's too young well we like a toddler might not No, there's still going to be unbelievable stuff. There’s still stuff for every age of kids.
+And I was like yes go there really you will blow your children's minds there's no age at which it's too young well we like a toddler might not No, there's still going to be unbelievable stuff. There’s still stuff for every age of kids.
 
 [00:15:03] Will:  
 As long as they can hold their own head up and focus at things more than three feet away. Your kids are probably in a perfect age.
 
 [00:15:09] Adam:  
-as long as they can hold their head up. Give them two $20s and send them out to the hot dog stand. You should be fine.
+As long as they can hold their head up. Give them two $20s and send them out to the hot dog stand. You should be fine.
 
 [00:15:13] Norm:  
 Yeah, sure.
@@ -629,7 +629,7 @@ Yeah, sure.
 Understand. So speaking of stars and rage and fun and all
 
 [00:15:14] Norm:  
-toys and merchandising.
+Toys and merchandising.
 
 [00:15:14] Will:  
 So we talked about the new set of the new trilogy.
@@ -827,7 +827,7 @@ io9 I think had this story, and it's true in past when you do these first reads,
 Yeah,
 
 [00:19:37] Norm:  
-and because you can have movies where two leads rarely encounter another, so there is an actress sitting between Harrison Ford and Carrie Fisher, and so the speculation is: is this young actress going to play their daughter?
+And because you can have movies where two leads rarely encounter another, so there is an actress sitting between Harrison Ford and Carrie Fisher, and so the speculation is: is this young actress going to play their daughter?
 
 [00:19:49] Adam:  
 Right. Oh yeah,
@@ -1139,7 +1139,7 @@ with way too much ridiculous exposition, right? Literally oh, there's an anomaly
 Hold on, it starts with like a secret mission or something. Yeah,
 
 [00:28:35] Norm:  
-starts with the run between him and Falcon.
+Starts with the run between him and Falcon.
 
 [00:28:38] Will:  
 He didn't jump. Did he have a parachute?
@@ -1205,7 +1205,7 @@ The fight scenes were also very well shot. There, you could actually see what wa
 That freeway fight. The -
 
 [00:30:36] Adam:  
-credit.
+Credit.
 
 [00:30:36] Unknown speaker:  
 Oh no!

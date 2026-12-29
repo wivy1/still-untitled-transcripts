@@ -611,7 +611,7 @@ And the materials, which was often one of the more difficult things to expense w
 Well, when I built shell, I built shelves a few months ago, and the materials were $500, $600,
 
 [00:17:31] Adam:  
-right?
+Right?
 
 [00:17:31] Will:  
 And I mean that's a fair amount of money for a set of kids' room shelves.
@@ -623,7 +623,7 @@ It's also a great, when you're a beginning maker, and I'm thinking of a guy or a
 Yeah,
 
 [00:17:50] Adam:  
-ask those near and dear to you for, "I'd like this saw."
+Ask those near and dear to you for, "I'd like this saw."
 
 [00:17:54] Will:  
 I promise I won't cut my fingers off if you get me the good saw, Mom.
@@ -731,7 +731,7 @@ Don't trust anyone that says you can do everything with a tool. The Leatherman, 
 Cutting,
 
 [00:22:02] Adam:  
-hard-edge model making and cutting. Those blades will go through your fingers really quickly. You've got to be very, very, very careful. I'm not someone who would say that a Dremel is one of the first tools you want because honestly, I can do tremendous amounts of shaping and sanding with an X-Acto knife and toilet, sorry nail files. Honestly, nail files of the foam nail files that you can buy at the beauty store of different grits from like 80 all the way up to 400. You buy a bunch of those 80 grit ones, and I use those more than almost any other sanding tool in my shop.
+Hard-edge model making and cutting. Those blades will go through your fingers really quickly. You've got to be very, very, very careful. I'm not someone who would say that a Dremel is one of the first tools you want because honestly, I can do tremendous amounts of shaping and sanding with an X-Acto knife and toilet, sorry nail files. Honestly, nail files of the foam nail files that you can buy at the beauty store of different grits from like 80 all the way up to 400. You buy a bunch of those 80 grit ones, and I use those more than almost any other sanding tool in my shop.
 
 [00:22:37] Will:  
 Well, the neat thing is they kind of bend and flex, so you can get up and on round edges and all sorts of stuff like that. Let's see, we talked about oh, X-Acto knife is another good one.
@@ -854,7 +854,7 @@ It's like the thing where you take the DVD out and you put the DVD in the box fo
 Yeah,
 
 [00:25:48] Will:  
-and then you have to backtrack through six months worth of, it's just don't put your tools back.
+And then you have to backtrack through six months worth of, it's just don't put your tools back.
 
 [00:25:52] Adam:  
 This Christmas, my wife asked for a toolkit for her.
@@ -863,7 +863,7 @@ This Christmas, my wife asked for a toolkit for her.
 Okay,
 
 [00:25:56] Adam:  
-so I put together a lovely toolkit for her. What's hilarious is it's become the most useful thing in our house because my tools don't stay in the house. I move them between the shop and work and all the stuff, and they're constantly in flux and motion. I have three or four sets of most things, but you know, when I need something in the house, this toolkit of my wife's, everything goes back in it when it's done, and it's always fully stocked. It has everything that we need.
+So I put together a lovely toolkit for her. What's hilarious is it's become the most useful thing in our house because my tools don't stay in the house. I move them between the shop and work and all the stuff, and they're constantly in flux and motion. I have three or four sets of most things, but you know, when I need something in the house, this toolkit of my wife's, everything goes back in it when it's done, and it's always fully stocked. It has everything that we need.
 
 [00:26:20] Will:  
 Wrenches, stuff like that. Box wrenches, maybe.
@@ -884,7 +884,7 @@ You mean if you open it upside down, then you have an incredible mess.
 Yeah, and they're all made in these big blow-molded things. They drive me crazy. I've never loved socket sets. I have always. I'm still struggling. I have designed the perfect transportable socket set carrier. I haven't revealed it to the world yet because I actually I want to
 
 [00:27:18] Will:  
-release on Kickstarter. Yeah,
+Release on Kickstarter. Yeah,
 
 [00:27:20] Adam:  
 I want to release it as a product because I think I've got something that no one else has figured out.
@@ -947,7 +947,7 @@ They are, and Tweezerman makes a pair that are honestly might they like almost l
 That's what we used when I was a kid. My grandfather was a watch repairer,
 
 [00:28:35] Adam:  
-right?
+Right?
 
 [00:28:35] Will:  
 And he we had tons of those.

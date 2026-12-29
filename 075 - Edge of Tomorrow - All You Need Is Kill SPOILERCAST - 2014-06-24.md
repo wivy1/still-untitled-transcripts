@@ -488,7 +488,7 @@ Yep.
 For example, Smith. I like that movie. It is a bad movie, but it is a likable bad movie. It's
 
 [00:10:24] Adam:  
-very likable. It is very likable. Vince Vaughn yelling at his mom, and Brad and Angelina are just - I mean - they're compelling no matter what. But the movie is plot-wise, oh, light as a feather.
+Very likable. It is very likable. Vince Vaughn yelling at his mom, and Brad and Angelina are just - I mean - they're compelling no matter what. But the movie is plot-wise, oh, light as a feather.
 
 [00:10:35] Will:  
 Couldn't agree more.
@@ -797,7 +797,7 @@ The twist is that he finally gets to where he thinks the Omega is, and it's not 
 Oh, the whole thing's a trap, just to draw him out, right? And
 
 [00:18:05] Adam:  
-they're trying to get him to where he thinks the Omega is, and then they're going to keep him alive,
+They're trying to get him to where he thinks the Omega is, and then they're going to keep him alive,
 
 [00:18:10] Will:  
 And drain his blood.
@@ -809,7 +809,7 @@ So that they screw his ability to reset the day.
 Yeah, and they're going to go. Yes,
 
 [00:18:14] Will:  
-so he has to die to reset the day.
+So he has to die to reset the day.
 
 [00:18:16] Adam:  
 Yes.
@@ -890,7 +890,7 @@ So my guess was that that was the ending, and then they're like, " Yeah, let's h
 Or my guess, right? Or my guess is that you know she dies, some sacrifice is made, right? And she has to die,
 
 [00:20:39] Adam:  
-right? Right?
+Right? Right?
 
 [00:20:39] Will:  
 Right? So hold on, it’s unclear what happens at the end?
@@ -956,7 +956,7 @@ Like, is it is this a situation where it takes hundreds of dozens of good guys, 
 No, they show many situations in which one one soldier can kill one mimic. But they're wearing this these exo suits,
 
 [00:22:10] Will:  
-right? They have to have the exo suits, yeah,
+Right? They have to have the exo suits, yeah,
 
 [00:22:12] Adam:  
 Right. And -

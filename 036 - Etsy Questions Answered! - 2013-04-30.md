@@ -11,7 +11,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam,
 
 [00:00:06] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:07] Will:  
 We are here again in the Tested office doing something a little different. Secret meeting was earlier this morning. We talked about that last week. We're gonna just get right into it this week. A few weeks ago, you talked to some folks at Etsy.
@@ -560,10 +560,10 @@ Elizabeth Ringwald asks, " Where do you feel the indie crafts movement is going,
 Well, it's funny, yeah. I don't. I can't see a future where we toss out mass-produced products. I don't
 
 [00:20:55] Will:  
-want. I don't want handmade toilet paper,
+Want. I don't want handmade toilet paper,
 
 [00:20:58] Adam:  
-artisanal -
+Artisanal -
 
 [00:20:59] Will:  
 Right.
@@ -656,7 +656,7 @@ Or they're engineered to make -
 To make you want more and eat as much as humanly possible. Yes,
 
 [00:25:26] Will:  
-that's we got to talk about that too. I mean,
+That's we got to talk about that too. I mean,
 
 [00:25:27] Adam:  
 We totally do. But it's not to say I'm anti mass production. I have been. I have worked in merchandising. I understand the process, and I think it has great benefits for humanity and society. But I think a proper balance of that with communities that you can walk through and things that you can buy from people that you know also is a huge and important and vital. Public good.
@@ -758,7 +758,7 @@ Conspiracy.
 I'm not sure if that's a definition of fascist, but you know,
 
 [00:29:21] Will:  
-parking meter fraud is the is aside from SEC fraud. Well, anyway,
+Parking meter fraud is the is aside from SEC fraud. Well, anyway,
 
 [00:29:26] Norm:  
 You have many things, that lovely Rita.
@@ -1016,7 +1016,7 @@ Well, we never set out to make an educational show, but I think where MythBuster
 You mean testing in the sit down and here is your Scantron form and
 
 [00:39:16] Adam:  
-yeah, exactly teaching to the test, right? Which is effectively the foundation of the debacle known as the No Child Left Behind Act, which should be called Behind Children Left Behind Act.
+Yeah, exactly teaching to the test, right? Which is effectively the foundation of the debacle known as the No Child Left Behind Act, which should be called Behind Children Left Behind Act.
 
 [00:39:26] Will:  
 We brought the average way down with that. It was yeah,

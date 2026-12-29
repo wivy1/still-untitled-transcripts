@@ -221,7 +221,7 @@ Yeah, yeah, yeah.
 And from there, as like 17 or 18 year-old Will like basically went to the library, the real library, not the high school library, and got everything,
 
 [00:03:51] Adam:  
-all of them.
+All of them.
 
 [00:03:51] Will:  
 And in the course of maybe four months, one summer, read. All the political books, all Hell’s Angels, which is a personal favorite, Rum Diaries, all the stuff that was
@@ -269,7 +269,7 @@ I think Where the Buffalo Roam is a better Hunter Thompson movie.
 I
 
 [00:04:38] Will:  
-but I love the Terry Gilliam movie.
+But I love the Terry Gilliam movie.
 
 [00:04:40] Adam:  
 Yeah, yeah. So I have a very similar experience with Thompson. I think I discovered him. My dad used to quote him, and he quote this one quote, which was. And it's a quote from Fear and Loathing, in which he says, " The Circus Circus Hotel and Casino is what all of America would be doing on Saturday nights if the Germans had won World War Two."
@@ -359,7 +359,7 @@ It's not Curse of Lono.
 It's one of the later camp. It's one of the later political collections,
 
 [00:06:48] Adam:  
-right? Right.
+Right? Right.
 
 [00:06:48] Will:  
 Because there's like four of those that end with.
@@ -395,7 +395,7 @@ I know, no.
 I can't believe we're talking about the esoterica of early '70s politics
 
 [00:07:16] Adam:  
-sorry
+Sorry
 
 [00:07:16] Will:  
 But no I mean his the descriptions of politicians and his unflinching way of calling bullshit on things that he thought were bullshit made him I mean at the time it was revolutionary now now everything that's come since has kind of reflected that I think
@@ -443,7 +443,7 @@ Right, and I mean, they couldn't be more different too, as authors, as chronicle
 Well, it's it shaped my view on our entire political system,
 
 [00:09:23] Adam:  
-absolutely,
+Absolutely,
 
 [00:09:23] Will:  
 Probably in a negative way.
@@ -596,7 +596,7 @@ yeah,
 like what the fuck is this drug-addled asshole doing on the plane with us? Because he's the guy that rolls on at the last minute, smelling of booze and weed and all sorts, and it really reshaped the way American politics is reported. But and then you also have to look at stuff like the Kentucky Derby essay,
 
 [00:15:31] Adam:  
-yeah,
+Yeah,
 
 [00:15:31] Will:  
 Which I want to say was called Fear and Loathing in Kentucky Derby, but I don't think that was it.
@@ -779,7 +779,7 @@ Wow. It's at any rate, it's a very fast read. It's super, super. You can sink yo
 Before you read that, though. It's important you learn a little bit about because it just jumps right in the deep end, right? And if you don't know who McGovern and Humphries, and Nixon...
 
 [00:19:56] Adam:  
-yes, oh yeah, you want to do a little.
+Yes, oh yeah, you want to do a little.
 
 [00:19:57] Will:  
 You need to do a little bit of research on like politics in 1971.
@@ -800,7 +800,7 @@ that was the thing that he and Nixon bonded over.
 Right? No,
 
 [00:20:11] Will:  
-he did Nixon.
+He did Nixon.
 
 [00:20:11] Adam:  
 It's college ball though that Nixon bonded.
@@ -821,7 +821,7 @@ which Thompson spends five pages going, " What do I do now that the most evil ba
 Can I love football after knowing that Nixon and I do this? It's amazing,
 
 [00:20:45] Adam:  
-and he really does. He's soul searching.
+And he really does. He's soul searching.
 
 [00:20:47] Norm:  
 I can't believe Nixon loves college football,
@@ -851,7 +851,7 @@ and when Nixon died, he had a is this a respected villain? Is this a respected n
 Yeah,
 
 [00:21:33] Will:  
-and it's the Nixon like the other mirror image. Look in the mirror: on one side is Hunter Thompson and the other side is Nixon.
+And it's the Nixon like the other mirror image. Look in the mirror: on one side is Hunter Thompson and the other side is Nixon.
 
 [00:21:41] Adam:  
 Well, and Nixon it's also Nixon's a complicated one. I swear to God, I'd vote for him today. The guy.

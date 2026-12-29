@@ -68,7 +68,7 @@ ATMs.
 Oh,
 
 [00:00:38] Norm:  
-he's an artist, designer, and the cool thing is they can program it so they know like your birthday, and so like when if you go to the ATM close to your birthday, you get a different graphic. You get like balloons or something.
+He's an artist, designer, and the cool thing is they can program it so they know like your birthday, and so like when if you go to the ATM close to your birthday, you get a different graphic. You get like balloons or something.
 
 [00:00:49] Will:  
 Oh,

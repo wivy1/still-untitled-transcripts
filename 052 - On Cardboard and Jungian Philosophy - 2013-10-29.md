@@ -524,16 +524,16 @@ Actually taking the price from one thing and putting it on another. That that wa
 Yeah,
 
 [00:17:07] Adam:  
-because I thought. It's got to be more complicated than stealing, otherwise they just call it stealing. Yeah, like why is there a term shoplifting when
+Because I thought. It's got to be more complicated than stealing, otherwise they just call it stealing. Yeah, like why is there a term shoplifting when
 
 [00:17:15] Norm:  
-doing the
+Doing the
 
 [00:17:15] Adam:  
-stealing?
+Stealing?
 
 [00:17:15] Norm:  
-you're lifting a sticker? And
+You're lifting a sticker? And
 
 [00:17:17] Adam:  
 Shoplifting must mean something more complicated.

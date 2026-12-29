@@ -248,7 +248,7 @@ Oh, that's cool.
 And I, on the Upper Hudson, about 35 miles north of New York City, 30 miles north of New York City, there's a big mountain called Hook Mountain. It is a very prominent feature. You can see it from my house in Tarrytown. You could also see it from West Point south on the river. Pretty sure you could see it from West Point and it is like a kind of a central geographic visual reference on the Hudson River. And many of the artists painted it. And my father found all these places that
 
 [00:06:33] Will:  
-so he used it as a point of reference, and then could kind of back into where the paintings were made. That's awesome.
+So he used it as a point of reference, and then could kind of back into where the paintings were made. That's awesome.
 
 [00:06:38] Adam:  
 But when he was first making the Jasper Cropsey film, before he made the Hudson River Artist School film we took a road trip up to the source of the Hudson, and we traveled up through New York to the Finger Lakes and to a place called Garnet Lake and Big Moose Lake, and we stayed. I can't even remember. I think it was like a two-week trip. Tons of driving, tons of staying in weird little lodges in the middle of nowhere, and I just remember it being really magical and really an amazing time.
@@ -278,7 +278,7 @@ The Wright-Patterson Air Force Base Museum, which is one of the great museums of
 I didn't know that
 
 [00:07:42] Will:  
-people would die and stuff would get donated to this to the city or the town or the county or whatever, and it seemed like it was more in the Southwest and the West. But like in Bishop, there's this county museum for whatever county Bishop, California is in, and this is in the Eastern Sierras, kind of between the Nevada border and the mountains. And it's just crazy stuff. So there's like old dentist tools from the turn of the century in the late 1800s from when they initially settled. There's train locomotives.
+People would die and stuff would get donated to this to the city or the town or the county or whatever, and it seemed like it was more in the Southwest and the West. But like in Bishop, there's this county museum for whatever county Bishop, California is in, and this is in the Eastern Sierras, kind of between the Nevada border and the mountains. And it's just crazy stuff. So there's like old dentist tools from the turn of the century in the late 1800s from when they initially settled. There's train locomotives.
 
 [00:08:07] Unknown speaker:  
 Yeah, yeah.
@@ -326,7 +326,7 @@ I know I spent a tremendous amount of time outside outdoors because of MythBuste
 Well, it's one of those things
 
 [00:09:28] Norm:  
-you turn kids into little monsters.
+You turn kids into little monsters.
 
 [00:09:30] Will:  
 Yeah,
@@ -347,7 +347,7 @@ I'd be down for that.
 Early on in MythBusters, we went and were present at Disney World for the opening of Mission Space, which was really quite special. I got to be at a party with like 300 people where Sugar Ray opened for the B-52s. Like it was a surreal night. I got really drunk with Marcia Brady. It was a crazy, crazy,
 
 [00:10:04] Will:  
-real Marcia Brady or Marcia?
+Real Marcia Brady or Marcia?
 
 [00:10:05] Adam:  
 No, no, no, Maureen McCormick.
@@ -572,7 +572,7 @@ You mean Tony Bourdain?
 Oh, sorry, Tony Bourdain. No,
 
 [00:17:15] Adam:  
-go to YouTube. Okay. Go to YouTube and search city, Bourdain Seattle. Yeah. Ah. That's it. It's really that's my wife's technique,
+Go to YouTube. Okay. Go to YouTube and search city, Bourdain Seattle. Yeah. Ah. That's it. It's really that's my wife's technique,
 
 [00:17:23] Adam:  
 and it has never steered us wrong, man.
@@ -677,7 +677,7 @@ Huh. Um, yeah, so that that kind of stuff is always fun.
 Travel more is
 
 [00:20:39] Adam:  
-travel more. Agreed. Agreed. Not enough travel happening, and the road trip. Yeah, I can't overstress how much fun the road trip was with my kids, and when I was a kid.
+Travel more. Agreed. Agreed. Not enough travel happening, and the road trip. Yeah, I can't overstress how much fun the road trip was with my kids, and when I was a kid.
 
 [00:20:48] Will:  
 Well, and an important part of it for me is to have a little bit of a schedule, but not so much that you can't. Add that extra day in Portland if you are having a good time, or whatever.

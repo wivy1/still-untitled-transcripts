@@ -185,10 +185,10 @@ I think it's the - I think that that is a symbol that the world is like wrapped 
 It's the perfect use of Jean Claude Van Damme. It's not like he hasn't been a spokesperson for commercials. There have been commercials. He's known for splits, and there have been like parodies and jokes made of him that he's guesting on, like lighthearted
 
 [00:02:45] Will:  
-stuff. It's been there've been Family Guy bits, I'm sure, about him doing splits,
+Stuff. It's been there've been Family Guy bits, I'm sure, about him doing splits,
 
 [00:02:48] Norm:  
-but this commercial takes him seriously. It takes Volvo. It's and
+But this commercial takes him seriously. It takes Volvo. It's and
 
 [00:02:52] Adam:  
 It's amazing, and it's totally amazing to watch. Yeah, could I have a little more volume in my headphones?
@@ -398,7 +398,7 @@ I came across a knife fighting video recently that I thought was very funny, and
 I'm sorry,
 
 [00:08:21] Adam:  
-if you want to see how hard knife fighting is, give a 10 year old a magic marker, and then try and stop them from leaving a mark on you. It'll show you how impossible all knife fighting techniques are.
+If you want to see how hard knife fighting is, give a 10 year old a magic marker, and then try and stop them from leaving a mark on you. It'll show you how impossible all knife fighting techniques are.
 
 [00:08:31] Norm:  
 A red magic marker, and that's where all the places you're cut.
@@ -692,7 +692,7 @@ So okay, so then for people who haven't been on tour, been to a tour show,
 Yeah,
 
 [00:15:56] Will:  
-what's the show? Is it is this an adult? Is this a provocative adults only night of entertainment like w00tstock?
+What's the show? Is it is this an adult? Is this a provocative adults only night of entertainment like w00tstock?
 
 [00:16:01] Adam:  
 We play our comedy Bugs Bunny style, so the adults can laugh at the jokes the kids don't get, and vice versa.
@@ -923,7 +923,7 @@ I want to find out.
 I you know I pictured Jamie like Leon the professional in a chair with his sunglasses on and a gun right here
 
 [00:25:07] Will:  
-just sitting there waiting. Oh, it's time. Okay.
+Just sitting there waiting. Oh, it's time. Okay.
 
 [00:25:09] Norm:  
 He's the Winter Soldier.
@@ -950,7 +950,7 @@ Poutine. Poutine. It's French fries and gravy. Why would you not like that?
 With cheese curds and. Let me just tell you, there is a restaurant
 
 [00:25:33] Will:  
-great.
+Great.
 
 [00:25:33] Adam:  
 But Julia, my wife, one of her methods for travel is where has Anthony? I must have said this before.
@@ -1004,7 +1004,7 @@ I've heard good things about Manitoba and Winnipeg.
 I've always wanted to go to Banff, and actually, one of the trips that I want to do with my family. It's in the middle. And there's like giant lodges there for the winter,
 
 [00:26:51] Will:  
-like the old kind with the big fireplace in the middle and a hole above it.
+Like the old kind with the big fireplace in the middle and a hole above it.
 
 [00:26:53] Adam:  
 Exactly.
