@@ -203,7 +203,7 @@ Oh, "Houston, we've had a problem."
 We've had a problem.
 
 [00:04:07] Will:  
-Outside Mission Control, on the wall in about six-inch letters, there's a, there's, there is the quote. They don't say - there's no - actually, it wasn't even there. It was at the Saturn rocket park across the street. They don't say, "Hey, Tom Hanks messed up the quote." It's just there for you to take note of and appreciate.
+Outside Mission Control, on the wall in about six-inch letters, there is the quote. They don't say - there's no - actually, it wasn't even there. It was at the Saturn rocket park across the street. They don't say, "Hey, Tom Hanks messed up the quote." It's just there for you to take note of and appreciate.
 
 [00:04:25] Adam:  
 I don't think that anyone at NASA, I really would be surprised if anyone at NASA is bothered by Hanks getting that quote slightly off from what it really was, given the amount of love and attention and beautiful narratives Hanks has rained down via NASA over the past 15 years.

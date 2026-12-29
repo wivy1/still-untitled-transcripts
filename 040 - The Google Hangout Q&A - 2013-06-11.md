@@ -224,7 +224,7 @@ Totally.
 Let's see. Kevin Ho wants to know, "Have you ever thought about making your own full-sized Dalek? Dalek?" I'm not a Doctor Who guy.
 
 [00:11:33] Adam:  
-I am. I must admit I have not thought about making a full-sized Dalek. It is not part of the - it's not part of the sci-fi universe that totally blows my dress up. It's - and it's only just out of ignorance. I - this - I haven't watched much Doctor Who. And that is a big giant prop. I mean, it's actually kind of shocking when you build your own R2-D2 to discover what a large footprint R2 actually requires. Yeah. I think the Dalek would be that times two.
+I am. I must admit I have not thought about making a full-sized Dalek. It's not part of the sci-fi universe that totally blows my dress up. And it's only just out of ignorance. I haven't watched much Doctor Who. And that is a big giant prop. I mean, it's actually kind of shocking when you build your own R2-D2 to discover what a large footprint R2 actually requires. Yeah. I think the Dalek would be that times two.
 
 [00:12:05] Will:  
 But it's just a trash can, right? I mean, isn't that what they started out as, a trash can with a plunger on the front? I mean, ugh.

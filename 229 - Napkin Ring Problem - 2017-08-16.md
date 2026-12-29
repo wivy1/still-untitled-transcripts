@@ -359,16 +359,16 @@ Was perfectly. It's not like they're not going to get any interference, but I di
 Well, that's an old timey kind of mic, too, right? Yeah. Like this is it was probably designed specifically for the problem of hey we need somebody who's playing a string instrument at their waist and singing at their mouth. Well, and they didn't have super cardioid condenser mics at that point.
 
 [00:09:34] Adam:  
-And Jack's obsessed with that technology. The oldest technology. It has a lineage and an import to him and to the stuff that he does that is really really cool because he's breathing, breathing breath back into this like humans did this. You don't just speak into a black box and hear it later from black headphones. It is. These sounds have a history, and the way we've recorded them has a history. And it’s beautiful.
+And Jack's obsessed with that technology. The oldest technology. It has a lineage and an import to him and to the stuff that he does that is really really cool because he's breathing, breathing breath back into this like humans did this. You don't just speak into a black box and hear it later from black headphones. It is - these sounds have a history, and the way we've recorded them has a history. And it’s beautiful.
 
 [00:09:58] Will:  
 There's an intrinsic nature to the sound. That's rad. That's so - I'm so glad you went there. I'm so excited.
 
-[00:09:58] Adam:  
+[00:10:04] Adam:  
 It was the best.
 
-[00:09:58] Will:  
-Yeah, that's the coolest. Look, you've been to the since I left. You guys have gone to the Large Hadron Collider. You've done a bunch of cool shit. It's far and away.
+[00:10:05] Will:  
+Yeah, that's the coolest. Look, since I left, you guys have gone to the Large Hadron Collider. You've done a bunch of cool shit. It's far and away.
 
 [00:10:15] Adam:  
 Oh yeah,

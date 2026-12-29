@@ -320,7 +320,7 @@ Overrated is, yeah.
 So maybe they're more critical of the general populist response to Tarantino.
 
 [00:08:33] Adam:  
-It is, but, and then there's a smaller cadre that actually wants to dismiss him. And like him or not, you can't dismiss what he's doing. And I'm not even sure what he's doing. You know, that this conversation that he's having about violence and American culture. I think that one of the reasons he rejected that reporter's question when he says, "I'm not going to talk about violence in my films and how it affects people," is because the film is exactly an answer to that question. The film is talking about our culture of violence and it's talking about the American culture and what formed that, what formed the way we think, how we're not so removed from the Romans.
+It is, but, and then there's a smaller cadre that actually wants to dismiss him. And like him or not, you can't dismiss what he's doing. And I'm not even sure what he's doing. You know, this conversation that he's having about violence and American culture. I think that one of the reasons he rejected that reporter's question when he says, "I'm not going to talk about violence in my films and how it affects people," is because the film is exactly an answer to that question. The film is talking about our culture of violence and it's talking about the American culture and what formed that, what formed the way we think, how we're not so removed from the Romans.
 
 [00:09:15] Norm:  
 Talking about the movies that it's paying tribute to -

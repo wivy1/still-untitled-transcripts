@@ -1100,7 +1100,7 @@ Yeah, and that's actually why I will start to look. Being on tour is great for C
 It's a good gift city.
 
 [00:23:12] Adam:  
-It is a great San Francisco is a great gift city, and I will tell you there is a great gift store here.
+It is a great - San Francisco is a great gift city, and I will tell you there is a great gift store here.
 
 [00:23:16] Will:  
 You turned us on to this

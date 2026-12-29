@@ -689,7 +689,7 @@ Up to and including some of the sets looking kind of janky, like the original '7
 And that's not to say the Force Awakens didn't have that. The Force Awakens they built a great Millennium Falcon. They built a great Jakku lived in world. Yep. But it did have a kind of clean, you know, a polish to it.
 
 [00:17:45] Will:  
-It was minimal. Like the what we saw of Jakku was basically a tiny tiny outpost presumably somewhere on the edge of the world. Yes, but there was like 30 or 40 buildings is what it felt like. It was small, right? What we saw here were these dense lived in like worlds cities places where people live their entire lives and it felt much more like it was much more reminiscent of Luke and Ben and the droids walking through Mos Eisley on Tatooine
+It was minimal. Like, what we saw of Jakku was basically a tiny tiny outpost presumably somewhere on the edge of the world. Yes, but there was like 30 or 40 buildings is what it felt like. It was small, right? What we saw here were these dense lived in, like, worlds, cities, places where people live their entire lives. And it felt much more like it was much more reminiscent of Luke and Ben and the droids walking through Mos Eisley on Tatooine
 
 [00:18:11] Adam:  
 I agree yeah
