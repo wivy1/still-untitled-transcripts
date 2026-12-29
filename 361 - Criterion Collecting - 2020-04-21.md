@@ -206,7 +206,7 @@ Ah, yeah. Oh, really?
 Yeah, yeah.
 
 [00:14:54] Adam:  
-So my only issue is, I'd love to talk about this lending library. I'd love to talk about the library, but I don't. Oh, I like your depth of field, Norm. I have to remember how to do that. Anyway, I like to talk about it, but I don't want to put it near the house. I don't want to put it too close to the house or the shop, right?
+So my only issue is, I'd love to talk about this lending library. I'd love to talk about the library, but I don't - oh, I like your depth of field, Norm. I have to remember how to do that. Anyway, I like to talk about it, but I don't want to put it near the house. I don't want to put it too close to the house or the shop, right?
 
 [00:15:15] Will:  
 Hmm. But you need a neighbor that you can put it out in front of.

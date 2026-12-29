@@ -542,7 +542,7 @@ So I was less disappointed about the reveal than the execution of it, which soun
 That's the thing, yeah.
 
 [00:12:48] Norm:  
-Like him, his motivations are very clear. He. He's a toxic bitter person who hates Kylo Ren, right? And I have no trouble believing that he would.
+Like him, his motivations are very clear. He. He's a toxic bitter person who hates Kylo Ren, right? And I have no trouble believing that he would -
 
 [00:12:58] Adam:  
 He's the Moff Tarkin.

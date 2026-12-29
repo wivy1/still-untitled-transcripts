@@ -614,10 +614,10 @@ Pedro Pascal as the Mandalorian. Like I had thought that up till now, the best I
 No doubt,
 
 [00:19:17] Adam:  
-Right? Like unbelievable amount of characterization for not showing a lot of your face. This role
+Right? Like unbelievable amount of characterization for not showing a lot of your face. This role -
 
 [00:19:22] Will:  
-It's all lip acting. There,
+It's all lip acting there.
 
 [00:19:23] Adam:  
 Even it's really impressive that the helmet, which is clearly a super important character in the film, is a impressive and beautiful piece of design and character. And Pedro Pascal brings a tremendous amount of character to this role, given that you at least until this is one you don't see his face. He's hidden in the mask.

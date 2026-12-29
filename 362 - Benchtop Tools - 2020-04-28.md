@@ -272,7 +272,7 @@ That's lovely.
 I can't tell you how good it feels like. I can feel the level of precision in this, and I'm just like, I'm gonna like go home tonight and just do this all night long while like watching TV.
 
 [00:13:06] Norm:  
-Yeah, and for people listening to the audio, the vise is it's on a screw, and every part of it, from the clamp part to the mount on the screw to the handle, is something you machined.
+Yeah, and for people listening to the audio, the vise is - it's on a screw, and every part of it, from the clamp part to the mount on the screw to the handle, is something you machined.
 
 [00:13:16] Adam:  
 Yeah, everything on it was just a raw chunk of metal when I began. And now it will be a hold down vise for a cool little tool I'm about to make. Awesome.

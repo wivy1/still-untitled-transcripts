@@ -1085,7 +1085,7 @@ No, we're cool, right, guys?
 We're cool, right? Totally cool.
 
 [00:31:18] Will:  
-I'm gonna bleep that part out too. This is gonna be 40 minutes of bleeps this episode. Um, no, I mean it's just, it, like there has to be people need to treat people better as a whole. The world gets worse when you treat everybody like shit.
+I'm gonna bleep that part out too. This is gonna be 40 minutes of bleeps this episode. Um, no, I mean it's just, it, like there has to be - people need to treat people better as a whole. The world gets worse when you treat everybody like shit.
 
 [00:31:35] Norm:  
 Feel less like they need to be right.

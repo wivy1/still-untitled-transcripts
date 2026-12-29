@@ -977,7 +977,7 @@ No, no, no, no, no, no. You're a hundred. This is such a true thing, and this is
 You're a STEAM communicator.
 
 [00:30:15] Mark Rober:  
-Yeah, but yeah, yeah. I think like yeah. Generally, if like someone asks me on an airplane, I'll just be like I do some science communication.
+Yeah, but yeah, yeah. I think like yeah. Generally, if like someone asks me on an airplane, I'll just be like, "I do some science communication."
 
 [00:30:27] Adam:  
 Yeah,

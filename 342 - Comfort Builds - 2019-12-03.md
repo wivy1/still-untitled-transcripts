@@ -911,7 +911,7 @@ I say cricket too, but I don't know. We're not sure.
 Y'all know what we mean. The Cricut vinyl cutter. It is a consumer version of a vinyl cutter. It's only a couple hundred bucks.
 
 [00:30:06] Norm:  
-Yeah, yeah, it goes on sale all the time. The Cricut Maker is the model. Kayte Sabicer introduced us to it, and it is.
+Yeah, yeah, it goes on sale all the time. The Cricut Maker is the model. Kayte Sabicer introduced us to it, and it is -
 
 [00:30:12] Adam:  
 It's fantastic.

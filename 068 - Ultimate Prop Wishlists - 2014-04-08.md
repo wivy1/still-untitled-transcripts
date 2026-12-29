@@ -878,7 +878,7 @@ Right.
 And it was originated at the Museum of Science in Boston, and it was props from all the Star Wars movies, including full size ships, full size Millennium Falcons, costumes, props. You had Lobot's headgear. Yeah.
 
 [00:18:27] Will:  
-Is this the stuff that this is originally started? This was in this tour originally originated before the original series.
+Is this the stuff that - this is originally started - this was in - this tour originally originated before the original series?
 
 [00:18:27] Adam:  
 I remember seeing the first version of this at Yerba Buena in like 1994?
