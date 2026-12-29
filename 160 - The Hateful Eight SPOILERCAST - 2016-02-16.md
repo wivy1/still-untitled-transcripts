@@ -323,7 +323,7 @@ And working in the dark.
 Balls at the tennis court.
 
 [00:05:37] Norm:  
-Yeah, and you have to take credit cards and get all the bills, everything checked out. Like I would imagine. As technology gets better, and there's like you know Apple Pay or Google Pay, Google Wallet, you could just pay with your phone and not have that.
+Yeah, and you have to take credit cards and get all the bills, everything checked out. Like I would imagine as technology gets better, and there's like you know Apple Pay or Google Pay, Google Wallet, you could just pay with your phone and not have that.
 
 [00:05:37] Adam:  
 Oh, nice.

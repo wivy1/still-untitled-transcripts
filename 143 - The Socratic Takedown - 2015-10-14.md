@@ -752,7 +752,7 @@ It's the opening vignette is absolutely incredible.
 Okay,
 
 [00:17:31] Will:  
-The first episode is an hour and a half. I think they're an hour. After that, it's really really tight and really amazing storytelling.
+The first episode is an hour and a half. I think they're an hour after that. It's really really tight and really amazing storytelling.
 
 [00:17:36] Adam:  
 I've heard.

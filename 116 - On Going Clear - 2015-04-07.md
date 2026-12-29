@@ -92,7 +92,7 @@ We don't have video,
 So stay tuned after
 
 [00:00:58] Will:  
-After we talk about. What we're going to talk about,
+After we talk about what we're going to talk about,
 
 [00:00:58] Adam:  
 Right?

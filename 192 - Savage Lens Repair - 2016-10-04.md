@@ -17,7 +17,7 @@ And I'm Norm.
 We were talking just before, and we decided to stop talking. You were saying.
 
 [00:01:02] Will:  
-I said I read a very good piece of advice. As someone who frequently mispronounces things, that you should never mock people for mispronouncing words because it means that they're reading above the level of the conversational peer group that they're normally a part of.
+I said I read a very good piece of advice, as someone who frequently mispronounces things, that you should never mock people for mispronouncing words because it means that they're reading above the level of the conversational peer group that they're normally a part of.
 
 [00:01:14] Norm:  
 Probably said by someone who mispronounces words a lot.
