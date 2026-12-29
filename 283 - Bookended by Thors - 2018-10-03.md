@@ -1487,7 +1487,7 @@ I like Spider Man. Okay, I'm bummed that they wasted Michael Keaton on a one off
 Oh, he survives.
 
 [00:38:37] Adam:  
-Sorry, Erik Singer is his name, and he's a Hollywood dialect coach, and he's really wonderful, and he has three long, like half-hour YouTube videos breaking down movie accents, successes and failures, and they are all three really, really fun to watch. He is very gracious, even when he is lambasting Brad Pitt for his terrible Southern accent in * Inglorious Bastards*.
+Sorry, Erik Singer is his name, and he's a Hollywood dialect coach, and he's really wonderful, and he has three long, like half-hour YouTube videos breaking down movie accents, successes and failures, and they are all three really, really fun to watch. He is very gracious, even when he is lambasting Brad Pitt for his terrible Southern accent in *Inglorious Bastards*.
 
 [00:39:00] Norm:  
 Another movie you could just put on and watch all the way through.

@@ -911,7 +911,7 @@ It's too bad. It's too bad you couldn't get something good.
 Name
 
 [00:23:37] Adam:  
-By Ben Acker. Yeah, Ben Acker came up with the title * Farewell to Arms*, and we all laughed, and then we were like, "No, really, that's a great title. We should go with it." And then Norm was like on the phone, like, "Yeah, let's do it. Let's put it in the cut."
+By Ben Acker. Yeah, Ben Acker came up with the title *Farewell to Arms*, and we all laughed, and then we were like, "No, really, that's a great title. We should go with it." And then Norm was like on the phone, like, "Yeah, let's do it. Let's put it in the cut."
 
 [00:23:48] Norm:  
 Half hour before it was shown at Comic Con, we came. The name came in,

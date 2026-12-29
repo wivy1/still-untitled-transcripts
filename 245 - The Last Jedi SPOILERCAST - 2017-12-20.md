@@ -254,7 +254,7 @@ I also thought that the way in which it sheds the past Star Wars movies is reall
 The planting of the flag is the feeling I left with this movie, in that it makes a statement not only about Star Wars but itself as a film. And I felt like that Rian Johnson had a lot of confidence in what he wrote, not only the big themes of the Star Wars themes with the Force and the characters, but also the individual character arcs. Upon the second viewing, and maybe even the third, it may become more apparent. The major leads of this film, for me, like Finn, Rey, Luke, Poe, all have really resonant character development.
 
 [00:10:41] Will:  
-Luke is a supporting character in this film. I mean, pretty clearly, which is I think part of the reason people are upset with it. But the film is about Kylo Poe, Finn, and Ren Rey.
+Luke is a supporting character in this film. I mean, pretty clearly, which is I think part of the reason people are upset with it. But the film is about Kylo, Poe, Finn, and Ren Rey.
 
 [00:10:50] Adam:  
 Also, can I a shout out? Like, there is not there's not a single performance in the film that isn't stellar. Carrie Fisher, John Boyega.

@@ -82,10 +82,10 @@ That's like a scene out of what dystopian choose your dystopian future movie Loo
 [00:01:49] Will:  
 It's like a curb your I mean it's a curb your enthusiasm moment, but for the robot.
 
-[00:01:49] Adam:  
+[00:01:53] Adam:  
 Right,
 
-[00:01:49] Will:  
+[00:01:53] Will:  
 Right. The robots fail.
 
 [00:01:55] Adam:  

@@ -910,10 +910,10 @@ So are you always getting the answer second?
 [00:25:15] Will:  
 You have five seconds to answer the question, so it's very quick. You can't Google, and basically, like it works like Who Wants to Be a Millionaire. So every time,
 
-[00:25:15] Unknown speaker:  
+[00:25:25] Unknown speaker:  
 Right?
 
-[00:25:15] Will:  
+[00:25:25] Will:  
 Every time you miss a question, you're out for that time. You get one shot,
 
 [00:25:28] Adam:  

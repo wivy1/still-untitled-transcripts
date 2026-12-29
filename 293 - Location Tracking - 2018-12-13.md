@@ -554,7 +554,7 @@ Oh, right.
 And how they wanted to be very realistic and very and it seems like the Spider Verse is doing the thing that they didn't want to do to incredible effect where like Miles Morales his limbs seem to be a little bit more fluid than they should be, but it makes him look like he's running at like 120 frames a second and not a soap opera way, but just in an awesome way.
 
 [00:20:54] Adam:  
-Oh. This also happened. I went and saw * Mortal Engines* in Los Angeles.
+Oh. This also happened. I went and saw *Mortal Engines* in Los Angeles.
 
 [00:20:54] Unknown speaker:  
 Ooh, premiere!
@@ -569,13 +569,13 @@ Awesome!
 The Peter Jackson World War One movie.
 
 [00:21:03] Adam:  
-No, that's called * They Shall Not Grow Old*.
+No, that's called *They Shall Not Grow Old*.
 
 [00:21:03] Will:  
 Oh.
 
 [00:21:03] Adam:  
-This is the Christian Rivers directed movie from a series of novels, * Mortal Engines*. It's a couple thousand years in the future, wherein big cities like London are tracked vehicles traveling across a barren landscape, eating other cities in order to burn fuel.
+This is the Christian Rivers directed movie from a series of novels, *Mortal Engines*. It's a couple thousand years in the future, wherein big cities like London are tracked vehicles traveling across a barren landscape, eating other cities in order to burn fuel.
 
 [00:21:24] Will:  
 Oh, that's grim.

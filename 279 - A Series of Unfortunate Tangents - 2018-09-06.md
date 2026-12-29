@@ -815,7 +815,7 @@ Absolutely. So I think she's an artist at the top of her form.
 I haven't watched. I've got a few years before * Princess Diaries* comes up in rotation with the kid, Norm.
 
 [00:18:11] Adam:  
-But Ocean's Eight, I really like. I super good. I think it's better than * Twelve* or * Thirteen*.
+But Ocean's Eight, I really like. I super good. I think it's better than *Twelve* or *Thirteen*.
 
 [00:18:15] Will:  
 Oh, no doubt. The cast is great. I mean, Cate Blanchett, Sandra Bullock, Sarah Polley,

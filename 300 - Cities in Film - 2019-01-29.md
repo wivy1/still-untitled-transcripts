@@ -1103,7 +1103,7 @@ Yes.
 Yeah, this is whole whole class of films. Let's mess with Bill Pullman's mind.
 
 [00:35:18] Norm:  
-I would even call * Casper* in that category as well, or * Independence Day* because they literally yeah messes his mind there.
+I would even call *Casper* in that category as well, or *Independence Day* because they literally yeah messes his mind there.
 
 [00:35:18] Adam:  
 Exactly.
