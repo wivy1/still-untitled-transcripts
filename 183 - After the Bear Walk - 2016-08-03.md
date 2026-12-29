@@ -1340,21 +1340,21 @@ Yeah, they've only done three things.
 All right, well this one's amazing. It's yeah, I can't wait. I can't wait till you both see the whole of Stranger Things because it will rock your world.
 
 [00:33:10] Will:  
-Did we talk about Dory also?
-
-[00:33:11] Adam:  
-No, I haven't seen it.
-
-[00:33:12] Will:  
-Oh, you haven't seen it yet?
+Did we talk about Dory?
 
 [00:33:12] Adam:  
+No, I haven't seen it.
+
+[00:33:13] Will:  
+Oh, you haven't seen it yet?
+
+[00:33:13] Adam:  
 No.
 
-[00:33:12] Will:  
+[00:33:14] Will:  
 Oh, it’s super good.
 
-[00:33:14] Norm:  
+[00:33:15] Norm:  
 There’s a hat here that says Finding Dory.
 
 [00:33:16] Adam:  
