@@ -1031,12 +1031,12 @@ Yes, exactly. And saw how he puts designs, lighting, electronics kits for off th
 Oh, that's awesome!
 
 [00:33:33] Adam:  
-I am barreling down, finishing my costume for my incognito in New York at New York's Comic Con.
+I am barreling down, finishing my costume for my incognito in New York at New York's Comic Con. Slowly but surely.
 
 [00:33:33] Will:  
 That’s coming up next month, right?
 
-[00:33:33] Adam:  
+[00:33:42] Adam:  
 Yeah, very soon.
 
 [00:33:43] Norm:  
