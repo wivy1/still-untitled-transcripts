@@ -149,7 +149,7 @@ Yeah, like I when I first moved, I went to college and I moved 300 miles, 250 mi
 Right,
 
 [00:03:56] Will:  
-Right, which was a like it was a four-hour drive, right.
+Right, like it was a four-hour drive, right.
 
 [00:03:56] Adam:  
 Yeah.

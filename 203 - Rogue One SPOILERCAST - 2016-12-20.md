@@ -698,7 +698,7 @@ I agree yeah
 And um
 
 [00:18:13] Adam:  
-You were in a you in a world you were in a world
+You were in a world
 
 [00:18:17] Will:  
 So other departures it was the first Star Wars that doesn't have a John Williams score

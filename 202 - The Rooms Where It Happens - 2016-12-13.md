@@ -356,7 +356,7 @@ Got a very, very
 Wow.
 
 [00:10:39] Adam:  
-Look, I've taken pictures with maybe 250, 300 people at a time, at the most, max. They've probably doing this for every party. I and I can't even tell you how incredibly gracious they were, even in those 10 seconds. Like, I know what it is to. I know roughly what it is to like try and. I want to give everyone who's taking a picture with me a genuine experience. Want to make eye contact, and I want to. I want to be there with them, even if it's brief. And they were there doing that. I mean, they were so gracious and so beautiful, and.
+Look, I've taken pictures with maybe 250, 300 people at a time, at the most, max. They've probably doing this for every party. And I can't even tell you how incredibly gracious they were, even in those 10 seconds. Like, I know what it is to. I know roughly what it is to like try and. I want to give everyone who's taking a picture with me a genuine experience. Want to make eye contact, and I want to be there with them, even if it's brief. And they were there doing that. I mean, they were so gracious and so beautiful, and.
 
 [00:11:14] Norm:  
 If it's 10 seconds each, it's two and a half hours, nonstop,

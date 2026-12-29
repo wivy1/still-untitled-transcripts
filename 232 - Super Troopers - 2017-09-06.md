@@ -920,7 +920,7 @@ This and they, I found out in Ron Chernow's biography of Washington that the key
 Yeah.
 
 [00:31:20] Adam:  
-Because I did some. There's some like scrollwork filigree on the bottom, and I sculpted that out of Sculpey.
+Because I did some - there's some like scrollwork filigree on the bottom, and I sculpted that out of Sculpey.
 
 [00:31:26] Norm:  
 Yes.

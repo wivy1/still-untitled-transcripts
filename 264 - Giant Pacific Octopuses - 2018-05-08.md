@@ -164,7 +164,7 @@ Like the hay, it inflates and you can't bend your elbows or your fingers.
 Yeah, I was going to say once you get beyond spacesuits, and I know next year is a big anniversary, of course, and in the obsession may never end. Do you expand into other types of pressure suits, whether it's high altitude for aerospace or underwater?
 
 [00:04:19] Adam:  
-I could obtain if I could obtain a David Clark yellow U-2 high altitude suit. I would. Yeah, that is a one came up on eBay shortly after I flew in the U-2, but it was incredibly expensive, as they should be. They're big, incredible pieces of equipment, and I couldn't afford to pull the trigger on it.
+If I could obtain a David Clark yellow U-2 high altitude suit. I would. Yeah, that is a one came up on eBay shortly after I flew in the U-2, but it was incredibly expensive, as they should be. They're big, incredible pieces of equipment, and I couldn't afford to pull the trigger on it.
 
 [00:04:39] Will:  
 Yeah, I was going to ask if you thought about buying actual because all yours are costume at this point?

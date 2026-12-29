@@ -1580,7 +1580,7 @@ Laptops.
 Yeah. Okay.
 
 [00:37:49] Adam:  
-Right. So this is these are laptops that they're using, and this one has like silver inlaid with turquoise and semi precious stones, and it turns out to come from this American Native American. Compound in the Southwest called the Sandbenders that hand cast computer bodies for putting in your components. And yes, I would love to make a sandbender computer body.
+Right. So this is these are laptops that they're using, and this one has like silver inlaid with turquoise and semi precious stones, and it turns out to come from this American, Native American compound in the Southwest called the Sandbenders that hand cast computer bodies for putting in your components. And yes, I would love to make a sandbender computer body.
 
 [00:38:11] Will:  
 So I've been thinking about how to cool, like a the ASICs now are small enough that you can put them into a thing that doesn't have any airflow or has minimal airflow, and it would be pretty easy to do that with like a Raspberry Pi or something like that these days. But like the depiction of the footage, right? The found footage in pattern recognition, I think the Cayce Pollard one is is fascinating. Like there's just these little clumps of footage, and people are trying to figure out what they mean. And there, it turns out there's just a neurodiverse person in Moscow. Oh, sorry, massive spoilers. Anyway, just read the book. It's really good pattern recognition. All of them are good. He has a new book coming out this fall. I got a note.

@@ -35,7 +35,7 @@ I am in Memphis. Sorry, no, I'm in Birmingham, Alabama.
 It looks like you're in a hotel.
 
 [00:00:42] Adam:  
-I am in a Sheraton in Birmingham. It is a it is our day off.
+I am in a Sheraton in Birmingham. It is our day off.
 
 [00:00:49] Will:  
 Oh, nice.
@@ -164,7 +164,7 @@ That was one of the things we talked about really early on when you came on to T
 And when I was in Orlando, there's a wonderful surplus shop in Orlando that I've been to before because it's fairly famous. It got all sorts of stuff, military switches hacked out of old pieces of equipment and stuff like that. And I also, my friend Andrew Coy set up a meeting with me and some of my nation of makers people, and some local makerspaces in Orlando. And we sat down for almost two hours to really talk about the state of making and what we can do to raise the volume on it within a city and within the country. And like every single person in the room laughed when I said I had just come from that surplus shop because it was such a key part of Orlando's maker culture.
 
 [00:08:40] Will:  
-That's awesome. So Norm, you also can you talk about your trip last week?
+That's awesome. So Norm, you also, can you talk about your trip last week?
 
 [00:08:40] Norm:  
 Absolutely.
