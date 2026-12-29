@@ -395,7 +395,7 @@ But so what they do so what I mean by not getting it is that like what Frank's b
 Thank God for 280 characters.
 
 [00:10:46] Will:  
-So, what? A couple nights ago, he started tweeting. It's the second or third time I've seen him do this since he came on Twitter. Which I assume was for the Dark Crystal re release. Maybe I don't know why he's suddenly on Twitter. Like I don't know why you in 2018 look up and are like, man, I should really get a Twitter account finally. It's time.
+So, what? A couple nights ago, he started tweeting. It's the second or third time I've seen him do this since he came on Twitter, which I assume was for the Dark Crystal re release. Maybe I don't know why he's suddenly on Twitter. Like I don't know why you in 2018 look up and are like, man, I should really get a Twitter account finally. It's time.
 
 [00:11:02] Adam:  
 I haven't asked him, but I will. Maybe I will.

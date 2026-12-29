@@ -92,7 +92,7 @@ Yeah, if you had it here and you wanted to be able to carry it around, you made 
 Mm-hmm.
 
 [00:01:55] Will:  
-And watching you, like you would start out with what your basic measurements. Measurements would be, and then you'd start putting it together. It wouldn't fit right, and you'd be like, " Okay, I fixed this, and just run it through the bandsaw real quick." And but at the end, the box was right for the thing that it was supposed to hold.
+And watching you, like you would start out with what your basic measurements would be, and then you'd start putting it together. It wouldn't fit right, and you'd be like, " Okay, I fixed this, and just run it through the bandsaw real quick." And but at the end, the box was right for the thing that it was supposed to hold.
 
 [00:02:10] Adam:  
 Right.

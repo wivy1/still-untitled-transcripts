@@ -140,7 +140,7 @@ That was three years ago?
 Yeah, to finally start finishing the Martian suit,
 
 [00:01:49] Norm:  
-Resume the Martian suit. Frank himself has been through, I think, two and a half shop. Shop spaces.
+Resume the Martian suit. Frank himself has been through, I think, two and a half shop spaces.
 
 [00:01:56] Adam:  
 Yes, yes. When we first shot it, we were in his first tiny little shop, and now he's in this like much bigger building.

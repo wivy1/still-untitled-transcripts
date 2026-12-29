@@ -74,10 +74,10 @@ You want a little bit of thermal transfer at the beginning.
 To transfer to happen.
 
 [00:01:37] Adam:  
-To Take the edge off.
+To take the edge off.
 
 [00:01:38] Kishore:  
-This is the first item I bought after watching a tested video
+This is the first item I bought after watching a Tested video
 
 [00:01:41] Will:  
 Oh!
@@ -92,7 +92,7 @@ Oh. Yeah, we're a gateway drug for all sorts of thermal mug aficionados.
 I have credit card receipts to prove that.
 
 [00:01:49] Will:  
-The Zojirushi is one of those weird companies because I don't know that this is true. Somebody's going to probably correct me, but my headcanon for why they make Like rice cookers and thermal mugs and big coffee urns and all sorts of weird stuff. And the only thing I can tell in common with them is that they all have gaskets. Like they have these really fine rubber gaskets.
+The Zojirushi is one of those weird companies because I don't know that this is true. Somebody's going to probably correct me, but my headcanon for why they make, like, rice cookers and thermal mugs and big coffee urns and all sorts of weird stuff. And the only thing I can tell in common with them is that they all have gaskets. Like they have these really fine rubber gaskets.
 
 [00:02:10] Adam:  
 Right.

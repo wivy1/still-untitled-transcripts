@@ -107,7 +107,7 @@ Yeah,
 It feels like this is the perfect time to not let that energy wane to roll into another production.
 
 [00:01:55] Adam:  
-And these aren't. It's not like this is seasonal. These are just new modes of working. So for the longest time, we did all the tested stuff while I was shooting full time.
+And these aren't... It's not like this is seasonal. These are just new modes of working. So for the longest time, we did all the tested stuff while I was shooting full time.
 
 [00:02:07] Will:  
 Yeah.

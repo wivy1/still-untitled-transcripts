@@ -515,7 +515,7 @@ That’s our word.
 Yeah. So and they sell vaporware, and they sell like, oh, it's gold whatever, plated stereo cables, and all that bullshit. And yet, if you read the story about how Beats got taken to school by Iovine, you are like, Iovine’s negotiating tactics makes Beats the underdog. Sorry, makes Monster Cable the underdog in the story. You feel sorry for them.
 
 [00:17:35] Norm:  
-Yeah, Having gone to CES
+Yeah, having gone to CES
 
 [00:17:59] Adam:  
 It's just amazing

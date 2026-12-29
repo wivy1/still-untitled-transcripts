@@ -77,7 +77,7 @@ I'm really excited to be here.
 So how are things going for both of you?
 
 [00:01:40] Adam:  
-They are. These days are long.
+They are... These days are long.
 
 [00:01:40] Norm:  
 Yep,

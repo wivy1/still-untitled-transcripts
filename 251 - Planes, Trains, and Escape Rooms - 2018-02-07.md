@@ -1223,7 +1223,7 @@ For you, Adam, to interview and meet some of their animators, animation director
 Nick Park.
 
 [00:29:03] Norm:  
-Yeah, Nick Park. Oh my God! Yeah, that video is out, and just get an insight. In the middle of productions, how generous were they?
+Yeah, Nick Park. Oh my God! Yeah, that video is out, and just get an insight in the middle of productions. How generous were they?
 
 [00:29:10] Adam:  
 They really did. It was impressive because they're running like 40 stages at a time, trying to keep this film filming. Each person can complete something like what a few seconds of animation every day.

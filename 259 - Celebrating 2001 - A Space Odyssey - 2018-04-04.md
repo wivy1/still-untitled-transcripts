@@ -1268,7 +1268,7 @@ You get a bunch of comedians.
 Yes.
 
 [00:32:39] Adam:  
-To do it's mystery science theater in situ.
+To do it's Mystery Science Theater in situ.
 
 [00:32:42] Will:  
 They sit, yeah, yeah. They sit over. They sit in front of the. They watch the movie. There's little silhouettes in the front.

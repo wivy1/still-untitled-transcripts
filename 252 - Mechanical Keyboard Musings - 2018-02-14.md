@@ -1487,7 +1487,7 @@ I just assumed.
 No, you're thinking of... Aren't you thinking of Better Off...
 
 [00:35:53] Will:  
-Better off Ted?
+Better Off Ted?
 
 [00:35:53] Adam:  
 No, what's the one he did with Jason Schwartzman? Hodgman's in it in a couple of episodes. Yeah, I know you're yelling at the computer, and I can't hear you from the future. But wow, it's yeah, it takes place in Brooklyn. It’s with Jason Schwartzman, Ted Danson.

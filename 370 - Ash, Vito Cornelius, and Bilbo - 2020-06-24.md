@@ -602,7 +602,7 @@ And Schumacher also did Falling Down with Michael Douglas, which is a super dark
 Yes.
 
 [00:19:01] Will:  
-Yeah, it's like if you when you it's funny because you go through the filmography and it's kind of like you have to imagine that Danny Boyle took a cue from him, right? Because. Schumacher didn't do a whole lot of different he didn't do the same genre very often.
+Yeah, it's like if you when you it's funny because you go through the filmography and it's kind of like you have to imagine that Danny Boyle took a cue from him, right? Because Schumacher didn't do a whole lot of different he didn't do the same genre very often.
 
 [00:19:16] Adam:  
 No,

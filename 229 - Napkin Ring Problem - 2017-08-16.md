@@ -1043,10 +1043,10 @@ Yeah. And to do that, you realize that the ring of the beach ball would be incre
 Okay.
 
 [00:24:04] Adam:  
-Right, because I'm removing so much material from the center in order just to get that inch. But
+Right, because I'm removing so much material from the center in order just to get that inch.
 
 [00:24:10] Will:  
-Aren't you just taking an inch and a half section out of the middle of the beach ball?
+But aren't you just taking an inch and a half section out of the middle of the beach ball?
 
 [00:24:15] Norm:  
 But it's empty in the middle.

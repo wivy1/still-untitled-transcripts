@@ -305,7 +305,7 @@ It's coming today. $21.
 It's a big giant book.
 
 [00:09:59] Adam:  
-Yeah, yeah, yeah. No, that's I. I'm still a hard copy guy. I love reading. I've tried to read. I listen to audiobooks. Especially since I've got a bunch of commuting this week for MythBusters, I have a book that I'm reading. I'm reading the new book by the guy who wrote Clockers, and his name is escaping me, but it's called Samaritan, The Samaritan, and it's really, really wonderful and intense, and I'm enjoying it. But with Neal's book, it's all about having it in the hand.
+Yeah, yeah, yeah. No, that's - I'm still a hard copy guy. I love reading. I've tried to read - I listen to audiobooks, especially since I've got a bunch of commuting this week for MythBusters, I have a book that I'm reading. I'm reading the new book by the guy who wrote Clockers, and his name is escaping me, but it's called Samaritan, The Samaritan, and it's really, really wonderful and intense, and I'm enjoying it. But with Neal's book, it's all about having it in the hand.
 
 [00:10:29] Will:  
 This is, I mean, I'm a little bit more than halfway through. It is right up there with Snow Crash and Victorian Age and Cryptonomicon and Anathem

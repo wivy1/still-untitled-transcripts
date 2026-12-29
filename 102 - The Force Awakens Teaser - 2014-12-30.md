@@ -464,7 +464,7 @@ You don't want to alienate people who already like part of the franchise, even i
 Okay, and then the next. What are the other shots I call out because you didn't rewatch it just now?
 
 [00:07:59] Adam:  
-The seeing the Falcon, seeing the Millennium Falcon again. Now here is something he's doing that you haven't seen, which is acrobatics in the atmosphere of a planet. It looks like Tatooine, but shots that are fully updated, right? So again, it's that he's taking you old school and showing you new school, and people are making all sorts of assumptions, which I find hilarious, based on however many such six, eight, eight shots, right? People like, oh, it's gonna be terrible. It's like you are an idiot.
+The seeing the Falcon, seeing the Millennium Falcon again. Now here is something he's doing that you haven't seen, which is acrobatics in the atmosphere of a planet. It looks like Tatooine, but shots that are fully updated, right? So again, it's that he's taking you old school and showing you new school, and people are making all sorts of assumptions, which I find hilarious, based on however many such six, eight, eight shots, right? People like, "Oh, it’s gonna be terrible." It’s like, "You are an idiot."
 
 [00:08:32] Will:  
 There is no way you can tell at this point.

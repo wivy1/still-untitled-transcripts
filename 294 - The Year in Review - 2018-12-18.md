@@ -44,7 +44,7 @@ Yeah, absolutely. My wife and I are going on a Christmas trip starting early nex
 I mean, you both had just finished the Star Child from 2001: Space Odyssey, and you guys had so much fun. I could tell working on that. That this, and I had seen this sitting on your shelf, Adam, for years, taunting, kind of taunting you,
 
 [00:01:40] Adam:  
-Super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually. There's an anonymous human who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, "I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
+Super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually, there's an anonymous human who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, "I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
 
 [00:02:19] Norm:  
 You had your own deep throat.

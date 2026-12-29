@@ -104,13 +104,13 @@ Turns out a five-year-old movie can still be good. Norm,
 Shocking.
 
 [00:01:51] Adam:  
-I also watched at your recommendation. I watched Ant Man and Wasp, which I hadn't gotten around to, and shockingly, everyone's right. Those are both delightful,
+I also watched at your recommendation. I watched Ant-Man and Ant-Man and Wasp, which I hadn't gotten around to, and shockingly, everyone's right. Those are both delightful,
 
 [00:02:02] Will:  
 Wonderful movies.
 
 [00:02:02] Will:  
-Paul Rudd’s great, It turns out, who knew?
+Paul Rudd’s great, it turns out. Who knew?
 
 [00:02:03] Adam:  
 I very much think it's hilarious that even Paul Rudd has to include a off-shirt scene.

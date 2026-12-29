@@ -83,7 +83,7 @@ Yeah, I started off huge, like ridiculous, enormous, and I took some pictures, w
 You mentioned political - or political cartoons, and it really immediately evokes like just like the hand drawn like line drawings because of you know the way the curls are and you I think you talked about the balance as a fabricator and as a sculptor of something that can go way toward realism like people we know work in foam can make things look like other materials really try to hide the fact that it's foam but it's like it you going for the style leans into its materials and it's cartoonish
 
 [00:06:33] Jen:  
-Yeah I think I felt like instead of trying to mimic hair and like individual strands I was like I'm gonna do a more gestural more kind of cartoony thing and it's funny because in person like I can see there's all this texture where I sand it in but it doesn't read as much on camera so I actually like seeing it now and seeing the footage I'm like ah it needs more paint it needs more detail because it's not it doesn't have the texture and the dimension that it does in person it reads differently in Video,
+Yeah I think I felt like instead of trying to mimic hair and like individual strands I was like I'm gonna do a more gestural more kind of cartoony thing and it's funny because in person like I can see there's all this texture where I sand it in but it doesn't read as much on camera so I actually like seeing it now and seeing the footage I'm like ah it needs more paint it needs more detail because it's not it doesn't have the texture and the dimension that it does in person it reads differently in video,
 
 [00:07:05] Adam:  
 Yeah, you need to go way farther for camera than you need to go in person. It's fascinating, isn't it?
