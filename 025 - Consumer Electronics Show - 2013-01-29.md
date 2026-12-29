@@ -371,7 +371,7 @@ Well, so the thing that's happened with TVs is the vendors got hooked on selling
 LCD, and then there's whatever, plasma -
 
 [00:07:40] Will:  
-DLP and the plasmas, and yeah, there's a lot of acronym soup, and everything got cheaper and they got excited. They got hooked on selling new TVs every previously when I was a kid, they were, you bought a new TV -
+DLP and the plasmas, and yeah, there's a lot of acronym soup, and everything got cheaper and they got excited. They got hooked on selling new TVs every - previously, when I was a kid, they were - you bought a new TV -
 
 [00:07:52] Adam:  
 They were durable. They were a durable good.
@@ -380,7 +380,7 @@ They were durable. They were a durable good.
 Yeah, you bought a new TV when the old one broke and it was two, more than $200 to fix it, right?
 
 [00:07:57] Adam:  
-So, so, so how are the 4Ks though? Are they just 4K stunningly -
+So how are the 4Ks though? Are they just 4K stunningly -
 
 [00:08:00] Norm:  
 The 4K is, in the optimal condition, so you're talking about an entire pipeline, they're shooting with 4K cameras -

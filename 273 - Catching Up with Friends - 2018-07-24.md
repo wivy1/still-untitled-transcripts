@@ -635,7 +635,7 @@ Exactly.
 Every year, on the main floor for people who collect toys and or collect collectibles, a bunch of things I want to give shout-outs to Moebius, or at the Moebius booth, the company that made the 2001 Discovery model, they have a new one that is almost twice as long.
 
 [00:18:28] Adam:  
-It's like eight feet long.
+It's like eight feet long?
 
 [00:18:28] Norm:  
 It's almost eight feet long.

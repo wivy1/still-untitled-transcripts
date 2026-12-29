@@ -1244,7 +1244,7 @@ Yeah
 And it was fucking terrifying
 
 [00:37:39] Adam:  
-It's funny my a friend of mine got Stuck in it, and he was like, " When they were gone, there was fake blood all over my car."
+It's funny, a friend of mine got stuck in it, and he was like, " When they were gone, there was fake blood all over my car."
 
 [00:37:46] Will:  
 Yeah,

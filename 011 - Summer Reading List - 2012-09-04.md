@@ -116,13 +116,13 @@ Comprised to me some of the most important writing of my whole life. And I've re
 And you said you literally have a cycle where you start every five years and kind of work your way through.
 
 [00:03:18] Adam:  
-Yeah, well, on average. So I just finished the little. I just read the Little Sister this weekend.
+Yeah, well, on average. So I just finished the little - I just read the Little Sister this weekend.
 
 [00:03:22] Will:  
 Okay.
 
 [00:03:22] Adam:  
-I and it had been a long time since I read that one. I forgot how mean it is. It's a nasty. His characters are nasty. Marlowe. There's a whole long protracted scene in which Marlowe is meditating on the act on the Hollywood and movie stardom and the events of the day, and he keeps on redounding to the phrase, "Criminy, Marlowe, you're not human tonight." So he writes about his main character in a seminal essay on detective fiction called "The Simple Art of Murder." He credits Dashiell Hammett for taking the murder mystery away from the English drawing room and from ridiculous wooden, one-dimensional characters, and quote giving it back, to giving murder back to the people that actually were capable of committing it. I'm mucking up the quote there a little bit, but the mood, the flavor of that line is exactly -
+And it had been a long time since I read that one. I forgot how mean it is. It's a nasty. His characters are nasty. Marlowe. There's a whole long protracted scene in which Marlowe is meditating on the act on the Hollywood and movie stardom and the events of the day, and he keeps on redounding to the phrase, "Criminy, Marlowe, you're not human tonight." So he writes about his main character in a seminal essay on detective fiction called "The Simple Art of Murder." He credits Dashiell Hammett for taking the murder mystery away from the English drawing room and from ridiculous wooden, one-dimensional characters, and quote giving it back, to giving murder back to the people that actually were capable of committing it. I'm mucking up the quote there a little bit, but the mood, the flavor of that line is exactly -
 
 [00:04:18] Will:  
 It just is. Murder's not highbrow; it's in the streets, and it happens to normal schmucks.

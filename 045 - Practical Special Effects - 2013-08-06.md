@@ -692,7 +692,7 @@ Why not?
 Yes.
 
 [00:24:24] Will:  
-Why not? I guess that'll do it for us this week. As always, if you have comments, feedback, social statements.
+Why not? I guess that'll do it for us this week. As always, if you have comments, feedback, social statements -
 
 [00:24:31] Adam:  
 Please let us know.
