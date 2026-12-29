@@ -170,7 +170,7 @@ All right.
 The food truck burrito, so is a wonderful thing.
 
 [00:03:51] Adam:  
-I totally agree. I totally agree. I also particularly love the salsa. At Papalote,
+I totally agree. I totally agree. I also particularly love the salsa at Papalote.
 
 [00:03:58] Will:  
 Oh,

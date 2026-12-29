@@ -386,7 +386,7 @@ Okay.
 Wonderful.
 
 [00:22:38] Norm:  
-What's up, Doc?
+What's Up, Doc?
 
 [00:22:40] Will:  
 I don't know that
@@ -503,7 +503,7 @@ I think it's even later than that.
 If only there was a way to look it up.
 
 [00:29:07] Norm:  
-Just like heaven, you gave us all the keywords too. You gave us San Francisco ghost Mark Ruffalo, just like heaven. Okay.
+Just Like Heaven. You gave us all the keywords too. You gave us San Francisco ghost Mark Ruffalo, Just Like Heaven. Okay.
 
 [00:29:15] Adam:  
 It's not a terrible rom-com. It's enjoyable,

@@ -248,7 +248,7 @@ Where do they store that stuff? I
 He said he has multiple storage units. There was a story in the Chronicle about him a few years ago.
 
 [00:03:37] Will:  
-How we found out about it, yeah. But it was it just looked like a nightmare to set up and take down. I was just looking. I was like, this is like a solid 10 days of work. It looks like
+That's how we found out about it, yeah. But it was it just looked like a nightmare to set up and take down. I was just looking. I was like, this is like a solid 10 days of work. It looks like
 
 [00:03:47] Norm:  
 Don’t take it down.

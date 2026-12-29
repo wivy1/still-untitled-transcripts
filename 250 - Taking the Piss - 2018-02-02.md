@@ -110,7 +110,7 @@ I gotta go back and listen to it.
 It is so inspirational.
 
 [00:01:57] Adam:  
-So inspirational. Richard is it? Richard is a walking tower of Aphorisms, and they are all completely genuine from the bottom of his soul about how to foment great creativity among a large team of people that you have committed your life to.
+So inspirational. Richard is it? Richard is a walking tower of aphorisms, and they are all completely genuine from the bottom of his soul about how to foment great creativity among a large team of people that you have committed your life to.
 
 [00:02:12] Will:  
 Oh man, that is so actionable and useful. That's so good.

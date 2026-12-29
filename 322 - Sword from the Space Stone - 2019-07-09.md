@@ -587,7 +587,7 @@ That's a really good tweet.
 Well done, Ben.
 
 [00:12:28] Will:  
-Ben Acker’s' tweet of the week.
+Ben Acker’s tweet of the week.
 
 [00:12:31] Adam:  
 That we should do that. So anyway, the Night Manager was enjoyable.

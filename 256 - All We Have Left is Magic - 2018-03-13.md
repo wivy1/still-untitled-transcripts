@@ -110,7 +110,7 @@ Okay.
 Go watch Paddington too.
 
 [00:01:47] Norm:  
-I can't help but notice there's something sitting on this table i want to talk about.
+I can't help but notice there's something sitting on this table I want to talk about.
 
 [00:01:51] Will:  
 It's yeah. It's the robot from Paddington too.

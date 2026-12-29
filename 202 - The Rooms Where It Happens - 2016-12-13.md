@@ -809,7 +809,7 @@ You know what they've been doing that they've been doing it for 20 years,
 Wow, yeah,
 
 [00:26:02] Adam:  
-And you know what? The hype is totally justified. It's gorgeous and very moving and very beautiful, and it's just an incredible cast. Hey, if any members of the cast of Lion King is listening, my hat is off to you guys. That is an exhaust. That must be. A exhausting show to put on. You when you walk backstage and you see that all the like hundreds of costumes and prop pieces are all hanging the rafters and they're all moving up and down during the show as they move them out. Huge sets are actually in multiple pieces on either side of the stage and they're put together in the middle of dance routines.
+And you know what? The hype is totally justified. It's gorgeous and very moving and very beautiful, and it's just an incredible cast. Hey, if any members of the cast of Lion King is listening, my hat is off to you guys. That is an exhaust. That must be a exhausting show to put on. You when you walk backstage and you see that all the like hundreds of costumes and prop pieces are all hanging the rafters and they're all moving up and down during the show as they move them out. Huge sets are actually in multiple pieces on either side of the stage and they're put together in the middle of dance routines.
 
 [00:26:35] Will:  
 Do they do? I mean, I assume the costumes, like when they have a giraffe or an elephant or something on, it's like a giant puppet. It's a puppetry.

@@ -578,16 +578,16 @@ No, I don't. But I love. I just find the watching it come together.
 Sure, sure.
 
 [00:18:01] Adam:  
-And then looking at that rough cut and figuring out ways it can be fixed because I think the very first you know early on in Savage Builds, we just took the first day of building and roughed it out to kind of show discovery the way we were thinking about it and. It was a great test case because nothing happened in this assembly because it was like you know four hours cut down to 20 minutes,
+And then looking at that rough cut and figuring out ways it can be fixed because I think the very first you know early on in Savage Builds, we just took the first day of building and roughed it out to kind of show Discovery the way we were thinking about it. And it was a great test case because nothing happened in this assembly because it was like you know four hours cut down to 20 minutes,
 
 [00:18:24] Mark Rober:  
 Right?
 
 [00:18:24] Adam:  
-But it had all these beats in it that were indicative of how we wanted the show to go. So we got to kind of allow discovery to see where we were going to go with the cinematic look and the specific ways in which we wanted the narrative.
+But it had all these beats in it that were indicative of how we wanted the show to go. So we got to kind of allow Discovery to see where we were going to go with the cinematic look and the specific ways in which we wanted the narrative.
 
 [00:18:36] Norm:  
-That's the problem solving? It's your problem solving, and it's like a movie, right. Pre production, when you film and when you edit,
+That's the problem solving. It's your problem solving, and it's like a movie, right? Pre production, when you film and when you edit,
 
 [00:18:40] Adam:  
 You have a huge leg up in that you've already been a you've already you are a problem solver in this realm.

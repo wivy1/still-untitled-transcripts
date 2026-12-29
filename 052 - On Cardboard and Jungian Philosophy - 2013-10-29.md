@@ -74,7 +74,7 @@ No, I don't think that they mean it as intentional. But there is a way some peop
 Yeah,
 
 [00:02:15] Adam:  
-You can tell that that's in their manner. Now, as soon as I sign every autograph, I have no problem doing it. I take every picture, but when they go away, I am cognizant that someone else might still be watching me, so I don't go, huh, that guy. I mean, I very specifically don't do that, right? So this is a long way of saying that it was very entertaining to sit and talk to you guys. While talking, you guys are gregarious and funny and engaged. But whenever you weren't actively talking or getting ready to talk, all all three of you were like this.
+You can tell that that's in their manner. Now, as soon as I sign every autograph, I have no problem doing it. I take every picture, but when they go away, I am cognizant that someone else might still be watching me, so I don't go, huh, that guy. I mean, I very specifically don't do that, right? So this is a long way of saying that it was very entertaining to sit and talk to you guys. While talking, you guys are gregarious and funny and engaged. But whenever you weren't actively talking or getting ready to talk, all three of you were like this.
 
 [00:02:48] Norm:  
 Oh, just no muscle control.

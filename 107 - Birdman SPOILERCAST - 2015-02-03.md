@@ -920,7 +920,7 @@ Yeah. Anyway,
 What else? Up, Birdman. Any final words? Final thoughts?
 
 [00:24:47] Adam:  
-I love the fact that these old friends and colleagues Iñárritu, Cuarón, and Guillermo del Toro are inventing. At this late in the film, in within the genre of filmmaking, are inventing brand new ways using some of the latest technology and also some of the oldest to achieve whole new ways of looking at making a movie, and that's super exciting.
+I love the fact that these old friends and colleagues Iñárritu, Cuarón, and Guillermo del Toro are inventing - at this late in the film, within the genre of filmmaking - are inventing brand new ways using some of the latest technology and also some of the oldest to achieve whole new ways of looking at making a movie, and that's super exciting.
 
 [00:25:17] Will:  
 That's amazing.

@@ -197,7 +197,7 @@ So let's see if Adam actually knows this fact.
 Oh my god! Okay, wait, hold on. So we're going to set it up. There are three things I saw on the internet last night that were. I think Rian Johnson had retweeted one of them. And there were things I had no idea. Like two of them are gaffes, and one of them is a revelation. We'll start with the gaffes, like because and for people listening to the podcast, these are things that once you see you or hear next time you watch the movie, you will not be able to not see them.
 
 [00:07:54] Adam:  
-You won't be like the rainbow stripes of a DLP projector. once you know it’s there,
+You won't be like the rainbow stripes of a DLP projector, once you know it’s there,
 
 [00:07:56] Norm:  
 Then you move your eye. You can't move your eyes. You move your dart your eyes left and right, and you are seeing

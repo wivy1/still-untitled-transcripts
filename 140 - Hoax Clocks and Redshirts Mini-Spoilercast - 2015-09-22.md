@@ -839,7 +839,7 @@ Right?
 Why the captain and the bridge crew are on these away missions in the first place,
 
 [00:21:30] Will:  
-Or just the way science works in this universe. You get 90% of the way to the solution of a problem, come up, spout some gibberish, and then Spock says, " Oh, well, you just need to realign the Rasmuskeeters in order to get the phase, what's McCall it in in line?
+Or just the way science works in this universe. You get 90% of the way to the solution of a problem, come up, spout some gibberish, and then Spock says, " Oh, well, you just need to realign the Rasmuskeeters in order to get the phase, what's McCall it in in line?"
 
 [00:21:44] Norm:  
 Yeah, the magic box.

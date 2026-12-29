@@ -740,7 +740,7 @@ You could start on the second season, and yeah, the first couple episodes, you'r
 Yeah, yeah.
 
 [00:36:48] Norm:  
-For so many, so often, you finish a show and you're like, " That's it." I feel this hole in me now that I can't go back to that universe, and but I have this gift of 22 episodes of revisiting it with zero consequence, and it's just chicken soup.
+For so many, so often, you finish a show and you're like, "That's it." I feel this hole in me now that I can't go back to that universe, and but I have this gift of 22 episodes of revisiting it with zero consequence, and it's just chicken soup.
 
 [00:37:03] Will:  
 Well, and it's one of those things.

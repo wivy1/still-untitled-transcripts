@@ -914,7 +914,7 @@ Yeah.
 And if you happen to be someplace that somebody you don't see as often as you'd like is, then why not go visit?
 
 [00:23:37] Adam:  
-And when I go through cities like New York and L. A. , this time in L. A. , I threw a big party at the Beer Garden at the Standard Hotel across about a mile away from the venue. In New York, I do the same thing every time I come through New York because it allows me to bring everyone I know into the same place.
+And when I go through cities like New York and L.A., this time in L.A., I threw a big party at the Beer Garden at the Standard Hotel across about a mile away from the venue. In New York, I do the same thing every time I come through New York because it allows me to bring everyone I know into the same place.
 
 [00:23:52] Frank Ippolito:  
 Well, you're gonna have to do it somewhere else in L. A. Next year. Now that you've.

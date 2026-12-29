@@ -362,13 +362,13 @@ Oh no, there's one just for jackets.
 Oh, is it? Is it called Jacket Aficionado? Because if it's not, I'm going to be a little sad. So, okay, so when you're buying a jacket, clearly you're searching for something. Do you pick a use in mind, or are you just looking for style and cut and kind of the hang of the thing?
 
 [00:14:44] Adam:  
-I am, you know, it needs to be comfortable. It needs to be it needs to fit me right. So I don't. I tend to try and buy something that fits really well. It's tailored to me. And I'm all, I, the key thing is the outline, honestly.
+I am, you know, it needs to be comfortable. It needs to be - it needs to fit me right. So I don't - I tend to try and buy something that fits really well. It's tailored to me. And I'm all, I, the key thing is the outline, honestly.
 
 [00:15:00] Norm:  
 The silhouette,
 
 [00:15:01] Adam:  
-That, the hang. Yeah, it's. I mean I have my I'm there in the store. I got my cowboy hat on. I put the jacket on. If they don't work together, then that jacket's not coming home.
+That, the hang. Yeah, it's. I mean, I have my - I'm there in the store. I got my cowboy hat on. I put the jacket on. If they don't work together, then that jacket's not coming home.
 
 [00:15:12] Will:  
 Norm, Norm just pulled a jacket out of his bag. I assume this is for your Christmas gear.

@@ -368,7 +368,7 @@ Yeah. We have talked about that. But when it comes to public speaking, I try and
 So those are two different things. The fear when you're interviewing someone is that you're not going to ask, like you -
 
 [00:07:50] Adam:  
-I'm just run out of questions.
+You run out of questions.
 
 [00:07:51] Will:  
 Yeah,

@@ -788,7 +788,7 @@ I should really go watch Buffy, shouldn't I?
 They pick up where Buffy left off. They take Buffy to places that no one would ever spend the money to do on television.
 
 [00:21:43] Norm:  
-So he also wrote Joss Whedon writes wrote a lot of comics before. Yeah. It was kind of his downtime before doing Avengers and stuff. And he did a long X Men run that that they kind of they took for X Men three, but it kind of gave him that huge credibility.
+So he also wrote Joss Whedon writes wrote a lot of comics before. Yeah. It was kind of his downtime before doing Avengers and stuff. And he did a long X Men run that they kind of - they took for X Men three, but it kind of gave him that huge credibility.
 
 [00:21:58] Adam:  
 Yeah.
@@ -797,7 +797,7 @@ Yeah.
 Yeah,
 
 [00:21:59] Will:  
-And that's the other thing. We so we've talked about a lot of graphic novels, but I love I also love going in and taking characters that everybody knows at this point because even when you get down deep into the Marvel pantheon into like Daredevil and stuff like that, you still know Daredevil, and you can come in and jump into that. If there's a particularly good arc, you can jump in and read a 12 or 13 issue arc of that story, and then you know you Can choose to keep going if you want, or you can let that go.
+And that's the other thing. We so we've talked about a lot of graphic novels, but I love - I also love going in and taking characters that everybody knows at this point because even when you get down deep into the Marvel pantheon into like Daredevil and stuff like that, you still know Daredevil, and you can come in and jump into that. If there's a particularly good arc, you can jump in and read a 12 or 13 issue arc of that story, and then you know you can choose to keep going if you want, or you can let that go.
 
 [00:22:27] Adam:  
 And then, like I said, I fall in love with authors, so I love the Daredevil. All of Frank Miller's Daredevil arcs, you know, that started with you know that introduced you to Elektra, etc. So yeah, I read Y: The Last Man the first couple of issues on the recommendation of my cameraman on MythBusters.

@@ -296,7 +296,7 @@ So you have to reproduce that, or somehow?
 No, so I mean, what we're doing is we're using archival materials to fill in the gaps that are missing or to cauterize those wounds and to try and you know build up those spaces that have gone away.
 
 [00:10:09] Adam:  
-So you. I mean, I love putting my hands on original pieces. It's very exciting when you think about the every. You know, this came about because an art director and a production designer started making drawings, and then somebody got called and you know went to work, and they made this thing, and it's lasted for all this time, and it was part of this narrative. Have you gotten to? I'm assuming you've met some of the makers of the pieces. Yeah. Have you gotten to talk to them about like Have you gotten specific questions from repairing their work that you would have not gotten had you not put your hands inside of it?
+So you. I mean, I love putting my hands on original pieces. It's very exciting when you think about the every. You know, this came about because an art director and a production designer started making drawings, and then somebody got called and you know went to work, and they made this thing, and it's lasted for all this time, and it was part of this narrative. Have you gotten to? I'm assuming you've met some of the makers of the pieces. Yeah. Have you gotten to talk to them about, like, have you gotten specific questions from repairing their work that you would have not gotten had you not put your hands inside of it?
 
 [00:10:45] Tom Spina:  
 That's an interesting question. I'm sure that I have. I'd be hard pressed to think of a, of an example.

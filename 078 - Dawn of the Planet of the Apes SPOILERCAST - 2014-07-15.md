@@ -587,7 +587,7 @@ It's like a black box theater,
 Right? And it's just it's really pure. And they can, because you don't have 75 people around holding shit up so that everything can happen perfectly. The actors can really concentrate and watch the performances and say, " I want to tweak this one, want to get this better, I want to do this right." And he said that you know that from a collaboration process, the actors found that really liberating.
 
 [00:12:11] Will:  
-So I mean, the argument for me in favor of making Andy what Andy Serkis does just and just go ahead and calling it acting,
+So I mean, the argument for me in favor of making Andy - what Andy Serkis does, and just go ahead and calling it acting,
 
 [00:12:11] Adam:  
 Yeah,

@@ -524,7 +524,7 @@ Films of note of cultural significance to preserve a national film archive.
 Yeah, yeah.
 
 [00:12:03] Norm:  
-But the committee, the makeup of the committee is always very interesting because they're Academics, there are people representatives from every aspect. Everyone who might be invested in film, working filmmakers,
+But the committee, the makeup of the committee is always very interesting because they're academics, there are people, representatives from every aspect, everyone who might be invested in film, working filmmakers,
 
 [00:12:15] Will:  
 Right?
@@ -551,7 +551,7 @@ Other places in the culture. So the nerd thing would be you need it would be lik
 Mm-hmm.
 
 [00:12:42] Will:  
-Well, but each subreddit filters up to one filters up one recommendation. Like you spend six months working on your subreddit's recommendation,
+Well, but each subreddit filters up to one - filters up one recommendation. Like you spend six months working on your subreddit's recommendation,
 
 [00:12:52] Adam:  
 Right?

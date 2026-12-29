@@ -257,7 +257,7 @@ Oh,
 hopefully not get any injuries.
 
 [00:04:47] Adam:  
-The Maker Faire. I keep wanting to say Comic Con because they feel quite similar in a love of what we're doing fan aspect. Like Everyone there is there to play,
+The Maker Faire. I keep wanting to say Comic Con because they feel quite similar in a love of what we're doing fan aspect. Like everyone there is there to play,
 
 [00:04:47] Unknown speaker:  
 Yeah.
@@ -266,7 +266,7 @@ Yeah.
 And that's something that I find really invigorating about moving around through Maker Faire and engaging with the fans.
 
 [00:05:07] Norm:  
-Well, it's such a Big area, and I know New York is even bigger, but there's so many different independent sections. You could go, and a lot of people do go just to wander and dip into one section, dip another section. It's great because you get really inspired. For us, it's super inspired by people who are obsessed about the one thing, whether it's like crocheting or model trains, or if you're there and you can meet your fellow people who are interested in those things. And you could stay in that one spot the whole time and get a full weekend's worth of experience there.
+Well, it's such a big area, and I know New York is even bigger, but there's so many different independent sections. You could go, and a lot of people do go just to wander and dip into one section, dip another section. It's great because you get really inspired. For us, it's super inspired by people who are obsessed about the one thing, whether it's like crocheting or model trains, or if you're there and you can meet your fellow people who are interested in those things. And you could stay in that one spot the whole time and get a full weekend's worth of experience there.
 
 [00:05:35] Will:  
 Yeah, yeah, or like like I I went we I was there with my daughter mostly, so we were exploring and and doing like just kind of going where she wanted to go and looking at what she wanted to see. And

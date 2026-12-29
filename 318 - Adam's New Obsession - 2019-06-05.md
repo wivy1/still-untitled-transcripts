@@ -623,7 +623,7 @@ I mean, it's like Tetris, though. Like you can get if you are good at Tetris and
 It’s the flow state that I am interested in, not the memorization state,
 
 [00:15:25] Norm:  
-And that's which is the same as the difference between like playing Tetris where the Bricks are random, and playing a perfect game of like Pac Man or Donkey Kong.
+And that's which is the same as the difference between like playing Tetris where the bricks are random, and playing a perfect game of like Pac Man or Donkey Kong.
 
 [00:15:33] Adam:  
 Yeah, and I appreciate the perfect game runs that people try. I read about that stuff in the course of the things that I'm interested in. But Beat Saber feels really good, and I like trying new songs. I like making them a little harder,

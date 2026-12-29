@@ -278,7 +278,7 @@ Which again felt really funny to be at when it wasn't Comic Con.
 Yeah,
 
 [00:11:20] Adam:  
-Parallel universe. And it was a wonderful day. Was that was really really fun? The costumes were jaw dropping.
+Parallel universe. And it was a wonderful day. Was, that was really really fun. The costumes were jaw dropping.
 
 [00:11:28] Will:  
 Well, one of the neat things about the Twitch cosplay community is that a lot of people will show the in progress work. Like they check in and they do like if you're doing this if you have three hours of sewing to do, fire up the stream and do the sewing and answer questions and talk to people as you're building your costumes, and it's amazing.
