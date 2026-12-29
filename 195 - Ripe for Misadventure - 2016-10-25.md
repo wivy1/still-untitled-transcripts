@@ -647,7 +647,7 @@ Oh, I'm going to actually - I'll state unqualified that Kevin Costner is a fanta
 Yes,
 
 [00:18:15] Adam:  
-He's terrific. He is wonderfully committed, and actually, Dances with Wolves is a beautiful. movie.
+He's terrific. He is wonderfully committed, and actually, Dances with Wolves is a beautiful movie.
 
 [00:18:20] Will:  
 Dances with Wolves is great,

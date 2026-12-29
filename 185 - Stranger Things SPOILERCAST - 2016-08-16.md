@@ -167,7 +167,7 @@ Yeah. The coffee. I can't remember the science.
 [unclear speaker: Is there science?]
 
 [00:03:18] Norm:  
-It's like Inception. It's basically like Inception. Like that. 15 minutes is 45 minutes. in the coffee dream.
+It's like Inception. It's basically like Inception. Like that. 15 minutes is 45 minutes in the coffee dream.
 
 [00:03:24] Adam:  
 As soon as you see Ken Watanabe, run for your fucking life.

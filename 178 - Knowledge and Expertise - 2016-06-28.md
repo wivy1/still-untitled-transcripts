@@ -248,7 +248,7 @@ No, no, there was no mocking.
 Maybe, but they were. You were fascinated with the fact that I had lived my life for 25 years without having seen it.
 
 [00:06:59] Adam:  
-There's look. There's lots of gaps in my film education. I've never seen Gone with the Wind.
+Look, there's lots of gaps in my film education. I've never seen Gone with the Wind.
 
 [00:07:05] Simone:  
 I've seen that twice.

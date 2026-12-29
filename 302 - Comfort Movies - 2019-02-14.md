@@ -274,10 +274,10 @@ But you wouldn't feel bummed out, or you would feel bummed out if something happ
 [00:08:53] Adam:  
 No, no, no, no. We certainly leave the last 30. I mean, so yeah, totally, we're fine about stopping. So we so yeah, it's comfortingly excellent movies from the past.
 
-[00:08:53] Will:  
+[00:09:02] Will:  
 Okay.
 
-[00:08:53] Adam:  
+[00:09:03] Adam:  
 So like a couple months ago, I watched Out of Sight.
 
 [00:09:06] Will:  

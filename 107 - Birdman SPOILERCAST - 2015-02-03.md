@@ -238,7 +238,7 @@ I thought it was terrific. I thought the premise was really interesting.
 [00:05:15] Adam:  
 Wow!
 
-[00:05:15] Norm:  
+[00:05:19] Norm:  
 So that was great. And then another - it's a movie that was actually at South by Southwest, and I wanted to see it there, didn't see it. It is on iTunes now, called The Infinite Man. And
 
 [00:05:28] Adam:  

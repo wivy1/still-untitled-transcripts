@@ -307,7 +307,7 @@ Oh yeah, Thursday, you were Chewbacca
 [00:07:31] Adam:  
 Mm-hmm.
 
-[00:07:31] Norm:  
+[00:07:35] Norm:  
 Because you have your habit.
 
 [00:07:37] Adam:  

@@ -40,10 +40,10 @@ I wondered if Marie Kondo had been here actually.
 [00:00:50] Adam:  
 Marie Kondo's always here in spirit. Sketchfest is in town, and we're throwing a party in the next couple of days.
 
-[00:00:50] Norm:  
+[00:00:56] Norm:  
 Nice.
 
-[00:00:50] Adam:  
+[00:00:58] Adam:  
 And yeah, so I am making it party ready.
 
 [00:01:02] Will:  

@@ -64,7 +64,7 @@ Yeah, yeah, and then you invited me back. So it was a big geek out moment for me
 [00:01:12] Adam:  
 Yeah.
 
-[00:01:12] Greg:  
+[00:01:20] Greg:  
 And it blew my mind. It was freaking unbelievable. I was such a geek for that. I know that you love coming down to Weta and seeing the stuff.
 
 [00:01:26] Adam:  

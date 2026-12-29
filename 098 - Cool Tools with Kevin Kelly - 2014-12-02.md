@@ -76,7 +76,7 @@ And it hadn't even occurred to me to do one more than once, or to workshop it or
 [00:03:14] Kevin:  
 Exactly.
 
-[00:03:14] Adam:  
+[00:03:20] Adam:  
 That was a lovely opening up for me in terms of a whole new way of looking at things.
 
 [00:03:25] Will:  

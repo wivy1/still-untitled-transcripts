@@ -877,8 +877,8 @@ I was just saying one of the things we never did was do the like the lineup and 
 [00:24:43] Adam:  
 Yeah. Yeah.
 
-[00:24:43] Will:  
-A lovely kind of like. Yeah.
+[00:24:53] Will:  
+It would be a lovely kind of like... Yeah.
 
 [00:24:56] Adam:  
 Well, so I have two Maltese Falcon shelves that are off in the corner there, and one is all. Everyone else's Maltese Falcon. I buy one of everybody.
@@ -1318,10 +1318,10 @@ Oh, the first few seasons are like the all time great TV seasons.
 [00:32:42] Adam:  
 We're in the middle of season four. We just dealt with Don just won the Clio and then went drunkenly pitched the Life cereal company.
 
-[00:32:42] Will:  
+[00:32:50] Will:  
 Yeah.
 
-[00:32:42] Adam:  
+[00:32:51] Adam:  
 It's the first time we met Ted Chaough.
 
 [00:32:54] Will:  

@@ -319,7 +319,7 @@ Right, right, right. No, I agree, and that's what I mean is that the journal goe
 [00:08:11] Will:  
 Right?
 
-[00:08:11] Adam:  
+[00:08:22] Adam:  
 Even when halfway through the book, they actually cut to third person and you start or about a third of the way in the book.
 
 [00:08:27] Norm:  

@@ -788,7 +788,7 @@ So. I know in the extended universe doesn't exist in this new movie trilogy, but
 I wouldn't hold my breath.
 
 [00:25:31] Norm:  
-I think the biggest thing, I mean, I think Luke being part Luke is like the Spock of the movie. Yeah,
+I think the biggest thing, I mean, I think Luke being part - Luke is like the Spock of the movie. Yeah,
 
 [00:25:39] Adam:  
 I get the feeling that Luke might be the Yoda,

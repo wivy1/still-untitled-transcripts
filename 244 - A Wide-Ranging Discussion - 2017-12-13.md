@@ -193,7 +193,7 @@ Well, I don't do that between everybody.
 [00:05:28] Will:  
 Right?
 
-[00:05:28] Adam:  
+[00:05:31] Adam:  
 No, I do it at the very end. I go back to my dressing room and wash my hands.
 
 [00:05:33] Norm:  
