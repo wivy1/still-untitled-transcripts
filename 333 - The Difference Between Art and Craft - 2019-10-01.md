@@ -977,7 +977,7 @@ It is. I, it is. I described it to a friend as like the good episodes of the X F
 And I know that you guys have been asking us to talk about Ad Astra. I still have not yet seen it.
 
 [00:33:27] Norm:  
-Well, I was gonna say in New York, gonna find opportunities to watch movies.
+Well, I was gonna say in New York, are you gonna find opportunities to watch movies?
 
 [00:33:30] Adam:  
 I am gonna give it a shot. I am gonna give it a shot. I might go to an early morning matinee. Who knows?

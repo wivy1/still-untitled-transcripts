@@ -1115,7 +1115,7 @@ Well, that's the Kimpton group also is very dog friendly.
 That's a little more expensive than the Best Western typically.
 
 [00:29:28] Adam:  
-If you like your decor a little like Beetlejuice, dog friendly people.
+If you like your decor a little like Beetlejuice with dog friendly people.
 
 [00:29:33] Will:  
 Yeah, the Kimpton brings you a dog bed when you check in.

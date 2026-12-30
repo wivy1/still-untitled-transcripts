@@ -1508,7 +1508,7 @@ But that Last Jedi one up there, people love that.
 Ah, that's not a bad idea. So have a wonderful Christmas. Have a happy New Year. We're going to be back with a lot of cool stuff.
 
 [00:34:00] Adam:  
-Oh my God, 2020 is shaping up to be. It's funny. People always say things like this. Oh, the next year's shaping up to be great.
+Oh my God, 2020 is shaping up to be - It's funny. People always say things like this. Oh, the next year's shaping up to be great.
 
 [00:34:09] Norm:  
 But guess what? We filmed so much of it for January.
