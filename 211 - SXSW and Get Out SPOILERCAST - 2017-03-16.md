@@ -191,7 +191,7 @@ Okay.
 And we were at Caesars, and there's an Apple Store downstairs in my hotel, so I went down there, and I was like, " Oh, you have AirPods," and he said, " Yeah. Today's the first day we've had them in the store," and I was like, " Well, I will, I will buy a pair, my good man." And I'm I've been so angry at Apple lately because iTunes just sucks, donkey chode. It's just such. It makes me so mad.
 
 [00:12:18] Will:  
-I reinstalled Windows a month and a half ago, and just had to put it on my computer last night and was annoyed the entire time. So yeah, it's a bad piece of software.
+I reinstalled Windows a month and a half ago, and just had to put on my computer last night and was annoyed the entire time. So yeah, it's a bad piece of software.
 
 [00:12:27] Adam:  
 Ah, I, I tried to listen to Hamilton on the plane, and for some reason I couldn't listen to the album in order.
