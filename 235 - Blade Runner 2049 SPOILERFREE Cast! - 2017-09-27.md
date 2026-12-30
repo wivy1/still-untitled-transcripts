@@ -485,7 +485,7 @@ If I was a working film director today, I would be looking for a weird, non-stan
 Right? And Spectre he had the menacing presence, but maybe not the depth in the front role,
 
 [00:23:42] Adam:  
-Right. Right. I mean, so people keep casting him as the big heavy, yeah. And the fact is, I think he can do a lot more. And it was lovely to meet him and talk to him, and he's very familiar with San Francisco. We had lots to talk about.
+Right. Right. I mean, so people keep casting him as the big heavy, yeah. And the fact is, I think he could do a lot more. And it was lovely to meet him and talk to him, and he's very familiar with San Francisco. We had lots to talk about.
 
 [00:23:56] Mark:  
 Oh, lovely, great.

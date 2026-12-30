@@ -80,7 +80,7 @@ And so like yeah it is always an amazing festival. I cannot believe that Janet V
 Oh,
 
 [00:02:07] Norm:  
-They love gathering. There's one event happening this year. I'm so bummed I won't be able to make. I think Kishore’s actually going. San Francisco has an immersive theater experience, a speakeasy, which I think we're talking about.
+They love gathering. There's one event happening this year. I'm so bummed I won't be able to make. I think Kishore’s actually going. San Francisco has an immersive theater experience, a speakeasy, which I think we've talked about.
 
 [00:02:18] Adam:  
 Yeah,
@@ -130,7 +130,7 @@ Like your perspective line. I mean, so I've always seen that used for mechanical
 [00:03:15] Adam:  
 A type of drawing I really excelled at in high school. I love to do still freehand, and I've had one of these arms for a long time. We should post a picture of it.
 
-[00:03:15] Unknown speaker (Will or Norm):  
+[00:03:24] Unknown speaker (Will or Norm):  
 Yeah, yeah, yeah.
 
 [00:03:24] Adam:  

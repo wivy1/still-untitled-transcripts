@@ -323,7 +323,7 @@ Someone they mis scrolled the teleprompter. Went too fast.
 Oh, and that’s all? He didn't. He didn't just say, " Hey, could you scroll back a little" [speaker unclear: Norm / Adam] bit?
 
 [00:09:25] Norm:  
-No, no, and he went. I gotta go and turned around, left, walked off the stage.
+No, no, and he just went, "I gotta go," and turned around, left, walked off the stage.
 
 [00:09:28] Will:  
 He was. He was pretty obviously uncomfortable. Like it became clear that he maybe doesn't like standing in front of crowds and talking to people.

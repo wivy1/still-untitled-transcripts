@@ -398,7 +398,7 @@ You are back from tour.
 Just got back from the tour. We did 26 shows in 22 cities in 25 days,
 
 [00:08:18] Will:  
-And we talked about this a little bit on an episode of " This Is Only a Test" a couple of weeks ago. From the basement of the Nokia Theater in Los Angeles, where they were doing a sound check above us,
+And we talked about this a little bit on an episode of " This Is Only a Test" a couple of weeks ago from the basement of the Nokia Theater in Los Angeles, where they were doing a sound check above us,
 
 [00:08:26] Adam:  
 Yes.

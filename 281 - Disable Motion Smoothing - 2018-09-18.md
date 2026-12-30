@@ -889,10 +889,10 @@ Like look, all the real words are used. Adam can't use them anymore.
 [00:30:13] Norm:  
 You got to Google this on YouTube. It's maybe a 15 or 20 year old ad, and it's a commercial that stuck with me because it's a woman who walks up to into a motel,
 
-[00:30:13] Adam:  
+[00:30:24] Adam:  
 Yeah,
 
-[00:30:13] Norm:  
+[00:30:24] Norm:  
 And says, " Oh, what movies you have on? You know, what one things can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and well, legal problems. We have the nightmare version of that.
 
 [00:31:02] Will:  

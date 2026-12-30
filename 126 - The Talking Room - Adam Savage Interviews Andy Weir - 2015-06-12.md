@@ -539,7 +539,7 @@ Yeah,
 There's a lot.
 
 [00:22:19] Andy Weir:  
-Well, I didn't even realize at the time how well it was selling. I was like, it's selling, but I don't know. They have the daily reports, and it's like, oh, here's how many copies you've sold. I'm like, but I don't know what that means. I don't know. What good sales are or bad sales, or what, and it's like, oh, I'm selling about 300 copies a day. I don't know what that means, and so I go. There's this forum that they had for all the KDP authors, where you're automatically a member and you can chat about it and stuff like that. And people are like, oh, today was a great day. I sold five copies of my book. I'm like, okay, I think then mine must be selling abnormally well. And then it made it into the like sci-fi top 10 and you know technical top 10 and stuff like that. Once it gets there, then it really spikes because
+Well, I didn't even realize at the time how well it was selling. I was like, it's selling, but I don't know. They have the daily reports, and it's like, oh, here's how many copies you've sold. I'm like, but I don't know what that means. I don't know what good sales are or bad sales, or what, and it's like, oh, I'm selling about 300 copies a day. I don't know what that means, and so I go. There's this forum that they had for all the KDP authors, where you're automatically a member and you can chat about it and stuff like that. And people are like, oh, today was a great day. I sold five copies of my book. I'm like, okay, I think then mine must be selling abnormally well. And then it made it into the like sci-fi top 10 and you know technical top 10 and stuff like that. Once it gets there, then it really spikes because
 
 [00:23:01] Adam:  
 It makes the front page.

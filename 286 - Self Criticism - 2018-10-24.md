@@ -127,7 +127,7 @@ Yeah, yeah. And this is the midst of a one-day build that you've sandwiched all 
 [00:05:36] Adam:  
 We shot a one-day build on Friday.
 
-[00:05:36] Norm:  
+[00:05:38] Norm:  
 Friday? Yes.
 
 [00:05:39] Adam:  
