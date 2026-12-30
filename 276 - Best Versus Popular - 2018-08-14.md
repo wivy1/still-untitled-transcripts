@@ -794,7 +794,7 @@ Simpsons joke.
 Then you're saying well received film, right? Like what is that?
 
 [00:22:03] Will:  
-Yeah, is it tomato meter? Do we mean it the tomato meter? I is like is the Last Jedi a popular film? It made $1 billion. Seems a little divisive.
+Yeah, is it tomato meter? Do we mean it the tomato meter? Like, is The Last Jedi a popular film? It made $1 billion. Seems a little divisive.
 
 [00:22:13] Norm:  
 But I was just also

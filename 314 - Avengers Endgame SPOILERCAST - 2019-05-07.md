@@ -1229,7 +1229,7 @@ I know. I mean, it's good growth for the characters, and I think they played it 
 Exactly.
 
 [00:29:22] Norm:  
-Exactly. Yeah. So they do a bunch of tests, a bunch of jokes. I think Bruce, you have the three characters that have a great the comedy roles: Ant Man, Hulk, and Thor, and they carry enough of the comedy throughout. In fact, Rocket is less comedy, and more drama.
+Exactly. Yeah. So they do a bunch of tests, a bunch of jokes. I think Bruce, you have the three characters that have a great—the comedy roles: Ant Man, Hulk, and Thor, and they carry enough of the comedy throughout. In fact, Rocket is less comedy, and more drama.
 
 [00:29:36] Adam:  
 Rocket, so

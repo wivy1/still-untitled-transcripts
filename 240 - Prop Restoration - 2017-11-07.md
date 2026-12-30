@@ -95,7 +95,7 @@ So it's whatever anyone needs. You do a lot of that kind of work.
 Right. Yeah. Sometimes it's creature work, doing like Cantina monsters for Star Wars commercials and things like that.
 
 [00:03:59] Adam:  
-It's one-time use. Sometimes it needs to last for 50 years.
+Sometimes it's one-time use. Sometimes it needs to last for 50 years.
 
 [00:04:02] Tom Spina:  
 Exactly. Yeah. So, Tom Spina Designs is the Swiss Army Knife shop.
