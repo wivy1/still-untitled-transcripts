@@ -767,7 +767,7 @@ No, it's never too late.
 Okay, Norm. Are you going to say this week that you never had a great job?
 
 [00:25:17] Norm:  
-They've all been great jobs. I think they've all been great jobs.
+They've all been great jobs. I think they've all -
 
 [00:25:19] Adam:  
 Tell us about - because you've been kind of quiet. I just want to know about like an early job that helped shape Norman Chan.

@@ -668,7 +668,7 @@ I was thrilled. There's a second book that's already out.
 Yeah,
 
 [00:23:34] Adam:  
-I'm really looking forward to it.
+I'm really looking forward.
 
 [00:23:35] Will:  
 Third one's this August. I think.
@@ -818,7 +818,7 @@ The failures explained to you.
 Yeah,
 
 [00:27:15] Will:  
-The failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed it. I'm going to read the next one, even though I kind of wish that it wasn't necessary.
+The failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed. I'm going to read the next one, even though I kind of wish that it wasn't necessary.
 
 [00:27:29] Norm:  
 There, I mean, I think it's also it's a book that you could reread and see a lot of the themes that repeat itself. Like for example, in the game, they explained in Trisolaran history, they attempted to build a computer with 3 million of their soldiers.
