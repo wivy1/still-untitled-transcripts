@@ -266,7 +266,7 @@ You may have heard of her.
 May have heard of her.
 
 [00:07:54] Adam:  
-She's a national treasure.
+National treasure.
 
 [00:07:56] Ryan Kiser:  
 Very well. As you can see, I talk about her almost daily. I find a way to segue her into something. I'm actually a big outside person, so I'm learning a lot, and it is no joke. They do explain a lot of things to me. There's a lot of I give this look that Norm is very familiar with, and he just immediately talks it down to my level, so I understand what he's talking about.

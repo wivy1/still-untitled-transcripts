@@ -416,7 +416,7 @@ Yeah,
 Yeah, six positions, yeah. It's a whole thing
 
 [00:10:13] Will:  
-World's most nightmarish survivor puzzle.
+World's most nightmare survivor puzzle.
 
 [00:10:15] Adam:  
 It was really fun,

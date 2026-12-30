@@ -440,7 +440,7 @@ I mean, I remember being surprised once that FedEx, in its logistics planning, i
 Yes, right.
 
 [00:14:08] Adam:  
-That all of their energy in logistics is based on knowing precisely what the weather is and what it's likely to be. Huh. And I hadn't considered that, but I'll bet that Cirque du Soleil. I bet that with 74 trucks, you got to have a very granular understanding of the roads everywhere you go and the potential conditions you're going to encounter.
+That all of their energy in logistics is based on knowing precisely what the weather is and what it's likely to be. Huh. And I hadn't considered that, but I'll bet that Cirque du Soleil. I bet that with 74 trucks, you got to have a very granular understanding of the roads everywhere you go and the potential conditions.
 
 [00:14:26] Norm:  
 Well, and when you're erecting a giant tent for 2,000 people, the four masts that's on one is for weather. Like they can detect they know

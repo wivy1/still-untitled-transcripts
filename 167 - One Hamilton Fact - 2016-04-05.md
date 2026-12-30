@@ -680,7 +680,7 @@ I had seen the stage from the Grammys. I'd watched the White House clips. I'd wa
 So you did your research beforehand. Not to
 
 [00:16:03] Adam:  
-Yeah, I'd watched iPhone videos
+Yeah, iPhone videos
 
 [00:16:04] Norm:  
 Blow your expectations, or to you want to have them somewhat aligned, which I think is important.

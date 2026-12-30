@@ -806,7 +806,7 @@ I have like five of them.
 Yeah, like battery cases, they're a sucker buy.
 
 [00:26:05] Adam:  
-You know, clearly they saw a need. Clearly, they believe that they answered it, and I, you know, it. It may be that time will tell that people will start to realize the hidden benefits of this case, and we could be dopes here. But on the face of it, it looks like a weird tangent for Apple.
+You know, clearly they saw a need. Clearly, they believe that they answered it, and I, you know, it. It may be that time will tell that people will start to realize the hidden benefits of this case, and we could be dopes here. But on the face of it, looks like a weird tangent for Apple.
 
 [00:26:21] Will:  
 Can we talk about the iPad Pro a little bit?
