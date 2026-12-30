@@ -758,7 +758,7 @@ I don’t know, man, $100 is a lot for a case.
 Well, Apple's is double most other people with comparable cases. But let me just let's give Apple the benefit of the doubt because they don't do anything by half measures. And internally, I'm quite sure they have fantastic. If I was sitting across from the Apple engineer who ran this program, I'm quite sure he could convince me that this was a great idea.
 
 [00:24:44] Norm:  
-He could convince someone.
+[unclear: You convince someone / He given someone].
 
 [00:24:45] Adam:  
 So
