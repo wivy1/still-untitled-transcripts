@@ -1327,7 +1327,7 @@ Brick is so well. Brick is square in your alley though.
 [00:29:50] Adam:  
 Brick is totally my alley. Yeah yeah. 100%.
 
-[00:29:50] Will:  
+[00:29:53] Will:  
 100%. It's so good.
 
 [00:29:55] Adam:  

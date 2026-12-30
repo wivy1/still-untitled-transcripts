@@ -866,7 +866,7 @@ Yeah.
 And would be impossible with a - it doesn't scale is the only bad news.
 
 [00:33:30] Adam:  
-And that yeah it's difficult to scale and that's the thing that is one of the things I'm going to miss the most is this crew. This crew we have is so tight and so amazing and so dedicated they are all thrilled by every aspect of the process as much as I am and I know I've said it before but you know I really hope I can keep this crew busy that's my goal
+And that yeah it's difficult to scale and that's the thing that is one of the things I'm going to miss the most is this crew. This crew we have is so tight and so amazing and so dedicated. They are all thrilled by every aspect of the process as much as I am. And I know I've said it before, but you know, I really hope I can keep this crew busy. That's my goal.
 
 [00:33:54] Norm:  
 Hey we'll have a lot more projects next year

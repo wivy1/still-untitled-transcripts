@@ -1226,7 +1226,7 @@ It. We've gotten halfway there, and then yeah, yeah.
 We're going to get Neal onto the talking room because he's a friend of tested friend of mine, and he's wonderful.
 
 [00:35:33] Will:  
-I want to. I want to. Yeah. I mean, he's not going. He's good. I mean, go and tell you. He's not going to tell you anything that you want to know about the book. Oh,
+I want to. I want to. Yeah. I mean, he's not going to - he's going to - I'm going to go ahead and tell you: he's not going to tell you anything that you want to know about the book. Oh,
 
 [00:35:41] Adam:  
 That's fine. Which
@@ -1235,7 +1235,7 @@ That's fine. Which
 Is fine.
 
 [00:35:42] Adam:  
-That's totally.
+That's totally fine.
 
 [00:35:43] Will:  
 I don't want him to tell us anything. I love the book's ambiguity where it is.

@@ -916,14 +916,14 @@ Why don’t you put her in charge, man?
 [00:27:01] Will:  
 And on that note. Gallery will be up by the time you guys hear this.
 
-[00:27:01] Norm:  
+[00:27:05] Norm:  
 We’ll see you guys -
 
-[00:27:01] Adam:  
-The gallery will be up. Just so much good stuff, and so much of it like deep within the tested maker Comic Con community.
+[00:27:06] Adam:  
+The gallery will be up. There's so much good stuff, and so much of it like deep within the tested maker Comic Con community.
 
 [00:27:14] Will:  
-I mean, Norm and I have been doing this for a little bit longer with Tested than you have. But the one thing that I will say about the Tested community is that I am always, always blown away by them. You know, the internet. There's a reputation of the internet that it is a horrible place, full full of angry and sad people who want to destroy all that is good in the world. And every time we're exposed to the tested audience, I'm I am. It warms my heart. From comments on every story on the site, not necessarily on YouTube, yeah, to meeting in person in small groups. Or last night was amazing. You know, it was wonderful. And I we were just super stoked to have the party. I'm glad you guys had fun.
+I mean, Norm and I have been doing this for a little bit longer with Tested than you have. But the one thing that I will say about the Tested community is that I am always, always blown away by them. You know, the internet. There's a reputation of the internet that it is a horrible place, full full of angry and sad people who want to destroy all that is good in the world. And every time we're exposed to the tested audience, it warms my heart. From comments on every story on the site, not necessarily on YouTube, yeah, to meeting in person in small groups. Or last night was amazing. You know, it was wonderful. And I we were just super stoked to have the party. I'm glad you guys had fun.
 
 [00:27:54] Norm:  
 We had napkins.

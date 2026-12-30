@@ -809,7 +809,7 @@ There's Simone Giertz, and there's more Gertz.
 I think it’s Yatz. It's spelled one way, and she'll tell us the proper way to pronounce it.
 
 [00:24:26] Will:  
-She's just going to say hi. I'm Simone from Tested. Then you're not going to get the answer ever. It's going to be really awkward.
+She's just going to say, "Hi, I'm Simone from Tested." Then you're not going to get the answer ever. It's going to be really awkward.
 
 [00:24:26] Adam:  
 All right.
