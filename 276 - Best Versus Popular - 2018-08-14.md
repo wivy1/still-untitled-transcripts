@@ -1493,10 +1493,10 @@ Which is the rating system that takes the fan ratings?
 Both Metacritic and Rotten Tomatoes have a fan rating section.
 
 [00:34:04] Adam:  
-Okay. Right. Because that might be one of their metrics. They might aggregate fan ratings. For films,
+Okay. Right. Because that might be one of their metrics. They might aggregate fan ratings for films,
 
 [00:34:11] Will:  
-That's a terrible idea. Look, ask the
+That's a terrible, terrible idea. Look, ask the
 
 [00:34:15] Adam:  
 World con

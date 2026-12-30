@@ -109,10 +109,10 @@ Oh, nice! So people can build their own. Oh, that’s rad.
 [00:04:42] Adam:  
 So each of the people who found a puzzle piece can make the rest of the puzzle for themselves.
 
-[00:04:42] Norm:  
+[00:04:48] Norm:  
 Yes.
 
-[00:04:42] Adam:  
+[00:04:49] Adam:  
 And one of the guys who found a puzzle found it at the ATX at the Austin at this Austin makerspace, and he got a tour of the makerspace because they were excited to show him, and he didn't know they had student discounts, so he was The day we met him, their newest member, and he was going to use their laser cutters to make the rest of his puzzle. Boom!
 
 [00:05:08] Norm:  

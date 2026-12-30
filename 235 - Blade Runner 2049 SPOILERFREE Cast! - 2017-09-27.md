@@ -433,7 +433,7 @@ How present was Ridley on the set?
 [00:18:35] Unknown speaker:  
 For the short films.
 
-[00:18:35] Mark:  
+[00:18:41] Mark:  
 Like, did did you feel his presence, or was he there in spirit?
 
 [00:18:44] Adam:  

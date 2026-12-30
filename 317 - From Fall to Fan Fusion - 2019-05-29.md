@@ -872,7 +872,7 @@ I put it on. I did not shave my mustache,
 Okay.
 
 [00:25:09] Adam:  
-I did not shave my beard, so I'm walking around.
+Or I did not shave my beard, so I'm walking around.
 
 [00:25:10] Unknown speaker:  
 Your take on Cap?

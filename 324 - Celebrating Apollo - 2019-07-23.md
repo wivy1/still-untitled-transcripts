@@ -572,7 +572,7 @@ But everybody, everybody, turned, I mean, Evan and Katelyn turned out these like
 Did Kate do the galaxy paint on her piece?
 
 [00:23:29] Adam:  
-I Kate did the galaxy paint on her piece. Sophie Wong did hers like a piece of fine jewelry with wire wraps. Mel painted hers painted theirs in dazzle paint.
+I Kate did the galaxy paint on her piece. Sophie Wong did hers like a piece of fine jewelry with wire wraps. Mel painted hers—painted theirs in dazzle paint.
 
 [00:23:40] Will:  
 Sean was more blueprint.

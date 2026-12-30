@@ -113,12 +113,12 @@ There's a market.
 Yeah, and it was just we had always thought there was more that could be done with themed furniture and bringing a bit of that like I'm sure you guys are big Disney park fans and stuff like that and theme park fans. We just I personally I love immersing myself in that stuff and soaking up details and I feel like people like having stuff like that in their homes.
 
 [00:04:45] Adam:  
-What we also this is the thing we like having this stuff in our lives.
+But we also, this is the thing, we like having this stuff in our lives.
 
-[00:04:45] Tom Spina:  
+[00:04:49] Tom Spina:  
 Yeah,
 
-[00:04:45] Adam:  
+[00:04:50] Adam:  
 It has given us it gives both of us in our surroundings and our environments a lot of sustenance and inspiration.
 
 [00:04:56] Tom Spina:  

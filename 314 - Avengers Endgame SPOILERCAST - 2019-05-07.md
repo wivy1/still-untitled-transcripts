@@ -125,7 +125,7 @@ Okay.
 They basically outdid the DCEU in the first weekend with this movie. Like, yeah.
 
 [00:01:37] Norm:  
-Well, I remember when Force Awakens was coming out, right? And it's first Star Wars movie in a long time. Everyone's super excited, and we had to talk about how much money can this movie potentially make in a weekend? And well, how many seats are there? Because it's going to fill every seat. It's going to make all the money.
+Well, I remember when Force Awakens was coming out, right? And it's first Star Wars movie in a long time. Everyone's super excited, and we had to talk about: How much money can this movie potentially make in a weekend? And well, how many seats are there? Because it's going to fill every seat. It's going to make all the money.
 
 [00:01:49] Will:  
 1,000 theaters.

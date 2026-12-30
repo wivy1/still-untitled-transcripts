@@ -1523,7 +1523,7 @@ Normals. Let's pan the camera off to the side.
 Exactly.
 
 [00:40:35] Will:  
-The period costumes and the set decoration, like they did a lovely job rebuilding. I guess mid century modern Houston. I think they did in Roswell, Georgia, is what I read.
+The period costumes and the set decoration, like they did a lovely job rebuilding, I guess, mid century modern Houston. I think they did it in Roswell, Georgia, is what I read.
 
 [00:40:47] Adam:  
 Oh, really? Yeah, really beautifully done and very subtle. Again, this is Chazelle's third film. He is in his 30s. We have a lot to look forward to from this smart young man.

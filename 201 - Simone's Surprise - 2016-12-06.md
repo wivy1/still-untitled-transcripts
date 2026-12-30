@@ -418,13 +418,13 @@ So you were in the grocery store.
 [00:12:00] Simone:  
 So excited.
 
-[00:12:00] Will:  
+[00:12:02] Will:  
 She was one of the grocery store customers [unclear: That’s the / I think it was / …] last season, right?
 
-[00:12:00] Adam:  
+[00:12:05] Adam:  
 No.
 
-[00:12:00] Will:  
+[00:12:05] Will:  
 Oh, did you do that twice?
 
 [00:12:07] Simone:  
@@ -1081,10 +1081,10 @@ Hats
 [00:27:20] Will:  
 Hats. So like people will we'll put hats in the world that people can put on the guest's head.
 
-[00:27:20] Simone:  
+[00:27:24] Simone:  
 Yeah,
 
-[00:27:20] Will:  
+[00:27:24] Will:  
 Whichever whatever hat they want. Some dumb ones.
 
 [00:27:27] Adam:  
