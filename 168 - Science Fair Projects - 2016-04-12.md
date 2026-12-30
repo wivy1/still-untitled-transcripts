@@ -164,7 +164,7 @@ I brought a robot in fourth grade to the like the regional science fair. There w
 Yeah.
 
 [00:04:22] Will:  
-Built a little box to control it and all that. And they wanted absolutely nothing to do with that.
+Built a little box to control and all that. And they wanted absolutely nothing to do with that.
 
 [00:04:27] Norm:  
 Because you weren't testing anything.
