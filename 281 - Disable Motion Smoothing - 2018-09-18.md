@@ -1019,7 +1019,7 @@ Yes, incredibly from the puppets he designs to the mechs, and we learn a lot abo
 That totally makes sense. Yeah, truly amazing stuff from him, and a wonderful conversation was delightful to have him in here.
 
 [00:33:17] Norm:  
-Barnaby Dixon. Yeah, so that'll be on the site this week. And then I paid a visit to a new friend, Voodoo Effects, a guy who makes lighting kits for models.
+Barnaby Dixon. Yeah, so that'll be on the site this week. And then I paid a visit to a new friend, VoodooFX, a guy who makes lighting kits for models.
 
 [00:33:26] Adam:  
 Oh yeah, yeah. We have used some of his lighting.
