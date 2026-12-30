@@ -1439,7 +1439,7 @@ Oh yeah,
 Spike the apple on the thing, and you turn it, and the apple turns, and then it comes off with no. And I was like, if he's okay with that, that excuses a lot of the terrible things I've done.
 
 [00:38:28] Adam:  
-Have we covered the peel an entire head of garlic in 20 seconds technique?
+Have we covered the peeled an entire head of garlic in 20 seconds technique?
 
 [00:38:32] Will:  
 The shaking. Yeah, I’ve never gotten that to work.
@@ -1457,7 +1457,7 @@ Take garlic, take a head of garlic. You want to peel it. I can do it in 20 secon
 The whole head.
 
 [00:38:44] Adam:  
-The whole head. Every single clove.
+The whole head. Every single -
 
 [00:38:45] Will:  
 Every clove.

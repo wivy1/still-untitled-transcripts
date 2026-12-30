@@ -377,7 +377,7 @@ Oh my gosh. So this kid came up to me last night. What's his name?
 Jonathan. Jonathan Haber.
 
 [00:11:23] Adam:  
-Jonathan Haber. He comes up and he's patiently waits for about half an hour. I'm talking and taking pictures with many other people, and finally it's his turn, and he says, " I'm a big fan. You've meant a lot to me. You've given me a lot of inspiration, and I have a gift for you." And it's this little box, and he hands it to me, and it's heavy, and he says, " I'm going to be interested in seeing how quickly you can. " And as he says that, I am cracking the top of this cardboard box, and there's some cardboard, you know, what do you call it, like hay in there,
+Jonathan Haber. He comes up and he's patiently waits for about half an hour. I'm talking and taking pictures with many other people, and finally it's his turn, and he says, " I'm a big fan. You've meant a lot to me. You give me a lot of inspiration, and I have a gift for you." And it's this little box, and he hands it to me, and it's heavy, and he says, " I'm going to be interested in seeing how quickly you can. " And as he says that, I am cracking the top of this cardboard box, and there's some cardboard, you know, what do you call it, like hay in there,
 
 [00:11:52] Unknown speaker:  
 Yeah.
