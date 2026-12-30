@@ -32,7 +32,7 @@ Yeah, he really does.
 Dulcet tones.
 
 [00:01:48] Adam:  
-He really does. It's that. Well, I mean, he's a radio producer, and he has been for decades.
+He really does. It's that—well, I mean, he's a radio producer, and he has been for decades.
 
 [00:01:55] Will:  
 15 20 years.
