@@ -23,7 +23,7 @@ I've got my - I am wearing my fedora.
 Okay, very good. So, Tom, if you don't know Tom, Tom is a sculptor. He has made amazing art, and you kind of I shall let you describe because I always feel like a jerk describing other people's work.
 
 [00:01:06] Tom:  
-So I have a, my name is Tom Sachs. I'm a sculptor. That's my priority is always sculpture, but I investigate other cultures and amplify them to make them my own. So I have my own space program. And in 2007 we landed on the moon at Gagosian Gallery in Beverly Hills. Our two astronauts landed on the moon, jackhammered up the Richard Meier floor, brought a sample back and tested it and found it. We did a petrographic analysis and found that in fact our moon rocks were made of concrete. In 2012 we went to Mars at the Park Avenue Armory and we found life
+So, my name is Tom Sachs. I'm a sculptor. That's my priority is always sculpture, but I investigate other cultures and amplify them to make them my own. So I have my own space program. And in 2007 we landed on the moon at Gagosian Gallery in Beverly Hills. Our two astronauts landed on the moon, jackhammered up the Richard Meier floor, brought a sample back and tested it and found it. We did a petrographic analysis and found that in fact our moon rocks were made of concrete. In 2012 we went to Mars at the Park Avenue Armory and we found life
 
 [00:01:51] Will:  
 I think you need to I think

@@ -56,7 +56,7 @@ I well, I appreciate you choosing ours.
 It’s just like listening to a podcast in the car and yelling at the radio, except for now everyone else can hear you.
 
 [00:00:26] Steph:  
-Oh, oh, okay, okay. So that's how I should react
+Oh, oh, okay, okay. So that's how I should react?
 
 [00:00:29] Adam:  
 Exactly when

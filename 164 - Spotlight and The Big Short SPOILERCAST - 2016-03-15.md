@@ -59,7 +59,7 @@ In middle school. It was
 Wow.
 
 [00:00:43] Adam:  
-I don't get upset about parking anymore because I am an adult now, and that just doesn't happen. But it's that neighborhood parking in that neighborhood is a goddamn nightmare.
+I don't get upset about parking anymore because I am an adult now, and that just doesn't happen. But that neighborhood - parking in that neighborhood is a goddamn nightmare.
 
 [00:00:54] Norm:  
 You gotta do off the street. You can't do on that street.

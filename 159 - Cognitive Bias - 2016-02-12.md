@@ -34,10 +34,10 @@ Hello, everyone.
 [00:00:15] Adam:  
 Hello. I learned, and I was looking up elegant, beautiful formulas, elegant, beautiful science.
 
-[00:00:15] Will:  
+[00:00:22] Will:  
 Okay.
 
-[00:00:15] Adam:  
+[00:00:23] Adam:  
 And first of all if your name isn’t Einstein or Euler, you're pretty much not on that list. I mean,
 
 [00:00:30] Norm:  
@@ -67,11 +67,11 @@ It has symmetry.
 [00:01:02] Adam:  
 And it has real-world implications.
 
-[00:01:02] Norm:  
+[00:01:06] Norm:  
 Yes,
 
-[00:01:02] Adam:  
-But among them that I found was one that I thought was particularly hilarious and lovely, which is that 0.999999 infinity equals one.
+[00:01:07] Adam:  
+But among them that I found was one that I thought was particularly hilarious and lovely, which is that 0.999999 infinitum equals one.
 
 [00:01:18] Will:  
 Well, because you always have to round up.

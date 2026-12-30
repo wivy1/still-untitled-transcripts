@@ -31,10 +31,10 @@ No way.
 [00:00:25] Will:  
 Yeah, I think it's not. We're not too far off.
 
-[00:00:25] Adam:  
+[00:00:27] Adam:  
 Wow.
 
-[00:00:25] Will:  
+[00:00:28] Will:  
 Yeah. So we don't number these. So I have no idea, but you can look at the feed and tell.
 
 [00:00:33] Adam:  

@@ -41,7 +41,7 @@ Yes,
 We're going to talk about Watchmen in this podcast. And
 
 [00:00:22] Norm:  
-I apologize already because I know sticking the landing is should not be the barometer for quality, even though we have in the past kind of made it as such.
+I apologize already because I know sticking the landing should not be the barometer for quality, even though we have in the past kind of made it as such.
 
 [00:00:32] Will:  
 Each episode was better than the one that came before it, so you expect the last one to be really good.

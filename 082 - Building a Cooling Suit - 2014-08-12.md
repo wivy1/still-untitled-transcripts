@@ -34,7 +34,7 @@ Oh, those always break.
 [00:00:28] Will:  
 You guys always break those. I've been using one for five years with no just no destruction.
 
-[00:00:28] Adam:  
+[00:00:33] Adam:  
 We’ve we've broken a few that way.
 
 [00:00:35] Will:  

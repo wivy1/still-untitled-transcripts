@@ -26,7 +26,7 @@ Hi.
 I see you found a buddy for the lockdown.
 
 [00:00:29] Simone:  
-Yeah. No, totally. I mean, it's she's an eight month puppy now. It's been so great, honestly. I mean, in my defense, I want I've been looking to get a dog for a year and have met so many shelter dogs. So it's not like it was like a quarantine whim. Uh, no judgment on people who get dogs that way, but, um, yeah, it was definitely a longer decision than that. But it's been great. She's awesome and takes my mind off of things.
+Yeah. No, totally. I mean, it's she's an eight month puppy now. It's been so great, honestly. I mean, in my defense, I want - I've been looking to get a dog for a year and have met so many shelter dogs. So it's not like it was like a quarantine whim. Uh, no judgment on people who get dogs that way, but, um, yeah, it was definitely a longer decision than that. But it's been great. She's awesome and takes my mind off of things.
 
 [00:00:59] Adam:  
 Well, so it's been I think well more than a year since you've been on the podcast. Am I right about that?

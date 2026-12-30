@@ -44,7 +44,7 @@ It's really the case. The NWS goes to purple, I think, and then there's white, a
 So the Midwest.
 
 [00:00:33] Will:  
-I was in Chicago this weekend. Every year, I've been lucky enough to be invited to a thing that's put on by some friends of ours, Zach from Inventables, and Fitz from Tock, formerly of Google, who I think everybody here knows. And we they do this thing called Ord Camp, and I went to Chicago in the middle of January. When you go in, they have a sign that says " [unclear: takes / It takes] a special kind of person to come to Chicago in January." Welcome, you badass. And
+I was in Chicago this weekend. Every year, I've been lucky enough to be invited to a thing that's put on by some friends of ours, Zach from Inventables, and Fitz from Tock, formerly of Google, who I think everybody here knows. And we they do this thing called Ord Camp, and I went to Chicago in the middle of January. When you go in, they have a sign that says " [unclear: takes / It takes] a special kind of person to come to Chicago in January. Welcome, you badass." And
 
 [00:01:00] Adam:  
 The very first time I ever went to Chicago was in January.
