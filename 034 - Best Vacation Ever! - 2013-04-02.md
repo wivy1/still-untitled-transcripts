@@ -494,7 +494,7 @@ Just leave me alone.
 We were waiting for that to that ball to drop.
 
 [00:14:17] Will:  
-So yeah. So the road trip. The road trip. The thing that you brought up is something I hadn't really appreciated. Is that you don't have to do that because when I was a kid, doing the research for the trip was a big thing.
+So yeah. So the road trip. The road trip. The thing that you brought up is something I hadn't really appreciated - is that you don't have to do that because when I was a kid, doing the research for the trip was a big thing.
 
 [00:14:26] Adam:  
 All that research had to happen beforehand, you had to look at guides and go to the library. Now we live in a place where Chowhound and Yelp and other food places will get you to some fantastic meals.

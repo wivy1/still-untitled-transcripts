@@ -382,10 +382,10 @@ No, no, that was the moment that I realized, oh, he's fucking with us. Nolan is 
 [00:08:32] Norm:  
 Sure. The very first time you see the robot, I mean, it's the girl screaming in reaction to a light in her face because when they've reached NASA and he's being McConaughey is being interrogated by the robot, and you think your brain doesn't realize it's a robot.
 
-[00:08:32] Will:  
+[00:08:45] Will:  
 You don’t know it’s a robot.
 
-[00:08:32] Norm:  
+[00:08:46] Norm:  
 It’s a terminal for someone else because he talks like a human,
 
 [00:08:49] Adam:  

@@ -925,13 +925,13 @@ And I mean, I assume a lot of times they're just working on a green screen or in
 [00:20:01] Norm:  
 Yeah. So they get to watch it here, and it was at the Palace of Fine Arts, a lovely theater. It's one of the buildings that was made for the World's Fair,
 
-[00:20:01] Will:  
+[00:20:09] Will:  
 Yeah,
 
-[00:20:01] Norm:  
+[00:20:09] Norm:  
 The first World's Fair here in San Francisco,
 
-[00:20:10] Adam:  
+[00:20:11] Adam:  
 And the home of the old Exploratorium.
 
 [00:20:12] Norm:  

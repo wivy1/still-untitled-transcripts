@@ -706,10 +706,10 @@ I would love to see the first what two parts that are that happened on the trail
 [00:13:48] Adam:  
 Yeah, it was - it’s absolutely beautiful.
 
-[00:13:48] Will:  
+[00:13:50] Will:  
 Yeah,
 
-[00:13:48] Adam:  
+[00:13:51] Adam:  
 It's totally gorgeous.
 
 [00:13:51] Norm:  

@@ -433,7 +433,7 @@ No he had his phone he had a laptop I said look it's called this is the theater 
 [00:11:46] Will:  
 Oh no. So hold on so now we're two sets of tickets in and those I'm sure you are refundable as well
 
-[00:11:46] Adam:  
+[00:11:53] Adam:  
 Oh no. The most expensive movie I’ve ever seen.
 
 [00:11:55] Norm:  

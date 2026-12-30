@@ -104,7 +104,7 @@ Totally, yeah, that's like the perfect way to put that too. Absolutely.
 There's every now and then the group shares a laugh, and I forget that we're not in the same room because we're all giggling about the same stupid thing, and somehow that feels super. That feels like the hug that I miss so much.
 
 [00:08:42] Beverly:  
-Exactly. Yeah, I - I never thought that I would be able to connect in that way with people and that. So I'm - I'm - I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving these kinds of more in-depth conversations with people, certainly not in a digital format, because I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
+Exactly. Yeah, I never thought that I would be able to connect in that way with people and that. So I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving these kinds of more in-depth conversations with people, certainly not in a digital format, because I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
 
 [00:09:30] Adam:  
 I totally agree. The A/B testing that 2020 is requiring is extensive.
