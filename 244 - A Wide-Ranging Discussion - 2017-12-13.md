@@ -209,7 +209,7 @@ Yeah.
 Did you notice that you mentioned the trend of a lot of DSLRs and point and shoots midway through the tour? Did that continue?
 
 [00:05:49] Adam:  
-That continued all the way through.
+All the way through.
 
 [00:05:49] Norm:  
 Really?
