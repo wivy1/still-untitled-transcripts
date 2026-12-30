@@ -482,7 +482,7 @@ Yeah.
 But it's still a really important movie to me.
 
 [00:16:53] Norm:  
-And it's probably not the same to you now as when you watched it as a kid because of the way you watched it is different. Yeah. And the great thing about technology and the availability of these films is we are getting to watch these films in closer to the original,
+And it's probably not the same to you now as when you watched as a kid because of the way you watched it is different. Yeah. And the great thing about technology and the availability of these films is we are getting to watch these films in closer to the original,
 
 [00:17:10] Will:  
 Exceptional segue.

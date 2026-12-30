@@ -92,7 +92,7 @@ I remember that.
 And that was not an easy cut. That wouldn't have been an easy costume to ship. We had to drive it to LA at an expense to get it to New York City in a box that would have to be four feet on the side and six feet tall.
 
 [00:02:55] Norm:  
-No. But in your build of the bear costume, you had done many revisions, and you had gotten to a point where it was you could teach people how to make it. It wouldn't be difficult. And we talked about that in the last video. And someone posted in our comments. Oh, I wonder if you could use this - the same technique that you would use to build a bear costume - to build a Totoro.
+No. But in your build of the bear costume, you had done many revisions, and you had gotten to a point where it was you could teach people how to make it. It wouldn't be difficult. And we talked about that in the last video. And someone posted in our comments, "Oh, I wonder if you could use this - the same technique that you would use to build a bear costume - to build a Totoro."
 
 [00:03:14] Adam:  
 And I read this in the comments, and I was like, Norm, you have to reach out to them and ask them if it's okay if I take that idea and run with it, right?

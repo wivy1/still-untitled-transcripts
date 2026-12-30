@@ -197,7 +197,7 @@ Dude,
 In one piece.
 
 [00:03:40] Adam:  
-I'm speechless. I had no idea that it. I mean I knew my knowledge of that had extended only to that Tamiya had the best molds because they had the tightest castings. But I am but a baby in the woods in my knowledge. Given this is amazing.
+I'm speechless. I had no idea that it - I mean, I knew my knowledge of that had extended only to that Tamiya had the best molds because they had the tightest castings. But I am but a baby in the woods in my knowledge. Given this is amazing.
 
 [00:03:58] Norm:  
 Yeah,
