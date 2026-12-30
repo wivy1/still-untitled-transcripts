@@ -31,7 +31,7 @@ No segue.
 [00:00:16] Adam:  
 I don't have anything new to talk about right now. I've got a - I got myself a little Mercury G.I. Joe Mercury astronaut.
 
-[00:00:16] Unknown speaker:  
+[00:00:22] Unknown speaker:  
 That's awesome.
 
 [00:00:22] Norm:  

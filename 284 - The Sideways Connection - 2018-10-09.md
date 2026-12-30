@@ -35,7 +35,7 @@ Quite a New York experience, in fact.
 Like last night, we were on the same plane with Charlie Jane Anders and Annalee Newitz, which was awesome. Although I felt like I'd wasted my extra hour in the airport, not knowing that they were that you guys were all there, we could have been hanging out.
 
 [00:00:39] Norm:  
-I had no idea you were on the flight either. And Annalee and I were we didn't get a chance to see each other at the con, so it was of course at the airport we were both flying back to San Francisco. All three of us were. Where she was telling me a history of Gojira, Godzilla in film, and like it was, I was just listening for like 20 minutes intensely because I had no idea about all these stories, and then suddenly you walk up. And the thing that goes off my head - that looks like Adam's hat.
+I had no idea you were on the flight either. And Annalee and I were we didn't get a chance to see each other at the con, so it was of course at the airport we were both flying back to San Francisco. All three of us were. Where she was telling me a history of Gojira, Godzilla in film, and like it was, I was just listening for like 20 minutes intensely because I had no idea about all these stories, and then suddenly you walk up. And the thing that goes off in my head is, that looks like Adam's hat.
 
 [00:01:09] Adam:  
 Hilarious.

@@ -28,10 +28,10 @@ The sort of deep ways you guys control each other is funny.
 [00:00:20] Will:  
 Look, we've known each other for long enough that as you have said in the past, we installed each other's switches.
 
-[00:00:20] Adam:  
-Yeah, absolutely.
+[00:00:25] Adam:  
+Yeah, totally.
 
-[00:00:20] Will:  
+[00:00:26] Will:  
 Um,
 
 [00:00:28] Adam:  

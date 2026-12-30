@@ -35,10 +35,10 @@ So we have talked about the Bourne Bag, the red bag,
 Yeah,
 
 [00:00:21] Adam:  
-The wastebasket. I think it's one of our highest
+The wastebasket. I think it's one of our highest—
 
 [00:00:25] Will:  
-People liked
+People liked—
 
 [00:00:26] Adam:  
 Viewed videos that went all over the place.

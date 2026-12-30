@@ -47,7 +47,7 @@ Nice.
 And yeah, so I am making it party ready.
 
 [00:01:02] Will:  
-There's a it's a I went down and looked at the list of stuff a couple of weeks ago when they announced the like the acts
+I went down and looked at the list of stuff a couple of weeks ago when they announced the like the acts
 
 [00:01:07] Adam:  
 Always an unbelievable roster

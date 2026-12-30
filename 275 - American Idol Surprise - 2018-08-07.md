@@ -35,7 +35,7 @@ I mean, it's all Norm now.
 This is all part of the cut. Let's try again.
 
 [00:00:17] Will:  
-Norm's the producer and the editor, so it's all on him. Welcome to Still Untitled, the Adam Savage -
+Norm's the producer and the editor, so it's all on him. Welcome to Still Untitled, the Adam Savage Project.
 
 [00:00:24] Norm:  
 Now it has to go in.
@@ -70,19 +70,19 @@ Oh yeah.
 [00:00:42] Adam:  
 Oh, it
 
-[00:00:42] Unknown speaker (Adam or Will):  
+[00:00:43] Unknown speaker (Adam or Will):  
 The MythBusters.
 
-[00:00:42] Unknown speaker (Adam or Norm):  
+[00:00:44] Unknown speaker (Adam or Norm):  
 MythBusters. MythBusters.
 
 [00:00:46] Norm:  
 At some point, do the words lose meaning?
 
-[00:00:46] Will:  
+[00:00:48] Will:  
 Yeah,
 
-[00:00:46] Norm:  
+[00:00:49] Norm:  
 You like have a different relationship with those characters and the way they connect to each other.
 
 [00:00:54] Will:  
