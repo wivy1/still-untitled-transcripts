@@ -350,7 +350,7 @@ Oh no, it's the main one that you see. So the one that Matt Damon wears is prett
 A little bigger, a little clunkier.
 
 [00:05:10] Adam:  
-Right, but I mean they're all effectively on similar design features, and I like it. I like the waffle fabric. I like the backpack, the hard resin parts that are on the suspenders.
+Right, but I mean they're all effectively on similar design features, and I like it. I like the waffle fabric. I like the backpack, the hard resin parts that are the suspenders.
 
 [00:05:22] Will:  
 The glass is right here.
