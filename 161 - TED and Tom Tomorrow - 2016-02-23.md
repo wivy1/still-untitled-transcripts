@@ -866,7 +866,7 @@ That's fascinating.
 Yeah,
 
 [00:32:34] Unknown speaker:  
-but that's the, this is what's lovely. [unclear: People should check it out].
+But that's the - this is what's lovely.
 
 [00:32:36] Adam:  
 Yeah. This is the other question I have: is there a subject when you went back over that you can't believe you didn't cover? Or like a person like NSYNC you never made it into my comics.

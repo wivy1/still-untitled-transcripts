@@ -146,7 +146,7 @@ By making your own thing, you are joining a bigger community.
 Which community is that, Norm?
 
 [00:05:22] Norm:  
-[unclear: It’s it’s one that Adam’s going to be talking about very soon / It’s one that Adam’s going to be doing. It’s one that Adam’s going to be talking about very soon].
+It's one that Adam's going to be talking about very soon.
 
 [00:05:25] Unknown:  
 Wait, what?

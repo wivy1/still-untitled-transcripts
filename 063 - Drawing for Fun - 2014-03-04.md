@@ -676,7 +676,7 @@ Yeah, so I'll do something like okay, let's take R2's front. R2's front is compr
 [00:14:39] Unknown speaker:  
 Mm-hmm.
 
-[00:14:39] Adam:  
+[00:14:54] Adam:  
 And those each go in a folder by the name of that item. Okay. And so then I'll make compendium drawings where I call out each of those. That's what these are all called. So when I go back in, so often when I'm done with a project, what started out as a single folder for pictures becomes like 75 subfolders of all the subcategories. And there will be drawings because I do like to do drawings. And this project I'm working on involves a lot of cloth and patterns, and those patterns all need to be drawn full scale, and those get put into a book. So I have kept a long book of this of the process of building this, basically a Moleskine graph book, a full 8.5 by 11 Moleskine graph paper book, and I have about a dozen of those for different projects because they're really good for working in. But as far as bridging this gap between making drawings that are illustrations of what I'm doing as well as sort of feeding the beast, the obsession, this is new and it's kind of feels like an awesome. Like as soon as we leave the studio, we're like, oh, this is awesome. I'm going to leave here, I'm going to go home, order some dinner, and sit down.
 
 [00:15:58] Norm:  

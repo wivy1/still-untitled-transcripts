@@ -674,10 +674,10 @@ Who is at the reading.
 Yes,
 
 [00:16:08] Norm:  
-So they released
+So they released -
 
 [00:16:09] Adam:  
-So there’s a picture of all of them plus the new cast, including Adam Driver from Girls. Yep. Is it Max von Sydow?
+A picture of all of them plus the new cast, including Adam Driver from Girls. Yep. Is it Max von Sydow?
 
 [00:16:16] Norm:  
 No. Yes, it is -

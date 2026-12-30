@@ -277,10 +277,10 @@ But I'm just wondering how much he participated creatively in it because creativ
 [00:06:23] Will:  
 And I mean he is, especially like his ability to distill super complex, scary astrophysics and like real confusing, complex, ambiguous stuff,
 
-[00:06:23] Adam:  
+[00:06:35] Adam:  
 Yeah,
 
-[00:06:23] Will:  
+[00:06:35] Will:  
 And make it clear and understandable is what he's phenomenal at,
 
 [00:06:38] Adam:  

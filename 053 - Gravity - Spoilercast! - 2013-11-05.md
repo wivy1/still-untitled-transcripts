@@ -632,7 +632,7 @@ Yeah.
 I was watching it. I knew that that shot existed. I knew that you ended up inside her visor, and I was watching it. I was still like, How did they do that?
 
 [00:15:34] Will:  
-I didn't. You didn't notice the transition. All you know is all of a sudden you can see the stuff on her visor, and because that shot is so long, but you a it helped the 3D a lot. It helped ease you into the 3D.
+I didn't. You didn't notice the transition. All you know is all of a sudden you can see the stuff on her visor, and because that shot is so long, but you - A, it helped the 3D a lot. It helped ease you into the 3D.
 
 [00:15:48] Adam:  
 Really.

@@ -206,7 +206,7 @@ Yeah,
 Yeah. That happens with Guy Ritchie movies sometimes.
 
 [00:06:12] Norm:  
-Did you see Spectre? I mean, did you see the trailer for Spectre?
+Did you see Spectre? I mean, did you see the trailer for Spectre? You guys have seen the trailer?
 
 [00:06:15] Will:  
 Yeah, I've seen the trailer.
