@@ -593,7 +593,7 @@ And they address some of the issues of Endgame. Post Endgame,
 they I mean
 
 [00:12:13] Adam:  
-They elide well more issues than they actually address.
+They elide well more issues than they actually—
 
 [00:12:22] Norm:  
 Oh my God, the I mean, the I do not envy the screenwriters and the filmmakers who have to make films in the wake of Endgame because if you even think about like
