@@ -1037,7 +1037,7 @@ Yeah, exactly. So another couple, another something I would put on this indispen
 Like compressing.
 
 [00:36:59] Kevin:  
-Yes, okay, and it grips upon itself too. So it's like if you're doing like a repair on a hose or something, you use this kind of tape, and it. It's not sticky on the. I mean, it's not adhesive. It's actually sticking to itself, and as you wind it up, it actually compresses. So it's very, very tight.
+Yes, okay, and it grips upon itself too. So it's like if you're doing like a repair on a hose or something, you use this kind of tape, and it. It's not sticky on the. I mean, it's not adhesive. It's actually sticking to itself, and as you wind it up, it actually compresses. So it's very, very -
 
 [00:37:17] Will:  
 So it's almost like lashing something with rope, but tape, and it'll seal.

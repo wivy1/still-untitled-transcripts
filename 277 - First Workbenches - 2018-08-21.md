@@ -80,7 +80,7 @@ I mean, thinking from an editorial perspective, the magazine lots of text. If yo
 And I literally grew up on Cinefex, looking at people, and then later on having the wonderful grace to work with and for some of those people that I grew up seeing in the pages of Cinefex.
 
 [00:02:25] Kayte Sabicer:  
-Yeah, it's such a great way to form your idols and actually even be informed of this process. Because I mean, as a kid, it's not always like straightforward. I wasn't aware that model making was a thing until you start to see these behind the scenes. Or if you've ever seen Movie Magic, the old TV show, ah, I mean, there's an episode with Phil Tippett on that one that just changed my life. So yeah, this is that it was very very cool.
+Yeah, it's such a great way to form your idols and actually even be informed of this process. Because I mean, as a kid, it's not always like straightforward. I wasn't aware that model making was a thing until you start to see these behind the scenes. Or if you've ever seen Movie Magic, the old TV show, ah, I mean, there's an episode of Phil Tippett on that one that just changed my life. So yeah, this is that it was very very cool.
 
 [00:02:50] Norm:  
 It gives you a sense of also the scale of miniatures and how the things that you see on a big screen actually looked in person.
