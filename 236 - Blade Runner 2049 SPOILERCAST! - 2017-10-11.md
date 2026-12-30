@@ -1348,8 +1348,11 @@ It’s got to be his face. It’s not with his wardrobe. Not with that t-shirt.
 [00:38:30] Will:  
 Look, man, he's hanging out in the house. He's lounging around with his robot dog, having a $1,000 whiskey.
 
-[00:38:36] Adam:  
-There are pictures in the making of in the book. The book, which is amazing, and we should talk about that. But the book of the making of Blade Runner shows all these costume ideas for Deckard and hoodies and other costumes, and he shows up in this like t-shirt.
+[00:38:36] Norm:  
+There are pictures
+
+[00:38:38] Adam:  
+In the making of in the book. The book, which is amazing, and we should talk about that. But the book of the making of Blade Runner shows all these costume ideas for Deckard and hoodies and other costumes, and he shows up in this like t-shirt.
 
 [00:38:51] Will:  
 Look, man, I have a Henley. It's comfortable.

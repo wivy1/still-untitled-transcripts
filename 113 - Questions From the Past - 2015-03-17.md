@@ -332,7 +332,7 @@ First, Ted asks, " What do you think are some of the best college degrees for ma
 Wow.
 
 [00:12:16] Will:  
-I'm curious to hear your responses, specifically to the fact that you're a makers maker who has taught college courses but never actually pursued or never completed a college degree.
+I'm curious to hear your responses, specifically to the fact that you're a makers maker who has taught college courses but never actually pursued or never completed a college—
 
 [00:12:23] Adam:  
 Well, I'm glad we've gotten all the way to that, so I don't have to go back over.

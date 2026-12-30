@@ -818,7 +818,7 @@ So it's all like that. All of this stuff is connected, right?
 Right? Right? Right.
 
 [00:28:36] Will:  
-Yeah. It all comes out of the phones. It all started with the phones after you know 40 years of you know computing, basically.
+Yeah. It all comes out of the phones. It all started with the phones after you know 40 years of you know computing.
 
 [00:28:45] Adam:  
 So when you went to at the end of the was it both days? Did you go Friday?
