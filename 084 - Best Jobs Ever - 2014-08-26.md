@@ -374,7 +374,7 @@ Well, I was—so those are two separate operations.
 Okay.
 
 [00:11:53] Adam:  
-So you know a dog might run through frame behind Fred. Well, that dog needs to be mixed to be the correct color to be one shade behind Fred. So you mix the dog color, and all the animators get that color so they can paint the dog.
+So you know a dog might run through frame behind Fred. Well, that dog needs to be mixed to be the correct color to be one shade behind Fred. So you mix the dog color, and all the animators get that color so they can paint.
 
 [00:12:07] Norm:  
 And that's the dog color for the fifth

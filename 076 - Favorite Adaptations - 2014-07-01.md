@@ -878,7 +878,7 @@ Yeah.
 This is post Alias.
 
 [00:27:10] Adam:  
-She's a terrific actress.
+She's terrific actress.
 
 [00:27:10] Will:  
 She's great.
