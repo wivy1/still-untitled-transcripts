@@ -1085,7 +1085,7 @@ And he bought this old Mitchell from Fox from 20th Century Fox.
 The camera that
 
 [00:26:37] Adam:  
-Yeah this old Mitchell 35 millimeter camera that specifically had the type of gate. So for anyone that doesn't know, a film camera film runs by a gate, and the gate exposes each piece of film as it's going.
+Yeah this old Mitchell 35 millimeter camera that specifically had the type of gate. So for anyone that doesn't know, a film camera - film runs by a gate, and the gate exposes each piece of film as it's going.
 
 [00:26:52] Will:  
 So the gate acts like a shutter in a camera.
