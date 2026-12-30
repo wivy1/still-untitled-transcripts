@@ -944,7 +944,7 @@ Yeah.
 Awesome,
 
 [00:38:16] Will:  
-Okay. Well, we'll see you all at Maker Faire. Thank you so much for coming by, Steph.
+Okay. Well, we'll see all at Maker Faire. Thank you so much for coming by, Steph.
 
 [00:38:19] Adam:  
 This is going up tomorrow, right?

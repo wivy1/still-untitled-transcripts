@@ -443,7 +443,7 @@ But the pizza there will be pizza.
 There will be pizza for sure.
 
 [00:12:49] Norm:  
-I don't have a one of the things I'm doing is soliciting suggestions for things to do because I've never had an opportunity for a trip where I've had both the day and the night free.
+I don't have a one of the things I'm doing is listening suggestions for things to do because I've never had an opportunity for a trip where I've had both the day and the night free.
 
 [00:13:00] Adam:  
 Have you ever gone to the Museum of Natural History?

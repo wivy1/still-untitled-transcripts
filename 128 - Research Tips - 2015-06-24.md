@@ -455,7 +455,7 @@ Yeah.
 Like I can read 35, 40 web pages in the time it takes me to watch a five-minute video.
 
 [00:17:11] Adam:  
-I, one of my favorite hacks, which is hard to find in initial results, if I'm looking for a piece of elect, how to modify a piece of electronics, I search service manual, and that can be very fruitful. Recently I had eBay deliver me the results I wanted. Our house, the house I live in here in the Mission, was renovated magnificently back in the mid 2000s. We bought it, and we haven't changed very much in it because it was done so nicely. I'm still good on time.
+I, one of my favorite hacks, which is hard to find in initial results, if I'm looking for a piece of elect, how to modify a piece of electronics, I search service manual, and that can be very fruitful. Recently I had eBay deliver me the results I wanted. Our house, the house I live in here in the Mission, was renovated magnificently back in the mid 2000s. We bought it, and we haven't changed very much in it because it was done so nicely. I'm still good on—
 
 [00:17:42] Will:  
 You're good. I was just checking.
