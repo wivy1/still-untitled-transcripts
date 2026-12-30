@@ -689,7 +689,7 @@ Hey, so a couple weeks ago,
 And I’m still into this. Did we mention this on the podcast, or did we only talk about it in IRL, the Karl Urban Film Festival?
 
 [00:12:45] Norm:  
-Oh yeah, we did. We mentioned it on the podcast. It was a good idea.
+Oh yeah, we did. We mentioned on the podcast. It was a good idea.
 
 [00:12:47] Will:  
 I have further developments.

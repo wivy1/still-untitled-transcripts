@@ -536,7 +536,7 @@ So it's kind of required viewing.
 Yeah.
 
 [00:15:00] Norm:  
-Plus, ends up being an amazing film.
+Plus, ends up being amazing film.
 
 [00:15:02] Adam:  
 Okay, if Deakins is doing Blade Runner two, I suddenly have more hope.

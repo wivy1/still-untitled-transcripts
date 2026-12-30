@@ -1082,7 +1082,7 @@ Why not just get a giant iPad?
 Yeah.
 
 [00:31:29] Will:  
-Have you either used the smart keyboard? Is it out? Have you found one yet?
+Have you either used the smart keyboard? Is it out? Have you found one?
 
 [00:31:32] Adam:  
 No, I know, they're way way way backward. Again, this seems this is a weird case where they apparently way under anticipated the demand.
