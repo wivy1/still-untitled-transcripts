@@ -884,7 +884,7 @@ Yeah?
 Then you're actually shading. So actually, smart that way,
 
 [00:28:06] Adam:  
-and it’s not [unclear: blue], it’s not touch, it’s not activated.
+and it’s not blue, it’s not touch, it’s not activated.
 
 [00:28:10] Norm:  
 It's not capacitive touch.

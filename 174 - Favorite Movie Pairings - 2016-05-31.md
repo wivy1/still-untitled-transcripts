@@ -521,7 +521,7 @@ Renny Harlin
 And
 
 [00:10:04] Adam:  
-Geena Davis, [unclear: Post], Samuel Jackson, David Morse.
+Geena Davis, Samuel Jackson, David Morse.
 
 [00:10:07] Will:  
 Yeah, that's a good film.

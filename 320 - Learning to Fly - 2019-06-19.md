@@ -431,7 +431,7 @@ Exactly.
 Yeah, open to the public.
 
 [00:13:19] Adam:  
-And I mean, I ran into a young couple who had apparently buttonholed me at South by a couple of years ago and said that they had this goal to start this company, and that two years later they it had been successful beyond their wildest imagination. And it's just like that story times a million.
+And I mean, I ran into a young couple who had apparently buttonholed me at South by a couple of years ago and said that they had this goal to start this company, and that two years later it had been successful beyond their wildest imagination. And it's just like that story times a million.
 
 [00:13:39] Will:  
 Speaking of 4-H,

@@ -274,7 +274,7 @@ That's awesome.
 [00:08:25] Simone:  
 Yeah, yeah, yeah, yeah. It's beautiful. But I we filmed 12 episodes in two months.
 
-[00:08:25] Adam:  
+[00:08:32] Adam:  
 Wow!
 
 [00:08:32] Simone:  

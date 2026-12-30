@@ -1175,7 +1175,7 @@ Yeah.
 Oh right, right, right.
 
 [00:31:38] Will:  
-Favreau two is the one was written during a writer's strike. I think when there's no actual plotter,
+Favreau two is the one that was written during a writer's strike. I think when there's no actual plotter,
 
 [00:31:41] Adam:  
 Right? Genndy Tartakovsky plotted the battle sequence at the end of two.

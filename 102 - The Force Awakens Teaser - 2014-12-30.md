@@ -1049,7 +1049,7 @@ I think that I mean we can talk about it goes back to fandom and why people get 
 Right.
 
 [00:26:57] Norm:  
-And we're not directors because we don't have the ability to realize it in film form and edit it and manage all of that. But when they see something that's different from what you realize, then you know, something a little bit is lost. And I don't know.
+And we're not directors because we don't have the ability to realize it in film form and edit it and manage all of that. But when they see something that's different from what you realize, then you know, you feel like something a little bit is lost. And I don't know.
 
 [00:27:11] Frank:  
 I want a Rancor origin story.

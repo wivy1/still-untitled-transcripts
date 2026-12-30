@@ -487,10 +487,10 @@ Look, we can talk about Mr. Rogers as much as you want. I'm fine with that.
 [00:20:53] Norm:  
 Well, the documentary is directed by a guy named Morgan Neville. And he directed the, I believe, Oscar-winning documentary " 20 Feet from Stardom" about backup singers.
 
-[00:20:53] Adam:  
+[00:21:02] Adam:  
 Amazing.
 
-[00:21:02] Norm:  
+[00:21:03] Norm:  
 And he is also the creative collaborator producer of a new Netflix show that I want to give a high recommendation for, which is called " Ugly Delicious." I know you guys haven’t watched it.
 
 [00:21:13] Adam:  

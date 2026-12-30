@@ -989,7 +989,7 @@ Yeah, is my one of my favorite. Like, we've seen a lot of those kind of dream se
 Right, right, yeah.
 
 [00:24:19] Will:  
-Where it's all like maybe it's CG, maybe it's real, we don't know. And they did such a good job keeping it grounded, so you could actually follow the action. And then you don't know the switch o change o on Nick Fury four times in that movie is astounding. Like he comes up, he confesses to Nick Fury. He's like, "Here's who I told." He's like, "Oh well, that's unfortunate." And then when
+Where it's all like maybe it's CG, maybe it's real, we don't know. And they did such a good job keeping it grounded, so you could actually follow the action. And then you don't know—the switch-o change-o on Nick Fury four times in that movie is astounding. Like he comes up, he confesses to Nick Fury. He's like, "Here's who I told." He's like, "Oh well, that's unfortunate." And then when
 
 [00:24:38] Norm:  
 Yeah.

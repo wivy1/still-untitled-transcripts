@@ -1210,10 +1210,10 @@ Yeah, but I mean, if you've ever met like a movie star in real life, yeah, they'
 [00:27:52] Will:  
 Look, I’ve met directors who are twice as attractive as you expect them to be, right?
 
-[00:27:52] Adam:  
+[00:27:57] Adam:  
 Yeah, like exactly.
 
-[00:27:52] Norm:  
+[00:27:58] Norm:  
 They’re all more attractive people.
 
 [00:27:59] Adam:  

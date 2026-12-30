@@ -236,7 +236,7 @@ Shot like a documentary in some ways.
 In some ways,
 
 [00:04:24] Norm:  
-Like a go IMAX cameras mounted to the side of trucks and virtual spaceships. The movie is two hours and 50 minutes long, as movie by far, and I thought it felt real fast.
+Like a go IMAX cameras mounted to the side of trucks and virtual spaceships. The movie is two hours and 50 minutes long, his longest movie by far, and I thought it felt real fast.
 
 [00:04:36] Will:  
 I did not.

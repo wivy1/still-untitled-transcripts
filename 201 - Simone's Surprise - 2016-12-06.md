@@ -1300,7 +1300,7 @@ Um,
 [00:33:00] Adam:  
 There's like 80 street lamps in this tight grid. It's a sculpture by Chris Burden, and it's really really cool. And you can almost not take a bad picture of it. I will show you guys a picture, and then because it's rude to do that without
 
-[00:33:00] Will:  
+[00:33:15] Will:  
 Sharing, we’ll
 
 [00:33:17] Adam:  

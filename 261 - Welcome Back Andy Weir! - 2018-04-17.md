@@ -661,10 +661,10 @@ We just did an unauthorized commentary of Galaxy Quest, which encompasses all of
 [00:21:03] Andy:  
 It exploded. But yeah, so I just need consistency and some things that I'm a picky little poo when it comes to fiction. One thing that drives me crazy is when the economic model doesn't work out.
 
-[00:21:03] Adam:  
+[00:21:17] Adam:  
 Wait, so what?
 
-[00:21:03] Andy:  
+[00:21:19] Andy:  
 I'm a nerd.
 
 [00:21:20] Adam:  

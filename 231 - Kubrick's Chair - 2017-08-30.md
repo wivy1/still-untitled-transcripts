@@ -967,7 +967,7 @@ Why make one when you can buy two for double the price?
 [00:25:57] Adam:  
 Exactly. It only takes a little more work to do two of something. So I built a set of boxes that were wrong, so I had to throw those out and start from scratch. But the luan that I was using didn't here in America. I went to Beronio Lumber and I spent half an hour looking through all their luan to find a sheet where the grain was actually close to the original because I'm like that.
 
-[00:25:57] Will:  
+[00:26:18] Will:  
 I know.
 
 [00:26:18] Adam:  
