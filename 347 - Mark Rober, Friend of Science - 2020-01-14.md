@@ -758,7 +758,7 @@ Off camera, I showed you one of my favorite techniques for obscuring a logo.
 I'm totally using that.
 
 [00:23:20] Norm:  
-What else can you say about your projects for the rest of this year? I mean, it's still blowing my mind that you have 2020 all mapped out already. Yeah,
+What can you say about your projects for us this year? I mean, it's still blowing my mind that you have 2020 all mapped out already. Yeah,
 
 [00:23:26] Adam:  
 I'm sort of like, yeah, I feel a little ashamed.

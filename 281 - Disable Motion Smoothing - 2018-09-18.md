@@ -362,7 +362,7 @@ That was just ah, it was like a sweet bun with some slaw and some pickles, and t
 Wow.
 
 [00:10:53] Will:  
-It was soft, but really crunchy, and they dipped it in hot sauce, and it was amazing.
+Soft, but really crunchy, and they dipped it in hot sauce, and it was amazing.
 
 [00:10:58] Adam:  
 Sounds amazing.
