@@ -26,7 +26,7 @@ Hey Will. How's your Tuesday treating you? You're in a black void today. I was l
 Oh, you want a background? Okay, hold on. Let's see. We got.
 
 [00:00:16] Norm:  
-You know what? It's in this time. It's like the really the little things, the little little kind of things that are that take me away from the day to day, like wondering what background you're going to bring into our Zoom call that I look forward to. And I'm being serious about that.
+You know what? It's in this time. It's like really the little things, the little little kind of things that take me away from the day to day, like wondering what background you're going to bring into our Zoom call that I look forward to. And I'm being serious about that.
 
 [00:00:32] Adam:  
 What was that background? Was that called Neil deGrasse Tyson's pajamas?

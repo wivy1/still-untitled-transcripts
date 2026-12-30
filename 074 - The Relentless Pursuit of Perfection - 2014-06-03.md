@@ -50,7 +50,7 @@ It's not about physical comedy so much as it's about visual cues, using cuts and
 Comic timing with cuts, right.
 
 [00:00:46] Will:  
-And stuff like that to and it brought out all of the examples of. I mean, basically, it was like a hey, Judd Apatow kind of has ruined American comedy because he's like it's just all about dialogue. Like American comedy is just about dialogue and improv,
+And stuff like that, too. And it brought out all of the examples of. I mean, basically, it was like a hey, Judd Apatow kind of has ruined American comedy because he's like it's just all about dialogue. Like American comedy is just about dialogue and improv,
 
 [00:01:02] Adam:  
 Right?

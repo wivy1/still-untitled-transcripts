@@ -605,7 +605,7 @@ I've seen a bunch.
 I've seen a bunch of Hela hats.
 
 [00:15:24] Adam:  
-Hela, I've seen a ton, and really wonderful versions of it, and down and creative made ones.
+Hela, I've seen a ton, and really wonderful versions of it. And Downen Creative made one.
 
 [00:15:30] Norm:  
 Yes. And I think Hela is striking because the makeup is so much part of it, and there's a challenge in building

@@ -35,7 +35,7 @@ I have a collection of palindromes.
 Really?
 
 [00:00:36] Norm:  
-You write them? It's a big list word document.
+You write them? It's a big list, Word document?
 
 [00:00:38] Adam:  
 Yeah, I have 17,000 of them.

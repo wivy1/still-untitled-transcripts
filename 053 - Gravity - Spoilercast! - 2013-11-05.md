@@ -44,7 +44,7 @@ Hello.
 Hi, guys. So we are. We just finished recording our first totally unauthorized commentary,
 
 [00:00:28] Adam:  
-Which is I love. I want to do lots of these.
+Which is - I love. I want to do lots of these.
 
 [00:00:30] Will:  
 It was really fun.
@@ -53,7 +53,7 @@ It was really fun.
 I think that's great.
 
 [00:00:31] Will:  
-I mean, it's just to be clear, we most of this. You have some inside information.
+I mean, it's just to be clear, we - most of this - you have some inside information.
 
 [00:00:36] Adam:  
 Yeah.
