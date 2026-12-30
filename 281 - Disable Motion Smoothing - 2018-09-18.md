@@ -512,7 +512,7 @@ Yeah,
 It will look crisper than you ever saw it before, and will almost look like soap opera video in its overscanned look. It doesn't have that 24 frame per second sort of lull that normal film does. It doesn't have grain that's been taken out by the deinterlacing and whatever stuff they're doing. It drives me absolutely batty.
 
 [00:18:12] Norm:  
-And so much of that stuff that's built in the TVs and the problem that we agree is it's being turned on by default is that it compensates for the medium that a lot of television is transferred today, like the poor digital signals. They're cleaning up the poor sports signals.
+And so much of that stuff that's built in the TVs and the problem that we agree is it's being turned on by default is that it compensates for the medium that a lot of television is transferred today, like the poor digital signals. Right. Cleaning up the poor sports signals.
 
 [00:18:28] Adam:  
 Well, and to be clear, like when you watch sports on a new TV, it is a completely amazing experience. It feels like you are there in the arena better than actually being in the arena.

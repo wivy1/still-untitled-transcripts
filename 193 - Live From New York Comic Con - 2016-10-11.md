@@ -623,7 +623,7 @@ But when they made the toy, then someone who at Kenner who made the toy had to w
 Well, this was a prop master. They were like, prop master. He has to carry something. He was like assistant. Run to the nearest Sainsbury's and get me something that's white and this big.
 
 [00:16:38] Norm:  
-And then someone writing the novelization had to write. Okay, I guess that was must have been the computer core. Right,
+And then so - writing the novelization had to write. Okay, I guess that was must have been the computer core. Right,
 
 [00:16:42] Adam:  
 Right, exactly.

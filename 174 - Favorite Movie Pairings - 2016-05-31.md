@@ -1022,7 +1022,7 @@ Oh, there's a whole central framework that has to be incredibly rigid. He talked
 Like a little skitter sideways or something.
 
 [00:20:36] Adam:  
-I don't even know. But he's yeah. So he has a long term experience with ways in which these fail because he's made a lot that don't work. And it's I'm just I'm very excited about building this. I've always wanted to make one. It's going to be human powered. Mine.
+I don't even know. But he's yeah. So he has a long term experience with ways in which these fail because he's made a lot that don't work. And it's I'm just I'm very excited about building. I've always wanted to make one. It's going to be human powered. Mine.
 
 [00:20:49] Will:  
 Cool.

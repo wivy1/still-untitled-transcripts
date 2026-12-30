@@ -677,7 +677,7 @@ Edward James Olmos, and it's like the entire cast.
 And like, oh, it's like exceeds your wildest fantasy of what could have come out of that service elevator.
 
 [00:15:16] Norm:  
-And we’re like, okay, this is - they got to get into this party. But we also we don't want to approach them because we're fans. But we're also here at the party. And then so Adam, our producer, who knows Jamie or who knows Aaron, is I will approach them as equals.
+And like, okay, this is - they got to get into this party. But we also we don't want to approach them because we're fans. But we're also here at the party. And then so Adam, our producer, who knows Jamie or who knows Aaron, is I will approach them as equals.
 
 [00:15:31] Rebecca:  
 Which is, I have to say, that's Adam's approach to most things in life. I'm going to approach this person as an equal.
