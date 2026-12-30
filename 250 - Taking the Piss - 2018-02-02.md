@@ -728,7 +728,7 @@ That sounds really cool.
 I learned about beekeeping. I made yogurt in an instant pot.
 
 [00:22:35] Norm:  
-You don't know about the controversies with beekeeping or fake honey?
+You know about the controversies with beekeeping or fake honey?
 
 [00:22:38] Will:  
 No,
