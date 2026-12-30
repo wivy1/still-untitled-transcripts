@@ -53,7 +53,7 @@ the ones who are still here. Yeah.
 Your political cartoons are awesome. There's some that definitely are memes now that get. Passed around regularly for people who don't know, or maybe haven't seen your Tom Tomorrow cartoons. Can you explain what they are?
 
 [00:01:09] Dan:  
-Well, yeah. So my pen name is Tom Tomorrow, and the strip is called This Modern World. It runs on Daily Kos and in the Nation, and features a penguin with funny sunglasses named Sparky. And it's I don't know how do I it's I'm always at a bit of a loss. It's a very opinionated political cartoon.
+Well, yeah. So my pen name is Tom Tomorrow, and the strip is called This Modern World. It runs on Daily Kos and in the Nation, and features a penguin with funny sunglasses named Sparky. And it's - I don't know, how do I - it's - I'm always at a bit of a loss. It's a very opinionated political cartoon.
 
 [00:01:32] Adam:  
 It is, but you often you are often making your point with the words of the very people that you disagree with. I think that is absolutely one of your sort of telltale things: is you let people bury themselves with their own absurdity.

@@ -77,7 +77,7 @@ When I was talking to Chris Kimball in Boston earlier this year,
 Which is a sentence I love.
 
 [00:01:25] Will:  
-It was one of my favorite sentences to say. It turns out he said that they have a whole file of complaint letters that start with, " I I I tried your recipe, but it didn't turn out the way I wanted it to." After I substituted, and then dot dot dot. So it's like we didn't follow your recipe, but we didn't like the way it worked out.
+It was one of my favorite sentences to say. It turns out he said that they have a whole file of complaint letters that start with, "I I I tried your recipe, but it didn't turn out the way I wanted it to after I substituted," and then dot dot dot. So it's like we didn't follow your recipe, but we didn't like the way it worked out.
 
 [00:01:47] Adam:  
 Right, and somehow it's your fault.

@@ -104,7 +104,7 @@ So, is this speaking from personal experience, Adam?
 No. All of a sudden, I turned into Jerry Seinfeld. What's the deal with dating?
 
 [00:03:05] Will:  
-What about rental cars? I also had a good piece of advice from another podcast I listened to, which is Unattended consequences, the Pat Rothfuss Max Temkin thing, and they talked about actually on one of the first episodes of this season.
+What about rental cars? I also had a good piece of advice from another podcast I listened to, which is Unattended Consequences, the Pat Rothfuss Max Temkin thing, and they talked about actually on one of the first episodes of this season.
 
 [00:03:20] Adam:  
 You know that was one of the first comments I made a mistake of reading. Go ahead.

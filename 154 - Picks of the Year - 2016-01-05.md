@@ -68,7 +68,7 @@ Brilliant!
 It was. This is Julia's idea. She's just so good at this. And we ended up with almost no food left at the end of the night, and nobody went hungry.
 
 [00:01:25] Will:  
-Perfect. Like making a big meal like that, especially if you have a bunch of people over, and then having enough food for everybody but not running out - that's that is that's threading the needle.
+Perfect. Like making a big meal like that, especially if you have a bunch of people over, and then having enough food for everybody but not running out - that's threading the needle.
 
 [00:01:34] Adam:  
 Totally threading the needle. So what we're going to do later on this week is we're going to sit down and look at exactly who was there, how many bodies were in the house over the course of the evening, how much food we ordered, and then we've got a metric.

@@ -32,7 +32,7 @@ It's an absolute madhouse. Hundreds of thousands of people wandering. 150, 000 p
 Yeah, we're here on the Friday, which is already at around 1:00 p.m. We started early. Right. We’ve been shooting videos here all morning, and you can feel it getting more and more packed.
 
 [00:01:49] Adam:  
-I did my costume walk first thing this morning, and thank goodness I did because I wouldn't make it two feet. Now, I was yeah. We can say what was. Yeah,
+I did my costume walk first thing this morning, and thank goodness I did because I wouldn't make it two feet now. I was - yeah. We can say what was. Yeah,
 
 [00:02:00] Norm:  
 Yes, oh absolutely. Yeah, but now we tweet pictures.

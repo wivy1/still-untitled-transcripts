@@ -65,7 +65,7 @@ And you said nope.
 Yeah, that's a tough one.
 
 [00:02:00] Rebecca:  
-But the good news is that. So we're leaving the. We were part of a larger con. We ran the science track, and it was focused on mostly women in science, but we allowed men on occasionally. And as part of a larger conference, we didn't have any control over when it was, and so we are done with that. And now we're looking into the possibility of maybe branching off on our own.
+But the good news is that - so we're leaving the - we were part of a larger con. We ran the science track, and it was focused on mostly women in science, but we allowed men on occasionally. And as part of a larger conference, we didn't have any control over when it was, and so we are done with that. And now we're looking into the possibility of maybe branching off on our own.
 
 [00:02:00] Adam:  
 Nice.
