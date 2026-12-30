@@ -914,7 +914,7 @@ So you're going to talk about this more.
 Yeah.
 
 [00:20:02] Will:  
-And you, this is only a test.
+And you're going to - this is only a test.
 
 [00:20:04] Norm:  
 We filmed a bunch of stuff. Yeah, we did. We're doing these short daily videos, daily updates to watch our slow descent in the madness. It's on the site starting today, and then we shot a bunch of stuff with Chris and about the whole trip.

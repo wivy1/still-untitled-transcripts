@@ -185,7 +185,7 @@ That software's gotten so good.
 Oh, it's magic!
 
 [00:04:29] Adam:  
-I've almost never come up against one that. What I did wonder about out there in Monument Valley, and I don't think I did a test. I didn't. I don't think I took any photos with which I could have tested this, but I found myself wondering if I could take two iPhone panoramas shot above and below each other,
+I've almost never come up against one that - What I did wonder about out there in Monument Valley, and I don't think I did a test. I didn't. I don't think I took any photos with which I could have tested this, but I found myself wondering if I could take two iPhone panoramas shot above and below each other,
 
 [00:04:48] Unknown speaker:  
 And then stack them?

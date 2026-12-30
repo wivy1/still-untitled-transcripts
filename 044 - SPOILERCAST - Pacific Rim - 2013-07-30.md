@@ -1028,7 +1028,7 @@ I
 Yeah yes yeah oh
 
 [00:28:43] Will:  
-I think it's a little different than the Tingler. I think the D box guys might be you know. I think they would probably disagree with the - It's like the Tingler, but yes, it's like the Tingler.
+I think it's a little different than the Tingler. I think the D box guys might be you know. I think they would probably disagree with the "It's like the Tingler," but yes, it's like the Tingler.
 
 [00:28:51] Adam:  
 Maybe we should do a post where we explain the lineage of the Tingler, which is the natural precursor to D box.

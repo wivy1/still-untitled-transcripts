@@ -625,10 +625,10 @@ I did. I would stay late all the time.
 [00:20:06] Norm:  
 Is there a difference? Because when you work for Jamie and you know the mindset you had when being there five years, so he invested in you. That paid back because you were there and worked on many projects.
 
-[00:20:06] Adam:  
+[00:20:16] Adam:  
 Oh yeah,
 
-[00:20:06] Norm:  
+[00:20:16] Norm:  
 You feel like there's a culture change now where people, not just employees, but employees, don't stay that long. They don't invest themselves in the job, and so like people get in the jobs and leave after a year.
 
 [00:20:27] Adam:  

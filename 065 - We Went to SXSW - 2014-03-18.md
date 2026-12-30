@@ -409,7 +409,7 @@ Okay.
 [00:07:54] Norm:  
 In the new one, it is the waffle pattern, like chainmail almost. But in the Bryan Singer one, it is the S's.
 
-[00:07:54] Adam:  
+[00:08:00] Adam:  
 Ah.
 
 [00:08:02] Will:  

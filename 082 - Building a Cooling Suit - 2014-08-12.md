@@ -637,7 +637,7 @@ It was beautiful. So the threshold for getting quality stuff is not that high, a
 [00:24:35] Will:  
 Stuff like your no face costume. I mean, your no face costume, the vacuum former is probably a, I mean, but it's even a fairly good vacuum former. If you have an old vacuum cleaner that doesn't work anymore, is a Saturday afternoon and $100 all in probably to get something that size.
 
-[00:24:35] Adam:  
+[00:24:50] Adam:  
 Well, I mean, you can do that face under a bunch of different circumstances. There was a beautiful papier mache no face walking around Comic Con this year. That was almost as tall, and I just I love seeing the no faces.
 
 [00:25:01] Will:  

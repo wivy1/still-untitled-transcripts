@@ -484,7 +484,7 @@ That might make it a little boring.
 [00:19:43] Adam:  
 It’s between fourteen and thirty minutes between here and Europa.
 
-[00:19:43] Will:  
+[00:19:46] Will:  
 Yeah, Europa's around Jupiter, right? Yeah, it's a long time.
 
 [00:19:48] Adam:  
