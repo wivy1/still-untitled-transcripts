@@ -62,12 +62,12 @@ Well, I had a really great opportunity to work with this gentleman here on a num
 So we're here really early because we're in production and today is a final build day before we head to a undisclosed location tomorrow to engage in some shenanigans.
 
 [00:01:18] Norm:  
-That sounds like your life for the past 15 years. Final build days upon final build days before shenanigans.
+That sounds like your life for the past 15 years, right? Final build days upon final build days before shenanigans.
 
-[00:01:18] Adam:  
+[00:01:25] Adam:  
 Precisely.
 
-[00:01:18] Norm:  
+[00:01:25] Norm:  
 Yeah, we're so glad you're here, Jen. Every time you visited, the moment you leave, we talk to ourselves and go, "We wish you were here permanently." And it is so delightful to have you here.
 
 [00:01:36] Jen:  

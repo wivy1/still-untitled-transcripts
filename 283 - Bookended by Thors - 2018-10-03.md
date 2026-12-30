@@ -1729,7 +1729,7 @@ You gotta go finish the Martian costume for Comic Con. We'll see you guys next w
 [00:42:44] Adam:  
 Not Martian.
 
-[00:42:44] Will:  
+[00:42:46] Will:  
 I apologize in advance.
 
 [00:42:47] Adam:  
