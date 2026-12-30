@@ -659,7 +659,7 @@ It's a riff on the Batman. At the end of you know Batman Dark Knight, right? It'
 Self-actualization.
 
 [00:18:49] Norm:  
-Exactly, but it's much more powerful because it's about what the person asking the question sees in the character.
+Exactly, but it's much more powerful because it's more about what the person asking the question sees in the character.
 
 [00:18:56] Adam:  
 Yeah, and like I love Marvel for getting out of the way of its own movies.

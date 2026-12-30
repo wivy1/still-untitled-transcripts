@@ -548,7 +548,7 @@ And then some TV trailers and stuff like that too
 TV stuff and international stuff.
 
 [00:13:31] Adam:  
-Internationals where a lot of the
+International's where a lot of the
 
 [00:13:32] Norm:  
 Exactly

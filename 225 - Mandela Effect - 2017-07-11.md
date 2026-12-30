@@ -122,7 +122,7 @@ Yeah.
 He has a captain's chair already.
 
 [00:02:10] Jeremy:  
-They want to build one, and they based on your build. Yeah.
+They want to build one, and they want it based on your build. Yeah.
 
 [00:02:14] Adam:  
 Oh shit.

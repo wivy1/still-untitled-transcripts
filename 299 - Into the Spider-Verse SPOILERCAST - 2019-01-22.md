@@ -779,7 +779,7 @@ It's awesome. I'm dying to see it again.
 Ben, we hear you have thoughts.
 
 [00:14:33] Ben:  
-Yeah, I loved it. It was great, unreservedly. I love it. I loved everything about it. Couple notes.
+Yeah, I loved it. It was great. Unreservedly, I love it. I loved everything about it. Couple notes.
 
 [00:14:39] Norm:  
 I want to hear these notes.
@@ -1874,7 +1874,7 @@ And so we're in the middle of season three right now. We talked about extensivel
 Can I say what a crime it is that Keri Russell never won an Emmy for that role, and Matthew Rhys did, and he's wonderful, and so is she. Like she's incredible in that show. We've talked about it on the podcast. I just, it's such a shame she did not get an Emmy for that.
 
 [00:42:29] Norm:  
-In rewatching it made me realize I forgot that so much. You remember, of course, things like the suitcase. You remember all the crazy kind of like grotesque spy stuff they have to do that you previously haven't seen on a spy show on basic cable. But really, it's because of their marriage and their partnership. That's the driving force of the show.
+In rewatching it, it made me realize I forgot that so much. You remember, of course, things like the suitcase. You remember all the crazy kind of like grotesque spy stuff they have to do that you previously haven't seen on a spy show on basic cable. But really, it's because of their marriage and their partnership. That's the driving force of the show.
 
 [00:42:51] Adam:  
 Yeah.

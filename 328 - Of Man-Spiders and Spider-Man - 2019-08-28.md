@@ -1100,7 +1100,7 @@ But like the surprise. Oh, Happy is the new is the father figure. Is the like th
 Yeah,
 
 [00:27:46] Will:  
-Was so sweet. At the same time, is Happy balancing out his like I work with Spider Man, not for Spider Man.
+Was so sweet, at the same time as Happy balancing out his, like, "I work with Spider Man, not for Spider Man."
 
 [00:27:52] Adam:  
 And this is one of those ones where Jon Favreau just makes this minor what would in under almost every other circumstances be a cameo minor character -
@@ -1145,7 +1145,7 @@ Yeah.
 Right. There's there's it's just he's I just everything he does is infused with the feeling of can I can't believe I get to do this, and then delivers times five.
 
 [00:29:09] Will:  
-Well, I think that's why. I think that's why Iron Man landed the way it did. I think that's why Iron Man two is is you know problems with script aside is still it's still entertaining.
+Well, I think that's why. I think that's why Iron Man landed the way it did. I think that's why Iron Man two is—you know, problems with script aside—it's still entertaining.
 
 [00:29:20] Adam:  
 Yeah,

@@ -683,7 +683,7 @@ As an economy, yeah, it's like wait a minute, you're mining helium three from th
 Right.
 
 [00:21:58] Andy:  
-It's like oh we move to the moon to escape persecution. I'm like if you can afford to go to the moon, you're not the persecuted.
+It's like oh we moved to the moon to escape persecution. I'm like if you can afford to go to the moon, you're not the persecuted.
 
 [00:22:06] Unknown speaker (Adam or Andy):  
 Okay. True.
