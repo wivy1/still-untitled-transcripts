@@ -476,7 +476,7 @@ Yes.
 That's like 12 feet tall.
 
 [00:13:26] Adam:  
-A Jaeger. Yeah. The Hodgman was telling you about it.
+A Jaeger. Yeah. The Hodgman was telling you.
 
 [00:13:29] John Scalzi:  
 Yeah, and it was just like, I'm like, damn, that is a commitment.
