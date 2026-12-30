@@ -122,10 +122,10 @@ We always had that we always had the mostly old ladies who were secretaries at t
 Jezebel's cooking or restaurant site kitchenette seems to have shut down which makes me kind of sad
 
 [00:03:40] Will:  
-I think they incorporated it all into the main site a lot of that stuff I don't know for sure
+I think they incorporated it all into the main site. A lot of that stuff, I don't know for sure.
 
 [00:03:45] Adam:  
-Oh, did they
+Oh, did they?
 
 [00:03:45] Will:  
 A lot of those side Kinjas got rolled back up into the sites a few weeks ago

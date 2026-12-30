@@ -218,7 +218,7 @@ Was like the big
 Much less huggable,
 
 [00:04:51] Adam:  
-Much less huggable, much less interesting as a character, and they also the prequels did without. I think a key element to a good movie is that someone in the movie is making fun of the movie while they're in it,
+Much less huggable, much less interesting as a character, and they also - the prequels did without - I think a key element to a good movie is that someone in the movie is making fun of the movie while they're in it,
 
 [00:05:05] Will:  
 Especially for that kind of movie.

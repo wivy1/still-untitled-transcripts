@@ -80,7 +80,7 @@ Oh my goodness!
 That I visited, I think nine states in 12 days.
 
 [00:02:24] Will:  
-That's it. What a slackass!
+That's it? What a slackass!
 
 [00:02:27] Norm:  
 Were any of those road trips, or was all by plane?

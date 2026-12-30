@@ -758,7 +758,7 @@ Well, the thing that marks a great documentary for me is showing me a world that
 Right. Right.
 
 [00:19:05] Will:  
-So and this is that's a great example of it. I recently watched The September Issue, which is something.
+So and this is that's a great example of it. I recently watched The September Issue, which is something -
 
 [00:19:12] Adam:  
 Oh, yeah.

@@ -1028,7 +1028,7 @@ So
 it has the two stars from the raid films, the raid two. Have you seen the raid and the raid two?
 
 [00:27:32] Adam:  
-I have not. The Korean films.
+I have not. The Korean films?
 
 [00:27:34] Norm:  
 In uh, yeah, no, not Korean, Indonesian.

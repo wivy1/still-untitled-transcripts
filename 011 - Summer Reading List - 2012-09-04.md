@@ -173,7 +173,7 @@ For people. Obviously, start with Chandler.
 I would start with Chandler. There's only seven Chandler books. Like I said, I read the Little Sister this weekend. I'm a fast reader, but you couldn't plow through all seven in about a month.
 
 [00:08:12] Will:  
-I mean, they're pulp books, so they couldn't have been. They're not 1,000 page tomes.
+I mean, they're pulp books, so they couldn't have been - They're not 1,000 page tomes.
 
 [00:08:16] Adam:  
 No, no, no, no, not at all. You could finish one of them in the time it would take you to finish a Harry Potter book, and you could finish all of them in the time it would take you to finish a Harry Potter book. I would recommend reading Chandler in order that he wrote them,
