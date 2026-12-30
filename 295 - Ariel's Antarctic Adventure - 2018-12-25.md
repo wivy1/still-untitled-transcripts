@@ -161,7 +161,7 @@ Yeah, like so, this is really something no one can relate to except for myself. 
 Yeah.
 
 [00:10:44] Ariel:  
-Like I mean, I don't know. It just felt like you get to be in this cool place where everyone is interesting and fascinating, and you're there 24/7, and yeah, you get to learn about all this amazing stuff. And this is from the scientists and you know the janitors alike, because there are a bunch of people there doing science, but there are a lot of people there just with interesting stories that are working on the wastewater plant or working in the nuclear... and not the nuclear power plant, the power plant. And you know people who are doing really interesting stuff, and I loved hearing stories about how people found their way to Antarctica, and you know it was a broad range.
+Like I mean, I don't know. It just felt like you get to be in this cool place where everyone is interesting and fascinating, and you're there 24/7, and yeah, you get to learn about all this amazing stuff. And this is from the scientists and you know the janitors alike, because there are a bunch of people there doing science, but there are a lot of people there just with interesting stories that are working on the wastewater plant or working in the new... and not the nuclear power plant, the power plant. And you know people who are doing really interesting stuff, and I loved hearing stories about how people found their way to Antarctica, and you know it was a broad range.
 
 [00:11:22] Norm:  
 It was the summer, so you weren't... you had the ability to go outside and explore. And in the winter time, are people basically stuck in the base and the interconnected hallways, and it feels more like isolation?
