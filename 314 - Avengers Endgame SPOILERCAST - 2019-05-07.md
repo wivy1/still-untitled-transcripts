@@ -1607,7 +1607,7 @@ Okay, they jump back to different movies, callbacks. You have, I thought the oth
 Rene Russo,
 
 [00:38:04] Norm:  
-I love Rene Russo. I love the Ancient One, Tilda Swinton. I can't believe
+I love Rene Russo. I love the Ancient One, Tilda Swinton. I can't believe—
 
 [00:38:09] Adam:  
 The Ancient One. The conversation between Banner and the Ancient One might be one of my favorite conversations in the whole film.

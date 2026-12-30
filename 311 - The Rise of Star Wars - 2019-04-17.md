@@ -1745,7 +1745,7 @@ The. It's
 Much better than the scary bad guy droid from the last movie.
 
 [00:33:36] Jeremy:  
-The scary bad BB-8.
+The scary bad BB-8?
 
 [00:33:38] Will:  
 Yeah, evil BB-8.
