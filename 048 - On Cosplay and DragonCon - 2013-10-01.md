@@ -662,7 +662,7 @@ We'll be back next week. Subscribe. Put your comments up on. We really appreciat
 Well, I know Ben Affleck doesn't do it.
 
 [00:26:45] Adam:  
-No, and I generally don't do it. I don't do it on the MythBuster forums, but I do do it on the Tested forums because I feel like the community is really, really. It's a great community, and there's nobody. There's no trolling going on out there, and I really appreciate it. So I read those. We read those comments on iTunes. It really matters.
+No, and I generally don't do it. I don't do it on the MythBuster forums, but I do do it on the Tested forums because I feel like the community is really, really - it's a great community, and there's nobody - there's no trolling going on out there, and I really appreciate it. So I read those. We read those comments on iTunes. It really matters.
 
 [00:27:04] Norm:  
 I also want to give one last shout out. We have the Inventern competition going right now. We're looking for your next assistant to work with you on a special project. The official deadline is October 7, so it's about a week left. All information -

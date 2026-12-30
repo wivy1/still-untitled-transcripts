@@ -1061,7 +1061,7 @@ In their D-Box.
 Those people are having a lot more fun than us.
 
 [00:29:18] Adam:  
-You know, when I worked in a movie theater, we one of the movies we showed for a few weeks was House, which is with William Katt, the horror film. And when there's a couple of big jump scares in the film, and the staff would just for films like that, we'd gather at the back row of the theater and prep for a jump scare. And as soon as the jump happened, we'd all go, bah! And we'd like yell and just to add some a third dimension to the horror movie. For the audience's enjoyment.
+You know, when I worked in a movie theater, we - one of the movies we showed for a few weeks was House, which is with William Katt, the horror film. And when there's a couple of big jump scares in the film, and the staff would just for films like that, we'd gather at the back row of the theater and prep for a jump scare. And as soon as the jump happened, we'd all go, bah! And we'd like yell and just to add some a third dimension to the horror movie. For the audience's enjoyment.
 
 [00:29:45] Will:  
 That's great. Yeah, that's great. So yeah, that's it for the show this week. We'll see you guys next week.

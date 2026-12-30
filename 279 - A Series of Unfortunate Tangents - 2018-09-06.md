@@ -1631,7 +1631,7 @@ I do the same except it's Wikipedia. Yeah, just all sleep. I sleep real well, kn
 Oh my god, when you actually have AR Wikipedia at your disposal, Norm, you're going to be like an amazing parody of yourself.
 
 [00:38:42] Will:  
-Not good. You, it's too much for you, Norm. We need to. You need to give you a kill switch. Just turn that thing off. I think that's as good a place as any to wrap it up.
+It's not good. It's too much for you, Norm. We need to. You need to give you a kill switch. Just turn that thing off. I think that's as good a place as any to wrap it up.
 
 [00:38:50] Norm:  
 Oh, I got one more thing.
@@ -1640,7 +1640,7 @@ Oh, I got one more thing.
 Oh yeah,
 
 [00:38:51] Norm:  
-I got recommendation. Searching, I watched in theaters. It's John Cho's new movie. It's people are calling it. You know how Cloverfield brought in this wave of found footage movies. This is a movie entirely done screen capture on a computer.
+I got a recommendation. Searching, I watched in theaters. It's John Cho's new movie. It's people are calling it. You know how Cloverfield brought in this wave of found footage movies. This is a movie entirely done screen capture on a computer.
 
 [00:39:08] Will:  
 Oh.

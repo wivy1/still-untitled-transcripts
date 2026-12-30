@@ -1072,10 +1072,10 @@ Oh wow!
 [00:28:19] Norm:  
 And so they just unfettered access. Yeah, can't wait.
 
-[00:28:19] Adam:  
+[00:28:23] Adam:  
 Ish.
 
-[00:28:19] Norm:  
+[00:28:24] Norm:  
 Ish. Ish. of course.
 
 [00:28:25] Will:  

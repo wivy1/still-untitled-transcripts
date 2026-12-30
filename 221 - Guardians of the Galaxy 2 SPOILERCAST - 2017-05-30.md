@@ -1091,13 +1091,13 @@ And it's it is astounding.
 Oh, okay.
 
 [00:27:47] Will:  
-It's another theme season. They go into a. They take the team and they go do something that's spy adjacent, and hijinks ensue. It's really good.
+It's another theme season. They go into a - they take the team and they go do something that's spy adjacent, and hijinks ensue. It's really good.
 
 [00:27:57] Adam:  
 Excellent.
 
 [00:27:58] Norm:  
-Awesome. I don't know if you guys should record a. I'm not here.
+Awesome. I don't know if you guys should record a - I'm not here.
 
 [00:28:03] Adam:  
 You're not here next week.

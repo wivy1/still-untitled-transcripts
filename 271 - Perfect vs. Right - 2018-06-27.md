@@ -1043,7 +1043,7 @@ Yeah, I can't do a Morgan Freeman. John Doe has the upper hand.
 And I think that's a perfect place to end. Thank you all there for listening. A happy Fourth of July.
 
 [00:40:16] Adam:  
-Happy Fourth of July. Hey, oh, do like I do every year on the Fourth of July. I read the Constitution. It is a fantastic practice. It's a very readable document, and given all of the crap that is spewed about about what the Constitution is and what it means, it is a good practice as a citizen to read it yourself.
+Happy Fourth of July. Hey, oh, do like I do every year on the Fourth of July. I read the Constitution. It is a fantastic practice. It's a very readable document, and given all of the crap that is spewed about what the Constitution is and what it means, it is a good practice as a citizen to read it yourself.
 
 [00:40:41] Kishore:  
 No spoilers, though.

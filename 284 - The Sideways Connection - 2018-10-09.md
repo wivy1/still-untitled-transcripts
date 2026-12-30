@@ -716,7 +716,7 @@ I'm Literally leaving the country for the next few days, and I won't see it unti
 As long as you promise to watch it at some point, I will talk about it.
 
 [00:34:14] Adam:  
-We were going to put on all these. We're going to a whole bunch of us from Tested. We're going to put on spacesuits and go to see it, and now we can't because I'm lame. I won't be here.
+We were going to put on all these. A whole bunch of us from Tested, we're going to put on spacesuits and go to see it, and now we can't because I'm lame. I won't be here.
 
 [00:34:22] Kishore:  
 Well, we'll just have to do a spoiler cast in the suits.
