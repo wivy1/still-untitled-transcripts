@@ -236,7 +236,7 @@ And many of the stand-up comedians I know are among the most introspective peopl
 It's got to be terrifying.
 
 [00:08:59] Adam:  
-Oh, absolutely. And but putting myself outside my comfort zone is a key part. Realizing that I'm setting myself up to do something that's really difficult is a key part of you know I'm not going to learn how to be a stand-up comedian. I've already understood that. That's not what I've set my life up to do, and that's not what I'm going to be. That's not what I'm going to be great at.
+Oh, absolutely. And but putting myself outside my comfort zone is a key part. Realizing that I'm setting myself up to do something that's really difficult is a key part of - you know, I'm not going to learn how to be a stand-up comedian. I've already understood that. That's not what I've set my life up to do, and that's not what I'm going to be. That's not what I'm going to be great at.
 
 [00:09:26] Will:  
 You're not going to open at the Holiday Inn Laugh Factory in Peoria.
@@ -254,7 +254,7 @@ You have to pay your dues just like any job.
 Yeah.
 
 [00:09:42] Adam:  
-But I am by placing myself outside my by, excuse me, by placing myself outside my comfort zone in that field. I do. I am able to learn something about it that's useful to me in the other things that I do. And that's what I'm interested in. There are two types of ways of learning a skill. There's learning the skill as a real craftsman, which takes your standard thousands of hours of training and real mentorship and apprenticeship in order to secure that. And then there's learning things on a DIY, I would like to do this kind of project level.
+But I am by placing myself outside my by, excuse me, by placing myself outside my comfort zone in that field, I do - I am able to learn something about it that's useful to me in the other things that I do. And that's what I'm interested in. There are two types of ways of learning a skill. There's learning the skill as a real craftsman, which takes your standard thousands of hours of training and real mentorship and apprenticeship in order to secure that. And then there's learning things on a DIY, I would like to do this kind of project level.
 
 [00:10:20] Will:  
 I don't want to say faking it because you're not faking it.

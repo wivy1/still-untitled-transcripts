@@ -383,7 +383,7 @@ This makerspace Thinkbox is a philosophy. Really specifically, like they don't h
 Yeah.
 
 [00:10:29] Adam:  
-Right. So they it's geared towards that rapid prototyping aspect. But also when you show up at the front desk, you show your license and you move yourself over to the laser cutter, get on the list.
+Right. So it's geared towards that rapid prototyping aspect. But also when you show up at the front desk, you show your license and you move yourself over to the laser cutter, get on the list.
 
 [00:10:40] Will:  
 Do you have do like they have a is it like the tech shop where they have a kind of qualification process? There.

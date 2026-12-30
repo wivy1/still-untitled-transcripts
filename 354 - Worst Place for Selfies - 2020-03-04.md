@@ -1235,10 +1235,7 @@ He's Batman.
 He's Batman. Yeah, yeah, and everyone was thinking Chris Pratt, and then he basically played that type of character in the Jurassic World movies.
 
 [00:29:57] Will:  
-I can't remember who it was. I'm, I'm, I apologize.
-
-[00:30:00] Unknown speaker (possibly Will):  
-[Possible boundary repeat: I apologize.]
+I can't remember who it was. I apologize.
 
 [00:30:00] Will:  
 I might have been Pattinson.
