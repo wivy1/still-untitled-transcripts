@@ -986,7 +986,7 @@ Like there was a musty flavor in meat that you kind of don't want.
 It's like you're eating a mummy.
 
 [00:22:07] Will:  
-And then the texture was also really bad. So it kind of broke apart in these weird chunks that were. It was really bad. It was just like, like it was. It was one of those things. Like it didn't strike you. There was some other stuff we had that struck you as bad more, more quickly. This, after about 20 seconds, both of the chefs were looking for some place to spit because they were like, " This is this is resetting my level for bad taste."
+And then the texture was also really bad. So it kind of broke apart in these weird chunks that were - It was really bad. It was just like, like it was. It was one of those things. Like it didn't strike you. There was some other stuff we had that struck you as bad more, more quickly. This, after about 20 seconds, both of the chefs were looking for some place to spit because they were like, " This is this is resetting my level for bad taste."
 
 [00:22:29] Adam:  
 Now Traci told me about some freeze-dried shrimp.

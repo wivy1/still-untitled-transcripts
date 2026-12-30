@@ -170,7 +170,7 @@ Yeah.
 Oh, it did!
 
 [00:03:03] Norm:  
-And you guys in your How Does He Shave? And oh man, this is all going to work perfectly together in your, in the video. You referenced the LHC and CERN, and I was at CERN because I didn't podcast with you guys last week, and they've watched that video.
+And you guys in your How Does He Shave? And oh man, this is all going to work perfectly together. In your, in the video, you referenced the LHC and CERN, and I was at CERN because I didn't podcast with you guys last week, and they've watched that video.
 
 [00:03:19] Adam:  
 Oh no, they did?

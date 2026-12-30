@@ -512,7 +512,7 @@ And you know the fact that they had a toxic comment environment is unfortunate. 
 That is totally fine. And if it is a manpower issue, and two to four full-time moderators is an expensive proposition.
 
 [00:12:13] Norm:  
-Or if the study says that if their reasoning is based on a scientific study, and the idea whether that what the study says it explicitly or not is that you get influence in the comments from the article. You split the comments. A lot of sites do that. Split the comments.
+Or if the study says that if their reasoning is based on a scientific study, and the idea, whether the study says it explicitly or not, is that you get influence in the comments from the article. You split the comments. A lot of sites do that. Split the comments.
 
 [00:12:27] Will:  
 Right.

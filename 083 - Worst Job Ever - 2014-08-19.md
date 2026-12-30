@@ -275,7 +275,7 @@ With the Teslas, you can they give you a CD or you can download one that we can 
 Yeah. Does it go out or is it just inside? I want speakers under the hood.
 
 [00:05:26] Adam:  
-When I saw the Teslas, looking at the is it 2015 release or 2016
+When I saw the Teslas, looking at the - is it 2015 release or 2016 release?
 
 [00:05:30] Will:  
 Of the SUV

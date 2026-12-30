@@ -640,10 +640,10 @@ It’s just ridiculous.
 [00:16:46] Will:  
 $50 to you or 50 bucks to them, and they're going to defer it to you.
 
-[00:16:46] Simone:  
+[00:16:49] Simone:  
 It’s just -
 
-[00:16:46] Will:  
+[00:16:50] Will:  
 Yeah. I'm a small businessman. I know how this works. Here, let me send you a chit.
 
 [00:16:55] Adam:  

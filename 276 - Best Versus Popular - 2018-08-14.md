@@ -1394,7 +1394,7 @@ Did Zootopia win Best Animated Feature?
 I would hope.
 
 [00:32:24] Adam:  
-Did Finding Dory beat it?
+Or did Finding Dory beat it?
 
 [00:32:25] Norm:  
 I don't think Finding Dory must have beat it.

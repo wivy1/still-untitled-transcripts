@@ -1963,10 +1963,10 @@ Number five is the Karl Urban Film Festival.
 [00:43:08] Will:  
 Yeah. Look, Kishore has been doing those movies, those science movies at the Drafthouse. We have an in now.
 
-[00:43:08] Adam:  
+[00:43:15] Adam:  
 Did?
 
-[00:43:08] Will:  
+[00:43:15] Will:  
 Well, we can make this Karl Urban thing happen?
 
 [00:43:17] Adam:  

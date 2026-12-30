@@ -1022,10 +1022,10 @@ That totally makes sense. Yeah, truly amazing stuff from him, and a wonderful co
 Barnaby Dixon. Yeah, so that'll be on the site this week. And then I paid a visit to a new friend, VoodooFX, a guy who makes lighting kits for models.
 
 [00:33:26] Adam:  
-Oh yeah, yeah. We have used some of his lighting.
+Oh yeah, yeah. We have used some of his lighting kits.
 
 [00:33:27] Norm:  
-Yes, exactly. And saw how he puts designs, lighting, electronics kits for off the shelf models.
+Yes, exactly. And saw how he puts—designs lighting and electronics kits for off the shelf models.
 
 [00:33:32] Will:  
 Oh, that's awesome!
