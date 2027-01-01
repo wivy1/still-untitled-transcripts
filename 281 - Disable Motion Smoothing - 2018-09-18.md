@@ -443,7 +443,7 @@ Right between the ages of right December 2017 and September 2018.
 Yeah, movies that were important to you, movies that you loved this year, movies that really blew your mind, movies that you love but can't watch anymore.
 
 [00:15:05] Norm:  
-Okay, to change,
+It's okay to change.
 
 [00:15:06] Adam:  
 Yes.
