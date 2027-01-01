@@ -971,7 +971,7 @@ It was pretty incredible. I was a little disappointed when the credit, you the e
 We saved the coda of the codas. We saved the last coda for the end of the reunion episode. And I don't know if you watched it.
 
 [00:29:40] Will:  
-Oh no, my TiVo cut out before the end.
+Oh no, my TiVo cut out before I got to the end.
 
 [00:29:42] Norm:  
 Yes, the it was the Avengers homage.

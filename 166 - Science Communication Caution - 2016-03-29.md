@@ -671,7 +671,7 @@ Right, there's somebody who is. It's not a robot that moves the pieces. There's 
 Lazy computers. moving, and something that Jeremy brought up is that if you think of it in a way, that person whose job is to move the piece of the robot is the robot's avatar.
 
 [00:15:39] Adam:  
-Well, that that sorry, I just pulled out the mic. That is the best.
+Well, that that sorry, I just blew out the mic. That is the best.
 
 [00:15:39] Will:  
 Wow,

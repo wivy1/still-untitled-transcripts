@@ -662,7 +662,7 @@ The show is incredible.
 Oh.
 
 [00:15:34] Adam:  
-It is really important. It is such a beautiful cast. They are so like okay. I've been listening to it so long. I had worked out a lot of the blocking in my head.
+It is really important. It is such a beautiful cast. They are so like okay. I'd been listening to it so long, I had worked out a lot of the blocking in my head.
 
 [00:15:46] Norm:  
 Yeah.
