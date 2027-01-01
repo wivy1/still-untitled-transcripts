@@ -680,7 +680,7 @@ It's like Jurassic Park.
 Yes,
 
 [00:17:17] Will:  
-at my grandmother's house there was a creek, and it was all clay banks because North Virginia. Right. And the Ford for the creek, they eventually built a bridge, but we would whenever we had the Land Cruiser, I was always use the Ford because it was the only they had tractors because it's a farm. Everybody had to be pulled out of that thing. All the jeeps, all the other cars had to be pulled out. They had to be pulled out by a tractor at some point, except for the Land Cruiser, because you always just chunk it down. You pull out of anything.
+at my grandmother's house there was a creek, and it was all clay banks because it's Northern Virginia. Right. And the Ford for the creek, they eventually built a bridge, but we would whenever we had the Land Cruiser, I was always use the Ford because it was the only they had tractors because it's a farm. Everybody had to be pulled out of that thing. All the jeeps, all the other cars had to be pulled out. They had to be pulled out by a tractor at some point, except for the Land Cruiser, because you always just chunk it down. You pull out of anything.
 
 [00:17:44] Adam:  
 It is one of the most beautiful designs of a all wheel drive vehicle that I can think of. I love the Land Cruiser, specifically the short wheelbase with the curved back windows. This is the FJ design, I believe. Bj of Bj42 stands for British Jeep, actually.
