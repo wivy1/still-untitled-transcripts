@@ -599,7 +599,7 @@ I parked at Park and Fly.
 Yeah.
 
 [00:16:07] Will:  
-Which is like an offsite, yeah, offsite rental place, yeah. And I told the guy in the way in that I was running really late. Can you please have the bus follow me?
+Which is like an offsite, yeah, offsite rental place, yeah. And I told the guy on the way in that I was running really late. Can you please have the bus follow me?
 
 [00:16:14] Adam:  
 Yeah.
