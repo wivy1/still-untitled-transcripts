@@ -1124,7 +1124,7 @@ Even in their fights.
 Agreed, agreed. The performances are across the board incredible. The actress that plays the woman that ends up
 
 [00:25:46] Norm:  
-Marrying Laurie,
+Marrying Laurie?
 
 [00:25:47] Adam:  
 Yeah,
