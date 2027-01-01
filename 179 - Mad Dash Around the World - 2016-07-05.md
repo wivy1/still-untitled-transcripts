@@ -767,10 +767,10 @@ Oh right,
 And they're also made of different materials.
 
 [00:23:44] Adam:  
-They're made of. So this is all. I don't know how this is going to respond when I put my weight on top of it. It may
+They're made of. So this is all. I don't know how this is going to respond when I put my weight on top of it. It may be -
 
 [00:23:50] Will:  
-Seize up, right?
+It could seize up, right?
 
 [00:23:51] Adam:  
 It could totally seize up. Now I'm ready for that. I have. I'm not going to say what my options are, but I have options for making it run if it doesn't support me.

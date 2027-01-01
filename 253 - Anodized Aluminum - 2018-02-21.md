@@ -131,7 +131,7 @@ I actually don’t know.
 It was like it was a 50/50 split back in the day.
 
 [00:02:52] Adam:  
-But if you watch the podcast, you see behind me frequently, or in the thumbnail, you'll see behind us frequently a Apollo A seven L suit, made by Ryan Nagata with some parts contributed by me, but it's Ryan's amazing, incredible, beautiful work, including couplers like this, which is cast resin, but it looks really metallic and it's got weathering in the corners, and it's just his work is top-notch.
+But if you watch the podcast, you see behind me frequently, or in the thumbnail, you'll see behind us frequently a Apollo A7L suit, made by Ryan Nagata with some parts contributed by me, but it's Ryan's amazing, incredible, beautiful work, including couplers like this, which is cast resin, but it looks really metallic and it's got weathering in the corners, and it's just his work is top-notch.
 
 [00:03:15] Norm:  
 And you talked about how he had gotten some of the effect by treating the mold before he poured his resin.

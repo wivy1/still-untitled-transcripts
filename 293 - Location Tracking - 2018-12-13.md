@@ -197,7 +197,7 @@ I’m
 And thinking about just the technology behind it, theoretically,
 
 [00:05:37] Unknown speaker:  
-Should be doable,
+It should be doable.
 
 [00:05:37] Norm:  
 Right? It's it should be, but the way you're measuring it is has to be calibrated for your basically your photography setup because the lens on your phone, the distance that you're taking the pictures from. I'm not even talking about light quality. That all factors into the calibration.

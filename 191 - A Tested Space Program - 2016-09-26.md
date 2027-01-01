@@ -694,13 +694,13 @@ Yeah, yeah. He has a real connection to the show that I don't think we're suppos
 [00:27:48] Adam:  
 No, no, no. Lloyd was on a retreat with executives at ABC when he conceived of the idea of Lost. Hired Damon Lindelof and hired J. J. Abrams and Damon to come up with a treatment and ended up shooting the most expensive pilot in television history at that point, I think over $10 million.
 
-[00:27:48] Will:  
+[00:28:07] Will:  
 Yeah.
 
-[00:27:48] Adam:  
+[00:28:07] Adam:  
 And if I remember correctly, he got fired for spending so much on the pilot, and then Lost was a runaway hit.
 
-[00:27:48] Will:  
+[00:28:12] Will:  
 Yeah.
 
 [00:28:13] Norm:  

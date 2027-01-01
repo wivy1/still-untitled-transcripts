@@ -851,7 +851,7 @@ The scene with Mako as a young girl just occurs to me. Reminds me distinctly of 
 I'm not a monster.
 
 [00:24:40] Adam:  
-Who it is? is edited into the Japanese version of Godzilla. But there's a scene in which. Godzilla trashes the house, and these kids come home, and they're like, " Mom, Dad, Mom, Dad." And I just remember watching that as a kid, being like, " That is messed up."
+Who it is? is edited into the Japanese version of Godzilla. But there's a scene in which Godzilla trashes the house, and these kids come home, and they're like, " Mom, Dad, Mom, Dad." And I just remember watching that as a kid, being like, " That is messed up."
 
 [00:24:53] Will:  
 I'm so scared.

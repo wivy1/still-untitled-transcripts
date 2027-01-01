@@ -515,7 +515,7 @@ Go watch a show. Yeah. Come back.
 Are we safe now?
 
 [00:12:57] Norm:  
-We're safe. We're safe.
+I think we're safe. We're safe.
 
 [00:12:57] Rebecca:  
 R.I.P. Barb. R.I.P. Barb.

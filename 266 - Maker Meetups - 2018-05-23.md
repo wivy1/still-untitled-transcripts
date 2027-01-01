@@ -1022,7 +1022,7 @@ Yes, and it is one of the most delightful things you will ever see.
 Awesome.
 
 [00:29:10] Norm:  
-Ever, even if you don't know the Muppets. And the other thing, a huge shout out. Bill and I were working on a project earlier or yesterday, actually, and we're making a model kit and we did some electronics in the model kit. And a lot of times, you buy garage kits and you buy like a or you buy a model kit, and there'll be some electronics you can buy afterward on eBay because people make aftermarket kits. Our board on the kit, we were doing soldering, working the LEDs wired up, the sound, everything, and it wouldn't work. And we're troubleshooting. Oh no, what's going on? And we realize after like. 10 minutes troubleshooting. The board was missing the chip, the controller,
+Ever, even if you don't know the Muppets. And the other thing, a huge shout out. Bill and I were working on a project earlier or yesterday, actually, and we're making a model kit and we did some electronics in the model kit. And a lot of times, you buy garage kits and you buy like a or you buy a model kit, and there'll be some electronics you can buy afterward on eBay because people make aftermarket kits. Our board on the kit, we were doing soldering, working the LEDs wired up, the sound, everything, and it wouldn't work. And we're troubleshooting. Oh no, what's going on? And we realize after like 10 minutes troubleshooting, the board was missing the chip, the controller,
 
 [00:29:45] Adam:  
 The IC chip.

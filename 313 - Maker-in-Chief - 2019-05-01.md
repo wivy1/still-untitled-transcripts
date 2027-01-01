@@ -107,7 +107,7 @@ But it also is the first time because Will, you're we weren't here last week.
 No,
 
 [00:01:09] Norm:  
-First time we've gotten together to talk since your show was announced, Adam.
+It's the first time we've gotten together to talk since your show was announced, Adam.
 
 [00:01:16] Adam:  
 Oh, yes, yes, yes. Savage Builds.

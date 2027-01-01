@@ -1070,7 +1070,7 @@ Indeed, indeed.
 And the costuming.
 
 [00:29:35] Will:  
-So we didn't talk about the like speaking of props and costuming, like the end. Sorry to add money to my meter. We had to talk. We haven't talked about the end of Game of Thrones here. I don't think yet.
+So we didn't talk about the end. Like, speaking of props and costuming, like the end. Sorry to add money to my meter. We had to talk. We haven't talked about the end of Game of Thrones here. I don't think yet.
 
 [00:29:45] Adam:  
 And that's a television show, yes?
