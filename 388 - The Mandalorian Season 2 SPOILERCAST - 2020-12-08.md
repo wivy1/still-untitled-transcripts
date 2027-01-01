@@ -167,7 +167,7 @@ Inside baseball. Joey is. They might be having rolling blackouts where Joey is, 
 Hey, we're back.
 
 [00:11:02] Adam:  
-Hey, we're back. Yeah, Joey's wearing a different sweater. It's a few hours later. Joey, you had a power outage. Is that it?
+Yeah, Joey's wearing a different sweater. It's a few hours later. Joey, you had a power outage. Is that it?
 
 [00:11:07] Joey:  
 Yeah. Remember how I said it was windy? Well, yeah. We've been having a lot of planned power outages, and this one was kind of planned, but also, yeah, unpredictable. So, all of a sudden, I was just staring at myself in the little viewfinder, looking very sad, finishing up a point that I was saying.

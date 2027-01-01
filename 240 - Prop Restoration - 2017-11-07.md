@@ -578,7 +578,7 @@ It's right before
 Those are this episode and the next episode are the two that Andrew Stanton director of John Carter and Finding Dory and WALL-E
 
 [00:18:56] Norm:  
-Not Wally just finding Finding Nemo Finding Dory and John Carter
+Not WALL-E just finding Finding Nemo Finding Dory and John Carter
 
 [00:18:59] Adam:  
 Right he directed these two episodes. I had dinner with him a couple weeks ago and asked what it was like and he said it's so the whole cast and crew of Stranger Things is so surprised to be in the middle of this wonderful maelstrom that they're in. They're all so great and it is a deeply like loving family. He said it was Absolutely amazing to spend a couple of episodes.

@@ -968,7 +968,7 @@ So the first episode doesn't have the other Takeshi Kovacs right?
 I don't think so.
 
 [00:26:24] Will:  
-You're Kovatch. So, the other guy who plays. So the setup of the show is that your consciousness is fungible. You can be beamed from body to body,
+You're Kovacs. So, the other guy who plays. So the setup of the show is that your consciousness is fungible. You can be beamed from body to body,
 
 [00:26:35] Adam:  
 Uploadable to new body,

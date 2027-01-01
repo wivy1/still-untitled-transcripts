@@ -710,13 +710,13 @@ For people who want to watch it as their favorite show of 2016,
 And it's made in America, not the people versus OJ Simpson.
 
 [00:15:51] Adam:  
-That's correct. It's which is also amazing, Ryan Murphy's * The People vs. O.J. Simpson* is astounding, and if you and as a companion piece to * Made in America*, you get to really see how unbelievable the cast of * The People vs. O.J. Simpson* really is. And I want to call out Sarah Paulson's Marsha Clark.
+That's correct. It's which is also amazing, Ryan Murphy's * The People vs. O.J. Simpson* is astounding, and if you and as a companion piece to * Made in America*, you get to really see how unbelievable the cast of * The People vs. O.J. Simpson* really is. And I want to call out Sarah Paulson's Marcia Clark.
 
 [00:16:14] Will:  
 Oh, she's awesome, though!
 
 [00:16:15] Adam:  
-Is astounding. I mean, these weird little vocal inflections that Martha, Marsha Clark has
+Is astounding. I mean, these weird little vocal inflections that Martha, Marcia Clark has
 
 [00:16:22] Norm:  
 But you would want to watch * Made in America* first.
