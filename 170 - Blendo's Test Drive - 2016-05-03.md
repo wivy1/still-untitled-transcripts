@@ -155,10 +155,10 @@ So did you fly straight from L.A. on the morning?
 I did. There is no flight that leaves.
 
 [00:03:50] Will:  
-You drove.
+You drove?
 
 [00:03:51] Adam:  
-I we hired an SUV and I slept in the back. For a,
+I we hired an SUV and I slept in the back for a,
 
 [00:03:55] Norm:  
 It wasn't an Uber because that would be very expensive.
