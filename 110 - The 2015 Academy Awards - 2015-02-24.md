@@ -884,7 +884,7 @@ Pork belly fried rice. And when I came back up, Jeopardy was on, and Julia said,
 Experiments in cord cutting.
 
 [00:21:05] Adam:  
-Yes, but a very successful experiment. I felt
+Yes, but a very successful experiment, I felt.
 
 [00:21:08] Will:  
 One of the things that's interesting to me about streaming stuff is that I find the bit rate is usually better than what Comcast is giving us.
