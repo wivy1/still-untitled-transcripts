@@ -89,7 +89,7 @@ Oh.
 What hotel they offer you sounds—
 
 [00:03:00] Joey Fameli:  
-Yeah. It was it's basically around airports. They just got like a couple of hotels. They put you at. And the thing was, my suitcase was checked in, so they said we're gonna hold on to your suitcase upon the next flight. I was like, I but I need things. I am wearing one pair of clothes and toothbrush, so I ran around downtown Frankfurt eight p.m. and bought American Apparel in Germany to have new underwear for the next day.
+Yeah. It was it's basically around airports. They just got like a couple of hotels they put you at. And the thing was, my suitcase was checked in, so they said we're gonna hold on to your suitcase upon the next flight. I was like, I but I need things. I am wearing one pair of clothes and toothbrush, so I ran around downtown Frankfurt eight p.m. and bought American Apparel in Germany to have new underwear for the next day.
 
 [00:03:23] Norm:  
 A patriot, a real patriot.

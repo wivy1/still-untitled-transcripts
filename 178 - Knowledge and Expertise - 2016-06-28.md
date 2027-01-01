@@ -137,7 +137,7 @@ I think there were all there were a lot of stuff that was like that or just like
 Oh, cool. Like what?
 
 [00:03:52] Simone:  
-But just a lot of different lamps and lights and in all different sizes and colors, and I just don't understand how it is a viable. Business model to have a stand there in one of the markets.
+But just a lot of different lamps and lights and in all different sizes and colors, and I just don't understand how it is a viable business model to have a stand there in one of the markets.
 
 [00:04:06] Norm:  
 Can you buy individual things, or do you have to buy in bulk?

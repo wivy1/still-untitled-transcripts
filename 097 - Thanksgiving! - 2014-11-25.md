@@ -584,7 +584,7 @@ And then we had poutine, we had foie gras poutine, and then between the second a
 Hmm.
 
 [00:12:35] Adam:  
-So we're going to have a much Montreal is one of my favorite cities in the world, and it's a direct flight from San Francisco, just over four hours. It's very civilized, and it is. A totally European city in the middle of North America. I have not been to Quebec, but I've been to Montreal half a dozen times. Julie and I have vacationed there at times, and I just I love that city.
+So we're going to have a much Montreal is one of my favorite cities in the world, and it's a direct flight from San Francisco, just over four hours. It's very civilized, and it is a totally European city in the middle of North America. I have not been to Quebec, but I've been to Montreal half a dozen times. Julie and I have vacationed there at times, and I just I love that city.
 
 [00:13:03] Will:  
 You should make thing one and thing two wear berets that have thing one and thing two embroidered on them.

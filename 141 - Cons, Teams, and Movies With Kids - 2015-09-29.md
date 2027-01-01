@@ -470,7 +470,7 @@ Yo, dog! I heard you like feelings. So, yeah, you get into the movie, and you kn
 Hmm.
 
 [00:14:00] Will:  
-But yeah, like the things that she reacted to, and the things that the other kids in the audience reacted to, and the things that the adults reacted to, completely different. And it makes it made me really appreciate. How masterfully Pixar is manipulating, simultaneously manipulating the emotions of adults and children in very, very different ways.
+But yeah, like the things that she reacted to, and the things that the other kids in the audience reacted to, and the things that the adults reacted to, completely different. And it makes it made me really appreciate how masterfully Pixar is manipulating, simultaneously manipulating the emotions of adults and children in very, very different ways.
 
 [00:14:22] Adam:  
 Do you have a specific example that I mean? I just loved Inside Out. I found it incredibly moving.
@@ -497,7 +497,7 @@ That was awesome.
 Yeah, great for adults, not necessarily for the kids.
 
 [00:15:06] Will:  
-The big one, the big ones to me were actually there were a lot of sad moments in that movie for adults because you are sitting there with a kid and you have a moment where. She forgets the memory. One of the memories that she's losing is of being a small child and coloring with her tongue out.
+The big one, the big ones to me were actually there were a lot of sad moments in that movie for adults because you are sitting there with a kid and you have a moment where she forgets the memory. One of the memories that she's losing is of being a small child and coloring with her tongue out.
 
 [00:15:22] Adam:  
 Yeah.
@@ -527,7 +527,7 @@ Well, and it was an interesting paean to like the power of nostalgia. The whole 
 Okay.
 
 [00:16:03] Will:  
-Because we haven't it's not something we've really talked about a bunch. And there's a massive swing. On kids' movies, from
+Because we haven't it's not something we've really talked about a bunch. And there's a massive swing on kids' movies, from
 
 [00:16:11] Adam:  
 from like absolutely mundane and unwatchable.

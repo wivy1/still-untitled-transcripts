@@ -209,7 +209,7 @@ Well, and so one of the things we loved about the book is totally extant in the 
 Yes.
 
 [00:05:50] Adam:  
-This film was clearly made in deep cooperation with NASA, and I believe I've been reading NASA scientists super excited about the film. Not. Just excited about seeing it. Excited about having seen it and seen how closely it hews to reality - the reality of what's possible, even with slight leaps into the future.
+This film was clearly made in deep cooperation with NASA, and I believe I've been reading NASA scientists super excited about the film. Not just excited about seeing it. Excited about having seen it and seen how closely it hews to reality - the reality of what's possible, even with slight leaps into the future.
 
 [00:06:12] Will:  
 I mean, if anything, the big leap is the thing that happens in the opening scene of the film, which is the windstorm, the atmospheric even. And Andy Weir admits this as well. The atmospheric pressure on Mars probably not high enough to have the kind of windstorm that's going to cause the kind of damage that caused the accident, left him stranded in the first place. After that, though,

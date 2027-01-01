@@ -641,7 +641,7 @@ Yes.
 I was like, this is so good. I can tell what's going on. I like this. Everything is. This is making me happy to the point of tears.
 
 [00:17:46] Adam:  
-Yes, I got weepy when Han and Leia. Got together and talked. I thought that all of that was pitch perfect.
+Yes, I got weepy when Han and Leia got together and talked. I thought that all of that was pitch perfect.
 
 [00:17:53] Norm:  
 The amount of introduction. So in terms of it being a sequel for the old characters, it was mainly a Harrison Ford, using him as opposed to Leia and Luke, very smartly done. And what the writers said, Michael Arndt, who actually is credited, he did the original screenplay, which then was scrapped. Parts of it were adapted. He said he tried to integrate Luke into the story in one of his first drafts, and you can't. They made Luke a MacGuffin in this movie. The whole point of the movie is finding Luke. The first line of the scroll is Luke Skywalker has vanished,

@@ -962,7 +962,7 @@ Okay.
 I think it's the seventh episode where he has a kind of a showdown with some kids in a diner that they threaten to beat him up, and he backs down, and his date sort of ditches him after that. Super complicated, really amazing episode. I felt watching Atlanta the same thing, like the oh, this is something really interesting and important.
 
 [00:26:04] Will:  
-I mean, it feels. Honest, like his performance is really honest, right? You see this very multifaceted character. He has a complex relationship with the mom of his his daughter. He has a conflicted relationship with his daughter. You kind of anticipate him doing some sort of horrible. If it was a film, he would have made a horrible mistake already,
+I mean, it feels honest, like his performance is really honest, right? You see this very multifaceted character. He has a complex relationship with the mom of his his daughter. He has a conflicted relationship with his daughter. You kind of anticipate him doing some sort of horrible. If it was a film, he would have made a horrible mistake already,
 
 [00:26:24] Adam:  
 Right, yeah. Totally. Well, because you got to get to the point in 20 minutes.

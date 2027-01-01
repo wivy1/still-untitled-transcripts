@@ -758,7 +758,7 @@ It ends definitively. It ends definitively because Jessica, both literally and f
 Yeah.
 
 [00:32:36] Adam:  
-That he's like, well, you wouldn't have said it that like her poker face is to reveal all, and that's what undoes him at the end. I think the second season is going to be about her genuinely exploring her power and pushing outward to help. Others and the complications involved in that.
+That he's like, well, you wouldn't have said it that like her poker face is to reveal all, and that's what undoes him at the end. I think the second season is going to be about her genuinely exploring her power and pushing outward to help others and the complications involved in that.
 
 [00:32:53] Rebecca:  
 Yeah,

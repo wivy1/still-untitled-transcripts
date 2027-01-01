@@ -950,7 +950,7 @@ It's phenomenal.
 Really,
 
 [00:25:03] Adam:  
-He's a wonderful writer. It's. Great historical writing. He pauses every now and then to go. Let's just tally up the amount of crap he had to deal with before he was 17. Here's what happened. Okay, now you know they really, really, really lovely writing and tremendous scholarship. He went through all 20,000 pages of Hamilton's writings. I mean,
+He's a wonderful writer. It's great historical writing. He pauses every now and then to go. Let's just tally up the amount of crap he had to deal with before he was 17. Here's what happened. Okay, now you know they really, really, really lovely writing and tremendous scholarship. He went through all 20,000 pages of Hamilton's writings. I mean,
 
 [00:25:25] Will:  
 Wow,

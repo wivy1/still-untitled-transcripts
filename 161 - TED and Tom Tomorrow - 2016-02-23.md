@@ -578,7 +578,7 @@ So basically, what they're looking for is a fluctuation in space time, and so wh
 In two places,
 
 [00:20:00] Adam:  
-In two different places. So they're watching. A laser beam bouncing off a mirror over two and a half kilometers, so it's a it's two and a half miles.
+In two different places. So they're watching a laser beam bouncing off a mirror over two and a half kilometers, so it's a it's two and a half miles.
 
 [00:20:11] Norm:  
 And the fluctuation is so small to be a just a fraction of.
@@ -632,7 +632,7 @@ You’ve been doing it every week for
 25 years,
 
 [00:21:56] Dan:  
-And in fact, yes, just kickstarted a compilation of 25 years worth of cartoons, and it's. Two volumes and it weighs 15 pounds,
+And in fact, yes, just kickstarted a compilation of 25 years worth of cartoons, and it's two volumes and it weighs 15 pounds,
 
 [00:22:07] Adam:  
 Almost 1,300 separate cartoons.

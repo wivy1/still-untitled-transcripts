@@ -731,7 +731,7 @@ I have watched hundreds of hours of pool. I, in fact, have gone to pool tourname
 That’s incredible. Yeah. That’s incredible.
 
 [00:25:24] Adam:  
-Because there are this a hustler said this to me early on in my playing. He said, " You are just." He says, " You're just as good a shooter as I am," and I was like, " No way! You beat me all the time." And he's like, " Yeah, shooting is 10% of the game. Making the shots is 10% of the game. Strategizing how you're going to make those shots is the other 90." And it took me. Two more years of playing every day to actually understand what he meant, but he is totally right. The actual sinking of shots is nothing compared to the strategizing of shots.
+Because there are this a hustler said this to me early on in my playing. He said, " You are just." He says, " You're just as good a shooter as I am," and I was like, " No way! You beat me all the time." And he's like, " Yeah, shooting is 10% of the game. Making the shots is 10% of the game. Strategizing how you're going to make those shots is the other 90." And it took me two more years of playing every day to actually understand what he meant, but he is totally right. The actual sinking of shots is nothing compared to the strategizing of shots.
 
 [00:25:56] Will:  
 Right, right. A shot that leaves you in bad position for your next shot, and your opponent in great position, you might as well have not made the shot.

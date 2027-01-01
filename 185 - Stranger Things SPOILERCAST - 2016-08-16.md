@@ -362,7 +362,7 @@ Right. And so instead, I ended up quoting Sylvia Earle, the oceanographer who ha
 She's an aquanaut.
 
 [00:09:18] Rebecca:  
-Yes, and she's this amazing explorer, and she has a lot of really awesome things to say about the ocean and the interconnectedness of life and how the like 90 something like 97% of all of the world's life is in the ocean, and this is the only planet we know of with life. So maybe 97% of all life in the universe. Is in the ocean. That's why it's so important to protect them and to honor our oceans.
+Yes, and she's this amazing explorer, and she has a lot of really awesome things to say about the ocean and the interconnectedness of life and how the like 90 something like 97% of all of the world's life is in the ocean, and this is the only planet we know of with life. So maybe 97% of all life in the universe is in the ocean. That's why it's so important to protect them and to honor our oceans.
 
 [00:09:44] Adam:  
 That's cool.

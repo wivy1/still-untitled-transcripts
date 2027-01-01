@@ -302,7 +302,7 @@ Yes, yeah.
 About the building and planning about his work. How much does he live in this environment? You know during construction, like you know if a kid builds a playhouse or a treehouse, it is someplace they sleep in and [unclear: cocot / culke / colcate] themselves in, and embed themselves in.
 
 [00:11:57] Adam:  
-He has slept in here. He has lived himself in here for you know here and there. This lem is again giant. It's over 25 feet tall. It is. Unique, except for the original lems, in that it is actually supported by its four landing pads. It has no cheater post in the middle, like most display lems around the world.
+He has slept in here. He has lived himself in here for you know here and there. This lem is again giant. It's over 25 feet tall. It is unique, except for the original lems, in that it is actually supported by its four landing pads. It has no cheater post in the middle, like most display lems around the world.
 
 [00:12:23] Norm:  
 You're saying it could fall over at any minute?
