@@ -806,7 +806,7 @@ Is it an unintentional trilogy kind of?
 Unintentional, totally unintentional.
 
 [00:19:48] Will:  
-But The September Issue is great because it shows you the work that goes into making a 400 page magazine,
+But September Issue is great because it shows you the work that goes into making a 400 page magazine,
 
 [00:19:56] Adam:  
 Right?
