@@ -377,7 +377,7 @@ Maybe
 In the back, maybe they're just pulling from Twitter.
 
 [00:09:17] Will:  
-How much did they get to see? Twitter on the Academy Awards.
+There's an infinite Twitter on the Academy Awards.
 
 [00:09:19] Adam:  
 John Travolta cradling Idina Menzel’s face.
