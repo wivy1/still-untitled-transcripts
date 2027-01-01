@@ -281,13 +281,13 @@ It's a soap opera that has sports as the framework.
 So kayfabe is the name, the term of art.
 
 [00:09:10] Max:  
-Yeah, I appreciate. Well, I learned about it from a Radio Lab episode. So as long as we're saying our cool masculine, yeah, Radio Lab,
+Yeah, I appreciate. Well, I learned about it from a Radiolab episode. So as long as we're saying our cool masculine, yeah, Radiolab,
 
 [00:09:18] Unknown (Adam, Max or Will):  
-Radio Lab.
+Radiolab.
 
 [00:09:20] Max:  
-As long as we're saying our you know our cool masculine ways that we got into wrestling academic YouTube video on a Radio Lab episode, but politics has a kayfabe to it. There's a way that we all are pretend to behave in certain ways in this veneer of like civility over it, and part of when people behave according to that kayfabe is because they have they owe people things. There's powerful interests and lobbyists and money who gave people money, and now they want
+As long as we're saying our you know our cool masculine ways that we got into wrestling academic YouTube video on a Radiolab episode, but politics has a kayfabe to it. There's a way that we all are pretend to behave in certain ways in this veneer of like civility over it, and part of when people behave according to that kayfabe is because they have they owe people things. There's powerful interests and lobbyists and money who gave people money, and now they want
 
 [00:09:44] Will:  
 A lot of money.

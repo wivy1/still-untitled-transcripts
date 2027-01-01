@@ -287,7 +287,7 @@ Oh yeah!
 Oh yeah! Start putting on the Alan Silvestri or Hans Zimmer.
 
 [00:22:05] Norm:  
-So. What about film portrayals of archaeologists? Obviously, you mentioned you know Raiders, but like things like Star Gate. What are your favorites?
+So. What about film portrayals of archaeologists? Obviously, you mentioned you know Raiders, but like things like Stargate. What are your favorites?
 
 [00:22:13] Will:  
 Which ones get it right? I guess. Yeah.
