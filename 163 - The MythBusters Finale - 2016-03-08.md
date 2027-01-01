@@ -572,10 +572,10 @@ Yeah, that's Alameda Runway.
 Okay,
 
 [00:18:38] Adam:  
-So that's where Tesla has been testing their autonomous cars.
+So that's where Tesla has been testing their autonomous cars. It's where the...
 
 [00:18:46] Will:  
-Where the car chase in the Matrix was right?
+Car chase in the Matrix was right?
 
 [00:18:47] Adam:  
 That's where all the car chases
