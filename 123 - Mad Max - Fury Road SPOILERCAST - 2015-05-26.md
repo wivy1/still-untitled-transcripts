@@ -302,7 +302,7 @@ He's your witness, yeah,
 Surviving.
 
 [00:08:40] Adam:  
-Yeah, and that's actually been a very interesting. Well, we'll get to that when we talk spoiler cast stuff because I think Tom Hardy, the cast of this movie is phenomenal. The acting is amazing. The writing is. Great, the stunts are incredible. It looks beautiful. The cinematographer, whose name escapes me right now, came out of retirement to shoot this. They shot it in the Namib - Namib Desert.
+Yeah, and that's actually been a very interesting. Well, we'll get to that when we talk spoiler cast stuff because I think Tom Hardy, the cast of this movie is phenomenal. The acting is amazing. The writing is great, the stunts are incredible. It looks beautiful. The cinematographer, whose name escapes me right now, came out of retirement to shoot this. They shot it in the Namib - Namib Desert.
 
 [00:09:02] Will:  
 Mm-hmm.

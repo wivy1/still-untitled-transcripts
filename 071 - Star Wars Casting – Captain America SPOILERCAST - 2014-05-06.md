@@ -152,10 +152,10 @@ Really?
 My kids' handwriting is semi-abysmal. But so is mine. I mean, I remember my - I had - I was always put in the special class for crappy handwriting.
 
 [00:03:14] Norm:  
-They're all time travelers, and
+They're all time travelers.
 
 [00:03:16] Adam:  
-my dad actually - my dad had unbelievably beautiful handwriting. He was a real illustrator, and he said, " You have to think of writing as drawing." And it took me years to understand that really what he meant by that was you have to like the act of writing. In the same way that you're careful with drawing because you want the line to depict something, in the same way you are accurate with your writing. But of course, there's so much to write, and it takes so long, and it gets so impatient, and it ends up looking like a doctor's prescription.
+And my dad actually - my dad had unbelievably beautiful handwriting. He was a real illustrator, and he said, " You have to think of writing as drawing." And it took me years to understand that really what he meant by that was you have to like the act of writing. In the same way that you're careful with drawing because you want the line to depict something, in the same way you are accurate with your writing. But of course, there's so much to write, and it takes so long, and it gets so impatient, and it ends up looking like a doctor's prescription.
 
 [00:03:16] Norm:  
 Yeah, but there’s beauty in it.
