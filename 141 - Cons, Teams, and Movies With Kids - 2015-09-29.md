@@ -104,7 +104,7 @@ So when my daughter was new, and we would go to the East Coast, we would just st
 Wow.
 
 [00:02:03] Will:  
-Which makes you feel like. Absolute scumbags because you wake up every morning at like ten o'clock and then go to bed at midnight or one and you and but you're in weird situations because you have a six month old baby in a restaurant at ten o'clock at night totally fine
+Which makes you feel like absolute scumbags because you wake up every morning at like ten o'clock and then go to bed at midnight or one and you and but you're in weird situations because you have a six month old baby in a restaurant at ten o'clock at night totally fine
 
 [00:02:18] Adam:  
 Right yeah generally pretty fine

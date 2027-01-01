@@ -137,7 +137,7 @@ Yeah, look, you know, when I am coming up with a way to say something, I am tryi
 To
 
 [00:04:12] Adam:  
-[speaker unclear: Norm / Adam] get my way there. I have a. Poetic bent. I want to get something right out of it, and actually shows up as one of those. Look, there's a bunch of words that are the words you say when you're thinking about the next thing to say. I'm one of those people who visualizes what they're about to say, so I think in paragraphs and I scroll to the next one and I use some filler words to get there.
+[speaker unclear: Norm / Adam] get my way there. I have a poetic bent. I want to get something right out of it, and actually shows up as one of those. Look, there's a bunch of words that are the words you say when you're thinking about the next thing to say. I'm one of those people who visualizes what they're about to say, so I think in paragraphs and I scroll to the next one and I use some filler words to get there.
 
 [00:04:34] Will:  
 Actually,

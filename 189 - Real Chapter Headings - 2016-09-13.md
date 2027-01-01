@@ -842,7 +842,7 @@ I went to Vegas, did my gig, which was fantastic and wonderful audience, and the
 Oh, cool!
 
 [00:18:17] Adam:  
-And then I went to the airport, got in a plane, flew a red eye to. Boston met up with thing one. We hung out in Boston for a couple days. I saw my friend Adam Foss, and we had a lovely dinner. And then we drove him up to his his boarding school.
+And then I went to the airport, got in a plane, flew a red eye to Boston, met up with thing one. We hung out in Boston for a couple days. I saw my friend Adam Foss, and we had a lovely dinner. And then we drove him up to his his boarding school.
 
 [00:18:31] Will:  
 Wow.

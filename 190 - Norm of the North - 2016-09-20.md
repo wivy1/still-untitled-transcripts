@@ -23,7 +23,7 @@ I abstain.
 I think it's good for you.
 
 [00:00:56] Adam:  
-It is really. It's like something right out of Alien. It's terrifying. So Will had a. Camera stuck down his throat, and they filmed him humming and breathing.
+It is really. It's like something right out of Alien. It's terrifying. So Will had a camera stuck down his throat, and they filmed him humming and breathing.
 
 [00:01:03] Norm:  
 They use the same camera for the other way.
