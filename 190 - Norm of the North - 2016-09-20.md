@@ -995,7 +995,7 @@ Oh wow! No way.
 In negative two degree water,
 
 [00:22:16] Adam:  
-Two degree
+Two degree?
 
 [00:22:17] Norm:  
 Negative two,

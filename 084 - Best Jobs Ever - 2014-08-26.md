@@ -722,7 +722,7 @@ What the other thing I would say is that when you're in your 20s, the mistake I 
 I had the luxury. As I said last week, I had the luxury of being able to take a risk. I had a little bit of a cushion in my parents.
 
 [00:24:33] Will:  
-But even that even so, before you have massive expenses of family in the home,
+But even that even so, before you have massive expenses of family and home,
 
 [00:24:37] Adam:  
 That's absolutely true.
