@@ -707,7 +707,7 @@ Oh that's funny.
 2004, and I recently mentioned it to Traci, and she's like, " Oh my god, that was you! I totally remember that happening."
 
 [00:19:06] Will:  
-The learning from the mistakes I think the thing that my parents did that I felt was important was that they tried my dad had a was a used, was a car dealer when he finished high school and didn't want to go to college for a few years and then ended up going to college but as a result he had loaner cars from the dealership all the time and it was the like late '50s early '60s so they were you know it was basically madmen for car dealers and they were crashing cars left and right all the time and as a result of that he shared a lot of valuable stories and things that I learned to avoid what was it like for you learning to drive in San Francisco Norm
+The learning from the mistakes I think the thing that my parents did that I felt was important was that they tried my dad had a was a used, was a car dealer when he finished high school and didn't want to go to college for a few years and then ended up going to college but as a result he had loaner cars from the dealership all the time and it was the like late '50s early '60s so they were you know it was basically Mad Men for car dealers and they were crashing cars left and right all the time and as a result of that he shared a lot of valuable stories and things that I learned to avoid what was it like for you learning to drive in San Francisco Norm
 
 [00:19:43] Norm:  
 It was very simple I drove an Oldsmobile. I drove an Oldsmobile automatic all the way
