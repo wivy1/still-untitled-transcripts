@@ -2677,9 +2677,6 @@ Probably Norm. I don't know. We'll see you guys next week. Thanks for coming by,
 [01:09:50] Joe:  
 Thanks for having me.
 
-[01:09:50] Unknown (Joe or Will):  
-Thanks for having me.
-
 [01:09:51] Will:  
 Bye bye.
 
