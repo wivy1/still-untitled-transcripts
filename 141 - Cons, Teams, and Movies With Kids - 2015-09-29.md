@@ -521,7 +521,7 @@ That's right.
 And they start forgetting things about being really young.
 
 [00:15:42] Will:  
-Well, and it was an interesting paean to like the power of nostalgia. The whole movie because you know the whole the there's this arc that happens with happy memories turning to sad memories as your life moves on, your life changes. And I thought I actually I was really pleased because it really stood up to repeat viewings well. But I wanted to talk about kids' movies.
+Well, and it was an interesting paean to like the power of nostalgia, the whole movie because you know the whole the there's this arc that happens with happy memories turning to sad memories as your life moves on, your life changes. And I thought I actually I was really pleased because it really stood up to repeat viewings well. But I wanted to talk about kids' movies.
 
 [00:16:03] Adam:  
 Okay.
