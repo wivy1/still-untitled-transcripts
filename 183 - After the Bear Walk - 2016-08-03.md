@@ -365,7 +365,7 @@ In two days.
 In two days. And then I dragged him behind me, and I we I, our hotel was half a mile from the hall.
 
 [00:09:38] Will:  
-Oh, so you were the Hyatt instead of the Marriott.
+Oh, so you were the Hyatt instead of the Marriott?
 
 [00:09:39] Adam:  
 Yeah. And oh, we weren't gonna. I wasn't gonna try and drag Leo the whole way. Yeah. So thing two and

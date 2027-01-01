@@ -131,7 +131,7 @@ So I streamed. I streamed some Pistol Whip and I beat the first song on hard, an
 How are your thighs?
 
 [00:02:52] Will:  
-There. Look, I've been playing every day. I've been working out. I got a second battery pack for the Vive wireless.
+They're. Look, I've been playing every day. I've been working out. I got a second battery pack for the Vive wireless.
 
 [00:02:58] Adam:  
 Oh man!
