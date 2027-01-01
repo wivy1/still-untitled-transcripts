@@ -521,7 +521,7 @@ Don says, " Hey guys, I'm looking to do some projects that require a lot of sand
 Okay. Um,
 
 [00:17:15] Will:  
-So we answered this question. This is only a test, so I'm interested to see what your response is because we told him don't sand inside a small apartment in New York.
+So we answered this question on This Is Only a Test, so I'm interested to see what your response is because we told him don't sand inside a small apartment in New York.
 
 [00:17:21] Adam:  
 No, I totally disagree.
