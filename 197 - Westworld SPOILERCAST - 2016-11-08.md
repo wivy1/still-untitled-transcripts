@@ -821,9 +821,9 @@ Four. Four,
 Where they keep on pulling her offline to adjust her aggressiveness because
 
 [00:25:17] Unknown:  
-[unclear wording/speaker sequence: Will “customers are turning”; Adam “her down”; Will “Yeah” / unknown “Oh, that’s in the second episode”; Will “I just watched”; Adam “that one, yeah”].
+Customers are turning her down. Yeah.
 
-[00:25:18] Adam:  
+[00:25:19] Adam:  
 Oh, so they keep on running her through, and she keeps on like, okay. And it's basically the script is telling Thandie Newton play a hooker, but now play her with slightly more aggression. Now play her with less aggression. Now play her with more emotional acuity.
 
 [00:25:33] Norm:  
