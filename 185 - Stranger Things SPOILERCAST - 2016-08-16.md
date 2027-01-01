@@ -899,7 +899,7 @@ I am a twin. I don't know anything about them. You know. Yeah.
 Yeah, there's a lot of twins in our peer group for some reason. It's weird.
 
 [00:24:43] Norm:  
-2% more than 2%.
+2%, more than 2%.
 
 [00:24:45] Rebecca:  
 Yeah,

@@ -434,7 +434,7 @@ I tell you, few things tasted as good as those scrambled eggs at eight in the mo
 Yeah, I had piece of bacon, some English muffin.
 
 [00:13:49] Norm:  
-Is all in hotel in Chicago?
+Is it all in hotel in Chicago?
 
 [00:13:50] Will:  
 No, it's at Google's headquarters.
