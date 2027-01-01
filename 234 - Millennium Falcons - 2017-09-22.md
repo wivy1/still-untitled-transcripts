@@ -340,8 +340,8 @@ Your customizations are awesome and yeah we'll document this I know like we're o
 [00:14:39] Adam:  
 Go ahead.
 
-[00:14:50] Norm:  
-You found some custom parts too.
+[00:14:51] Norm:  
+Custom parts too.
 
 [00:14:52] Adam:  
 There's a ton of there's a whole cottage industry of custom ass brass etched and 3D printed aftermarket parts for the DeAgostini Falcon.
