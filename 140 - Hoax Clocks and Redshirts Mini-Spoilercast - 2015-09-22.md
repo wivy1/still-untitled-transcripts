@@ -118,10 +118,10 @@ But you're gonna test this tent.
 [00:03:42] Adam:  
 I'm gonna test this tent. It's really exciting. I love this idea. It's basically a really big double wide tent. So when it's all unfolded, it's 10 feet long and five feet wide.
 
-[00:03:42] Will:  
+[00:03:53] Will:  
 Okay.
 
-[00:03:42] Adam:  
+[00:03:53] Adam:  
 It's got a mattress built in.
 
 [00:03:55] Will:  
@@ -131,7 +131,7 @@ Oh, nice.
 Yeah.
 
 [00:03:56] Will:  
-You hit a button and it inflates. No,
+You hit a button and it inflates? No,
 
 [00:03:58] Adam:  
 No, no. It's a foam mattress.
