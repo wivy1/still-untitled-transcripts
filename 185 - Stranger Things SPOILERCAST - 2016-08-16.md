@@ -179,10 +179,10 @@ Okay.
 Yep. Okay.
 
 [00:03:28] Adam:  
-Um, yeah. No, a coffee nap. It's a lovely thing. So on the weekends, Mrs. Don't try this. My wife and I will occasionally do that. We'll have a cup of coffee and fall right back to sleep for like, oh, half an hour. It's amazing.
+Um, yeah. No, a coffee nap. It's a lovely thing. So on the weekends, Mrs. Don't try this. My wife and I will occasionally do that. We'll have a cup of coffee and fall right back to sleep for like, oh, half an hour, an hour. It's amazing.
 
 [00:03:40] Norm:  
-It helps if you're really tired. Also.
+It helps if you're really tired also.
 
 [00:03:43] Rebecca:  
 Okay. I find that in general for sleeping.
