@@ -980,7 +980,7 @@ Before we spoil, Will, you get the choice here. You get to make a choice. Neo, g
 I'm not taking the red pill. I know how this works. I know what happens when you take the red pill.
 
 [00:29:29] Norm:  
-Want to know the big prevailing fan theory? Because on the meta discussion level, there are now articles talking about our fan theories, and is this level of like Netflix releases all their shows at once? There are no theories. There's no week to week. HBO, you have to do week to week. Even Game of Thrones, you have the books to go to. Like, not since Lost did you have these this kind of seven days between an episode, internet discussion, this deconstruction,
+Want to know the big prevailing fan theory? Because on the meta discussion level, there are now articles talking about our fan theories, and is this level of like Netflix releases all their shows at once? There are no theories. There's no week to week. HBO, you have to do week to week. Even Game of Thrones, you have the books to go to. Like, not since Lost did you have these this kind of seven days between an episode, internet discussion, just deconstruction,
 
 [00:29:29] Adam:  
 Yeah.

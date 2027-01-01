@@ -452,7 +452,7 @@ Yeah,
 We got tons of.
 
 [00:12:43] Norm:  
-Stuff. Yeah lots, lots of stuff. And you alluded to being in those different rooms, like the sculpting room, the mold room, the cast room, the paint room, the those rooms were all like as opposed to being one big warehouse. They were it's like a compound, and they had just like in Peter Lyon's workshop artifacts from the past projects, which I think is unique to Weta Workshop. Not a lot of practical effects or effects studios have a lot of their old work because it goes off the studios and
+Stuff. Yeah lots, lots of stuff. And you alluded to being in those different rooms, like the sculpting room, the mold room, the cast room, the paint room, the those rooms were all like as opposed to being one big warehouse. They were it's like a compound, and they had just like in Peter Lyon's workshop artifacts from the past projects, which I think is unique to Weta Workshop. Not a lot of practical effects or effects studios have a lot of their old work because it goes off to studios and
 
 [00:13:11] Adam:  
 More and more. I mean, a lot of places, a lot of commercial production will just be like, " Can you get this out of our hair and give you back the prop you built?" Because they don't have a place to store it. Yeah, studios now it's a real negotiation, and it's a key part of Weta’s contract that they keep props from most of the projects they work on. And so it's just everywhere you look, and it's overwhelming. I mean,

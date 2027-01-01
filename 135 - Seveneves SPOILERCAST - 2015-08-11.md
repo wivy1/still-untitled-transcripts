@@ -371,7 +371,7 @@ It's very analogous to the old. There was an article on in the Atlantic or somet
 Interesting. Okay, I hadn't thought about that. So there's a tremendous amount of time in the first part of the book covering the building of an infrastructure on an existing infrastructure to allow people to survive, to get as many people up there as scientists, thinkers, people who have the ability to make this habitat bigger.
 
 [00:12:12] Will:  
-So the plan now. This is where I have my first question about the book. The plan, which we'll summarize briefly, is to use Izzy as the mothership, build a bunch of relatively cheap, simple capsules that can hook together and then spin to give artificial centripetal gravity.
+So the plan now. This is where I have my first question about the book. The plan, which we'll summarize briefly, is to use Izzy as the mothership, build a bunch of relatively cheap, simple capsules they can hook together and then spin to give artificial centripetal gravity.
 
 [00:12:26] Adam:  
 Right, which is going to be critical for people because you don't want if you eventually want human race to travel back to Earth, they're going to need some kind of bone density.

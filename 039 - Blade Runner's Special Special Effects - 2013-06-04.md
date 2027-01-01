@@ -626,7 +626,7 @@ It's such a good joke. It's the stupidest gun in all of movies.
 I saw this movie when I was 13, 14.
 
 [00:20:16] Adam:  
-It's funny. I just unloaded, right? Stupidest gun, and I'm thinking to myself. I'm thinking you're telling me about the comments getting negative, and I was thinking. We need Wil Wheaton's accent.
+It's funny. I just unloaded, right? Stupidest gun, and I'm thinking to myself. I'm thinking you're telling me about the comments getting negative, and I was thinking. We need Wil Wheaton's axiom.
 
 [00:20:26] Will:  
 Don't be a dick.

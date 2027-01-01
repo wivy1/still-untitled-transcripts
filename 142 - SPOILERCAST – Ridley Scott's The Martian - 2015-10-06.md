@@ -548,7 +548,7 @@ That was the thing to me that they captured really, really well with the film wa
 Yeah.
 
 [00:18:39] Will:  
-And you'd have hard swings from a real low point on Earth where everybody's like, " Oh man, that guy's going to totally die." To Watney, you know, the what's his reaction? What's his mindset right now? And then it cuts to him listening to disco and cursing at the commander of the mission who brought all the disco with him because
+And you'd have hard swings from a real low point on Earth where everybody's like, " Oh man, that guy's going to totally die." To Watney, you know, the what's his reaction? What's his mind state right now? And then it cuts to him listening to disco and cursing at the commander of the mission who brought all the disco with him because
 
 [00:18:57] Norm:  
 It's supposed to be over years.
