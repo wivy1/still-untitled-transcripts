@@ -646,9 +646,6 @@ Right.
 [00:16:46] Will:  
 And then bring the rest?
 
-[00:16:46] Will:  
-And then bring the rest?
-
 [00:16:47] Adam:  
 Once they get it back, that's when they slowly reveal the bones. But every museum that collects dinosaur bones has thousands of bones still embedded in plaster, waiting for grad students to use microscopes there to pick off every bit of non-dinosaur detritus off of these bones. I was thinking, there's got to be a way we could, you know, teach science interested kids and bring them in and have them be part of this solution, right? I mean, it doesn't. I asked, does it take a grad degree to be able to sit there with? No, he said, not at all. You can train someone to do it in about a day.
 
