@@ -467,7 +467,7 @@ I mean, who doesn't? You gotta love J Lo anyway.
 Totally.
 
 [00:27:12] Will:  
-But they show. It it's it felt very much what like living in San Francisco in two thousand was one was in
+But they show. It it's it felt very much what like living in San Francisco in 2000, 2001 was in
 
 [00:27:22] Adam:  
 Right.
