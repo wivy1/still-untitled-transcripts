@@ -815,7 +815,7 @@ Norm, issues you had with the movie.
 You're grumpy, Norm.
 
 [00:25:58] Norm:  
-I definitely had some issues with the movie, and it's not beef with the movie. It's beef because we only get one movie, one adaptation, and you reading the book. You have the images in your head that you want, and so every decision made that's not the decision you had in your head is, in some sense, your is a disappointment,
+I definitely had some issues with the movie, and it's not beef with the movie. It's beef because we only get one movie, one adaptation, and you reading the book, you have the images in your head that you want, and so every decision made that's not the decision you had in your head is, in some sense, your is a disappointment,
 
 [00:25:58] Adam:  
 Right? Right, right.

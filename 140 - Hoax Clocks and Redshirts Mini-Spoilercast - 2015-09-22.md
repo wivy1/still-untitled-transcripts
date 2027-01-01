@@ -872,7 +872,7 @@ You have one that's the son of a rich kid, or one of the son of an incredibly we
 the main character.
 
 [00:22:39] Will:  
-One is the main character. One is has another kind of interesting backstory, and then one has absolutely no backstory whatsoever for no apparent reason. Like they he and he really he's like
+One is the main character. One is has another kind of interesting backstory, and then one has just absolutely no backstory whatsoever for no apparent reason. Like they he and he really he's like
 
 [00:22:49] Adam:  
 The Sam Rockwell,
