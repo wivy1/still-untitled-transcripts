@@ -542,7 +542,7 @@ he plays the cop that gets shot by Gans with Nick Nolte's gun. And by the way, t
 What was his? What was his? I can't remember.
 
 [00:16:05] Adam:  
-He's played by James Remar, who is best known now by people as Richard Samantha's boyfriend, long-term boyfriend on Sex and the City.
+He's played by James Remar, who is best known now by people as Richard, Samantha's boyfriend, long-term boyfriend on Sex and the City.
 
 [00:16:14] Will:  
 Okay, I got it.

@@ -233,7 +233,7 @@ Totally worth doing.
 Yeah.
 
 [00:05:19] Adam:  
-So I spent the weekend in Memphis with 11 amazingly talented kids. My wife and I were chaperoning them, and it was phenomenal. All the groups in Memphis at this competition and conference were amazing. Vocal Rush OSA's Vocal Troop won the competition.
+So I spent the weekend in Memphis with 11 amazingly talented kids. My wife and I were chaperoning them, and it was phenomenal. All the groups in Memphis at this competition and conference were amazing. Vocal Rush, OSA's vocal troupe, won the competition.
 
 [00:05:39] Will:  
 Oh, awesome! Congratulations! And team.
