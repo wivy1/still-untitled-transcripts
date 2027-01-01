@@ -647,7 +647,7 @@ I like that band.
 Nice. But wait, what were we saying?
 
 [00:16:44] Rebecca:  
-The friendship. between the kids.
+The friendship between the kids.
 
 [00:16:45] Adam:  
 Oh, the friendships between the kids was really lovely, and specifically, I thought the opening Dungeons and Dragons scenes - one of the most efficient bits of storytelling I have ever seen - was like, " Oh, your goal as a screenwriter is in two and a half minutes show me everything that's good about being 12 and playing D and D. Go!" Yeah, and they really did,
