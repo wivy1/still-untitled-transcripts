@@ -308,7 +308,7 @@ Right. Exactly. I just saw some of my oldest friends, Stephen and Dagmar, a coup
 Yeah, that's sweet.
 
 [00:06:42] Norm:  
-I haven't seen it. In terms of public speaking, where does Being the officiant rank in terms of pressure and preparation,
+I haven't seen it. In terms of public speaking, where does Being the officiant rank in terms of pressure and preparation?
 
 [00:06:50] Adam:  
 It's a great question. So as a performer, like you're the whole thing that comedians have about like slaying the audience, the battle. It's true. There are some crowds in which you are winning them over, and it is an active campaign. There are other crowds, like Largo, the kind of comedy crowds that people like Maria Bamford and Paul F. Tompkins have cultivated, where the audience is already kind of bought in. Jonathan Coulton and Paul and Storm are great examples. A wedding, there is nothing but love coming from the audience. They've bought the whole thing, hook, line, and sinker. They're ready to play, and you are merely, like I said, a focusing dish. And so, it is this lovely thing to stand there, and everyone's just like the emotion is really high. It feels like a beam coming towards you, and when you turn to the couple, and your words help focus this energy, and you see that. What you are able to do as a performer, it's really lovely because it does take you way out of yourself. It's kind of like, yeah, it does take you way, way out of yourself in a lovely way.
