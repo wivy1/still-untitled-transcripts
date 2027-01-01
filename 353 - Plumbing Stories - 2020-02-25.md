@@ -980,7 +980,7 @@ But it's four o'clock in the morning at this point on Thanksgiving Day.
 Home Depot,
 
 [00:22:19] Will:  
-Really? They open 24.
+Really? They're open 24?
 
 [00:22:22] Adam:  
 They some Home Depots are open 24/7.
