@@ -71,13 +71,13 @@ Wait, what?
 Yeah,
 
 [00:02:46] Will:  
-It was like some bad bad stuffs going on here. I got to get the hell out of town.
+It was like some bad bad stuff's going on here. I got to get the hell out of town.
 
 [00:02:49] Adam:  
 Right.
 
 [00:02:50] Norm:  
-So amygdala, fight or flight.
+So amygdala, fight or flight?
 
 [00:02:52] Adam:  
 Right.

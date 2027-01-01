@@ -779,7 +779,7 @@ Oh, you shared a room.
 We shared a room. It was fine. We had our own bathroom. It was
 
 [00:18:06] Will:  
-Did you get lonely at night. Norm,
+Did you get lonely at night, Norm?
 
 [00:18:07] Norm:  
 We all stayed up late. Open bar.
