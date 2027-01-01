@@ -206,10 +206,10 @@ Every city,
 Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydney, which is also magnificent and incredibly varied, like San Francisco. There's a million different places and microclimates and stuff. And the people were ridiculously friendly. Like I look. I don't know. Maybe it's just going to a country with like healthcare and reasonable minimum wage. But everyone's is so nice, and it's just I don't know. I didn't hear a car horn for the entire time I was there.
 
 [00:05:13] Will:  
-But how did they let the other people know that they were driving poorly? It
+But how did they let the other people know that they were driving poorly?
 
 [00:05:19] Adam:  
-Was it was a really really a great grand tour of Australia.
+It was, it was a really really a great grand tour of Australia.
 
 [00:05:25] Norm:  
 So let's do chronological. What was the first city you went in? What did you do in that city?

@@ -137,10 +137,10 @@ That is a - I tell you, it’s a terrible city car.
 Oh, of course.
 
 [00:02:15] Adam:  
-But it is the ultimate car to drive to L.A. from San Francisco.
+But it is the ultimate car to drive to L.A. from San Francisco in.
 
 [00:02:18] Will:  
-In what is it? What is it?
+What is it? What is it?
 
 [00:02:19] Adam:  
 Well, it's a touring car, right? So, oh yeah, you sit there and it's like, bump, bump, bump. I mean you just feel so cushioned. It's meant to do that. It's what it's built for.

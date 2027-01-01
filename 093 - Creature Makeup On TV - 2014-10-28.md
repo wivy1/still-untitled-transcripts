@@ -629,10 +629,10 @@ By HD.
 I mean, It is being affected.
 
 [00:16:23] Frank:  
-It isn’t. It isn’t. I mean, you got to every job has to progress. I mean, you can say the same thing about model makers. Like, have model makers been affected by CG? Hell yeah. So is makeup, but there's still models being
+It isn’t. It isn’t. I mean, you got to every job has to progress. I mean, you can say the same thing about model makers. Like, have model makers been affected by CG? Hell yeah. So is makeup, but there's still models being built.
 
 [00:16:34] Adam:  
-Built. There are still models being built, but maybe 10% of the amount that was being built 10 years ago, and maybe 3% of what was being built 20 years ago.
+There are still models being built, but maybe 10% of the amount that was being built 10 years ago, and maybe 3% of what was being built 20 years ago.
 
 [00:16:42] Frank:  
 Yeah,

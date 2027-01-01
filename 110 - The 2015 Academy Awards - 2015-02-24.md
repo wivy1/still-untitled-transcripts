@@ -329,10 +329,10 @@ Wait, oh, because you didn't watch the whole thing.
 Oh my god,
 
 [00:08:38] Norm:  
-But you of course saw the
+But you of course saw the briefcase.
 
 [00:08:41] Adam:  
-Briefcase. So when the guys showed up from wherever,
+So when the guys showed up from wherever,
 
 [00:08:44] Will:  
 Price Waterhouse Cooper,

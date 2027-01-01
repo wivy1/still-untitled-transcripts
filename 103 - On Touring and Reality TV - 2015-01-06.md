@@ -521,10 +521,10 @@ We felt like we needed one too.
 Yeah, maybe. It's you know how it's like when one child has a birthday you give the other one a present so they don't feel bad.
 
 [00:12:09] Will:  
-I would never never do that. Did you do that with your kids? No,
+I would never never do that. Did you do that with your kids?
 
 [00:12:12] Adam:  
-my kids are twins. Oh, they get presents on the same.
+No, my kids are twins. Oh, they get presents on the same.
 
 [00:12:12] Will:  
 Oh, it worked out.
@@ -950,10 +950,10 @@ Are you gonna do one in Europe ever?
 We are looking at Europe. It's expensive to take all of our gear across an ocean, and so those costs have to be figured out. But eventually, yes, we do want to do the UK, for which there's a bunch of demand, and Europe, especially Northern Europe, Netherlands, Norway. Big lots of
 
 [00:24:33] Will:  
-Tested's real big in Scandinavia for some reason. I don't
+Tested's real big in Scandinavia for some reason. I don't know.
 
 [00:24:36] Frank Ippolito:  
-Know. Should piggyback with like Penn and Teller when they do their European tours. They just did one.
+Should piggyback with like Penn and Teller when they do their European tours. They just did one.
 
 [00:24:41] Adam:  
 Oh, really?

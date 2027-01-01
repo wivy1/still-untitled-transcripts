@@ -1022,10 +1022,10 @@ Okay, fair enough.
 Michael Caine and Anne Hathaway; those parallels are very important to the movie because the way they each choose to save their daughters was different.
 
 [00:24:03] Adam:  
-I’m looking forward to hearing that. One was
+I’m looking forward to hearing that.
 
 [00:24:04] Norm:  
-Sending the daughter away and sacrificing himself,
+One was sending the daughter away and sacrificing himself,
 
 [00:24:06] Adam:  
 Yeah.

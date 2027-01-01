@@ -164,10 +164,10 @@ Just stop right now and read the book.
 Come back, come.
 
 [00:04:00] Adam:  
-And then come back and
+And then come back and listen.
 
 [00:04:02] Will:  
-Listen. The Kindle told me it took me five hours to read last night. Go read the book.
+The Kindle told me it took me five hours to read last night. Go read the book.
 
 [00:04:02] Adam:  
 Yeah.

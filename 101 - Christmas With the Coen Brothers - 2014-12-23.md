@@ -425,10 +425,10 @@ You have to spend $0.20 on that stamp.
 And then you get the letters, and I wouldn't even throw them at home. I go to hide them in my pocket, and at family and go when going out to dinner, find a trash can in the middle of nowhere outside the restaurant and throw away there, so it wouldn't be in the trash at home because I didn't want my parents to know.
 
 [00:08:11] Adam:  
-Wow. Yeah, you were. Wow, and they could have rescued
+Wow. Yeah, you were. Wow, and they could have rescued you.
 
 [00:08:15] Will:  
-you. I just didn't steal magazines; I paid for them. It's much easier. You like a subscription to this magazine? The
+I just didn't steal magazines; I paid for them. It's much easier. You like a subscription to this magazine? The
 
 [00:08:22] Norm:  
 Way they get you, I don't know if they still do this now, but you get the like the first issue comes with some awesome model or some awesome trinket.
