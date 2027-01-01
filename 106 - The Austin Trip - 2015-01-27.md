@@ -353,10 +353,10 @@ street racing. [unclear: Yeah.]
 Oh boy.
 
 [00:09:49] Adam:  
-So. Friday we went to the opening, right? So Friday we went to the opening, and then after the opening, I hung out with Tom and his friends in the bar. Oh, we also stayed at this hotel in Austin called the Saint Cecilia, which is an amazing, amazing. It's he's instantly one of I've stayed there before. Julia has not. Is
+So. Friday we went to the opening, right? So Friday we went to the opening, and then after the opening, I hung out with Tom and his friends in the bar. Oh, we also stayed at this hotel in Austin called the Saint Cecilia, which is an amazing, amazing. It's he's instantly one of I've stayed there before. Julia has not.
 
 [00:10:12] Will:  
-This the place you stayed at South by?
+Is this the place you stayed at South by?
 
 [00:10:13] Adam:  
 No, that was the Driskill, which was also amazing.

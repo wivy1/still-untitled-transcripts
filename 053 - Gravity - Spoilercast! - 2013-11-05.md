@@ -1295,7 +1295,7 @@ And it's a yeah, it's a thing you don't ever consider, and I mean, I don't know 
 Space exploration.
 
 [00:35:53] Adam:  
-I guess the thing that that sold the danger of space to me was the. We talked about the Indian astronaut, who you only hear his voice, you never actually see him alive on screen. When you do see him, he has been killed. And it's a Jaws reveal. It's just like the reveal of what's his name from the movie Jaws when they - Dreyfuss is down in the boat and the head appears. In this case, the astronaut, a piece of space debris flying at 20,000 miles an hour, has gone right through his face, and you can see the Earth through the hole in his head,
+I guess the thing that that sold the danger of space to me was the - we talked about the Indian astronaut, who you only hear his voice, you never actually see him alive on screen. When you do see him, he has been killed. And it's a Jaws reveal. It's just like the reveal of what's his name from the movie Jaws when they - Dreyfuss is down in the boat and the head appears. In this case, the astronaut, a piece of space debris flying at 20,000 miles an hour, has gone right through his face, and you can see the Earth through the hole in his head,
 
 [00:36:25] Will:  
 You can see the shape of the thing that went through.  his face.

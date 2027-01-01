@@ -437,10 +437,10 @@ He wrote Chronicle.
 Yes. Uh,
 
 [00:08:07] Adam:  
-Right. Max is so Max wrote the secret. He said the secret, untold history of MythBusters is that Adam keeps losing weight and looking younger and getting more hair as the seasons progress. And I was like, " I love you," and he says, " I'm only if -" He's. I won't tell that joke. Anyway. The fact is, yeah, I've I've managed to lose about 30 pounds over the last two. Is it 2014? Yeah. Two and a half years. What's
+Right. Max is so Max wrote the secret. He said the secret, untold history of MythBusters is that Adam keeps losing weight and looking younger and getting more hair as the seasons progress. And I was like, " I love you," and he says, " I'm only if -" He's. I won't tell that joke. Anyway. The fact is, yeah, I've I've managed to lose about 30 pounds over the last two. Is it 2014? Yeah. Two and a half years.
 
 [00:08:38] Norm:  
-your one secret trick?
+What's your one secret trick?
 
 [00:08:38] Will:  
 This was the one simple trick. Since you met us.

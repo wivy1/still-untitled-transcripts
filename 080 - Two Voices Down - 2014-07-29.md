@@ -458,7 +458,7 @@ She's amazing!
 You could have stopped at Indiana Jones' outfit; I would have been great. But it gets better.
 
 [00:12:38] Adam:  
-So I showed her my indie costume, and she like felt the fabric and gave me the pat on the shoulder and told me stories about hat number one and jacket number one. She's finishing the jacket with wire brush and steel wool the night before the first shoot. I mean, and more than that talking about the obsession and the passion. Yeah, she said. So Deborah designed a magnificent and amazing costume exhibition for the Victoria and Albert Museum in London last year. That is coming to L.A. in October.
+So I showed her my Indy costume, and she like felt the fabric and gave me the pat on the shoulder and told me stories about hat number one and jacket number one. She's finishing the jacket with wire brush and steel wool the night before the first shoot. I mean, and more than that talking about the obsession and the passion. Yeah, she said. So Deborah designed a magnificent and amazing costume exhibition for the Victoria and Albert Museum in London last year. That is coming to L.A. in October.
 
 [00:13:12] Will:  
 Oh, cool!
