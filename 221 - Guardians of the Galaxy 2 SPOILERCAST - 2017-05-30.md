@@ -923,7 +923,7 @@ Yeah, I am. I am. I am not here at all. I am on my honeymoon.
 Go to the Arctic again?
 
 [00:25:05] Norm:  
-Yes. Okay. Exactly. Yeah, so that's Guardians of the Galaxy too. I mean, people, most people should have seen it by now. It was a massive success.
+Yes. Okay. Exactly. Yeah, so that's Guardians of the Galaxy 2. I mean, people, most people should have seen it by now. It was a massive success.
 
 [00:25:14] Adam:  
 Super, super wonderful. I'm going to go see it again this weekend.

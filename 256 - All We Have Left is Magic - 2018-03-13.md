@@ -107,13 +107,13 @@ It's a lovely film.
 Okay.
 
 [00:01:46] Will:  
-Go watch Paddington too.
+Go watch Paddington 2.
 
 [00:01:47] Norm:  
 I can't help but notice there's something sitting on this table I want to talk about.
 
 [00:01:51] Will:  
-It's yeah. It's the robot from Paddington too.
+It's yeah. It's the robot from Paddington 2.
 
 [00:01:53] Norm:  
 No, it’s.
@@ -1091,7 +1091,7 @@ Yeah.
 Yeah.
 
 [00:28:35] Will:  
-And you should go watch Paddington too.
+And you should go watch Paddington 2.
 
 [00:28:38] Adam:  
 Paddington two. We're gonna bracket this podcast with Paddington two.
