@@ -200,10 +200,10 @@ Yeah.
 You explained why use an RV, and kind of you're also demonstrating recording an explosion at 50,000 frames per second.
 
 [00:07:23] Adam:  
-Yeah. So the digital camera, high speed digital cameras have come of age alongside of MythBusters and Phantom, the preeminent maker of them and supplier of MythBusters cameras, now has a camera that can do HD at 50,000 frames.
+Yeah. So the digital camera, high speed digital cameras have come of age alongside of MythBusters and Phantom, the preeminent maker of them and supplier of MythBusters cameras, now has a camera that can do HD at 50,000 frames per second.
 
 [00:07:39] Will:  
-That's like even three years ago, that would have been insane.
+Like even three years ago, that would have been insane.
 
 [00:07:41] Norm:  
 And that's an important point because there were cameras. There's also an older cameras could do lower resolution at very high frames per second. Scientific equipment.
